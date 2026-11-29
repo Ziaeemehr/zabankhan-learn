@@ -25,8 +25,6 @@ def build(bundle: pathlib.Path, out: pathlib.Path, version: int) -> None:
         level_units = [u for u in units if u["level"] == level]
         level_ids = {u["id"] for u in level_units}
         level_lessons = [l for l in lessons if l["unitId"] in level_ids]
-        for u in level_units:
-            u.pop("file", None)
         body = json.dumps({"units": level_units, "lessons": level_lessons}, ensure_ascii=False, indent=2).encode("utf-8")
         name = f"packs/{level.lower()}-v{version}.json"
         (out / name).write_bytes(body)

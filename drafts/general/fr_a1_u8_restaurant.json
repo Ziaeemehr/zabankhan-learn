@@ -4,7 +4,7 @@
       "id": "fr.a1.restaurant.1",
       "targetLanguage": "fr",
       "titleFr": "Une table pour deux",
-      "objectiveFr": "Demander une table et choisir une boisson.",
+      "objectiveFr": "Demander une table et choisir une place.",
       "turns": [
         {
           "id": "1_1",
@@ -16,7 +16,7 @@
           "id": "1_2",
           "speaker": "Noé",
           "french": "Oui, cette table est libre.",
-          "persian": "بله، این میز خالی است."
+          "persian": "بله، این میز در دسترس است."
         },
         {
           "id": "1_3",
@@ -56,7 +56,7 @@
         },
         {
           "french": "libre",
-          "persian": "خالی"
+          "persian": "در دسترس است"
         },
         {
           "french": "s’asseoir",
@@ -89,7 +89,7 @@
             },
             "options": {
               "o3": "اشغال است",
-              "o1": "خالی است",
+              "o1": "در دسترس است",
               "o2": "بسته است"
             },
             "acceptedOptionIds": [
@@ -100,7 +100,7 @@
               "fa": "درست است؛ گفت‌وگو همین نکته را بیان می‌کند."
             },
             "distractorFeedback": {
-              "o3": "این میز خالی است، نه اشغال.",
+              "o3": "این میز در دسترس است، نه اشغال.",
               "o2": "در گفت‌وگو گفته می‌شود میز آزاد است، نه بسته."
             }
           }
@@ -153,8 +153,8 @@
             },
             "options": {
               "o1": "libre",
-              "o2": "occupé",
-              "o3": "fermé"
+              "o2": "occupée",
+              "o3": "fermée"
             },
             "acceptedOptionIds": [
               "o1"
@@ -164,7 +164,7 @@
               "fa": "درست است؛ این واژه جملهٔ گفت‌وگو را کامل می‌کند."
             },
             "distractorFeedback": {
-              "o2": "« occupée » یعنی میز مشغول است؛ اما گفت‌وگو می‌گوید میز خالی است.",
+              "o2": "« occupée » یعنی میز اشغال است؛ اما گفت‌وگو می‌گوید میز در دسترس است.",
               "o3": "« fermée » یعنی بسته؛ اما این میز آزاد و قابل استفاده است."
             }
           },
@@ -189,22 +189,23 @@
         }
       ],
       "grammarNoteIds": [
-        "interrogation"
+        "accord-adjectif"
       ],
       "grammarTips": [
         {
-          "noteId": "interrogation",
-          "tipFa": "پرسش ساده را می‌توان با آهنگ پرسشی یا «est-ce que» ساخت.",
+          "noteId": "accord-adjectif",
+          "tipFa": "صفت پس از être با اسم از نظر جنس و شمار هماهنگ می‌شود: une table libre.",
           "examplesFr": [
-            "Est-ce que cette table est libre ?",
-            "Oui, cette table est libre."
+            "Cette table est libre.",
+            "La salle est petite."
           ]
         }
       ],
       "unitId": "fr.a1.u8",
       "order": 1,
       "generation": "llm",
-      "status": "draft"
+      "status": "draft",
+      "level": "A1"
     },
     {
       "id": "fr.a1.restaurant.2",
@@ -364,7 +365,7 @@
             "options": {
               "o1": "soupe",
               "o2": "sandwich",
-              "o3": "fromage"
+              "o3": "pain"
             },
             "acceptedOptionIds": [
               "o1"
@@ -375,10 +376,10 @@
             },
             "distractorFeedback": {
               "o2": "« sandwich » با حرف تعریف مؤنث «une» هماهنگ نیست؛ می‌گوییم «un sandwich».",
-              "o3": "« fromage » با «une» نمی‌آید؛ می‌گوییم «un fromage». اینِس سوپ سفارش می‌دهد."
+              "o3": "« pain » با «une» نمی‌آید؛ می‌گوییم «un pain». اینِس سوپ سفارش می‌دهد."
             }
           },
-          "skill": "comprehension"
+          "skill": "grammar"
         },
         {
           "id": "fr.a1.restaurant.2.q4",
@@ -413,7 +414,8 @@
       "unitId": "fr.a1.u8",
       "order": 2,
       "generation": "llm",
-      "status": "draft"
+      "status": "draft",
+      "level": "A1"
     },
     {
       "id": "fr.a1.restaurant.3",
@@ -583,7 +585,7 @@
               "o3": "« boire » فعل است؛ اینجا بعد از «un peu de» نام خوراکی می‌آید."
             }
           },
-          "skill": "comprehension"
+          "skill": "grammar"
         },
         {
           "id": "fr.a1.restaurant.3.q4",
@@ -619,7 +621,8 @@
       "unitId": "fr.a1.u8",
       "order": 3,
       "generation": "llm",
-      "status": "draft"
+      "status": "draft",
+      "level": "A1"
     },
     {
       "id": "fr.a1.restaurant.4",
@@ -793,7 +796,7 @@
               "o3": "در این جمله «ami» با ma هماهنگ نیست."
             }
           },
-          "skill": "comprehension"
+          "skill": "grammar"
         },
         {
           "id": "fr.a1.restaurant.4.q4",
@@ -830,7 +833,8 @@
       "unitId": "fr.a1.u8",
       "order": 4,
       "generation": "llm",
-      "status": "draft"
+      "status": "draft",
+      "level": "A1"
     }
   ]
 }
