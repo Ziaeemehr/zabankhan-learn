@@ -1,0 +1,5848 @@
+{
+  "units": [
+    {
+      "id": "fr.a2.u1",
+      "level": "A2",
+      "titleFr": "Fixer un rendez-vous",
+      "titleFa": "قرار گذاشتن",
+      "order": 1,
+      "file": "a2/fr.a2.u1.json",
+      "cover": "images/a2/unit-1/lessonimg_rendezvous.webp"
+    },
+    {
+      "id": "fr.a2.u2",
+      "level": "A2",
+      "titleFr": "Faire les courses",
+      "titleFa": "خرید روزمره",
+      "order": 2,
+      "file": "a2/fr.a2.u2.json"
+    },
+    {
+      "id": "fr.a2.u3",
+      "level": "A2",
+      "titleFr": "Raconter le week-end",
+      "titleFa": "تعریف کردن از آخر هفته",
+      "order": 3,
+      "file": "a2/fr.a2.u3.json"
+    },
+    {
+      "id": "fr.a2.u4",
+      "level": "A2",
+      "titleFr": "Se souvenir de l'enfance",
+      "titleFa": "خاطرات کودکی",
+      "order": 4,
+      "file": "a2/fr.a2.u4.json"
+    },
+    {
+      "id": "fr.a2.u5",
+      "level": "A2",
+      "titleFr": "Chez le médecin",
+      "titleFa": "پیش دکتر",
+      "order": 5,
+      "file": "a2/fr.a2.u5.json"
+    },
+    {
+      "id": "fr.a2.u6",
+      "level": "A2",
+      "titleFr": "Voyager et réserver",
+      "titleFa": "سفر و رزرو",
+      "order": 6,
+      "file": "a2/fr.a2.u6.json"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fr.a2.rendezvous.1",
+      "targetLanguage": "fr",
+      "titleFr": "Un café samedi",
+      "objectiveFr": "Proposer un rendez-vous et préciser le jour, l’heure et le lieu.",
+      "turns": [
+        {
+          "id": "rendezvous1_1",
+          "speaker": "Lina",
+          "french": "Ça te dit de prendre un café cette semaine ?",
+          "persian": "دوست داری این هفته با هم قهوه بخوریم؟"
+        },
+        {
+          "id": "rendezvous1_2",
+          "speaker": "Hugo",
+          "french": "Avec plaisir ! Quand est-ce que tu es libre ?",
+          "persian": "با کمال میل! کی وقت داری؟"
+        },
+        {
+          "id": "rendezvous1_3",
+          "speaker": "Lina",
+          "french": "Samedi après-midi. Ça te va ?",
+          "persian": "شنبه بعدازظهر. برات خوبه؟"
+        },
+        {
+          "id": "rendezvous1_4",
+          "speaker": "Hugo",
+          "french": "Oui, samedi, c’est parfait. On se retrouve à quelle heure ?",
+          "persian": "آره، شنبه عالیه. ساعت چند همدیگه رو ببینیم؟",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_1_mid.webp"
+        },
+        {
+          "id": "rendezvous1_5",
+          "speaker": "Lina",
+          "french": "À quatre heures et demie, si tu veux.",
+          "persian": "اگه بخوای، ساعت چهار و نیم."
+        },
+        {
+          "id": "rendezvous1_6",
+          "speaker": "Hugo",
+          "french": "Ça me va. On se retrouve où ?",
+          "persian": "برام خوبه. کجا همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous1_7",
+          "speaker": "Lina",
+          "french": "Au café en face de la gare.",
+          "persian": "توی کافهٔ روبه‌روی ایستگاه قطار."
+        },
+        {
+          "id": "rendezvous1_8",
+          "speaker": "Hugo",
+          "french": "Celui qui a des tables dehors ?",
+          "persian": "همونی که بیرون میز داره؟"
+        },
+        {
+          "id": "rendezvous1_9",
+          "speaker": "Lina",
+          "french": "Oui, c’est celui-là. À samedi !",
+          "persian": "آره، همونه. پس تا شنبه!"
+        },
+        {
+          "id": "rendezvous1_10",
+          "speaker": "Hugo",
+          "french": "À samedi !",
+          "persian": "تا شنبه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Ça te dit de… ?",
+          "persian": "دوست داری …؟"
+        },
+        {
+          "french": "être libre",
+          "persian": "وقت داشتن"
+        },
+        {
+          "french": "se retrouver",
+          "persian": "همدیگر را دیدن"
+        },
+        {
+          "french": "Ça me va.",
+          "persian": "برام مناسبه."
+        },
+        {
+          "french": "en face de",
+          "persian": "روبه‌روی"
+        },
+        {
+          "french": "et demie",
+          "persian": "و نیم، برای گفتن ساعت"
+        }
+      ],
+      "usageNoteFa": "برای پیشنهاد دوستانه می‌توانید از «Ça te dit de… ?» استفاده کنید. اگر زمان یا مکان پیشنهادی برایتان مناسب است، می‌توانید بگویید «Ça me va».",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.1.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À quatre heures et demie, si tu veux.",
+            "prompt": {
+              "fa": "لینا چه ساعتی را پیشنهاد می‌کند؟"
+            },
+            "options": {
+              "o1": "چهار",
+              "o2": "چهار و نیم",
+              "o3": "پنج و نیم"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "quatre heures et demie",
+            "feedback": {
+              "fa": "لینا ساعت چهار و نیم را پیشنهاد می‌کند."
+            },
+            "distractorFeedback": {
+              "o1": "عبارت «et demie» یعنی نیم ساعت هم به چهار اضافه می‌شود.",
+              "o3": "عدد «quatre» یعنی چهار."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Au café en face de la gare.",
+            "prompt": {
+              "fa": "لینا و اوگو کجا قرار می‌گذارند؟"
+            },
+            "options": {
+              "o1": "داخل ایستگاه قطار",
+              "o2": "در کافهٔ کنار ایستگاه قطار",
+              "o3": "در کافهٔ روبه‌روی ایستگاه قطار"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en face de la gare",
+            "feedback": {
+              "fa": "قرارشان در کافه‌ای است که روبه‌روی ایستگاه قطار قرار دارد."
+            },
+            "distractorFeedback": {
+              "o1": "قرار در کافهٔ روبه‌روی ایستگاه قطار است.",
+              "o2": "عبارت «en face de» یعنی روبه‌روی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "On se retrouve à ___ heure ?",
+            "prompt": {
+              "fa": "برای پرسیدن ساعت دقیق قرار، جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "quel",
+              "o2": "quelle",
+              "o3": "quelles"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "à ___ heure",
+            "feedback": {
+              "fa": "واژهٔ «heure» مؤنث و مفرد است، پس «quelle» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "صورت «quel» برای اسم مذکرِ مفرد است.",
+              "o3": "صورت «quelles» برای اسم مؤنثِ جمع است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.1.q4",
+            "sentence": "Quand est-ce que tu es libre ?",
+            "tokens": [
+              "libre",
+              "?",
+              "tu",
+              "Quand",
+              "es",
+              "est-ce",
+              "que"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پرسش «کی وقت داری؟» ساخته شود. پرسش را با واژهٔ پرسشی آغاز کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 1,
+      "grammarNoteIds": [
+        "interrogation",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن زمان قرار از «quand»، برای پرسیدن مکان از «où» و برای پرسیدن ساعت دقیق از «à quelle heure» استفاده می‌کنیم. در گفت‌وگوی روزمره، «où» و «à quelle heure» می‌توانند آخر پرسش هم بیایند.",
+          "examplesFr": [
+            "Quand est-ce que tu es libre ?",
+            "On se retrouve où ?",
+            "On se retrouve à quelle heure ?"
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "برای گفتن ساعت دقیقِ قرار از «à» استفاده می‌کنیم. «quatre heures et demie» یعنی چهار و نیم.",
+          "examplesFr": [
+            "À quatre heures et demie, si tu veux."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_1.webp",
+      "resourceTags": [
+        "rendez-vous"
+      ]
+    },
+    {
+      "id": "fr.a2.rendezvous.2",
+      "targetLanguage": "fr",
+      "titleFr": "Une autre séance",
+      "objectiveFr": "Dire qu’une heure ne convient pas et proposer une autre séance de cinéma.",
+      "turns": [
+        {
+          "id": "rendezvous2_1",
+          "speaker": "Inès",
+          "french": "On va voir le nouveau film vendredi ?",
+          "persian": "جمعه بریم فیلم جدید رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous2_2",
+          "speaker": "Amir",
+          "french": "Oui, bonne idée ! Les séances sont à quelle heure ?",
+          "persian": "آره، فکر خوبیه! سانس‌ها ساعت چندن؟"
+        },
+        {
+          "id": "rendezvous2_3",
+          "speaker": "Inès",
+          "french": "Il y a une séance à dix-huit heures et une autre à vingt heures.",
+          "persian": "یه سانس ساعت شش عصره و یکی دیگه ساعت هشت شبه."
+        },
+        {
+          "id": "rendezvous2_4",
+          "speaker": "Amir",
+          "french": "À dix-huit heures, je ne peux pas. Je vais finir de travailler à dix-neuf heures.",
+          "persian": "ساعت شش نمی‌تونم. تا ساعت هفت سر کارم.",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_2_mid.webp"
+        },
+        {
+          "id": "rendezvous2_5",
+          "speaker": "Inès",
+          "french": "Alors, on prend la séance de vingt heures ?",
+          "persian": "پس بلیت سانس ساعت هشت رو بگیریم؟"
+        },
+        {
+          "id": "rendezvous2_6",
+          "speaker": "Amir",
+          "french": "Oui, vingt heures, ça me va. Tu vas acheter les billets ?",
+          "persian": "آره، ساعت هشت برام خوبه. بلیت‌ها رو می‌خری؟"
+        },
+        {
+          "id": "rendezvous2_7",
+          "speaker": "Inès",
+          "french": "Oui, je vais les acheter en ligne.",
+          "persian": "آره، اینترنتی می‌خرمشون."
+        },
+        {
+          "id": "rendezvous2_8",
+          "speaker": "Amir",
+          "french": "Merci ! On se retrouve devant le cinéma à dix-neuf heures quarante-cinq ?",
+          "persian": "مرسی! ساعت هفت و چهل‌وپنج دقیقه جلوی سینما همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous2_9",
+          "speaker": "Inès",
+          "french": "Parfait. Comme ça, on va avoir le temps d’acheter du pop-corn.",
+          "persian": "عالیه. این‌طوری وقت می‌کنیم پاپ‌کورن بخریم."
+        },
+        {
+          "id": "rendezvous2_10",
+          "speaker": "Amir",
+          "french": "D’accord. À vendredi !",
+          "persian": "باشه. تا جمعه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une séance",
+          "persian": "سانس نمایش فیلم"
+        },
+        {
+          "french": "finir de travailler",
+          "persian": "کار را تمام کردن"
+        },
+        {
+          "french": "un billet",
+          "persian": "بلیت"
+        },
+        {
+          "french": "acheter en ligne",
+          "persian": "اینترنتی خریدن"
+        },
+        {
+          "french": "comme ça",
+          "persian": "این‌طوری"
+        },
+        {
+          "french": "avoir le temps de…",
+          "persian": "وقتِ انجام کاری را داشتن"
+        }
+      ],
+      "usageNoteFa": "اگر ساعت پیشنهادی مناسب نیست، می‌توانید بگویید «À dix-huit heures, je ne peux pas». بعد می‌توانید ساعت دیگری پیشنهاد کنید یا مثل امیر بگویید تا چه ساعتی سر کار هستید.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.2.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À dix-huit heures, je ne peux pas. Je vais finir de travailler à dix-neuf heures.",
+            "prompt": {
+              "fa": "چرا امیر نمی‌تواند به سانس ساعت شش برسد؟"
+            },
+            "options": {
+              "o1": "چون تا ساعت هفت سر کار است.",
+              "o2": "چون کارش ساعت هفت شروع می‌شود.",
+              "o3": "چون تا ساعت هشت سر کار است."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "finir de travailler à dix-neuf heures",
+            "feedback": {
+              "fa": "امیر تا ساعت هفت سر کار است و سانس اول ساعت شش شروع می‌شود."
+            },
+            "distractorFeedback": {
+              "o2": "عبارت «finir de travailler» یعنی کار را تمام کردن. ساعت هفت زمان پایان کار است.",
+              "o3": "امیر می‌گوید تا ساعت هفت سر کار است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "On se retrouve devant le cinéma à dix-neuf heures quarante-cinq ?",
+            "prompt": {
+              "fa": "امیر پیشنهاد می‌دهد چه ساعتی همدیگر را جلوی سینما ببینند؟"
+            },
+            "options": {
+              "o1": "۱۹:۳۰",
+              "o2": "۲۰:۰۰",
+              "o3": "۱۹:۴۵"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "à dix-neuf heures quarante-cinq",
+            "feedback": {
+              "fa": "امیر پیشنهاد می‌کند ساعت هفت و چهل‌وپنج دقیقه جلوی سینما همدیگر را ببینند."
+            },
+            "distractorFeedback": {
+              "o1": "«quarante-cinq» یعنی چهل‌وپنج. در این جمله، دقیقه‌ها را نشان می‌دهد، پس ساعت قرار ۱۹:۴۵ است.",
+              "o2": "ساعت هشت زمان شروع سانس است. امیر پیشنهاد می‌کند یک ربع زودتر همدیگر را ببینند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je ___ finir de travailler à dix-neuf heures.",
+            "prompt": {
+              "fa": "برای ساختن آیندهٔ نزدیک، شکل درست فعل «aller» را انتخاب کنید."
+            },
+            "options": {
+              "o1": "va",
+              "o2": "vais",
+              "o3": "vas"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Je ___ finir",
+            "feedback": {
+              "fa": "با فاعل «je»، شکل درست «aller» در زمان حال «vais» است."
+            },
+            "distractorFeedback": {
+              "o1": "شکل «va» با فاعل‌هایی مثل «il»، «elle» یا «on» می‌آید.",
+              "o3": "شکل «vas» برای فاعل «tu» است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.2.q4",
+            "sentence": "Oui, je vais les acheter en ligne.",
+            "tokens": [
+              "Oui,",
+              "les",
+              "ligne.",
+              "je",
+              "acheter",
+              "vais",
+              "en"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پاسخ اینس ساخته شود: «آره، اینترنتی می‌خرمشون.»"
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 2,
+      "grammarNoteIds": [
+        "futur",
+        "pronoms-cod-coi"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "futur",
+          "tipFa": "برای بیان برنامه با آیندهٔ نزدیک، «aller» را در زمان حال صرف می‌کنیم و فعل اصلی را به صورت مصدر می‌آوریم.",
+          "examplesFr": [
+            "Je vais finir de travailler à dix-neuf heures.",
+            "Tu vas acheter les billets ?"
+          ]
+        },
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "برای تکرار نکردن مفعول مستقیمِ جمع از «les» استفاده می‌کنیم. اینجا «les» به «les billets» اشاره دارد و پیش از مصدر «acheter» می‌آید.",
+          "examplesFr": [
+            "Oui, je vais les acheter en ligne."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_2.webp",
+      "resourceTags": [
+        "rendez-vous"
+      ]
+    },
+    {
+      "id": "fr.a2.rendezvous.3",
+      "targetLanguage": "fr",
+      "titleFr": "Un livre à rendre",
+      "objectiveFr": "Changer le lieu d’un rendez-vous et préciser ce que chacun apporte.",
+      "turns": [
+        {
+          "id": "rendezvous3_1",
+          "speaker": "Maya",
+          "french": "Tu as encore mon livre de français ?",
+          "persian": "کتاب درس فرانسه‌ام هنوز پیشته؟"
+        },
+        {
+          "id": "rendezvous3_2",
+          "speaker": "Yanis",
+          "french": "Oui, je peux le rendre demain. Tu es libre après le cours ?",
+          "persian": "آره، می‌تونم فردا بهت پسش بدم. بعد از کلاس وقت داری؟"
+        },
+        {
+          "id": "rendezvous3_3",
+          "speaker": "Maya",
+          "french": "Oui. On se retrouve à la bibliothèque, vers midi ?",
+          "persian": "آره. حدود ظهر توی کتابخونه همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous3_4",
+          "speaker": "Yanis",
+          "french": "La bibliothèque, ça ne m’arrange pas. C’est trop loin et je dois prendre le bus à midi et quart.",
+          "persian": "قرار توی کتابخونه برام مناسب نیست. خیلی دوره و باید ساعت دوازده و ربع سوار اتوبوس بشم.",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_3_mid.webp"
+        },
+        {
+          "id": "rendezvous3_5",
+          "speaker": "Maya",
+          "french": "D’accord. On se retrouve devant l’école à midi, alors ?",
+          "persian": "باشه. پس ساعت دوازده جلوی مدرسه همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous3_6",
+          "speaker": "Yanis",
+          "french": "Oui, c’est mieux. Et mon livre de cuisine, tu l’as encore ?",
+          "persian": "آره، این بهتره. راستی، کتاب آشپزی‌ام هنوز پیشته؟"
+        },
+        {
+          "id": "rendezvous3_7",
+          "speaker": "Maya",
+          "french": "Oui. Je le mets dans mon sac.",
+          "persian": "آره. می‌ذارمش توی کیفم."
+        },
+        {
+          "id": "rendezvous3_8",
+          "speaker": "Yanis",
+          "french": "Merci ! Tu as aussi ma clé USB ?",
+          "persian": "مرسی! فلش من هم پیشته؟"
+        },
+        {
+          "id": "rendezvous3_9",
+          "speaker": "Maya",
+          "french": "Oui, je la prends aussi.",
+          "persian": "آره، اون رو هم میارم."
+        },
+        {
+          "id": "rendezvous3_10",
+          "speaker": "Yanis",
+          "french": "Super, à demain devant l’école !",
+          "persian": "عالیه، پس تا فردا جلوی مدرسه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "rendre un livre",
+          "persian": "کتابی را پس دادن"
+        },
+        {
+          "french": "après le cours",
+          "persian": "بعد از کلاس"
+        },
+        {
+          "french": "vers midi",
+          "persian": "حدود ظهر"
+        },
+        {
+          "french": "Ça ne m’arrange pas.",
+          "persian": "برام مناسب نیست."
+        },
+        {
+          "french": "midi et quart",
+          "persian": "دوازده و ربع ظهر"
+        },
+        {
+          "french": "une clé USB",
+          "persian": "فلش مموری"
+        }
+      ],
+      "usageNoteFa": "اگر محل پیشنهادی برایتان مناسب نیست، می‌توانید مؤدبانه بگویید «La bibliothèque, ça ne m’arrange pas». بعد با «On se retrouve… ?» جای دیگری پیشنهاد کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.3.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "La bibliothèque, ça ne m’arrange pas. C’est trop loin et je dois prendre le bus à midi et quart.",
+            "prompt": {
+              "fa": "چرا قرار در کتابخانه برای یانیس مناسب نیست؟"
+            },
+            "options": {
+              "o1": "چون کتابخانه خیلی دور است و ظهر تعطیل می‌شود.",
+              "o2": "چون کتابخانه خیلی دور است و باید ساعت دوازده و ربع سوار اتوبوس شود.",
+              "o3": "چون کتابخانه خیلی دور است و کلاسش ساعت دوازده و ربع شروع می‌شود."
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "C’est trop loin et je dois prendre le bus à midi et quart.",
+            "feedback": {
+              "fa": "کتابخانه خیلی دور است و یانیس باید ساعت دوازده و ربع سوار اتوبوس شود."
+            },
+            "distractorFeedback": {
+              "o1": "یانیس از برنامهٔ اتوبوسش می‌گوید. ساعت تعطیلی کتابخانه مشخص نیست.",
+              "o3": "ساعت دوازده و ربع زمان سوار شدن به اتوبوس است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Super, à demain devant l’école !",
+            "prompt": {
+              "fa": "مایا و یانیس در نهایت کجا قرار می‌گذارند؟"
+            },
+            "options": {
+              "o1": "جلوی مدرسه",
+              "o2": "توی کتابخانه",
+              "o3": "در ایستگاه اتوبوس"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "devant l’école",
+            "feedback": {
+              "fa": "یانیس قرار فردا را جلوی مدرسه تأیید می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "کتابخانه پیشنهاد اول بود و بعد محل قرار به جلوی مدرسه تغییر کرد.",
+              "o3": "یانیس باید سوار اتوبوس شود، ولی محل قرار جلوی مدرسه است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Oui, je ___ prends aussi.",
+            "prompt": {
+              "fa": "به سؤال دربارهٔ «ma clé USB» جواب بدهید. کدام ضمیر جای این عبارت را می‌گیرد؟"
+            },
+            "options": {
+              "o1": "le",
+              "o2": "les",
+              "o3": "la"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "je ___ prends",
+            "feedback": {
+              "fa": "واژهٔ «clé» مؤنث و مفرد است، پس ضمیر «la» پیش از «prends» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "ضمیر «le» جای اسم مذکرِ مفرد را می‌گیرد، مثل «le livre».",
+              "o2": "ضمیر «les» برای مفعول جمع است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.3.q4",
+            "sentence": "Je le mets dans mon sac.",
+            "tokens": [
+              "mon",
+              "Je",
+              "sac.",
+              "le",
+              "dans",
+              "mets"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «می‌ذارمش توی کیفم» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 3,
+      "grammarNoteIds": [
+        "pronoms-cod-coi",
+        "prepositions-de-lieu"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "برای تکرار نکردن مفعول مستقیمِ مفرد، از «le» برای اسم مذکر و از «la» برای اسم مؤنث استفاده می‌کنیم. در نمونه‌های زیر، ضمیر پیش از فعل صرف‌شده می‌آید. پیش از مصوت یا «h muet»، «le» و «la» به «l’» تبدیل می‌شوند. «h aspiré» هم تلفظ نمی‌شود، اما جلوی این تغییر را می‌گیرد.",
+          "examplesFr": [
+            "Je le mets dans mon sac.",
+            "Oui, je la prends aussi.",
+            "Et mon livre de cuisine, tu l’as encore ?"
+          ]
+        },
+        {
+          "noteId": "prepositions-de-lieu",
+          "tipFa": "برای قرار در کتابخانه می‌توان گفت «à la bibliothèque». برای قرار جلوی مدرسه می‌گوییم «devant l’école».",
+          "examplesFr": [
+            "On se retrouve à la bibliothèque, vers midi ?",
+            "On se retrouve devant l’école à midi, alors ?"
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_3.webp",
+      "resourceTags": [
+        "rendez-vous"
+      ]
+    },
+    {
+      "id": "fr.a2.rendezvous.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une visite d’appartement",
+      "objectiveFr": "Fixer par téléphone l’heure et le lieu d’une visite et confirmer les détails.",
+      "turns": [
+        {
+          "id": "rendezvous4_1",
+          "speaker": "Camille",
+          "french": "Bonjour, je vous appelle pour visiter l’appartement. Quand est-ce que vous êtes libre ?",
+          "persian": "سلام، برای بازدید از آپارتمان تماس می‌گیرم. کی وقت دارید؟"
+        },
+        {
+          "id": "rendezvous4_2",
+          "speaker": "Thomas",
+          "french": "Bonjour, vous pouvez visiter l’appartement jeudi matin.",
+          "persian": "سلام، می‌تونید پنجشنبه صبح از آپارتمان بازدید کنید."
+        },
+        {
+          "id": "rendezvous4_3",
+          "speaker": "Camille",
+          "french": "Jeudi matin, je ne suis pas disponible. Vous avez un autre moment de libre ?",
+          "persian": "پنجشنبه صبح وقت ندارم. وقت دیگه‌ای دارید؟"
+        },
+        {
+          "id": "rendezvous4_4",
+          "speaker": "Thomas",
+          "french": "Vendredi, à onze heures. Ça vous convient ?",
+          "persian": "جمعه ساعت یازده. براتون مناسبه؟",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_4_mid.webp"
+        },
+        {
+          "id": "rendezvous4_5",
+          "speaker": "Camille",
+          "french": "Oui, très bien. Où est-ce qu’on se retrouve ?",
+          "persian": "بله، خیلی خوبه. کجا همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous4_6",
+          "speaker": "Thomas",
+          "french": "Devant l’immeuble, au 12, rue des Lilas. Vous avez les photos de l’entrée ?",
+          "persian": "جلوی ساختمان، پلاک ۱۲ خیابان دِ لیلا. عکس‌های ورودی رو دارید؟"
+        },
+        {
+          "id": "rendezvous4_7",
+          "speaker": "Camille",
+          "french": "Non, vous pouvez m’envoyer les photos par mail ?",
+          "persian": "نه، می‌تونید عکس‌ها رو برام ایمیل کنید؟"
+        },
+        {
+          "id": "rendezvous4_8",
+          "speaker": "Thomas",
+          "french": "Bien sûr, je vais les mettre dans un mail après notre appel.",
+          "persian": "حتماً، بعد از تماسمون عکس‌ها رو ایمیل می‌کنم."
+        },
+        {
+          "id": "rendezvous4_9",
+          "speaker": "Camille",
+          "french": "Merci. Donc, vendredi à onze heures, devant le 12, rue des Lilas.",
+          "persian": "ممنون. پس جمعه ساعت یازده، جلوی پلاک ۱۲ خیابان دِ لیلا."
+        },
+        {
+          "id": "rendezvous4_10",
+          "speaker": "Thomas",
+          "french": "C’est bien ça. À vendredi !",
+          "persian": "بله، درسته. تا جمعه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "visiter un appartement",
+          "persian": "از آپارتمان بازدید کردن"
+        },
+        {
+          "french": "être disponible",
+          "persian": "وقت داشتن"
+        },
+        {
+          "french": "un autre moment",
+          "persian": "وقت دیگری"
+        },
+        {
+          "french": "Ça vous convient ?",
+          "persian": "براتون مناسبه؟"
+        },
+        {
+          "french": "une entrée",
+          "persian": "ورودی"
+        },
+        {
+          "french": "par mail",
+          "persian": "از طریق ایمیل"
+        }
+      ],
+      "usageNoteFa": "در تماس با کسی که نمی‌شناسید، «Ça vous convient ?» راهی مؤدبانه برای پرسیدن نظر او دربارهٔ پیشنهاد است. پیش از خداحافظی، روز و ساعت و نشانی را یک بار تکرار کنید تا هر دو طرف جزئیات قرار را تأیید کنند.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.4.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Vendredi, à onze heures. Ça vous convient ?",
+            "prompt": {
+              "fa": "توما به‌جای پنجشنبه صبح چه وقتی را پیشنهاد می‌دهد؟"
+            },
+            "options": {
+              "o1": "جمعه ساعت یازده",
+              "o2": "پنجشنبه ساعت یازده",
+              "o3": "جمعه ساعت دوازده"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Vendredi, à onze heures",
+            "feedback": {
+              "fa": "توما برای بازدید جمعه ساعت یازده را پیشنهاد می‌دهد."
+            },
+            "distractorFeedback": {
+              "o2": "پنجشنبه صبح پیشنهاد اول بود. پیشنهاد دوم برای جمعه است.",
+              "o3": "عدد «onze» یعنی یازده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Devant l’immeuble, au 12, rue des Lilas.",
+            "prompt": {
+              "fa": "کامیل و توما برای بازدید کجا قرار می‌گذارند؟"
+            },
+            "options": {
+              "o1": "داخل ساختمان پلاک ۱۲",
+              "o2": "جلوی ساختمان پلاک ۱۲",
+              "o3": "جلوی ساختمان پلاک ۲۰"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Devant l’immeuble, au 12",
+            "feedback": {
+              "fa": "محل قرار جلوی ساختمانِ پلاک ۱۲ در خیابان دِ لیلاست."
+            },
+            "distractorFeedback": {
+              "o1": "عبارت «devant l’immeuble» یعنی جلوی ساختمان.",
+              "o3": "شمارهٔ ساختمان ۱۲ است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Bien sûr, je vais ___ mettre dans un mail après notre appel.",
+            "prompt": {
+              "fa": "توما می‌خواهد عکس‌های ورودی را ایمیل کند. کدام ضمیر جای «عکس‌های ورودی» را در جمله می‌گیرد؟"
+            },
+            "options": {
+              "o1": "le",
+              "o2": "la",
+              "o3": "les"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "vais ___ mettre",
+            "feedback": {
+              "fa": "چون «photos» جمع است، ضمیر «les» درست است و پیش از «mettre» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "ضمیر «le» برای مفعول مذکرِ مفرد است. «photos» مؤنث و جمع است.",
+              "o2": "ضمیر «la» برای مفعول مؤنثِ مفرد است. اینجا صحبت از چند عکس است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.4.q4",
+            "sentence": "Où est-ce qu’on se retrouve ?",
+            "tokens": [
+              "retrouve",
+              "?",
+              "qu’on",
+              "Où",
+              "se",
+              "est-ce"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پرسش «کجا همدیگر را ببینیم؟» ساخته شود. پرسش را با واژهٔ پرسشی آغاز کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 4,
+      "grammarNoteIds": [
+        "interrogation",
+        "pronoms-cod-coi",
+        "futur",
+        "tu-vs-vous"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن مکان می‌توان «où» را پیش از «est-ce que» آورد. اگر واژهٔ بعدی «on» باشد، «est-ce que» به صورت «est-ce qu’on» درمی‌آید.",
+          "examplesFr": [
+            "Où est-ce qu’on se retrouve ?"
+          ]
+        },
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "ضمیر «les» در این گفت‌وگو جای «les photos de l’entrée» را می‌گیرد. در آیندهٔ نزدیک، «les» پیش از مصدر می‌آید، مثل «je vais les mettre» یا «je vais les envoyer».",
+          "examplesFr": [
+            "Bien sûr, je vais les mettre dans un mail après notre appel."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_4.webp",
+      "resourceTags": [
+        "rendez-vous",
+        "maison"
+      ]
+    },
+    {
+      "id": "fr.a2.courses.1",
+      "targetLanguage": "fr",
+      "titleFr": "Du pain et de la farine",
+      "objectiveFr": "Demander des produits sans préciser la quantité et demander le prix.",
+      "turns": [
+        {
+          "id": "courses1_1",
+          "speaker": "Amir",
+          "french": "Bonjour ! Je peux vous aider ?",
+          "persian": "سلام! کمکی از دستم برمیاد؟"
+        },
+        {
+          "id": "courses1_2",
+          "speaker": "Mina",
+          "french": "Bonjour ! Je voudrais du pain, s’il vous plaît.",
+          "persian": "سلام! نان می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses1_3",
+          "speaker": "Amir",
+          "french": "Bien sûr. Vous préférez du pain blanc ou du pain complet ?",
+          "persian": "حتماً. نان سفید ترجیح می‌دید یا نان سبوس‌دار؟"
+        },
+        {
+          "id": "courses1_4",
+          "speaker": "Mina",
+          "french": "Du pain complet, s’il vous plaît. Vous avez aussi de la farine ?",
+          "persian": "نان سبوس‌دار، لطفاً. آرد هم دارید؟"
+        },
+        {
+          "id": "courses1_5",
+          "speaker": "Amir",
+          "french": "Oui, juste ici. Le kilo coûte deux euros.",
+          "persian": "بله، همین‌جاست. کیلویی دو یوروست."
+        },
+        {
+          "id": "courses1_6",
+          "speaker": "Mina",
+          "french": "Je prends de la farine. Vous avez de l’huile aussi ?",
+          "persian": "آرد می‌گیرم. روغن هم دارید؟"
+        },
+        {
+          "id": "courses1_7",
+          "speaker": "Amir",
+          "french": "Oui, là, à côté du riz.",
+          "persian": "بله، اونجا، کنار برنج."
+        },
+        {
+          "id": "courses1_8",
+          "speaker": "Mina",
+          "french": "Merci ! Combien coûte la petite bouteille ?",
+          "persian": "ممنون! بطری کوچیک چنده؟"
+        },
+        {
+          "id": "courses1_9",
+          "speaker": "Amir",
+          "french": "Elle coûte trois euros.",
+          "persian": "سه یوروست."
+        },
+        {
+          "id": "courses1_10",
+          "speaker": "Mina",
+          "french": "D’accord, je la prends aussi.",
+          "persian": "باشه، اون رو هم می‌گیرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "du pain complet",
+          "persian": "نان سبوس‌دار"
+        },
+        {
+          "french": "de la farine",
+          "persian": "آرد"
+        },
+        {
+          "french": "de l’huile",
+          "persian": "روغن"
+        },
+        {
+          "french": "une bouteille",
+          "persian": "بطری"
+        },
+        {
+          "french": "à côté de",
+          "persian": "کنارِ"
+        },
+        {
+          "french": "Combien coûte… ?",
+          "persian": "قیمتِ … چقدره؟"
+        }
+      ],
+      "usageNoteFa": "در مغازه می‌توانید درخواستتان را با «Je voudrais…» شروع کنید و در پایان «s’il vous plaît» بگویید. برای پرسیدن قیمت یک کالا از «Combien coûte… ?» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.1.q1",
+          "exercise": {
+            "id": "fr.a2.courses.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Du pain complet, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا کدام نوع نان را انتخاب می‌کند؟"
+            },
+            "options": {
+              "o1": "نان سفید",
+              "o2": "نان سبوس‌دار",
+              "o3": "نان شیرین"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "pain complet",
+            "feedback": {
+              "fa": "مینا نان سبوس‌دار می‌خواهد."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده نان سفید را پیشنهاد می‌کند، ولی مینا نوع دیگری را می‌خواهد.",
+              "o3": "مینا نان سبوس‌دار می‌خواهد. دربارهٔ نان شیرین حرفی نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q2",
+          "exercise": {
+            "id": "fr.a2.courses.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, là, à côté du riz.",
+            "prompt": {
+              "fa": "روغن کجاست؟"
+            },
+            "options": {
+              "o1": "کنار آرد",
+              "o2": "کنار نان",
+              "o3": "کنار برنج"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "à côté du riz",
+            "feedback": {
+              "fa": "فروشنده می‌گوید روغن کنار برنج است."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده جای روغن را با اشاره به برنج توضیح می‌دهد.",
+              "o2": "فروشنده برای نشان دادن جای روغن به برنج اشاره می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q3",
+          "exercise": {
+            "id": "fr.a2.courses.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je voudrais ___ pain, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا مقداری نان می‌خواهد. او به نان خاصی اشاره نمی‌کند و تا اینجا هم هیچ نان مشخصی در گفت‌وگو مطرح نشده است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "du",
+              "o2": "ce",
+              "o3": "le"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ pain",
+            "feedback": {
+              "fa": "«du pain» یعنی مقداری نان، بدون اینکه بگوییم کدام نان یا چه مقدار."
+            },
+            "distractorFeedback": {
+              "o2": "با «ce pain» به یک نان مشخص اشاره می‌کنیم.",
+              "o3": "در این درخواست، «le pain» به نانی اشاره می‌کند که خریدار و فروشنده می‌دانند کدام است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.1.q4",
+          "reorder": {
+            "id": "fr.a2.courses.1.q4",
+            "sentence": "Je prends de la farine.",
+            "tokens": [
+              "farine.",
+              "de",
+              "Je",
+              "la",
+              "prends"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «آرد می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "interrogation",
+        "pronoms-cod-coi",
+        "tu-vs-vous"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "در جملهٔ مثبت، برای بیان مقداری نامشخص از خوراکی‌ای مثل نان یا آرد، پیش از اسم غیرقابل‌شمارشِ مذکر «du» و پیش از اسم غیرقابل‌شمارشِ مؤنث «de la» می‌آید. اگر اسم با حرف صدادار یا h بی‌صدا شروع شود، در هر دو حالت «de l’» می‌آید.",
+          "examplesFr": [
+            "Je voudrais du pain.",
+            "Je prends de la farine.",
+            "Vous avez de l’huile ?"
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن قیمت یک چیز می‌توانید «Combien coûte» را پیش از نام آن بیاورید.",
+          "examplesFr": [
+            "Combien coûte la petite bouteille ?",
+            "Combien coûte le pain ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "courses"
+      ]
+    },
+    {
+      "id": "fr.a2.courses.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un kilo de tomates",
+      "objectiveFr": "Acheter des produits au poids, comprendre un prix au kilo et ajuster une quantité.",
+      "turns": [
+        {
+          "id": "courses2_1",
+          "speaker": "Nora",
+          "french": "Bonjour ! Les tomates sont à combien le kilo ?",
+          "persian": "سلام! گوجه‌ها کیلویی چندن؟"
+        },
+        {
+          "id": "courses2_2",
+          "speaker": "Yanis",
+          "french": "À trois euros le kilo, madame.",
+          "persian": "کیلویی سه یورو، خانم."
+        },
+        {
+          "id": "courses2_3",
+          "speaker": "Nora",
+          "french": "Un kilo de tomates, s’il vous plaît. Vous avez aussi des poivrons ?",
+          "persian": "یک کیلو گوجه، لطفاً. فلفل دلمه‌ای هم دارید؟"
+        },
+        {
+          "id": "courses2_4",
+          "speaker": "Yanis",
+          "french": "Oui. Vous voulez ce sac ? Il y a un kilo de poivrons dedans.",
+          "persian": "بله. این کیسه رو می‌خواید؟ یک کیلو فلفل دلمه‌ای توشه."
+        },
+        {
+          "id": "courses2_5",
+          "speaker": "Nora",
+          "french": "Ça fait trop de poivrons pour deux personnes. Je voudrais juste deux poivrons rouges.",
+          "persian": "این‌همه فلفل دلمه‌ای برای دو نفر زیاده. فقط دو تا فلفل دلمه‌ای قرمز می‌خواستم."
+        },
+        {
+          "id": "courses2_6",
+          "speaker": "Yanis",
+          "french": "Deux comme ça, ça vous va ?",
+          "persian": "دو تا از این‌ها خوبه؟"
+        },
+        {
+          "id": "courses2_7",
+          "speaker": "Nora",
+          "french": "Oui, merci. Ça fait combien en tout ?",
+          "persian": "بله، ممنون. جمعاً چقدر می‌شه؟"
+        },
+        {
+          "id": "courses2_8",
+          "speaker": "Yanis",
+          "french": "Cinq euros en tout. Un sac pour les tomates et les poivrons ?",
+          "persian": "جمعاً پنج یورو. برای گوجه‌ها و فلفل‌ها کیسه می‌خواید؟"
+        },
+        {
+          "id": "courses2_9",
+          "speaker": "Nora",
+          "french": "Non, merci, j’ai déjà un sac.",
+          "persian": "نه، ممنون، خودم کیسه دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "à combien le kilo ?",
+          "persian": "کیلویی چقدر؟"
+        },
+        {
+          "french": "un poivron",
+          "persian": "فلفل دلمه‌ای"
+        },
+        {
+          "french": "un kilo de",
+          "persian": "یک کیلو"
+        },
+        {
+          "french": "trop de",
+          "persian": "بیشتر از حد لازم"
+        },
+        {
+          "french": "juste",
+          "persian": "فقط"
+        },
+        {
+          "french": "en tout",
+          "persian": "در مجموع"
+        }
+      ],
+      "usageNoteFa": "«À combien le kilo ?» قیمت یک کیلو از کالا را می‌پرسد. وقتی می‌خواهید بدانید برای همهٔ خریدتان چقدر باید بپردازید، بگویید «Ça fait combien en tout ?».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.2.q1",
+          "exercise": {
+            "id": "fr.a2.courses.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À trois euros le kilo, madame.",
+            "prompt": {
+              "fa": "قیمت یک کیلو گوجه چقدر است؟"
+            },
+            "options": {
+              "o1": "دو یورو",
+              "o2": "چهار یورو",
+              "o3": "سه یورو"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "trois euros le kilo",
+            "feedback": {
+              "fa": "هر کیلو گوجه سه یوروست."
+            },
+            "distractorFeedback": {
+              "o1": "«trois» یعنی سه. هر کیلو سه یوروست.",
+              "o2": "فروشنده می‌گوید «trois euros»، یعنی سه یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q2",
+          "exercise": {
+            "id": "fr.a2.courses.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Cinq euros en tout.",
+            "prompt": {
+              "fa": "مبلغ کل خرید نورا چقدر است؟"
+            },
+            "options": {
+              "o1": "پنج یورو",
+              "o2": "شش یورو",
+              "o3": "هفت یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Cinq euros en tout",
+            "feedback": {
+              "fa": "«Cinq euros en tout» یعنی جمعاً پنج یورو."
+            },
+            "distractorFeedback": {
+              "o2": "«cinq» یعنی پنج. مبلغ کل پنج یوروست.",
+              "o3": "مبلغ کل همان پنج یورویی است که فروشنده می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q3",
+          "exercise": {
+            "id": "fr.a2.courses.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ça fait ___ poivrons pour deux personnes.",
+            "prompt": {
+              "fa": "نورا می‌خواهد بگوید مقدار پیشنهادی بیشتر از نیاز دو نفر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "assez de",
+              "o2": "trop de",
+              "o3": "pas assez de"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ poivrons",
+            "feedback": {
+              "fa": "«trop de» یعنی مقدار چیزی از حد لازم بیشتر است."
+            },
+            "distractorFeedback": {
+              "o1": "«assez de» یعنی به اندازهٔ کافی. نورا می‌گوید مقدار پیشنهادی بیشتر از حد لازم است.",
+              "o3": "«pas assez de» یعنی مقدار چیزی کافی نیست. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.2.q4",
+          "reorder": {
+            "id": "fr.a2.courses.2.q4",
+            "sentence": "Un kilo de tomates, s’il vous plaît.",
+            "tokens": [
+              "vous",
+              "tomates,",
+              "kilo",
+              "plaît.",
+              "s’il",
+              "Un",
+              "de"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «یک کیلو گوجه، لطفاً.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 2,
+      "grammarNoteIds": [
+        "quantite",
+        "interrogation",
+        "nombres"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "quantite",
+          "tipFa": "در عبارتی مثل «un kilo de tomates» و بعد از واژه‌هایی مثل «trop»، «assez» و «beaucoup» برای بیان مقدار، «de» پیش از اسم می‌آید. پیش از حرف صدادار یا h بی‌صدا، «de» به «d’» تبدیل می‌شود.",
+          "examplesFr": [
+            "Un kilo de tomates, s’il vous plaît.",
+            "Ça fait trop de poivrons pour deux personnes.",
+            "On a assez de tomates.",
+            "Il nous faut un litre d’eau."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "courses"
+      ]
+    },
+    {
+      "id": "fr.a2.courses.3",
+      "targetLanguage": "fr",
+      "titleFr": "Trois croissants pour le goûter",
+      "objectiveFr": "Demander ce qu’il reste et dire combien on en prend sans répéter le nom.",
+      "turns": [
+        {
+          "id": "courses3_1",
+          "speaker": "Léa",
+          "french": "Bonjour ! Vous avez encore des croissants ?",
+          "persian": "سلام! هنوز کروسان دارید؟"
+        },
+        {
+          "id": "courses3_2",
+          "speaker": "Thomas",
+          "french": "Oui. Il m’en reste six.",
+          "persian": "بله. شش تا برام مونده."
+        },
+        {
+          "id": "courses3_3",
+          "speaker": "Léa",
+          "french": "Ils coûtent combien ?",
+          "persian": "کروسان‌ها چندن؟"
+        },
+        {
+          "id": "courses3_4",
+          "speaker": "Thomas",
+          "french": "Un euro cinquante pièce.",
+          "persian": "دونه‌ای یک یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses3_5",
+          "speaker": "Léa",
+          "french": "J’en prends trois. C’est pour le goûter.",
+          "persian": "سه تا می‌گیرم. برای عصرونه‌ست."
+        },
+        {
+          "id": "courses3_6",
+          "speaker": "Thomas",
+          "french": "Très bien. Autre chose ?",
+          "persian": "بسیار خب. چیز دیگه‌ای هم می‌خواید؟"
+        },
+        {
+          "id": "courses3_7",
+          "speaker": "Léa",
+          "french": "Vous avez des petits pains aux noix ?",
+          "persian": "نان گردویی کوچیک دارید؟"
+        },
+        {
+          "id": "courses3_8",
+          "speaker": "Thomas",
+          "french": "Oui. J’en ai encore deux.",
+          "persian": "بله. هنوز دو تا دارم."
+        },
+        {
+          "id": "courses3_9",
+          "speaker": "Léa",
+          "french": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+          "persian": "پس یک نان گردویی کوچیک هم می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses3_10",
+          "speaker": "Thomas",
+          "french": "Voilà, je vous mets tout dans le même sac.",
+          "persian": "بفرمایید، همه رو توی یک کیسه براتون می‌ذارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "encore",
+          "persian": "هنوز، وقتی مقداری باقی مانده است"
+        },
+        {
+          "french": "il reste",
+          "persian": "باقی مانده"
+        },
+        {
+          "french": "pièce",
+          "persian": "دانه‌ای، برای گفتن قیمت هر عدد"
+        },
+        {
+          "french": "le goûter",
+          "persian": "عصرانه"
+        },
+        {
+          "french": "Autre chose ?",
+          "persian": "چیز دیگری هم می‌خواهید؟"
+        },
+        {
+          "french": "des petits pains aux noix",
+          "persian": "نان‌های گردویی کوچک"
+        }
+      ],
+      "usageNoteFa": "وقتی فروشنده پس از قیمت می‌گوید «pièce»، منظور قیمت هر عدد است. برای گفتن تعداد همان کالایی که درباره‌اش حرف می‌زنید، می‌توانید بگویید «J’en prends trois»، یعنی «سه تا ازش می‌گیرم».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.3.q1",
+          "exercise": {
+            "id": "fr.a2.courses.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui. Il m’en reste six.",
+            "prompt": {
+              "fa": "به گفتهٔ فروشنده، چند کروسان باقی مانده است؟"
+            },
+            "options": {
+              "o1": "پنج تا",
+              "o2": "شش تا",
+              "o3": "هفت تا"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "reste six",
+            "feedback": {
+              "fa": "فروشنده می‌گوید شش کروسان باقی مانده است."
+            },
+            "distractorFeedback": {
+              "o1": "«six» یعنی شش. فروشنده شش کروسان دارد.",
+              "o3": "«Il m’en reste six» یعنی شش تا برای فروشنده باقی مانده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q2",
+          "exercise": {
+            "id": "fr.a2.courses.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+            "prompt": {
+              "fa": "لئا علاوه بر کروسان چه نانی می‌خواهد؟"
+            },
+            "options": {
+              "o1": "یک نان گردویی کوچک",
+              "o2": "یک نان سبوس‌دار کوچک",
+              "o3": "یک نان سفید کوچک"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "un petit pain aux noix",
+            "feedback": {
+              "fa": "لئا یک نان گردویی کوچک سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "o2": "«aux noix» یعنی با گردو. لئا نان گردویی می‌خواهد.",
+              "o3": "«pain aux noix» یعنی نان گردویی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q3",
+          "exercise": {
+            "id": "fr.a2.courses.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___ trois.",
+            "prompt": {
+              "fa": "لئا می‌خواهد بگوید سه تا کروسان می‌گیرد و اسم کروسان‌ها را دوباره نمی‌گوید. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "Je prends en",
+              "o2": "Je en prends",
+              "o3": "J’en prends"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "___ trois",
+            "feedback": {
+              "fa": "در این جمله «en» پیش از «prends» می‌آید. «je» پیش از «en» به «j’» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "در این جمله «en» باید پیش از فعل «prends» بیاید.",
+              "o2": "«en» در جای درست آمده، اما «je» پیش از «en» به «j’» تبدیل می‌شود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.3.q4",
+          "reorder": {
+            "id": "fr.a2.courses.3.q4",
+            "sentence": "J’en ai encore deux.",
+            "tokens": [
+              "encore",
+              "deux.",
+              "J’en",
+              "ai"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «هنوز دو تا دارم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 3,
+      "grammarNoteIds": [
+        "pronom-en",
+        "quantite",
+        "articles",
+        "pronoms-cod-coi",
+        "deja-encore-toujours"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronom-en",
+          "tipFa": "وقتی دربارهٔ مقدار یا تعداد کالایی حرف می‌زنیم، می‌توانیم برای تکرار نکردن اسم آن از «en» استفاده کنیم. در این مثال‌ها «en» پیش از فعل صرف‌شده می‌آید و عدد در جمله می‌ماند.",
+          "examplesFr": [
+            "Vous avez encore des croissants ? — Oui. Il m’en reste six.",
+            "J’en prends trois.",
+            "Vous avez des petits pains aux noix ? — Oui. J’en ai encore deux."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "courses"
+      ]
+    },
+    {
+      "id": "fr.a2.courses.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une confiture moins chère",
+      "objectiveFr": "Comparer deux prix, choisir un autre produit et indiquer le nombre de pots.",
+      "turns": [
+        {
+          "id": "courses4_1",
+          "speaker": "Sara",
+          "french": "Bonjour, combien coûte ce pot de confiture de fraises ?",
+          "persian": "سلام، این شیشه مربای توت‌فرنگی چنده؟"
+        },
+        {
+          "id": "courses4_2",
+          "speaker": "Malik",
+          "french": "Quatre euros cinquante.",
+          "persian": "چهار یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses4_3",
+          "speaker": "Sara",
+          "french": "Vous avez une confiture moins chère ?",
+          "persian": "مربای ارزون‌تری دارید؟"
+        },
+        {
+          "id": "courses4_4",
+          "speaker": "Malik",
+          "french": "Oui, celle à l’abricot coûte trois euros le pot.",
+          "persian": "بله، مربای زردآلو شیشه‌ای سه یوروست."
+        },
+        {
+          "id": "courses4_5",
+          "speaker": "Sara",
+          "french": "Vous avez aussi de la confiture de pêches ?",
+          "persian": "مربای هلو هم دارید؟"
+        },
+        {
+          "id": "courses4_6",
+          "speaker": "Malik",
+          "french": "Non, désolé. Mais il me reste trois pots de confiture d’abricots.",
+          "persian": "نه، متأسفم. ولی سه شیشه مربای زردآلو برام مونده."
+        },
+        {
+          "id": "courses4_7",
+          "speaker": "Sara",
+          "french": "D’accord. Je vais en prendre deux. Ça fait combien ?",
+          "persian": "باشه، دو تا ازش می‌گیرم. چند می‌شه؟"
+        },
+        {
+          "id": "courses4_8",
+          "speaker": "Malik",
+          "french": "Six euros. Vous payez par carte ?",
+          "persian": "شش یورو. با کارت پرداخت می‌کنید؟"
+        },
+        {
+          "id": "courses4_9",
+          "speaker": "Sara",
+          "french": "Oui, par carte, merci.",
+          "persian": "بله، با کارت. ممنون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un pot de confiture",
+          "persian": "یک شیشه مربا"
+        },
+        {
+          "french": "une fraise",
+          "persian": "توت‌فرنگی"
+        },
+        {
+          "french": "un abricot",
+          "persian": "زردآلو"
+        },
+        {
+          "french": "une pêche",
+          "persian": "هلو"
+        },
+        {
+          "french": "moins cher",
+          "persian": "ارزان‌تر"
+        },
+        {
+          "french": "payer par carte",
+          "persian": "با کارت پرداخت کردن"
+        }
+      ],
+      "usageNoteFa": "اگر چیزی برایتان گران است، می‌توانید بپرسید «Vous avez une confiture moins chère ?». بعد از انتخاب کالا، برای اعلام تعداد می‌توانید بگویید «Je vais en prendre deux» و اسم کالا را دوباره نگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.4.q1",
+          "exercise": {
+            "id": "fr.a2.courses.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, celle à l’abricot coûte trois euros le pot.",
+            "prompt": {
+              "fa": "کدام مربا شیشه‌ای سه یوروست؟"
+            },
+            "options": {
+              "o1": "مربای زردآلو",
+              "o2": "مربای هلو",
+              "o3": "مربای توت‌فرنگی"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "celle à l’abricot",
+            "feedback": {
+              "fa": "«celle à l’abricot» یعنی مربای زردآلو. قیمت آن شیشه‌ای سه یوروست."
+            },
+            "distractorFeedback": {
+              "o2": "«abricot» یعنی زردآلو. هلو در فرانسوی «pêche» است.",
+              "o3": "مربای توت‌فرنگی چهار یورو و پنجاه سنت است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q2",
+          "exercise": {
+            "id": "fr.a2.courses.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Six euros. Vous payez par carte ?",
+            "prompt": {
+              "fa": "فروشنده برای خرید سارا چه مبلغی می‌گوید؟"
+            },
+            "options": {
+              "o1": "سه یورو",
+              "o2": "شش یورو",
+              "o3": "نه یورو"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Six euros.",
+            "feedback": {
+              "fa": "دو شیشهٔ سه‌یورویی جمعاً شش یورو می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "سه یورو قیمت یک شیشه است. سارا دو شیشه می‌خرد.",
+              "o3": "فروشنده سه شیشه دارد، ولی سارا دو شیشه می‌خرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q3",
+          "exercise": {
+            "id": "fr.a2.courses.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Vous avez une confiture ___ ?",
+            "prompt": {
+              "fa": "سارا دنبال مربایی با قیمت پایین‌تر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "aussi chère",
+              "o2": "plus chère",
+              "o3": "moins chère"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "une confiture ___",
+            "feedback": {
+              "fa": "«moins chère» یعنی ارزان‌تر."
+            },
+            "distractorFeedback": {
+              "o1": "«aussi chère» یعنی به همان گرانی یا با همان قیمت.",
+              "o2": "«plus chère» یعنی گران‌تر. سارا دنبال قیمت پایین‌تر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.4.q4",
+          "reorder": {
+            "id": "fr.a2.courses.4.q4",
+            "sentence": "Je vais en prendre deux.",
+            "tokens": [
+              "prendre",
+              "deux.",
+              "en",
+              "Je",
+              "vais"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «دو تا ازش می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 4,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "accord-adjectif",
+        "demonstratifs",
+        "pronom-en",
+        "futur",
+        "interrogation",
+        "articles",
+        "quantite"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "برای گفتن «ارزان‌تر»، «moins» را پیش از صفت می‌آوریم. صفت با اسم هماهنگ می‌شود. مثلاً با «confiture» که مؤنث است، «chère» می‌گوییم.",
+          "examplesFr": [
+            "Vous avez une confiture moins chère ?",
+            "Ce pot est moins cher."
+          ]
+        },
+        {
+          "noteId": "pronom-en",
+          "tipFa": "در جمله‌ای مثل «Je vais en prendre deux»، «en» پیش از فعلِ مصدر «prendre» می‌آید و عدد «deux» باقی می‌ماند.",
+          "examplesFr": [
+            "Je vais en prendre deux.",
+            "Je vais en acheter un."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "courses"
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.1",
+      "targetLanguage": "fr",
+      "titleFr": "Samedi au marché",
+      "objectiveFr": "Dire ce qu’on a acheté et fait samedi avec le passé composé.",
+      "turns": [
+        {
+          "id": "weekend1_1",
+          "speaker": "Paul",
+          "french": "Qu’est-ce que tu as fait samedi matin ?",
+          "persian": "شنبه صبح چه کار کردی؟"
+        },
+        {
+          "id": "weekend1_2",
+          "speaker": "Mina",
+          "french": "J’ai fait les courses au marché avec ma sœur.",
+          "persian": "با خواهرم از بازار خرید کردم."
+        },
+        {
+          "id": "weekend1_3",
+          "speaker": "Paul",
+          "french": "Vous avez acheté du fromage ?",
+          "persian": "پنیر خریدید؟"
+        },
+        {
+          "id": "weekend1_4",
+          "speaker": "Mina",
+          "french": "Non, nous avons pris des tomates et un kilo de pommes.",
+          "persian": "نه، گوجه و یک کیلو سیب خریدیم."
+        },
+        {
+          "id": "weekend1_5",
+          "speaker": "Paul",
+          "french": "Et après les courses ?",
+          "persian": "بعد از خرید چی؟"
+        },
+        {
+          "id": "weekend1_6",
+          "speaker": "Mina",
+          "french": "Nous avons préparé le déjeuner chez moi.",
+          "persian": "ناهار را در خانهٔ من آماده کردیم."
+        },
+        {
+          "id": "weekend1_7",
+          "speaker": "Paul",
+          "french": "Vous avez mangé quoi ?",
+          "persian": "چی خوردید؟"
+        },
+        {
+          "id": "weekend1_8",
+          "speaker": "Mina",
+          "french": "Nous avons mangé une salade de tomates.",
+          "persian": "سالاد گوجه خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "faire les courses",
+          "persian": "خریدهای روزمره را انجام دادن"
+        },
+        {
+          "french": "le marché",
+          "persian": "بازار"
+        },
+        {
+          "french": "prendre un kilo de pommes",
+          "persian": "یک کیلو سیب خریدن"
+        },
+        {
+          "french": "après les courses",
+          "persian": "بعد از خرید"
+        },
+        {
+          "french": "préparer le déjeuner",
+          "persian": "ناهار را آماده کردن"
+        },
+        {
+          "french": "une salade de tomates",
+          "persian": "سالاد گوجه‌فرنگی"
+        }
+      ],
+      "usageNoteFa": "با «samedi matin» زمان ماجرا را مشخص کنید. بعد بگویید چه خریدید و با «après les courses» سراغ کاری بروید که بعد از خرید انجام دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.1.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, nous avons pris des tomates et un kilo de pommes.",
+            "prompt": {
+              "fa": "مینا و خواهرش یک کیلو از چه چیزی خریدند؟"
+            },
+            "options": {
+              "o1": "گوجه‌فرنگی",
+              "o2": "سیب",
+              "o3": "پنیر"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "un kilo de pommes",
+            "feedback": {
+              "fa": "مینا می‌گوید یک کیلو سیب خریدند."
+            },
+            "distractorFeedback": {
+              "o1": "گوجه هم خریدند، اما مینا وزن گوجه‌ها را نمی‌گوید.",
+              "o3": "پل دربارهٔ پنیر می‌پرسد و مینا می‌گوید پنیر نخریدند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.1.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nous avons préparé le déjeuner chez moi.",
+            "prompt": {
+              "fa": "مینا و خواهرش ناهار را کجا آماده کردند؟"
+            },
+            "options": {
+              "o1": "در خانهٔ خواهر مینا",
+              "o2": "در خانهٔ پل",
+              "o3": "در خانهٔ مینا"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "chez moi",
+            "feedback": {
+              "fa": "مینا می‌گوید «chez moi»، یعنی خانهٔ خودش."
+            },
+            "distractorFeedback": {
+              "o1": "مینا دربارهٔ خانهٔ خودش حرف می‌زند.",
+              "o2": "این جمله را مینا می‌گوید و منظورش خانهٔ خودش است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.1.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Nous ___ le déjeuner chez moi.",
+            "prompt": {
+              "fa": "برای گفتن اینکه ناهار را آماده کردیم، جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "avons préparé",
+              "o2": "sommes préparées"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Nous ___ le déjeuner",
+            "feedback": {
+              "fa": "برای ساختن گذشتهٔ مرکبِ «préparer» از فعل کمکی «avoir» استفاده می‌کنیم. صورت آن با «nous» می‌شود «avons»."
+            },
+            "distractorFeedback": {
+              "o2": "«Nous sommes préparées» یعنی «ما آماده‌ایم». برای گفتن اینکه ناهار را آماده کردیم، می‌گوییم «nous avons préparé le déjeuner»."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.1.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.1.q4",
+            "sentence": "Nous avons mangé une salade de tomates.",
+            "tokens": [
+              "salade",
+              "Nous",
+              "de",
+              "mangé",
+              "tomates.",
+              "une",
+              "avons"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «سالاد گوجه خوردیم» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 1,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "برای گفتن کارهایی که در گذشته انجام شده‌اند، می‌توانید از گذشتهٔ مرکب استفاده کنید. برای فعل‌های «faire»، «prendre» و «préparer»، شکل زمان حالِ «avoir» را با اسم مفعول (participe passé) فعل اصلی می‌آوریم.",
+          "examplesFr": [
+            "J’ai fait les courses.",
+            "Nous avons pris des tomates.",
+            "Nous avons préparé le déjeuner."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "passe-compose",
+        "courses"
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un aller-retour à Lyon",
+      "objectiveFr": "Raconter un départ, une arrivée et un retour avec le passé composé.",
+      "turns": [
+        {
+          "id": "weekend2_1",
+          "speaker": "Hugo",
+          "french": "Où est-ce que tu es allée dimanche ?",
+          "persian": "یکشنبه کجا رفتی؟"
+        },
+        {
+          "id": "weekend2_2",
+          "speaker": "Lina",
+          "french": "Je suis allée à Lyon pour voir ma sœur.",
+          "persian": "رفتم لیون تا خواهرم را ببینم."
+        },
+        {
+          "id": "weekend2_3",
+          "speaker": "Hugo",
+          "french": "Tu es partie toute seule ?",
+          "persian": "تنهایی راه افتادی؟"
+        },
+        {
+          "id": "weekend2_4",
+          "speaker": "Lina",
+          "french": "Oui, j’ai pris le train de huit heures.",
+          "persian": "آره، با قطار ساعت هشت رفتم."
+        },
+        {
+          "id": "weekend2_5",
+          "speaker": "Hugo",
+          "french": "Tu es arrivée à quelle heure ?",
+          "persian": "ساعت چند رسیدی؟"
+        },
+        {
+          "id": "weekend2_6",
+          "speaker": "Lina",
+          "french": "À dix heures. J’ai retrouvé ma sœur à la gare. Et toi, tu as fait quoi ?",
+          "persian": "ساعت ده. خواهرم را توی ایستگاه دیدم. تو چه کار کردی؟"
+        },
+        {
+          "id": "weekend2_7",
+          "speaker": "Hugo",
+          "french": "J’ai passé la journée chez mes parents. Je suis rentré en bus.",
+          "persian": "تمام روز را در خانهٔ پدر و مادرم گذراندم. با اتوبوس برگشتم."
+        },
+        {
+          "id": "weekend2_8",
+          "speaker": "Lina",
+          "french": "Tu es rentré tard ?",
+          "persian": "دیر برگشتی؟"
+        },
+        {
+          "id": "weekend2_9",
+          "speaker": "Hugo",
+          "french": "Non, à sept heures. Et toi ?",
+          "persian": "نه، ساعت هفت. تو چطور؟"
+        },
+        {
+          "id": "weekend2_10",
+          "speaker": "Lina",
+          "french": "Moi aussi, je suis rentrée le soir, mais en train.",
+          "persian": "من هم شب برگشتم، ولی با قطار."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un aller-retour",
+          "persian": "رفت‌وبرگشت"
+        },
+        {
+          "french": "partir toute seule",
+          "persian": "تنهایی راه افتادن"
+        },
+        {
+          "french": "le train de huit heures",
+          "persian": "قطار ساعت هشت"
+        },
+        {
+          "french": "la gare",
+          "persian": "ایستگاه قطار"
+        },
+        {
+          "french": "passer la journée chez ses parents",
+          "persian": "تمام روز را در خانهٔ پدر و مادر گذراندن"
+        },
+        {
+          "french": "rentrer en bus",
+          "persian": "با اتوبوس برگشتن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک سفر کوتاه بگویید کجا رفتید، کی رسیدید و با چه وسیله‌ای برگشتید. با «en train» و «en bus» می‌توانید وسیلهٔ رفت‌وآمد را بگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.2.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Je suis allée à Lyon pour voir ma sœur.",
+            "prompt": {
+              "fa": "لینا برای چه کاری به لیون رفت؟"
+            },
+            "options": {
+              "o1": "برای دیدن خواهرش",
+              "o2": "برای دیدن دوستش",
+              "o3": "برای دیدن پدر و مادرش"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "pour voir ma sœur",
+            "feedback": {
+              "fa": "لینا برای دیدن خواهرش به لیون رفت."
+            },
+            "distractorFeedback": {
+              "o2": "لینا می‌گوید «ma sœur»، یعنی خواهرم.",
+              "o3": "اوگو روز را پیش پدر و مادرش گذراند. لینا به دیدن خواهرش رفت."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.2.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’ai passé la journée chez mes parents. Je suis rentré en bus.",
+            "prompt": {
+              "fa": "اوگو با چه وسیله‌ای به خانه برگشت؟"
+            },
+            "options": {
+              "o1": "با قطار",
+              "o2": "با اتوبوس",
+              "o3": "با ماشین"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "en bus",
+            "feedback": {
+              "fa": "اوگو می‌گوید با اتوبوس برگشت."
+            },
+            "distractorFeedback": {
+              "o1": "لینا با قطار برگشت. اوگو با اتوبوس برگشت.",
+              "o3": "«En bus» یعنی با اتوبوس."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.2.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Tu ___ rentré tard ?",
+            "prompt": {
+              "fa": "برای پرسیدن اینکه اوگو دیر برگشت یا نه، جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "as",
+              "o2": "es"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ rentré",
+            "feedback": {
+              "fa": "«Rentrer» به معنای برگشتن با «être» می‌آید. صورت «être» با «tu»، «es» است."
+            },
+            "distractorFeedback": {
+              "o1": "«As» صورت فعل «avoir» است. برای گفتن اینکه اوگو برگشت از «être» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.2.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.2.q4",
+            "sentence": "Je suis rentré en bus.",
+            "tokens": [
+              "suis",
+              "bus.",
+              "en",
+              "Je",
+              "rentré"
+            ],
+            "prompt": {
+              "fa": "جملهٔ اوگو را بسازید. اول بگویید که برگشت و بعد وسیلهٔ برگشتنش را بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 2,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در گذشتهٔ مرکب، «aller»، «partir»، «arriver» و «rentrer» در جمله‌های این درس با «être» می‌آیند. برای «prendre» از «avoir» استفاده می‌کنیم، حتی وقتی داریم از سفر حرف می‌زنیم.",
+          "examplesFr": [
+            "Je suis allée à Lyon.",
+            "J’ai pris le train de huit heures."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در این جمله‌ها «rentrer» با «être» می‌آید و اسم مفعول (participe passé) از نظر جنس و شمار با فاعل هماهنگ می‌شود. برای اوگو می‌نویسیم «rentré» و برای لینا «rentrée».",
+          "examplesFr": [
+            "Je suis rentré en bus.",
+            "Je suis rentrée le soir."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "passe-compose",
+        "voyage"
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le samedi de Zoé et Léa",
+      "objectiveFr": "Raconter la sortie de deux personnes et accorder le participe passé avec être.",
+      "turns": [
+        {
+          "id": "weekend3_1",
+          "speaker": "Yanis",
+          "french": "Tu as passé ton samedi avec Léa ?",
+          "persian": "شنبه را با لئا گذراندی؟"
+        },
+        {
+          "id": "weekend3_2",
+          "speaker": "Zoé",
+          "french": "Oui, nous sommes sorties après le déjeuner.",
+          "persian": "آره، بعد از ناهار بیرون رفتیم."
+        },
+        {
+          "id": "weekend3_3",
+          "speaker": "Yanis",
+          "french": "Vous êtes allées où ?",
+          "persian": "کجا رفتید؟"
+        },
+        {
+          "id": "weekend3_4",
+          "speaker": "Zoé",
+          "french": "Nous sommes allées au parc. Nous avons marché une heure.",
+          "persian": "رفتیم پارک. یک ساعت پیاده‌روی کردیم."
+        },
+        {
+          "id": "weekend3_5",
+          "speaker": "Yanis",
+          "french": "Vous avez pris un café après ?",
+          "persian": "بعدش قهوه خوردید؟"
+        },
+        {
+          "id": "weekend3_6",
+          "speaker": "Zoé",
+          "french": "Oui, chez Léa. Nous sommes restées chez elle jusqu’à six heures.",
+          "persian": "آره، خانهٔ لئا. تا ساعت شش خانه‌اش ماندیم."
+        },
+        {
+          "id": "weekend3_7",
+          "speaker": "Yanis",
+          "french": "Et après six heures ?",
+          "persian": "بعد از ساعت شش چی؟"
+        },
+        {
+          "id": "weekend3_8",
+          "speaker": "Zoé",
+          "french": "Léa est restée chez elle et moi, je suis rentrée à pied.",
+          "persian": "لئا خانهٔ خودش ماند و من پیاده برگشتم خانه."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "sortir après le déjeuner",
+          "persian": "بعد از ناهار بیرون رفتن"
+        },
+        {
+          "french": "marcher une heure",
+          "persian": "یک ساعت پیاده‌روی کردن"
+        },
+        {
+          "french": "prendre un café",
+          "persian": "قهوه خوردن"
+        },
+        {
+          "french": "chez elle",
+          "persian": "در خانهٔ او"
+        },
+        {
+          "french": "jusqu’à six heures",
+          "persian": "تا ساعت شش"
+        },
+        {
+          "french": "rentrer à pied",
+          "persian": "پیاده به خانه برگشتن"
+        }
+      ],
+      "usageNoteFa": "وقتی از خودتان و یک نفر دیگر حرف می‌زنید، می‌توانید از «nous» استفاده کنید. هنگام نوشتن جمله‌هایی مثل جمله‌های زوئه، دقت کنید «nous» به چه کسانی اشاره می‌کند.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.3.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nous sommes allées au parc. Nous avons marché une heure.",
+            "prompt": {
+              "fa": "زوئه و لئا چقدر پیاده‌روی کردند؟"
+            },
+            "options": {
+              "o1": "نیم ساعت",
+              "o2": "یک ساعت",
+              "o3": "دو ساعت"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "une heure",
+            "feedback": {
+              "fa": "زوئه می‌گوید یک ساعت پیاده‌روی کردند."
+            },
+            "distractorFeedback": {
+              "o1": "«Une heure» یعنی یک ساعت.",
+              "o3": "زوئه می‌گوید پیاده‌روی‌شان یک ساعت طول کشید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.3.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Léa est restée chez elle et moi, je suis rentrée à pied.",
+            "prompt": {
+              "fa": "زوئه بعد از ساعت شش چه کار کرد؟"
+            },
+            "options": {
+              "o1": "در خانهٔ لئا ماند.",
+              "o2": "پیاده به خانه برگشت.",
+              "o3": "با اتوبوس به خانه برگشت."
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je suis rentrée à pied",
+            "feedback": {
+              "fa": "زوئه پیاده به خانه برگشت و لئا در خانهٔ خودش ماند."
+            },
+            "distractorFeedback": {
+              "o1": "لئا در خانهٔ خودش ماند. زوئه پیاده به خانه برگشت.",
+              "o3": "«À pied» یعنی پیاده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.3.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Nous sommes ___ au parc.",
+            "prompt": {
+              "fa": "زوئه دربارهٔ خودش و لئا حرف می‌زند. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "allés",
+              "o2": "allées"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Nous sommes ___",
+            "feedback": {
+              "fa": "چون «nous» به زوئه و لئا اشاره می‌کند، اسم مفعول به صورت جمع مؤنث «allées» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "«Allés» صورت جمع مذکر است. زوئه دربارهٔ خودش و لئا حرف می‌زند، پس صورت جمع مؤنث «allées» لازم است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.3.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.3.q4",
+            "sentence": "Nous sommes restées chez elle jusqu’à six heures.",
+            "tokens": [
+              "restées",
+              "six",
+              "Nous",
+              "jusqu’à",
+              "chez",
+              "heures.",
+              "elle",
+              "sommes"
+            ],
+            "prompt": {
+              "fa": "جملهٔ زوئه دربارهٔ ماندن در خانهٔ لئا را بسازید. زمان را بعد از مکان بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 3,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "با «rester» در گذشتهٔ مرکب از «être» استفاده می‌کنیم. برای لئا می‌نویسیم «restée». وقتی زوئه دربارهٔ خودش و لئا حرف می‌زند، می‌نویسیم «restées». برای جمعی که مرد هم در آن باشد، صورت «restés» را به کار می‌بریم.",
+          "examplesFr": [
+            "Léa est restée chez elle.",
+            "Nous sommes restées chez elle jusqu’à six heures.",
+            "Zoé et Yanis sont restés au parc."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "زوئه برای رفتن به پارک از «être» استفاده می‌کند و می‌نویسد «allées». برای پیاده‌روی از «avoir» استفاده می‌کند و «marché» را با فاعل هماهنگ نمی‌کند.",
+          "examplesFr": [
+            "Nous sommes allées au parc.",
+            "Nous avons marché une heure."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "passe-compose",
+        "journee"
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.4",
+      "targetLanguage": "fr",
+      "titleFr": "Un dimanche bien rempli",
+      "objectiveFr": "Raconter un dimanche dans l’ordre avec d’abord, ensuite, puis et enfin.",
+      "turns": [
+        {
+          "id": "weekend4_1",
+          "speaker": "Amir",
+          "french": "Alors, tu as fait quoi dimanche ?",
+          "persian": "خب، یکشنبه چه کار کردی؟"
+        },
+        {
+          "id": "weekend4_2",
+          "speaker": "Nora",
+          "french": "D’abord, j’ai acheté du pain à la boulangerie.",
+          "persian": "اول از نانوایی نان خریدم."
+        },
+        {
+          "id": "weekend4_3",
+          "speaker": "Amir",
+          "french": "Et ensuite ?",
+          "persian": "بعدش چی؟"
+        },
+        {
+          "id": "weekend4_4",
+          "speaker": "Nora",
+          "french": "Ensuite, je suis allée au musée avec ma sœur.",
+          "persian": "بعد با خواهرم رفتم موزه."
+        },
+        {
+          "id": "weekend4_5",
+          "speaker": "Amir",
+          "french": "Vous avez mangé au musée ?",
+          "persian": "توی موزه غذا خوردید؟"
+        },
+        {
+          "id": "weekend4_6",
+          "speaker": "Nora",
+          "french": "Non, nous avons mangé au parc. Puis, nous avons fait un tour au bord de l’eau.",
+          "persian": "نه، توی پارک غذا خوردیم. بعد هم کنار آب قدم زدیم."
+        },
+        {
+          "id": "weekend4_7",
+          "speaker": "Amir",
+          "french": "Et pour terminer la journée ?",
+          "persian": "آخر روز چه کار کردی؟"
+        },
+        {
+          "id": "weekend4_8",
+          "speaker": "Nora",
+          "french": "Enfin, je suis rentrée à la maison. J’ai appelé ma mère avant de dormir.",
+          "persian": "آخر سر برگشتم خانه. قبل از خواب به مادرم زنگ زدم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "d’abord",
+          "persian": "اول"
+        },
+        {
+          "french": "ensuite",
+          "persian": "بعد، سپس"
+        },
+        {
+          "french": "puis",
+          "persian": "بعد هم"
+        },
+        {
+          "french": "enfin",
+          "persian": "آخر سر"
+        },
+        {
+          "french": "faire un tour",
+          "persian": "کمی گشت زدن"
+        },
+        {
+          "french": "au bord de l’eau",
+          "persian": "کنار آب"
+        }
+      ],
+      "usageNoteFa": "سه کار آخر هفتهٔ خودتان را به‌ترتیب تعریف کنید. با «d’abord» شروع کنید، با «ensuite» یا «puis» ادامه بدهید و با «enfin» بخش پایانی ماجرا را بگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.4.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "D’abord, j’ai acheté du pain à la boulangerie.",
+            "prompt": {
+              "fa": "نورا پیش از رفتن به موزه چه کار کرد؟"
+            },
+            "options": {
+              "o1": "کنار آب قدم زد.",
+              "o2": "به مادرش زنگ زد.",
+              "o3": "نان خرید."
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "j’ai acheté du pain",
+            "feedback": {
+              "fa": "نورا اول نان خرید و بعد به موزه رفت."
+            },
+            "distractorFeedback": {
+              "o1": "پیاده‌روی کنار آب بعد از غذا بود.",
+              "o2": "نورا قبل از خواب به مادرش زنگ زد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.4.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, nous avons mangé au parc. Puis, nous avons fait un tour au bord de l’eau.",
+            "prompt": {
+              "fa": "نورا و خواهرش کجا غذا خوردند؟"
+            },
+            "options": {
+              "o1": "در پارک",
+              "o2": "در موزه",
+              "o3": "در خانه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "nous avons mangé au parc",
+            "feedback": {
+              "fa": "آن‌ها در پارک غذا خوردند و بعد کنار آب قدم زدند."
+            },
+            "distractorFeedback": {
+              "o2": "امیر دربارهٔ موزه می‌پرسد و نورا می‌گوید در پارک غذا خوردند.",
+              "o3": "نورا بعد از گردش به خانه برگشت."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.4.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___, je suis rentrée à la maison.",
+            "prompt": {
+              "fa": "کدام قید مشخص می‌کند که نورا به بخش پایانی ماجرایش رسیده است؟"
+            },
+            "options": {
+              "o1": "Ensuite",
+              "o2": "Enfin",
+              "o3": "D’abord"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___, je suis rentrée",
+            "feedback": {
+              "fa": "«Enfin» نشان می‌دهد که نورا به بخش پایانی ماجرا رسیده است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ensuite» رویداد بعدی را معرفی می‌کند. اینجا نورا می‌خواهد آغاز بخش پایانی را نشان بدهد.",
+              "o3": "«D’abord» رویداد اول را معرفی می‌کند. برگشتن به خانه در بخش پایانی ماجراست."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.4.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.4.q4",
+            "sentence": "D’abord, j’ai acheté du pain à la boulangerie.",
+            "tokens": [
+              "la",
+              "j’ai",
+              "du",
+              "boulangerie.",
+              "D’abord,",
+              "pain",
+              "acheté",
+              "à"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید. اول نشان دهید که این کار در آغاز ماجرا بود و مکان خرید را در پایان جمله بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 4,
+      "grammarNoteIds": [
+        "adverbes",
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "adverbes",
+          "tipFa": "برای نشان دادن ترتیب اتفاق‌ها، این قیدها را می‌توانید ابتدای جمله بیاورید. «D’abord» رویداد اول، «ensuite» و «puis» رویدادهای بعدی و «enfin» بخش پایانی را معرفی می‌کند.",
+          "examplesFr": [
+            "D’abord, j’ai acheté du pain à la boulangerie.",
+            "Ensuite, je suis allée au musée avec ma sœur.",
+            "Puis, nous avons fait un tour au bord de l’eau.",
+            "Enfin, je suis rentrée à la maison."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در گذشتهٔ مرکب، فعل کمکی را بر اساس فعل اصلی و کاربرد آن انتخاب می‌کنیم. نورا در این جمله‌ها برای خریدن از «avoir» و برای رفتن و برگشتن از «être» استفاده می‌کند.",
+          "examplesFr": [
+            "J’ai acheté du pain.",
+            "Je suis allée au musée.",
+            "Je suis rentrée à la maison."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "passe-compose",
+        "journee"
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.1",
+      "targetLanguage": "fr",
+      "titleFr": "Après l’école",
+      "objectiveFr": "Parler de ses habitudes après l’école.",
+      "turns": [
+        {
+          "id": "enfance1_1",
+          "speaker": "Lina",
+          "french": "Qu’est-ce que tu faisais après l’école quand tu étais petit ?",
+          "persian": "وقتی بچه بودی، بعد از مدرسه چه‌کار می‌کردی؟"
+        },
+        {
+          "id": "enfance1_2",
+          "speaker": "Hugo",
+          "french": "Le lundi, je jouais au foot avec mon frère.",
+          "persian": "دوشنبه‌ها با برادرم فوتبال بازی می‌کردم."
+        },
+        {
+          "id": "enfance1_3",
+          "speaker": "Lina",
+          "french": "Vous jouiez dans la cour de l’école ?",
+          "persian": "توی حیاط مدرسه بازی می‌کردید؟"
+        },
+        {
+          "id": "enfance1_4",
+          "speaker": "Hugo",
+          "french": "Non, on jouait au parc, près de chez nous.",
+          "persian": "نه، توی پارک نزدیک خانه‌مان بازی می‌کردیم."
+        },
+        {
+          "id": "enfance1_5",
+          "speaker": "Lina",
+          "french": "Moi, le lundi, j’allais à la piscine avec ma sœur.",
+          "persian": "من دوشنبه‌ها با خواهرم به استخر می‌رفتم."
+        },
+        {
+          "id": "enfance1_6",
+          "speaker": "Hugo",
+          "french": "Et après la piscine, vous rentriez à la maison ?",
+          "persian": "بعد از استخر به خانه برمی‌گشتید؟"
+        },
+        {
+          "id": "enfance1_7",
+          "speaker": "Lina",
+          "french": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+          "persian": "نه، در خانهٔ مادربزرگم عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد."
+        },
+        {
+          "id": "enfance1_8",
+          "speaker": "Hugo",
+          "french": "Chez nous, c’était souvent du pain et de la confiture.",
+          "persian": "ما در خانه اغلب برای عصرانه نان و مربا می‌خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "après l’école",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "la cour de l’école",
+          "persian": "حیاط مدرسه"
+        },
+        {
+          "french": "près de chez nous",
+          "persian": "نزدیک خانه‌مان"
+        },
+        {
+          "french": "rentrer à la maison",
+          "persian": "به خانه برگشتن"
+        },
+        {
+          "french": "prendre le goûter",
+          "persian": "عصرانه خوردن"
+        },
+        {
+          "french": "du chocolat chaud",
+          "persian": "شکلات داغ"
+        }
+      ],
+      "usageNoteFa": "برای شروع یک خاطره می‌توانید بگویید «Quand j’étais petit» یا «Quand j’étais petite»، یعنی «وقتی بچه بودم». بعد بگویید چه کاری را معمولاً انجام می‌دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.1.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on jouait au parc, près de chez nous.",
+            "prompt": {
+              "fa": "اوگو و برادرش کجا فوتبال بازی می‌کردند؟"
+            },
+            "options": {
+              "o1": "در پارک نزدیک خانه",
+              "o2": "در حیاط مدرسه",
+              "o3": "در زمین کنار استخر"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "au parc",
+            "feedback": {
+              "fa": "اوگو می‌گوید که در پارک نزدیک خانه‌شان بازی می‌کردند."
+            },
+            "distractorFeedback": {
+              "o2": "لینا حیاط مدرسه را حدس می‌زند و اوگو جوابش را با «Non» شروع می‌کند.",
+              "o3": "لینا و خواهرش به استخر می‌رفتند. اوگو و برادرش در پارک بازی می‌کردند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+            "prompt": {
+              "fa": "مادربزرگ لینا برای عصرانه چه آماده می‌کرد؟"
+            },
+            "options": {
+              "o1": "شیر گرم",
+              "o2": "چای شیرین",
+              "o3": "شکلات داغ"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "du chocolat chaud",
+            "feedback": {
+              "fa": "مادربزرگ لینا شکلات داغ درست می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Chocolat chaud» یعنی شکلات داغ.",
+              "o2": "در جمله از شکلات داغ صحبت می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Le lundi, je ___ au foot avec mon frère.",
+            "prompt": {
+              "fa": "برای بیان عادت گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "jouerai",
+              "o2": "jouais",
+              "o3": "joue"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je ___ au foot",
+            "feedback": {
+              "fa": "«Jouais» صورت گذشتهٔ استمراریِ «jouer» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Jouerai» زمان آینده است.",
+              "o3": "«Joue» با «je» زمان حال است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.1.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.1.q4",
+            "sentence": "Elle préparait du chocolat chaud.",
+            "tokens": [
+              "du",
+              "préparait",
+              "chaud.",
+              "Elle",
+              "chocolat"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «او شکلات داغ درست می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 1,
+      "grammarNoteIds": [
+        "imparfait",
+        "date-et-heure",
+        "pronom-on",
+        "articles",
+        "prepositions-de-lieu",
+        "adjectifs-possessifs",
+        "interrogation",
+        "accord-adjectif",
+        "tu-vs-vous",
+        "present",
+        "futur",
+        "pronoms-toniques",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای گفتن عادت‌های گذشته از گذشتهٔ استمراری («imparfait») استفاده می‌کنیم. در این زمان، «jouer» با «je» به صورت «jouais» و با «on» به صورت «jouait» می‌آید.",
+          "examplesFr": [
+            "Le lundi, je jouais au foot avec mon frère.",
+            "Non, on jouait au parc, près de chez nous."
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "وقتی از یک عادت هفتگی حرف می‌زنیم، «le lundi» یعنی «دوشنبه‌ها».",
+          "examplesFr": [
+            "Moi, le lundi, j’allais à la piscine avec ma sœur."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait"
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.2",
+      "targetLanguage": "fr",
+      "titleFr": "Notre ancien appartement",
+      "objectiveFr": "Décrire son logement et son quartier quand on était enfant.",
+      "turns": [
+        {
+          "id": "enfance2_1",
+          "speaker": "Amir",
+          "french": "Tu habitais où quand tu étais petite ?",
+          "persian": "وقتی بچه بودی، کجا زندگی می‌کردی؟"
+        },
+        {
+          "id": "enfance2_2",
+          "speaker": "Inès",
+          "french": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+          "persian": "بالای یک نانوایی، نزدیک مدرسه زندگی می‌کردم."
+        },
+        {
+          "id": "enfance2_3",
+          "speaker": "Amir",
+          "french": "L’appartement était grand ?",
+          "persian": "آپارتمان بزرگ بود؟"
+        },
+        {
+          "id": "enfance2_4",
+          "speaker": "Inès",
+          "french": "Non, il était petit. J’avais une petite chambre. Je la partageais avec ma sœur.",
+          "persian": "نه، کوچک بود. من و خواهرم یک اتاق کوچک مشترک داشتیم."
+        },
+        {
+          "id": "enfance2_5",
+          "speaker": "Amir",
+          "french": "Il y avait un jardin derrière l’immeuble ?",
+          "persian": "پشت ساختمان باغچه‌ای بود؟"
+        },
+        {
+          "id": "enfance2_6",
+          "speaker": "Inès",
+          "french": "Il n’y avait pas de jardin. Mais il y avait des arbres devant l’immeuble.",
+          "persian": "باغچه‌ای نبود. ولی جلوی ساختمان چند درخت بود."
+        },
+        {
+          "id": "enfance2_7",
+          "speaker": "Amir",
+          "french": "Et tu aimais ce quartier ?",
+          "persian": "محله را دوست داشتی؟"
+        },
+        {
+          "id": "enfance2_8",
+          "speaker": "Inès",
+          "french": "Oui, j’aimais surtout l’odeur du pain chaud le matin.",
+          "persian": "آره، به‌خصوص صبح‌ها از بوی نان داغ خوشم می‌آمد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "au-dessus de",
+          "persian": "بالایِ"
+        },
+        {
+          "french": "une boulangerie",
+          "persian": "نانوایی"
+        },
+        {
+          "french": "une chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "un immeuble",
+          "persian": "ساختمان چندطبقه"
+        },
+        {
+          "french": "un quartier",
+          "persian": "محله"
+        },
+        {
+          "french": "l’odeur du pain chaud",
+          "persian": "بوی نان داغ"
+        }
+      ],
+      "usageNoteFa": "وقتی از خانهٔ دوران کودکی‌تان حرف می‌زنید، می‌توانید اول بگویید کجا زندگی می‌کردید و بعد اتاق‌ها یا اطراف ساختمان را توصیف کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.2.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+            "prompt": {
+              "fa": "خانهٔ اینس بالای چه جایی بود؟"
+            },
+            "options": {
+              "o1": "یک داروخانه",
+              "o2": "یک نانوایی",
+              "o3": "یک کتاب‌فروشی"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "au-dessus d’une boulangerie",
+            "feedback": {
+              "fa": "اینس می‌گوید بالای یک نانوایی زندگی می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Boulangerie» یعنی نانوایی.",
+              "o3": "در جمله به یک نانوایی اشاره می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Mais il y avait des arbres devant l’immeuble.",
+            "prompt": {
+              "fa": "جلوی ساختمان چه چیزی بود؟"
+            },
+            "options": {
+              "o1": "چند درخت",
+              "o2": "چند نیمکت",
+              "o3": "چند گلدان"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "des arbres devant l’immeuble",
+            "feedback": {
+              "fa": "جلوی ساختمان چند درخت بود."
+            },
+            "distractorFeedback": {
+              "o2": "«Des arbres» یعنی چند درخت.",
+              "o3": "اینس می‌گوید که جلوی ساختمان درخت بود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "J’___ une petite chambre.",
+            "prompt": {
+              "fa": "برای توصیف وضعیت خانه در گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "ai",
+              "o2": "aurai",
+              "o3": "avais"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "J’___ une petite chambre",
+            "feedback": {
+              "fa": "«Avais» صورت گذشتهٔ استمراریِ «avoir» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ai» با «je» زمان حال است.",
+              "o2": "«Aurai» زمان آینده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.2.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.2.q4",
+            "sentence": "Je la partageais avec ma sœur.",
+            "tokens": [
+              "avec",
+              "sœur.",
+              "la",
+              "Je",
+              "ma",
+              "partageais"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جمله‌ای بسازید که بگوید «آن اتاق بین من و خواهرم مشترک بود». از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 2,
+      "grammarNoteIds": [
+        "imparfait",
+        "negation",
+        "articles",
+        "prepositions-de-lieu",
+        "accord-adjectif",
+        "interrogation",
+        "date-et-heure",
+        "pronoms-cod-coi",
+        "adjectifs-possessifs",
+        "present",
+        "futur",
+        "demonstratifs",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. در «Non, il était petit.»، اینس می‌گوید آپارتمان کوچک بود. «il y avait» یعنی چیزی در آنجا وجود داشت.",
+          "examplesFr": [
+            "Non, il était petit.",
+            "Mais il y avait des arbres devant l’immeuble."
+          ]
+        },
+        {
+          "noteId": "negation",
+          "tipFa": "برای گفتن اینکه جایی باغچه‌ای نبود، می‌گوییم «il n’y avait pas de jardin». در این جمله، «un jardin» پس از منفی‌شدن به «de jardin» تبدیل می‌شود.",
+          "examplesFr": [
+            "Il y avait un jardin derrière l’immeuble ?",
+            "Il n’y avait pas de jardin."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "maison"
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le gâteau du dimanche",
+      "objectiveFr": "Distinguer une habitude et un événement dans un souvenir.",
+      "turns": [
+        {
+          "id": "enfance3_1",
+          "speaker": "Adam",
+          "french": "Cette photo, c’est chez ta grand-mère ?",
+          "persian": "این عکس را در خانهٔ مادربزرگت گرفته‌اند؟"
+        },
+        {
+          "id": "enfance3_2",
+          "speaker": "Maya",
+          "french": "Oui. Le dimanche, on préparait un gâteau ensemble.",
+          "persian": "آره. یکشنبه‌ها با هم کیک درست می‌کردیم."
+        },
+        {
+          "id": "enfance3_3",
+          "speaker": "Adam",
+          "french": "Vous faisiez toujours le même gâteau ?",
+          "persian": "همیشه یک جور کیک درست می‌کردید؟"
+        },
+        {
+          "id": "enfance3_4",
+          "speaker": "Maya",
+          "french": "Oui, on faisait un gâteau au yaourt. Ma grand-mère ajoutait des pommes.",
+          "persian": "آره، کیک ماست درست می‌کردیم. مادربزرگم به آن سیب اضافه می‌کرد."
+        },
+        {
+          "id": "enfance3_5",
+          "speaker": "Adam",
+          "french": "Et sur la photo, pourquoi tu as du chocolat sur les mains ?",
+          "persian": "پس چرا توی عکس روی دست‌هایت شکلات هست؟"
+        },
+        {
+          "id": "enfance3_6",
+          "speaker": "Maya",
+          "french": "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire.",
+          "persian": "آن روز برای تولدش کیک شکلاتی درست کردم."
+        },
+        {
+          "id": "enfance3_7",
+          "speaker": "Adam",
+          "french": "Elle a aimé le gâteau ?",
+          "persian": "از کیک خوشش آمد؟"
+        },
+        {
+          "id": "enfance3_8",
+          "speaker": "Maya",
+          "french": "Oui ! Elle a pris deux parts.",
+          "persian": "آره! دو تکه برداشت."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "ensemble",
+          "persian": "با هم"
+        },
+        {
+          "french": "un gâteau au yaourt",
+          "persian": "کیک ماست"
+        },
+        {
+          "french": "ajouter",
+          "persian": "اضافه کردن"
+        },
+        {
+          "french": "ce jour-là",
+          "persian": "آن روز"
+        },
+        {
+          "french": "un anniversaire",
+          "persian": "تولد"
+        },
+        {
+          "french": "une part de gâteau",
+          "persian": "یک تکه کیک"
+        }
+      ],
+      "usageNoteFa": "اگر می‌خواهید در میان عادت‌های گذشته از یک روز خاص حرف بزنید، می‌توانید از «ce jour-là» به معنی «آن روز» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.3.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, on faisait un gâteau au yaourt.",
+            "prompt": {
+              "fa": "مایا و مادربزرگش معمولاً چه کیکی درست می‌کردند؟"
+            },
+            "options": {
+              "o1": "کیک شکلاتی",
+              "o2": "کیک لیمویی",
+              "o3": "کیک ماست"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "un gâteau au yaourt",
+            "feedback": {
+              "fa": "یکشنبه‌ها کیک ماست درست می‌کردند."
+            },
+            "distractorFeedback": {
+              "o1": "مایا کیک شکلاتی را برای تولد مادربزرگش درست کرد.",
+              "o2": "«Au yaourt» یعنی با ماست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui ! Elle a pris deux parts.",
+            "prompt": {
+              "fa": "مادربزرگ چند تکه از کیک برداشت؟"
+            },
+            "options": {
+              "o1": "دو تکه",
+              "o2": "سه تکه",
+              "o3": "چهار تکه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "deux parts",
+            "feedback": {
+              "fa": "مادربزرگ دو تکه کیک برداشت."
+            },
+            "distractorFeedback": {
+              "o2": "«Deux» یعنی دو.",
+              "o3": "برای چهار می‌گوییم «quatre»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ce jour-là, ___ un gâteau au chocolat pour son anniversaire.",
+            "prompt": {
+              "fa": "برای گفتن اینکه مایا در آن روز خاص چه کرد، فعل را در زمان گذشتهٔ مرکب بگذارید."
+            },
+            "options": {
+              "o1": "je faisais",
+              "o2": "j’ai fait",
+              "o3": "je vais faire"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ un gâteau",
+            "feedback": {
+              "fa": "در «j’ai fait»، «ai» صورت زمان حالِ فعل کمکی «avoir» است و «fait» اسم مفعولِ «faire» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Je faisais» زمان گذشتهٔ استمراری است و می‌تواند کاری را توصیف کند که در جریان بود.",
+              "o3": "«Je vais faire» آیندهٔ نزدیک است و به کاری اشاره می‌کند که هنوز انجام نشده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.3.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.3.q4",
+            "sentence": "Ma grand-mère ajoutait des pommes.",
+            "tokens": [
+              "pommes.",
+              "des",
+              "grand-mère",
+              "Ma",
+              "ajoutait"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «مادربزرگم سیب اضافه می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 3,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "date-et-heure",
+        "demonstratifs",
+        "pronom-on",
+        "articles",
+        "adjectifs-possessifs",
+        "interrogation",
+        "futur",
+        "tu-vs-vous",
+        "deja-encore-toujours",
+        "nombres",
+        "prepositions-de-lieu",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای بیان کاری که یکشنبه‌ها تکرار می‌شد، از گذشتهٔ استمراری استفاده می‌کنیم. «On préparait» در اینجا یعنی «درست می‌کردیم».",
+          "examplesFr": [
+            "Le dimanche, on préparait un gâteau ensemble."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "مایا برای گفتن اینکه آن روز خاص چه کرد، از گذشتهٔ مرکب («passé composé») استفاده می‌کند. «J’ai fait» یعنی «درست کردم».",
+          "examplesFr": [
+            "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait"
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une chute à vélo",
+      "objectiveFr": "Décrire ce qu’on faisait quand un événement est arrivé.",
+      "turns": [
+        {
+          "id": "enfance4_1",
+          "speaker": "Noé",
+          "french": "Tu te souviens de ton premier vélo ?",
+          "persian": "اولین دوچرخه‌ات یادت هست؟"
+        },
+        {
+          "id": "enfance4_2",
+          "speaker": "Zoé",
+          "french": "Oui, il était bleu. Je faisais du vélo presque tous les jours.",
+          "persian": "آره، آبی بود. تقریباً هر روز دوچرخه‌سواری می‌کردم."
+        },
+        {
+          "id": "enfance4_3",
+          "speaker": "Noé",
+          "french": "Même quand il pleuvait ?",
+          "persian": "حتی وقتی باران می‌بارید؟"
+        },
+        {
+          "id": "enfance4_4",
+          "speaker": "Zoé",
+          "french": "Parfois, oui. Un jour, je roulais sous la pluie quand je suis tombée.",
+          "persian": "بعضی وقت‌ها، آره. یک روز داشتم زیر باران رکاب می‌زدم که افتادم."
+        },
+        {
+          "id": "enfance4_5",
+          "speaker": "Noé",
+          "french": "Tu as eu mal ?",
+          "persian": "دردت گرفت؟"
+        },
+        {
+          "id": "enfance4_6",
+          "speaker": "Zoé",
+          "french": "Oui, un peu. J’avais mal au genou.",
+          "persian": "آره، کمی. زانویم درد می‌کرد."
+        },
+        {
+          "id": "enfance4_7",
+          "speaker": "Noé",
+          "french": "Tu es rentrée à vélo ?",
+          "persian": "با دوچرخه به خانه برگشتی؟"
+        },
+        {
+          "id": "enfance4_8",
+          "speaker": "Zoé",
+          "french": "Non, mon père est venu me chercher en voiture.",
+          "persian": "نه، پدرم با ماشین آمد دنبالم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "se souvenir de",
+          "persian": "به یاد داشتن"
+        },
+        {
+          "french": "faire du vélo",
+          "persian": "دوچرخه‌سواری کردن"
+        },
+        {
+          "french": "presque tous les jours",
+          "persian": "تقریباً هر روز"
+        },
+        {
+          "french": "sous la pluie",
+          "persian": "زیر باران"
+        },
+        {
+          "french": "avoir mal au genou",
+          "persian": "زانو درد داشتن"
+        },
+        {
+          "french": "venir chercher quelqu’un",
+          "persian": "دنبال کسی آمدن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک خاطره، می‌توانید اول با «un jour» به یک روز خاص اشاره کنید، بعد بگویید مشغول چه کاری بودید و چه اتفاقی افتاد.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.4.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, il était bleu.",
+            "prompt": {
+              "fa": "اولین دوچرخهٔ زوئه چه رنگی بود؟"
+            },
+            "options": {
+              "o1": "سبز",
+              "o2": "آبی",
+              "o3": "قرمز"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "il était bleu",
+            "feedback": {
+              "fa": "«Bleu» یعنی آبی. دوچرخهٔ زوئه آبی بود."
+            },
+            "distractorFeedback": {
+              "o1": "برای سبز می‌گوییم «vert».",
+              "o3": "برای قرمز می‌گوییم «rouge»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, mon père est venu me chercher en voiture.",
+            "prompt": {
+              "fa": "پدر زوئه با چه وسیله‌ای دنبالش آمد؟"
+            },
+            "options": {
+              "o1": "با دوچرخه",
+              "o2": "با موتور",
+              "o3": "با ماشین"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en voiture",
+            "feedback": {
+              "fa": "زوئه می‌گوید پدرش با ماشین آمد دنبالش."
+            },
+            "distractorFeedback": {
+              "o1": "«À vélo» یعنی با دوچرخه. زوئه در جواب از ماشین حرف می‌زند.",
+              "o2": "«En voiture» یعنی با ماشین."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Un jour, ___ sous la pluie quand je suis tombée.",
+            "prompt": {
+              "fa": "برای کاری که هنگام زمین خوردن در جریان بود، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "je roulais",
+              "o2": "je roule",
+              "o3": "j’ai roulé"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ sous la pluie",
+            "feedback": {
+              "fa": "«Roulais» صورت گذشتهٔ استمراریِ «rouler» با «je» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Je roule» زمان حال است و نمی‌گوید آن موقع مشغول چه کاری بود.",
+              "o3": "«J’ai roulé» زمان گذشتهٔ مرکب است. اینجا زوئه می‌گوید موقع افتادن مشغول چه کاری بود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.4.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.4.q4",
+            "sentence": "Tu es rentrée à vélo ?",
+            "tokens": [
+              "rentrée",
+              "vélo",
+              "es",
+              "?",
+              "à",
+              "Tu"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها پرسش «با دوچرخه به خانه برگشتی؟» را بسازید. از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 4,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "adjectifs-possessifs",
+        "accord-adjectif",
+        "interrogation",
+        "verbes-pronominaux",
+        "pronoms-cod-coi",
+        "articles",
+        "prepositions-de-lieu",
+        "date-et-heure",
+        "nombres",
+        "present",
+        "tout",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "«Je roulais» در گذشتهٔ استمراری است و می‌گوید زوئه آن موقع داشت رکاب می‌زد. «Je suis tombée» در گذشتهٔ مرکب است و اتفاقی را بیان می‌کند که همان موقع افتاد.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "گذشتهٔ مرکبِ «tomber» با فعل کمکی «être» ساخته می‌شود. چون فاعلِ جمله زوئه است، اسم مفعول به شکل مؤنث «tombée» می‌آید.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "passe-compose"
+      ]
+    },
+    {
+      "id": "fr.a2.sante.1",
+      "targetLanguage": "fr",
+      "titleFr": "J’ai mal à la tête",
+      "objectiveFr": "Dire où on a mal.",
+      "turns": [
+        {
+          "id": "sante1_1",
+          "speaker": "Tom",
+          "french": "Tu as l’air fatiguée, Nora. Ça ne va pas ?",
+          "persian": "خسته به نظر می‌رسی، نورا. حالت خوب نیست؟"
+        },
+        {
+          "id": "sante1_2",
+          "speaker": "Nora",
+          "french": "Non, j’ai mal à la tête depuis hier.",
+          "persian": "نه، از دیروز سرم درد می‌کند."
+        },
+        {
+          "id": "sante1_3",
+          "speaker": "Tom",
+          "french": "Tu as mal au ventre aussi ?",
+          "persian": "شکمت هم درد می‌کند؟"
+        },
+        {
+          "id": "sante1_4",
+          "speaker": "Nora",
+          "french": "Non, mais j’ai mal à la gorge et je tousse.",
+          "persian": "نه، اما گلویم درد می‌کند و سرفه می‌کنم."
+        },
+        {
+          "id": "sante1_5",
+          "speaker": "Tom",
+          "french": "Tu as de la fièvre ?",
+          "persian": "تب داری؟"
+        },
+        {
+          "id": "sante1_6",
+          "speaker": "Nora",
+          "french": "Oui, trente-huit et demi ce matin.",
+          "persian": "بله، امروز صبح ۳۸ و نیم بود."
+        },
+        {
+          "id": "sante1_7",
+          "speaker": "Tom",
+          "french": "Alors tu dois voir un médecin aujourd’hui.",
+          "persian": "پس امروز باید پیش دکتر بروی."
+        },
+        {
+          "id": "sante1_8",
+          "speaker": "Nora",
+          "french": "Oui, tu as raison. Mon frère a mal aux oreilles, nous allons chez le médecin ensemble.",
+          "persian": "بله، حق با توست. برادرم گوش‌هایش درد می‌کند، با هم پیش دکتر می‌رویم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "avoir mal à la tête",
+          "persian": "سردرد داشتن"
+        },
+        {
+          "french": "avoir mal au ventre",
+          "persian": "شکم‌درد داشتن"
+        },
+        {
+          "french": "la gorge",
+          "persian": "گلو"
+        },
+        {
+          "french": "tousser",
+          "persian": "سرفه کردن"
+        },
+        {
+          "french": "la fièvre",
+          "persian": "تب"
+        },
+        {
+          "french": "les oreilles",
+          "persian": "گوش‌ها"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه کجای بدن درد می‌کند، «avoir mal à» و بعد عضو بدن را بگویید. «à» با «le» به «au» و با «les» به «aux» تبدیل می‌شود: «mal au ventre»، «mal aux oreilles». با «la» و «l’» همان «à la» و «à l’» می‌ماند.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.1.q1",
+          "exercise": {
+            "id": "fr.a2.sante.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, j’ai mal à la tête depuis hier.",
+            "prompt": {
+              "fa": "نورا از کِی سردرد دارد؟"
+            },
+            "options": {
+              "o1": "از دیروز",
+              "o2": "از امروز صبح",
+              "o3": "از هفتهٔ پیش"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "depuis hier",
+            "feedback": {
+              "fa": "نورا می‌گوید از دیروز سرش درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "«Hier» یعنی دیروز؛ ساعت یا صبحِ امروز گفته نشده.",
+              "o3": "در جمله از هفتهٔ پیش حرفی نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.1.q2",
+          "exercise": {
+            "id": "fr.a2.sante.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, trente-huit et demi ce matin.",
+            "prompt": {
+              "fa": "تب نورا امروز صبح چقدر بود؟"
+            },
+            "options": {
+              "o1": "۳۸ و نیم",
+              "o2": "۳۷ و نیم",
+              "o3": "۳۹"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "trente-huit et demi",
+            "feedback": {
+              "fa": "«Trente-huit et demi» یعنی ۳۸ و نیم."
+            },
+            "distractorFeedback": {
+              "o2": "«Trente-sept» ۳۷ است، اما نورا «trente-huit» می‌گوید.",
+              "o3": "«Trente-neuf» ۳۹ است؛ نورا ۳۸ و نیم می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.1.q3",
+          "exercise": {
+            "id": "fr.a2.sante.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Tu as mal ___ ventre aussi ?",
+            "prompt": {
+              "fa": "برای گفتن «شکمت درد می‌کند؟» حرف اضافهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "au",
+              "o2": "à la",
+              "o3": "aux"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal ___ ventre",
+            "feedback": {
+              "fa": "«Ventre» مذکر و مفرد است، پس «à + le» می‌شود «au»."
+            },
+            "distractorFeedback": {
+              "o2": "«À la» برای اسم مؤنث مفرد است و «ventre» مؤنث نیست.",
+              "o3": "«Aux» برای اسم جمع است و «ventre» مفرد است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.1.q4",
+          "reorder": {
+            "id": "fr.a2.sante.1.q4",
+            "sentence": "Non, j’ai mal à la tête depuis hier.",
+            "tokens": [
+              "à",
+              "depuis",
+              "Non,",
+              "j’ai",
+              "hier.",
+              "la",
+              "mal",
+              "tête"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «نه، از دیروز سرم درد می‌کند» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "برای درد از «avoir mal à» استفاده می‌کنیم. بعد از «à» حرف تعریف را هم می‌آوریم: «le» به «au» و «les» به «aux» تبدیل می‌شود، اما «la» و «l’» تغییر نمی‌کنند.",
+          "examplesFr": [
+            "Tu as mal au ventre aussi ?",
+            "Mon frère a mal aux oreilles."
+          ]
+        },
+        {
+          "noteId": "present",
+          "tipFa": "فعل «avoir» در زمان حال: «j’ai»، «tu as»، «il/elle a». دربارهٔ خودتان «j’ai mal» و دربارهٔ دیگری «il a mal» یا «elle a mal» می‌گویید.",
+          "examplesFr": [
+            "Non, j’ai mal à la tête depuis hier.",
+            "Mon frère a mal aux oreilles."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "sante"
+      ]
+    },
+    {
+      "id": "fr.a2.sante.2",
+      "targetLanguage": "fr",
+      "titleFr": "Chez le docteur",
+      "objectiveFr": "Comprendre les conseils du médecin.",
+      "turns": [
+        {
+          "id": "sante2_1",
+          "speaker": "Éric",
+          "french": "Bonjour Sara. Asseyez-vous, s’il vous plaît. Qu’est-ce qui ne va pas ?",
+          "persian": "سلام سارا. لطفاً بنشینید. مشکل چیست؟"
+        },
+        {
+          "id": "sante2_2",
+          "speaker": "Sara",
+          "french": "J’ai mal à la gorge et j’ai mal à la tête. Je tousse beaucoup.",
+          "persian": "گلویم درد می‌کند و سرم هم درد می‌کند. خیلی سرفه می‌کنم."
+        },
+        {
+          "id": "sante2_3",
+          "speaker": "Éric",
+          "french": "Depuis quand ?",
+          "persian": "از کِی؟"
+        },
+        {
+          "id": "sante2_4",
+          "speaker": "Sara",
+          "french": "Depuis trois jours.",
+          "persian": "از سه روز پیش."
+        },
+        {
+          "id": "sante2_5",
+          "speaker": "Éric",
+          "french": "Ouvrez la bouche, s’il vous plaît. Respirez fort.",
+          "persian": "لطفاً دهانتان را باز کنید. محکم نفس بکشید."
+        },
+        {
+          "id": "sante2_6",
+          "speaker": "Éric",
+          "french": "Ce n’est pas grave. Vous avez un gros rhume.",
+          "persian": "جدی نیست. سرماخوردگی شدیدی دارید."
+        },
+        {
+          "id": "sante2_7",
+          "speaker": "Sara",
+          "french": "Qu’est-ce que je dois faire, docteur ?",
+          "persian": "چه کار باید بکنم، آقای دکتر؟"
+        },
+        {
+          "id": "sante2_8",
+          "speaker": "Éric",
+          "french": "Il faut boire beaucoup d’eau et il faut rester à la maison. Ne travaillez pas cette semaine.",
+          "persian": "باید خیلی آب بنوشید و باید در خانه بمانید. این هفته کار نکنید."
+        },
+        {
+          "id": "sante2_9",
+          "speaker": "Sara",
+          "french": "D’accord. Je dois prendre des médicaments ?",
+          "persian": "باشه. باید دارو بخورم؟"
+        },
+        {
+          "id": "sante2_10",
+          "speaker": "Éric",
+          "french": "Oui, prenez ce médicament le matin et le soir.",
+          "persian": "بله، این دارو را صبح و شب بخورید."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Asseyez-vous.",
+          "persian": "بنشینید."
+        },
+        {
+          "french": "ouvrir la bouche",
+          "persian": "دهان را باز کردن"
+        },
+        {
+          "french": "un rhume",
+          "persian": "سرماخوردگی"
+        },
+        {
+          "french": "Ce n’est pas grave.",
+          "persian": "جدی نیست."
+        },
+        {
+          "french": "il faut + infinitif",
+          "persian": "باید / لازم است + مصدر"
+        },
+        {
+          "french": "un médicament",
+          "persian": "دارو"
+        }
+      ],
+      "usageNoteFa": "پزشک معمولاً با «vous» حرف می‌زند و از امر استفاده می‌کند: «Ouvrez la bouche», «Prenez ce médicament». برای نهی «ne ... pas» دور فعل می‌آید: «Ne travaillez pas». «Il faut + مصدر» یعنی «باید / لازم است» و فاعل مشخصی ندارد.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.2.q1",
+          "exercise": {
+            "id": "fr.a2.sante.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’ai mal à la gorge et j’ai mal à la tête.",
+            "prompt": {
+              "fa": "کدام جاهای سارا درد می‌کند؟"
+            },
+            "options": {
+              "o1": "گلو و سر",
+              "o2": "شکم و پا",
+              "o3": "گوش و دندان"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal à la gorge",
+            "feedback": {
+              "fa": "سارا می‌گوید گلو و سرش درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "شکم و پا در جمله نیامده؛ فقط گلو و سر گفته شده.",
+              "o3": "گوش و دندان در جمله نیامده؛ فقط گلو و سر گفته شده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.2.q2",
+          "exercise": {
+            "id": "fr.a2.sante.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Il faut boire beaucoup d’eau et il faut rester à la maison.",
+            "prompt": {
+              "fa": "پزشک چه توصیه‌ای می‌کند؟"
+            },
+            "options": {
+              "o1": "خیلی آب بنوشد و در خانه بماند",
+              "o2": "بیشتر راه برود و شیر بنوشد",
+              "o3": "به محل کار برود و قهوه بخورد"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "boire beaucoup d’eau",
+            "feedback": {
+              "fa": "دکتر می‌گوید باید آب زیاد بنوشد و در خانه بماند."
+            },
+            "distractorFeedback": {
+              "o2": "دکتر دربارهٔ راه رفتن و شیر چیزی نمی‌گوید.",
+              "o3": "دکتر می‌گوید باید در خانه بماند و این هفته کار نکند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.2.q3",
+          "exercise": {
+            "id": "fr.a2.sante.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ne ___ pas cette semaine.",
+            "prompt": {
+              "fa": "دکتر با سارا رسمی («vous») حرف می‌زند. امر منفی را کامل کنید."
+            },
+            "options": {
+              "o1": "travaillez",
+              "o2": "travaille",
+              "o3": "travaillent"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Ne ___ pas",
+            "feedback": {
+              "fa": "برای «vous» امر منفی «ne travaillez pas» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Travaille» شکل «tu» است، اما دکتر با «vous» صحبت می‌کند.",
+              "o3": "«Travaillent» شکل «ils/elles» است و امر ندارد."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.2.q4",
+          "reorder": {
+            "id": "fr.a2.sante.2.q4",
+            "sentence": "Oui, prenez ce médicament le matin et le soir.",
+            "tokens": [
+              "le",
+              "soir.",
+              "et",
+              "prenez",
+              "Oui,",
+              "médicament",
+              "le",
+              "matin",
+              "ce"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «بله، این دارو را صبح و شب بخورید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 2,
+      "grammarNoteIds": [
+        "imperatif",
+        "verbes-modaux",
+        "negation"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر با «vous» شکل زمان حال «vous» را دارد، بدون ضمیر: «vous ouvrez» می‌شود «ouvrez». امر منفی با «ne ... pas» دور فعل ساخته می‌شود.",
+          "examplesFr": [
+            "Ouvrez la bouche, s’il vous plaît.",
+            "Ne travaillez pas cette semaine."
+          ]
+        },
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "«Il faut» با مصدر یعنی «باید» یا «لازم است». «Il» در اینجا شخص خاصی نیست و شکل فعل همیشه «faut» است.",
+          "examplesFr": [
+            "Il faut boire beaucoup d’eau.",
+            "Il faut rester à la maison."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "sante"
+      ]
+    },
+    {
+      "id": "fr.a2.sante.3",
+      "targetLanguage": "fr",
+      "titleFr": "Prendre rendez-vous",
+      "objectiveFr": "Prendre rendez-vous chez le médecin.",
+      "turns": [
+        {
+          "id": "sante3_1",
+          "speaker": "Emma",
+          "french": "Cabinet du docteur Martin, bonjour.",
+          "persian": "مطب دکتر مارتن، سلام."
+        },
+        {
+          "id": "sante3_2",
+          "speaker": "Adam",
+          "french": "Bonjour, je voudrais prendre rendez-vous. J’ai très mal au dos.",
+          "persian": "سلام، می‌خواهم وقت بگیرم. کمرم خیلی درد می‌کند."
+        },
+        {
+          "id": "sante3_3",
+          "speaker": "Emma",
+          "french": "Vous pouvez venir demain à dix heures ?",
+          "persian": "می‌توانید فردا ساعت ده بیایید؟"
+        },
+        {
+          "id": "sante3_4",
+          "speaker": "Adam",
+          "french": "Non, demain matin je travaille. Vous avez une place l’après-midi ?",
+          "persian": "نه، فردا صبح کار دارم. بعدازظهر جا دارید؟"
+        },
+        {
+          "id": "sante3_5",
+          "speaker": "Emma",
+          "french": "Oui, demain à quinze heures trente. Ça vous va ?",
+          "persian": "بله، فردا ساعت ۱۵:۳۰. مناسب است؟"
+        },
+        {
+          "id": "sante3_6",
+          "speaker": "Adam",
+          "french": "Oui, c’est parfait.",
+          "persian": "بله، عالی است."
+        },
+        {
+          "id": "sante3_7",
+          "speaker": "Emma",
+          "french": "Votre nom, s’il vous plaît ?",
+          "persian": "لطفاً نامتان؟"
+        },
+        {
+          "id": "sante3_8",
+          "speaker": "Adam",
+          "french": "Adam Benali. Qu’est-ce qu’il faut apporter ?",
+          "persian": "آدام بنعلی. چه چیزی باید همراه بیاورم؟"
+        },
+        {
+          "id": "sante3_9",
+          "speaker": "Emma",
+          "french": "Il faut apporter votre carte d’identité. Venez dix minutes avant, s’il vous plaît.",
+          "persian": "باید کارت شناسایی‌تان را بیاورید. لطفاً ده دقیقه زودتر بیایید."
+        },
+        {
+          "id": "sante3_10",
+          "speaker": "Adam",
+          "french": "Très bien. Merci, madame, à demain !",
+          "persian": "خیلی خوب. ممنون، خانم، تا فردا!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "prendre rendez-vous",
+          "persian": "وقت گرفتن"
+        },
+        {
+          "french": "le dos",
+          "persian": "کمر / پشت"
+        },
+        {
+          "french": "une place",
+          "persian": "جا / وقت خالی"
+        },
+        {
+          "french": "Ça vous va ?",
+          "persian": "مناسب است؟"
+        },
+        {
+          "french": "la carte d’identité",
+          "persian": "کارت شناسایی"
+        },
+        {
+          "french": "dix minutes avant",
+          "persian": "ده دقیقه زودتر"
+        }
+      ],
+      "usageNoteFa": "برای وقت گرفتن بگویید «Je voudrais prendre rendez-vous». برای پرسیدن زمان مناسب «Ça vous va ?» رایج است. دربارهٔ دستور یا لازم بودن چیزی «Il faut + مصدر» یا امر «Venez ...» به کار می‌رود.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.3.q1",
+          "exercise": {
+            "id": "fr.a2.sante.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Bonjour, je voudrais prendre rendez-vous. J’ai très mal au dos.",
+            "prompt": {
+              "fa": "آدام چرا وقت می‌گیرد؟"
+            },
+            "options": {
+              "o1": "کمرش خیلی درد می‌کند",
+              "o2": "گلویش خیلی درد می‌کند",
+              "o3": "سرش خیلی درد می‌کند"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal au dos",
+            "feedback": {
+              "fa": "آدام می‌گوید کمرش (dos) خیلی درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "گلو «la gorge» است؛ آدام «le dos» می‌گوید.",
+              "o3": "سر «la tête» است؛ آدام «le dos» می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.3.q2",
+          "exercise": {
+            "id": "fr.a2.sante.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, demain à quinze heures trente.",
+            "prompt": {
+              "fa": "وقت ملاقات آدام کِی است؟"
+            },
+            "options": {
+              "o1": "فردا ساعت ۱۵:۳۰",
+              "o2": "فردا ساعت ۱۰",
+              "o3": "امروز ساعت ۱۵:۳۰"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "demain à quinze heures trente",
+            "feedback": {
+              "fa": "وقت دکتر فردا ساعت ۱۵:۳۰ است."
+            },
+            "distractorFeedback": {
+              "o2": "ساعت ده را منشی اول پیشنهاد داد، اما آدام فردا صبح کار دارد.",
+              "o3": "وقت برای «demain» یعنی فردا است، نه امروز."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.3.q3",
+          "exercise": {
+            "id": "fr.a2.sante.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Il ___ apporter votre carte d’identité.",
+            "prompt": {
+              "fa": "برای گفتن «باید ... بیاورید» فعل بی‌شخص درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "faut",
+              "o2": "fait",
+              "o3": "faire"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Il ___ apporter",
+            "feedback": {
+              "fa": "«Il faut + مصدر» یعنی «باید ...»."
+            },
+            "distractorFeedback": {
+              "o2": "«Fait» از «faire» است و بعد از «il» با مصدر «باید» نمی‌سازد.",
+              "o3": "«Faire» مصدر است و بعد از «il» نمی‌آید."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.3.q4",
+          "reorder": {
+            "id": "fr.a2.sante.3.q4",
+            "sentence": "Venez dix minutes avant, s’il vous plaît.",
+            "tokens": [
+              "dix",
+              "vous",
+              "avant,",
+              "minutes",
+              "Venez",
+              "plaît.",
+              "s’il"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «لطفاً ده دقیقه زودتر بیایید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 3,
+      "grammarNoteIds": [
+        "verbes-modaux",
+        "imperatif",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "برای درخواست مؤدبانه «je voudrais» و برای پرسیدن امکان «vous pouvez» با مصدر می‌آید. برای لازم بودن «il faut + مصدر» را به کار می‌بریم.",
+          "examplesFr": [
+            "Je voudrais prendre rendez-vous.",
+            "Vous pouvez venir demain à dix heures ?",
+            "Il faut apporter votre carte d’identité."
+          ]
+        },
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر مؤدبانه با «vous»: فعل بدون ضمیر و معمولاً با «s’il vous plaît».",
+          "examplesFr": [
+            "Venez dix minutes avant, s’il vous plaît."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "sante",
+        "rendez-vous"
+      ]
+    },
+    {
+      "id": "fr.a2.sante.4",
+      "targetLanguage": "fr",
+      "titleFr": "À la pharmacie",
+      "objectiveFr": "Demander et comprendre des conseils.",
+      "turns": [
+        {
+          "id": "sante4_1",
+          "speaker": "Léo",
+          "french": "Bonjour mademoiselle. Je peux vous aider ?",
+          "persian": "سلام خانم. می‌توانم کمکتان کنم؟"
+        },
+        {
+          "id": "sante4_2",
+          "speaker": "Zoé",
+          "french": "Oui, j’ai mal à l’estomac depuis ce matin.",
+          "persian": "بله، از امروز صبح معده‌ام درد می‌کند."
+        },
+        {
+          "id": "sante4_3",
+          "speaker": "Léo",
+          "french": "Qu’est-ce que vous avez mangé hier soir ?",
+          "persian": "دیشب چه خوردید؟"
+        },
+        {
+          "id": "sante4_4",
+          "speaker": "Zoé",
+          "french": "Une grande pizza et du chocolat. Maintenant, j’ai aussi mal à la tête.",
+          "persian": "یک پیتزای بزرگ و شکلات. حالا سرم هم درد می‌کند."
+        },
+        {
+          "id": "sante4_5",
+          "speaker": "Léo",
+          "french": "Prenez ce médicament après le repas. Ne mangez pas de pizza ce soir.",
+          "persian": "این دارو را بعد از غذا بخورید. امشب پیتزا نخورید."
+        },
+        {
+          "id": "sante4_6",
+          "speaker": "Zoé",
+          "french": "Et qu’est-ce qu’il faut boire ?",
+          "persian": "و چه چیزی باید بنوشم؟"
+        },
+        {
+          "id": "sante4_7",
+          "speaker": "Léo",
+          "french": "Il faut boire du thé chaud et de l’eau. Ne buvez pas de café.",
+          "persian": "باید چای داغ و آب بنوشید. قهوه نخورید."
+        },
+        {
+          "id": "sante4_8",
+          "speaker": "Zoé",
+          "french": "Merci. Et si j’ai encore mal demain ?",
+          "persian": "ممنون. و اگر فردا هم درد داشته باشم؟"
+        },
+        {
+          "id": "sante4_9",
+          "speaker": "Léo",
+          "french": "Alors allez chez le médecin. Et restez au lit aujourd’hui.",
+          "persian": "پس پیش دکتر بروید. و امروز در رختخواب بمانید."
+        },
+        {
+          "id": "sante4_10",
+          "speaker": "Zoé",
+          "french": "D’accord, merci beaucoup. Bonne journée !",
+          "persian": "باشه، خیلی ممنون. روز خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "l’estomac",
+          "persian": "معده"
+        },
+        {
+          "french": "après le repas",
+          "persian": "بعد از غذا"
+        },
+        {
+          "french": "Qu’est-ce qu’il faut boire ?",
+          "persian": "چه چیزی باید نوشید؟"
+        },
+        {
+          "french": "le thé chaud",
+          "persian": "چای داغ"
+        },
+        {
+          "french": "rester au lit",
+          "persian": "در رختخواب ماندن"
+        },
+        {
+          "french": "aller chez le médecin",
+          "persian": "پیش دکتر رفتن"
+        }
+      ],
+      "usageNoteFa": "برای عضوی که با مصوت شروع می‌شود، «à l’» می‌گوییم: «mal à l’estomac». داروساز با «vous» دستور می‌دهد: «Prenez», «Allez», «Restez». برای نهی «Ne ... pas» به کار می‌رود: «Ne buvez pas de café».",
+      "questions": [
+        {
+          "id": "fr.a2.sante.4.q1",
+          "exercise": {
+            "id": "fr.a2.sante.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Une grande pizza et du chocolat.",
+            "prompt": {
+              "fa": "زوئه دیشب چه خورده بود؟"
+            },
+            "options": {
+              "o1": "پیتزا و شکلات",
+              "o2": "ماهی و برنج",
+              "o3": "سالاد و میوه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "pizza et du chocolat",
+            "feedback": {
+              "fa": "زوئه می‌گوید پیتزا و شکلات خورده است."
+            },
+            "distractorFeedback": {
+              "o2": "ماهی و برنج در جمله نیامده؛ زوئه پیتزا و شکلات می‌گوید.",
+              "o3": "سالاد و میوه در جمله نیامده؛ زوئه پیتزا و شکلات می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.4.q2",
+          "exercise": {
+            "id": "fr.a2.sante.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Il faut boire du thé chaud et de l’eau. Ne buvez pas de café.",
+            "prompt": {
+              "fa": "داروساز کدام نوشیدنی را ممنوع می‌کند؟"
+            },
+            "options": {
+              "o1": "قهوه",
+              "o2": "چای",
+              "o3": "آب"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Ne buvez pas de café",
+            "feedback": {
+              "fa": "داروساز می‌گوید قهوه نخورد."
+            },
+            "distractorFeedback": {
+              "o2": "چای داغ را داروساز توصیه می‌کند.",
+              "o3": "آب را هم داروساز توصیه می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.4.q3",
+          "exercise": {
+            "id": "fr.a2.sante.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___ ce médicament après le repas.",
+            "prompt": {
+              "fa": "داروساز با «vous» حرف می‌زند. امر درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "Prenez",
+              "o2": "Prends",
+              "o3": "Prenons"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "ce médicament après le repas",
+            "feedback": {
+              "fa": "برای «vous» امر «prenez» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Prends» شکل «tu» است، اما داروساز با «vous» صحبت می‌کند.",
+              "o3": "«Prenons» شکل «nous» است، اما داروساز به یک نفر با «vous» دستور می‌دهد."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.4.q4",
+          "reorder": {
+            "id": "fr.a2.sante.4.q4",
+            "sentence": "Il faut boire du thé chaud et de l’eau.",
+            "tokens": [
+              "thé",
+              "boire",
+              "faut",
+              "Il",
+              "chaud",
+              "du",
+              "et",
+              "de",
+              "l’eau."
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «باید چای داغ و آب بنوشید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 4,
+      "grammarNoteIds": [
+        "imperatif",
+        "verbes-modaux",
+        "articles"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر مثبت با «vous»: «Prenez», «Allez», «Restez». امر منفی: «Ne mangez pas», «Ne buvez pas».",
+          "examplesFr": [
+            "Prenez ce médicament après le repas.",
+            "Ne buvez pas de café."
+          ]
+        },
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "سؤال «Qu’est-ce qu’il faut + مصدر ?» یعنی «چه چیزی باید ... ؟». جواب با «Il faut + مصدر» داده می‌شود.",
+          "examplesFr": [
+            "Et qu’est-ce qu’il faut boire ?",
+            "Il faut boire du thé chaud et de l’eau."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "sante"
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.1",
+      "targetLanguage": "fr",
+      "titleFr": "Réserver une chambre",
+      "objectiveFr": "Réserver une chambre d’hôtel et comparer les prix.",
+      "turns": [
+        {
+          "id": "voyage1_1",
+          "speaker": "Nabil",
+          "french": "Hôtel du Lac, bonjour.",
+          "persian": "هتل دریاچه، سلام."
+        },
+        {
+          "id": "voyage1_2",
+          "speaker": "Maya",
+          "french": "Bonjour, je voudrais réserver une chambre pour deux nuits, du vendredi au dimanche.",
+          "persian": "سلام، می‌خواهم یک اتاق برای دو شب رزرو کنم، از جمعه تا یکشنبه."
+        },
+        {
+          "id": "voyage1_3",
+          "speaker": "Nabil",
+          "french": "Vous voulez une chambre simple ou double ?",
+          "persian": "اتاق یک‌نفره می‌خواهید یا دونفره؟"
+        },
+        {
+          "id": "voyage1_4",
+          "speaker": "Maya",
+          "french": "Une chambre double, s’il vous plaît. Elle coûte combien ?",
+          "persian": "یک اتاق دونفره، لطفاً. قیمتش چقدر است؟"
+        },
+        {
+          "id": "voyage1_5",
+          "speaker": "Nabil",
+          "french": "Avec vue sur le lac, elle coûte quatre-vingt-dix euros par nuit.",
+          "persian": "با منظرهٔ دریاچه، شبی ۹۰ یورو است."
+        },
+        {
+          "id": "voyage1_6",
+          "speaker": "Maya",
+          "french": "Et il y a une chambre moins chère ?",
+          "persian": "اتاق ارزان‌تری هم هست؟"
+        },
+        {
+          "id": "voyage1_7",
+          "speaker": "Nabil",
+          "french": "Oui, sans vue, elle coûte soixante-dix euros, mais elle est moins calme.",
+          "persian": "بله، بدون منظره شبی ۷۰ یورو است، اما کمتر آرام است."
+        },
+        {
+          "id": "voyage1_8",
+          "speaker": "Maya",
+          "french": "Alors je prends la chambre avec vue. Elle est plus chère, mais elle est plus jolie.",
+          "persian": "پس اتاق با منظره را برمی‌دارم. گران‌تر است، اما قشنگ‌تر است."
+        },
+        {
+          "id": "voyage1_9",
+          "speaker": "Nabil",
+          "french": "Très bien. Votre nom, s’il vous plaît ?",
+          "persian": "بسیار خوب. لطفاً نامتان؟"
+        },
+        {
+          "id": "voyage1_10",
+          "speaker": "Maya",
+          "french": "Maya Rossi. Merci beaucoup !",
+          "persian": "مایا روسی. خیلی ممنون!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "réserver une chambre",
+          "persian": "اتاق رزرو کردن"
+        },
+        {
+          "french": "une chambre double",
+          "persian": "اتاق دونفره"
+        },
+        {
+          "french": "la vue sur le lac",
+          "persian": "منظرهٔ دریاچه"
+        },
+        {
+          "french": "par nuit",
+          "persian": "برای هر شب"
+        },
+        {
+          "french": "moins cher",
+          "persian": "ارزان‌تر"
+        },
+        {
+          "french": "calme",
+          "persian": "آرام"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن قیمت می‌توانید بگویید «Elle coûte combien ?» یا «Combien elle coûte ?». برای مقایسه از «plus ... que»، «moins ... que» و «aussi ... que» استفاده می‌کنیم. اگر بعدش اسمی نیاید، «que» را هم می‌توان حذف کرد: «Elle est plus chère».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.1.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Avec vue sur le lac, elle coûte quatre-vingt-dix euros par nuit.",
+            "prompt": {
+              "fa": "اتاق رو به دریاچه شبی چقدر است؟"
+            },
+            "options": {
+              "o1": "۹۰ یورو",
+              "o2": "۷۰ یورو",
+              "o3": "۸۰ یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "quatre-vingt-dix euros",
+            "feedback": {
+              "fa": "اتاق با منظرهٔ دریاچه شبی ۹۰ یورو است."
+            },
+            "distractorFeedback": {
+              "o2": "هفتاد یورو قیمت اتاق بدون منظره است.",
+              "o3": "هشتاد یورو در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.1.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, sans vue, elle coûte soixante-dix euros, mais elle est moins calme.",
+            "prompt": {
+              "fa": "نابیل دربارهٔ اتاق بدون منظره چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "ارزان‌تر است اما کمتر آرام است",
+              "o2": "ارزان‌تر است و بزرگ‌تر است",
+              "o3": "گران‌تر است اما آرام‌تر است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins calme",
+            "feedback": {
+              "fa": "اتاق بدون منظره ۷۰ یورو است و کمتر آرام است."
+            },
+            "distractorFeedback": {
+              "o2": "بزرگ‌تر بودن اتاق در گفت‌وگو نیامده.",
+              "o3": "اتاق بدون منظره گران‌تر نیست؛ ۷۰ یورو است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.1.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Elle est ___ chère, mais elle est plus jolie.",
+            "prompt": {
+              "fa": "مایا اتاق با منظره (۹۰ یورو) را با اتاق دیگر (۷۰ یورو) مقایسه می‌کند. مقایسه را کامل کنید."
+            },
+            "options": {
+              "o1": "plus",
+              "o2": "moins",
+              "o3": "aussi"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Elle est ___ chère",
+            "feedback": {
+              "fa": "اتاق ۹۰ یورویی از اتاق ۷۰ یورویی گران‌تر است، پس «plus chère»."
+            },
+            "distractorFeedback": {
+              "o2": "«Moins chère» یعنی ارزان‌تر، اما این اتاق ۹۰ یورو است.",
+              "o3": "«Aussi chère» یعنی هم‌قیمت، اما قیمت‌ها فرق دارند."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.1.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.1.q4",
+            "sentence": "Vous voulez une chambre simple ou double ?",
+            "tokens": [
+              "ou",
+              "Vous",
+              "double",
+              "simple",
+              "chambre",
+              "une",
+              "?",
+              "voulez"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «اتاق یک‌نفره می‌خواهید یا دونفره؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 1,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "interrogation",
+        "accord-adjectif"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "برای مقایسهٔ صفت‌ها: «plus + صفت (+ que)» یعنی «-تر»، «moins + صفت» یعنی «کمتر» و «aussi + صفت + que» یعنی «به همان اندازه». صفت با اسم مطابقت می‌کند: «plus chère» برای «chambre».",
+          "examplesFr": [
+            "Elle est plus chère, mais elle est plus jolie.",
+            "Elle est moins calme."
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "پرسیدن قیمت با «combien» در محاوره: «Elle coûte combien ?».",
+          "examplesFr": [
+            "Une chambre double, s’il vous plaît. Elle coûte combien ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "voyage"
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.2",
+      "targetLanguage": "fr",
+      "titleFr": "Acheter un billet de train",
+      "objectiveFr": "Choisir un train et demander l’heure et le prix.",
+      "turns": [
+        {
+          "id": "voyage2_1",
+          "speaker": "Inès",
+          "french": "Bonjour monsieur, vous désirez ?",
+          "persian": "سلام آقا، چه می‌خواهید؟"
+        },
+        {
+          "id": "voyage2_2",
+          "speaker": "Thomas",
+          "french": "Bonjour, je voudrais un billet pour Lyon, s’il vous plaît.",
+          "persian": "سلام، یک بلیت برای لیون می‌خواهم، لطفاً."
+        },
+        {
+          "id": "voyage2_3",
+          "speaker": "Inès",
+          "french": "Pour quel jour ?",
+          "persian": "برای چه روزی؟"
+        },
+        {
+          "id": "voyage2_4",
+          "speaker": "Thomas",
+          "french": "Pour samedi matin. Il y a combien de trains ?",
+          "persian": "برای شنبه صبح. چند قطار هست؟"
+        },
+        {
+          "id": "voyage2_5",
+          "speaker": "Inès",
+          "french": "Il y a deux trains : un à huit heures et un à neuf heures. Le train de huit heures est direct.",
+          "persian": "دو قطار هست: یکی ساعت هشت و یکی ساعت نه. قطار ساعت هشت مستقیم است."
+        },
+        {
+          "id": "voyage2_6",
+          "speaker": "Thomas",
+          "french": "Il arrive à quelle heure ?",
+          "persian": "ساعت چند می‌رسد؟"
+        },
+        {
+          "id": "voyage2_7",
+          "speaker": "Inès",
+          "french": "À dix heures trente. Le train de neuf heures est moins rapide ; il arrive à midi.",
+          "persian": "ساعت ۱۰:۳۰. قطار ساعت نه کندتر است؛ ظهر می‌رسد."
+        },
+        {
+          "id": "voyage2_8",
+          "speaker": "Thomas",
+          "french": "Et le prix ? Le direct est plus cher ?",
+          "persian": "و قیمت؟ مستقیم گران‌تر است؟"
+        },
+        {
+          "id": "voyage2_9",
+          "speaker": "Inès",
+          "french": "Oui, vingt-huit euros. L’autre coûte vingt-deux euros.",
+          "persian": "بله، ۲۸ یورو. آن یکی ۲۲ یورو است."
+        },
+        {
+          "id": "voyage2_10",
+          "speaker": "Thomas",
+          "french": "Alors je prends le train direct. C’est mieux pour moi.",
+          "persian": "پس قطار مستقیم را می‌گیرم. برای من بهتر است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un billet",
+          "persian": "بلیت"
+        },
+        {
+          "french": "un train direct",
+          "persian": "قطار مستقیم"
+        },
+        {
+          "french": "arriver",
+          "persian": "رسیدن"
+        },
+        {
+          "french": "midi",
+          "persian": "ظهر (ساعت ۱۲)"
+        },
+        {
+          "french": "le prix",
+          "persian": "قیمت"
+        },
+        {
+          "french": "L’autre",
+          "persian": "آن یکی"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن «کدام» از «quel» استفاده می‌کنیم و آن با اسم مطابقت می‌کند: «quel jour» (مذکر)، «quelle heure» (مؤنث). برای تعداد «combien de + اسم» به کار می‌رود: «combien de trains ?».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.2.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À dix heures trente.",
+            "prompt": {
+              "fa": "قطار مستقیم ساعت چند می‌رسد؟"
+            },
+            "options": {
+              "o1": "۱۰:۳۰",
+              "o2": "۱۲:۰۰",
+              "o3": "۹:۳۰"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "dix heures trente",
+            "feedback": {
+              "fa": "قطار مستقیم ساعت ۱۰:۳۰ می‌رسد."
+            },
+            "distractorFeedback": {
+              "o2": "ظهر، یعنی ۱۲، زمان رسیدن قطار ساعت نه است.",
+              "o3": "ساعت ۹:۳۰ در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.2.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, vingt-huit euros. L’autre coûte vingt-deux euros.",
+            "prompt": {
+              "fa": "قطار مستقیم چند یورو است؟"
+            },
+            "options": {
+              "o1": "۲۸ یورو",
+              "o2": "۲۲ یورو",
+              "o3": "۳۸ یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "vingt-huit euros",
+            "feedback": {
+              "fa": "قطار مستقیم ۲۸ یورو است."
+            },
+            "distractorFeedback": {
+              "o2": "بیست‌ودو یورو قیمت قطار دیگر است.",
+              "o3": "سی‌وهشت یورو در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.2.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Pour ___ jour ?",
+            "prompt": {
+              "fa": "برای پرسیدن «برای چه روزی؟» کلمهٔ پرسشی درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "quel",
+              "o2": "quelle",
+              "o3": "quels"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Pour ___ jour",
+            "feedback": {
+              "fa": "«Jour» مذکر مفرد است، پس «quel jour»."
+            },
+            "distractorFeedback": {
+              "o2": "«Quelle» برای اسم مؤنث مفرد است و «jour» مؤنث نیست.",
+              "o3": "«Quels» برای مذکر جمع است و «jour» مفرد است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.2.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.2.q4",
+            "sentence": "Il arrive à quelle heure ?",
+            "tokens": [
+              "heure",
+              "?",
+              "arrive",
+              "à",
+              "Il",
+              "quelle"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «ساعت چند می‌رسد؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 2,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "interrogation",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "«Quel» با اسم مطابقت می‌کند: «quel jour»، «quelle heure»، «quels trains»، «quelles chambres». «Combien de» برای پرسیدن تعداد یا مقدار است.",
+          "examplesFr": [
+            "Pour quel jour ?",
+            "Il arrive à quelle heure ?",
+            "Il y a combien de trains ?"
+          ]
+        },
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "«Moins + صفت» یعنی کمتر از چیز دیگر؛ «plus + صفت» یعنی بیشتر.",
+          "examplesFr": [
+            "Le train de neuf heures est moins rapide.",
+            "Le direct est plus cher ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "voyage"
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.3",
+      "targetLanguage": "fr",
+      "titleFr": "Choisir le voyage",
+      "objectiveFr": "Comparer deux destinations et se décider.",
+      "turns": [
+        {
+          "id": "voyage3_1",
+          "speaker": "Léa",
+          "french": "On va à Nice ou à Strasbourg ce week-end ?",
+          "persian": "این آخر هفته به نیس برویم یا استراسبورگ؟"
+        },
+        {
+          "id": "voyage3_2",
+          "speaker": "Paul",
+          "french": "Nice est plus loin que Strasbourg, mais il fait plus chaud là-bas.",
+          "persian": "نیس از استراسبورگ دورتر است، اما آنجا گرم‌تر است."
+        },
+        {
+          "id": "voyage3_3",
+          "speaker": "Léa",
+          "french": "Et le voyage ? Le train est moins cher que l’avion, non ?",
+          "persian": "و سفر چه؟ قطار از هواپیما ارزان‌تر است، نه؟"
+        },
+        {
+          "id": "voyage3_4",
+          "speaker": "Paul",
+          "french": "Oui, mais l’avion est plus rapide que le train.",
+          "persian": "بله، اما هواپیما از قطار سریع‌تر است."
+        },
+        {
+          "id": "voyage3_5",
+          "speaker": "Léa",
+          "french": "Alors prenons l’avion. Je ne veux pas rester trop longtemps dans le train.",
+          "persian": "پس هواپیما را بگیریم. نمی‌خواهم خیلی طولانی در قطار بمانم."
+        },
+        {
+          "id": "voyage3_6",
+          "speaker": "Paul",
+          "french": "Attends ! À Nice, les hôtels sont aussi chers qu’à Strasbourg.",
+          "persian": "صبر کن! در نیس هتل‌ها به اندازهٔ استراسبورگ گران‌اند."
+        },
+        {
+          "id": "voyage3_7",
+          "speaker": "Léa",
+          "french": "Alors Nice est le meilleur choix !",
+          "persian": "پس نیس بهترین انتخاب است!"
+        },
+        {
+          "id": "voyage3_8",
+          "speaker": "Paul",
+          "french": "D’accord ! J’ai un ami à Nice, il connaît de bons restaurants.",
+          "persian": "باشه! در نیس دوستی دارم، رستوران‌های خوب بلد است."
+        },
+        {
+          "id": "voyage3_9",
+          "speaker": "Léa",
+          "french": "Super ! On y va quand ?",
+          "persian": "عالی! کِی برویم آنجا؟"
+        },
+        {
+          "id": "voyage3_10",
+          "speaker": "Paul",
+          "french": "On y va vendredi soir et on revient dimanche.",
+          "persian": "جمعه شب می‌رویم و یکشنبه برمی‌گردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "plus loin que",
+          "persian": "دورتر از"
+        },
+        {
+          "french": "moins cher que",
+          "persian": "ارزان‌تر از"
+        },
+        {
+          "french": "aussi cher que",
+          "persian": "به اندازهٔ ... گران"
+        },
+        {
+          "french": "le meilleur choix",
+          "persian": "بهترین انتخاب"
+        },
+        {
+          "french": "un ami",
+          "persian": "دوست (مرد)"
+        },
+        {
+          "french": "revenir",
+          "persian": "برگشتن"
+        }
+      ],
+      "usageNoteFa": "«Meilleur» صورت تفضیلی «bon» است و مثل صفت‌ها با اسم مطابقت می‌کند: «le meilleur choix»، «la meilleure idée». ضمیر «y» جای مکان را می‌گیرد: «On y va quand ?» یعنی «کِی به آنجا برویم؟».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.3.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nice est plus loin que Strasbourg, mais il fait plus chaud là-bas.",
+            "prompt": {
+              "fa": "پل دربارهٔ نیس چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "دورتر است اما گرم‌تر است",
+              "o2": "نزدیک‌تر است و گرم‌تر است",
+              "o3": "دورتر است و سردتر است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "plus loin que",
+            "feedback": {
+              "fa": "نیس دورتر از استراسبورگ و گرم‌تر از آن است."
+            },
+            "distractorFeedback": {
+              "o2": "«Plus loin» یعنی دورتر، نه نزدیک‌تر.",
+              "o3": "«Plus chaud» یعنی گرم‌تر، نه سردتر."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.3.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, mais l’avion est plus rapide que le train.",
+            "prompt": {
+              "fa": "پل دربارهٔ هواپیما و قطار چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "هواپیما از قطار سریع‌تر است",
+              "o2": "قطار از هواپیما سریع‌تر است",
+              "o3": "هر دو به یک اندازه سریع‌اند"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "plus rapide que le train",
+            "feedback": {
+              "fa": "هواپیما از قطار سریع‌تر است."
+            },
+            "distractorFeedback": {
+              "o2": "جمله می‌گوید هواپیما سریع‌تر است، نه قطار.",
+              "o3": "«Plus rapide que» یعنی سریع‌تر؛ برابر نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.3.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "À Nice, les hôtels sont ___ chers qu’à Strasbourg.",
+            "prompt": {
+              "fa": "قیمت هتل‌ها در دو شهر برابر است. مقایسه را کامل کنید."
+            },
+            "options": {
+              "o1": "aussi",
+              "o2": "plus",
+              "o3": "moins"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "sont ___ chers qu’à",
+            "feedback": {
+              "fa": "برای برابری «aussi + صفت + que» به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "o2": "«Plus chers qu’à» یعنی در نیس گران‌تر است، نه برابر.",
+              "o3": "«Moins chers qu’à» یعنی در نیس ارزان‌تر است، نه برابر."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.3.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.3.q4",
+            "sentence": "On y va quand ?",
+            "tokens": [
+              "quand",
+              "?",
+              "y",
+              "On",
+              "va"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «کِی به آنجا برویم؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 3,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "pronom-y",
+        "bon-vs-bien"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "سه مقایسه: «plus ... que» (بیشتر)، «moins ... que» (کمتر)، «aussi ... que» (برابر). «Meilleur» جای «plus bon» را می‌گیرد: «le meilleur choix».",
+          "examplesFr": [
+            "Nice est plus loin que Strasbourg.",
+            "Le train est moins cher que l’avion.",
+            "Alors Nice est le meilleur choix !"
+          ]
+        },
+        {
+          "noteId": "pronom-y",
+          "tipFa": "«Y» جای مکانی را می‌گیرد که قبلاً گفته شده و قبل از فعل می‌آید.",
+          "examplesFr": [
+            "On y va quand ?",
+            "On y va vendredi soir."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "voyage"
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.4",
+      "targetLanguage": "fr",
+      "titleFr": "Se renseigner sur la ville",
+      "objectiveFr": "Demander des informations sur un lieu.",
+      "turns": [
+        {
+          "id": "voyage4_1",
+          "speaker": "Emma",
+          "french": "Bonjour monsieur. Je cherche un bon restaurant près de l’hôtel.",
+          "persian": "سلام آقا. دنبال یک رستوران خوب نزدیک هتل می‌گردم."
+        },
+        {
+          "id": "voyage4_2",
+          "speaker": "Yanis",
+          "french": "Il y a une pizzeria dans la rue de la Gare. Elle est très bonne.",
+          "persian": "یک پیتزافروشی در خیابان ایستگاه هست. خیلی خوب است."
+        },
+        {
+          "id": "voyage4_3",
+          "speaker": "Emma",
+          "french": "On peut y aller à pied ?",
+          "persian": "می‌شود پیاده به آنجا رفت؟"
+        },
+        {
+          "id": "voyage4_4",
+          "speaker": "Yanis",
+          "french": "Oui, on y va en dix minutes.",
+          "persian": "بله، ده دقیقه‌ای می‌رسیم."
+        },
+        {
+          "id": "voyage4_5",
+          "speaker": "Emma",
+          "french": "Quel est le prix d’un repas là-bas ?",
+          "persian": "قیمت یک وعده غذا آنجا چقدر است؟"
+        },
+        {
+          "id": "voyage4_6",
+          "speaker": "Yanis",
+          "french": "Un repas coûte quinze euros. C’est moins cher qu’au centre-ville.",
+          "persian": "یک وعده غذا ۱۵ یورو است. از مرکز شهر ارزان‌تر است."
+        },
+        {
+          "id": "voyage4_7",
+          "speaker": "Emma",
+          "french": "Super ! Et pour visiter la ville, quel musée est le meilleur ?",
+          "persian": "عالی! و برای دیدن شهر، کدام موزه بهتر است؟"
+        },
+        {
+          "id": "voyage4_8",
+          "speaker": "Yanis",
+          "french": "Le musée d’art est le meilleur. Allez-y le matin, il y a moins de monde.",
+          "persian": "موزهٔ هنر بهترین است. صبح به آنجا بروید، شلوغی کمتر است."
+        },
+        {
+          "id": "voyage4_9",
+          "speaker": "Emma",
+          "french": "Combien coûte l’entrée ?",
+          "persian": "ورودی چقدر است؟"
+        },
+        {
+          "id": "voyage4_10",
+          "speaker": "Yanis",
+          "french": "L’entrée coûte huit euros. Bonne visite !",
+          "persian": "ورودی ۸ یورو است. بازدید خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "près de l’hôtel",
+          "persian": "نزدیک هتل"
+        },
+        {
+          "french": "à pied",
+          "persian": "پیاده"
+        },
+        {
+          "french": "le centre-ville",
+          "persian": "مرکز شهر"
+        },
+        {
+          "french": "un musée",
+          "persian": "موزه"
+        },
+        {
+          "french": "l’entrée",
+          "persian": "ورودی"
+        },
+        {
+          "french": "moins de monde",
+          "persian": "شلوغی کمتر"
+        }
+      ],
+      "usageNoteFa": "«Y» به‌جای مکان می‌آید: «On y va» یعنی «به آنجا می‌رویم». در امر مثبت بعد از فعل می‌آید: «Allez-y». برای پرسیدن «کدام» با اسم مذکر از «quel» استفاده کنید: «quel musée ?».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.4.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Un repas coûte quinze euros. C’est moins cher qu’au centre-ville.",
+            "prompt": {
+              "fa": "غذا در آن پیتزافروشی نسبت به مرکز شهر چگونه است؟"
+            },
+            "options": {
+              "o1": "ارزان‌تر",
+              "o2": "گران‌تر",
+              "o3": "هم‌قیمت"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins cher qu’au centre-ville",
+            "feedback": {
+              "fa": "غذا آنجا ۱۵ یورو و ارزان‌تر از مرکز شهر است."
+            },
+            "distractorFeedback": {
+              "o2": "«Moins cher» یعنی ارزان‌تر، نه گران‌تر.",
+              "o3": "«Moins cher qu’» یعنی قیمت‌ها برابر نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.4.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Allez-y le matin, il y a moins de monde.",
+            "prompt": {
+              "fa": "یانیس چرا پیشنهاد می‌کند صبح به موزه بروند؟"
+            },
+            "options": {
+              "o1": "چون شلوغی کمتر است",
+              "o2": "چون ورودی ارزان‌تر است",
+              "o3": "چون موزه فقط صبح باز است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins de monde",
+            "feedback": {
+              "fa": "صبح شلوغی کمتر است."
+            },
+            "distractorFeedback": {
+              "o2": "یانیس از ارزان‌تر بودن ورودی در صبح حرفی نمی‌زند.",
+              "o3": "یانیس نمی‌گوید موزه فقط صبح باز است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.4.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "On peut ___ aller à pied ?",
+            "prompt": {
+              "fa": "برای جایگزین کردن «به آنجا» کلمهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "y",
+              "o2": "en",
+              "o3": "lui"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "On peut ___ aller",
+            "feedback": {
+              "fa": "«Y» جای مکان را می‌گیرد: «On peut y aller»."
+            },
+            "distractorFeedback": {
+              "o2": "«En» جای «de + چیز» یا مقدار را می‌گیرد، نه مکانِ مقصد.",
+              "o3": "«Lui» برای شخص است، نه برای مکان."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.4.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.4.q4",
+            "sentence": "Quel est le prix d’un repas là-bas ?",
+            "tokens": [
+              "repas",
+              "là-bas",
+              "?",
+              "le",
+              "est",
+              "Quel",
+              "d’un",
+              "prix"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «قیمت یک وعده غذا آنجا چقدر است؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 4,
+      "grammarNoteIds": [
+        "pronom-y",
+        "interrogation",
+        "comparatif-superlatif"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronom-y",
+          "tipFa": "«Y» جای «à + مکان» می‌آید و قبل از فعل قرار می‌گیرد. در امر مثبت بعد از فعل با خط تیره می‌آید.",
+          "examplesFr": [
+            "On peut y aller à pied ?",
+            "Allez-y le matin."
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "«Quel» برای پرسیدن «کدام» و «combien» برای قیمت یا تعداد: «Combien coûte l’entrée ?».",
+          "examplesFr": [
+            "Quel musée est le meilleur ?",
+            "Combien coûte l’entrée ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "voyage",
+        "ville"
+      ]
+    }
+  ]
+}
