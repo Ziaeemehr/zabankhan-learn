@@ -1,0 +1,972 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.voyage.1",
+      "targetLanguage": "fr",
+      "titleFr": "Réserver une chambre",
+      "objectiveFr": "Réserver une chambre d’hôtel et comparer les prix.",
+      "turns": [
+        {
+          "id": "voyage1_1",
+          "speaker": "Nabil",
+          "french": "Hôtel du Lac, bonjour.",
+          "persian": "هتل دریاچه، سلام."
+        },
+        {
+          "id": "voyage1_2",
+          "speaker": "Maya",
+          "french": "Bonjour, je voudrais réserver une chambre pour deux nuits, du vendredi au dimanche.",
+          "persian": "سلام، می‌خواهم یک اتاق برای دو شب رزرو کنم، از جمعه تا یکشنبه."
+        },
+        {
+          "id": "voyage1_3",
+          "speaker": "Nabil",
+          "french": "Vous voulez une chambre simple ou double ?",
+          "persian": "اتاق یک‌نفره می‌خواهید یا دونفره؟"
+        },
+        {
+          "id": "voyage1_4",
+          "speaker": "Maya",
+          "french": "Une chambre double, s’il vous plaît. Elle coûte combien ?",
+          "persian": "یک اتاق دونفره، لطفاً. قیمتش چقدر است؟"
+        },
+        {
+          "id": "voyage1_5",
+          "speaker": "Nabil",
+          "french": "Avec vue sur le lac, elle coûte quatre-vingt-dix euros par nuit.",
+          "persian": "با منظرهٔ دریاچه، شبی ۹۰ یورو است."
+        },
+        {
+          "id": "voyage1_6",
+          "speaker": "Maya",
+          "french": "Et il y a une chambre moins chère ?",
+          "persian": "اتاق ارزان‌تری هم هست؟"
+        },
+        {
+          "id": "voyage1_7",
+          "speaker": "Nabil",
+          "french": "Oui, sans vue, elle coûte soixante-dix euros, mais elle est moins calme.",
+          "persian": "بله، بدون منظره شبی ۷۰ یورو است، اما کمتر آرام است."
+        },
+        {
+          "id": "voyage1_8",
+          "speaker": "Maya",
+          "french": "Alors je prends la chambre avec vue. Elle est plus chère, mais elle est plus jolie.",
+          "persian": "پس اتاق با منظره را برمی‌دارم. گران‌تر است، اما قشنگ‌تر است."
+        },
+        {
+          "id": "voyage1_9",
+          "speaker": "Nabil",
+          "french": "Très bien. Votre nom, s’il vous plaît ?",
+          "persian": "بسیار خوب. لطفاً نامتان؟"
+        },
+        {
+          "id": "voyage1_10",
+          "speaker": "Maya",
+          "french": "Maya Rossi. Merci beaucoup !",
+          "persian": "مایا روسی. خیلی ممنون!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "réserver une chambre",
+          "persian": "اتاق رزرو کردن"
+        },
+        {
+          "french": "une chambre double",
+          "persian": "اتاق دونفره"
+        },
+        {
+          "french": "la vue sur le lac",
+          "persian": "منظرهٔ دریاچه"
+        },
+        {
+          "french": "par nuit",
+          "persian": "برای هر شب"
+        },
+        {
+          "french": "moins cher",
+          "persian": "ارزان‌تر"
+        },
+        {
+          "french": "calme",
+          "persian": "آرام"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن قیمت می‌توانید بگویید «Elle coûte combien ?» یا «Combien elle coûte ?». برای مقایسه از «plus ... que»، «moins ... que» و «aussi ... que» استفاده می‌کنیم. اگر بعدش اسمی نیاید، «que» را هم می‌توان حذف کرد: «Elle est plus chère».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.1.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Avec vue sur le lac, elle coûte quatre-vingt-dix euros par nuit.",
+            "prompt": {
+              "fa": "اتاق رو به دریاچه شبی چقدر است؟"
+            },
+            "options": {
+              "o1": "۹۰ یورو",
+              "o2": "۷۰ یورو",
+              "o3": "۸۰ یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "quatre-vingt-dix euros",
+            "feedback": {
+              "fa": "اتاق با منظرهٔ دریاچه شبی ۹۰ یورو است."
+            },
+            "distractorFeedback": {
+              "o2": "هفتاد یورو قیمت اتاق بدون منظره است.",
+              "o3": "هشتاد یورو در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.1.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, sans vue, elle coûte soixante-dix euros, mais elle est moins calme.",
+            "prompt": {
+              "fa": "نابیل دربارهٔ اتاق بدون منظره چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "ارزان‌تر است اما کمتر آرام است",
+              "o2": "ارزان‌تر است و بزرگ‌تر است",
+              "o3": "گران‌تر است اما آرام‌تر است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins calme",
+            "feedback": {
+              "fa": "اتاق بدون منظره ۷۰ یورو است و کمتر آرام است."
+            },
+            "distractorFeedback": {
+              "o2": "بزرگ‌تر بودن اتاق در گفت‌وگو نیامده.",
+              "o3": "اتاق بدون منظره گران‌تر نیست؛ ۷۰ یورو است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.1.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Elle est ___ chère, mais elle est plus jolie.",
+            "prompt": {
+              "fa": "مایا اتاق با منظره (۹۰ یورو) را با اتاق دیگر (۷۰ یورو) مقایسه می‌کند. مقایسه را کامل کنید."
+            },
+            "options": {
+              "o1": "plus",
+              "o2": "moins",
+              "o3": "aussi"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Elle est ___ chère",
+            "feedback": {
+              "fa": "اتاق ۹۰ یورویی از اتاق ۷۰ یورویی گران‌تر است، پس «plus chère»."
+            },
+            "distractorFeedback": {
+              "o2": "«Moins chère» یعنی ارزان‌تر، اما این اتاق ۹۰ یورو است.",
+              "o3": "«Aussi chère» یعنی هم‌قیمت، اما قیمت‌ها فرق دارند."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.1.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.1.q4",
+            "sentence": "Vous voulez une chambre simple ou double ?",
+            "tokens": [
+              "ou",
+              "Vous",
+              "double",
+              "simple",
+              "chambre",
+              "une",
+              "?",
+              "voulez"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «اتاق یک‌نفره می‌خواهید یا دونفره؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 1,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "interrogation",
+        "accord-adjectif"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "برای مقایسهٔ صفت‌ها: «plus + صفت (+ que)» یعنی «-تر»، «moins + صفت» یعنی «کمتر» و «aussi + صفت + que» یعنی «به همان اندازه». صفت با اسم مطابقت می‌کند: «plus chère» برای «chambre».",
+          "examplesFr": [
+            "Elle est plus chère, mais elle est plus jolie.",
+            "Elle est moins calme."
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "پرسیدن قیمت با «combien» در محاوره: «Elle coûte combien ?».",
+          "examplesFr": [
+            "Une chambre double, s’il vous plaît. Elle coûte combien ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.2",
+      "targetLanguage": "fr",
+      "titleFr": "Acheter un billet de train",
+      "objectiveFr": "Choisir un train et demander l’heure et le prix.",
+      "turns": [
+        {
+          "id": "voyage2_1",
+          "speaker": "Inès",
+          "french": "Bonjour monsieur, vous désirez ?",
+          "persian": "سلام آقا، چه می‌خواهید؟"
+        },
+        {
+          "id": "voyage2_2",
+          "speaker": "Thomas",
+          "french": "Bonjour, je voudrais un billet pour Lyon, s’il vous plaît.",
+          "persian": "سلام، یک بلیت برای لیون می‌خواهم، لطفاً."
+        },
+        {
+          "id": "voyage2_3",
+          "speaker": "Inès",
+          "french": "Pour quel jour ?",
+          "persian": "برای چه روزی؟"
+        },
+        {
+          "id": "voyage2_4",
+          "speaker": "Thomas",
+          "french": "Pour samedi matin. Il y a combien de trains ?",
+          "persian": "برای شنبه صبح. چند قطار هست؟"
+        },
+        {
+          "id": "voyage2_5",
+          "speaker": "Inès",
+          "french": "Il y a deux trains : un à huit heures et un à neuf heures. Le train de huit heures est direct.",
+          "persian": "دو قطار هست: یکی ساعت هشت و یکی ساعت نه. قطار ساعت هشت مستقیم است."
+        },
+        {
+          "id": "voyage2_6",
+          "speaker": "Thomas",
+          "french": "Il arrive à quelle heure ?",
+          "persian": "ساعت چند می‌رسد؟"
+        },
+        {
+          "id": "voyage2_7",
+          "speaker": "Inès",
+          "french": "À dix heures trente. Le train de neuf heures est moins rapide ; il arrive à midi.",
+          "persian": "ساعت ۱۰:۳۰. قطار ساعت نه کندتر است؛ ظهر می‌رسد."
+        },
+        {
+          "id": "voyage2_8",
+          "speaker": "Thomas",
+          "french": "Et le prix ? Le direct est plus cher ?",
+          "persian": "و قیمت؟ مستقیم گران‌تر است؟"
+        },
+        {
+          "id": "voyage2_9",
+          "speaker": "Inès",
+          "french": "Oui, vingt-huit euros. L’autre coûte vingt-deux euros.",
+          "persian": "بله، ۲۸ یورو. آن یکی ۲۲ یورو است."
+        },
+        {
+          "id": "voyage2_10",
+          "speaker": "Thomas",
+          "french": "Alors je prends le train direct. C’est mieux pour moi.",
+          "persian": "پس قطار مستقیم را می‌گیرم. برای من بهتر است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un billet",
+          "persian": "بلیت"
+        },
+        {
+          "french": "un train direct",
+          "persian": "قطار مستقیم"
+        },
+        {
+          "french": "arriver",
+          "persian": "رسیدن"
+        },
+        {
+          "french": "midi",
+          "persian": "ظهر (ساعت ۱۲)"
+        },
+        {
+          "french": "le prix",
+          "persian": "قیمت"
+        },
+        {
+          "french": "L’autre",
+          "persian": "آن یکی"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن «کدام» از «quel» استفاده می‌کنیم و آن با اسم مطابقت می‌کند: «quel jour» (مذکر)، «quelle heure» (مؤنث). برای تعداد «combien de + اسم» به کار می‌رود: «combien de trains ?».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.2.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À dix heures trente.",
+            "prompt": {
+              "fa": "قطار مستقیم ساعت چند می‌رسد؟"
+            },
+            "options": {
+              "o1": "۱۰:۳۰",
+              "o2": "۱۲:۰۰",
+              "o3": "۹:۳۰"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "dix heures trente",
+            "feedback": {
+              "fa": "قطار مستقیم ساعت ۱۰:۳۰ می‌رسد."
+            },
+            "distractorFeedback": {
+              "o2": "ظهر، یعنی ۱۲، زمان رسیدن قطار ساعت نه است.",
+              "o3": "ساعت ۹:۳۰ در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.2.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, vingt-huit euros. L’autre coûte vingt-deux euros.",
+            "prompt": {
+              "fa": "قطار مستقیم چند یورو است؟"
+            },
+            "options": {
+              "o1": "۲۸ یورو",
+              "o2": "۲۲ یورو",
+              "o3": "۳۸ یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "vingt-huit euros",
+            "feedback": {
+              "fa": "قطار مستقیم ۲۸ یورو است."
+            },
+            "distractorFeedback": {
+              "o2": "بیست‌ودو یورو قیمت قطار دیگر است.",
+              "o3": "سی‌وهشت یورو در گفت‌وگو نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.2.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Pour ___ jour ?",
+            "prompt": {
+              "fa": "برای پرسیدن «برای چه روزی؟» کلمهٔ پرسشی درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "quel",
+              "o2": "quelle",
+              "o3": "quels"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Pour ___ jour",
+            "feedback": {
+              "fa": "«Jour» مذکر مفرد است، پس «quel jour»."
+            },
+            "distractorFeedback": {
+              "o2": "«Quelle» برای اسم مؤنث مفرد است و «jour» مؤنث نیست.",
+              "o3": "«Quels» برای مذکر جمع است و «jour» مفرد است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.2.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.2.q4",
+            "sentence": "Il arrive à quelle heure ?",
+            "tokens": [
+              "heure",
+              "?",
+              "arrive",
+              "à",
+              "Il",
+              "quelle"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «ساعت چند می‌رسد؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 2,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "interrogation",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "«Quel» با اسم مطابقت می‌کند: «quel jour»، «quelle heure»، «quels trains»، «quelles chambres». «Combien de» برای پرسیدن تعداد یا مقدار است.",
+          "examplesFr": [
+            "Pour quel jour ?",
+            "Il arrive à quelle heure ?",
+            "Il y a combien de trains ?"
+          ]
+        },
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "«Moins + صفت» یعنی کمتر از چیز دیگر؛ «plus + صفت» یعنی بیشتر.",
+          "examplesFr": [
+            "Le train de neuf heures est moins rapide.",
+            "Le direct est plus cher ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.3",
+      "targetLanguage": "fr",
+      "titleFr": "Choisir le voyage",
+      "objectiveFr": "Comparer deux destinations et se décider.",
+      "turns": [
+        {
+          "id": "voyage3_1",
+          "speaker": "Léa",
+          "french": "On va à Nice ou à Strasbourg ce week-end ?",
+          "persian": "این آخر هفته به نیس برویم یا استراسبورگ؟"
+        },
+        {
+          "id": "voyage3_2",
+          "speaker": "Paul",
+          "french": "Nice est plus loin que Strasbourg, mais il fait plus chaud là-bas.",
+          "persian": "نیس از استراسبورگ دورتر است، اما آنجا گرم‌تر است."
+        },
+        {
+          "id": "voyage3_3",
+          "speaker": "Léa",
+          "french": "Et le voyage ? Le train est moins cher que l’avion, non ?",
+          "persian": "و سفر چه؟ قطار از هواپیما ارزان‌تر است، نه؟"
+        },
+        {
+          "id": "voyage3_4",
+          "speaker": "Paul",
+          "french": "Oui, mais l’avion est plus rapide que le train.",
+          "persian": "بله، اما هواپیما از قطار سریع‌تر است."
+        },
+        {
+          "id": "voyage3_5",
+          "speaker": "Léa",
+          "french": "Alors prenons l’avion. Je ne veux pas rester trop longtemps dans le train.",
+          "persian": "پس هواپیما را بگیریم. نمی‌خواهم خیلی طولانی در قطار بمانم."
+        },
+        {
+          "id": "voyage3_6",
+          "speaker": "Paul",
+          "french": "Attends ! À Nice, les hôtels sont aussi chers qu’à Strasbourg.",
+          "persian": "صبر کن! در نیس هتل‌ها به اندازهٔ استراسبورگ گران‌اند."
+        },
+        {
+          "id": "voyage3_7",
+          "speaker": "Léa",
+          "french": "Alors Nice est le meilleur choix !",
+          "persian": "پس نیس بهترین انتخاب است!"
+        },
+        {
+          "id": "voyage3_8",
+          "speaker": "Paul",
+          "french": "D’accord ! J’ai un ami à Nice, il connaît de bons restaurants.",
+          "persian": "باشه! در نیس دوستی دارم، رستوران‌های خوب بلد است."
+        },
+        {
+          "id": "voyage3_9",
+          "speaker": "Léa",
+          "french": "Super ! On y va quand ?",
+          "persian": "عالی! کِی برویم آنجا؟"
+        },
+        {
+          "id": "voyage3_10",
+          "speaker": "Paul",
+          "french": "On y va vendredi soir et on revient dimanche.",
+          "persian": "جمعه شب می‌رویم و یکشنبه برمی‌گردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "plus loin que",
+          "persian": "دورتر از"
+        },
+        {
+          "french": "moins cher que",
+          "persian": "ارزان‌تر از"
+        },
+        {
+          "french": "aussi cher que",
+          "persian": "به اندازهٔ ... گران"
+        },
+        {
+          "french": "le meilleur choix",
+          "persian": "بهترین انتخاب"
+        },
+        {
+          "french": "un ami",
+          "persian": "دوست (مرد)"
+        },
+        {
+          "french": "revenir",
+          "persian": "برگشتن"
+        }
+      ],
+      "usageNoteFa": "«Meilleur» صورت تفضیلی «bon» است و مثل صفت‌ها با اسم مطابقت می‌کند: «le meilleur choix»، «la meilleure idée». ضمیر «y» جای مکان را می‌گیرد: «On y va quand ?» یعنی «کِی به آنجا برویم؟».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.3.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nice est plus loin que Strasbourg, mais il fait plus chaud là-bas.",
+            "prompt": {
+              "fa": "پل دربارهٔ نیس چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "دورتر است اما گرم‌تر است",
+              "o2": "نزدیک‌تر است و گرم‌تر است",
+              "o3": "دورتر است و سردتر است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "plus loin que",
+            "feedback": {
+              "fa": "نیس دورتر از استراسبورگ و گرم‌تر از آن است."
+            },
+            "distractorFeedback": {
+              "o2": "«Plus loin» یعنی دورتر، نه نزدیک‌تر.",
+              "o3": "«Plus chaud» یعنی گرم‌تر، نه سردتر."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.3.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, mais l’avion est plus rapide que le train.",
+            "prompt": {
+              "fa": "پل دربارهٔ هواپیما و قطار چه می‌گوید؟"
+            },
+            "options": {
+              "o1": "هواپیما از قطار سریع‌تر است",
+              "o2": "قطار از هواپیما سریع‌تر است",
+              "o3": "هر دو به یک اندازه سریع‌اند"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "plus rapide que le train",
+            "feedback": {
+              "fa": "هواپیما از قطار سریع‌تر است."
+            },
+            "distractorFeedback": {
+              "o2": "جمله می‌گوید هواپیما سریع‌تر است، نه قطار.",
+              "o3": "«Plus rapide que» یعنی سریع‌تر؛ برابر نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.3.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "À Nice, les hôtels sont ___ chers qu’à Strasbourg.",
+            "prompt": {
+              "fa": "قیمت هتل‌ها در دو شهر برابر است. مقایسه را کامل کنید."
+            },
+            "options": {
+              "o1": "aussi",
+              "o2": "plus",
+              "o3": "moins"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "sont ___ chers qu’à",
+            "feedback": {
+              "fa": "برای برابری «aussi + صفت + que» به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "o2": "«Plus chers qu’à» یعنی در نیس گران‌تر است، نه برابر.",
+              "o3": "«Moins chers qu’à» یعنی در نیس ارزان‌تر است، نه برابر."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.3.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.3.q4",
+            "sentence": "On y va quand ?",
+            "tokens": [
+              "quand",
+              "?",
+              "y",
+              "On",
+              "va"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «کِی به آنجا برویم؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 3,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "pronom-y",
+        "bon-vs-bien"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "سه مقایسه: «plus ... que» (بیشتر)، «moins ... que» (کمتر)، «aussi ... que» (برابر). «Meilleur» جای «plus bon» را می‌گیرد: «le meilleur choix».",
+          "examplesFr": [
+            "Nice est plus loin que Strasbourg.",
+            "Le train est moins cher que l’avion.",
+            "Alors Nice est le meilleur choix !"
+          ]
+        },
+        {
+          "noteId": "pronom-y",
+          "tipFa": "«Y» جای مکانی را می‌گیرد که قبلاً گفته شده و قبل از فعل می‌آید.",
+          "examplesFr": [
+            "On y va quand ?",
+            "On y va vendredi soir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.voyage.4",
+      "targetLanguage": "fr",
+      "titleFr": "Se renseigner sur la ville",
+      "objectiveFr": "Demander des informations sur un lieu.",
+      "turns": [
+        {
+          "id": "voyage4_1",
+          "speaker": "Emma",
+          "french": "Bonjour monsieur. Je cherche un bon restaurant près de l’hôtel.",
+          "persian": "سلام آقا. دنبال یک رستوران خوب نزدیک هتل می‌گردم."
+        },
+        {
+          "id": "voyage4_2",
+          "speaker": "Yanis",
+          "french": "Il y a une pizzeria dans la rue de la Gare. Elle est très bonne.",
+          "persian": "یک پیتزافروشی در خیابان ایستگاه هست. خیلی خوب است."
+        },
+        {
+          "id": "voyage4_3",
+          "speaker": "Emma",
+          "french": "On peut y aller à pied ?",
+          "persian": "می‌شود پیاده به آنجا رفت؟"
+        },
+        {
+          "id": "voyage4_4",
+          "speaker": "Yanis",
+          "french": "Oui, on y va en dix minutes.",
+          "persian": "بله، ده دقیقه‌ای می‌رسیم."
+        },
+        {
+          "id": "voyage4_5",
+          "speaker": "Emma",
+          "french": "Quel est le prix d’un repas là-bas ?",
+          "persian": "قیمت یک وعده غذا آنجا چقدر است؟"
+        },
+        {
+          "id": "voyage4_6",
+          "speaker": "Yanis",
+          "french": "Un repas coûte quinze euros. C’est moins cher qu’au centre-ville.",
+          "persian": "یک وعده غذا ۱۵ یورو است. از مرکز شهر ارزان‌تر است."
+        },
+        {
+          "id": "voyage4_7",
+          "speaker": "Emma",
+          "french": "Super ! Et pour visiter la ville, quel musée est le meilleur ?",
+          "persian": "عالی! و برای دیدن شهر، کدام موزه بهتر است؟"
+        },
+        {
+          "id": "voyage4_8",
+          "speaker": "Yanis",
+          "french": "Le musée d’art est le meilleur. Allez-y le matin, il y a moins de monde.",
+          "persian": "موزهٔ هنر بهترین است. صبح به آنجا بروید، شلوغی کمتر است."
+        },
+        {
+          "id": "voyage4_9",
+          "speaker": "Emma",
+          "french": "Combien coûte l’entrée ?",
+          "persian": "ورودی چقدر است؟"
+        },
+        {
+          "id": "voyage4_10",
+          "speaker": "Yanis",
+          "french": "L’entrée coûte huit euros. Bonne visite !",
+          "persian": "ورودی ۸ یورو است. بازدید خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "près de l’hôtel",
+          "persian": "نزدیک هتل"
+        },
+        {
+          "french": "à pied",
+          "persian": "پیاده"
+        },
+        {
+          "french": "le centre-ville",
+          "persian": "مرکز شهر"
+        },
+        {
+          "french": "un musée",
+          "persian": "موزه"
+        },
+        {
+          "french": "l’entrée",
+          "persian": "ورودی"
+        },
+        {
+          "french": "moins de monde",
+          "persian": "شلوغی کمتر"
+        }
+      ],
+      "usageNoteFa": "«Y» به‌جای مکان می‌آید: «On y va» یعنی «به آنجا می‌رویم». در امر مثبت بعد از فعل می‌آید: «Allez-y». برای پرسیدن «کدام» با اسم مذکر از «quel» استفاده کنید: «quel musée ?».",
+      "questions": [
+        {
+          "id": "fr.a2.voyage.4.q1",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Un repas coûte quinze euros. C’est moins cher qu’au centre-ville.",
+            "prompt": {
+              "fa": "غذا در آن پیتزافروشی نسبت به مرکز شهر چگونه است؟"
+            },
+            "options": {
+              "o1": "ارزان‌تر",
+              "o2": "گران‌تر",
+              "o3": "هم‌قیمت"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins cher qu’au centre-ville",
+            "feedback": {
+              "fa": "غذا آنجا ۱۵ یورو و ارزان‌تر از مرکز شهر است."
+            },
+            "distractorFeedback": {
+              "o2": "«Moins cher» یعنی ارزان‌تر، نه گران‌تر.",
+              "o3": "«Moins cher qu’» یعنی قیمت‌ها برابر نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.4.q2",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Allez-y le matin, il y a moins de monde.",
+            "prompt": {
+              "fa": "یانیس چرا پیشنهاد می‌کند صبح به موزه بروند؟"
+            },
+            "options": {
+              "o1": "چون شلوغی کمتر است",
+              "o2": "چون ورودی ارزان‌تر است",
+              "o3": "چون موزه فقط صبح باز است"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "moins de monde",
+            "feedback": {
+              "fa": "صبح شلوغی کمتر است."
+            },
+            "distractorFeedback": {
+              "o2": "یانیس از ارزان‌تر بودن ورودی در صبح حرفی نمی‌زند.",
+              "o3": "یانیس نمی‌گوید موزه فقط صبح باز است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.voyage.4.q3",
+          "exercise": {
+            "id": "fr.a2.voyage.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "On peut ___ aller à pied ?",
+            "prompt": {
+              "fa": "برای جایگزین کردن «به آنجا» کلمهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "y",
+              "o2": "en",
+              "o3": "lui"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "On peut ___ aller",
+            "feedback": {
+              "fa": "«Y» جای مکان را می‌گیرد: «On peut y aller»."
+            },
+            "distractorFeedback": {
+              "o2": "«En» جای «de + چیز» یا مقدار را می‌گیرد، نه مکانِ مقصد.",
+              "o3": "«Lui» برای شخص است، نه برای مکان."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.voyage.4.q4",
+          "reorder": {
+            "id": "fr.a2.voyage.4.q4",
+            "sentence": "Quel est le prix d’un repas là-bas ?",
+            "tokens": [
+              "repas",
+              "là-bas",
+              "?",
+              "le",
+              "est",
+              "Quel",
+              "d’un",
+              "prix"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «قیمت یک وعده غذا آنجا چقدر است؟» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u6",
+      "order": 4,
+      "grammarNoteIds": [
+        "pronom-y",
+        "interrogation",
+        "comparatif-superlatif"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronom-y",
+          "tipFa": "«Y» جای «à + مکان» می‌آید و قبل از فعل قرار می‌گیرد. در امر مثبت بعد از فعل با خط تیره می‌آید.",
+          "examplesFr": [
+            "On peut y aller à pied ?",
+            "Allez-y le matin."
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "«Quel» برای پرسیدن «کدام» و «combien» برای قیمت یا تعداد: «Combien coûte l’entrée ?».",
+          "examplesFr": [
+            "Quel musée est le meilleur ?",
+            "Combien coûte l’entrée ?"
+          ]
+        }
+      ]
+    }
+  ]
+}

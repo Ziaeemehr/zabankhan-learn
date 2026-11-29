@@ -1,0 +1,964 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.sante.1",
+      "targetLanguage": "fr",
+      "titleFr": "J’ai mal à la tête",
+      "objectiveFr": "Dire où on a mal.",
+      "turns": [
+        {
+          "id": "sante1_1",
+          "speaker": "Tom",
+          "french": "Tu as l’air fatiguée, Nora. Ça ne va pas ?",
+          "persian": "خسته به نظر می‌رسی، نورا. حالت خوب نیست؟"
+        },
+        {
+          "id": "sante1_2",
+          "speaker": "Nora",
+          "french": "Non, j’ai mal à la tête depuis hier.",
+          "persian": "نه، از دیروز سرم درد می‌کند."
+        },
+        {
+          "id": "sante1_3",
+          "speaker": "Tom",
+          "french": "Tu as mal au ventre aussi ?",
+          "persian": "شکمت هم درد می‌کند؟"
+        },
+        {
+          "id": "sante1_4",
+          "speaker": "Nora",
+          "french": "Non, mais j’ai mal à la gorge et je tousse.",
+          "persian": "نه، اما گلویم درد می‌کند و سرفه می‌کنم."
+        },
+        {
+          "id": "sante1_5",
+          "speaker": "Tom",
+          "french": "Tu as de la fièvre ?",
+          "persian": "تب داری؟"
+        },
+        {
+          "id": "sante1_6",
+          "speaker": "Nora",
+          "french": "Oui, trente-huit et demi ce matin.",
+          "persian": "بله، امروز صبح ۳۸ و نیم بود."
+        },
+        {
+          "id": "sante1_7",
+          "speaker": "Tom",
+          "french": "Alors tu dois voir un médecin aujourd’hui.",
+          "persian": "پس امروز باید پیش دکتر بروی."
+        },
+        {
+          "id": "sante1_8",
+          "speaker": "Nora",
+          "french": "Oui, tu as raison. Mon frère a mal aux oreilles, nous allons chez le médecin ensemble.",
+          "persian": "بله، حق با توست. برادرم گوش‌هایش درد می‌کند، با هم پیش دکتر می‌رویم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "avoir mal à la tête",
+          "persian": "سردرد داشتن"
+        },
+        {
+          "french": "avoir mal au ventre",
+          "persian": "شکم‌درد داشتن"
+        },
+        {
+          "french": "la gorge",
+          "persian": "گلو"
+        },
+        {
+          "french": "tousser",
+          "persian": "سرفه کردن"
+        },
+        {
+          "french": "la fièvre",
+          "persian": "تب"
+        },
+        {
+          "french": "les oreilles",
+          "persian": "گوش‌ها"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه کجای بدن درد می‌کند، «avoir mal à» و بعد عضو بدن را بگویید. «à» با «le» به «au» و با «les» به «aux» تبدیل می‌شود: «mal au ventre»، «mal aux oreilles». با «la» و «l’» همان «à la» و «à l’» می‌ماند.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.1.q1",
+          "exercise": {
+            "id": "fr.a2.sante.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, j’ai mal à la tête depuis hier.",
+            "prompt": {
+              "fa": "نورا از کِی سردرد دارد؟"
+            },
+            "options": {
+              "o1": "از دیروز",
+              "o2": "از امروز صبح",
+              "o3": "از هفتهٔ پیش"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "depuis hier",
+            "feedback": {
+              "fa": "نورا می‌گوید از دیروز سرش درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "«Hier» یعنی دیروز؛ ساعت یا صبحِ امروز گفته نشده.",
+              "o3": "در جمله از هفتهٔ پیش حرفی نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.1.q2",
+          "exercise": {
+            "id": "fr.a2.sante.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, trente-huit et demi ce matin.",
+            "prompt": {
+              "fa": "تب نورا امروز صبح چقدر بود؟"
+            },
+            "options": {
+              "o1": "۳۸ و نیم",
+              "o2": "۳۷ و نیم",
+              "o3": "۳۹"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "trente-huit et demi",
+            "feedback": {
+              "fa": "«Trente-huit et demi» یعنی ۳۸ و نیم."
+            },
+            "distractorFeedback": {
+              "o2": "«Trente-sept» ۳۷ است، اما نورا «trente-huit» می‌گوید.",
+              "o3": "«Trente-neuf» ۳۹ است؛ نورا ۳۸ و نیم می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.1.q3",
+          "exercise": {
+            "id": "fr.a2.sante.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Tu as mal ___ ventre aussi ?",
+            "prompt": {
+              "fa": "برای گفتن «شکمت درد می‌کند؟» حرف اضافهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "au",
+              "o2": "à la",
+              "o3": "aux"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal ___ ventre",
+            "feedback": {
+              "fa": "«Ventre» مذکر و مفرد است، پس «à + le» می‌شود «au»."
+            },
+            "distractorFeedback": {
+              "o2": "«À la» برای اسم مؤنث مفرد است و «ventre» مؤنث نیست.",
+              "o3": "«Aux» برای اسم جمع است و «ventre» مفرد است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.1.q4",
+          "reorder": {
+            "id": "fr.a2.sante.1.q4",
+            "sentence": "Non, j’ai mal à la tête depuis hier.",
+            "tokens": [
+              "à",
+              "depuis",
+              "Non,",
+              "j’ai",
+              "hier.",
+              "la",
+              "mal",
+              "tête"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «نه، از دیروز سرم درد می‌کند» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "برای درد از «avoir mal à» استفاده می‌کنیم. بعد از «à» حرف تعریف را هم می‌آوریم: «le» به «au» و «les» به «aux» تبدیل می‌شود، اما «la» و «l’» تغییر نمی‌کنند.",
+          "examplesFr": [
+            "Tu as mal au ventre aussi ?",
+            "Mon frère a mal aux oreilles."
+          ]
+        },
+        {
+          "noteId": "present",
+          "tipFa": "فعل «avoir» در زمان حال: «j’ai»، «tu as»، «il/elle a». دربارهٔ خودتان «j’ai mal» و دربارهٔ دیگری «il a mal» یا «elle a mal» می‌گویید.",
+          "examplesFr": [
+            "Non, j’ai mal à la tête depuis hier.",
+            "Mon frère a mal aux oreilles."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.sante.2",
+      "targetLanguage": "fr",
+      "titleFr": "Chez le docteur",
+      "objectiveFr": "Comprendre les conseils du médecin.",
+      "turns": [
+        {
+          "id": "sante2_1",
+          "speaker": "Éric",
+          "french": "Bonjour Sara. Asseyez-vous, s’il vous plaît. Qu’est-ce qui ne va pas ?",
+          "persian": "سلام سارا. لطفاً بنشینید. مشکل چیست؟"
+        },
+        {
+          "id": "sante2_2",
+          "speaker": "Sara",
+          "french": "J’ai mal à la gorge et j’ai mal à la tête. Je tousse beaucoup.",
+          "persian": "گلویم درد می‌کند و سرم هم درد می‌کند. خیلی سرفه می‌کنم."
+        },
+        {
+          "id": "sante2_3",
+          "speaker": "Éric",
+          "french": "Depuis quand ?",
+          "persian": "از کِی؟"
+        },
+        {
+          "id": "sante2_4",
+          "speaker": "Sara",
+          "french": "Depuis trois jours.",
+          "persian": "از سه روز پیش."
+        },
+        {
+          "id": "sante2_5",
+          "speaker": "Éric",
+          "french": "Ouvrez la bouche, s’il vous plaît. Respirez fort.",
+          "persian": "لطفاً دهانتان را باز کنید. محکم نفس بکشید."
+        },
+        {
+          "id": "sante2_6",
+          "speaker": "Éric",
+          "french": "Ce n’est pas grave. Vous avez un gros rhume.",
+          "persian": "جدی نیست. سرماخوردگی شدیدی دارید."
+        },
+        {
+          "id": "sante2_7",
+          "speaker": "Sara",
+          "french": "Qu’est-ce que je dois faire, docteur ?",
+          "persian": "چه کار باید بکنم، آقای دکتر؟"
+        },
+        {
+          "id": "sante2_8",
+          "speaker": "Éric",
+          "french": "Il faut boire beaucoup d’eau et il faut rester à la maison. Ne travaillez pas cette semaine.",
+          "persian": "باید خیلی آب بنوشید و باید در خانه بمانید. این هفته کار نکنید."
+        },
+        {
+          "id": "sante2_9",
+          "speaker": "Sara",
+          "french": "D’accord. Je dois prendre des médicaments ?",
+          "persian": "باشه. باید دارو بخورم؟"
+        },
+        {
+          "id": "sante2_10",
+          "speaker": "Éric",
+          "french": "Oui, prenez ce médicament le matin et le soir.",
+          "persian": "بله، این دارو را صبح و شب بخورید."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Asseyez-vous.",
+          "persian": "بنشینید."
+        },
+        {
+          "french": "ouvrir la bouche",
+          "persian": "دهان را باز کردن"
+        },
+        {
+          "french": "un rhume",
+          "persian": "سرماخوردگی"
+        },
+        {
+          "french": "Ce n’est pas grave.",
+          "persian": "جدی نیست."
+        },
+        {
+          "french": "il faut + infinitif",
+          "persian": "باید / لازم است + مصدر"
+        },
+        {
+          "french": "un médicament",
+          "persian": "دارو"
+        }
+      ],
+      "usageNoteFa": "پزشک معمولاً با «vous» حرف می‌زند و از امر استفاده می‌کند: «Ouvrez la bouche», «Prenez ce médicament». برای نهی «ne ... pas» دور فعل می‌آید: «Ne travaillez pas». «Il faut + مصدر» یعنی «باید / لازم است» و فاعل مشخصی ندارد.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.2.q1",
+          "exercise": {
+            "id": "fr.a2.sante.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’ai mal à la gorge et j’ai mal à la tête.",
+            "prompt": {
+              "fa": "کدام جاهای سارا درد می‌کند؟"
+            },
+            "options": {
+              "o1": "گلو و سر",
+              "o2": "شکم و پا",
+              "o3": "گوش و دندان"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal à la gorge",
+            "feedback": {
+              "fa": "سارا می‌گوید گلو و سرش درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "شکم و پا در جمله نیامده؛ فقط گلو و سر گفته شده.",
+              "o3": "گوش و دندان در جمله نیامده؛ فقط گلو و سر گفته شده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.2.q2",
+          "exercise": {
+            "id": "fr.a2.sante.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Il faut boire beaucoup d’eau et il faut rester à la maison.",
+            "prompt": {
+              "fa": "پزشک چه توصیه‌ای می‌کند؟"
+            },
+            "options": {
+              "o1": "خیلی آب بنوشد و در خانه بماند",
+              "o2": "بیشتر راه برود و شیر بنوشد",
+              "o3": "به محل کار برود و قهوه بخورد"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "boire beaucoup d’eau",
+            "feedback": {
+              "fa": "دکتر می‌گوید باید آب زیاد بنوشد و در خانه بماند."
+            },
+            "distractorFeedback": {
+              "o2": "دکتر دربارهٔ راه رفتن و شیر چیزی نمی‌گوید.",
+              "o3": "دکتر می‌گوید باید در خانه بماند و این هفته کار نکند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.2.q3",
+          "exercise": {
+            "id": "fr.a2.sante.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ne ___ pas cette semaine.",
+            "prompt": {
+              "fa": "دکتر با سارا رسمی («vous») حرف می‌زند. امر منفی را کامل کنید."
+            },
+            "options": {
+              "o1": "travaillez",
+              "o2": "travaille",
+              "o3": "travaillent"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Ne ___ pas",
+            "feedback": {
+              "fa": "برای «vous» امر منفی «ne travaillez pas» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Travaille» شکل «tu» است، اما دکتر با «vous» صحبت می‌کند.",
+              "o3": "«Travaillent» شکل «ils/elles» است و امر ندارد."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.2.q4",
+          "reorder": {
+            "id": "fr.a2.sante.2.q4",
+            "sentence": "Oui, prenez ce médicament le matin et le soir.",
+            "tokens": [
+              "le",
+              "soir.",
+              "et",
+              "prenez",
+              "Oui,",
+              "médicament",
+              "le",
+              "matin",
+              "ce"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «بله، این دارو را صبح و شب بخورید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 2,
+      "grammarNoteIds": [
+        "imperatif",
+        "verbes-modaux",
+        "negation"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر با «vous» شکل زمان حال «vous» را دارد، بدون ضمیر: «vous ouvrez» می‌شود «ouvrez». امر منفی با «ne ... pas» دور فعل ساخته می‌شود.",
+          "examplesFr": [
+            "Ouvrez la bouche, s’il vous plaît.",
+            "Ne travaillez pas cette semaine."
+          ]
+        },
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "«Il faut» با مصدر یعنی «باید» یا «لازم است». «Il» در اینجا شخص خاصی نیست و شکل فعل همیشه «faut» است.",
+          "examplesFr": [
+            "Il faut boire beaucoup d’eau.",
+            "Il faut rester à la maison."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.sante.3",
+      "targetLanguage": "fr",
+      "titleFr": "Prendre rendez-vous",
+      "objectiveFr": "Prendre rendez-vous chez le médecin.",
+      "turns": [
+        {
+          "id": "sante3_1",
+          "speaker": "Emma",
+          "french": "Cabinet du docteur Martin, bonjour.",
+          "persian": "مطب دکتر مارتن، سلام."
+        },
+        {
+          "id": "sante3_2",
+          "speaker": "Adam",
+          "french": "Bonjour, je voudrais prendre rendez-vous. J’ai très mal au dos.",
+          "persian": "سلام، می‌خواهم وقت بگیرم. کمرم خیلی درد می‌کند."
+        },
+        {
+          "id": "sante3_3",
+          "speaker": "Emma",
+          "french": "Vous pouvez venir demain à dix heures ?",
+          "persian": "می‌توانید فردا ساعت ده بیایید؟"
+        },
+        {
+          "id": "sante3_4",
+          "speaker": "Adam",
+          "french": "Non, demain matin je travaille. Vous avez une place l’après-midi ?",
+          "persian": "نه، فردا صبح کار دارم. بعدازظهر جا دارید؟"
+        },
+        {
+          "id": "sante3_5",
+          "speaker": "Emma",
+          "french": "Oui, demain à quinze heures trente. Ça vous va ?",
+          "persian": "بله، فردا ساعت ۱۵:۳۰. مناسب است؟"
+        },
+        {
+          "id": "sante3_6",
+          "speaker": "Adam",
+          "french": "Oui, c’est parfait.",
+          "persian": "بله، عالی است."
+        },
+        {
+          "id": "sante3_7",
+          "speaker": "Emma",
+          "french": "Votre nom, s’il vous plaît ?",
+          "persian": "لطفاً نامتان؟"
+        },
+        {
+          "id": "sante3_8",
+          "speaker": "Adam",
+          "french": "Adam Benali. Qu’est-ce qu’il faut apporter ?",
+          "persian": "آدام بنعلی. چه چیزی باید همراه بیاورم؟"
+        },
+        {
+          "id": "sante3_9",
+          "speaker": "Emma",
+          "french": "Il faut apporter votre carte d’identité. Venez dix minutes avant, s’il vous plaît.",
+          "persian": "باید کارت شناسایی‌تان را بیاورید. لطفاً ده دقیقه زودتر بیایید."
+        },
+        {
+          "id": "sante3_10",
+          "speaker": "Adam",
+          "french": "Très bien. Merci, madame, à demain !",
+          "persian": "خیلی خوب. ممنون، خانم، تا فردا!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "prendre rendez-vous",
+          "persian": "وقت گرفتن"
+        },
+        {
+          "french": "le dos",
+          "persian": "کمر / پشت"
+        },
+        {
+          "french": "une place",
+          "persian": "جا / وقت خالی"
+        },
+        {
+          "french": "Ça vous va ?",
+          "persian": "مناسب است؟"
+        },
+        {
+          "french": "la carte d’identité",
+          "persian": "کارت شناسایی"
+        },
+        {
+          "french": "dix minutes avant",
+          "persian": "ده دقیقه زودتر"
+        }
+      ],
+      "usageNoteFa": "برای وقت گرفتن بگویید «Je voudrais prendre rendez-vous». برای پرسیدن زمان مناسب «Ça vous va ?» رایج است. دربارهٔ دستور یا لازم بودن چیزی «Il faut + مصدر» یا امر «Venez ...» به کار می‌رود.",
+      "questions": [
+        {
+          "id": "fr.a2.sante.3.q1",
+          "exercise": {
+            "id": "fr.a2.sante.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Bonjour, je voudrais prendre rendez-vous. J’ai très mal au dos.",
+            "prompt": {
+              "fa": "آدام چرا وقت می‌گیرد؟"
+            },
+            "options": {
+              "o1": "کمرش خیلی درد می‌کند",
+              "o2": "گلویش خیلی درد می‌کند",
+              "o3": "سرش خیلی درد می‌کند"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mal au dos",
+            "feedback": {
+              "fa": "آدام می‌گوید کمرش (dos) خیلی درد می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "گلو «la gorge» است؛ آدام «le dos» می‌گوید.",
+              "o3": "سر «la tête» است؛ آدام «le dos» می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.3.q2",
+          "exercise": {
+            "id": "fr.a2.sante.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, demain à quinze heures trente.",
+            "prompt": {
+              "fa": "وقت ملاقات آدام کِی است؟"
+            },
+            "options": {
+              "o1": "فردا ساعت ۱۵:۳۰",
+              "o2": "فردا ساعت ۱۰",
+              "o3": "امروز ساعت ۱۵:۳۰"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "demain à quinze heures trente",
+            "feedback": {
+              "fa": "وقت دکتر فردا ساعت ۱۵:۳۰ است."
+            },
+            "distractorFeedback": {
+              "o2": "ساعت ده را منشی اول پیشنهاد داد، اما آدام فردا صبح کار دارد.",
+              "o3": "وقت برای «demain» یعنی فردا است، نه امروز."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.3.q3",
+          "exercise": {
+            "id": "fr.a2.sante.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Il ___ apporter votre carte d’identité.",
+            "prompt": {
+              "fa": "برای گفتن «باید ... بیاورید» فعل بی‌شخص درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "faut",
+              "o2": "fait",
+              "o3": "faire"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Il ___ apporter",
+            "feedback": {
+              "fa": "«Il faut + مصدر» یعنی «باید ...»."
+            },
+            "distractorFeedback": {
+              "o2": "«Fait» از «faire» است و بعد از «il» با مصدر «باید» نمی‌سازد.",
+              "o3": "«Faire» مصدر است و بعد از «il» نمی‌آید."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.3.q4",
+          "reorder": {
+            "id": "fr.a2.sante.3.q4",
+            "sentence": "Venez dix minutes avant, s’il vous plaît.",
+            "tokens": [
+              "dix",
+              "vous",
+              "avant,",
+              "minutes",
+              "Venez",
+              "plaît.",
+              "s’il"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «لطفاً ده دقیقه زودتر بیایید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 3,
+      "grammarNoteIds": [
+        "verbes-modaux",
+        "imperatif",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "برای درخواست مؤدبانه «je voudrais» و برای پرسیدن امکان «vous pouvez» با مصدر می‌آید. برای لازم بودن «il faut + مصدر» را به کار می‌بریم.",
+          "examplesFr": [
+            "Je voudrais prendre rendez-vous.",
+            "Vous pouvez venir demain à dix heures ?",
+            "Il faut apporter votre carte d’identité."
+          ]
+        },
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر مؤدبانه با «vous»: فعل بدون ضمیر و معمولاً با «s’il vous plaît».",
+          "examplesFr": [
+            "Venez dix minutes avant, s’il vous plaît."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.sante.4",
+      "targetLanguage": "fr",
+      "titleFr": "À la pharmacie",
+      "objectiveFr": "Demander et comprendre des conseils.",
+      "turns": [
+        {
+          "id": "sante4_1",
+          "speaker": "Léo",
+          "french": "Bonjour mademoiselle. Je peux vous aider ?",
+          "persian": "سلام خانم. می‌توانم کمکتان کنم؟"
+        },
+        {
+          "id": "sante4_2",
+          "speaker": "Zoé",
+          "french": "Oui, j’ai mal à l’estomac depuis ce matin.",
+          "persian": "بله، از امروز صبح معده‌ام درد می‌کند."
+        },
+        {
+          "id": "sante4_3",
+          "speaker": "Léo",
+          "french": "Qu’est-ce que vous avez mangé hier soir ?",
+          "persian": "دیشب چه خوردید؟"
+        },
+        {
+          "id": "sante4_4",
+          "speaker": "Zoé",
+          "french": "Une grande pizza et du chocolat. Maintenant, j’ai aussi mal à la tête.",
+          "persian": "یک پیتزای بزرگ و شکلات. حالا سرم هم درد می‌کند."
+        },
+        {
+          "id": "sante4_5",
+          "speaker": "Léo",
+          "french": "Prenez ce médicament après le repas. Ne mangez pas de pizza ce soir.",
+          "persian": "این دارو را بعد از غذا بخورید. امشب پیتزا نخورید."
+        },
+        {
+          "id": "sante4_6",
+          "speaker": "Zoé",
+          "french": "Et qu’est-ce qu’il faut boire ?",
+          "persian": "و چه چیزی باید بنوشم؟"
+        },
+        {
+          "id": "sante4_7",
+          "speaker": "Léo",
+          "french": "Il faut boire du thé chaud et de l’eau. Ne buvez pas de café.",
+          "persian": "باید چای داغ و آب بنوشید. قهوه نخورید."
+        },
+        {
+          "id": "sante4_8",
+          "speaker": "Zoé",
+          "french": "Merci. Et si j’ai encore mal demain ?",
+          "persian": "ممنون. و اگر فردا هم درد داشته باشم؟"
+        },
+        {
+          "id": "sante4_9",
+          "speaker": "Léo",
+          "french": "Alors allez chez le médecin. Et restez au lit aujourd’hui.",
+          "persian": "پس پیش دکتر بروید. و امروز در رختخواب بمانید."
+        },
+        {
+          "id": "sante4_10",
+          "speaker": "Zoé",
+          "french": "D’accord, merci beaucoup. Bonne journée !",
+          "persian": "باشه، خیلی ممنون. روز خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "l’estomac",
+          "persian": "معده"
+        },
+        {
+          "french": "après le repas",
+          "persian": "بعد از غذا"
+        },
+        {
+          "french": "Qu’est-ce qu’il faut boire ?",
+          "persian": "چه چیزی باید نوشید؟"
+        },
+        {
+          "french": "le thé chaud",
+          "persian": "چای داغ"
+        },
+        {
+          "french": "rester au lit",
+          "persian": "در رختخواب ماندن"
+        },
+        {
+          "french": "aller chez le médecin",
+          "persian": "پیش دکتر رفتن"
+        }
+      ],
+      "usageNoteFa": "برای عضوی که با مصوت شروع می‌شود، «à l’» می‌گوییم: «mal à l’estomac». داروساز با «vous» دستور می‌دهد: «Prenez», «Allez», «Restez». برای نهی «Ne ... pas» به کار می‌رود: «Ne buvez pas de café».",
+      "questions": [
+        {
+          "id": "fr.a2.sante.4.q1",
+          "exercise": {
+            "id": "fr.a2.sante.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Une grande pizza et du chocolat.",
+            "prompt": {
+              "fa": "زوئه دیشب چه خورده بود؟"
+            },
+            "options": {
+              "o1": "پیتزا و شکلات",
+              "o2": "ماهی و برنج",
+              "o3": "سالاد و میوه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "pizza et du chocolat",
+            "feedback": {
+              "fa": "زوئه می‌گوید پیتزا و شکلات خورده است."
+            },
+            "distractorFeedback": {
+              "o2": "ماهی و برنج در جمله نیامده؛ زوئه پیتزا و شکلات می‌گوید.",
+              "o3": "سالاد و میوه در جمله نیامده؛ زوئه پیتزا و شکلات می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.4.q2",
+          "exercise": {
+            "id": "fr.a2.sante.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Il faut boire du thé chaud et de l’eau. Ne buvez pas de café.",
+            "prompt": {
+              "fa": "داروساز کدام نوشیدنی را ممنوع می‌کند؟"
+            },
+            "options": {
+              "o1": "قهوه",
+              "o2": "چای",
+              "o3": "آب"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Ne buvez pas de café",
+            "feedback": {
+              "fa": "داروساز می‌گوید قهوه نخورد."
+            },
+            "distractorFeedback": {
+              "o2": "چای داغ را داروساز توصیه می‌کند.",
+              "o3": "آب را هم داروساز توصیه می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.sante.4.q3",
+          "exercise": {
+            "id": "fr.a2.sante.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___ ce médicament après le repas.",
+            "prompt": {
+              "fa": "داروساز با «vous» حرف می‌زند. امر درست را انتخاب کنید."
+            },
+            "options": {
+              "o1": "Prenez",
+              "o2": "Prends",
+              "o3": "Prenons"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "ce médicament après le repas",
+            "feedback": {
+              "fa": "برای «vous» امر «prenez» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Prends» شکل «tu» است، اما داروساز با «vous» صحبت می‌کند.",
+              "o3": "«Prenons» شکل «nous» است، اما داروساز به یک نفر با «vous» دستور می‌دهد."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.sante.4.q4",
+          "reorder": {
+            "id": "fr.a2.sante.4.q4",
+            "sentence": "Il faut boire du thé chaud et de l’eau.",
+            "tokens": [
+              "thé",
+              "boire",
+              "faut",
+              "Il",
+              "chaud",
+              "du",
+              "et",
+              "de",
+              "l’eau."
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «باید چای داغ و آب بنوشید» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u5",
+      "order": 4,
+      "grammarNoteIds": [
+        "imperatif",
+        "verbes-modaux",
+        "articles"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imperatif",
+          "tipFa": "امر مثبت با «vous»: «Prenez», «Allez», «Restez». امر منفی: «Ne mangez pas», «Ne buvez pas».",
+          "examplesFr": [
+            "Prenez ce médicament après le repas.",
+            "Ne buvez pas de café."
+          ]
+        },
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "سؤال «Qu’est-ce qu’il faut + مصدر ?» یعنی «چه چیزی باید ... ؟». جواب با «Il faut + مصدر» داده می‌شود.",
+          "examplesFr": [
+            "Et qu’est-ce qu’il faut boire ?",
+            "Il faut boire du thé chaud et de l’eau."
+          ]
+        }
+      ]
+    }
+  ]
+}
