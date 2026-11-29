@@ -1,0 +1,957 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.enfance.1",
+      "targetLanguage": "fr",
+      "titleFr": "Après l’école",
+      "objectiveFr": "Parler de ses habitudes après l’école.",
+      "turns": [
+        {
+          "id": "enfance1_1",
+          "speaker": "Lina",
+          "french": "Qu’est-ce que tu faisais après l’école quand tu étais petit ?",
+          "persian": "وقتی بچه بودی، بعد از مدرسه چه‌کار می‌کردی؟"
+        },
+        {
+          "id": "enfance1_2",
+          "speaker": "Hugo",
+          "french": "Le lundi, je jouais au foot avec mon frère.",
+          "persian": "دوشنبه‌ها با برادرم فوتبال بازی می‌کردم."
+        },
+        {
+          "id": "enfance1_3",
+          "speaker": "Lina",
+          "french": "Vous jouiez dans la cour de l’école ?",
+          "persian": "توی حیاط مدرسه بازی می‌کردید؟"
+        },
+        {
+          "id": "enfance1_4",
+          "speaker": "Hugo",
+          "french": "Non, on jouait au parc, près de chez nous.",
+          "persian": "نه، توی پارک نزدیک خانه‌مان بازی می‌کردیم."
+        },
+        {
+          "id": "enfance1_5",
+          "speaker": "Lina",
+          "french": "Moi, le lundi, j’allais à la piscine avec ma sœur.",
+          "persian": "من دوشنبه‌ها با خواهرم به استخر می‌رفتم."
+        },
+        {
+          "id": "enfance1_6",
+          "speaker": "Hugo",
+          "french": "Et après la piscine, vous rentriez à la maison ?",
+          "persian": "بعد از استخر به خانه برمی‌گشتید؟"
+        },
+        {
+          "id": "enfance1_7",
+          "speaker": "Lina",
+          "french": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+          "persian": "نه، در خانهٔ مادربزرگم عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد."
+        },
+        {
+          "id": "enfance1_8",
+          "speaker": "Hugo",
+          "french": "Chez nous, c’était souvent du pain et de la confiture.",
+          "persian": "ما در خانه اغلب برای عصرانه نان و مربا می‌خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "après l’école",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "la cour de l’école",
+          "persian": "حیاط مدرسه"
+        },
+        {
+          "french": "près de chez nous",
+          "persian": "نزدیک خانه‌مان"
+        },
+        {
+          "french": "rentrer à la maison",
+          "persian": "به خانه برگشتن"
+        },
+        {
+          "french": "prendre le goûter",
+          "persian": "عصرانه خوردن"
+        },
+        {
+          "french": "du chocolat chaud",
+          "persian": "شکلات داغ"
+        }
+      ],
+      "usageNoteFa": "برای شروع یک خاطره می‌توانید بگویید «Quand j’étais petit» یا «Quand j’étais petite»، یعنی «وقتی بچه بودم». بعد بگویید چه کاری را معمولاً انجام می‌دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.1.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on jouait au parc, près de chez nous.",
+            "prompt": {
+              "fa": "اوگو و برادرش کجا فوتبال بازی می‌کردند؟"
+            },
+            "options": {
+              "o1": "در پارک نزدیک خانه",
+              "o2": "در حیاط مدرسه",
+              "o3": "در زمین کنار استخر"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "au parc",
+            "feedback": {
+              "fa": "اوگو می‌گوید که در پارک نزدیک خانه‌شان بازی می‌کردند."
+            },
+            "distractorFeedback": {
+              "o2": "لینا حیاط مدرسه را حدس می‌زند و اوگو جوابش را با «Non» شروع می‌کند.",
+              "o3": "لینا و خواهرش به استخر می‌رفتند. اوگو و برادرش در پارک بازی می‌کردند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+            "prompt": {
+              "fa": "مادربزرگ لینا برای عصرانه چه آماده می‌کرد؟"
+            },
+            "options": {
+              "o1": "شیر گرم",
+              "o2": "چای شیرین",
+              "o3": "شکلات داغ"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "du chocolat chaud",
+            "feedback": {
+              "fa": "مادربزرگ لینا شکلات داغ درست می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Chocolat chaud» یعنی شکلات داغ.",
+              "o2": "در جمله از شکلات داغ صحبت می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Le lundi, je ___ au foot avec mon frère.",
+            "prompt": {
+              "fa": "برای بیان عادت گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "jouerai",
+              "o2": "jouais",
+              "o3": "joue"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je ___ au foot",
+            "feedback": {
+              "fa": "«Jouais» صورت گذشتهٔ استمراریِ «jouer» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Jouerai» زمان آینده است.",
+              "o3": "«Joue» با «je» زمان حال است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.1.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.1.q4",
+            "sentence": "Elle préparait du chocolat chaud.",
+            "tokens": [
+              "du",
+              "préparait",
+              "chaud.",
+              "Elle",
+              "chocolat"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «او شکلات داغ درست می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 1,
+      "grammarNoteIds": [
+        "imparfait",
+        "date-et-heure",
+        "pronom-on",
+        "articles",
+        "prepositions-de-lieu",
+        "adjectifs-possessifs",
+        "interrogation",
+        "accord-adjectif",
+        "tu-vs-vous",
+        "present",
+        "futur",
+        "pronoms-toniques",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای گفتن عادت‌های گذشته از گذشتهٔ استمراری («imparfait») استفاده می‌کنیم. در این زمان، «jouer» با «je» به صورت «jouais» و با «on» به صورت «jouait» می‌آید.",
+          "examplesFr": [
+            "Le lundi, je jouais au foot avec mon frère.",
+            "Non, on jouait au parc, près de chez nous."
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "وقتی از یک عادت هفتگی حرف می‌زنیم، «le lundi» یعنی «دوشنبه‌ها».",
+          "examplesFr": [
+            "Moi, le lundi, j’allais à la piscine avec ma sœur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.2",
+      "targetLanguage": "fr",
+      "titleFr": "Notre ancien appartement",
+      "objectiveFr": "Décrire son logement et son quartier quand on était enfant.",
+      "turns": [
+        {
+          "id": "enfance2_1",
+          "speaker": "Amir",
+          "french": "Tu habitais où quand tu étais petite ?",
+          "persian": "وقتی بچه بودی، کجا زندگی می‌کردی؟"
+        },
+        {
+          "id": "enfance2_2",
+          "speaker": "Inès",
+          "french": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+          "persian": "بالای یک نانوایی، نزدیک مدرسه زندگی می‌کردم."
+        },
+        {
+          "id": "enfance2_3",
+          "speaker": "Amir",
+          "french": "L’appartement était grand ?",
+          "persian": "آپارتمان بزرگ بود؟"
+        },
+        {
+          "id": "enfance2_4",
+          "speaker": "Inès",
+          "french": "Non, il était petit. J’avais une petite chambre. Je la partageais avec ma sœur.",
+          "persian": "نه، کوچک بود. من و خواهرم یک اتاق کوچک مشترک داشتیم."
+        },
+        {
+          "id": "enfance2_5",
+          "speaker": "Amir",
+          "french": "Il y avait un jardin derrière l’immeuble ?",
+          "persian": "پشت ساختمان باغچه‌ای بود؟"
+        },
+        {
+          "id": "enfance2_6",
+          "speaker": "Inès",
+          "french": "Il n’y avait pas de jardin. Mais il y avait des arbres devant l’immeuble.",
+          "persian": "باغچه‌ای نبود. ولی جلوی ساختمان چند درخت بود."
+        },
+        {
+          "id": "enfance2_7",
+          "speaker": "Amir",
+          "french": "Et tu aimais ce quartier ?",
+          "persian": "محله را دوست داشتی؟"
+        },
+        {
+          "id": "enfance2_8",
+          "speaker": "Inès",
+          "french": "Oui, j’aimais surtout l’odeur du pain chaud le matin.",
+          "persian": "آره، به‌خصوص صبح‌ها از بوی نان داغ خوشم می‌آمد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "au-dessus de",
+          "persian": "بالایِ"
+        },
+        {
+          "french": "une boulangerie",
+          "persian": "نانوایی"
+        },
+        {
+          "french": "une chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "un immeuble",
+          "persian": "ساختمان چندطبقه"
+        },
+        {
+          "french": "un quartier",
+          "persian": "محله"
+        },
+        {
+          "french": "l’odeur du pain chaud",
+          "persian": "بوی نان داغ"
+        }
+      ],
+      "usageNoteFa": "وقتی از خانهٔ دوران کودکی‌تان حرف می‌زنید، می‌توانید اول بگویید کجا زندگی می‌کردید و بعد اتاق‌ها یا اطراف ساختمان را توصیف کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.2.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+            "prompt": {
+              "fa": "خانهٔ اینس بالای چه جایی بود؟"
+            },
+            "options": {
+              "o1": "یک داروخانه",
+              "o2": "یک نانوایی",
+              "o3": "یک کتاب‌فروشی"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "au-dessus d’une boulangerie",
+            "feedback": {
+              "fa": "اینس می‌گوید بالای یک نانوایی زندگی می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Boulangerie» یعنی نانوایی.",
+              "o3": "در جمله به یک نانوایی اشاره می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Mais il y avait des arbres devant l’immeuble.",
+            "prompt": {
+              "fa": "جلوی ساختمان چه چیزی بود؟"
+            },
+            "options": {
+              "o1": "چند درخت",
+              "o2": "چند نیمکت",
+              "o3": "چند گلدان"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "des arbres devant l’immeuble",
+            "feedback": {
+              "fa": "جلوی ساختمان چند درخت بود."
+            },
+            "distractorFeedback": {
+              "o2": "«Des arbres» یعنی چند درخت.",
+              "o3": "اینس می‌گوید که جلوی ساختمان درخت بود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "J’___ une petite chambre.",
+            "prompt": {
+              "fa": "برای توصیف وضعیت خانه در گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "ai",
+              "o2": "aurai",
+              "o3": "avais"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "J’___ une petite chambre",
+            "feedback": {
+              "fa": "«Avais» صورت گذشتهٔ استمراریِ «avoir» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ai» با «je» زمان حال است.",
+              "o2": "«Aurai» زمان آینده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.2.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.2.q4",
+            "sentence": "Je la partageais avec ma sœur.",
+            "tokens": [
+              "avec",
+              "sœur.",
+              "la",
+              "Je",
+              "ma",
+              "partageais"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جمله‌ای بسازید که بگوید «آن اتاق بین من و خواهرم مشترک بود». از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 2,
+      "grammarNoteIds": [
+        "imparfait",
+        "negation",
+        "articles",
+        "prepositions-de-lieu",
+        "accord-adjectif",
+        "interrogation",
+        "date-et-heure",
+        "pronoms-cod-coi",
+        "adjectifs-possessifs",
+        "present",
+        "futur",
+        "demonstratifs",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. در «Non, il était petit.»، اینس می‌گوید آپارتمان کوچک بود. «il y avait» یعنی چیزی در آنجا وجود داشت.",
+          "examplesFr": [
+            "Non, il était petit.",
+            "Mais il y avait des arbres devant l’immeuble."
+          ]
+        },
+        {
+          "noteId": "negation",
+          "tipFa": "برای گفتن اینکه جایی باغچه‌ای نبود، می‌گوییم «il n’y avait pas de jardin». در این جمله، «un jardin» پس از منفی‌شدن به «de jardin» تبدیل می‌شود.",
+          "examplesFr": [
+            "Il y avait un jardin derrière l’immeuble ?",
+            "Il n’y avait pas de jardin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le gâteau du dimanche",
+      "objectiveFr": "Distinguer une habitude et un événement dans un souvenir.",
+      "turns": [
+        {
+          "id": "enfance3_1",
+          "speaker": "Adam",
+          "french": "Cette photo, c’est chez ta grand-mère ?",
+          "persian": "این عکس را در خانهٔ مادربزرگت گرفته‌اند؟"
+        },
+        {
+          "id": "enfance3_2",
+          "speaker": "Maya",
+          "french": "Oui. Le dimanche, on préparait un gâteau ensemble.",
+          "persian": "آره. یکشنبه‌ها با هم کیک درست می‌کردیم."
+        },
+        {
+          "id": "enfance3_3",
+          "speaker": "Adam",
+          "french": "Vous faisiez toujours le même gâteau ?",
+          "persian": "همیشه یک جور کیک درست می‌کردید؟"
+        },
+        {
+          "id": "enfance3_4",
+          "speaker": "Maya",
+          "french": "Oui, on faisait un gâteau au yaourt. Ma grand-mère ajoutait des pommes.",
+          "persian": "آره، کیک ماست درست می‌کردیم. مادربزرگم به آن سیب اضافه می‌کرد."
+        },
+        {
+          "id": "enfance3_5",
+          "speaker": "Adam",
+          "french": "Et sur la photo, pourquoi tu as du chocolat sur les mains ?",
+          "persian": "پس چرا توی عکس روی دست‌هایت شکلات هست؟"
+        },
+        {
+          "id": "enfance3_6",
+          "speaker": "Maya",
+          "french": "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire.",
+          "persian": "آن روز برای تولدش کیک شکلاتی درست کردم."
+        },
+        {
+          "id": "enfance3_7",
+          "speaker": "Adam",
+          "french": "Elle a aimé le gâteau ?",
+          "persian": "از کیک خوشش آمد؟"
+        },
+        {
+          "id": "enfance3_8",
+          "speaker": "Maya",
+          "french": "Oui ! Elle a pris deux parts.",
+          "persian": "آره! دو تکه برداشت."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "ensemble",
+          "persian": "با هم"
+        },
+        {
+          "french": "un gâteau au yaourt",
+          "persian": "کیک ماست"
+        },
+        {
+          "french": "ajouter",
+          "persian": "اضافه کردن"
+        },
+        {
+          "french": "ce jour-là",
+          "persian": "آن روز"
+        },
+        {
+          "french": "un anniversaire",
+          "persian": "تولد"
+        },
+        {
+          "french": "une part de gâteau",
+          "persian": "یک تکه کیک"
+        }
+      ],
+      "usageNoteFa": "اگر می‌خواهید در میان عادت‌های گذشته از یک روز خاص حرف بزنید، می‌توانید از «ce jour-là» به معنی «آن روز» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.3.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, on faisait un gâteau au yaourt.",
+            "prompt": {
+              "fa": "مایا و مادربزرگش معمولاً چه کیکی درست می‌کردند؟"
+            },
+            "options": {
+              "o1": "کیک شکلاتی",
+              "o2": "کیک لیمویی",
+              "o3": "کیک ماست"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "un gâteau au yaourt",
+            "feedback": {
+              "fa": "یکشنبه‌ها کیک ماست درست می‌کردند."
+            },
+            "distractorFeedback": {
+              "o1": "مایا کیک شکلاتی را برای تولد مادربزرگش درست کرد.",
+              "o2": "«Au yaourt» یعنی با ماست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui ! Elle a pris deux parts.",
+            "prompt": {
+              "fa": "مادربزرگ چند تکه از کیک برداشت؟"
+            },
+            "options": {
+              "o1": "دو تکه",
+              "o2": "سه تکه",
+              "o3": "چهار تکه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "deux parts",
+            "feedback": {
+              "fa": "مادربزرگ دو تکه کیک برداشت."
+            },
+            "distractorFeedback": {
+              "o2": "«Deux» یعنی دو.",
+              "o3": "برای چهار می‌گوییم «quatre»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ce jour-là, ___ un gâteau au chocolat pour son anniversaire.",
+            "prompt": {
+              "fa": "برای گفتن اینکه مایا در آن روز خاص چه کرد، فعل را در زمان گذشتهٔ مرکب بگذارید."
+            },
+            "options": {
+              "o1": "je faisais",
+              "o2": "j’ai fait",
+              "o3": "je vais faire"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ un gâteau",
+            "feedback": {
+              "fa": "در «j’ai fait»، «ai» صورت زمان حالِ فعل کمکی «avoir» است و «fait» اسم مفعولِ «faire» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Je faisais» زمان گذشتهٔ استمراری است و می‌تواند کاری را توصیف کند که در جریان بود.",
+              "o3": "«Je vais faire» آیندهٔ نزدیک است و به کاری اشاره می‌کند که هنوز انجام نشده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.3.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.3.q4",
+            "sentence": "Ma grand-mère ajoutait des pommes.",
+            "tokens": [
+              "pommes.",
+              "des",
+              "grand-mère",
+              "Ma",
+              "ajoutait"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «مادربزرگم سیب اضافه می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 3,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "date-et-heure",
+        "demonstratifs",
+        "pronom-on",
+        "articles",
+        "adjectifs-possessifs",
+        "interrogation",
+        "futur",
+        "tu-vs-vous",
+        "deja-encore-toujours",
+        "nombres",
+        "prepositions-de-lieu",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای بیان کاری که یکشنبه‌ها تکرار می‌شد، از گذشتهٔ استمراری استفاده می‌کنیم. «On préparait» در اینجا یعنی «درست می‌کردیم».",
+          "examplesFr": [
+            "Le dimanche, on préparait un gâteau ensemble."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "مایا برای گفتن اینکه آن روز خاص چه کرد، از گذشتهٔ مرکب («passé composé») استفاده می‌کند. «J’ai fait» یعنی «درست کردم».",
+          "examplesFr": [
+            "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une chute à vélo",
+      "objectiveFr": "Décrire ce qu’on faisait quand un événement est arrivé.",
+      "turns": [
+        {
+          "id": "enfance4_1",
+          "speaker": "Noé",
+          "french": "Tu te souviens de ton premier vélo ?",
+          "persian": "اولین دوچرخه‌ات یادت هست؟"
+        },
+        {
+          "id": "enfance4_2",
+          "speaker": "Zoé",
+          "french": "Oui, il était bleu. Je faisais du vélo presque tous les jours.",
+          "persian": "آره، آبی بود. تقریباً هر روز دوچرخه‌سواری می‌کردم."
+        },
+        {
+          "id": "enfance4_3",
+          "speaker": "Noé",
+          "french": "Même quand il pleuvait ?",
+          "persian": "حتی وقتی باران می‌بارید؟"
+        },
+        {
+          "id": "enfance4_4",
+          "speaker": "Zoé",
+          "french": "Parfois, oui. Un jour, je roulais sous la pluie quand je suis tombée.",
+          "persian": "بعضی وقت‌ها، آره. یک روز داشتم زیر باران رکاب می‌زدم که افتادم."
+        },
+        {
+          "id": "enfance4_5",
+          "speaker": "Noé",
+          "french": "Tu as eu mal ?",
+          "persian": "دردت گرفت؟"
+        },
+        {
+          "id": "enfance4_6",
+          "speaker": "Zoé",
+          "french": "Oui, un peu. J’avais mal au genou.",
+          "persian": "آره، کمی. زانویم درد می‌کرد."
+        },
+        {
+          "id": "enfance4_7",
+          "speaker": "Noé",
+          "french": "Tu es rentrée à vélo ?",
+          "persian": "با دوچرخه به خانه برگشتی؟"
+        },
+        {
+          "id": "enfance4_8",
+          "speaker": "Zoé",
+          "french": "Non, mon père est venu me chercher en voiture.",
+          "persian": "نه، پدرم با ماشین آمد دنبالم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "se souvenir de",
+          "persian": "به یاد داشتن"
+        },
+        {
+          "french": "faire du vélo",
+          "persian": "دوچرخه‌سواری کردن"
+        },
+        {
+          "french": "presque tous les jours",
+          "persian": "تقریباً هر روز"
+        },
+        {
+          "french": "sous la pluie",
+          "persian": "زیر باران"
+        },
+        {
+          "french": "avoir mal au genou",
+          "persian": "زانو درد داشتن"
+        },
+        {
+          "french": "venir chercher quelqu’un",
+          "persian": "دنبال کسی آمدن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک خاطره، می‌توانید اول با «un jour» به یک روز خاص اشاره کنید، بعد بگویید مشغول چه کاری بودید و چه اتفاقی افتاد.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.4.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, il était bleu.",
+            "prompt": {
+              "fa": "اولین دوچرخهٔ زوئه چه رنگی بود؟"
+            },
+            "options": {
+              "o1": "سبز",
+              "o2": "آبی",
+              "o3": "قرمز"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "il était bleu",
+            "feedback": {
+              "fa": "«Bleu» یعنی آبی. دوچرخهٔ زوئه آبی بود."
+            },
+            "distractorFeedback": {
+              "o1": "برای سبز می‌گوییم «vert».",
+              "o3": "برای قرمز می‌گوییم «rouge»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, mon père est venu me chercher en voiture.",
+            "prompt": {
+              "fa": "پدر زوئه با چه وسیله‌ای دنبالش آمد؟"
+            },
+            "options": {
+              "o1": "با دوچرخه",
+              "o2": "با موتور",
+              "o3": "با ماشین"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en voiture",
+            "feedback": {
+              "fa": "زوئه می‌گوید پدرش با ماشین آمد دنبالش."
+            },
+            "distractorFeedback": {
+              "o1": "«À vélo» یعنی با دوچرخه. زوئه در جواب از ماشین حرف می‌زند.",
+              "o2": "«En voiture» یعنی با ماشین."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Un jour, ___ sous la pluie quand je suis tombée.",
+            "prompt": {
+              "fa": "برای کاری که هنگام زمین خوردن در جریان بود، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "je roulais",
+              "o2": "je roule",
+              "o3": "j’ai roulé"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ sous la pluie",
+            "feedback": {
+              "fa": "«Roulais» صورت گذشتهٔ استمراریِ «rouler» با «je» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Je roule» زمان حال است و نمی‌گوید آن موقع مشغول چه کاری بود.",
+              "o3": "«J’ai roulé» زمان گذشتهٔ مرکب است. اینجا زوئه می‌گوید موقع افتادن مشغول چه کاری بود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.4.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.4.q4",
+            "sentence": "Tu es rentrée à vélo ?",
+            "tokens": [
+              "rentrée",
+              "vélo",
+              "es",
+              "?",
+              "à",
+              "Tu"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها پرسش «با دوچرخه به خانه برگشتی؟» را بسازید. از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 4,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "adjectifs-possessifs",
+        "accord-adjectif",
+        "interrogation",
+        "verbes-pronominaux",
+        "pronoms-cod-coi",
+        "articles",
+        "prepositions-de-lieu",
+        "date-et-heure",
+        "nombres",
+        "present",
+        "tout",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "«Je roulais» در گذشتهٔ استمراری است و می‌گوید زوئه آن موقع داشت رکاب می‌زد. «Je suis tombée» در گذشتهٔ مرکب است و اتفاقی را بیان می‌کند که همان موقع افتاد.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "گذشتهٔ مرکبِ «tomber» با فعل کمکی «être» ساخته می‌شود. چون فاعلِ جمله زوئه است، اسم مفعول به شکل مؤنث «tombée» می‌آید.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1527 @@
+Reading additional input from stdin...
+OpenAI Codex v0.169.0
+--------
+workdir: /Users/ziaee/git/zabankhan
+model: gpt-6.2-sol
+provider: caveman
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a22839-a678-7703-ba48-7e7966dc2fb7
+--------
+user
+Read-only independent content review (round 2). Do not edit files. Review /private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u4.json (French A2 unit) per plan §10.3 and §10.6 in /Users/ziaee/git/zabankhan/docs/LEARNING-TAB-PLAN.md: French correct, natural, A2 (nothing above); unit grammar target correct; Persian translations/meanings/notes/tips accurate and natural; each question has exactly one correct answer, distractors consistent, prompt does not give away the answer by form; quoted text matches turns; note ids exist at A1/A2 in composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json; speaker gender agreement. Report ONLY real errors (no style preferences) with exact replacement text. Last line exactly: VERDICT: PASS or VERDICT: REVISE.
+warning: loading hooks from both /Users/ziaee/.codex/hooks.json and /Users/ziaee/.codex/config.toml; prefer a single representation for this layer
+codex
+I’ll read the unit, the two plan sections, and the grammar-note catalog, then check each turn and question against them.
+exec
+/bin/zsh -lc 'head -65 composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json' in /Users/ziaee/git/zabankhan
+exec
+/bin/zsh -lc 'cat /private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u4.json' in /Users/ziaee/git/zabankhan
+exec
+/bin/zsh -lc "rg -n '"'^#{1,6} .*10'"\\.[36]|"'^#{1,6} .*10'"\\.' docs/LEARNING-TAB-PLAN.md" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "accord-adjectif",
+      "group": "basics",
+      "level": "A1",
+      "titleFr": "L'accord et la place de l'adjectif",
+      "titleFa": "هماهنگی و جای صفت",
+      "aliasesFr": [
+        "accord de l'adjectif",
+        "adjectif féminin",
+        "adjectif pluriel",
+        "place de l'adjectif",
+        "bel nouvel vieil"
+      ],
+      "aliasesFa": [
+        "هماهنگی صفت",
+        "تطابق صفت",
+        "صفت مؤنث",
+        "جای صفت",
+        "صفت قبل یا بعد از اسم"
+      ],
+      "related": [
+        "genre-et-nombre",
+        "articles",
+        "comparatif-superlatif",
+        "adverbes",
+        "tout",
+        "place-et-sens-adjectif",
+        "bon-vs-bien"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "صفت در جنس و عدد با اسمش هماهنگ می‌شود: معمولاً `e` برای مؤنث و `s` برای جمع می‌گیرد. بیشتر صفت‌ها بعد از اسم می‌آیند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "هماهنگی هم وقتی صفت کنار اسم است لازم است و هم وقتی بعد از فعل être می‌آید. «او خوشحال است» برای یک زن شکل مؤنث صفت را می‌خواهد."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "nom + adjectif",
+            "adjectif masculin + e = féminin",
+            "adjectif singulier + s = pluriel"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "صفت در جنس و عدد با اسم هماهنگ می‌شود؛ شکل مؤنث معمولاً با افزودن e و شکل جمع معمولاً با افزودن s ساخته می‌شود."
+            }
+          ]
+        },
+
+ succeeded in 0ms:
+178:## 10. Content production and QA
+182:### 10.1 Source and curriculum policy
+190:### 10.2 Risk and authoring process
+198:### 10.3 Three independent reviews for LLM-produced content
+208:### 10.4 Metadata, states and release
+212:### 10.5 Failure cases and scaling
+218:### 10.6 Lesson content checklist for Luna
+
+ succeeded in 0ms:
+{
+  "lessons": [
+    {
+      "id": "fr.a2.enfance.1",
+      "targetLanguage": "fr",
+      "titleFr": "Après l’école",
+      "objectiveFr": "Parler de ses habitudes après l’école.",
+      "turns": [
+        {
+          "id": "enfance1_1",
+          "speaker": "Lina",
+          "french": "Qu’est-ce que tu faisais après l’école quand tu étais petit ?",
+          "persian": "وقتی بچه بودی، بعد از مدرسه چه‌کار می‌کردی؟"
+        },
+        {
+          "id": "enfance1_2",
+          "speaker": "Hugo",
+          "french": "Le lundi, je jouais au foot avec mon frère.",
+          "persian": "دوشنبه‌ها با برادرم فوتبال بازی می‌کردم."
+        },
+        {
+          "id": "enfance1_3",
+          "speaker": "Lina",
+          "french": "Vous jouiez dans la cour de l’école ?",
+          "persian": "توی حیاط مدرسه بازی می‌کردید؟"
+        },
+        {
+          "id": "enfance1_4",
+          "speaker": "Hugo",
+          "french": "Non, on jouait au parc, près de chez nous.",
+          "persian": "نه، توی پارک نزدیک خانه‌مان بازی می‌کردیم."
+        },
+        {
+          "id": "enfance1_5",
+          "speaker": "Lina",
+          "french": "Moi, le lundi, j’allais à la piscine avec ma sœur.",
+          "persian": "من دوشنبه‌ها با خواهرم به استخر می‌رفتم."
+        },
+        {
+          "id": "enfance1_6",
+          "speaker": "Hugo",
+          "french": "Et après la piscine, vous rentriez à la maison ?",
+          "persian": "بعد از استخر به خانه برمی‌گشتید؟"
+        },
+        {
+          "id": "enfance1_7",
+          "speaker": "Lina",
+          "french": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+          "persian": "نه، می‌رفتیم خانهٔ مادربزرگم و عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد."
+        },
+        {
+          "id": "enfance1_8",
+          "speaker": "Hugo",
+          "french": "Chez nous, c’était souvent du pain et de la confiture.",
+          "persian": "ما در خانه اغلب برای عصرانه نان و مربا می‌خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "après l’école",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "la cour de l’école",
+          "persian": "حیاط مدرسه"
+        },
+        {
+          "french": "près de chez nous",
+          "persian": "نزدیک خانه‌مان"
+        },
+        {
+          "french": "rentrer à la maison",
+          "persian": "به خانه برگشتن"
+        },
+        {
+          "french": "prendre le goûter",
+          "persian": "عصرانه خوردن"
+        },
+        {
+          "french": "du chocolat chaud",
+          "persian": "شکلات داغ"
+        }
+      ],
+      "usageNoteFa": "برای شروع یک خاطره می‌توانید بگویید «Quand j’étais petit» یا «Quand j’étais petite»، یعنی «وقتی بچه بودم». بعد بگویید چه کاری را معمولاً انجام می‌دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.1.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on jouait au parc, près de chez nous.",
+            "prompt": {
+              "fa": "اوگو و برادرش کجا فوتبال بازی می‌کردند؟"
+            },
+            "options": {
+              "o1": "در پارک نزدیک خانه",
+              "o2": "در حیاط مدرسه",
+              "o3": "در زمین کنار استخر"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "au parc",
+            "feedback": {
+              "fa": "اوگو می‌گوید که در پارک نزدیک خانه‌شان بازی می‌کردند."
+            },
+            "distractorFeedback": {
+              "o2": "لینا حیاط مدرسه را حدس می‌زند و اوگو جوابش را با «Non» شروع می‌کند.",
+              "o3": "لینا و خواهرش به استخر می‌رفتند. اوگو و برادرش در پارک بازی می‌کردند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "du chocolat chaud.",
+            "prompt": {
+              "fa": "مادربزرگ لینا برای عصرانه چه آماده می‌کرد؟"
+            },
+            "options": {
+              "o1": "شیر گرم",
+              "o2": "چای شیرین",
+              "o3": "شکلات داغ"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "du chocolat chaud",
+            "feedback": {
+              "fa": "مادربزرگ لینا شکلات داغ درست می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Chocolat chaud» یعنی شکلات داغ.",
+              "o2": "در جمله از شکلات داغ صحبت می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Le lundi, je ___ au foot avec mon frère.",
+            "prompt": {
+              "fa": "برای بیان عادت گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "jouerai",
+              "o2": "jouais",
+              "o3": "joue"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je ___ au foot",
+            "feedback": {
+              "fa": "«Jouais» صورت گذشتهٔ استمراریِ «jouer» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Jouerai» زمان آینده است.",
+              "o3": "«Joue» با «je» زمان حال است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.1.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.1.q4",
+            "sentence": "Elle préparait du chocolat chaud.",
+            "tokens": [
+              "du",
+              "préparait",
+              "chaud.",
+              "Elle",
+              "chocolat"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «او شکلات داغ درست می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 1,
+      "grammarNoteIds": [
+        "imparfait",
+        "date-et-heure",
+        "pronom-on",
+        "articles",
+        "prepositions-de-lieu",
+        "adjectifs-possessifs",
+        "interrogation",
+        "accord-adjectif",
+        "tu-vs-vous",
+        "present",
+        "futur"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای گفتن عادت‌های گذشته از گذشتهٔ استمراری («imparfait») استفاده می‌کنیم. در این زمان، «jouer» با «je» به صورت «jouais» و با «on» به صورت «jouait» می‌آید.",
+          "examplesFr": [
+            "Le lundi, je jouais au foot avec mon frère.",
+            "Non, on jouait au parc, près de chez nous."
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "وقتی از یک عادت هفتگی حرف می‌زنیم، «le lundi» یعنی «دوشنبه‌ها».",
+          "examplesFr": [
+            "Moi, le lundi, j’allais à la piscine avec ma sœur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.2",
+      "targetLanguage": "fr",
+      "titleFr": "Notre ancien appartement",
+      "objectiveFr": "Décrire son logement et son quartier quand on était enfant.",
+      "turns": [
+        {
+          "id": "enfance2_1",
+          "speaker": "Amir",
+          "french": "Tu habitais où quand tu étais petite ?",
+          "persian": "وقتی بچه بودی، کجا زندگی می‌کردی؟"
+        },
+        {
+          "id": "enfance2_2",
+          "speaker": "Inès",
+          "french": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+          "persian": "بالای یک نانوایی، نزدیک مدرسه زندگی می‌کردم."
+        },
+        {
+          "id": "enfance2_3",
+          "speaker": "Amir",
+          "french": "L’appartement était grand ?",
+          "persian": "آپارتمان بزرگ بود؟"
+        },
+        {
+          "id": "enfance2_4",
+          "speaker": "Inès",
+          "french": "Non, il était petit. J’avais une petite chambre. Je la partageais avec ma sœur.",
+          "persian": "نه، کوچک بود. من و خواهرم یک اتاق کوچک مشترک داشتیم."
+        },
+        {
+          "id": "enfance2_5",
+          "speaker": "Amir",
+          "french": "Il y avait un jardin derrière l’immeuble ?",
+          "persian": "پشت ساختمان باغچه‌ای بود؟"
+        },
+        {
+          "id": "enfance2_6",
+          "speaker": "Inès",
+          "french": "Il n’y avait pas de jardin. Mais il y avait des arbres devant l’immeuble.",
+          "persian": "باغچه‌ای نبود. ولی جلوی ساختمان چند درخت بود."
+        },
+        {
+          "id": "enfance2_7",
+          "speaker": "Amir",
+          "french": "Et tu aimais ce quartier ?",
+          "persian": "محله را دوست داشتی؟"
+        },
+        {
+          "id": "enfance2_8",
+          "speaker": "Inès",
+          "french": "Oui, j’aimais surtout l’odeur du pain chaud le matin.",
+          "persian": "آره، به‌خصوص صبح‌ها از بوی نان داغ خوشم می‌آمد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "au-dessus de",
+          "persian": "بالایِ"
+        },
+        {
+          "french": "une boulangerie",
+          "persian": "نانوایی"
+        },
+        {
+          "french": "une chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "un immeuble",
+          "persian": "ساختمان چندطبقه"
+        },
+        {
+          "french": "un quartier",
+          "persian": "محله"
+        },
+        {
+          "french": "l’odeur du pain chaud",
+          "persian": "بوی نان داغ"
+        }
+      ],
+      "usageNoteFa": "وقتی از خانهٔ دوران کودکی‌تان حرف می‌زنید، می‌توانید اول بگویید کجا زندگی می‌کردید و بعد اتاق‌ها یا اطراف ساختمان را توصیف کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.2.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+            "prompt": {
+              "fa": "خانهٔ اینس بالای چه جایی بود؟"
+            },
+            "options": {
+              "o1": "یک داروخانه",
+              "o2": "یک نانوایی",
+              "o3": "یک کتاب‌فروشی"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "au-dessus d’une boulangerie",
+            "feedback": {
+              "fa": "اینس می‌گوید بالای یک نانوایی زندگی می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Boulangerie» یعنی نانوایی.",
+              "o3": "در جمله به یک نانوایی اشاره می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Mais il y avait des arbres devant l’immeuble.",
+            "prompt": {
+              "fa": "جلوی ساختمان چه چیزی بود؟"
+            },
+            "options": {
+              "o1": "چند درخت",
+              "o2": "چند نیمکت",
+              "o3": "چند گلدان"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "des arbres devant l’immeuble",
+            "feedback": {
+              "fa": "جلوی ساختمان چند درخت بود."
+            },
+            "distractorFeedback": {
+              "o2": "«Des arbres» یعنی چند درخت.",
+              "o3": "اینس می‌گوید که جلوی ساختمان درخت بود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "J’___ une petite chambre.",
+            "prompt": {
+              "fa": "برای توصیف وضعیت خانه در گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "ai",
+              "o2": "aurai",
+              "o3": "avais"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "J’___ une petite chambre",
+            "feedback": {
+              "fa": "«Avais» صورت گذشتهٔ استمراریِ «avoir» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ai» با «je» زمان حال است.",
+              "o2": "«Aurai» زمان آینده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.2.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.2.q4",
+            "sentence": "Je la partageais avec ma sœur.",
+            "tokens": [
+              "avec",
+              "sœur.",
+              "la",
+              "Je",
+              "ma",
+              "partageais"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جمله‌ای بسازید که بگوید «آن اتاق بین من و خواهرم مشترک بود». از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 2,
+      "grammarNoteIds": [
+        "imparfait",
+        "negation",
+        "articles",
+        "prepositions-de-lieu",
+        "accord-adjectif",
+        "interrogation",
+        "date-et-heure",
+        "pronoms-cod-coi",
+        "adjectifs-possessifs",
+        "present",
+        "futur"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. «Il était petit» اندازهٔ آپارتمان را می‌گوید و «il y avait» یعنی چیزی در آنجا وجود داشت.",
+          "examplesFr": [
+            "Non, il était petit.",
+            "Mais il y avait des arbres devant l’immeuble."
+          ]
+        },
+        {
+          "noteId": "negation",
+          "tipFa": "برای گفتن اینکه جایی باغچه‌ای نبود، می‌گوییم «il n’y avait pas de jardin». در این جمله، «un jardin» پس از منفی‌شدن به «de jardin» تبدیل می‌شود.",
+          "examplesFr": [
+            "Il y avait un jardin derrière l’immeuble ?",
+            "Il n’y avait pas de jardin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le gâteau du dimanche",
+      "objectiveFr": "Distinguer une habitude et un événement dans un souvenir.",
+      "turns": [
+        {
+          "id": "enfance3_1",
+          "speaker": "Adam",
+          "french": "Cette photo, c’est chez ta grand-mère ?",
+          "persian": "این عکس را در خانهٔ مادربزرگت گرفته‌اند؟"
+        },
+        {
+          "id": "enfance3_2",
+          "speaker": "Maya",
+          "french": "Oui. Le dimanche, on préparait un gâteau ensemble.",
+          "persian": "آره. یکشنبه‌ها با هم کیک درست می‌کردیم."
+        },
+        {
+          "id": "enfance3_3",
+          "speaker": "Adam",
+          "french": "Vous faisiez toujours le même gâteau ?",
+          "persian": "همیشه یک جور کیک درست می‌کردید؟"
+        },
+        {
+          "id": "enfance3_4",
+          "speaker": "Maya",
+          "french": "Oui, on faisait un gâteau au yaourt. Ma grand-mère ajoutait des pommes.",
+          "persian": "آره، کیک ماست درست می‌کردیم. مادربزرگم به آن سیب اضافه می‌کرد."
+        },
+        {
+          "id": "enfance3_5",
+          "speaker": "Adam",
+          "french": "Et sur la photo, pourquoi tu as du chocolat sur les mains ?",
+          "persian": "پس چرا توی عکس روی دست‌هایت شکلات هست؟"
+        },
+        {
+          "id": "enfance3_6",
+          "speaker": "Maya",
+          "french": "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire.",
+          "persian": "آن روز برای تولدش کیک شکلاتی درست کردم."
+        },
+        {
+          "id": "enfance3_7",
+          "speaker": "Adam",
+          "french": "Elle a aimé le gâteau ?",
+          "persian": "از کیک خوشش آمد؟"
+        },
+        {
+          "id": "enfance3_8",
+          "speaker": "Maya",
+          "french": "Oui ! Elle a pris deux parts.",
+          "persian": "آره! دو تکه برداشت."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "ensemble",
+          "persian": "با هم"
+        },
+        {
+          "french": "un gâteau au yaourt",
+          "persian": "کیک ماست"
+        },
+        {
+          "french": "ajouter",
+          "persian": "اضافه کردن"
+        },
+        {
+          "french": "ce jour-là",
+          "persian": "آن روز"
+        },
+        {
+          "french": "un anniversaire",
+          "persian": "تولد"
+        },
+        {
+          "french": "une part de gâteau",
+          "persian": "یک تکه کیک"
+        }
+      ],
+      "usageNoteFa": "اگر می‌خواهید در میان عادت‌های گذشته از یک روز خاص حرف بزنید، می‌توانید از «ce jour-là» به معنی «آن روز» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.3.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, on faisait un gâteau au yaourt.",
+            "prompt": {
+              "fa": "مایا و مادربزرگش معمولاً چه کیکی درست می‌کردند؟"
+            },
+            "options": {
+              "o1": "کیک شکلاتی",
+              "o2": "کیک لیمویی",
+              "o3": "کیک ماست"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "un gâteau au yaourt",
+            "feedback": {
+              "fa": "یکشنبه‌ها کیک ماست درست می‌کردند."
+            },
+            "distractorFeedback": {
+              "o1": "مایا کیک شکلاتی را برای تولد مادربزرگش درست کرد.",
+              "o2": "«Au yaourt» یعنی با ماست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui ! Elle a pris deux parts.",
+            "prompt": {
+              "fa": "مادربزرگ چند تکه از کیک برداشت؟"
+            },
+            "options": {
+              "o1": "دو تکه",
+              "o2": "سه تکه",
+              "o3": "چهار تکه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "deux parts",
+            "feedback": {
+              "fa": "مادربزرگ دو تکه کیک برداشت."
+            },
+            "distractorFeedback": {
+              "o2": "«Deux» یعنی دو.",
+              "o3": "برای چهار می‌گوییم «quatre»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ce jour-là, ___ un gâteau au chocolat pour son anniversaire.",
+            "prompt": {
+              "fa": "برای گفتن اینکه مایا در آن روز خاص چه کرد، فعل را در زمان گذشتهٔ مرکب بگذارید."
+            },
+            "options": {
+              "o1": "je faisais",
+              "o2": "j’ai fait",
+              "o3": "je vais faire"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ un gâteau",
+            "feedback": {
+              "fa": "در «j’ai fait»، «ai» صورت زمان حالِ فعل کمکی «avoir» است و «fait» اسم مفعولِ «faire» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Je faisais» زمان گذشتهٔ استمراری است و می‌تواند کاری را توصیف کند که در جریان بود.",
+              "o3": "«Je vais faire» آیندهٔ نزدیک است و به کاری اشاره می‌کند که هنوز انجام نشده است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.3.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.3.q4",
+            "sentence": "Ma grand-mère ajoutait des pommes.",
+            "tokens": [
+              "pommes.",
+              "des",
+              "grand-mère",
+              "Ma",
+              "ajoutait"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «مادربزرگم سیب اضافه می‌کرد» را بسازید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 3,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "date-et-heure",
+        "demonstratifs",
+        "pronom-on",
+        "articles",
+        "adjectifs-possessifs",
+        "interrogation",
+        "futur",
+        "tu-vs-vous",
+        "deja-encore-toujours",
+        "nombres"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای بیان کاری که یکشنبه‌ها تکرار می‌شد، از گذشتهٔ استمراری استفاده می‌کنیم. «On préparait» در اینجا یعنی «درست می‌کردیم».",
+          "examplesFr": [
+            "Le dimanche, on préparait un gâteau ensemble."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "مایا برای گفتن اینکه آن روز خاص چه کرد، از گذشتهٔ مرکب («passé composé») استفاده می‌کند. «J’ai fait» یعنی «درست کردم».",
+          "examplesFr": [
+            "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.enfance.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une chute à vélo",
+      "objectiveFr": "Décrire ce qu’on faisait quand un événement est arrivé.",
+      "turns": [
+        {
+          "id": "enfance4_1",
+          "speaker": "Noé",
+          "french": "Tu te souviens de ton premier vélo ?",
+          "persian": "اولین دوچرخه‌ات یادت هست؟"
+        },
+        {
+          "id": "enfance4_2",
+          "speaker": "Zoé",
+          "french": "Oui, il était bleu. Je faisais du vélo presque tous les jours.",
+          "persian": "آره، آبی بود. تقریباً هر روز دوچرخه‌سواری می‌کردم."
+        },
+        {
+          "id": "enfance4_3",
+          "speaker": "Noé",
+          "french": "Même quand il pleuvait ?",
+          "persian": "حتی وقتی باران می‌بارید؟"
+        },
+        {
+          "id": "enfance4_4",
+          "speaker": "Zoé",
+          "french": "Parfois, oui. Un jour, je roulais sous la pluie quand je suis tombée.",
+          "persian": "بعضی وقت‌ها، آره. یک روز داشتم زیر باران رکاب می‌زدم که افتادم."
+        },
+        {
+          "id": "enfance4_5",
+          "speaker": "Noé",
+          "french": "Tu as eu mal ?",
+          "persian": "دردت گرفت؟"
+        },
+        {
+          "id": "enfance4_6",
+          "speaker": "Zoé",
+          "french": "Oui, un peu. J’avais mal au genou.",
+          "persian": "آره، کمی. زانویم درد می‌کرد."
+        },
+        {
+          "id": "enfance4_7",
+          "speaker": "Noé",
+          "french": "Tu es rentrée à vélo ?",
+          "persian": "با دوچرخه به خانه برگشتی؟"
+        },
+        {
+          "id": "enfance4_8",
+          "speaker": "Zoé",
+          "french": "Non, mon père est venu me chercher en voiture.",
+          "persian": "نه، پدرم با ماشین آمد دنبالم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "se souvenir de",
+          "persian": "به یاد داشتن"
+        },
+        {
+          "french": "faire du vélo",
+          "persian": "دوچرخه‌سواری کردن"
+        },
+        {
+          "french": "presque tous les jours",
+          "persian": "تقریباً هر روز"
+        },
+        {
+          "french": "sous la pluie",
+          "persian": "زیر باران"
+        },
+        {
+          "french": "avoir mal au genou",
+          "persian": "زانو درد داشتن"
+        },
+        {
+          "french": "venir chercher quelqu’un",
+          "persian": "دنبال کسی آمدن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک خاطره، می‌توانید اول با «un jour» به یک روز خاص اشاره کنید، بعد بگویید مشغول چه کاری بودید و چه اتفاقی افتاد.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.4.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, il était bleu.",
+            "prompt": {
+              "fa": "اولین دوچرخهٔ زوئه چه رنگی بود؟"
+            },
+            "options": {
+              "o1": "سبز",
+              "o2": "آبی",
+              "o3": "قرمز"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "il était bleu",
+            "feedback": {
+              "fa": "«Bleu» یعنی آبی. دوچرخهٔ زوئه آبی بود."
+            },
+            "distractorFeedback": {
+              "o1": "برای سبز می‌گوییم «vert».",
+              "o3": "برای قرمز می‌گوییم «rouge»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, mon père est venu me chercher en voiture.",
+            "prompt": {
+              "fa": "پدر زوئه با چه وسیله‌ای دنبالش آمد؟"
+            },
+            "options": {
+              "o1": "با دوچرخه",
+              "o2": "با موتور",
+              "o3": "با ماشین"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en voiture",
+            "feedback": {
+              "fa": "زوئه می‌گوید پدرش با ماشین آمد دنبالش."
+            },
+            "distractorFeedback": {
+              "o1": "«À vélo» یعنی با دوچرخه. زوئه در جواب از ماشین حرف می‌زند.",
+              "o2": "«En voiture» یعنی با ماشین."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Un jour, ___ sous la pluie quand je suis tombée.",
+            "prompt": {
+              "fa": "برای کاری که هنگام زمین خوردن در جریان بود، فعل را در زمان گذشتهٔ استمراری بگذارید."
+            },
+            "options": {
+              "o1": "je roulais",
+              "o2": "je roule",
+              "o3": "j’ai roulé"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ sous la pluie",
+            "feedback": {
+              "fa": "«Roulais» صورت گذشتهٔ استمراریِ «rouler» با «je» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Je roule» زمان حال است و نمی‌گوید آن موقع مشغول چه کاری بود.",
+              "o3": "«J’ai roulé» زمان گذشتهٔ مرکب است. اینجا زوئه می‌گوید موقع افتادن مشغول چه کاری بود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.4.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.4.q4",
+            "sentence": "Tu es rentrée à vélo ?",
+            "tokens": [
+              "rentrée",
+              "vélo",
+              "es",
+              "?",
+              "à",
+              "Tu"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها پرسش «با دوچرخه به خانه برگشتی؟» را بسازید. از فاعل شروع کنید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 4,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "adjectifs-possessifs",
+        "accord-adjectif",
+        "interrogation",
+        "verbes-pronominaux",
+        "pronoms-cod-coi",
+        "articles",
+        "prepositions-de-lieu",
+        "date-et-heure",
+        "nombres",
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "«Je roulais» در گذشتهٔ استمراری است و می‌گوید زوئه آن موقع داشت رکاب می‌زد. «Je suis tombée» در گذشتهٔ مرکب است و اتفاقی را بیان می‌کند که همان موقع افتاد.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "گذشتهٔ مرکبِ «tomber» با فعل کمکی «être» ساخته می‌شود. چون فاعلِ جمله زوئه است، اسم مفعول به شکل مؤنث «tombée» می‌آید.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+exec
+/bin/zsh -lc "sed -n '178,270p' docs/LEARNING-TAB-PLAN.md; rg -n 'fr.a2.u4|enfance|imparfait' docs/LEARNING-TAB-PLAN.md" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+## 10. Content production and QA
+
+The owner is an independent developer and French learner; no teacher, native-speaker reviewer or external tester is guaranteed. This process does not certify linguistic accuracy. Runtime remains offline-first and LLM-free. Publication scope is A1–B2; keep C1/C2 representable in schemas but do not author or publish those levels without a later scope decision.
+
+### 10.1 Source and curriculum policy
+
+Use a source-first strategy: (1) existing educational materials and authentic texts with compatible, verified redistribution rights; (2) links and bibliographic mappings to external books, magazines, courses, audio and video with original complementary activities; (3) independently authored or grounded LLM-assisted work only to fill documented coverage gaps. Commercial textbooks such as Édito, Grammaire/Vocabulaire/Phonétique progressive and Grammaire en dialogues are references for progression, not redistribution sources without permission. Candidate research sources include TV5MONDE Apprendre, RFI Le français facile, Le Point du FLE, Vikidia, Wikinews, Wikisource, open FLE courseware and public-domain periodicals. Candidate references/datasets (not yet audited) include Inventaire linguistique des contenus clés des niveaux du CECRL, OQLF, Académie française, CNRTL, FLELex, Lexique 3, Wiktionary, Tatoeba, Universal Dependencies and Common Voice. Public access does not grant redistribution rights.
+
+Maintain an acquisition inventory with language, level estimate, skill, topic, format, quality, exact license/version, attribution, adaptation/translation/redistribution rights, access method, link stability, offline availability and coverage gaps. Check rights item by item where they differ. Do not scrape or cache restricted material. Mark link-only activities as online and exclude them from offline-completeness claims. Authentic texts still need lexical/syntactic load, topic, length and objective checks. Use original questions with evidence spans; do not put protected passages in prompts or packs without permission. Record source type (`licensed_reuse`, `link_only`, `original`, `adapted`, `generated`), source ID/title/URL/edition/section/access date/license/permitted use; retain only allowed excerpts. Verify claims against the actual source and block conflicts or unsupported claims.
+
+Keep French as the canonical target content and Persian (`fa`) as the required instructional locale. UI locale is separate; English instructional translations are optional later. Store target text, explanations, instructions, translations and feedback against stable IDs; never substitute English silently for missing Persian. Map each concept to a measurable outcome, CEFR range, prerequisites, rule scope, exceptions, register, contrasts, common errors and exercise objectives. A reference packet contains verified claims with source locators, approved examples/licensed data, ambiguity and prohibited assumptions. Do not generate beyond the packet. Lessons should include explanation, examples, contrasts, common mistakes, guided and independent practice, transfer, assessment and review. Production tasks remain self-assessed unless a reliable deterministic key exists.
+
+### 10.2 Risk and authoring process
+
+- **Low risk:** deterministic inflection/gender/spelling from verified licensed lexical data, constrained transformations of approved sentences, approved-text dictation and explicit form instructions. Validate exceptions and accepted variants. Enumerate valid ordering alternatives or reject the item.
+- **Medium risk:** contextual grammar choice, translation, reading comprehension, vocabulary senses and short original dialogues. Require source-grounded explanations, independent solution, ambiguity review and owner review; prefer evidence spans.
+- **High risk:** subtle register, idioms, advanced grammar, open translation, exam scoring and pronunciation judgments. Keep as draft or defer until evidence/expertise is sufficient. Never score open responses as proven proficiency or market synthetic TTS as exam audio.
+
+Generate small batches (10–20 items), prefer deterministic templates to unconstrained output, tag shared stimuli and do not count derivative activities as separate mastery evidence. Pipeline: (1) curate source/reference packet and exact rights; (2) generate structured draft with objective, answer, rationale, distractor rationale, accepted variants and evidence; (3) blind solver sees no key/rationale and records answer/uncertainty; (4) adversarial reviewer checks alternative answers, ambiguity, unnatural language, explanations, translation, level and unsupported claims; use another model family where practical, and block on disagreement/uncertainty; (5) deterministic checks cover schema, IDs, references, cycles, answer/options, normalization, duplicates, evidence, locales, rights and pack integrity; tools are advisory and never silently correct; (6) owner performs source-assisted review of every pilot item and learner usability, records uncertainty, and quarantines anything unverifiable; (7) CI publishes only eligible items with manifest, QA report and immutable pack. Feedback follows versioned releases. Model calls are optional maintainer-side only, without app keys or user data; record model/prompt/reference-packet version and hash as permitted, cache runs, cap budget, support dry-run/manual authoring.
+
+### 10.3 Three independent reviews for LLM-produced content
+
+Every LLM-generated or materially edited educational item (including explanations, translations, examples, keys, distractors, feedback and adaptations) must pass three documented reviews on the same final content hash before approval. Generation does not count as review:
+
+1. Blind correctness review: independently solve and check linguistic claims against real references.
+2. Adversarial review: search for valid alternatives, ambiguity, grammar/usage errors, unnatural wording and unsupported claims.
+3. Pedagogical/final source review: verify level, objective, explanation, translation, source fidelity, suitability and final answer.
+
+Use isolated contexts and different model families where practical; the same family is not independent expertise. Record reviewer/model/version, rubric, findings, verdict and exact content hash. Any material edit resets all reviews. Missing evidence, unresolved disagreement or a failed review blocks publication. Deterministic checks and owner approval are additional gates, not substitutes. Triple model review reduces risk but does not prove accuracy. CI must reject absent, stale or failed reviews. No external teacher is assumed.
+
+### 10.4 Metadata, states and release
+
+Each item records stable ID/revision, concept/skill, level estimate, stimulus ID, objective, sources, provenance, license, generation method, answer specification, feedback, locale, risk tier, validation evidence, reviewer role/date, content hash and status. States: `draft` → `machine_validated` → `owner_reviewed` → `approved_for_pilot`; `expert_reviewed` is optional and never inferred. Rejected/quarantined content is excluded. Material edits invalidate approval and checks. Machine-only material stays in development fixtures, not public packs. Pilot release requires verified rights, passing checks, independent solution/ambiguity review when generated, owner approval and no unresolved findings. High-risk items require stronger evidence or are deferred. Label the public pilot experimental, not professionally certified. Include an item-level report route without automatic personal-data collection; quarantine known defects, publish corrected versions, preserve progress and invalidate affected scores when needed. LLM-derived descriptions follow the same applicable review policy.
+
+### 10.5 Failure cases and scaling
+
+“Quand tu arriveras, je ___ mon travail” allows both *terminerai* and *aurai terminé* without more chronology; reject it unless context makes one answer unique. A controlled form item can say “Complétez au futur antérieur : D’ici vendredi, nous ___ la rédaction du rapport.” with *aurons terminé*, but it tests form recognition, not spontaneous tense choice. Check wrong keys, multiple valid choices, malformed elision, accents/apostrophes, wrong translations, unsupported citations, distractors, repeated-stimulus leakage and level mismatch.
+
+Start with 3–5 concepts and 30–50 checked items, one short reading and one listening activity. Expand toward 20 concepts, 200 grammar items, 10 readings, 50 comprehension questions, 10 listening activities and 50 vocabulary exercises only as review capacity allows. Keep a held-out set and known-defective fixtures. Track defect detection by category, false rejection, unresolved disagreement, cost per approved item and owner review minutes. Synthetic defects do not prove real-world accuracy; do not tune and score on the same examples or claim numerical accuracy without independent evidence. Reduce volume when review backlog grows. At two minutes per item, 200 items need about 6.7 hours, and 2,000 need about 66.7 hours, excluding research and lesson writing.
+
+### 10.6 Lesson content checklist for Luna
+
+Every dialogue lesson needs, besides turns, vocabulary, usage note and comprehension, fill-in and reorder questions:
+
+- 1–2 `grammarTips` (up to 3 for longer texts), each with a short Persian `tipFa` and 1+ French `examplesFr`. Tie each tip to an existing grammar note through `noteId`.
+- `grammarNoteIds` listing every related grammar note of the lesson.
+- 1–3 grammar practice questions with `"skill": "grammar"` (choice, fill-in or reorder) on the point the tips teach, next to the normal comprehension questions.
+- Read `composeApp/src/commonMain/composeResources/files/<lang>/grammar/notes.json` first and pick ids from it. Never invent a note id; `validate_dialogues.py` rejects unknown ids.
+- The three independent review passes of §10.3 still apply, including the tips and grammar questions.
+
+## 11. Unified roadmap and acceptance gates
+
+The three paths in §2 are product destinations, not three separate projects or plans. They share the same lesson format, content catalog, exercises, learner progress, reader and download system. The resource library in §4.1 supplies optional source material across the paths. Work proceeds through these shared phases; a phase is complete only when its gate passes.
+
+| Phase | State | Scope and deliverable | Exit gate |
+| --- | --- | --- | --- |
+| **0. Foundation** | **In progress** | Learn entry point, navigation, shared reader/dictionary/TTS/Leitner reuse, content and rights policy, common content contract, Android/iOS audit. | One approved architecture and content contract; supported flows and platform gaps documented; no duplicate download or review system. |
+| **1. A1 learning prototype** | **In progress** | Finish the three original A1 dialogue lessons as a polished, downloadable sample: readable Markdown, model translation loaded on demand from cache, speech that omits speaker names, vocabulary review, exercises and lesson illustrations. Validate the resource browser with rights-cleared link-only entries. | Owner reviews the experience on Android and iOS; lesson content passes the applicable review gates in §10; translation, speech, offline behavior and full-lesson download are verified; no draft is presented as approved content. |
+| **2. Structured course** | **Not started** | Turn the prototype contract into a coherent A1 course, then extend level by level through A2–B2. Organize units around communicative outcomes, with explanations, original texts, listening/reading, vocabulary, practice and a recap. Save progress and resume lessons. | One complete, reviewed A1 unit works offline on Android/iOS with persistent progress, deterministic exercises, RTL/accessibility checks and migration coverage. Add later levels only after the preceding level's content gate passes. |
+| **3. Personalized practice** | **Not started** | Let learners select a topic, skill or concept and build a manageable daily session from course content, due vocabulary, mistakes and selected goals. Add transparent concept-level review when there is enough attempt evidence. | Learners can choose a target, complete a mixed session, switch back to the structured course without losing progress, and understand why each activity was selected. Test due review, weak-topic selection and sparse/no-history cases. |
+| **4. Exam preparation** | **Not started** | After source and rights review, pilot one exam profile (choose TCF IRN or DELF B1/B2 based on demand). Add skill practice, official-format timed sections, strategy guidance and self-assessed speaking/writing rubrics. | Current format is checked against official sources; timed behavior and review pass tests; scores are labeled unofficial; no unverified prompt bank enters a release. |
+| **5. Content delivery and expansion** | **Not started** | Generalize `LanguageDataPacks` for versioned learning packs, atomic install/update/removal, integrity checks, offline use, backup/restore and a reviewed publication pipeline. Expand exam variants, A1–B2 coverage and instructional locales as review capacity permits. | Install/update/delete/corruption/rollback and restore pass on Android/iOS; pack sizes are measured; rights and content reports pass CI; learning progress survives updates. Additional languages or C1/C2 require a scope decision. |
+
+**Current focus is Phase 1.** Do not expand the content volume, add more exam variants or start the adaptive planner before its prototype gate passes. This keeps the next deliverable concrete and avoids building three disconnected experiences.
+
+Every phase uses the project verification gate: `:composeApp:assemblePlayDebug`, `:composeApp:testPlayDebugUnitTest`, `:composeApp:iosSimulatorArm64Test`, and `:composeApp:linkDebugFrameworkIosArm64` (include `:composeApp:assembleBazaarDebug` while that flavor remains supported). Device UI checks use the `.debug` package. Record the exact commands and outcomes against the phase being closed.
+
+Long-term indicative content targets are not commitments: 100 concepts, 2,000 exercises, 100 reading and 100 listening activities, 50 vocabulary sets and 10 mock exams. Expand only after quality and usage evidence.
+
+## 12. Testing and success metrics
+Unit tests: scoring, normalization, scheduler, graph, migration, schema compatibility. Integration: pack lifecycle, offline operation, dictionary lookup, Leitner save, backup restore, exam timing. UI: Android/iOS, RTL, dark mode, large text, interruption/resume, accessibility; emulator tests use the `.debug` package. Content: automated validation for every release, plus the owner's review of each new item and the limited tester's checks on the scope assigned to them. Measure locally (or opt-in only) lesson completion, return to practice, review completion, first-attempt accuracy on unseen items, download failures and installed size; no mandatory analytics or collection of personal study content. Compare learning outcomes cautiously; engagement is not proficiency.
+
+## 13. Non-goals and open decisions
+No full textbook replacement, no runtime LLM, chatbot, automatic free-text grading or mandatory account. No claim of official CEFR certification. The content repository already exists; initial implementation and draft fixtures may be committed to this branch; production asset migration is deferred. Owner decisions: delivery origin, licence, starter pack budget, first exam variant, supported locales, audio strategy and whether learning progress syncs. Technical estimates remain provisional; no schedule or staffing commitment yet.
+76:Suggested B1 sequence (illustrative): memories (passé composé / imparfait contrast); relationships (relative pronouns); work/study (reported speech); culture (conditional, including future-in-the-past); feelings (subjunctive); media (passive); environment (cause/consequence); travel (pluperfect); technology (concession); regrets (past conditional); future plans (future perfect); argumentation (connectors). A1 starts with introductions and basic transactions; A2 expands everyday autonomy; B2 emphasizes argumentation and nuanced comprehension; C1/C2 explicitly out of current content scope; schemas, level identifiers, navigation and pack contracts must support future additions without a runtime redesign.
+78:Example: « Avant le concert, j’espérais que ce serait une expérience inoubliable. » Explain the conditionnel présent as future-in-the-past (a future seen from a past viewpoint); contrast with the futur simple in direct speech (« J’espère que ce sera… ») and with the imparfait for simultaneity (« …que c’était… »); provide examples and contextual exercises. Saving banal, inoubliable, s’attendre à to vocabulary review is an explicit user action that reuses the existing save flow.
+100:| 4 | Se souvenir de l'enfance | Describe habits and situations in the past | Imparfait, contraste imparfait / passé composé (introduction) |
+123:Track per language: selected level, goals, completed activities, attempts, concept/skill evidence, review due dates, exam sessions and downloaded packs. Keep vocabulary scheduling in the existing 5-box Leitner system; concept/error review is separate but coordinated in the daily plan. Use transparent rules: prioritize due errors, then weak concepts with sufficient evidence, then the next eligible lesson; mix previously unseen items and spaced retrieval. Example intervals 1/3/7/14 days, reset to the first interval after an error. Show sample counts and recent first-attempt accuracy, not unsupported mastery percentages. A concept graph supports prerequisite remediation (futur simple stem and imparfait endings before conditional morphology; semantic use taught separately). Hard prerequisites must form an acyclic graph. Initial level self-selection; later a diagnostic by skill with stated uncertainty and no claims for untested speaking/writing.
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import json
+from pathlib import Path
+f=Path('/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u4.json')
+u=json.loads(f.read_text())
+notes={n['id']:n['level'] for n in json.loads(Path('composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json').read_text())['notes']}
+for l in u['lessons']:
+ print(l['id'], {k:notes.get(k) for k in l['grammarNoteIds']})
+ turns=[t['french'] for t in l['turns']]
+ if l['order']==3:
+  for t in l['turns']: print(t)
+ for tip in l['grammarTips']:
+  for s in tip['examplesFr']:
+   if not any(s in t for t in turns): print('TIP MISMATCH',repr(s))
+ for q in l['questions']:
+  c=q.get('exercise') or q.get('reorder')
+  s=c.get('stimulus') or c.get('sentence')
+  if '___' in s:
+   s=s.replace('___',c['options'][c['acceptedOptionIds'][0]])
+  if not any(s in t for t in turns): print('QUESTION MISMATCH',repr(s))
+PY" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+fr.a2.enfance.1 {'imparfait': 'A2', 'date-et-heure': 'A1', 'pronom-on': 'A1', 'articles': 'A1', 'prepositions-de-lieu': 'A1', 'adjectifs-possessifs': 'A1', 'interrogation': 'A1', 'accord-adjectif': 'A1', 'tu-vs-vous': 'A1', 'present': 'A1', 'futur': 'A2'}
+fr.a2.enfance.2 {'imparfait': 'A2', 'negation': 'A1', 'articles': 'A1', 'prepositions-de-lieu': 'A1', 'accord-adjectif': 'A1', 'interrogation': 'A1', 'date-et-heure': 'A1', 'pronoms-cod-coi': 'A2', 'adjectifs-possessifs': 'A1', 'present': 'A1', 'futur': 'A2'}
+fr.a2.enfance.3 {'imparfait': 'A2', 'passe-compose': 'A2', 'date-et-heure': 'A1', 'demonstratifs': 'A1', 'pronom-on': 'A1', 'articles': 'A1', 'adjectifs-possessifs': 'A1', 'interrogation': 'A1', 'futur': 'A2', 'tu-vs-vous': 'A1', 'deja-encore-toujours': 'A2', 'nombres': 'A1'}
+{'id': 'enfance3_1', 'speaker': 'Adam', 'french': 'Cette photo, c’est chez ta grand-mère ?', 'persian': 'این عکس را در خانهٔ مادربزرگت گرفته\u200cاند؟'}
+{'id': 'enfance3_2', 'speaker': 'Maya', 'french': 'Oui. Le dimanche, on préparait un gâteau ensemble.', 'persian': 'آره. یکشنبه\u200cها با هم کیک درست می\u200cکردیم.'}
+{'id': 'enfance3_3', 'speaker': 'Adam', 'french': 'Vous faisiez toujours le même gâteau ?', 'persian': 'همیشه یک جور کیک درست می\u200cکردید؟'}
+{'id': 'enfance3_4', 'speaker': 'Maya', 'french': 'Oui, on faisait un gâteau au yaourt. Ma grand-mère ajoutait des pommes.', 'persian': 'آره، کیک ماست درست می\u200cکردیم. مادربزرگم به آن سیب اضافه می\u200cکرد.'}
+{'id': 'enfance3_5', 'speaker': 'Adam', 'french': 'Et sur la photo, pourquoi tu as du chocolat sur les mains ?', 'persian': 'پس چرا توی عکس روی دست\u200cهایت شکلات هست؟'}
+{'id': 'enfance3_6', 'speaker': 'Maya', 'french': 'Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire.', 'persian': 'آن روز برای تولدش کیک شکلاتی درست کردم.'}
+{'id': 'enfance3_7', 'speaker': 'Adam', 'french': 'Elle a aimé le gâteau ?', 'persian': 'از کیک خوشش آمد؟'}
+{'id': 'enfance3_8', 'speaker': 'Maya', 'french': 'Oui ! Elle a pris deux parts.', 'persian': 'آره! دو تکه برداشت.'}
+fr.a2.enfance.4 {'imparfait': 'A2', 'passe-compose': 'A2', 'adjectifs-possessifs': 'A1', 'accord-adjectif': 'A1', 'interrogation': 'A1', 'verbes-pronominaux': 'A2', 'pronoms-cod-coi': 'A2', 'articles': 'A1', 'prepositions-de-lieu': 'A1', 'date-et-heure': 'A1', 'nombres': 'A1', 'present': 'A1'}
+
+exec
+/bin/zsh -lc "rg --files -g '*a2*' -g '*lex*' -g '*validate_dialogues*' -g '*curricul*' | head -80" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+tools/learning/validate_dialogues.py
+tools/learning/test_validate_dialogues.py
+composeApp/src/commonMain/composeResources/drawable/deck_cover_comm_ess_a2.jpg
+composeApp/src/commonMain/composeResources/drawable/deck_cover_voc_prog_a2b1.jpg
+composeApp/src/commonMain/composeResources/drawable/deck_cover_comm_dial_a2b1.jpg
+
+exec
+/bin/zsh -lc "jq -r '.notes[] | [.id,.level,.titleFr] | @tsv' composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+accord-adjectif	A1	L'accord et la place de l'adjectif
+adjectifs-possessifs	A1	Les adjectifs possessifs
+adverbes	A2	Les adverbes en -ment et la place de l'adverbe
+articles	A1	Les articles : défini, indéfini, partitif
+comparatif-superlatif	A2	Le comparatif et le superlatif
+date-et-heure	A1	La date, l'heure et les prépositions de temps
+demonstratifs	A1	Les démonstratifs : ce, cette, ces, celui
+genre-et-nombre	A1	Le genre et le pluriel des noms
+indefinis	A2	Les indéfinis : quelqu'un, quelque chose, chaque, aucun
+interrogation	A1	La phrase interrogative
+negation	A1	La négation
+nombres	A1	Les nombres
+prepositions-de-lieu	A1	Les prépositions de lieu : à, en, au, aux, chez
+quantite	A1	L'expression de la quantité
+tout	A2	Tout, toute, tous, toutes
+verbes-modaux	A2	Pouvoir, vouloir, devoir, savoir + infinitif
+verbes-pronominaux	A2	Les verbes pronominaux
+amener-apporter	B1	Amener, emmener, apporter, emporter
+an-vs-annee	B1	An ou année ? Jour ou journée ?
+bon-vs-bien	A2	Bon ou bien ? Meilleur ou mieux ?
+c-est-vs-il-est	A2	C'est ou il est ?
+deja-encore-toujours	A2	Déjà, encore, toujours, ne … plus
+depuis-pendant-il-y-a	A2	Depuis, pendant, il y a
+en-vs-dans	B1	En ou dans ?
+passe-compose-vs-imparfait	B1	Passé composé ou imparfait ?
+place-et-sens-adjectif	B2	Les adjectifs qui changent de sens selon leur place
+qui-vs-que	A2	Qui ou que ? (pronoms relatifs)
+savoir-vs-connaitre	A2	Savoir ou connaître ?
+subjonctif-vs-indicatif	B2	Subjonctif ou indicatif ?
+tu-vs-vous	A1	Tu ou vous ?
+verbes-deux-prepositions	B1	Penser à ou penser de ? Jouer à ou jouer de ?
+ce-qui-ce-que	B1	Ce qui, ce que, ce dont
+dont-et-ou	B1	Les pronoms relatifs « dont » et « où »
+pronom-en	A2	Le pronom « en »
+pronom-on	A1	Le pronom « on »
+pronom-y	A2	Le pronom « y »
+pronoms-cod-coi	A2	Les pronoms COD et COI
+pronoms-doubles	B2	L'ordre des doubles pronoms
+pronoms-possessifs	A2	Les pronoms possessifs : le mien, le tien, le sien
+pronoms-toniques	A2	Les pronoms toniques : moi, toi, lui, eux
+relatifs-composes	B1	Les pronoms relatifs composés : lequel, auquel, duquel
+absence-article	B2	L'absence d'article
+accord-du-verbe	B2	L'accord du verbe avec le sujet : cas particuliers
+avant-que	B1	Avant que, avant de, après
+bien-que	B1	Bien que + subjonctif
+cause-consequence	B1	La cause et la conséquence
+comparaison-progressive	B2	De plus en plus, plus … plus, comme si
+condition-sans-si	B2	La condition sans « si » : à condition que, à moins que, au cas où
+conjonctions-de-temps	B1	Quand, pendant que, dès que, jusqu'à ce que
+connecteurs-logiques	B2	Les connecteurs logiques
+discours-indirect	B1	Le discours indirect
+faire-causatif	B2	Faire + infinitif (le causatif)
+gerondif	B1	Le gérondif : en + participe présent
+intensite-consequence	B1	Si … que, tellement … que, tant de … que
+interrogation-avancee	B1	Qui est-ce qui, qu'est-ce qui, lequel, à qui
+mise-en-relief	B2	La mise en relief : c'est … qui, c'est … que
+ne-expletif	B2	Le « ne » explétif
+negation-avancee	B2	La négation : ni … ni, ne … que, sans
+nominalisation	B2	La nominalisation
+opposition-concession	B1	L'opposition : mais, pourtant, alors que, malgré
+participe-present	B2	Le participe présent
+phrases-avec-si	B1	Les phrases avec « si » (hypothèse et condition)
+pour-que	B1	Pour que + subjonctif, pour + infinitif
+subjonctif-emplois	B1	Le subjonctif présent : formation et emplois
+verbes-a-de-infinitif	B1	Verbe + à ou de + infinitif
+verbes-impersonnels	B1	Les constructions impersonnelles
+voix-passive	B1	La voix passive
+accord-participe-passe	B1	L'accord du participe passé
+conditionnel-passe	B1	Le conditionnel passé
+conditionnel-present	B1	Le conditionnel présent
+futur	A2	Le futur proche et le futur simple
+futur-anterieur	B2	Le futur antérieur
+imparfait	A2	L'imparfait
+imperatif	A2	L'impératif
+passe-compose	A2	Le passé composé
+passe-recent	A2	Venir de et être en train de
+passe-simple	B2	Le passé simple
+plus-que-parfait	B1	Le plus-que-parfait
+present	A1	Le présent de l'indicatif
+subjonctif-passe	B2	Le subjonctif passé
+
+exec
+/bin/zsh -lc "sed -n '1,200p' tools/learning/validate_dialogues.py" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+"""Validate the dialogue lessons (files/learning/index.json plus every unit file it lists) with the same rules as DialoguePreview.kt.
+
+Usage: python3 tools/learning/validate_dialogues.py [path/to/index.json]
+"""
+
+import json
+from pathlib import Path
+import re
+import sys
+
+RESOURCES = Path(__file__).resolve().parents[2] / "composeApp/src/commonMain/composeResources"
+DEFAULT = RESOURCES / "files/learning/index.json"
+DRAWABLES = RESOURCES / "drawable"
+MAX_IMAGE_BYTES = 60 * 1024
+FILES = RESOURCES / "files"
+MAX_GRAMMAR_TIPS = 3
+SKILLS = ("comprehension", "grammar")
+LESSON_KEYS = {"id", "targetLanguage", "titleFr", "objectiveFr", "turns", "vocabulary",
+               "usageNoteFa", "questions", "generation", "status", "unitId", "order"}
+UNIT_KEYS = {"id", "level", "titleFr", "titleFa", "order", "file"}
+LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")
+EXERCISE_KEYS = {"id", "revision", "level", "targetLanguage", "objective", "stimulus", "prompt",
+                 "options", "acceptedOptionIds", "evidence", "feedback", "distractorFeedback"}
+LOCALE_TAG = re.compile(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*")
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def nonblank(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def exact_keys(obj, keys, where, optional=frozenset()):
+    require(isinstance(obj, dict) and keys <= set(obj) <= keys | optional,
+            f"{where}: required keys {sorted(keys)}, optional keys {sorted(optional)}, "
+            f"got {sorted(obj) if isinstance(obj, dict) else obj!r}")
+
+
+def check_locales(value, where):
+    require(isinstance(value, dict) and nonblank(value.get("fa")), f"{where}: needs non-blank 'fa'")
+    require(all(nonblank(k) and nonblank(v) for k, v in value.items()), f"{where}: blank locale or text")
+
+
+def check_meaning_translations(value, where):
+    require(isinstance(value, dict), f"{where}: expected an object of locale translations")
+    for locale, translation in value.items():
+        require(isinstance(locale, str) and LOCALE_TAG.fullmatch(locale) and locale != "fa",
+                f"{where}: invalid translation locale {locale!r}")
+        require(nonblank(translation), f"{where}: expected non-blank text for {locale!r}")
+
+
+BLANK = "___"
+
+
+def validate_reorder(ex, lesson, where):
+    exact_keys(ex, {"id", "sentence", "tokens", "prompt"}, where)
+    require(nonblank(ex["id"]) and nonblank(ex["sentence"]), f"{where}: id/sentence")
+    check_locales(ex["prompt"], f"{where}.prompt")
+    tokens = ex["tokens"]
+    require(isinstance(tokens, list) and len(tokens) >= 3 and all(nonblank(t) and " " not in t for t in tokens),
+            f"{where}: needs >= 3 tokens without spaces")
+    require(sorted(tokens) == sorted(ex["sentence"].split(" ")), f"{where}: tokens must be the sentence words")
+    require(" ".join(tokens) != ex["sentence"], f"{where}: tokens must be shuffled")
+    require(any(ex["sentence"] in t["french"] for t in lesson["turns"]), f"{where}: sentence must quote a dialogue turn")
+
+
+def validate_exercise(ex, lesson, where):
+    exact_keys(ex, EXERCISE_KEYS, where, optional={"distractorFeedbackI18n"})
+    require(nonblank(ex["id"]) and isinstance(ex["revision"], int) and ex["revision"] > 0, f"{where}: id/revision")
+    require(nonblank(ex["level"]) and ex["targetLanguage"] == lesson["targetLanguage"], f"{where}: level/targetLanguage")
+    for key in ("objective", "prompt", "feedback"):
+        check_locales(ex[key], f"{where}.{key}")
+    require(nonblank(ex["evidence"]) and ex["evidence"] in ex["stimulus"], f"{where}: evidence must be inside stimulus")
+    options = ex["options"]
+    require(isinstance(options, dict) and len(options) >= 2, f"{where}: needs >= 2 options")
+    require(all(nonblank(k) and nonblank(v) for k, v in options.items()), f"{where}: blank option")
+    require(len(set(options.values())) == len(options), f"{where}: duplicate option text")
+    accepted = ex["acceptedOptionIds"]
+    require(isinstance(accepted, list) and len(accepted) == 1 and accepted[0] in options, f"{where}: exactly one accepted option")
+    distractors = ex["distractorFeedback"]
+    require(isinstance(distractors, dict) and set(distractors) == set(options) - {accepted[0]},
+            f"{where}: distractorFeedback must cover every wrong option")
+    require(all(nonblank(v) for v in distractors.values()), f"{where}: blank distractor feedback")
+    translations = ex.get("distractorFeedbackI18n", {})
+    require(isinstance(translations, dict) and translations.keys() <= distractors.keys(),
+            f"{where}.distractorFeedbackI18n: expected an object keyed by wrong options")
+    for option_id, localized_feedback in translations.items():
+        check_meaning_translations(localized_feedback, f"{where}.distractorFeedbackI18n.{option_id}")
+    # A stimulus with a blank is a fill-in-the-blank: the right option must complete a dialogue line.
+    quoted = ex["stimulus"].replace(BLANK, options[accepted[0]]) if BLANK in ex["stimulus"] else ex["stimulus"]
+    require(any(quoted in t["french"] for t in lesson["turns"]), f"{where}: stimulus must quote a dialogue turn")
+
+
+def grammar_note_ids(files_root, language):
+    path = Path(files_root) / language / "grammar" / "notes.json"
+    require(path.is_file(), f"no grammar notes for language {language!r} at {path}")
+    return {n["id"] for n in json.loads(path.read_text(encoding="utf-8"))["notes"]}
+
+
+def validate_grammar(lesson, where, known_notes):
+    """Legacy grammarNoteId, grammarNoteIds and tip noteIds must all be real notes of the lesson's language."""
+    ids = list(lesson.get("grammarNoteIds", []))
+    require(isinstance(lesson.get("grammarNoteIds", []), list) and all(nonblank(i) for i in ids), f"{where}: grammarNoteIds must be non-blank strings")
+    ids += [lesson["grammarNoteId"]] if "grammarNoteId" in lesson else []
+    tips = lesson.get("grammarTips", [])
+    require(isinstance(tips, list) and len(tips) <= MAX_GRAMMAR_TIPS, f"{where}: at most {MAX_GRAMMAR_TIPS} grammarTips")
+    for i, tip in enumerate(tips):
+        tip_where = f"{where}.grammarTips[{i}]"
+        exact_keys(tip, {"tipFa", "examplesFr"}, tip_where, optional={"noteId", "tipI18n"})
+        require(nonblank(tip["tipFa"]), f"{tip_where}: blank tipFa")
+        check_meaning_translations(tip.get("tipI18n", {}), f"{tip_where}.tipI18n")
+        require(isinstance(tip["examplesFr"], list) and tip["examplesFr"] and all(nonblank(e) for e in tip["examplesFr"]),
+                f"{where}.grammarTips[{i}]: examplesFr must be a non-empty list of non-blank strings")
+        if "noteId" in tip:
+            require(nonblank(tip["noteId"]), f"{where}.grammarTips[{i}]: blank noteId")
+            ids.append(tip["noteId"])
+    if known_notes is not None:
+        unknown = sorted(set(ids) - known_notes)
+        require(not unknown, f"{where}: unknown grammar note ids {unknown}")
+
+
+def validate_lesson(lesson, where, drawables=None, files_root=None):
+    optional = {"level", "cover", "grammarNoteId", "grammarNoteIds", "grammarTips", "usageNoteI18n"}
+    exact_keys(lesson, LESSON_KEYS, where, optional=optional)
+    require(lesson.get("level", "A1") in LEVELS, f"{where}: invalid level")
+    require(nonblank(lesson["unitId"]) and isinstance(lesson["order"], int) and lesson["order"] > 0, f"{where}: unitId/order")
+    validate_grammar(lesson, where, grammar_note_ids(files_root, lesson["targetLanguage"]) if files_root else None)
+    for key in ("cover", "grammarNoteId"):
+        if key in lesson:
+            require(nonblank(lesson[key]), f"{where}: blank {key}")
+    for key in ("id", "targetLanguage", "titleFr", "objectiveFr", "usageNoteFa"):
+        require(nonblank(lesson[key]), f"{where}: blank {key}")
+    check_meaning_translations(lesson.get("usageNoteI18n", {}), f"{where}.usageNoteI18n")
+    turns = lesson["turns"]
+    require(isinstance(turns, list) and 6 <= len(turns) <= 10, f"{where}: needs 6-10 turns")
+    for i, turn in enumerate(turns):
+        turn_where = f"{where}.turns[{i}]"
+        exact_keys(turn, {"id", "speaker", "french", "persian"}, turn_where, optional={"image", "persianI18n"})
+        require(all(nonblank(v) for k, v in turn.items() if k != "persianI18n"), f"{turn_where}: blank field")
+        check_meaning_translations(turn.get("persianI18n", {}), f"{turn_where}.persianI18n")
+        if "image" in turn and drawables is not None:
+            files = [f for ext in ("jpg", "webp") if (f := drawables / f"lessonimg_{turn['image']}.{ext}").is_file()]
+            require(files, f"{where}.turns[{i}]: image {turn['image']!r} not found as drawable/lessonimg_<key>.jpg|webp")
+            require(files[0].stat().st_size <= MAX_IMAGE_BYTES, f"{where}.turns[{i}]: image {files[0].name} is over 60 KB")
+    require(len({t["id"] for t in turns}) == len(turns), f"{where}: duplicate turn id")
+    vocab = lesson["vocabulary"]
+    require(isinstance(vocab, list) and 4 <= len(vocab) <= 6, f"{where}: needs 4-6 vocabulary entries")
+    for i, pair in enumerate(vocab):
+        pair_where = f"{where}.vocabulary[{i}]"
+        exact_keys(pair, {"french", "persian"}, pair_where, optional={"persianI18n"})
+        require(nonblank(pair["french"]) and nonblank(pair["persian"]), f"{pair_where}: blank")
+        check_meaning_translations(pair.get("persianI18n", {}), f"{pair_where}.persianI18n")
+    questions = lesson["questions"]
+    require(isinstance(questions, list) and len(questions) >= 2, f"{where}: needs at least 2 questions")
+    for i, q in enumerate(questions):
+        # Exactly one of "exercise" (choice / fill-in-the-blank) or "reorder", plus an optional skill.
+        kind = "reorder" if isinstance(q, dict) and "reorder" in q else "exercise"
+        exact_keys(q, {"id", kind} | (set(q) & {"skill"}) if isinstance(q, dict) else set(), f"{where}.questions[{i}]")
+        require(q.get("skill", "comprehension") in SKILLS, f"{where}.questions[{i}]: skill must be one of {SKILLS}")
+        require(nonblank(q["id"]) and isinstance(q[kind], dict) and q["id"] == q[kind].get("id"),
+                f"{where}.questions[{i}]: id must equal {kind}.id")
+        (validate_reorder if kind == "reorder" else validate_exercise)(q[kind], lesson, f"{where}.questions[{i}].{kind}")
+    require(lesson["generation"] == "llm" and lesson["status"] == "draft", f"{where}: generation=llm, status=draft")
+
+
+def validate_unit(unit, where):
+    exact_keys(unit, UNIT_KEYS, where, optional={"cover", "titleI18n"})
+    require(unit["level"] in LEVELS, f"{where}: invalid level")
+    require(all(nonblank(unit[k]) for k in ("id", "titleFr", "titleFa", "file")), f"{where}: blank field")
+    check_meaning_translations(unit.get("titleI18n", {}), f"{where}.titleI18n")
+    require(".." not in unit["file"] and not unit["file"].startswith("/"), f"{where}: file must be relative")
+    require(isinstance(unit["order"], int) and unit["order"] > 0, f"{where}: order")
+    require("cover" not in unit or nonblank(unit["cover"]), f"{where}: blank cover")
+
+
+def validate_bundle(bundle, drawables=None, files_root=None):
+    exact_keys(bundle, {"units", "lessons"}, "bundle")
+    units = bundle["units"]
+    require(isinstance(units, list) and units, "bundle: needs at least one unit")
+    for i, unit in enumerate(units):
+        validate_unit(unit, f"units[{i}]")
+    level_of = {u["id"]: u["level"] for u in units}
+    require(len(level_of) == len(units), "bundle: duplicate unit id")
+    lessons = bundle["lessons"]
+    require(isinstance(lessons, list) and lessons, "bundle: needs at least one lesson")
+    for i, lesson in enumerate(lessons):
+        validate_lesson(lesson, f"lessons[{i}]", drawables, files_root)
+    require(len({l["id"] for l in lessons}) == len(lessons), "bundle: duplicate lesson id")
+    for l in lessons:
+        require(l["unitId"] in level_of, f"{l['id']}: unknown unitId {l['unitId']}")
+        require(l.get("level", "A1") == level_of[l["unitId"]], f"{l['id']}: level differs from unit level")
+    orders = [(l["unitId"], l["order"]) for l in lessons]
+    require(len(set(orders)) == len(orders), "bundle: duplicate lesson order within unit")
+    require({l["unitId"] for l in lessons} == set(level_of), "bundle: every unit needs at least one lesson")
+    question_ids = [q["id"] for l in lessons for q in l["questions"]]
+    require(len(set(question_ids)) == len(question_ids), "bundle: duplicate question id")
+
+
+exec
+/bin/zsh -lc "python3 - <<'PY'
+import json
+p='composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json'
+for n in json.load(open(p))['notes']:
+ if n['id'] in {'pronoms-toniques','c-est-vs-il-est','tout','adverbes','imparfait','tu-vs-vous'}:
+  print(n['id'])
+  for b in n['blocks'][:3]: print(b)
+PY" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+adverbes
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': 'بیشتر قیدهای حالت از شکل مؤنث صفت و پایانهٔ `-ment` ساخته می\u200cشوند: `lente → lentement`. در جمله، قید معمولاً درست بعد از فعل صرف\u200cشده می\u200cآید.'}]}
+{'type': 'usage', 'markdown': [{'kind': 'p', 'text': 'قید فعل، صفت یا کل جمله را توصیف می\u200cکند: چطور (lentement)، چقدر (beaucoup)، چند وقت یک\u200cبار (souvent)، کی (hier).'}]}
+{'type': 'structure', 'patterns': ['adjectif au féminin + -ment', 'sujet + verbe + adverbe'], 'text': [{'kind': 'p', 'text': 'قیدهایی مثل `souvent` و `bien` در جای معمول خود بعد از فعل صرف\u200cشده می\u200cآیند؛ قیدهای مربوط به کل جمله می\u200cتوانند در آغاز جمله هم بیایند.'}]}
+tout
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': '`tout` پیش از اسم یعنی «همهٔ / تمامِ» و در جنس و عدد با آن اسم هماهنگ می\u200cشود: `tout, toute, tous, toutes`. بدون اسم، `tout` یعنی «همه\u200cچیز» و `tous` یعنی «همه».'}]}
+{'type': 'usage', 'markdown': [{'kind': 'li', 'text': 'کلِ یک چیز: «تمام روز».'}, {'kind': 'li', 'text': 'همهٔ اعضای یک گروه: «همهٔ دوستانم».'}, {'kind': 'li', 'text': 'تکرار: «هر روز».'}, {'kind': 'li', 'text': 'به\u200cتنهایی به\u200cعنوان ضمیر: «همه\u200cچیز آماده است.»'}]}
+{'type': 'structure', 'patterns': ['tout / toute / tous / toutes + le, la, les (ou mon, ce …) + nom'], 'text': [{'kind': 'p', 'text': 'بعد از `tout` معمولاً یک حرف تعریف یا صفت ملکی یا اشاره می\u200cآید و بعد اسم.'}]}
+c-est-vs-il-est
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': "`c'est` پیش از اسمی می\u200cآید که حرف تعریف یا کلمه\u200cای مثل صفت ملکی و اشاره دارد، و پیش از اسم خاص و ضمیر تأکیدی. `il est` و `elle est` پیش از صفت می\u200cآیند، و پیش از شغل یا ملیت بدون حرف تعریف."}]}
+{'type': 'usage', 'markdown': [{'kind': 'li', 'text': "معرفی یا شناساندن کسی یا چیزی: `c'est`. «این برادر من است.»"}, {'kind': 'li', 'text': 'توصیف کسی یا چیزی که قبلاً معرفی شده: `il est / elle est`. «او پزشک است.»'}, {'kind': 'li', 'text': "نظر کلی دربارهٔ یک موقعیت: `c'est` + صفت. «سخت است.»"}]}
+{'type': 'structure', 'patterns': ["c'est + déterminant + nom", 'il / elle est + adjectif', 'il / elle est + profession ou nationalité (sans article)'], 'text': [{'kind': 'p', 'text': "برای معرفی یا شناساندن کسی یا چیزی، پیش از اسمی که حرف تعریف یا صفت ملکی دارد معمولاً `c'est` می\u200cآید. این قاعده مطلق نیست: `Il est le directeur de cette école.` هم درست است."}]}
+tu-vs-vous
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': '`tu` برای خطاب به یک نفرِ نزدیک است: دوست، عضو خانواده، بچه. `vous` برای چند نفر است، و برای یک نفر در رابطهٔ رسمی یا با کسی که نمی\u200cشناسیم. تقریباً مثل «تو» و «شما» در فارسی.'}]}
+{'type': 'usage', 'markdown': [{'kind': 'li', 'text': 'دوستان، خانواده و بچه\u200cها: `tu`. بین جوان\u200cها هم رایج است، ولی هم\u200cسن\u200cبودنِ دو بزرگسال به\u200cتنهایی دلیل استفاده از `tu` نیست.'}, {'kind': 'li', 'text': 'غریبه\u200cها، فروشنده، استاد، مدیر، افراد مسن\u200cتر: `vous`.'}, {'kind': 'li', 'text': 'هر گروهی از دو نفر به بالا: `vous`.'}, {'kind': 'p', 'text': 'وقتی مطمئن نیستید، `vous` انتخاب امن\u200cتری است.'}]}
+{'type': 'structure', 'patterns': ['tu + verbe à la 2e personne du singulier', 'vous + verbe à la 2e personne du pluriel'], 'text': [{'kind': 'p', 'text': 'حتی وقتی `vous` به یک نفر اشاره دارد، فعل جمع می\u200cماند؛ ولی صفت با همان یک نفر هماهنگ می\u200cشود: `Vous êtes prête, madame ?`'}]}
+pronoms-toniques
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': "ضمیرهای تأکیدی `moi, toi, lui, elle, nous, vous, eux, elles` هستند. بعد از حرف اضافه، بعد از `c'est`، در جواب کوتاه و برای تأکید بر فاعل می\u200cآیند. ضمیرهای فاعلی مثل `je` و `il` در این جاها نمی\u200cآیند."}]}
+{'type': 'usage', 'markdown': [{'kind': 'li', 'text': 'تأکید: «من که چای را ترجیح می\u200cدهم.»'}, {'kind': 'li', 'text': 'بعد از حرف اضافه: «با ما می\u200cآیی؟»'}, {'kind': 'li', 'text': "بعد از `c'est`: «او بود که زنگ زد.»"}, {'kind': 'li', 'text': 'جواب بدون فعل: «کی قهوه می\u200cخواهد؟ — من!»'}, {'kind': 'li', 'text': 'بعد از `que` در مقایسه: «او از تو بلندتر است.»'}]}
+{'type': 'structure', 'patterns': ['préposition + moi / toi / lui / elle / nous / vous / eux / elles', "c'est + pronom tonique"], 'text': [{'kind': 'p', 'text': 'ضمیر تأکیدی جای ضمیر فاعلی را نمی\u200cگیرد؛ در تأکید، هر دو با هم می\u200cآیند: `Moi, je …`'}]}
+imparfait
+{'type': 'summary', 'markdown': [{'kind': 'p', 'text': 'imparfait گذشته را «در حال جریان» نشان می\u200cدهد: توصیف، عادت، یا کاری که در گذشته در حال انجام بود. شروع و پایان کار در آن مهم نیست.'}]}
+{'type': 'usage', 'markdown': [{'kind': 'li', 'text': 'توصیف وضعیت، هوا، آدم\u200cها و احساس\u200cها در گذشته: «هوا سرد بود.»'}, {'kind': 'li', 'text': 'عادت یا کار تکراری در گذشته: «هر روز فوتبال بازی می\u200cکردم.»'}, {'kind': 'li', 'text': 'کاری که در حال انجام بود و کار دیگری وسط آن اتفاق افتاد: «داشتم کتاب می\u200cخواندم که تلفن زنگ زد.»'}, {'kind': 'p', 'text': 'بیشتر وقت\u200cها معادل ماضی استمراری فارسی است (می\u200cرفتم). برای فعل\u200cهای حالت مثل être و avoir در فارسی ماضی ساده می\u200cآید (بود، داشت).'}]}
+{'type': 'structure', 'patterns': ['radical de « nous » au présent + -ais, -ais, -ait, -ions, -iez, -aient'], 'text': [{'kind': 'p', 'text': 'ریشه را از صرف `nous` در زمان حال بگیرید و `-ons` را بردارید: `nous parlons → parl-`، `nous finissons → finiss-`، `nous prenons → pren-`.'}, {'kind': 'p', 'text': "تنها استثنا فعل être است که ریشه\u200cاش `ét-` است: `j'étais, tu étais, il était, nous étions, vous étiez, ils étaient`."}]}
+
+codex
+- `enfance1_7` `persian` adds a trip to the grandmother’s house. Replace with `نه، در خانهٔ مادربزرگم عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد.`
+- `fr.a2.enfance.1.q2` `exercise.stimulus` consists solely of the answer phrase, so the item tests phrase translation by itself. Replace with `Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.`
+- `fr.a2.enfance.2` `grammarTips[0].tipFa` uses the unnatural phrase `اندازهٔ آپارتمان را می‌گوید`. Replace the tip with `با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. در «Non, il était petit.»، اینس می‌گوید آپارتمان کوچک بود. «il y avait» یعنی چیزی در آنجا وجود داشت.`
+- `grammarNoteIds` omits directly relevant A1/A2 notes required by §10.6. Add these exact IDs to the existing arrays.
+
+  | Lesson | IDs to add | Examples |
+  |---|---|---|
+  | `fr.a2.enfance.1` | `"pronoms-toniques"`, `"adverbes"`, `"c-est-vs-il-est"` | *Moi, … j’allais*, *souvent*, *c’était … du pain* |
+  | `fr.a2.enfance.2` | `"demonstratifs"`, `"adverbes"`, `"c-est-vs-il-est"` | *ce quartier*, *j’aimais surtout*, *il était petit* |
+  | `fr.a2.enfance.3` | `"prepositions-de-lieu"`, `"adverbes"` | *chez ta grand-mère*, *sur la photo*, *ensemble* |
+  | `fr.a2.enfance.4` | `"tout"`, `"adverbes"` | *tous les jours*, *presque*, *parfois* |
+
+VERDICT: REVISE
+tokens used
+45,270
+- `enfance1_7` `persian` adds a trip to the grandmother’s house. Replace with `نه، در خانهٔ مادربزرگم عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد.`
+- `fr.a2.enfance.1.q2` `exercise.stimulus` consists solely of the answer phrase, so the item tests phrase translation by itself. Replace with `Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.`
+- `fr.a2.enfance.2` `grammarTips[0].tipFa` uses the unnatural phrase `اندازهٔ آپارتمان را می‌گوید`. Replace the tip with `با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. در «Non, il était petit.»، اینس می‌گوید آپارتمان کوچک بود. «il y avait» یعنی چیزی در آنجا وجود داشت.`
+- `grammarNoteIds` omits directly relevant A1/A2 notes required by §10.6. Add these exact IDs to the existing arrays.
+
+  | Lesson | IDs to add | Examples |
+  |---|---|---|
+  | `fr.a2.enfance.1` | `"pronoms-toniques"`, `"adverbes"`, `"c-est-vs-il-est"` | *Moi, … j’allais*, *souvent*, *c’était … du pain* |
+  | `fr.a2.enfance.2` | `"demonstratifs"`, `"adverbes"`, `"c-est-vs-il-est"` | *ce quartier*, *j’aimais surtout*, *il était petit* |
+  | `fr.a2.enfance.3` | `"prepositions-de-lieu"`, `"adverbes"` | *chez ta grand-mère*, *sur la photo*, *ensemble* |
+  | `fr.a2.enfance.4` | `"tout"`, `"adverbes"` | *tous les jours*, *presque*, *parfois* |
+
+VERDICT: REVISE

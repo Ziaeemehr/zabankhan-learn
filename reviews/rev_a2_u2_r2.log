@@ -1,0 +1,1343 @@
+Reading additional input from stdin...
+OpenAI Codex v0.169.0
+--------
+workdir: /Users/ziaee/git/zabankhan
+model: gpt-6.2-sol
+provider: caveman
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a2283a-0f60-78a2-ae09-0a5f30580fde
+--------
+user
+Read-only independent content review (round 2). Do not edit files. Review /private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json (French A2 unit) per plan §10.3 and §10.6 in /Users/ziaee/git/zabankhan/docs/LEARNING-TAB-PLAN.md: French correct, natural, A2 (nothing above); unit grammar target correct; Persian translations/meanings/notes/tips accurate and natural; each question has exactly one correct answer, distractors consistent, prompt does not give away the answer by form; quoted text matches turns; note ids exist at A1/A2 in composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json; speaker gender agreement. Report ONLY real errors (no style preferences) with exact replacement text. Last line exactly: VERDICT: PASS or VERDICT: REVISE.
+warning: loading hooks from both /Users/ziaee/.codex/hooks.json and /Users/ziaee/.codex/config.toml; prefer a single representation for this layer
+codex
+I’ll read the unit, the two plan sections, and the grammar notes, then check each exercise against the dialogue and its answer key.
+exec
+/bin/zsh -lc "cat '/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json'" in /Users/ziaee/git/zabankhan
+exec
+/bin/zsh -lc "rg -n '"'^#{1,6} .*10'"\\.[36]|"'^#{1,6} .*10'"\\.' docs/LEARNING-TAB-PLAN.md" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+178:## 10. Content production and QA
+182:### 10.1 Source and curriculum policy
+190:### 10.2 Risk and authoring process
+198:### 10.3 Three independent reviews for LLM-produced content
+208:### 10.4 Metadata, states and release
+212:### 10.5 Failure cases and scaling
+218:### 10.6 Lesson content checklist for Luna
+
+ succeeded in 0ms:
+{
+  "lessons": [
+    {
+      "id": "fr.a2.courses.1",
+      "targetLanguage": "fr",
+      "titleFr": "Du pain et de la farine",
+      "objectiveFr": "Demander des produits sans préciser la quantité et demander le prix.",
+      "turns": [
+        {
+          "id": "courses1_1",
+          "speaker": "Amir",
+          "french": "Bonjour ! Je peux vous aider ?",
+          "persian": "سلام! کمکی از دستم برمیاد؟"
+        },
+        {
+          "id": "courses1_2",
+          "speaker": "Mina",
+          "french": "Bonjour ! Je voudrais du pain, s’il vous plaît.",
+          "persian": "سلام! نان می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses1_3",
+          "speaker": "Amir",
+          "french": "Bien sûr. Vous préférez du pain blanc ou du pain complet ?",
+          "persian": "حتماً. نان سفید ترجیح می‌دید یا نان سبوس‌دار؟"
+        },
+        {
+          "id": "courses1_4",
+          "speaker": "Mina",
+          "french": "Du pain complet, s’il vous plaît. Vous avez aussi de la farine ?",
+          "persian": "نان سبوس‌دار، لطفاً. آرد هم دارید؟"
+        },
+        {
+          "id": "courses1_5",
+          "speaker": "Amir",
+          "french": "Oui, juste ici. Le kilo coûte deux euros.",
+          "persian": "بله، همین‌جاست. کیلویی دو یوروست."
+        },
+        {
+          "id": "courses1_6",
+          "speaker": "Mina",
+          "french": "Je prends de la farine. Vous avez de l’huile aussi ?",
+          "persian": "آرد می‌گیرم. روغن هم دارید؟"
+        },
+        {
+          "id": "courses1_7",
+          "speaker": "Amir",
+          "french": "Oui, là, à côté du riz.",
+          "persian": "بله، اونجا، کنار برنج."
+        },
+        {
+          "id": "courses1_8",
+          "speaker": "Mina",
+          "french": "Merci ! Combien coûte la petite bouteille ?",
+          "persian": "ممنون! بطری کوچیک چنده؟"
+        },
+        {
+          "id": "courses1_9",
+          "speaker": "Amir",
+          "french": "Elle coûte trois euros.",
+          "persian": "سه یوروست."
+        },
+        {
+          "id": "courses1_10",
+          "speaker": "Mina",
+          "french": "D’accord, je la prends aussi.",
+          "persian": "باشه، اون رو هم می‌گیرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "du pain complet",
+          "persian": "نان سبوس‌دار"
+        },
+        {
+          "french": "de la farine",
+          "persian": "آرد"
+        },
+        {
+          "french": "de l’huile",
+          "persian": "روغن"
+        },
+        {
+          "french": "une bouteille",
+          "persian": "بطری"
+        },
+        {
+          "french": "à côté de",
+          "persian": "کنارِ"
+        },
+        {
+          "french": "Combien coûte… ?",
+          "persian": "قیمتِ … چقدره؟"
+        }
+      ],
+      "usageNoteFa": "در مغازه می‌توانید درخواستتان را با «Je voudrais…» شروع کنید و در پایان «s’il vous plaît» بگویید. برای پرسیدن قیمت یک کالا از «Combien coûte… ?» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.1.q1",
+          "exercise": {
+            "id": "fr.a2.courses.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Du pain complet, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا کدام نوع نان را انتخاب می‌کند؟"
+            },
+            "options": {
+              "o1": "نان سفید",
+              "o2": "نان سبوس‌دار",
+              "o3": "نان شیرین"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "pain complet",
+            "feedback": {
+              "fa": "مینا نان سبوس‌دار می‌خواهد."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده نان سفید را پیشنهاد می‌کند، ولی مینا نوع دیگری را می‌خواهد.",
+              "o3": "مینا نان سبوس‌دار می‌خواهد. دربارهٔ نان شیرین حرفی نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q2",
+          "exercise": {
+            "id": "fr.a2.courses.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, là, à côté du riz.",
+            "prompt": {
+              "fa": "روغن کجاست؟"
+            },
+            "options": {
+              "o1": "کنار آرد",
+              "o2": "کنار نان",
+              "o3": "کنار برنج"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "à côté du riz",
+            "feedback": {
+              "fa": "فروشنده می‌گوید روغن کنار برنج است."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده جای روغن را با اشاره به برنج توضیح می‌دهد.",
+              "o2": "فروشنده برای نشان دادن جای روغن به برنج اشاره می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q3",
+          "exercise": {
+            "id": "fr.a2.courses.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je voudrais ___ pain, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا مقداری نان می‌خواهد. او به نان خاصی اشاره نمی‌کند و تا اینجا هم هیچ نان مشخصی در گفت‌وگو مطرح نشده است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "du",
+              "o2": "ce",
+              "o3": "le"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ pain",
+            "feedback": {
+              "fa": "«du pain» یعنی مقداری نان، بدون اینکه بگوییم کدام نان یا چه مقدار."
+            },
+            "distractorFeedback": {
+              "o2": "با «ce pain» به یک نان مشخص اشاره می‌کنیم.",
+              "o3": "در این درخواست، «le pain» به نانی اشاره می‌کند که خریدار و فروشنده می‌دانند کدام است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.1.q4",
+          "reorder": {
+            "id": "fr.a2.courses.1.q4",
+            "sentence": "Je prends de la farine.",
+            "tokens": [
+              "farine.",
+              "de",
+              "Je",
+              "la",
+              "prends"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «آرد می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "interrogation",
+        "pronoms-cod-coi",
+        "tu-vs-vous"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "در جملهٔ مثبت، برای بیان مقداری نامشخص از خوراکی‌ای مثل نان یا آرد، پیش از اسم غیرقابل‌شمارشِ مذکر «du» و پیش از اسم غیرقابل‌شمارشِ مؤنث «de la» می‌آید. اگر اسم با حرف صدادار یا h بی‌صدا شروع شود، در هر دو حالت «de l’» می‌آید.",
+          "examplesFr": [
+            "Je voudrais du pain.",
+            "Je prends de la farine.",
+            "Vous avez de l’huile ?"
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن قیمت یک چیز می‌توانید «Combien coûte» را پیش از نام آن بیاورید.",
+          "examplesFr": [
+            "Combien coûte la petite bouteille ?",
+            "Combien coûte le pain ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un kilo de tomates",
+      "objectiveFr": "Acheter des produits au poids, comprendre un prix au kilo et ajuster une quantité.",
+      "turns": [
+        {
+          "id": "courses2_1",
+          "speaker": "Nora",
+          "french": "Bonjour ! Les tomates sont à combien le kilo ?",
+          "persian": "سلام! گوجه‌ها کیلویی چندن؟"
+        },
+        {
+          "id": "courses2_2",
+          "speaker": "Yanis",
+          "french": "À trois euros le kilo, madame.",
+          "persian": "کیلویی سه یورو، خانم."
+        },
+        {
+          "id": "courses2_3",
+          "speaker": "Nora",
+          "french": "Un kilo de tomates, s’il vous plaît. Vous avez aussi des poivrons ?",
+          "persian": "یک کیلو گوجه، لطفاً. فلفل دلمه‌ای هم دارید؟"
+        },
+        {
+          "id": "courses2_4",
+          "speaker": "Yanis",
+          "french": "Oui. Vous voulez ce sac ? Il y a un kilo de poivrons dedans.",
+          "persian": "بله. این کیسه رو می‌خواید؟ یک کیلو فلفل دلمه‌ای توشه."
+        },
+        {
+          "id": "courses2_5",
+          "speaker": "Nora",
+          "french": "Ça fait trop de poivrons pour deux personnes. Je voudrais juste deux poivrons rouges.",
+          "persian": "این‌همه فلفل دلمه‌ای برای دو نفر زیاده. فقط دو تا فلفل دلمه‌ای قرمز می‌خواستم."
+        },
+        {
+          "id": "courses2_6",
+          "speaker": "Yanis",
+          "french": "Deux comme ça, ça vous va ?",
+          "persian": "دو تا از این‌ها خوبه؟"
+        },
+        {
+          "id": "courses2_7",
+          "speaker": "Nora",
+          "french": "Oui, merci. Ça fait combien en tout ?",
+          "persian": "بله، ممنون. جمعاً چقدر می‌شه؟"
+        },
+        {
+          "id": "courses2_8",
+          "speaker": "Yanis",
+          "french": "Cinq euros en tout. Un sac pour les tomates et les poivrons ?",
+          "persian": "جمعاً پنج یورو. برای گوجه‌ها و فلفل‌ها کیسه می‌خواید؟"
+        },
+        {
+          "id": "courses2_9",
+          "speaker": "Nora",
+          "french": "Non, merci, j’ai déjà un sac.",
+          "persian": "نه، ممنون، خودم کیسه دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "à combien le kilo ?",
+          "persian": "کیلویی چقدر؟"
+        },
+        {
+          "french": "un poivron",
+          "persian": "فلفل دلمه‌ای"
+        },
+        {
+          "french": "un kilo de",
+          "persian": "یک کیلو"
+        },
+        {
+          "french": "trop de",
+          "persian": "بیشتر از حد لازم"
+        },
+        {
+          "french": "juste",
+          "persian": "فقط"
+        },
+        {
+          "french": "en tout",
+          "persian": "در مجموع"
+        }
+      ],
+      "usageNoteFa": "«À combien le kilo ?» قیمت یک کیلو از کالا را می‌پرسد. وقتی می‌خواهید بدانید برای همهٔ خریدتان چقدر باید بپردازید، بگویید «Ça fait combien en tout ?».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.2.q1",
+          "exercise": {
+            "id": "fr.a2.courses.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À trois euros le kilo, madame.",
+            "prompt": {
+              "fa": "قیمت یک کیلو گوجه چقدر است؟"
+            },
+            "options": {
+              "o1": "دو یورو",
+              "o2": "چهار یورو",
+              "o3": "سه یورو"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "trois euros le kilo",
+            "feedback": {
+              "fa": "هر کیلو گوجه سه یوروست."
+            },
+            "distractorFeedback": {
+              "o1": "«trois» یعنی سه. هر کیلو سه یوروست.",
+              "o2": "فروشنده می‌گوید «trois euros»، یعنی سه یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q2",
+          "exercise": {
+            "id": "fr.a2.courses.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Cinq euros en tout.",
+            "prompt": {
+              "fa": "مبلغ کل خرید نورا چقدر است؟"
+            },
+            "options": {
+              "o1": "پنج یورو",
+              "o2": "شش یورو",
+              "o3": "هفت یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Cinq euros en tout",
+            "feedback": {
+              "fa": "«Cinq euros en tout» یعنی جمعاً پنج یورو."
+            },
+            "distractorFeedback": {
+              "o2": "«cinq» یعنی پنج. مبلغ کل پنج یوروست.",
+              "o3": "مبلغ کل همان پنج یورویی است که فروشنده می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q3",
+          "exercise": {
+            "id": "fr.a2.courses.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ça fait ___ poivrons pour deux personnes.",
+            "prompt": {
+              "fa": "نورا می‌خواهد بگوید مقدار پیشنهادی بیشتر از نیاز دو نفر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "assez de",
+              "o2": "trop de",
+              "o3": "pas assez de"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ poivrons",
+            "feedback": {
+              "fa": "«trop de» یعنی مقدار چیزی از حد لازم بیشتر است."
+            },
+            "distractorFeedback": {
+              "o1": "«assez de» یعنی به اندازهٔ کافی. نورا می‌گوید مقدار پیشنهادی بیشتر از حد لازم است.",
+              "o3": "«pas assez de» یعنی مقدار چیزی کافی نیست. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.2.q4",
+          "reorder": {
+            "id": "fr.a2.courses.2.q4",
+            "sentence": "Un kilo de tomates, s’il vous plaît.",
+            "tokens": [
+              "vous",
+              "tomates,",
+              "kilo",
+              "plaît.",
+              "s’il",
+              "Un",
+              "de"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «یک کیلو گوجه، لطفاً.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 2,
+      "grammarNoteIds": [
+        "quantite",
+        "interrogation",
+        "nombres"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "quantite",
+          "tipFa": "در عبارتی مثل «un kilo de tomates» و بعد از واژه‌هایی مثل «trop»، «assez» و «beaucoup» برای بیان مقدار، «de» پیش از اسم می‌آید. پیش از حرف صدادار یا h بی‌صدا، «de» به «d’» تبدیل می‌شود.",
+          "examplesFr": [
+            "Un kilo de tomates, s’il vous plaît.",
+            "Ça fait trop de poivrons pour deux personnes.",
+            "On a assez de tomates.",
+            "Il nous faut un litre d’eau."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.3",
+      "targetLanguage": "fr",
+      "titleFr": "Trois croissants pour le goûter",
+      "objectiveFr": "Demander ce qu’il reste et dire combien on en prend sans répéter le nom.",
+      "turns": [
+        {
+          "id": "courses3_1",
+          "speaker": "Léa",
+          "french": "Bonjour ! Vous avez encore des croissants ?",
+          "persian": "سلام! هنوز کروسان دارید؟"
+        },
+        {
+          "id": "courses3_2",
+          "speaker": "Thomas",
+          "french": "Oui. Il m’en reste six.",
+          "persian": "بله. شش تا برام مونده."
+        },
+        {
+          "id": "courses3_3",
+          "speaker": "Léa",
+          "french": "Ils coûtent combien ?",
+          "persian": "کروسان‌ها چندن؟"
+        },
+        {
+          "id": "courses3_4",
+          "speaker": "Thomas",
+          "french": "Un euro cinquante pièce.",
+          "persian": "دونه‌ای یک یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses3_5",
+          "speaker": "Léa",
+          "french": "J’en prends trois. C’est pour le goûter.",
+          "persian": "سه تا می‌گیرم. برای عصرونه‌ست."
+        },
+        {
+          "id": "courses3_6",
+          "speaker": "Thomas",
+          "french": "Très bien. Autre chose ?",
+          "persian": "بسیار خب. چیز دیگه‌ای هم می‌خواید؟"
+        },
+        {
+          "id": "courses3_7",
+          "speaker": "Léa",
+          "french": "Vous avez des petits pains aux noix ?",
+          "persian": "نان گردویی کوچیک دارید؟"
+        },
+        {
+          "id": "courses3_8",
+          "speaker": "Thomas",
+          "french": "Oui. J’en ai encore deux.",
+          "persian": "بله. هنوز دو تا دارم."
+        },
+        {
+          "id": "courses3_9",
+          "speaker": "Léa",
+          "french": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+          "persian": "پس یک نان گردویی کوچیک هم می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses3_10",
+          "speaker": "Thomas",
+          "french": "Voilà, je vous mets tout dans le même sac.",
+          "persian": "بفرمایید، همه رو توی یک کیسه براتون می‌ذارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "encore",
+          "persian": "هنوز، وقتی مقداری باقی مانده است"
+        },
+        {
+          "french": "il reste",
+          "persian": "باقی مانده"
+        },
+        {
+          "french": "pièce",
+          "persian": "دانه‌ای، برای گفتن قیمت هر عدد"
+        },
+        {
+          "french": "le goûter",
+          "persian": "عصرانه"
+        },
+        {
+          "french": "Autre chose ?",
+          "persian": "چیز دیگری هم می‌خواهید؟"
+        },
+        {
+          "french": "des petits pains aux noix",
+          "persian": "نان‌های گردویی کوچک"
+        }
+      ],
+      "usageNoteFa": "وقتی فروشنده پس از قیمت می‌گوید «pièce»، منظور قیمت هر عدد است. برای گفتن تعداد همان کالایی که درباره‌اش حرف می‌زنید، می‌توانید بگویید «J’en prends trois»، یعنی «سه تا ازش می‌گیرم».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.3.q1",
+          "exercise": {
+            "id": "fr.a2.courses.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui. Il m’en reste six.",
+            "prompt": {
+              "fa": "به گفتهٔ فروشنده، چند کروسان باقی مانده است؟"
+            },
+            "options": {
+              "o1": "پنج تا",
+              "o2": "شش تا",
+              "o3": "هفت تا"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "reste six",
+            "feedback": {
+              "fa": "فروشنده می‌گوید شش کروسان باقی مانده است."
+            },
+            "distractorFeedback": {
+              "o1": "«six» یعنی شش. فروشنده شش کروسان دارد.",
+              "o3": "«Il m’en reste six» یعنی شش تا برای فروشنده باقی مانده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q2",
+          "exercise": {
+            "id": "fr.a2.courses.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+            "prompt": {
+              "fa": "لئا علاوه بر کروسان چه نانی می‌خواهد؟"
+            },
+            "options": {
+              "o1": "یک نان گردویی کوچک",
+              "o2": "یک نان سبوس‌دار کوچک",
+              "o3": "یک نان سفید کوچک"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "un petit pain aux noix",
+            "feedback": {
+              "fa": "لئا یک نان گردویی کوچک سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "o2": "«aux noix» یعنی با گردو. لئا نان گردویی می‌خواهد.",
+              "o3": "«pain aux noix» یعنی نان گردویی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q3",
+          "exercise": {
+            "id": "fr.a2.courses.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___ trois.",
+            "prompt": {
+              "fa": "لئا می‌خواهد بگوید سه تا کروسان می‌گیرد و اسم کروسان‌ها را دوباره نمی‌گوید. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "Je prends en",
+              "o2": "Je en prends",
+              "o3": "J’en prends"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "___ trois",
+            "feedback": {
+              "fa": "در این جمله «en» پیش از «prends» می‌آید. «je» پیش از «en» به «j’» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "در این جمله «en» باید پیش از فعل «prends» بیاید.",
+              "o2": "«en» در جای درست آمده، اما «je» پیش از «en» به «j’» تبدیل می‌شود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.3.q4",
+          "reorder": {
+            "id": "fr.a2.courses.3.q4",
+            "sentence": "J’en ai encore deux.",
+            "tokens": [
+              "encore",
+              "deux.",
+              "J’en",
+              "ai"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «هنوز دو تا دارم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 3,
+      "grammarNoteIds": [
+        "pronom-en",
+        "quantite",
+        "articles",
+        "pronoms-cod-coi",
+        "deja-encore-toujours"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronom-en",
+          "tipFa": "وقتی دربارهٔ مقدار یا تعداد کالایی حرف می‌زنیم، می‌توانیم برای تکرار نکردن اسم آن از «en» استفاده کنیم. در این مثال‌ها «en» پیش از فعل صرف‌شده می‌آید و عدد در جمله می‌ماند.",
+          "examplesFr": [
+            "Vous avez encore des croissants ? — Oui. Il m’en reste six.",
+            "J’en prends trois.",
+            "Vous avez des petits pains aux noix ? — Oui. J’en ai encore deux."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une confiture moins chère",
+      "objectiveFr": "Comparer deux prix, choisir un autre produit et indiquer le nombre de pots.",
+      "turns": [
+        {
+          "id": "courses4_1",
+          "speaker": "Sara",
+          "french": "Bonjour, combien coûte ce pot de confiture de fraises ?",
+          "persian": "سلام، این شیشه مربای توت‌فرنگی چنده؟"
+        },
+        {
+          "id": "courses4_2",
+          "speaker": "Malik",
+          "french": "Quatre euros cinquante.",
+          "persian": "چهار یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses4_3",
+          "speaker": "Sara",
+          "french": "Vous avez une confiture moins chère ?",
+          "persian": "مربای ارزون‌تری دارید؟"
+        },
+        {
+          "id": "courses4_4",
+          "speaker": "Malik",
+          "french": "Oui, celle à l’abricot coûte trois euros le pot.",
+          "persian": "بله، مربای زردآلو شیشه‌ای سه یوروست."
+        },
+        {
+          "id": "courses4_5",
+          "speaker": "Sara",
+          "french": "Vous avez aussi de la confiture de pêches ?",
+          "persian": "مربای هلو هم دارید؟"
+        },
+        {
+          "id": "courses4_6",
+          "speaker": "Malik",
+          "french": "Non, désolé. Mais il me reste trois pots de confiture d’abricots.",
+          "persian": "نه، متأسفم. ولی سه شیشه مربای زردآلو برام مونده."
+        },
+        {
+          "id": "courses4_7",
+          "speaker": "Sara",
+          "french": "D’accord. Je vais en prendre deux. Ça fait combien ?",
+          "persian": "باشه، دو تا ازش می‌گیرم. چند می‌شه؟"
+        },
+        {
+          "id": "courses4_8",
+          "speaker": "Malik",
+          "french": "Six euros. Vous payez par carte ?",
+          "persian": "شش یورو. با کارت پرداخت می‌کنید؟"
+        },
+        {
+          "id": "courses4_9",
+          "speaker": "Sara",
+          "french": "Oui, par carte, merci.",
+          "persian": "بله، با کارت. ممنون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un pot de confiture",
+          "persian": "یک شیشه مربا"
+        },
+        {
+          "french": "une fraise",
+          "persian": "توت‌فرنگی"
+        },
+        {
+          "french": "un abricot",
+          "persian": "زردآلو"
+        },
+        {
+          "french": "une pêche",
+          "persian": "هلو"
+        },
+        {
+          "french": "moins cher",
+          "persian": "ارزان‌تر"
+        },
+        {
+          "french": "payer par carte",
+          "persian": "با کارت پرداخت کردن"
+        }
+      ],
+      "usageNoteFa": "اگر چیزی برایتان گران است، می‌توانید بپرسید «Vous avez une confiture moins chère ?». بعد از انتخاب کالا، برای اعلام تعداد می‌توانید بگویید «Je vais en prendre deux» و اسم کالا را دوباره نگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.4.q1",
+          "exercise": {
+            "id": "fr.a2.courses.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, celle à l’abricot coûte trois euros le pot.",
+            "prompt": {
+              "fa": "کدام مربا شیشه‌ای سه یوروست؟"
+            },
+            "options": {
+              "o1": "مربای زردآلو",
+              "o2": "مربای هلو",
+              "o3": "مربای توت‌فرنگی"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "celle à l’abricot",
+            "feedback": {
+              "fa": "«celle à l’abricot» یعنی مربای زردآلو. قیمت آن شیشه‌ای سه یوروست."
+            },
+            "distractorFeedback": {
+              "o2": "«abricot» یعنی زردآلو. هلو در فرانسوی «pêche» است.",
+              "o3": "مربای توت‌فرنگی چهار یورو و پنجاه سنت است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q2",
+          "exercise": {
+            "id": "fr.a2.courses.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Six euros. Vous payez par carte ?",
+            "prompt": {
+              "fa": "فروشنده برای خرید سارا چه مبلغی می‌گوید؟"
+            },
+            "options": {
+              "o1": "سه یورو",
+              "o2": "شش یورو",
+              "o3": "نه یورو"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Six euros.",
+            "feedback": {
+              "fa": "دو شیشهٔ سه‌یورویی جمعاً شش یورو می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "سه یورو قیمت یک شیشه است. سارا دو شیشه می‌خرد.",
+              "o3": "فروشنده سه شیشه دارد، ولی سارا دو شیشه می‌خرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q3",
+          "exercise": {
+            "id": "fr.a2.courses.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Vous avez une confiture ___ ?",
+            "prompt": {
+              "fa": "سارا دنبال مربایی با قیمت پایین‌تر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "aussi chère",
+              "o2": "plus chère",
+              "o3": "moins chère"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "une confiture ___",
+            "feedback": {
+              "fa": "«moins chère» یعنی ارزان‌تر."
+            },
+            "distractorFeedback": {
+              "o1": "«aussi chère» یعنی به همان گرانی یا با همان قیمت.",
+              "o2": "«plus chère» یعنی گران‌تر. سارا دنبال قیمت پایین‌تر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.4.q4",
+          "reorder": {
+            "id": "fr.a2.courses.4.q4",
+            "sentence": "Je vais en prendre deux.",
+            "tokens": [
+              "prendre",
+              "deux.",
+              "en",
+              "Je",
+              "vais"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «دو تا ازش می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 4,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "accord-adjectif",
+        "demonstratifs",
+        "pronom-en",
+        "futur",
+        "interrogation",
+        "articles",
+        "quantite"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "برای گفتن «ارزان‌تر»، «moins» را پیش از صفت می‌آوریم. صفت با اسم هماهنگ می‌شود. مثلاً با «confiture» که مؤنث است، «chère» می‌گوییم.",
+          "examplesFr": [
+            "Vous avez une confiture moins chère ?",
+            "Ce pot est moins cher."
+          ]
+        },
+        {
+          "noteId": "pronom-en",
+          "tipFa": "در جمله‌ای مثل «Je vais en prendre deux»، «en» پیش از فعلِ مصدر «prendre» می‌آید و عدد «deux» باقی می‌ماند.",
+          "examplesFr": [
+            "Je vais en prendre deux.",
+            "Je vais en acheter un."
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+exec
+/bin/zsh -lc "python3 -c 'import json; p=\"composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json\"; x=json.load(open(p)); print(type(x)); print(str(x)[:3500])'" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+<class 'dict'>
+{'version': 1, 'notes': [{'id': 'accord-adjectif', 'group': 'basics', 'level': 'A1', 'titleFr': "L'accord et la place de l'adjectif", 'titleFa': 'هماهنگی و جای صفت', 'aliasesFr': ["accord de l'adjectif", 'adjectif féminin', 'adjectif pluriel', "place de l'adjectif", 'bel nouvel vieil'], 'aliasesFa': ['هماهنگی صفت', 'تطابق صفت', 'صفت مؤنث', 'جای صفت', 'صفت قبل یا بعد از اسم'], 'related': ['genre-et-nombre', 'articles', 'comparatif-superlatif', 'adverbes', 'tout', 'place-et-sens-adjectif', 'bon-vs-bien'], 'blocks': [{'type': 'summary', 'markdown': [{'kind': 'p', 'text': 'صفت در جنس و عدد با اسمش هماهنگ می\u200cشود: معمولاً `e` برای مؤنث و `s` برای جمع می\u200cگیرد. بیشتر صفت\u200cها بعد از اسم می\u200cآیند.'}]}, {'type': 'usage', 'markdown': [{'kind': 'p', 'text': 'هماهنگی هم وقتی صفت کنار اسم است لازم است و هم وقتی بعد از فعل être می\u200cآید. «او خوشحال است» برای یک زن شکل مؤنث صفت را می\u200cخواهد.'}]}, {'type': 'structure', 'patterns': ['nom + adjectif', 'adjectif masculin + e = féminin', 'adjectif singulier + s = pluriel'], 'text': [{'kind': 'p', 'text': 'صفت در جنس و عدد با اسم هماهنگ می\u200cشود؛ شکل مؤنث معمولاً با افزودن e و شکل جمع معمولاً با افزودن s ساخته می\u200cشود.'}]}, {'type': 'examples', 'items': [{'id': 'ex1', 'fr': 'Un petit garçon et une petite fille jouent dans le jardin.', 'fa': 'یک پسر کوچک و یک دختر کوچک در باغ بازی می\u200cکنند.', 'highlights': [[3, 8], [23, 29]]}, {'id': 'ex2', 'fr': 'Elle porte une robe verte.', 'fa': 'او یک پیراهن سبز پوشیده است.', 'highlights': [[20, 25]]}, {'id': 'ex3', 'fr': 'Ses parents sont très gentils.', 'fa': 'پدر و مادرش خیلی مهربان\u200cاند.', 'highlights': [[22, 29]]}, {'id': 'ex4', 'fr': 'Ces maisons sont grandes.', 'fa': 'این خانه\u200cها بزرگ\u200cاند.', 'highlights': [[17, 24]]}, {'id': 'ex5', 'fr': "C'est un bel appartement.", 'fa': 'آپارتمان قشنگی است.', 'highlights': [[9, 12]]}]}, {'type': 'mistake', 'wrong': 'Marie est très content.', 'right': 'Marie est très contente.', 'why': 'فاعل مؤنث است، پس صفتِ بعد از être هم باید مؤنث باشد.'}, {'type': 'more', 'markdown': [{'kind': 'li', 'text': 'صفتی که خودش به e ختم می\u200cشود در مؤنث تغییر نمی\u200cکند: `un jeune homme, une jeune femme`.'}, {'kind': 'li', 'text': 'چند الگوی مؤنث: `heureux, heureuse`؛ `sportif, sportive`؛ `premier, première`؛ `italien, italienne`؛ `bon, bonne`.'}, {'kind': 'li', 'text': 'چند شکل بی\u200cقاعده: `beau, belle`؛ `nouveau, nouvelle`؛ `vieux, vieille`؛ `blanc, blanche`؛ `long, longue`.'}, {'kind': 'li', 'text': 'چند صفت کوتاه و پرکاربرد معمولاً پیش از اسم می\u200cآیند: beau, bon, mauvais, grand, petit, jeune, vieux, nouveau, joli, gros.'}, {'kind': 'li', 'text': '`beau, nouveau, vieux` پیش از اسم مذکری که با مصوت یا h بی\u200cصدا شروع می\u200cشود به `bel, nouvel, vieil` تبدیل می\u200cشوند: `un vieil ami`.'}, {'kind': 'li', 'text': 'برای گروهی که مذکر و مؤنث دارد، صفت مذکر جمع می\u200cآید: `Paul et Marie sont contents.`'}, {'kind': 'li', 'text': 'بعضی صفت\u200cهای رنگ که از اسم گرفته شده\u200cاند تغییر نمی\u200cکنند: `des chaussures marron`، `des robes orange`.'}]}]}, {'id': 'adjectifs-possessifs', 'group': 'basics', 'level': 'A1', 'titleFr': 'Les adjectifs possessifs', 'titleFa': 'صفت\u200cهای ملکی: mon، ma، mes', 'aliasesFr': ['adjectifs possessifs', 'mon ma mes', 'son sa ses', 'notre nos', 'leur leurs'], 'aliasesFa': ['صفت ملکی', 'مالکیت', 'mon یا ma', 'فرق leur و leurs', 'son یعنی چه'], 'related': ['articles', 'genre-et-nombre', 'demonstratifs', 'pronoms-possessifs', 'tu-vs-vous'], 'blocks': [{'type'
+
+exec
+/bin/zsh -lc "sed -n '178,273p' docs/LEARNING-TAB-PLAN.md && rg -n 'fr\\.a2\\.u2|pronom en|partitif|quantité' docs/LEARNING-TAB-PLAN.md" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+## 10. Content production and QA
+
+The owner is an independent developer and French learner; no teacher, native-speaker reviewer or external tester is guaranteed. This process does not certify linguistic accuracy. Runtime remains offline-first and LLM-free. Publication scope is A1–B2; keep C1/C2 representable in schemas but do not author or publish those levels without a later scope decision.
+
+### 10.1 Source and curriculum policy
+
+Use a source-first strategy: (1) existing educational materials and authentic texts with compatible, verified redistribution rights; (2) links and bibliographic mappings to external books, magazines, courses, audio and video with original complementary activities; (3) independently authored or grounded LLM-assisted work only to fill documented coverage gaps. Commercial textbooks such as Édito, Grammaire/Vocabulaire/Phonétique progressive and Grammaire en dialogues are references for progression, not redistribution sources without permission. Candidate research sources include TV5MONDE Apprendre, RFI Le français facile, Le Point du FLE, Vikidia, Wikinews, Wikisource, open FLE courseware and public-domain periodicals. Candidate references/datasets (not yet audited) include Inventaire linguistique des contenus clés des niveaux du CECRL, OQLF, Académie française, CNRTL, FLELex, Lexique 3, Wiktionary, Tatoeba, Universal Dependencies and Common Voice. Public access does not grant redistribution rights.
+
+Maintain an acquisition inventory with language, level estimate, skill, topic, format, quality, exact license/version, attribution, adaptation/translation/redistribution rights, access method, link stability, offline availability and coverage gaps. Check rights item by item where they differ. Do not scrape or cache restricted material. Mark link-only activities as online and exclude them from offline-completeness claims. Authentic texts still need lexical/syntactic load, topic, length and objective checks. Use original questions with evidence spans; do not put protected passages in prompts or packs without permission. Record source type (`licensed_reuse`, `link_only`, `original`, `adapted`, `generated`), source ID/title/URL/edition/section/access date/license/permitted use; retain only allowed excerpts. Verify claims against the actual source and block conflicts or unsupported claims.
+
+Keep French as the canonical target content and Persian (`fa`) as the required instructional locale. UI locale is separate; English instructional translations are optional later. Store target text, explanations, instructions, translations and feedback against stable IDs; never substitute English silently for missing Persian. Map each concept to a measurable outcome, CEFR range, prerequisites, rule scope, exceptions, register, contrasts, common errors and exercise objectives. A reference packet contains verified claims with source locators, approved examples/licensed data, ambiguity and prohibited assumptions. Do not generate beyond the packet. Lessons should include explanation, examples, contrasts, common mistakes, guided and independent practice, transfer, assessment and review. Production tasks remain self-assessed unless a reliable deterministic key exists.
+
+### 10.2 Risk and authoring process
+
+- **Low risk:** deterministic inflection/gender/spelling from verified licensed lexical data, constrained transformations of approved sentences, approved-text dictation and explicit form instructions. Validate exceptions and accepted variants. Enumerate valid ordering alternatives or reject the item.
+- **Medium risk:** contextual grammar choice, translation, reading comprehension, vocabulary senses and short original dialogues. Require source-grounded explanations, independent solution, ambiguity review and owner review; prefer evidence spans.
+- **High risk:** subtle register, idioms, advanced grammar, open translation, exam scoring and pronunciation judgments. Keep as draft or defer until evidence/expertise is sufficient. Never score open responses as proven proficiency or market synthetic TTS as exam audio.
+
+Generate small batches (10–20 items), prefer deterministic templates to unconstrained output, tag shared stimuli and do not count derivative activities as separate mastery evidence. Pipeline: (1) curate source/reference packet and exact rights; (2) generate structured draft with objective, answer, rationale, distractor rationale, accepted variants and evidence; (3) blind solver sees no key/rationale and records answer/uncertainty; (4) adversarial reviewer checks alternative answers, ambiguity, unnatural language, explanations, translation, level and unsupported claims; use another model family where practical, and block on disagreement/uncertainty; (5) deterministic checks cover schema, IDs, references, cycles, answer/options, normalization, duplicates, evidence, locales, rights and pack integrity; tools are advisory and never silently correct; (6) owner performs source-assisted review of every pilot item and learner usability, records uncertainty, and quarantines anything unverifiable; (7) CI publishes only eligible items with manifest, QA report and immutable pack. Feedback follows versioned releases. Model calls are optional maintainer-side only, without app keys or user data; record model/prompt/reference-packet version and hash as permitted, cache runs, cap budget, support dry-run/manual authoring.
+
+### 10.3 Three independent reviews for LLM-produced content
+
+Every LLM-generated or materially edited educational item (including explanations, translations, examples, keys, distractors, feedback and adaptations) must pass three documented reviews on the same final content hash before approval. Generation does not count as review:
+
+1. Blind correctness review: independently solve and check linguistic claims against real references.
+2. Adversarial review: search for valid alternatives, ambiguity, grammar/usage errors, unnatural wording and unsupported claims.
+3. Pedagogical/final source review: verify level, objective, explanation, translation, source fidelity, suitability and final answer.
+
+Use isolated contexts and different model families where practical; the same family is not independent expertise. Record reviewer/model/version, rubric, findings, verdict and exact content hash. Any material edit resets all reviews. Missing evidence, unresolved disagreement or a failed review blocks publication. Deterministic checks and owner approval are additional gates, not substitutes. Triple model review reduces risk but does not prove accuracy. CI must reject absent, stale or failed reviews. No external teacher is assumed.
+
+### 10.4 Metadata, states and release
+
+Each item records stable ID/revision, concept/skill, level estimate, stimulus ID, objective, sources, provenance, license, generation method, answer specification, feedback, locale, risk tier, validation evidence, reviewer role/date, content hash and status. States: `draft` → `machine_validated` → `owner_reviewed` → `approved_for_pilot`; `expert_reviewed` is optional and never inferred. Rejected/quarantined content is excluded. Material edits invalidate approval and checks. Machine-only material stays in development fixtures, not public packs. Pilot release requires verified rights, passing checks, independent solution/ambiguity review when generated, owner approval and no unresolved findings. High-risk items require stronger evidence or are deferred. Label the public pilot experimental, not professionally certified. Include an item-level report route without automatic personal-data collection; quarantine known defects, publish corrected versions, preserve progress and invalidate affected scores when needed. LLM-derived descriptions follow the same applicable review policy.
+
+### 10.5 Failure cases and scaling
+
+“Quand tu arriveras, je ___ mon travail” allows both *terminerai* and *aurai terminé* without more chronology; reject it unless context makes one answer unique. A controlled form item can say “Complétez au futur antérieur : D’ici vendredi, nous ___ la rédaction du rapport.” with *aurons terminé*, but it tests form recognition, not spontaneous tense choice. Check wrong keys, multiple valid choices, malformed elision, accents/apostrophes, wrong translations, unsupported citations, distractors, repeated-stimulus leakage and level mismatch.
+
+Start with 3–5 concepts and 30–50 checked items, one short reading and one listening activity. Expand toward 20 concepts, 200 grammar items, 10 readings, 50 comprehension questions, 10 listening activities and 50 vocabulary exercises only as review capacity allows. Keep a held-out set and known-defective fixtures. Track defect detection by category, false rejection, unresolved disagreement, cost per approved item and owner review minutes. Synthetic defects do not prove real-world accuracy; do not tune and score on the same examples or claim numerical accuracy without independent evidence. Reduce volume when review backlog grows. At two minutes per item, 200 items need about 6.7 hours, and 2,000 need about 66.7 hours, excluding research and lesson writing.
+
+### 10.6 Lesson content checklist for Luna
+
+Every dialogue lesson needs, besides turns, vocabulary, usage note and comprehension, fill-in and reorder questions:
+
+- 1–2 `grammarTips` (up to 3 for longer texts), each with a short Persian `tipFa` and 1+ French `examplesFr`. Tie each tip to an existing grammar note through `noteId`.
+- `grammarNoteIds` listing every related grammar note of the lesson.
+- 1–3 grammar practice questions with `"skill": "grammar"` (choice, fill-in or reorder) on the point the tips teach, next to the normal comprehension questions.
+- Read `composeApp/src/commonMain/composeResources/files/<lang>/grammar/notes.json` first and pick ids from it. Never invent a note id; `validate_dialogues.py` rejects unknown ids.
+- The three independent review passes of §10.3 still apply, including the tips and grammar questions.
+
+## 11. Unified roadmap and acceptance gates
+
+The three paths in §2 are product destinations, not three separate projects or plans. They share the same lesson format, content catalog, exercises, learner progress, reader and download system. The resource library in §4.1 supplies optional source material across the paths. Work proceeds through these shared phases; a phase is complete only when its gate passes.
+
+| Phase | State | Scope and deliverable | Exit gate |
+| --- | --- | --- | --- |
+| **0. Foundation** | **In progress** | Learn entry point, navigation, shared reader/dictionary/TTS/Leitner reuse, content and rights policy, common content contract, Android/iOS audit. | One approved architecture and content contract; supported flows and platform gaps documented; no duplicate download or review system. |
+| **1. A1 learning prototype** | **In progress** | Finish the three original A1 dialogue lessons as a polished, downloadable sample: readable Markdown, model translation loaded on demand from cache, speech that omits speaker names, vocabulary review, exercises and lesson illustrations. Validate the resource browser with rights-cleared link-only entries. | Owner reviews the experience on Android and iOS; lesson content passes the applicable review gates in §10; translation, speech, offline behavior and full-lesson download are verified; no draft is presented as approved content. |
+| **2. Structured course** | **Not started** | Turn the prototype contract into a coherent A1 course, then extend level by level through A2–B2. Organize units around communicative outcomes, with explanations, original texts, listening/reading, vocabulary, practice and a recap. Save progress and resume lessons. | One complete, reviewed A1 unit works offline on Android/iOS with persistent progress, deterministic exercises, RTL/accessibility checks and migration coverage. Add later levels only after the preceding level's content gate passes. |
+| **3. Personalized practice** | **Not started** | Let learners select a topic, skill or concept and build a manageable daily session from course content, due vocabulary, mistakes and selected goals. Add transparent concept-level review when there is enough attempt evidence. | Learners can choose a target, complete a mixed session, switch back to the structured course without losing progress, and understand why each activity was selected. Test due review, weak-topic selection and sparse/no-history cases. |
+| **4. Exam preparation** | **Not started** | After source and rights review, pilot one exam profile (choose TCF IRN or DELF B1/B2 based on demand). Add skill practice, official-format timed sections, strategy guidance and self-assessed speaking/writing rubrics. | Current format is checked against official sources; timed behavior and review pass tests; scores are labeled unofficial; no unverified prompt bank enters a release. |
+| **5. Content delivery and expansion** | **Not started** | Generalize `LanguageDataPacks` for versioned learning packs, atomic install/update/removal, integrity checks, offline use, backup/restore and a reviewed publication pipeline. Expand exam variants, A1–B2 coverage and instructional locales as review capacity permits. | Install/update/delete/corruption/rollback and restore pass on Android/iOS; pack sizes are measured; rights and content reports pass CI; learning progress survives updates. Additional languages or C1/C2 require a scope decision. |
+
+**Current focus is Phase 1.** Do not expand the content volume, add more exam variants or start the adaptive planner before its prototype gate passes. This keeps the next deliverable concrete and avoids building three disconnected experiences.
+
+Every phase uses the project verification gate: `:composeApp:assemblePlayDebug`, `:composeApp:testPlayDebugUnitTest`, `:composeApp:iosSimulatorArm64Test`, and `:composeApp:linkDebugFrameworkIosArm64` (include `:composeApp:assembleBazaarDebug` while that flavor remains supported). Device UI checks use the `.debug` package. Record the exact commands and outcomes against the phase being closed.
+
+Long-term indicative content targets are not commitments: 100 concepts, 2,000 exercises, 100 reading and 100 listening activities, 50 vocabulary sets and 10 mock exams. Expand only after quality and usage evidence.
+
+## 12. Testing and success metrics
+Unit tests: scoring, normalization, scheduler, graph, migration, schema compatibility. Integration: pack lifecycle, offline operation, dictionary lookup, Leitner save, backup restore, exam timing. UI: Android/iOS, RTL, dark mode, large text, interruption/resume, accessibility; emulator tests use the `.debug` package. Content: automated validation for every release, plus the owner's review of each new item and the limited tester's checks on the scope assigned to them. Measure locally (or opt-in only) lesson completion, return to practice, review completion, first-attempt accuracy on unseen items, download failures and installed size; no mandatory analytics or collection of personal study content. Compare learning outcomes cautiously; engagement is not proficiency.
+
+## 13. Non-goals and open decisions
+No full textbook replacement, no runtime LLM, chatbot, automatic free-text grading or mandatory account. No claim of official CEFR certification. The content repository already exists; initial implementation and draft fixtures may be committed to this branch; production asset migration is deferred. Owner decisions: delivery origin, licence, starter pack budget, first exam variant, supported locales, audio strategy and whether learning progress syncs. Technical estimates remain provisional; no schedule or staffing commitment yet.
+98:| 2 | Faire les courses | Ask for quantities, prices and alternatives in shops | Articles partitifs, adverbes de quantité, pronom « en » |
+
+exec
+/bin/zsh -lc "jq -r '.lessons[2] | .turns[],.vocabulary[],.grammarTips[]|[.id,.speaker,.french,.persian,.tipFa,(.examplesFr[]?)]|map(select(."'!=null))|join(" | ")'"' '/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json'" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+courses3_1 | Léa | Bonjour ! Vous avez encore des croissants ? | سلام! هنوز کروسان دارید؟
+courses3_2 | Thomas | Oui. Il m’en reste six. | بله. شش تا برام مونده.
+courses3_3 | Léa | Ils coûtent combien ? | کروسان‌ها چندن؟
+courses3_4 | Thomas | Un euro cinquante pièce. | دونه‌ای یک یورو و پنجاه سنت.
+courses3_5 | Léa | J’en prends trois. C’est pour le goûter. | سه تا می‌گیرم. برای عصرونه‌ست.
+courses3_6 | Thomas | Très bien. Autre chose ? | بسیار خب. چیز دیگه‌ای هم می‌خواید؟
+courses3_7 | Léa | Vous avez des petits pains aux noix ? | نان گردویی کوچیک دارید؟
+courses3_8 | Thomas | Oui. J’en ai encore deux. | بله. هنوز دو تا دارم.
+courses3_9 | Léa | Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît. | پس یک نان گردویی کوچیک هم می‌خواستم، لطفاً.
+courses3_10 | Thomas | Voilà, je vous mets tout dans le même sac. | بفرمایید، همه رو توی یک کیسه براتون می‌ذارم.
+encore | هنوز، وقتی مقداری باقی مانده است
+il reste | باقی مانده
+pièce | دانه‌ای، برای گفتن قیمت هر عدد
+le goûter | عصرانه
+Autre chose ? | چیز دیگری هم می‌خواهید؟
+des petits pains aux noix | نان‌های گردویی کوچک
+وقتی دربارهٔ مقدار یا تعداد کالایی حرف می‌زنیم، می‌توانیم برای تکرار نکردن اسم آن از «en» استفاده کنیم. در این مثال‌ها «en» پیش از فعل صرف‌شده می‌آید و عدد در جمله می‌ماند. | Vous avez encore des croissants ? — Oui. Il m’en reste six. | J’en prends trois. | Vous avez des petits pains aux noix ? — Oui. J’en ai encore deux.
+
+exec
+/bin/zsh -lc "python3 - '/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json' <<'PY'
+import json,sys
+data=json.load(open(sys.argv[1]))
+notes={n['id']:n['level'] for n in json.load(open('composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json'))['notes']}
+for l in data['lessons']:
+ print(l['id'], [(i,notes.get(i)) for i in l['grammarNoteIds']])
+ for q in l['questions']:
+  if 'exercise' in q:
+   e=q['exercise']
+   print(q['id'],e['stimulus'], e['evidence'], tuple(e['options'].values()),e['acceptedOptionIds'], 'stimulus in turn:',any(e['stimulus'] in t['french'] for t in l['turns']))
+  else:
+   r=q['reorder']; print(q['id'],r['sentence'],r['tokens'],'sentence in turn:',any(r['sentence'] in t['french'] for t in l['turns']))
+ for tip in l['grammarTips']:
+  print(tip['noteId'],tip['examplesFr'])
+PY" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+fr.a2.courses.1 [('articles', 'A1'), ('interrogation', 'A1'), ('pronoms-cod-coi', 'A2'), ('tu-vs-vous', 'A1')]
+fr.a2.courses.1.q1 Du pain complet, s’il vous plaît. pain complet ('نان سفید', 'نان سبوس\u200cدار', 'نان شیرین') ['o2'] stimulus in turn: True
+fr.a2.courses.1.q2 Oui, là, à côté du riz. à côté du riz ('کنار آرد', 'کنار نان', 'کنار برنج') ['o3'] stimulus in turn: True
+fr.a2.courses.1.q3 Je voudrais ___ pain, s’il vous plaît. ___ pain ('du', 'ce', 'le') ['o1'] stimulus in turn: False
+fr.a2.courses.1.q4 Je prends de la farine. ['farine.', 'de', 'Je', 'la', 'prends'] sentence in turn: True
+articles ['Je voudrais du pain.', 'Je prends de la farine.', 'Vous avez de l’huile ?']
+interrogation ['Combien coûte la petite bouteille ?', 'Combien coûte le pain ?']
+fr.a2.courses.2 [('quantite', 'A1'), ('interrogation', 'A1'), ('nombres', 'A1')]
+fr.a2.courses.2.q1 À trois euros le kilo, madame. trois euros le kilo ('دو یورو', 'چهار یورو', 'سه یورو') ['o3'] stimulus in turn: True
+fr.a2.courses.2.q2 Cinq euros en tout. Cinq euros en tout ('پنج یورو', 'شش یورو', 'هفت یورو') ['o1'] stimulus in turn: True
+fr.a2.courses.2.q3 Ça fait ___ poivrons pour deux personnes. ___ poivrons ('assez de', 'trop de', 'pas assez de') ['o2'] stimulus in turn: False
+fr.a2.courses.2.q4 Un kilo de tomates, s’il vous plaît. ['vous', 'tomates,', 'kilo', 'plaît.', 's’il', 'Un', 'de'] sentence in turn: True
+quantite ['Un kilo de tomates, s’il vous plaît.', 'Ça fait trop de poivrons pour deux personnes.', 'On a assez de tomates.', 'Il nous faut un litre d’eau.']
+fr.a2.courses.3 [('pronom-en', 'A2'), ('quantite', 'A1'), ('articles', 'A1'), ('pronoms-cod-coi', 'A2'), ('deja-encore-toujours', 'A2')]
+fr.a2.courses.3.q1 Oui. Il m’en reste six. reste six ('پنج تا', 'شش تا', 'هفت تا') ['o2'] stimulus in turn: True
+fr.a2.courses.3.q2 Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît. un petit pain aux noix ('یک نان گردویی کوچک', 'یک نان سبوس\u200cدار کوچک', 'یک نان سفید کوچک') ['o1'] stimulus in turn: True
+fr.a2.courses.3.q3 ___ trois. ___ trois ('Je prends en', 'Je en prends', 'J’en prends') ['o3'] stimulus in turn: False
+fr.a2.courses.3.q4 J’en ai encore deux. ['encore', 'deux.', 'J’en', 'ai'] sentence in turn: True
+pronom-en ['Vous avez encore des croissants ? — Oui. Il m’en reste six.', 'J’en prends trois.', 'Vous avez des petits pains aux noix ? — Oui. J’en ai encore deux.']
+fr.a2.courses.4 [('comparatif-superlatif', 'A2'), ('accord-adjectif', 'A1'), ('demonstratifs', 'A1'), ('pronom-en', 'A2'), ('futur', 'A2'), ('interrogation', 'A1'), ('articles', 'A1'), ('quantite', 'A1')]
+fr.a2.courses.4.q1 Oui, celle à l’abricot coûte trois euros le pot. celle à l’abricot ('مربای زردآلو', 'مربای هلو', 'مربای توت\u200cفرنگی') ['o1'] stimulus in turn: True
+fr.a2.courses.4.q2 Six euros. Vous payez par carte ? Six euros. ('سه یورو', 'شش یورو', 'نه یورو') ['o2'] stimulus in turn: True
+fr.a2.courses.4.q3 Vous avez une confiture ___ ? une confiture ___ ('aussi chère', 'plus chère', 'moins chère') ['o3'] stimulus in turn: False
+fr.a2.courses.4.q4 Je vais en prendre deux. ['prendre', 'deux.', 'en', 'Je', 'vais'] sentence in turn: True
+comparatif-superlatif ['Vous avez une confiture moins chère ?', 'Ce pot est moins cher.']
+pronom-en ['Je vais en prendre deux.', 'Je vais en acheter un.']
+
+exec
+/bin/zsh -lc "jq -r '.lessons[] | .id, (.vocabulary[]|[.french,.persian]|@tsv), (.questions[]| [.id, (.exercise.prompt.fa // .reorder.prompt.fa), .exercise.feedback.fa, .exercise.distractorFeedback[]?] | map(select(."'!=null)) | @tsv)'"' '/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json'" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+fr.a2.courses.1
+du pain complet	نان سبوس‌دار
+de la farine	آرد
+de l’huile	روغن
+une bouteille	بطری
+à côté de	کنارِ
+Combien coûte… ?	قیمتِ … چقدره؟
+fr.a2.courses.1.q1	مینا کدام نوع نان را انتخاب می‌کند؟	مینا نان سبوس‌دار می‌خواهد.	فروشنده نان سفید را پیشنهاد می‌کند، ولی مینا نوع دیگری را می‌خواهد.	مینا نان سبوس‌دار می‌خواهد. دربارهٔ نان شیرین حرفی نمی‌زند.
+fr.a2.courses.1.q2	روغن کجاست؟	فروشنده می‌گوید روغن کنار برنج است.	فروشنده جای روغن را با اشاره به برنج توضیح می‌دهد.	فروشنده برای نشان دادن جای روغن به برنج اشاره می‌کند.
+fr.a2.courses.1.q3	مینا مقداری نان می‌خواهد. او به نان خاصی اشاره نمی‌کند و تا اینجا هم هیچ نان مشخصی در گفت‌وگو مطرح نشده است. جای خالی را کامل کنید.	«du pain» یعنی مقداری نان، بدون اینکه بگوییم کدام نان یا چه مقدار.	با «ce pain» به یک نان مشخص اشاره می‌کنیم.	در این درخواست، «le pain» به نانی اشاره می‌کند که خریدار و فروشنده می‌دانند کدام است.
+fr.a2.courses.1.q4	واژه‌ها را مرتب کنید تا جملهٔ «آرد می‌گیرم.» ساخته شود.
+fr.a2.courses.2
+à combien le kilo ?	کیلویی چقدر؟
+un poivron	فلفل دلمه‌ای
+un kilo de	یک کیلو
+trop de	بیشتر از حد لازم
+juste	فقط
+en tout	در مجموع
+fr.a2.courses.2.q1	قیمت یک کیلو گوجه چقدر است؟	هر کیلو گوجه سه یوروست.	«trois» یعنی سه. هر کیلو سه یوروست.	فروشنده می‌گوید «trois euros»، یعنی سه یورو.
+fr.a2.courses.2.q2	مبلغ کل خرید نورا چقدر است؟	«Cinq euros en tout» یعنی جمعاً پنج یورو.	«cinq» یعنی پنج. مبلغ کل پنج یوروست.	مبلغ کل همان پنج یورویی است که فروشنده می‌گوید.
+fr.a2.courses.2.q3	نورا می‌خواهد بگوید مقدار پیشنهادی بیشتر از نیاز دو نفر است. جای خالی را کامل کنید.	«trop de» یعنی مقدار چیزی از حد لازم بیشتر است.	«assez de» یعنی به اندازهٔ کافی. نورا می‌گوید مقدار پیشنهادی بیشتر از حد لازم است.	«pas assez de» یعنی مقدار چیزی کافی نیست. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است.
+fr.a2.courses.2.q4	واژه‌ها را مرتب کنید تا جملهٔ «یک کیلو گوجه، لطفاً.» ساخته شود.
+fr.a2.courses.3
+encore	هنوز، وقتی مقداری باقی مانده است
+il reste	باقی مانده
+pièce	دانه‌ای، برای گفتن قیمت هر عدد
+le goûter	عصرانه
+Autre chose ?	چیز دیگری هم می‌خواهید؟
+des petits pains aux noix	نان‌های گردویی کوچک
+fr.a2.courses.3.q1	به گفتهٔ فروشنده، چند کروسان باقی مانده است؟	فروشنده می‌گوید شش کروسان باقی مانده است.	«six» یعنی شش. فروشنده شش کروسان دارد.	«Il m’en reste six» یعنی شش تا برای فروشنده باقی مانده است.
+fr.a2.courses.3.q2	لئا علاوه بر کروسان چه نانی می‌خواهد؟	لئا یک نان گردویی کوچک سفارش می‌دهد.	«aux noix» یعنی با گردو. لئا نان گردویی می‌خواهد.	«pain aux noix» یعنی نان گردویی.
+fr.a2.courses.3.q3	لئا می‌خواهد بگوید سه تا کروسان می‌گیرد و اسم کروسان‌ها را دوباره نمی‌گوید. جای خالی را کامل کنید.	در این جمله «en» پیش از «prends» می‌آید. «je» پیش از «en» به «j’» تبدیل می‌شود.	در این جمله «en» باید پیش از فعل «prends» بیاید.	«en» در جای درست آمده، اما «je» پیش از «en» به «j’» تبدیل می‌شود.
+fr.a2.courses.3.q4	واژه‌ها را مرتب کنید تا جملهٔ «هنوز دو تا دارم.» ساخته شود.
+fr.a2.courses.4
+un pot de confiture	یک شیشه مربا
+une fraise	توت‌فرنگی
+un abricot	زردآلو
+une pêche	هلو
+moins cher	ارزان‌تر
+payer par carte	با کارت پرداخت کردن
+fr.a2.courses.4.q1	کدام مربا شیشه‌ای سه یوروست؟	«celle à l’abricot» یعنی مربای زردآلو. قیمت آن شیشه‌ای سه یوروست.	«abricot» یعنی زردآلو. هلو در فرانسوی «pêche» است.	مربای توت‌فرنگی چهار یورو و پنجاه سنت است.
+fr.a2.courses.4.q2	فروشنده برای خرید سارا چه مبلغی می‌گوید؟	دو شیشهٔ سه‌یورویی جمعاً شش یورو می‌شود.	سه یورو قیمت یک شیشه است. سارا دو شیشه می‌خرد.	فروشنده سه شیشه دارد، ولی سارا دو شیشه می‌خرد.
+fr.a2.courses.4.q3	سارا دنبال مربایی با قیمت پایین‌تر است. جای خالی را کامل کنید.	«moins chère» یعنی ارزان‌تر.	«aussi chère» یعنی به همان گرانی یا با همان قیمت.	«plus chère» یعنی گران‌تر. سارا دنبال قیمت پایین‌تر است.
+fr.a2.courses.4.q4	واژه‌ها را مرتب کنید تا جملهٔ «دو تا ازش می‌گیرم.» ساخته شود.
+
+exec
+/bin/zsh -lc "jq -r '.notes[] | [.id,.level,.titleFr]|@tsv' composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+accord-adjectif	A1	L'accord et la place de l'adjectif
+adjectifs-possessifs	A1	Les adjectifs possessifs
+adverbes	A2	Les adverbes en -ment et la place de l'adverbe
+articles	A1	Les articles : défini, indéfini, partitif
+comparatif-superlatif	A2	Le comparatif et le superlatif
+date-et-heure	A1	La date, l'heure et les prépositions de temps
+demonstratifs	A1	Les démonstratifs : ce, cette, ces, celui
+genre-et-nombre	A1	Le genre et le pluriel des noms
+indefinis	A2	Les indéfinis : quelqu'un, quelque chose, chaque, aucun
+interrogation	A1	La phrase interrogative
+negation	A1	La négation
+nombres	A1	Les nombres
+prepositions-de-lieu	A1	Les prépositions de lieu : à, en, au, aux, chez
+quantite	A1	L'expression de la quantité
+tout	A2	Tout, toute, tous, toutes
+verbes-modaux	A2	Pouvoir, vouloir, devoir, savoir + infinitif
+verbes-pronominaux	A2	Les verbes pronominaux
+amener-apporter	B1	Amener, emmener, apporter, emporter
+an-vs-annee	B1	An ou année ? Jour ou journée ?
+bon-vs-bien	A2	Bon ou bien ? Meilleur ou mieux ?
+c-est-vs-il-est	A2	C'est ou il est ?
+deja-encore-toujours	A2	Déjà, encore, toujours, ne … plus
+depuis-pendant-il-y-a	A2	Depuis, pendant, il y a
+en-vs-dans	B1	En ou dans ?
+passe-compose-vs-imparfait	B1	Passé composé ou imparfait ?
+place-et-sens-adjectif	B2	Les adjectifs qui changent de sens selon leur place
+qui-vs-que	A2	Qui ou que ? (pronoms relatifs)
+savoir-vs-connaitre	A2	Savoir ou connaître ?
+subjonctif-vs-indicatif	B2	Subjonctif ou indicatif ?
+tu-vs-vous	A1	Tu ou vous ?
+verbes-deux-prepositions	B1	Penser à ou penser de ? Jouer à ou jouer de ?
+ce-qui-ce-que	B1	Ce qui, ce que, ce dont
+dont-et-ou	B1	Les pronoms relatifs « dont » et « où »
+pronom-en	A2	Le pronom « en »
+pronom-on	A1	Le pronom « on »
+pronom-y	A2	Le pronom « y »
+pronoms-cod-coi	A2	Les pronoms COD et COI
+pronoms-doubles	B2	L'ordre des doubles pronoms
+pronoms-possessifs	A2	Les pronoms possessifs : le mien, le tien, le sien
+pronoms-toniques	A2	Les pronoms toniques : moi, toi, lui, eux
+relatifs-composes	B1	Les pronoms relatifs composés : lequel, auquel, duquel
+absence-article	B2	L'absence d'article
+accord-du-verbe	B2	L'accord du verbe avec le sujet : cas particuliers
+avant-que	B1	Avant que, avant de, après
+bien-que	B1	Bien que + subjonctif
+cause-consequence	B1	La cause et la conséquence
+comparaison-progressive	B2	De plus en plus, plus … plus, comme si
+condition-sans-si	B2	La condition sans « si » : à condition que, à moins que, au cas où
+conjonctions-de-temps	B1	Quand, pendant que, dès que, jusqu'à ce que
+connecteurs-logiques	B2	Les connecteurs logiques
+discours-indirect	B1	Le discours indirect
+faire-causatif	B2	Faire + infinitif (le causatif)
+gerondif	B1	Le gérondif : en + participe présent
+intensite-consequence	B1	Si … que, tellement … que, tant de … que
+interrogation-avancee	B1	Qui est-ce qui, qu'est-ce qui, lequel, à qui
+mise-en-relief	B2	La mise en relief : c'est … qui, c'est … que
+ne-expletif	B2	Le « ne » explétif
+negation-avancee	B2	La négation : ni … ni, ne … que, sans
+nominalisation	B2	La nominalisation
+opposition-concession	B1	L'opposition : mais, pourtant, alors que, malgré
+participe-present	B2	Le participe présent
+phrases-avec-si	B1	Les phrases avec « si » (hypothèse et condition)
+pour-que	B1	Pour que + subjonctif, pour + infinitif
+subjonctif-emplois	B1	Le subjonctif présent : formation et emplois
+verbes-a-de-infinitif	B1	Verbe + à ou de + infinitif
+verbes-impersonnels	B1	Les constructions impersonnelles
+voix-passive	B1	La voix passive
+accord-participe-passe	B1	L'accord du participe passé
+conditionnel-passe	B1	Le conditionnel passé
+conditionnel-present	B1	Le conditionnel présent
+futur	A2	Le futur proche et le futur simple
+futur-anterieur	B2	Le futur antérieur
+imparfait	A2	L'imparfait
+imperatif	A2	L'impératif
+passe-compose	A2	Le passé composé
+passe-recent	A2	Venir de et être en train de
+passe-simple	B2	Le passé simple
+plus-que-parfait	B1	Le plus-que-parfait
+present	A1	Le présent de l'indicatif
+subjonctif-passe	B2	Le subjonctif passé
+
+exec
+/bin/zsh -lc "shasum -a 256 '/private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json'" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+a77d25e0661c716683b1cfceebfcc9b51928eeae7b869bab535da209eaa151bc  /private/tmp/claude-501/-Users-ziaee-git-zabankhan/01ea2669-bfb9-4413-aa1f-27d58dbcdc67/scratchpad/a2/a2/fr.a2.u2.json
+
+exec
+/bin/zsh -lc "jq -r '.notes[] | select(.id == \"demonstratifs\" or .id == \"pronom-en\" or .id == \"verbes-impersonnels\" or .id == \"prepositions-de-lieu\")| .id, (.blocks[]| .items[]?.fr)' composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+demonstratifs
+Ce livre est très intéressant.
+Cet hôtel est trop cher.
+Tu connais cette femme ?
+Ces chaussures sont trop petites.
+Je préfère cette robe à celle de Marie.
+prepositions-de-lieu
+J'habite à Paris.
+Elle travaille en France.
+Nous allons au Canada cet été.
+Il vit aux États-Unis depuis cinq ans.
+Ce soir, je dîne chez mes parents.
+pronom-en
+Tu veux du café ? — Oui, j'en veux.
+Tu as des frères ? — Oui, j'en ai trois.
+Tu as besoin de la voiture ? — Oui, j'en ai besoin.
+Elle revient de Paris ? — Oui, elle en revient ce soir.
+Du pain ? Non, je n'en ai pas acheté.
+verbes-impersonnels
+Il y a beaucoup de monde dans la rue.
+Il pleut depuis ce matin.
+Il est important de bien dormir.
+Il reste deux places.
+Dans ce film, il s'agit d'une histoire d'amour.
+
+exec
+/bin/zsh -lc "jq -r '.notes[] | select(.id==\"prepositions-de-lieu\" or .id==\"pronoms-doubles\") | .id, (.blocks[]|(.markdown[]?,.text[]?)|.text)' composeApp/src/commonMain/composeResources/files/fr/grammar/notes.json" in /Users/ziaee/git/zabankhan
+ succeeded in 0ms:
+prepositions-de-lieu
+پیش از نام شهر `à` می‌آید، پیش از کشور مؤنث `en`، پیش از کشور مذکر `au` و پیش از کشور جمع `aux`. این حرف‌ها هم معنی «در» می‌دهند و هم «به».
+جایی که هستیم: «در پاریس زندگی می‌کنم.»
+جایی که می‌رویم: «تابستان به کانادا می‌رویم.»
+خانه یا محل کار یک شخص: `chez`. «خانهٔ پدر و مادرم شام می‌خورم.»
+بیشتر کشورهایی که نامشان به e ختم می‌شود مؤنث‌اند: `la France`، `l'Italie`، `la Chine`. چند استثنای مذکر: `le Mexique`، `le Cambodge`.
+پیش از کشور مذکری که با مصوت شروع می‌شود هم `en` می‌آید: `en Iran`، `en Irak`.
+قاره‌ها و بیشتر منطقه‌ها مؤنث‌اند: `en Europe`، `en Asie`، `en Bretagne`.
+برای مبدأ: `de` + شهر (`de Paris`)، `de` یا `d'` + کشور مؤنث (`de France`، `d'Italie`)، `d'` + کشور مذکری که با مصوت شروع می‌شود (`d'Iran`)، `du` + کشور مذکری که با صامت شروع می‌شود (`du Canada`)، `des` + کشور جمع (`des États-Unis`). `Je viens d'Iran.`
+`chez` با شخص یا شغل می‌آید: `chez moi`، `chez Paul`، `chez le médecin`.
+برای مکان‌های عمومی `à` با حرف تعریف ادغام می‌شود: `au cinéma`، `à la gare`، `à l'école`، `aux toilettes`.
+چند حرف اضافهٔ دیگر مکان: `dans` (داخل)، `sur` (روی)، `sous` (زیر)، `devant` (جلوی)، `derrière` (پشت)، `entre` (بین)، `à côté de` (کنار)، `en face de` (روبه‌روی).
+pronoms-doubles
+وقتی دو ضمیر مفعولی با هم پیش از فعل می‌آیند، ترتیب ثابتی دارند: اول `me, te, se, nous, vous`، بعد `le, la, les`، بعد `lui, leur`، بعد `y` و در آخر `en`.
+برای جایگزین‌کردن دو متمم در یک جمله: «کتاب را به پل می‌دهم» می‌شود «آن را به او می‌دهم».
+از این فهرست معمولاً فقط دو ضمیر با هم می‌آیند و ترتیبشان همیشه همین است.
+در امر مثبت ترتیب فرق می‌کند: اول `le, la, les`، بعد `moi, toi, lui, nous, vous, leur`: `Donne-le-moi.`، `Dis-le-lui.`
+در نهی، ترتیب عادی برمی‌گردد: `Ne me le donne pas.`
+در نفی، هر دو ضمیر بین `ne` و فعل می‌مانند: `Je ne le lui donne pas.`
+با مصدر، هر دو پیش از مصدر می‌آیند: `Je vais le lui dire.`
+`me, te, nous, vous` با `lui, leur` ترکیب نمی‌شوند؛ در این حالت «`à` + ضمیر تأکیدی» می‌آید: `Il me présente à elle.`
+`y` و `en` با هم: `Il y en a.`
+
+codex
+- `fr.a2.courses.1.grammarNoteIds` omits the A1 note that covers `à côté de`, which is taught in the vocabulary and tested in q2. Replace with `["articles", "interrogation", "pronoms-cod-coi", "tu-vs-vous", "prepositions-de-lieu"]`.
+- `fr.a2.courses.1.grammarTips` includes an `interrogation` tip with no corresponding grammar practice under §10.6. Replace the array with its existing `articles` entry alone. The usage note already teaches the price question.
+- `fr.a2.courses.2.q3` uses a distractor that requires dropping `ne` from the sentence frame. Replace `options.o3` with `peu de` and `distractorFeedback.o3` with `«peu de» یعنی مقدار کمی. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است.`
+- `fr.a2.courses.3` uses the B2 double-clitic pattern `m’en` in `courses3_2`. Replace the turn’s French with `Oui. J’en ai encore six.` and its Persian with `بله. هنوز شش تا دارم.` In q1, replace `stimulus` with `Oui. J’en ai encore six.`, `evidence` with `encore six`, and `distractorFeedback.o3` with `«J’en ai encore six» یعنی «هنوز شش تا دارم».` Replace the first `pronom-en` example with `Vous avez encore des croissants ? — Oui. J’en ai encore six.`
+- `fr.a2.courses.3.q3` gives the keyed option a unique apostrophe, so learners can use elision alone to bypass the target pronoun choice. Replace `stimulus` with `___ prends trois.`, `evidence` with `___ prends trois`, and `options` with `{"o1":"J’y","o2":"Je les","o3":"J’en"}`. Replace `feedback.fa` with `«en» جای «des croissants» را می‌گیرد و «trois» تعداد را نشان می‌دهد.` Replace `distractorFeedback.o1` with `«y» معمولاً به مکان اشاره می‌کند. اینجا باید به کروسان‌ها اشاره کنیم.` and `distractorFeedback.o2` with `برای گفتن «سه تا از آن‌ها» در این جمله، از «en» استفاده می‌کنیم.`
+- `courses4_6` uses `il me reste`, an impersonal construction covered by the B1 grammar note. Replace the French with `Non, désolé. Mais j’ai encore trois pots de confiture d’abricots.` and the Persian with `نه، متأسفم. ولی هنوز سه شیشه مربای زردآلو دارم.`
+- `fr.a2.courses.4`’s comparative tip leaves out which adjective is needed to express “cheaper.” Replace `grammarTips[0].tipFa` with `برای گفتن «ارزان‌تر»، «moins» را پیش از «cher» یا «chère» می‌آوریم. چون «confiture» مؤنث است، می‌گوییم «une confiture moins chère».`
+
+VERDICT: REVISE
+tokens used
+47,927
+- `fr.a2.courses.1.grammarNoteIds` omits the A1 note that covers `à côté de`, which is taught in the vocabulary and tested in q2. Replace with `["articles", "interrogation", "pronoms-cod-coi", "tu-vs-vous", "prepositions-de-lieu"]`.
+- `fr.a2.courses.1.grammarTips` includes an `interrogation` tip with no corresponding grammar practice under §10.6. Replace the array with its existing `articles` entry alone. The usage note already teaches the price question.
+- `fr.a2.courses.2.q3` uses a distractor that requires dropping `ne` from the sentence frame. Replace `options.o3` with `peu de` and `distractorFeedback.o3` with `«peu de» یعنی مقدار کمی. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است.`
+- `fr.a2.courses.3` uses the B2 double-clitic pattern `m’en` in `courses3_2`. Replace the turn’s French with `Oui. J’en ai encore six.` and its Persian with `بله. هنوز شش تا دارم.` In q1, replace `stimulus` with `Oui. J’en ai encore six.`, `evidence` with `encore six`, and `distractorFeedback.o3` with `«J’en ai encore six» یعنی «هنوز شش تا دارم».` Replace the first `pronom-en` example with `Vous avez encore des croissants ? — Oui. J’en ai encore six.`
+- `fr.a2.courses.3.q3` gives the keyed option a unique apostrophe, so learners can use elision alone to bypass the target pronoun choice. Replace `stimulus` with `___ prends trois.`, `evidence` with `___ prends trois`, and `options` with `{"o1":"J’y","o2":"Je les","o3":"J’en"}`. Replace `feedback.fa` with `«en» جای «des croissants» را می‌گیرد و «trois» تعداد را نشان می‌دهد.` Replace `distractorFeedback.o1` with `«y» معمولاً به مکان اشاره می‌کند. اینجا باید به کروسان‌ها اشاره کنیم.` and `distractorFeedback.o2` with `برای گفتن «سه تا از آن‌ها» در این جمله، از «en» استفاده می‌کنیم.`
+- `courses4_6` uses `il me reste`, an impersonal construction covered by the B1 grammar note. Replace the French with `Non, désolé. Mais j’ai encore trois pots de confiture d’abricots.` and the Persian with `نه، متأسفم. ولی هنوز سه شیشه مربای زردآلو دارم.`
+- `fr.a2.courses.4`’s comparative tip leaves out which adjective is needed to express “cheaper.” Replace `grammarTips[0].tipFa` with `برای گفتن «ارزان‌تر»، «moins» را پیش از «cher» یا «chère» می‌آوریم. چون «confiture» مؤنث است، می‌گوییم «une confiture moins chère».`
+
+VERDICT: REVISE

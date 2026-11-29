@@ -1,0 +1,920 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.weekend.1",
+      "targetLanguage": "fr",
+      "titleFr": "Samedi au marché",
+      "objectiveFr": "Dire ce qu’on a acheté et fait samedi avec le passé composé.",
+      "turns": [
+        {
+          "id": "weekend1_1",
+          "speaker": "Paul",
+          "french": "Qu’est-ce que tu as fait samedi matin ?",
+          "persian": "شنبه صبح چه کار کردی؟"
+        },
+        {
+          "id": "weekend1_2",
+          "speaker": "Mina",
+          "french": "J’ai fait les courses au marché avec ma sœur.",
+          "persian": "با خواهرم از بازار خرید کردم."
+        },
+        {
+          "id": "weekend1_3",
+          "speaker": "Paul",
+          "french": "Vous avez acheté du fromage ?",
+          "persian": "پنیر خریدید؟"
+        },
+        {
+          "id": "weekend1_4",
+          "speaker": "Mina",
+          "french": "Non, nous avons pris des tomates et un kilo de pommes.",
+          "persian": "نه، گوجه و یک کیلو سیب خریدیم."
+        },
+        {
+          "id": "weekend1_5",
+          "speaker": "Paul",
+          "french": "Et après les courses ?",
+          "persian": "بعد از خرید چی؟"
+        },
+        {
+          "id": "weekend1_6",
+          "speaker": "Mina",
+          "french": "Nous avons préparé le déjeuner chez moi.",
+          "persian": "ناهار را در خانهٔ من آماده کردیم."
+        },
+        {
+          "id": "weekend1_7",
+          "speaker": "Paul",
+          "french": "Vous avez mangé quoi ?",
+          "persian": "چی خوردید؟"
+        },
+        {
+          "id": "weekend1_8",
+          "speaker": "Mina",
+          "french": "Nous avons mangé une salade de tomates.",
+          "persian": "سالاد گوجه خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "faire les courses",
+          "persian": "خریدهای روزمره را انجام دادن"
+        },
+        {
+          "french": "le marché",
+          "persian": "بازار"
+        },
+        {
+          "french": "prendre un kilo de pommes",
+          "persian": "یک کیلو سیب خریدن"
+        },
+        {
+          "french": "après les courses",
+          "persian": "بعد از خرید"
+        },
+        {
+          "french": "préparer le déjeuner",
+          "persian": "ناهار را آماده کردن"
+        },
+        {
+          "french": "une salade de tomates",
+          "persian": "سالاد گوجه‌فرنگی"
+        }
+      ],
+      "usageNoteFa": "با «samedi matin» زمان ماجرا را مشخص کنید. بعد بگویید چه خریدید و با «après les courses» سراغ کاری بروید که بعد از خرید انجام دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.1.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, nous avons pris des tomates et un kilo de pommes.",
+            "prompt": {
+              "fa": "مینا و خواهرش یک کیلو از چه چیزی خریدند؟"
+            },
+            "options": {
+              "o1": "گوجه‌فرنگی",
+              "o2": "سیب",
+              "o3": "پنیر"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "un kilo de pommes",
+            "feedback": {
+              "fa": "مینا می‌گوید یک کیلو سیب خریدند."
+            },
+            "distractorFeedback": {
+              "o1": "گوجه هم خریدند، اما مینا وزن گوجه‌ها را نمی‌گوید.",
+              "o3": "پل دربارهٔ پنیر می‌پرسد و مینا می‌گوید پنیر نخریدند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.1.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nous avons préparé le déjeuner chez moi.",
+            "prompt": {
+              "fa": "مینا و خواهرش ناهار را کجا آماده کردند؟"
+            },
+            "options": {
+              "o1": "در خانهٔ خواهر مینا",
+              "o2": "در خانهٔ پل",
+              "o3": "در خانهٔ مینا"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "chez moi",
+            "feedback": {
+              "fa": "مینا می‌گوید «chez moi»، یعنی خانهٔ خودش."
+            },
+            "distractorFeedback": {
+              "o1": "مینا دربارهٔ خانهٔ خودش حرف می‌زند.",
+              "o2": "این جمله را مینا می‌گوید و منظورش خانهٔ خودش است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.1.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Nous ___ le déjeuner chez moi.",
+            "prompt": {
+              "fa": "برای گفتن اینکه ناهار را آماده کردیم، جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "avons préparé",
+              "o2": "sommes préparées"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Nous ___ le déjeuner",
+            "feedback": {
+              "fa": "برای ساختن گذشتهٔ مرکبِ «préparer» از فعل کمکی «avoir» استفاده می‌کنیم. صورت آن با «nous» می‌شود «avons»."
+            },
+            "distractorFeedback": {
+              "o2": "«Nous sommes préparées» یعنی «ما آماده‌ایم». برای گفتن اینکه ناهار را آماده کردیم، می‌گوییم «nous avons préparé le déjeuner»."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.1.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.1.q4",
+            "sentence": "Nous avons mangé une salade de tomates.",
+            "tokens": [
+              "salade",
+              "Nous",
+              "de",
+              "mangé",
+              "tomates.",
+              "une",
+              "avons"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «سالاد گوجه خوردیم» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 1,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "برای گفتن کارهایی که در گذشته انجام شده‌اند، می‌توانید از گذشتهٔ مرکب استفاده کنید. برای فعل‌های «faire»، «prendre» و «préparer»، شکل زمان حالِ «avoir» را با اسم مفعول (participe passé) فعل اصلی می‌آوریم.",
+          "examplesFr": [
+            "J’ai fait les courses.",
+            "Nous avons pris des tomates.",
+            "Nous avons préparé le déjeuner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un aller-retour à Lyon",
+      "objectiveFr": "Raconter un départ, une arrivée et un retour avec le passé composé.",
+      "turns": [
+        {
+          "id": "weekend2_1",
+          "speaker": "Hugo",
+          "french": "Où est-ce que tu es allée dimanche ?",
+          "persian": "یکشنبه کجا رفتی؟"
+        },
+        {
+          "id": "weekend2_2",
+          "speaker": "Lina",
+          "french": "Je suis allée à Lyon pour voir ma sœur.",
+          "persian": "رفتم لیون تا خواهرم را ببینم."
+        },
+        {
+          "id": "weekend2_3",
+          "speaker": "Hugo",
+          "french": "Tu es partie toute seule ?",
+          "persian": "تنهایی راه افتادی؟"
+        },
+        {
+          "id": "weekend2_4",
+          "speaker": "Lina",
+          "french": "Oui, j’ai pris le train de huit heures.",
+          "persian": "آره، با قطار ساعت هشت رفتم."
+        },
+        {
+          "id": "weekend2_5",
+          "speaker": "Hugo",
+          "french": "Tu es arrivée à quelle heure ?",
+          "persian": "ساعت چند رسیدی؟"
+        },
+        {
+          "id": "weekend2_6",
+          "speaker": "Lina",
+          "french": "À dix heures. J’ai retrouvé ma sœur à la gare. Et toi, tu as fait quoi ?",
+          "persian": "ساعت ده. خواهرم را توی ایستگاه دیدم. تو چه کار کردی؟"
+        },
+        {
+          "id": "weekend2_7",
+          "speaker": "Hugo",
+          "french": "J’ai passé la journée chez mes parents. Je suis rentré en bus.",
+          "persian": "تمام روز را در خانهٔ پدر و مادرم گذراندم. با اتوبوس برگشتم."
+        },
+        {
+          "id": "weekend2_8",
+          "speaker": "Lina",
+          "french": "Tu es rentré tard ?",
+          "persian": "دیر برگشتی؟"
+        },
+        {
+          "id": "weekend2_9",
+          "speaker": "Hugo",
+          "french": "Non, à sept heures. Et toi ?",
+          "persian": "نه، ساعت هفت. تو چطور؟"
+        },
+        {
+          "id": "weekend2_10",
+          "speaker": "Lina",
+          "french": "Moi aussi, je suis rentrée le soir, mais en train.",
+          "persian": "من هم شب برگشتم، ولی با قطار."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un aller-retour",
+          "persian": "رفت‌وبرگشت"
+        },
+        {
+          "french": "partir toute seule",
+          "persian": "تنهایی راه افتادن"
+        },
+        {
+          "french": "le train de huit heures",
+          "persian": "قطار ساعت هشت"
+        },
+        {
+          "french": "la gare",
+          "persian": "ایستگاه قطار"
+        },
+        {
+          "french": "passer la journée chez ses parents",
+          "persian": "تمام روز را در خانهٔ پدر و مادر گذراندن"
+        },
+        {
+          "french": "rentrer en bus",
+          "persian": "با اتوبوس برگشتن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک سفر کوتاه بگویید کجا رفتید، کی رسیدید و با چه وسیله‌ای برگشتید. با «en train» و «en bus» می‌توانید وسیلهٔ رفت‌وآمد را بگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.2.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Je suis allée à Lyon pour voir ma sœur.",
+            "prompt": {
+              "fa": "لینا برای چه کاری به لیون رفت؟"
+            },
+            "options": {
+              "o1": "برای دیدن خواهرش",
+              "o2": "برای دیدن دوستش",
+              "o3": "برای دیدن پدر و مادرش"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "pour voir ma sœur",
+            "feedback": {
+              "fa": "لینا برای دیدن خواهرش به لیون رفت."
+            },
+            "distractorFeedback": {
+              "o2": "لینا می‌گوید «ma sœur»، یعنی خواهرم.",
+              "o3": "اوگو روز را پیش پدر و مادرش گذراند. لینا به دیدن خواهرش رفت."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.2.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’ai passé la journée chez mes parents. Je suis rentré en bus.",
+            "prompt": {
+              "fa": "اوگو با چه وسیله‌ای به خانه برگشت؟"
+            },
+            "options": {
+              "o1": "با قطار",
+              "o2": "با اتوبوس",
+              "o3": "با ماشین"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "en bus",
+            "feedback": {
+              "fa": "اوگو می‌گوید با اتوبوس برگشت."
+            },
+            "distractorFeedback": {
+              "o1": "لینا با قطار برگشت. اوگو با اتوبوس برگشت.",
+              "o3": "«En bus» یعنی با اتوبوس."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.2.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Tu ___ rentré tard ?",
+            "prompt": {
+              "fa": "برای پرسیدن اینکه اوگو دیر برگشت یا نه، جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "as",
+              "o2": "es"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ rentré",
+            "feedback": {
+              "fa": "«Rentrer» به معنای برگشتن با «être» می‌آید. صورت «être» با «tu»، «es» است."
+            },
+            "distractorFeedback": {
+              "o1": "«As» صورت فعل «avoir» است. برای گفتن اینکه اوگو برگشت از «être» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.2.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.2.q4",
+            "sentence": "Je suis rentré en bus.",
+            "tokens": [
+              "suis",
+              "bus.",
+              "en",
+              "Je",
+              "rentré"
+            ],
+            "prompt": {
+              "fa": "جملهٔ اوگو را بسازید. اول بگویید که برگشت و بعد وسیلهٔ برگشتنش را بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 2,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در گذشتهٔ مرکب، «aller»، «partir»، «arriver» و «rentrer» در جمله‌های این درس با «être» می‌آیند. برای «prendre» از «avoir» استفاده می‌کنیم، حتی وقتی داریم از سفر حرف می‌زنیم.",
+          "examplesFr": [
+            "Je suis allée à Lyon.",
+            "J’ai pris le train de huit heures."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در این جمله‌ها «rentrer» با «être» می‌آید و اسم مفعول (participe passé) از نظر جنس و شمار با فاعل هماهنگ می‌شود. برای اوگو می‌نویسیم «rentré» و برای لینا «rentrée».",
+          "examplesFr": [
+            "Je suis rentré en bus.",
+            "Je suis rentrée le soir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le samedi de Zoé et Léa",
+      "objectiveFr": "Raconter la sortie de deux personnes et accorder le participe passé avec être.",
+      "turns": [
+        {
+          "id": "weekend3_1",
+          "speaker": "Yanis",
+          "french": "Tu as passé ton samedi avec Léa ?",
+          "persian": "شنبه را با لئا گذراندی؟"
+        },
+        {
+          "id": "weekend3_2",
+          "speaker": "Zoé",
+          "french": "Oui, nous sommes sorties après le déjeuner.",
+          "persian": "آره، بعد از ناهار بیرون رفتیم."
+        },
+        {
+          "id": "weekend3_3",
+          "speaker": "Yanis",
+          "french": "Vous êtes allées où ?",
+          "persian": "کجا رفتید؟"
+        },
+        {
+          "id": "weekend3_4",
+          "speaker": "Zoé",
+          "french": "Nous sommes allées au parc. Nous avons marché une heure.",
+          "persian": "رفتیم پارک. یک ساعت پیاده‌روی کردیم."
+        },
+        {
+          "id": "weekend3_5",
+          "speaker": "Yanis",
+          "french": "Vous avez pris un café après ?",
+          "persian": "بعدش قهوه خوردید؟"
+        },
+        {
+          "id": "weekend3_6",
+          "speaker": "Zoé",
+          "french": "Oui, chez Léa. Nous sommes restées chez elle jusqu’à six heures.",
+          "persian": "آره، خانهٔ لئا. تا ساعت شش خانه‌اش ماندیم."
+        },
+        {
+          "id": "weekend3_7",
+          "speaker": "Yanis",
+          "french": "Et après six heures ?",
+          "persian": "بعد از ساعت شش چی؟"
+        },
+        {
+          "id": "weekend3_8",
+          "speaker": "Zoé",
+          "french": "Léa est restée chez elle et moi, je suis rentrée à pied.",
+          "persian": "لئا خانهٔ خودش ماند و من پیاده برگشتم خانه."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "sortir après le déjeuner",
+          "persian": "بعد از ناهار بیرون رفتن"
+        },
+        {
+          "french": "marcher une heure",
+          "persian": "یک ساعت پیاده‌روی کردن"
+        },
+        {
+          "french": "prendre un café",
+          "persian": "قهوه خوردن"
+        },
+        {
+          "french": "chez elle",
+          "persian": "در خانهٔ او"
+        },
+        {
+          "french": "jusqu’à six heures",
+          "persian": "تا ساعت شش"
+        },
+        {
+          "french": "rentrer à pied",
+          "persian": "پیاده به خانه برگشتن"
+        }
+      ],
+      "usageNoteFa": "وقتی از خودتان و یک نفر دیگر حرف می‌زنید، می‌توانید از «nous» استفاده کنید. هنگام نوشتن جمله‌هایی مثل جمله‌های زوئه، دقت کنید «nous» به چه کسانی اشاره می‌کند.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.3.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Nous sommes allées au parc. Nous avons marché une heure.",
+            "prompt": {
+              "fa": "زوئه و لئا چقدر پیاده‌روی کردند؟"
+            },
+            "options": {
+              "o1": "نیم ساعت",
+              "o2": "یک ساعت",
+              "o3": "دو ساعت"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "une heure",
+            "feedback": {
+              "fa": "زوئه می‌گوید یک ساعت پیاده‌روی کردند."
+            },
+            "distractorFeedback": {
+              "o1": "«Une heure» یعنی یک ساعت.",
+              "o3": "زوئه می‌گوید پیاده‌روی‌شان یک ساعت طول کشید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.3.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Léa est restée chez elle et moi, je suis rentrée à pied.",
+            "prompt": {
+              "fa": "زوئه بعد از ساعت شش چه کار کرد؟"
+            },
+            "options": {
+              "o1": "در خانهٔ لئا ماند.",
+              "o2": "پیاده به خانه برگشت.",
+              "o3": "با اتوبوس به خانه برگشت."
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je suis rentrée à pied",
+            "feedback": {
+              "fa": "زوئه پیاده به خانه برگشت و لئا در خانهٔ خودش ماند."
+            },
+            "distractorFeedback": {
+              "o1": "لئا در خانهٔ خودش ماند. زوئه پیاده به خانه برگشت.",
+              "o3": "«À pied» یعنی پیاده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.3.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Nous sommes ___ au parc.",
+            "prompt": {
+              "fa": "زوئه دربارهٔ خودش و لئا حرف می‌زند. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "allés",
+              "o2": "allées"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Nous sommes ___",
+            "feedback": {
+              "fa": "چون «nous» به زوئه و لئا اشاره می‌کند، اسم مفعول به صورت جمع مؤنث «allées» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "«Allés» صورت جمع مذکر است. زوئه دربارهٔ خودش و لئا حرف می‌زند، پس صورت جمع مؤنث «allées» لازم است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.3.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.3.q4",
+            "sentence": "Nous sommes restées chez elle jusqu’à six heures.",
+            "tokens": [
+              "restées",
+              "six",
+              "Nous",
+              "jusqu’à",
+              "chez",
+              "heures.",
+              "elle",
+              "sommes"
+            ],
+            "prompt": {
+              "fa": "جملهٔ زوئه دربارهٔ ماندن در خانهٔ لئا را بسازید. زمان را بعد از مکان بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 3,
+      "grammarNoteIds": [
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "با «rester» در گذشتهٔ مرکب از «être» استفاده می‌کنیم. برای لئا می‌نویسیم «restée». وقتی زوئه دربارهٔ خودش و لئا حرف می‌زند، می‌نویسیم «restées». برای جمعی که مرد هم در آن باشد، صورت «restés» را به کار می‌بریم.",
+          "examplesFr": [
+            "Léa est restée chez elle.",
+            "Nous sommes restées chez elle jusqu’à six heures.",
+            "Zoé et Yanis sont restés au parc."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "زوئه برای رفتن به پارک از «être» استفاده می‌کند و می‌نویسد «allées». برای پیاده‌روی از «avoir» استفاده می‌کند و «marché» را با فاعل هماهنگ نمی‌کند.",
+          "examplesFr": [
+            "Nous sommes allées au parc.",
+            "Nous avons marché une heure."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.weekend.4",
+      "targetLanguage": "fr",
+      "titleFr": "Un dimanche bien rempli",
+      "objectiveFr": "Raconter un dimanche dans l’ordre avec d’abord, ensuite, puis et enfin.",
+      "turns": [
+        {
+          "id": "weekend4_1",
+          "speaker": "Amir",
+          "french": "Alors, tu as fait quoi dimanche ?",
+          "persian": "خب، یکشنبه چه کار کردی؟"
+        },
+        {
+          "id": "weekend4_2",
+          "speaker": "Nora",
+          "french": "D’abord, j’ai acheté du pain à la boulangerie.",
+          "persian": "اول از نانوایی نان خریدم."
+        },
+        {
+          "id": "weekend4_3",
+          "speaker": "Amir",
+          "french": "Et ensuite ?",
+          "persian": "بعدش چی؟"
+        },
+        {
+          "id": "weekend4_4",
+          "speaker": "Nora",
+          "french": "Ensuite, je suis allée au musée avec ma sœur.",
+          "persian": "بعد با خواهرم رفتم موزه."
+        },
+        {
+          "id": "weekend4_5",
+          "speaker": "Amir",
+          "french": "Vous avez mangé au musée ?",
+          "persian": "توی موزه غذا خوردید؟"
+        },
+        {
+          "id": "weekend4_6",
+          "speaker": "Nora",
+          "french": "Non, nous avons mangé au parc. Puis, nous avons fait un tour au bord de l’eau.",
+          "persian": "نه، توی پارک غذا خوردیم. بعد هم کنار آب قدم زدیم."
+        },
+        {
+          "id": "weekend4_7",
+          "speaker": "Amir",
+          "french": "Et pour terminer la journée ?",
+          "persian": "آخر روز چه کار کردی؟"
+        },
+        {
+          "id": "weekend4_8",
+          "speaker": "Nora",
+          "french": "Enfin, je suis rentrée à la maison. J’ai appelé ma mère avant de dormir.",
+          "persian": "آخر سر برگشتم خانه. قبل از خواب به مادرم زنگ زدم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "d’abord",
+          "persian": "اول"
+        },
+        {
+          "french": "ensuite",
+          "persian": "بعد، سپس"
+        },
+        {
+          "french": "puis",
+          "persian": "بعد هم"
+        },
+        {
+          "french": "enfin",
+          "persian": "آخر سر"
+        },
+        {
+          "french": "faire un tour",
+          "persian": "کمی گشت زدن"
+        },
+        {
+          "french": "au bord de l’eau",
+          "persian": "کنار آب"
+        }
+      ],
+      "usageNoteFa": "سه کار آخر هفتهٔ خودتان را به‌ترتیب تعریف کنید. با «d’abord» شروع کنید، با «ensuite» یا «puis» ادامه بدهید و با «enfin» بخش پایانی ماجرا را بگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.weekend.4.q1",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "D’abord, j’ai acheté du pain à la boulangerie.",
+            "prompt": {
+              "fa": "نورا پیش از رفتن به موزه چه کار کرد؟"
+            },
+            "options": {
+              "o1": "کنار آب قدم زد.",
+              "o2": "به مادرش زنگ زد.",
+              "o3": "نان خرید."
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "j’ai acheté du pain",
+            "feedback": {
+              "fa": "نورا اول نان خرید و بعد به موزه رفت."
+            },
+            "distractorFeedback": {
+              "o1": "پیاده‌روی کنار آب بعد از غذا بود.",
+              "o2": "نورا قبل از خواب به مادرش زنگ زد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.4.q2",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, nous avons mangé au parc. Puis, nous avons fait un tour au bord de l’eau.",
+            "prompt": {
+              "fa": "نورا و خواهرش کجا غذا خوردند؟"
+            },
+            "options": {
+              "o1": "در پارک",
+              "o2": "در موزه",
+              "o3": "در خانه"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "nous avons mangé au parc",
+            "feedback": {
+              "fa": "آن‌ها در پارک غذا خوردند و بعد کنار آب قدم زدند."
+            },
+            "distractorFeedback": {
+              "o2": "امیر دربارهٔ موزه می‌پرسد و نورا می‌گوید در پارک غذا خوردند.",
+              "o3": "نورا بعد از گردش به خانه برگشت."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.weekend.4.q3",
+          "exercise": {
+            "id": "fr.a2.weekend.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___, je suis rentrée à la maison.",
+            "prompt": {
+              "fa": "کدام قید مشخص می‌کند که نورا به بخش پایانی ماجرایش رسیده است؟"
+            },
+            "options": {
+              "o1": "Ensuite",
+              "o2": "Enfin",
+              "o3": "D’abord"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___, je suis rentrée",
+            "feedback": {
+              "fa": "«Enfin» نشان می‌دهد که نورا به بخش پایانی ماجرا رسیده است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ensuite» رویداد بعدی را معرفی می‌کند. اینجا نورا می‌خواهد آغاز بخش پایانی را نشان بدهد.",
+              "o3": "«D’abord» رویداد اول را معرفی می‌کند. برگشتن به خانه در بخش پایانی ماجراست."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.weekend.4.q4",
+          "reorder": {
+            "id": "fr.a2.weekend.4.q4",
+            "sentence": "D’abord, j’ai acheté du pain à la boulangerie.",
+            "tokens": [
+              "la",
+              "j’ai",
+              "du",
+              "boulangerie.",
+              "D’abord,",
+              "pain",
+              "acheté",
+              "à"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید. اول نشان دهید که این کار در آغاز ماجرا بود و مکان خرید را در پایان جمله بیاورید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u3",
+      "order": 4,
+      "grammarNoteIds": [
+        "adverbes",
+        "passe-compose"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "adverbes",
+          "tipFa": "برای نشان دادن ترتیب اتفاق‌ها، این قیدها را می‌توانید ابتدای جمله بیاورید. «D’abord» رویداد اول، «ensuite» و «puis» رویدادهای بعدی و «enfin» بخش پایانی را معرفی می‌کند.",
+          "examplesFr": [
+            "D’abord, j’ai acheté du pain à la boulangerie.",
+            "Ensuite, je suis allée au musée avec ma sœur.",
+            "Puis, nous avons fait un tour au bord de l’eau.",
+            "Enfin, je suis rentrée à la maison."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "در گذشتهٔ مرکب، فعل کمکی را بر اساس فعل اصلی و کاربرد آن انتخاب می‌کنیم. نورا در این جمله‌ها برای خریدن از «avoir» و برای رفتن و برگشتن از «être» استفاده می‌کند.",
+          "examplesFr": [
+            "J’ai acheté du pain.",
+            "Je suis allée au musée.",
+            "Je suis rentrée à la maison."
+          ]
+        }
+      ]
+    }
+  ]
+}

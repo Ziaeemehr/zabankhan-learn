@@ -1,0 +1,949 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.courses.1",
+      "targetLanguage": "fr",
+      "titleFr": "Du pain et de la farine",
+      "objectiveFr": "Demander des produits sans préciser la quantité et demander le prix.",
+      "turns": [
+        {
+          "id": "courses1_1",
+          "speaker": "Amir",
+          "french": "Bonjour ! Je peux vous aider ?",
+          "persian": "سلام! کمکی از دستم برمیاد؟"
+        },
+        {
+          "id": "courses1_2",
+          "speaker": "Mina",
+          "french": "Bonjour ! Je voudrais du pain, s’il vous plaît.",
+          "persian": "سلام! نان می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses1_3",
+          "speaker": "Amir",
+          "french": "Bien sûr. Vous préférez du pain blanc ou du pain complet ?",
+          "persian": "حتماً. نان سفید ترجیح می‌دید یا نان سبوس‌دار؟"
+        },
+        {
+          "id": "courses1_4",
+          "speaker": "Mina",
+          "french": "Du pain complet, s’il vous plaît. Vous avez aussi de la farine ?",
+          "persian": "نان سبوس‌دار، لطفاً. آرد هم دارید؟"
+        },
+        {
+          "id": "courses1_5",
+          "speaker": "Amir",
+          "french": "Oui, juste ici. Le kilo coûte deux euros.",
+          "persian": "بله، همین‌جاست. کیلویی دو یوروست."
+        },
+        {
+          "id": "courses1_6",
+          "speaker": "Mina",
+          "french": "Je prends de la farine. Vous avez de l’huile aussi ?",
+          "persian": "آرد می‌گیرم. روغن هم دارید؟"
+        },
+        {
+          "id": "courses1_7",
+          "speaker": "Amir",
+          "french": "Oui, là, à côté du riz.",
+          "persian": "بله، اونجا، کنار برنج."
+        },
+        {
+          "id": "courses1_8",
+          "speaker": "Mina",
+          "french": "Merci ! Combien coûte la petite bouteille ?",
+          "persian": "ممنون! بطری کوچیک چنده؟"
+        },
+        {
+          "id": "courses1_9",
+          "speaker": "Amir",
+          "french": "Elle coûte trois euros.",
+          "persian": "سه یوروست."
+        },
+        {
+          "id": "courses1_10",
+          "speaker": "Mina",
+          "french": "D’accord, je la prends aussi.",
+          "persian": "باشه، اون رو هم می‌گیرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "du pain complet",
+          "persian": "نان سبوس‌دار"
+        },
+        {
+          "french": "de la farine",
+          "persian": "آرد"
+        },
+        {
+          "french": "de l’huile",
+          "persian": "روغن"
+        },
+        {
+          "french": "une bouteille",
+          "persian": "بطری"
+        },
+        {
+          "french": "à côté de",
+          "persian": "کنارِ"
+        },
+        {
+          "french": "Combien coûte… ?",
+          "persian": "قیمتِ … چقدره؟"
+        }
+      ],
+      "usageNoteFa": "در مغازه می‌توانید درخواستتان را با «Je voudrais…» شروع کنید و در پایان «s’il vous plaît» بگویید. برای پرسیدن قیمت یک کالا از «Combien coûte… ?» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.1.q1",
+          "exercise": {
+            "id": "fr.a2.courses.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Du pain complet, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا کدام نوع نان را انتخاب می‌کند؟"
+            },
+            "options": {
+              "o1": "نان سفید",
+              "o2": "نان سبوس‌دار",
+              "o3": "نان شیرین"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "pain complet",
+            "feedback": {
+              "fa": "مینا نان سبوس‌دار می‌خواهد."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده نان سفید را پیشنهاد می‌کند، ولی مینا نوع دیگری را می‌خواهد.",
+              "o3": "مینا نان سبوس‌دار می‌خواهد. دربارهٔ نان شیرین حرفی نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q2",
+          "exercise": {
+            "id": "fr.a2.courses.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, là, à côté du riz.",
+            "prompt": {
+              "fa": "روغن کجاست؟"
+            },
+            "options": {
+              "o1": "کنار آرد",
+              "o2": "کنار نان",
+              "o3": "کنار برنج"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "à côté du riz",
+            "feedback": {
+              "fa": "فروشنده می‌گوید روغن کنار برنج است."
+            },
+            "distractorFeedback": {
+              "o1": "فروشنده جای روغن را با اشاره به برنج توضیح می‌دهد.",
+              "o2": "فروشنده برای نشان دادن جای روغن به برنج اشاره می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.1.q3",
+          "exercise": {
+            "id": "fr.a2.courses.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je voudrais ___ pain, s’il vous plaît.",
+            "prompt": {
+              "fa": "مینا مقداری نان می‌خواهد. او به نان خاصی اشاره نمی‌کند و تا اینجا هم هیچ نان مشخصی در گفت‌وگو مطرح نشده است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "du",
+              "o2": "ce",
+              "o3": "le"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ pain",
+            "feedback": {
+              "fa": "«du pain» یعنی مقداری نان، بدون اینکه بگوییم کدام نان یا چه مقدار."
+            },
+            "distractorFeedback": {
+              "o2": "با «ce pain» به یک نان مشخص اشاره می‌کنیم.",
+              "o3": "در این درخواست، «le pain» به نانی اشاره می‌کند که خریدار و فروشنده می‌دانند کدام است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.1.q4",
+          "reorder": {
+            "id": "fr.a2.courses.1.q4",
+            "sentence": "Je prends de la farine.",
+            "tokens": [
+              "farine.",
+              "de",
+              "Je",
+              "la",
+              "prends"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «آرد می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "interrogation",
+        "pronoms-cod-coi",
+        "tu-vs-vous"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "در جملهٔ مثبت، برای بیان مقداری نامشخص از خوراکی‌ای مثل نان یا آرد، پیش از اسم غیرقابل‌شمارشِ مذکر «du» و پیش از اسم غیرقابل‌شمارشِ مؤنث «de la» می‌آید. اگر اسم با حرف صدادار یا h بی‌صدا شروع شود، در هر دو حالت «de l’» می‌آید.",
+          "examplesFr": [
+            "Je voudrais du pain.",
+            "Je prends de la farine.",
+            "Vous avez de l’huile ?"
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن قیمت یک چیز می‌توانید «Combien coûte» را پیش از نام آن بیاورید.",
+          "examplesFr": [
+            "Combien coûte la petite bouteille ?",
+            "Combien coûte le pain ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un kilo de tomates",
+      "objectiveFr": "Acheter des produits au poids, comprendre un prix au kilo et ajuster une quantité.",
+      "turns": [
+        {
+          "id": "courses2_1",
+          "speaker": "Nora",
+          "french": "Bonjour ! Les tomates sont à combien le kilo ?",
+          "persian": "سلام! گوجه‌ها کیلویی چندن؟"
+        },
+        {
+          "id": "courses2_2",
+          "speaker": "Yanis",
+          "french": "À trois euros le kilo, madame.",
+          "persian": "کیلویی سه یورو، خانم."
+        },
+        {
+          "id": "courses2_3",
+          "speaker": "Nora",
+          "french": "Un kilo de tomates, s’il vous plaît. Vous avez aussi des poivrons ?",
+          "persian": "یک کیلو گوجه، لطفاً. فلفل دلمه‌ای هم دارید؟"
+        },
+        {
+          "id": "courses2_4",
+          "speaker": "Yanis",
+          "french": "Oui. Vous voulez ce sac ? Il y a un kilo de poivrons dedans.",
+          "persian": "بله. این کیسه رو می‌خواید؟ یک کیلو فلفل دلمه‌ای توشه."
+        },
+        {
+          "id": "courses2_5",
+          "speaker": "Nora",
+          "french": "Ça fait trop de poivrons pour deux personnes. Je voudrais juste deux poivrons rouges.",
+          "persian": "این‌همه فلفل دلمه‌ای برای دو نفر زیاده. فقط دو تا فلفل دلمه‌ای قرمز می‌خواستم."
+        },
+        {
+          "id": "courses2_6",
+          "speaker": "Yanis",
+          "french": "Deux comme ça, ça vous va ?",
+          "persian": "دو تا از این‌ها خوبه؟"
+        },
+        {
+          "id": "courses2_7",
+          "speaker": "Nora",
+          "french": "Oui, merci. Ça fait combien en tout ?",
+          "persian": "بله، ممنون. جمعاً چقدر می‌شه؟"
+        },
+        {
+          "id": "courses2_8",
+          "speaker": "Yanis",
+          "french": "Cinq euros en tout. Un sac pour les tomates et les poivrons ?",
+          "persian": "جمعاً پنج یورو. برای گوجه‌ها و فلفل‌ها کیسه می‌خواید؟"
+        },
+        {
+          "id": "courses2_9",
+          "speaker": "Nora",
+          "french": "Non, merci, j’ai déjà un sac.",
+          "persian": "نه، ممنون، خودم کیسه دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "à combien le kilo ?",
+          "persian": "کیلویی چقدر؟"
+        },
+        {
+          "french": "un poivron",
+          "persian": "فلفل دلمه‌ای"
+        },
+        {
+          "french": "un kilo de",
+          "persian": "یک کیلو"
+        },
+        {
+          "french": "trop de",
+          "persian": "بیشتر از حد لازم"
+        },
+        {
+          "french": "juste",
+          "persian": "فقط"
+        },
+        {
+          "french": "en tout",
+          "persian": "در مجموع"
+        }
+      ],
+      "usageNoteFa": "«À combien le kilo ?» قیمت یک کیلو از کالا را می‌پرسد. وقتی می‌خواهید بدانید برای همهٔ خریدتان چقدر باید بپردازید، بگویید «Ça fait combien en tout ?».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.2.q1",
+          "exercise": {
+            "id": "fr.a2.courses.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À trois euros le kilo, madame.",
+            "prompt": {
+              "fa": "قیمت یک کیلو گوجه چقدر است؟"
+            },
+            "options": {
+              "o1": "دو یورو",
+              "o2": "چهار یورو",
+              "o3": "سه یورو"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "trois euros le kilo",
+            "feedback": {
+              "fa": "هر کیلو گوجه سه یوروست."
+            },
+            "distractorFeedback": {
+              "o1": "«trois» یعنی سه. هر کیلو سه یوروست.",
+              "o2": "فروشنده می‌گوید «trois euros»، یعنی سه یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q2",
+          "exercise": {
+            "id": "fr.a2.courses.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Cinq euros en tout.",
+            "prompt": {
+              "fa": "مبلغ کل خرید نورا چقدر است؟"
+            },
+            "options": {
+              "o1": "پنج یورو",
+              "o2": "شش یورو",
+              "o3": "هفت یورو"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Cinq euros en tout",
+            "feedback": {
+              "fa": "«Cinq euros en tout» یعنی جمعاً پنج یورو."
+            },
+            "distractorFeedback": {
+              "o2": "«cinq» یعنی پنج. مبلغ کل پنج یوروست.",
+              "o3": "مبلغ کل همان پنج یورویی است که فروشنده می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.2.q3",
+          "exercise": {
+            "id": "fr.a2.courses.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ça fait ___ poivrons pour deux personnes.",
+            "prompt": {
+              "fa": "نورا می‌خواهد بگوید مقدار پیشنهادی بیشتر از نیاز دو نفر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "assez de",
+              "o2": "trop de",
+              "o3": "pas assez de"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ poivrons",
+            "feedback": {
+              "fa": "«trop de» یعنی مقدار چیزی از حد لازم بیشتر است."
+            },
+            "distractorFeedback": {
+              "o1": "«assez de» یعنی به اندازهٔ کافی. نورا می‌گوید مقدار پیشنهادی بیشتر از حد لازم است.",
+              "o3": "«pas assez de» یعنی مقدار چیزی کافی نیست. نورا می‌گوید مقدار پیشنهادی از حد لازم بیشتر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.2.q4",
+          "reorder": {
+            "id": "fr.a2.courses.2.q4",
+            "sentence": "Un kilo de tomates, s’il vous plaît.",
+            "tokens": [
+              "vous",
+              "tomates,",
+              "kilo",
+              "plaît.",
+              "s’il",
+              "Un",
+              "de"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «یک کیلو گوجه، لطفاً.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 2,
+      "grammarNoteIds": [
+        "quantite",
+        "interrogation",
+        "nombres"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "quantite",
+          "tipFa": "در عبارتی مثل «un kilo de tomates» و بعد از واژه‌هایی مثل «trop»، «assez» و «beaucoup» برای بیان مقدار، «de» پیش از اسم می‌آید. پیش از حرف صدادار یا h بی‌صدا، «de» به «d’» تبدیل می‌شود.",
+          "examplesFr": [
+            "Un kilo de tomates, s’il vous plaît.",
+            "Ça fait trop de poivrons pour deux personnes.",
+            "On a assez de tomates.",
+            "Il nous faut un litre d’eau."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.3",
+      "targetLanguage": "fr",
+      "titleFr": "Trois croissants pour le goûter",
+      "objectiveFr": "Demander ce qu’il reste et dire combien on en prend sans répéter le nom.",
+      "turns": [
+        {
+          "id": "courses3_1",
+          "speaker": "Léa",
+          "french": "Bonjour ! Vous avez encore des croissants ?",
+          "persian": "سلام! هنوز کروسان دارید؟"
+        },
+        {
+          "id": "courses3_2",
+          "speaker": "Thomas",
+          "french": "Oui. Il m’en reste six.",
+          "persian": "بله. شش تا برام مونده."
+        },
+        {
+          "id": "courses3_3",
+          "speaker": "Léa",
+          "french": "Ils coûtent combien ?",
+          "persian": "کروسان‌ها چندن؟"
+        },
+        {
+          "id": "courses3_4",
+          "speaker": "Thomas",
+          "french": "Un euro cinquante pièce.",
+          "persian": "دونه‌ای یک یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses3_5",
+          "speaker": "Léa",
+          "french": "J’en prends trois. C’est pour le goûter.",
+          "persian": "سه تا می‌گیرم. برای عصرونه‌ست."
+        },
+        {
+          "id": "courses3_6",
+          "speaker": "Thomas",
+          "french": "Très bien. Autre chose ?",
+          "persian": "بسیار خب. چیز دیگه‌ای هم می‌خواید؟"
+        },
+        {
+          "id": "courses3_7",
+          "speaker": "Léa",
+          "french": "Vous avez des petits pains aux noix ?",
+          "persian": "نان گردویی کوچیک دارید؟"
+        },
+        {
+          "id": "courses3_8",
+          "speaker": "Thomas",
+          "french": "Oui. J’en ai encore deux.",
+          "persian": "بله. هنوز دو تا دارم."
+        },
+        {
+          "id": "courses3_9",
+          "speaker": "Léa",
+          "french": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+          "persian": "پس یک نان گردویی کوچیک هم می‌خواستم، لطفاً."
+        },
+        {
+          "id": "courses3_10",
+          "speaker": "Thomas",
+          "french": "Voilà, je vous mets tout dans le même sac.",
+          "persian": "بفرمایید، همه رو توی یک کیسه براتون می‌ذارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "encore",
+          "persian": "هنوز، وقتی مقداری باقی مانده است"
+        },
+        {
+          "french": "il reste",
+          "persian": "باقی مانده"
+        },
+        {
+          "french": "pièce",
+          "persian": "دانه‌ای، برای گفتن قیمت هر عدد"
+        },
+        {
+          "french": "le goûter",
+          "persian": "عصرانه"
+        },
+        {
+          "french": "Autre chose ?",
+          "persian": "چیز دیگری هم می‌خواهید؟"
+        },
+        {
+          "french": "des petits pains aux noix",
+          "persian": "نان‌های گردویی کوچک"
+        }
+      ],
+      "usageNoteFa": "وقتی فروشنده پس از قیمت می‌گوید «pièce»، منظور قیمت هر عدد است. برای گفتن تعداد همان کالایی که درباره‌اش حرف می‌زنید، می‌توانید بگویید «J’en prends trois»، یعنی «سه تا ازش می‌گیرم».",
+      "questions": [
+        {
+          "id": "fr.a2.courses.3.q1",
+          "exercise": {
+            "id": "fr.a2.courses.3.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui. Il m’en reste six.",
+            "prompt": {
+              "fa": "به گفتهٔ فروشنده، چند کروسان باقی مانده است؟"
+            },
+            "options": {
+              "o1": "پنج تا",
+              "o2": "شش تا",
+              "o3": "هفت تا"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "reste six",
+            "feedback": {
+              "fa": "فروشنده می‌گوید شش کروسان باقی مانده است."
+            },
+            "distractorFeedback": {
+              "o1": "«six» یعنی شش. فروشنده شش کروسان دارد.",
+              "o3": "«Il m’en reste six» یعنی شش تا برای فروشنده باقی مانده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q2",
+          "exercise": {
+            "id": "fr.a2.courses.3.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Alors, je voudrais aussi un petit pain aux noix, s’il vous plaît.",
+            "prompt": {
+              "fa": "لئا علاوه بر کروسان چه نانی می‌خواهد؟"
+            },
+            "options": {
+              "o1": "یک نان گردویی کوچک",
+              "o2": "یک نان سبوس‌دار کوچک",
+              "o3": "یک نان سفید کوچک"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "un petit pain aux noix",
+            "feedback": {
+              "fa": "لئا یک نان گردویی کوچک سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "o2": "«aux noix» یعنی با گردو. لئا نان گردویی می‌خواهد.",
+              "o3": "«pain aux noix» یعنی نان گردویی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.3.q3",
+          "exercise": {
+            "id": "fr.a2.courses.3.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "___ trois.",
+            "prompt": {
+              "fa": "لئا می‌خواهد بگوید سه تا کروسان می‌گیرد و اسم کروسان‌ها را دوباره نمی‌گوید. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "Je prends en",
+              "o2": "Je en prends",
+              "o3": "J’en prends"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "___ trois",
+            "feedback": {
+              "fa": "در این جمله «en» پیش از «prends» می‌آید. «je» پیش از «en» به «j’» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "در این جمله «en» باید پیش از فعل «prends» بیاید.",
+              "o2": "«en» در جای درست آمده، اما «je» پیش از «en» به «j’» تبدیل می‌شود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.3.q4",
+          "reorder": {
+            "id": "fr.a2.courses.3.q4",
+            "sentence": "J’en ai encore deux.",
+            "tokens": [
+              "encore",
+              "deux.",
+              "J’en",
+              "ai"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «هنوز دو تا دارم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 3,
+      "grammarNoteIds": [
+        "pronom-en",
+        "quantite",
+        "articles",
+        "pronoms-cod-coi",
+        "deja-encore-toujours"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronom-en",
+          "tipFa": "وقتی دربارهٔ مقدار یا تعداد کالایی حرف می‌زنیم، می‌توانیم برای تکرار نکردن اسم آن از «en» استفاده کنیم. در این مثال‌ها «en» پیش از فعل صرف‌شده می‌آید و عدد در جمله می‌ماند.",
+          "examplesFr": [
+            "Vous avez encore des croissants ? — Oui. Il m’en reste six.",
+            "J’en prends trois.",
+            "Vous avez des petits pains aux noix ? — Oui. J’en ai encore deux."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.courses.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une confiture moins chère",
+      "objectiveFr": "Comparer deux prix, choisir un autre produit et indiquer le nombre de pots.",
+      "turns": [
+        {
+          "id": "courses4_1",
+          "speaker": "Sara",
+          "french": "Bonjour, combien coûte ce pot de confiture de fraises ?",
+          "persian": "سلام، این شیشه مربای توت‌فرنگی چنده؟"
+        },
+        {
+          "id": "courses4_2",
+          "speaker": "Malik",
+          "french": "Quatre euros cinquante.",
+          "persian": "چهار یورو و پنجاه سنت."
+        },
+        {
+          "id": "courses4_3",
+          "speaker": "Sara",
+          "french": "Vous avez une confiture moins chère ?",
+          "persian": "مربای ارزون‌تری دارید؟"
+        },
+        {
+          "id": "courses4_4",
+          "speaker": "Malik",
+          "french": "Oui, celle à l’abricot coûte trois euros le pot.",
+          "persian": "بله، مربای زردآلو شیشه‌ای سه یوروست."
+        },
+        {
+          "id": "courses4_5",
+          "speaker": "Sara",
+          "french": "Vous avez aussi de la confiture de pêches ?",
+          "persian": "مربای هلو هم دارید؟"
+        },
+        {
+          "id": "courses4_6",
+          "speaker": "Malik",
+          "french": "Non, désolé. Mais il me reste trois pots de confiture d’abricots.",
+          "persian": "نه، متأسفم. ولی سه شیشه مربای زردآلو برام مونده."
+        },
+        {
+          "id": "courses4_7",
+          "speaker": "Sara",
+          "french": "D’accord. Je vais en prendre deux. Ça fait combien ?",
+          "persian": "باشه، دو تا ازش می‌گیرم. چند می‌شه؟"
+        },
+        {
+          "id": "courses4_8",
+          "speaker": "Malik",
+          "french": "Six euros. Vous payez par carte ?",
+          "persian": "شش یورو. با کارت پرداخت می‌کنید؟"
+        },
+        {
+          "id": "courses4_9",
+          "speaker": "Sara",
+          "french": "Oui, par carte, merci.",
+          "persian": "بله، با کارت. ممنون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un pot de confiture",
+          "persian": "یک شیشه مربا"
+        },
+        {
+          "french": "une fraise",
+          "persian": "توت‌فرنگی"
+        },
+        {
+          "french": "un abricot",
+          "persian": "زردآلو"
+        },
+        {
+          "french": "une pêche",
+          "persian": "هلو"
+        },
+        {
+          "french": "moins cher",
+          "persian": "ارزان‌تر"
+        },
+        {
+          "french": "payer par carte",
+          "persian": "با کارت پرداخت کردن"
+        }
+      ],
+      "usageNoteFa": "اگر چیزی برایتان گران است، می‌توانید بپرسید «Vous avez une confiture moins chère ?». بعد از انتخاب کالا، برای اعلام تعداد می‌توانید بگویید «Je vais en prendre deux» و اسم کالا را دوباره نگویید.",
+      "questions": [
+        {
+          "id": "fr.a2.courses.4.q1",
+          "exercise": {
+            "id": "fr.a2.courses.4.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, celle à l’abricot coûte trois euros le pot.",
+            "prompt": {
+              "fa": "کدام مربا شیشه‌ای سه یوروست؟"
+            },
+            "options": {
+              "o1": "مربای زردآلو",
+              "o2": "مربای هلو",
+              "o3": "مربای توت‌فرنگی"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "celle à l’abricot",
+            "feedback": {
+              "fa": "«celle à l’abricot» یعنی مربای زردآلو. قیمت آن شیشه‌ای سه یوروست."
+            },
+            "distractorFeedback": {
+              "o2": "«abricot» یعنی زردآلو. هلو در فرانسوی «pêche» است.",
+              "o3": "مربای توت‌فرنگی چهار یورو و پنجاه سنت است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q2",
+          "exercise": {
+            "id": "fr.a2.courses.4.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Six euros. Vous payez par carte ?",
+            "prompt": {
+              "fa": "فروشنده برای خرید سارا چه مبلغی می‌گوید؟"
+            },
+            "options": {
+              "o1": "سه یورو",
+              "o2": "شش یورو",
+              "o3": "نه یورو"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Six euros.",
+            "feedback": {
+              "fa": "دو شیشهٔ سه‌یورویی جمعاً شش یورو می‌شود."
+            },
+            "distractorFeedback": {
+              "o1": "سه یورو قیمت یک شیشه است. سارا دو شیشه می‌خرد.",
+              "o3": "فروشنده سه شیشه دارد، ولی سارا دو شیشه می‌خرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.courses.4.q3",
+          "exercise": {
+            "id": "fr.a2.courses.4.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Vous avez une confiture ___ ?",
+            "prompt": {
+              "fa": "سارا دنبال مربایی با قیمت پایین‌تر است. جای خالی را کامل کنید."
+            },
+            "options": {
+              "o1": "aussi chère",
+              "o2": "plus chère",
+              "o3": "moins chère"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "une confiture ___",
+            "feedback": {
+              "fa": "«moins chère» یعنی ارزان‌تر."
+            },
+            "distractorFeedback": {
+              "o1": "«aussi chère» یعنی به همان گرانی یا با همان قیمت.",
+              "o2": "«plus chère» یعنی گران‌تر. سارا دنبال قیمت پایین‌تر است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.courses.4.q4",
+          "reorder": {
+            "id": "fr.a2.courses.4.q4",
+            "sentence": "Je vais en prendre deux.",
+            "tokens": [
+              "prendre",
+              "deux.",
+              "en",
+              "Je",
+              "vais"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «دو تا ازش می‌گیرم.» ساخته شود."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u2",
+      "order": 4,
+      "grammarNoteIds": [
+        "comparatif-superlatif",
+        "accord-adjectif",
+        "demonstratifs",
+        "pronom-en",
+        "futur",
+        "interrogation",
+        "articles",
+        "quantite"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "comparatif-superlatif",
+          "tipFa": "برای گفتن «ارزان‌تر»، «moins» را پیش از صفت می‌آوریم. صفت با اسم هماهنگ می‌شود. مثلاً با «confiture» که مؤنث است، «chère» می‌گوییم.",
+          "examplesFr": [
+            "Vous avez une confiture moins chère ?",
+            "Ce pot est moins cher."
+          ]
+        },
+        {
+          "noteId": "pronom-en",
+          "tipFa": "در جمله‌ای مثل «Je vais en prendre deux»، «en» پیش از فعلِ مصدر «prendre» می‌آید و عدد «deux» باقی می‌ماند.",
+          "examplesFr": [
+            "Je vais en prendre deux.",
+            "Je vais en acheter un."
+          ]
+        }
+      ]
+    }
+  ]
+}
