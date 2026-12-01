@@ -5,7 +5,7 @@
 set -u
 cd "$(dirname "$0")/.."
 export PATH="$HOME/envs/xtts/bin:$PATH" COQUI_TOS_AGREED=1 PYTHONUNBUFFERED=1
-DECKS="${DECKS:-../zabankhan-dict/packs/fr/dataset/decks}"
+DECKS="${DECKS:-packs/fr/dataset/decks}"
 OUT="${OUT:-audio/fr/decks}"
 # Keep the machine awake if allowed; "sleep" inhibition needs polkit rights a background job may lack.
 INHIBIT=()
