@@ -32,7 +32,8 @@ MODEL = "black-forest-labs/FLUX.1-schnell"
 LLM_URL = os.environ.get("LLM_URL", "http://localhost:8091/v1/chat/completions")
 SIZE, OUT_SIZE, QUALITY = 768, 384, 72  # 768 costs ~10% more than 512 here; offload dominates
 # One fixed cartoon style per deck, so a deck looks consistent; change a deck's style and its images re-render.
-CARTOON = "2D cartoon animation style, bold clean outlines, flat bright colors, expressive friendly adult characters"
+CARTOON = ("2D cartoon animation style, bold clean outlines, flat bright colors, expressive friendly adult characters, "
+           "correct anatomy, complete bodies, two arms, two legs, five-fingered hands")
 ANIM3D = "3D animated film style, soft studio lighting, rounded stylized characters, warm colors"
 STORYBOOK = "storybook cartoon, soft watercolor textures, gentle pastel colors, cute stylized characters"
 RETRO = ("mid-century retro cartoon, 1960s UPA animation style, flat geometric shapes, limited palette of mustard, teal and orange, visible paper grain texture")
