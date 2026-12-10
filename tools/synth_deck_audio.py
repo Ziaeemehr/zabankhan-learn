@@ -42,6 +42,14 @@ def french_texts(card: dict) -> list[tuple[str, str]]:
     return out
 
 
+QUOTES = re.compile("[«»“”„\"]")
+
+
+def speakable(text: str) -> str:
+    """Text sent to the TTS: quote marks removed (XTTS reads guillemets aloud). The clip name still hashes the raw text."""
+    return " ".join(QUOTES.sub(" ", text).split())
+
+
 def clip_name(text: str) -> str:
     return hashlib.sha1(f"{VOICE}\n{text}".encode()).hexdigest()[:20] + ".mp3"
 
@@ -92,7 +100,7 @@ def main() -> None:
         for n, text in enumerate(todo, 1):
             dest = clips_dir / clip_name(text)
             try:
-                data = to_mp3(tts.tts(text=text, speaker=VOICE, language="fr"))
+                data = to_mp3(tts.tts(text=speakable(text), speaker=VOICE, language="fr"))
                 if not data:
                     raise RuntimeError("empty mp3")
                 tmp = dest.with_suffix(".tmp")

@@ -51,7 +51,10 @@ INSTRUCTIONS = """You write prompts for an image generator that illustrates Fren
 Given a card, describe ONE concrete, simple scene that makes the meaning obvious to a learner.
 Rules: English only; at most 35 words; one scene; show people, objects or actions, never written words,
 signs, speech bubbles, letters, clocks showing times or anything to read; never quote words; for abstract phrases or grammar, show an everyday situation where the
-phrase would be said. Reply with the scene description only."""
+phrase would be said.
+Family-safe: when the scene involves a romantic couple, spouses or love, depict a man and a woman, modest and family-friendly, no kissing, no bed.
+Keep characters' hands and limbs simple and clearly visible; uncluttered scene with few people.
+Reply with the scene description only."""
 
 
 def front(card: dict) -> str:
@@ -126,19 +129,50 @@ def load_flux():
     return pipe
 
 
-def make_images(todo: list, prompts: dict, styles: dict, names: dict, img_dir: pathlib.Path) -> int:
-    import torch
+class MlxFlux:
+    """Apple-silicon backend (mflux, 4-bit FLUX.1-schnell); env: ~/envs/imggen-mac."""
+    def __init__(self):
+        import mlx.core as mx
+        from mflux.models.flux.variants.txt2img.flux import Flux1
+        mx.set_cache_limit(2 * 1024**3)  # without a cap the buffer cache grows past 17 GB and the Mac swaps
+        # FLUX_MLX_PATH: local pre-quantized 4-bit schnell (madroid/flux.1-schnell-mflux-4bit; the official repo is gated now).
+        path = os.environ.get("FLUX_MLX_PATH", str(pathlib.Path.home() / "envs/imggen-mac/flux-schnell-4bit"))
+        self.model = Flux1(model_path=path) if pathlib.Path(path).is_dir() else Flux1(quantize=4)  # default config is schnell
+
+    def render(self, prompt: str, seed: int):
+        return self.model.generate_image(seed=seed, prompt=prompt, num_inference_steps=4, height=SIZE, width=SIZE, guidance=0.0).image
+
+
+class CudaFlux:
+    def __init__(self):
+        self.pipe = load_flux()
+
+    def render(self, prompt: str, seed: int):
+        import torch
+        return self.pipe(prompt, height=SIZE, width=SIZE, num_inference_steps=4, guidance_scale=0.0, max_sequence_length=256,
+                         generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+
+
+def pick_backend(name: str) -> str:
+    if name != "auto":
+        return name
+    try:
+        import torch
+        return "cuda" if torch.cuda.is_available() else "mlx"
+    except ImportError:
+        return "mlx"  # the Mac env has no torch
+
+
+def make_images(todo: list, prompts: dict, styles: dict, names: dict, img_dir: pathlib.Path, backend: str = "auto") -> int:
     from PIL import Image
     logo = Image.open(LOGO).convert("RGBA").resize((LOGO_SIZE, LOGO_SIZE), Image.LANCZOS)
     logo.putalpha(logo.getchannel("A").point(lambda a: int(a * LOGO_ALPHA)))
-    pipe = load_flux()
+    engine = MlxFlux() if pick_backend(backend) == "mlx" else CudaFlux()
     failed, t0 = 0, time.time()
     for n, name in enumerate(todo, 1):
         try:
             seed = int(name[:8], 16)  # fixed per card: a rerun reproduces the same picture
-            image = pipe(f"{styles[name]}. {prompts[names[name][1]]} {NO_TEXT}", height=SIZE, width=SIZE, num_inference_steps=4,
-                         guidance_scale=0.0, max_sequence_length=256,
-                         generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+            image = engine.render(f"{styles[name]}. {prompts[names[name][1]]} {NO_TEXT}", seed).convert("RGB")
             buf = io.BytesIO()
             image = image.resize((OUT_SIZE, OUT_SIZE), Image.LANCZOS)
             corner = OUT_SIZE - LOGO_SIZE - LOGO_MARGIN
@@ -164,6 +198,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0, help="max cards per deck (test runs)")
     ap.add_argument("--deck", action="append", default=[])
     ap.add_argument("--phase", choices=["prompts", "images", "all"], default="all")
+    ap.add_argument("--backend", choices=["auto", "cuda", "mlx"], default="auto", help="auto: CUDA if available, else MLX (Mac)")
     args = ap.parse_args()
 
     decks = sorted(pathlib.Path(args.decks_dir).glob("*.json"))
@@ -203,7 +238,7 @@ def main() -> None:
         todo = sorted(n for n, (_, t, _) in names.items() if t in prompts and not (img_dir / n).is_file())
         print(f"{len(todo)} images to render", flush=True)
         if todo:
-            failed += make_images(todo, prompts, styles, names, img_dir)
+            failed += make_images(todo, prompts, styles, names, img_dir, args.backend)
 
     missing = 0
     for deck, items in plan:
