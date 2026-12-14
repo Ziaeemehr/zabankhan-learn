@@ -1,0 +1,368 @@
+{
+ "round1": [
+  {
+   "id": "R3-1",
+   "severity": "major",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u1.review.application, en.a1.u1.assessment.application, en.a1.u2.review.application, en.a1.u2.assessment.application → exercise.prompt.fa",
+   "problem": "All four Persian prompts use the same generic instruction and omit what the English question asks. In the U2 assessment, the Persian prompt omits whose book the learner must locate.",
+   "suggestedFix": "Use the specific Persian questions in order: «چه می‌توانید بگویید؟»، «میا دربارهٔ خودش چه می‌تواند بگوید؟»، «روبی دربارهٔ فردی که در عکس است چه می‌تواند بگوید؟»، and «کتابِ خواهر کجاست؟»"
+  },
+  {
+   "id": "R3-2",
+   "severity": "minor",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u2.assessment.application.exercise.distractorFeedback.a",
+   "problem": "«کتاب خود الای روی میز است» has a stray ی after the name Eli.",
+   "suggestedFix": "Use «کتابِ خودِ اِلی روی میز است.»"
+  },
+  {
+   "id": "R3-3",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q2.exercise.prompt.fa",
+   "problem": "«مایا چه چیزی را می‌پرسد؟» omits Sam and blurs the distinction between asking for the topic and asking for the wording of Maya’s question.",
+   "suggestedFix": "Use «مایا از سَم دربارهٔ چه چیزی می‌پرسد؟»"
+  },
+  {
+   "id": "R3-4",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.usageNoteFa",
+   "problem": "The age note gives «years old» as an optional ending after the number without qualifying it. The linked lesson tip correctly limits it to ages above one, so the two explanations disagree for age one.",
+   "suggestedFix": "Use «برای گفتن سن می‌توانی بگویی I am nine یا I am nine years old. برای یک‌سالگی بگو I am one یا I am one year old.»"
+  },
+  {
+   "id": "R3-5",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting and en.a1.intro → usageNoteFa, grammarTips[*].tipFa, questions[*].exercise.prompt.fa, study.production.promptFa",
+   "problem": "Learner-facing instructional prose switches between singular informal address («می‌توانی»، «استفاده کن») and polite plural address («پر کنید»، «بگویید»).",
+   "suggestedFix": "Match the exercise prompts in the instructional prose with forms such as «می‌توانید»، «استفاده کنید» and «بگویید». Keep conversational wording in the dialogue."
+  },
+  {
+   "id": "R3-6",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family and en.a1.objects → usageNoteFa, grammarTips[*].tipFa, questions[*].exercise.prompt.fa, study.production.promptFa",
+   "problem": "Learner-facing instructional prose switches between singular informal address («نشان می‌دهی»، «شروع کن») and polite plural address («پر کنید»، «اشاره کنید»).",
+   "suggestedFix": "Use polite plural consistently in the instructional prose, including «نشان می‌دهید»، «می‌توانید» and «شروع کنید»."
+  },
+  {
+   "id": "R3-7",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.grammarTips[0].tipFa",
+   "problem": "«پیش از نام عضو خانواده» can be read as an instruction to put my before the relative’s personal name. The examples put my before a kinship noun.",
+   "suggestedFix": "Use «برای گفتن «مادرم» یا «برادرم»، my را پیش از واژه‌ای مثل mother یا brother بیاورید.»"
+  },
+  {
+   "id": "R3-8",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.study.production.promptFr and promptFa",
+   "problem": "The family-wide activity asks learners to show a family photo and give a name, without offering an option that avoids sharing identifiable family information.",
+   "suggestedFix": "Offer an illustrated or fictional family photo and fictional names in both languages. Keep the same task of pointing to two people and describing their relationships."
+  },
+  {
+   "id": "R3-9",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "be-verb → summary, structure.text, mistake.why, more",
+   "problem": "The note describes present-tense forms without naming the tense, says am always follows I, and says be can never be omitted or a sentence is incomplete. It also generalizes inversion to all questions. These claims exceed the pattern the examples teach.",
+   "suggestedFix": "Scope the rules to the present tense of be. Explain that I takes am when be is the verb, an ordinary full sentence such as I am fine needs am, and a yes/no question with be puts it before the subject. Identify the is group as he, she, it and singular noun subjects so singular you stays clearly in the are group."
+  },
+  {
+   "id": "R3-10",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns → usage, mistake.why, infographic",
+   "problem": "The note says a subject pronoun must always appear, even though a noun phrase can supply the subject and imperatives such as Look! commonly leave it implicit. The infographic also places they only under «چند نفر», omitting standard singular they.",
+   "suggestedFix": "Say that ordinary English statements generally need an explicit subject, which may be a noun phrase or pronoun. Tie the correction of Is my bag to the missing subject in that statement. Add a brief singular-they example such as «Someone is at the door. They are here for you.» with its Persian meaning."
+  },
+  {
+   "id": "R3-11",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns → summary and examples.ex3, yes-no-questions → examples.ex4",
+   "problem": "The gloss «it = آن» and the translations «آن کیف من است» and «آن کتاب توست؟» can make neutral anaphoric it sound like demonstrative that, a distinction the adjacent lessons teach.",
+   "suggestedFix": "Explain that it can refer back to a thing already mentioned and may have no separate Persian equivalent. Use «کیف من است.» and «کتاب توست؟» for these examples."
+  },
+  {
+   "id": "R3-12",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "a-an → summary, usage, structure.patterns",
+   "problem": "The summary equates a/an with the numeral «یک». The patterns say only «word with consonant/vowel sound», which leaves out the decisive first sound. «صدای بی‌صدا» is also a confusing label for a consonant sound.",
+   "suggestedFix": "Describe a/an as indefinite articles used with singular count nouns and say «یک» is one possible Persian rendering. Specify the initial sound of the immediately following word and use the paired terms «صامت» and «مصوت»."
+  },
+  {
+   "id": "R3-13",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "plural-s → usage and structure.patterns",
+   "problem": "The pattern «number (2+) + noun + s» predicts forms that contradict the note’s own examples boxes and children. The unconditional rule for written ch also mispredicts common forms such as stomachs.",
+   "suggestedFix": "Use «number (2+) + plural count noun» as the count pattern. Teach regular plural endings separately and say that nouns ending in the /tʃ/ sound generally take -es."
+  },
+  {
+   "id": "R3-14",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "this-that → summary, usage, structure.patterns",
+   "problem": "The note says this and that both take is and puts is before them in questions as a general rule. Both points apply to the illustrated present-tense be construction. The question pattern «Is this / that + noun?» also suggests a bare singular count noun is sufficient, although both examples use your.",
+   "suggestedFix": "Scope the explanation to present-tense identification with be and give «This / That + is + noun phrase» and «Is + this / that + noun phrase?», using phrases such as «my bag», «a pen» and «your key»."
+  },
+  {
+   "id": "R3-15",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives → mistake.why and more",
+   "problem": "«بعد از is باید صفت ملکی بیاید» incorrectly makes the possessive obligatory after is. «mine و yours بعد از خود نمی‌گیرند» is missing the object «اسم» and leaves the pronoun rule incomplete.",
+   "suggestedFix": "Explain «برای گفتن «کیفم»، پیش از bag از my استفاده می‌کنیم.» Then use «mine و yours به‌تنهایی به کار می‌روند و بلافاصله بعد از آن‌ها اسم نمی‌آید.»"
+  },
+  {
+   "id": "R3-16",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10 → summary and structure.patterns",
+   "problem": "«number + plural noun» includes one and conflicts with «one card» in the same note. The unqualified age formula similarly produces «one years old».",
+   "suggestedFix": "Give «one + singular count noun» and «two–ten + plural count noun». For age, show «I am one (year old)» and «I am two–ten (years old)»."
+  },
+  {
+   "id": "R3-17",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10 → examples.ex5",
+   "problem": "«We are five.» can describe age or group size in context. The Persian chooses group size, but there is no context in a note that has just taught the same construction for age.",
+   "suggestedFix": "Use «There are five of us.» with «ما پنج نفریم.» to make the group-size meaning explicit."
+  },
+  {
+   "id": "R3-18",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "yes-no-questions → mistake, more",
+   "problem": "«You are Sam?» is presented as grammatically wrong, although it is a valid spoken confirmation question in American English. The closing agreement rule says Is is for one person or thing, which also describes singular I and you even though they take am and are.",
+   "suggestedFix": "Teach «Are you Sam?» as the neutral question form and identify «You are Sam?» as a confirmation question in speech. Give «Am I …?»، «Is he/she/it …?» and «Are you/we/they …?» as the agreement patterns."
+  },
+  {
+   "id": "R3-19",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions → summary, structure.patterns, mistake",
+   "problem": "The rule says a question word is followed by be and then the subject. It omits am and cannot generate the note’s own «How old are you?». It also fails for subject questions such as «Who is at home?». The mistake block marks «Your name is what?» wrong even though it works as an echo question.",
+   "suggestedFix": "Scope the inversion pattern to neutral questions with present-tense be where the question phrase is not the subject. Include «How old» as a full question phrase and include am, is and are. Present «What is your name?» as the neutral question and label «Your name is what?» as an echo question."
+  },
+  {
+   "id": "R3-20",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[*].blocks → usage, more, infographic",
+   "problem": "The dedicated example lists have Persian translations, but several standalone teaching examples elsewhere in the notes lack Persian meanings. These include «My brother is at home.», «I am not tired.», «The key is mine.» and the infographic example «They are at home.»",
+   "suggestedFix": "Add a Persian meaning beside each standalone teaching example. For these four, use «برادرم در خانه است.»، «خسته نیستم.»، «کلید مال من است.» and «آن‌ها در خانه‌اند.»"
+  }
+ ],
+ "round2": [
+  {
+   "id": "R3-1",
+   "severity": "minor",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u1.review.application.exercise.prompt.fa / feedback.fa / distractorFeedback",
+   "problem": "The prompt addresses the learner with «می‌توانید», but the feedback switches to singular forms such as «می‌گویی»، «حالت» and «تو».",
+   "suggestedFix": "Use the same polite forms in the feedback, including «می‌گویید»، «حالتان» and «شما»."
+  },
+  {
+   "id": "R3-2",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.usageNoteFa / en.a1.greeting.grammarTips",
+   "problem": "The usage note switches from polite «می‌توانید» and «بگویید» to singular «بپرسی». The phrase «برای گفتن حالت بعد از …» also obscures whether «حالت» means how the learner feels or a grammatical form.",
+   "suggestedFix": "Use «بپرسید» in the usage note. Write the tip as «برای گفتن اینکه حالتان چطور است، بعد از «I» از «am» استفاده کنید.»"
+  },
+  {
+   "id": "R3-3",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.q3.exercise.objective.fa / distractorFeedback.a",
+   "problem": "«زادگاه» narrows the objective to birthplace, which “I am from Canada” does not establish. The feedback also switches from polite «پر کنید» in the prompt to singular «استفاده کن».",
+   "suggestedFix": "Use «انتخاب حرف اضافه برای گفتن اینکه اهل کجا هستید» in the objective and «برای گفتن اینکه اهل کجا هستید، از «from» استفاده کنید» in the feedback."
+  },
+  {
+   "id": "R3-4",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.grammarTips",
+   "problem": "The age tip mixes singular «بگو» and «اضافه کنی» with polite «می‌توانید» in the same tip.",
+   "suggestedFix": "Use «بگویید» and «اضافه کنید»."
+  },
+  {
+   "id": "R3-5",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.usageNoteFa / en.a1.objects.grammarTips",
+   "problem": "The family note switches from polite forms to «با تو». The objects tip switches from «نزدیک توست» to polite «شروع کنید» across adjacent tips.",
+   "suggestedFix": "Use «با شما» and «نزدیک شماست» to match the instructional register."
+  },
+  {
+   "id": "R3-6",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.*.promptFa",
+   "problem": "«می‌تواند نقاشی یا خانواده‌ای خیالی … باشد» treats a fictional family as an alternative to a drawing, although the learner is asked to show a picture in both cases.",
+   "suggestedFix": "Write «می‌توانید نقاشی یا تصویری از یک خانوادهٔ خیالی با اسم‌های ساختگی نشان دهید.»"
+  },
+  {
+   "id": "R3-7",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "yes-no-questions.blocks[5].markdown[0].text",
+   "problem": "«Is برای یک فرد یا یک چیز» gives a misleading agreement rule. Singular I takes am and singular you takes are. The same note uses “Are you nine years old?” for one person.",
+   "suggestedFix": "State the rule by subject: «با `I` از `am`، با `he`، `she`، `it` یا اسم مفرد از `is` و با `you`، `we`، `they` یا اسم جمع از `are` استفاده می‌کنیم.»"
+  },
+  {
+   "id": "R3-8",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions.blocks[0].markdown[0].text / blocks[4].why",
+   "problem": "The note presents inversion as a rule for all simple questions with be. It does not apply when the question word itself is the subject, as in “Who is at home?” The summary also calls “how old” two question words, although “old” is an adjective in the question phrase.",
+   "suggestedFix": "Scope inversion to questions where the question word or phrase is not the subject. Call «how old» an «عبارت پرسشی» and add the subject-question example with «چه کسی در خانه است؟»."
+  },
+  {
+   "id": "R3-9",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10.blocks[2].patterns[3] / blocks[4].why",
+   "problem": "“I am two to ten (years old)” looks like a sentence pattern learners can say, but an individual gives a single age. The correction also says plural nouns occur only after numbers greater than one, despite unnumbered plurals elsewhere in the notes.",
+   "suggestedFix": "Use `I am + [a number from two through ten] + (years old)`. Scope the noun rule to counting: «برای شمردن، بعد از `one` اسم مفرد و بعد از عددهای صحیح بزرگ‌تر از یک اسم جمع می‌آید.»"
+  },
+  {
+   "id": "R3-10",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns.blocks[6].rows",
+   "problem": "The infographic uses «خودم» as the Persian label for `I`, implying reflexive or emphatic meaning that the ordinary subject pronoun does not carry. It also places `they` exclusively under «چند نفر», which leaves out standard singular `they`.",
+   "suggestedFix": "Use «من / ما» and add a short note that `they` can also refer to one person."
+  },
+  {
+   "id": "R3-11",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "a-an.blocks[1].markdown[0].text / blocks[2].patterns",
+   "problem": "«صدای بی‌صدا» is a contradictory label for a consonant sound. The formulas also require the noun itself to start with the relevant sound, which conflicts with the note’s own “a big apple” and “an old key” examples.",
+   "suggestedFix": "Use «همخوان» for consonant and make the formulas refer to the first sound of the word immediately after the article, including an intervening adjective."
+  },
+  {
+   "id": "R3-12",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives.blocks[2].text[0].text",
+   "problem": "The warning pairs `your` only with the full form `you are`, leaving out `you’re`, the contraction that learners are likely to confuse with `your`.",
+   "suggestedFix": "Explain that `you’re` is short for `you are` and illustrate the difference with `your bag` («کیف شما») and `you’re here` («شما اینجا هستید»)."
+  },
+  {
+   "id": "R3-13",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns.blocks[1]; a-an.blocks[1], blocks[2], blocks[5]; plural-s.blocks[1], blocks[5]; this-that.blocks[1], blocks[5], blocks[6]; be-verb.blocks[6]; possessive-adjectives.blocks[1]; numbers-1-10.blocks[1], blocks[2], blocks[5]; yes-no-questions.blocks[0], blocks[1], blocks[2]; wh-questions.blocks[0], blocks[1], blocks[2]",
+   "problem": "Several grammar-note examples have no Persian meaning alongside them. The gaps include “Are you Sam?”, “No, it isn’t.”, “Where are you from?” and its model answer, “one card” versus “a card”, and the example sentences in the be-verb and this-that comparison tables.",
+   "suggestedFix": "Provide a Persian meaning for each English example in the affected prose and tables, including both sides of any question-and-answer example."
+  }
+ ],
+ "round3": [
+  {
+   "id": "EN-FA-01",
+   "severity": "medium",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "be-verb, more block",
+   "problem": "«در پرسش جای فعل و فاعل عوض می‌شود» presents inversion as a rule for all questions with be. In the subject question “Who is at home?”, taught in wh-questions, the subject precedes the verb.",
+   "suggestedFix": "Limit the rule to the construction illustrated here: «در پرسش بله‌یاخیر با فعل بودن، فعل را پیش از فاعل بیاورید.»"
+  },
+  {
+   "id": "EN-FA-02",
+   "severity": "medium",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "this-that, structure block",
+   "problem": "«در پرسش با فعل بودن، is پیش از this یا that می‌آید» is unqualified. In “Is my key in this bag?” this is part of a phrase after the subject, and in “Who is that?” is does not begin the question as the displayed pattern suggests.",
+   "suggestedFix": "Scope the pattern to yes/no questions in which this or that is the subject: «وقتی this یا that فاعلِ پرسش بله‌یاخیر است، is را پیش از آن بیاورید.»"
+  },
+  {
+   "id": "EN-FA-03",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns, more block",
+   "problem": "«he و she فقط برای آدم‌ها (و گاهی حیوان خانگی) به کار می‌روند» incorrectly excludes non-pet animals. Speakers can refer to a wild or farm animal as he or she when its sex is known.",
+   "suggestedFix": "Use «از he و she برای افراد و گاهی برای جانورانی که جنسیتشان مشخص است نیز استفاده می‌کنیم.»"
+  },
+  {
+   "id": "EN-FA-04",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns, infographic, third-person row",
+   "problem": "The number chart places they only under «چند نفر یا چند چیز», although the usage block explicitly teaches singular they.",
+   "suggestedFix": "Add «they برای یک نفر هم به کار می‌رود» to the chart, or include they in the singular column with a label that limits this use to people."
+  },
+  {
+   "id": "EN-FA-05",
+   "severity": "medium",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives, usage block, second bullet",
+   "problem": "«شکل‌های بدون اسم عبارت‌اند از mine و yours» presents two examples as the complete set. The same note lists hers in its infographic.",
+   "suggestedFix": "Introduce them as examples: «دو نمونه از ضمیرهای ملکی که بدون اسم به کار می‌روند، mine (مال من) و yours (مال شما) هستند.»"
+  },
+  {
+   "id": "EN-FA-06",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives, summary block",
+   "problem": "«نشان می‌دهد چیزی مال کیست» describes possession alone, although the note also uses possessive determiners for names and the lesson uses them for family relationships.",
+   "suggestedFix": "Use «صفت ملکی پیش از اسم می‌آید و مالکیت یا رابطه را نشان می‌دهد، مانند my bag (کیف من) و my sister (خواهر من).»"
+  },
+  {
+   "id": "EN-FA-07",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "be-verb, examples ex5 and more block, question example",
+   "problem": "The example translations switch to informal singular address («تو نه سال داری»، «این کیف توست؟») while the note addresses the learner politely («بیاورید»).",
+   "suggestedFix": "Use «شما نه سال دارید.» and «این کیف شماست؟» in the grammar examples."
+  },
+  {
+   "id": "EN-FA-08",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "this-that examples ex3–ex4; possessive-adjectives examples ex3 and ex5; numbers-1-10 example ex3",
+   "problem": "The same English sentences use polite Persian in the explanations and informal Persian in the examples. “Is this your key?” switches from «کلید شما» to «کلید تو», “Is that your phone?” from «گوشی شما» to «گوشی تو», “That pen is yours” from «مال شما» to «مال تو», and “How old are you?” from «دارید» to «داری».",
+   "suggestedFix": "Reuse the polite translations already given in the explanations: «این کلید شماست؟»، «آن گوشی شماست؟»، «آن خودکار مال شماست.» and «چند سال دارید؟»."
+  },
+  {
+   "id": "EN-FA-09",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "yes-no-questions, examples ex1–ex5",
+   "problem": "All five examples use informal singular Persian address, while the explanations and their examples use polite address.",
+   "suggestedFix": "Use «این عکس خانوادگی شماست؟»، «آن پدر شماست؟»، «شما نه سال دارید؟»، «کتاب شماست؟» and «برادرتان در خانه است؟»."
+  },
+  {
+   "id": "EN-FA-10",
+   "severity": "low",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions, examples ex1–ex4",
+   "problem": "The examples switch to informal «اسمت»، «کجایی»، «حالت» and «داری» for the same questions translated in the polite register immediately above.",
+   "suggestedFix": "Reuse «نامتان چیست؟»، «اهل کجا هستید؟»، «حالتان چطور است؟» and «چند سال دارید؟»."
+  },
+  {
+   "id": "EN-FA-11",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "/lessons/1/study/production/promptFa",
+   "problem": "«اسم، مکان و سنی از یک تا ده را خودتان بسازید» uses «بسازید» for all three details, making it sound as though the learner should invent a place and construct an age. The preceding instruction asks them to say where they are from.",
+   "suggestedFix": "Use «می‌توانید یک اسم فرضی، یک شهر یا کشور و سنی بین یک تا ده سال انتخاب کنید.»"
+  },
+  {
+   "id": "EN-FA-12",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "/lessons/0/questions/0/exercise/prompt/fa",
+   "problem": "«اسم خواهری که در عکس است چیست؟» leaves the possessor of «خواهر» implicit and sounds unnatural as a standalone Persian question. The lesson identifies her as Nina’s sister.",
+   "suggestedFix": "Use «اسم خواهر نینا که در عکس است چیست؟»"
+  }
+ ]
+}

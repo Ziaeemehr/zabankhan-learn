@@ -1,0 +1,224 @@
+{
+ "round1": [
+  {
+   "id": "R1-1",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.turns.t6.french",
+   "problem": "“Let us count them” sounds formal in a casual conversation between children.",
+   "suggestedFix": "Use “Let's count them.”"
+  },
+  {
+   "id": "R1-2",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.q1.exercise.evidence",
+   "problem": "The span “My phone” identifies the object but leaves out the location needed to establish that it is the answer.",
+   "suggestedFix": "Use the full stimulus sentence, “My phone is on the table.”"
+  },
+  {
+   "id": "R1-3",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "be-verb.blocks[4].why",
+   "problem": "The explanation says that am always follows I and that an English sentence is incomplete without be. Ordinary sentences such as “I have a book” contradict both claims.",
+   "suggestedFix": "Explain that when simple-present be agrees with I, its form is am."
+  },
+  {
+   "id": "R1-4",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "subject-pronouns.blocks[1].markdown[0].text",
+   "problem": "The note says a sentence must always contain a subject pronoun such as I or she. A noun phrase can supply the subject, as in “My brother is at home,” and imperatives such as “Look!” normally omit it.",
+   "suggestedFix": "Explain that standard English declarative clauses generally need an explicit subject, which can be a noun phrase or a pronoun."
+  },
+  {
+   "id": "R1-5",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "a-an / examples / ex5.highlights",
+   "problem": "The span [2, 3] highlights the t inside “That” instead of the article a in “That is a key.”",
+   "suggestedFix": "Set highlights to [[8, 9]]."
+  },
+  {
+   "id": "R1-6",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "plural-s.blocks[1].markdown[1].text",
+   "problem": "The rule says nouns ending in ch take -es without qualification. Nouns whose final ch sounds like /k/, such as “stomach,” can take -s.",
+   "suggestedFix": "Qualify the ch rule by sound and use “church → churches” to illustrate the /tʃ/ ending."
+  },
+  {
+   "id": "R1-7",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives / mistake / why",
+   "problem": "The explanation assigns the possessive to the position after is and implies that is must be followed by a possessive. In “This is my bag,” my goes with bag. Other complements are possible, as in “This is a bag.”",
+   "suggestedFix": "Explain that my is the possessive form used before bag and that I is a subject pronoun."
+  },
+  {
+   "id": "R1-8",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives / more",
+   "problem": "The Persian explanation of mine and yours leaves out what cannot follow them, so the rule is incomplete.",
+   "suggestedFix": "State explicitly that mine and yours stand on their own and do not directly modify a following noun."
+  },
+  {
+   "id": "R1-9",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10 / summary and structure",
+   "problem": "The note covers one through ten but teaches “number + plural noun” and offers “years old” for any age in that range. Those rules produce “one cards” and “I am one years old.” The note's own mistake example correctly rejects “one cards.”",
+   "suggestedFix": "Teach “one + singular noun,” “two through ten + plural noun,” and the age forms “one year old” and “two years old” through “ten years old.”"
+  },
+  {
+   "id": "R1-10",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10 / examples / ex5",
+   "problem": "The standalone “We are five” does not naturally convey the intended group size in everyday American English and can be read as a statement of age.",
+   "suggestedFix": "Use “There are five of us.” and update the highlight to [[10, 14]]."
+  },
+  {
+   "id": "R1-11",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "yes-no-questions / mistake",
+   "problem": "“You are Sam?” is marked wrong even though it is a valid spoken confirmation question in American English.",
+   "suggestedFix": "Present “Are you Sam?” as the neutral question form and describe “You are Sam?” as a confirmation question, or use an actual agreement error for the mistake example."
+  },
+  {
+   "id": "R1-12",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions / summary and structure",
+   "problem": "The rule puts be immediately after the question word, and the general pattern ends at the subject. That pattern cannot generate the note's own examples “How old are you?” or “Where are you from?” It also describes all question-word questions as using be.",
+   "suggestedFix": "Scope the rule to the be questions taught here and show complete patterns for “What is your name?”, “Where are you from?”, “How are you?”, “How old are you?”, and “Whose bag is this?”"
+  },
+  {
+   "id": "R1-13",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions / mistake",
+   "problem": "“Your name is what?” is marked wrong even though it is a valid American English echo question when a speaker is surprised or did not catch the name.",
+   "suggestedFix": "Present “What is your name?” as the neutral way to ask for a name and label the other form as an echo question, or replace it with an actual error."
+  }
+ ],
+ "round2": [
+  {
+   "id": "R1-1",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q3.exercise.evidence",
+   "problem": "The evidence highlights only the blank. It omits the subject I, which determines the answer am.",
+   "suggestedFix": "Use the stimulus excerpt “I ___” as the evidence."
+  },
+  {
+   "id": "R1-2",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.q3.exercise.evidence",
+   "problem": "The evidence highlights only the blank. It omits Canada, the place name that makes from the correct choice.",
+   "suggestedFix": "Use the stimulus excerpt “___ Canada” as the evidence."
+  },
+  {
+   "id": "R1-3",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.q3.exercise.evidence",
+   "problem": "The evidence highlights only the blank. The sentence permits both my and your in different contexts. The prompt establishes that Nina means her own mother.",
+   "suggestedFix": "Move “Nina talks about her own mother.” into the stimulus and quote that sentence as the evidence. Keep my as the only accepted answer."
+  },
+  {
+   "id": "R1-4",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.q3.exercise.evidence",
+   "problem": "The evidence highlights only the blank. The ownership cue that supports whose appears in the prompt.",
+   "suggestedFix": "Move “Ask who the bag belongs to.” into the stimulus and quote it as the evidence."
+  },
+  {
+   "id": "R1-5",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.turns[t4,t7,t8]",
+   "problem": "We are at the park and my brother is at home can sound like statements about the speakers' present locations. In a conversation about an existing photo, his current location does not explain his absence from the photo.",
+   "suggestedFix": "Set up the location with “That's my father. This photo is from our day at the park.” Answer the brother question with “No, he isn't in the photo. He stayed home.” Update q2 and its evidence if the dialogue changes."
+  },
+  {
+   "id": "R1-6",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "wh-questions.blocks[0].markdown[0].text",
+   "problem": "The summary calls How old two question words. How is the question word, and old is the adjective it modifies.",
+   "suggestedFix": "Describe how old as a question phrase that comes before are you."
+  },
+  {
+   "id": "R1-7",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "numbers-1-10.blocks[2].patterns[3]",
+   "problem": "“I am two to ten (years old)” looks like a sentence learners can say to give their age. A speaker gives one number from the range.",
+   "suggestedFix": "Show “I am + [a number from two through ten] + (years old)” and use “I am ten (years old)” as the example."
+  },
+  {
+   "id": "R1-8",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "yes-no-questions.blocks[type=more].markdown[0].text",
+   "problem": "The note says to use is for one person or one thing, but I also refers to one person and takes am. The wording can lead to “Is I …?”",
+   "suggestedFix": "State the subject groups directly. Use am with I, is with he, she, it or a singular noun phrase, and are with you, we, they or a plural noun phrase."
+  },
+  {
+   "id": "R1-9",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "plural-s.blocks[type=usage].markdown[1].text",
+   "problem": "The note presents adding -es as a universal spelling rule for nouns ending in s, x, z, sh, or ch pronounced /tʃ/. For example, quiz becomes quizzes, with a doubled z.",
+   "suggestedFix": "Qualify -es as the usual spelling and give quiz → quizzes as an exception."
+  }
+ ],
+ "round3": [
+  {
+   "id": "EN-A1-01",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.study.listening",
+   "problem": "The question asks where the family in the photo is, but the only location evidence is Nina's line 'We are at the park.' That can describe where Nina and Ben are talking, without identifying where the photo was taken.",
+   "suggestedFix": "Change the dialogue line to 'We are at the park in this photo.' Keep 'At the park' as the answer."
+  },
+  {
+   "id": "EN-A1-02",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.q2.exercise.options",
+   "problem": "The accepted option 'Zoe' names the owner, but it does not model a possessive answer to 'Whose bag is it?' The standalone short answer is 'Zoe's.'",
+   "suggestedFix": "Change the options to 'Zoe's' and 'Rob's'. Keep option a as the accepted answer."
+  },
+  {
+   "id": "EN-A1-03",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.q3.exercise.evidence",
+   "problem": "The evidence repeats 'This is ___ mother.' Both 'my' and 'your' fit that sentence grammatically. Nina's ownership is what makes 'my' correct, and the evidence omits it.",
+   "suggestedFix": "Use Nina's completed dialogue line 'This is my mother.' as the evidence."
+  },
+  {
+   "id": "EN-A1-04",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.study.production.promptFr",
+   "problem": "The phrase 'a made-up name, place, and age from one to ten' makes the scope of the age range unclear and suggests inventing a place, while the sample uses Japan.",
+   "suggestedFix": "Use 'You can pretend to be someone else. Choose a name and a place. Choose an age from one to ten.'"
+  },
+  {
+   "id": "EN-A1-05",
+   "severity": "medium",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "possessive-adjectives.blocks[2].patterns[2]",
+   "problem": "The pattern 'noun + is + mine / yours' omits the determiner needed with an ordinary singular count noun such as 'pen'. Substituting 'pen' directly gives 'Pen is yours.' The note's example uses the full subject 'That pen'.",
+   "suggestedFix": "Use 'The / This / That + singular count noun + is + mine / yours'."
+  }
+ ]
+}

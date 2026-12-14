@@ -1,0 +1,530 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.family",
+      "targetLanguage": "en",
+      "titleFr": "A Family Photo",
+      "objectiveFr": "Name family members and say who is in a photo.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ben",
+          "french": "Hello, Nina! Is this your family photo?",
+          "persian": "سلام، نینا! این عکس خانواده‌تان است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Nina",
+          "french": "Yes. This is my mother.",
+          "persian": "بله. این مادرم است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ben",
+          "french": "Is that your father?",
+          "persian": "آن پدرتان است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Nina",
+          "french": "Yes. That is my father. His name is Tom. We are at the park in this photo.",
+          "persian": "بله. آن پدرم است. اسمش تام است. در این عکس در پارک هستیم.",
+          "image": "images/unit-1/lessonimg_family_mid.webp"
+        },
+        {
+          "id": "t5",
+          "speaker": "Ben",
+          "french": "Is this your sister?",
+          "persian": "این خواهرتان است؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Nina",
+          "french": "Yes. This is my sister. Her name is Ella.",
+          "persian": "بله. این خواهرم است. اسمش الا است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ben",
+          "french": "Is your brother in the photo too?",
+          "persian": "برادرتان هم در عکس است؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Nina",
+          "french": "No, my brother is at home.",
+          "persian": "نه، برادرم خانه است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "family",
+          "persian": "خانواده"
+        },
+        {
+          "french": "mother",
+          "persian": "مادر"
+        },
+        {
+          "french": "father",
+          "persian": "پدر"
+        },
+        {
+          "french": "sister",
+          "persian": "خواهر"
+        },
+        {
+          "french": "brother",
+          "persian": "برادر"
+        }
+      ],
+      "usageNoteFa": "وقتی در عکس کسی را نشان می‌دهید، می‌توانید با «This is my ...» بگویید او چه نسبتی با شما دارد.",
+      "questions": [
+        {
+          "id": "en.a1.family.q1",
+          "exercise": {
+            "id": "en.a1.family.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص نام خواهر نینا"
+            },
+            "stimulus": "Nina: Yes. That is my father. His name is Tom. We are at the park in this photo.\nNina: Yes. This is my sister. Her name is Ella.",
+            "prompt": {
+              "fr": "What is Nina's sister's name?",
+              "fa": "اسم خواهر نینا چیست؟"
+            },
+            "options": {
+              "a": "Ella",
+              "b": "Tom"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Her name is Ella.",
+            "feedback": {
+              "fa": "اسم خواهر نینا الا است."
+            },
+            "distractorFeedback": {
+              "b": "تام پدر نینا است. اسم خواهر نینا الا است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.family.q2",
+          "exercise": {
+            "id": "en.a1.family.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه برادر نینا کجاست"
+            },
+            "stimulus": "Nina: Yes. That is my father. His name is Tom. We are at the park in this photo.\nNina: No, my brother is at home.",
+            "prompt": {
+              "fr": "Where is Nina's brother?",
+              "fa": "برادر نینا کجاست؟"
+            },
+            "options": {
+              "a": "At the park",
+              "b": "At home"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "my brother is at home.",
+            "feedback": {
+              "fa": "نینا می‌گوید برادرش در خانه است."
+            },
+            "distractorFeedback": {
+              "a": "عکس در پارک گرفته شده، اما برادر در خانه است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.family.q3",
+          "exercise": {
+            "id": "en.a1.family.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "استفاده از my برای اشاره به عضو خانوادهٔ خود"
+            },
+            "stimulus": "This is ___ mother.",
+            "prompt": {
+              "fr": "Nina talks about her own mother. Fill in the blank.",
+              "fa": "نینا دربارهٔ مادر خودش حرف می‌زند. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "your",
+              "b": "my"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "This is my mother.",
+            "feedback": {
+              "fa": "«my mother» یعنی «مادرم»."
+            },
+            "distractorFeedback": {
+              "a": "«your mother» یعنی «مادر شما». نینا دارد مادر خودش را نشان می‌دهد."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.family.q4",
+          "reorder": {
+            "id": "en.a1.family.q4",
+            "sentence": "Is this your sister?",
+            "tokens": [
+              "sister?",
+              "your",
+              "Is",
+              "this"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "possessive-adjectives",
+        "this-that",
+        "yes-no-questions"
+      ],
+      "unitId": "en.a1.u2",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن «مادرم» یا «برادرم»، «my» را پیش از واژه‌ای مثل mother یا brother بیاورید.",
+          "examplesFr": [
+            "This is my mother.",
+            "My brother is at home."
+          ],
+          "noteId": "possessive-adjectives"
+        },
+        {
+          "tipFa": "برای پرسیدن اینکه کسی خواهر مخاطب است، جمله را با «Is this» شروع کنید و بعد «your sister» را بیاورید.",
+          "examplesFr": [
+            "Is this your sister?"
+          ],
+          "noteId": "yes-no-questions"
+        }
+      ],
+      "resourceTags": [
+        "family",
+        "possessives"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say who is in a family photo."
+        ],
+        "goals": [
+          "identify_family",
+          "ask_about_family",
+          "use_my_and_your"
+        ],
+        "reviewOf": [
+          "en.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Show a picture of a family. You can show a drawing or picture of an imaginary family with made-up names. Point to two people, say who they are, and give one name.",
+          "promptFa": "می‌توانید نقاشی یا تصویری از یک خانوادهٔ خیالی با اسم‌های ساختگی نشان دهید. به دو نفر اشاره کنید، بگویید چه نسبتی دارند و اسم یکی را بگویید.",
+          "sampleAnswer": "This is my mother. Her name is Ana. This is my brother.",
+          "checklistFr": [
+            "Point to one person and say who they are.",
+            "Give one name.",
+            "Point to a second person and say who they are."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Where is the family in the photo?",
+          "options": {
+            "a": "At home",
+            "b": "At school",
+            "c": "At the park"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a1.objects",
+      "targetLanguage": "en",
+      "titleFr": "Whose Bag Is This?",
+      "objectiveFr": "Name everyday objects and ask who they belong to.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Rob",
+          "french": "Whose bag is this?",
+          "persian": "این کیف مال کیست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Zoe",
+          "french": "It is my bag. Is that your phone?",
+          "persian": "کیف من است. آن گوشی مال شماست؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Rob",
+          "french": "Yes. My phone is on the table.",
+          "persian": "بله. گوشی‌ام روی میز است."
+        },
+        {
+          "id": "t4",
+          "speaker": "Zoe",
+          "french": "This book is on the chair. Is it your book?",
+          "persian": "این کتاب روی صندلی است. کتاب شماست؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Rob",
+          "french": "Yes, it is my book. That pen is yours.",
+          "persian": "بله، کتاب من است. آن خودکار مال شماست."
+        },
+        {
+          "id": "t6",
+          "speaker": "Zoe",
+          "french": "Thanks. Is this your key?",
+          "persian": "ممنون. این کلید شماست؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Rob",
+          "french": "No. My key is in my bag.",
+          "persian": "نه. کلیدم توی کیفم است."
+        },
+        {
+          "id": "t8",
+          "speaker": "Zoe",
+          "french": "Oh, my key is on the chair!",
+          "persian": "آهان، کلیدم روی صندلی است!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bag",
+          "persian": "کیف"
+        },
+        {
+          "french": "phone",
+          "persian": "گوشی"
+        },
+        {
+          "french": "book, pen, key",
+          "persian": "کتاب، خودکار، کلید"
+        },
+        {
+          "french": "on the table / on the chair",
+          "persian": "روی میز / روی صندلی"
+        },
+        {
+          "french": "in my bag",
+          "persian": "داخل کیفم"
+        }
+      ],
+      "usageNoteFa": "در جواب «Whose bag is this?» می‌توانید بگویید «It is my bag.» اگر چیزی مال طرف مقابل است، «It is yours.» هم کافی است.",
+      "questions": [
+        {
+          "id": "en.a1.objects.q1",
+          "exercise": {
+            "id": "en.a1.objects.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص اینکه چه چیزی روی میز است"
+            },
+            "stimulus": "Rob: Yes. My phone is on the table.\nZoe: This book is on the chair. Is it your book?",
+            "prompt": {
+              "fr": "What is on the table?",
+              "fa": "چه چیزی روی میز است؟"
+            },
+            "options": {
+              "a": "A book",
+              "b": "A phone"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My phone is on the table.",
+            "feedback": {
+              "fa": "راب می‌گوید گوشی‌اش روی میز است."
+            },
+            "distractorFeedback": {
+              "a": "کتاب روی صندلی است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.objects.q2",
+          "exercise": {
+            "id": "en.a1.objects.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه کیف مال چه کسی است"
+            },
+            "stimulus": "Rob: Whose bag is this?\nZoe: It is my bag. Is that your phone?\nZoe: This book is on the chair. Is it your book?\nRob: Yes, it is my book. That pen is yours.",
+            "prompt": {
+              "fr": "Whose bag is it?",
+              "fa": "کیف مال چه کسی است؟"
+            },
+            "options": {
+              "a": "Zoe's",
+              "b": "Rob's"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "It is my bag.",
+            "feedback": {
+              "fa": "زویی با «my bag» می‌گوید کیف مال خودش است."
+            },
+            "distractorFeedback": {
+              "b": "راب می‌گوید کتاب مال اوست. زویی می‌گوید کیف مال خودش است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.objects.q3",
+          "exercise": {
+            "id": "en.a1.objects.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژهٔ پرسشی برای پرسیدن مالکیت"
+            },
+            "stimulus": "___ bag is this?",
+            "prompt": {
+              "fr": "Ask who the bag belongs to. Fill in the blank.",
+              "fa": "بپرسید کیف مال چه کسی است. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Where",
+              "b": "Whose"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Whose bag is this?",
+            "feedback": {
+              "fa": "«Whose» می‌پرسد چیزی مال چه کسی است."
+            },
+            "distractorFeedback": {
+              "a": "«Where» برای پرسیدن مکان است، نه مالکیت."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.objects.q4",
+          "reorder": {
+            "id": "en.a1.objects.q4",
+            "sentence": "That pen is yours.",
+            "tokens": [
+              "yours.",
+              "pen",
+              "That",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "objects",
+      "grammarNoteIds": [
+        "this-that",
+        "possessive-adjectives",
+        "wh-questions"
+      ],
+      "unitId": "en.a1.u2",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "موقع اشاره معمولاً برای چیزی که نزدیک شماست «this» و برای چیزی که دورتر است «that» به کار می‌رود.",
+          "examplesFr": [
+            "Is this your key?",
+            "Is that your phone?"
+          ],
+          "noteId": "this-that"
+        },
+        {
+          "tipFa": "برای پرسیدن اینکه چیزی مال چه کسی است، پرسش را با «Whose» شروع کنید.",
+          "examplesFr": [
+            "Whose bag is this?",
+            "Whose pen is that?"
+          ],
+          "noteId": "possessive-adjectives"
+        }
+      ],
+      "resourceTags": [
+        "everyday_objects",
+        "possessives",
+        "demonstratives"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can point to everyday objects and ask who they belong to."
+        ],
+        "goals": [
+          "name_everyday_objects",
+          "use_this_and_that",
+          "ask_about_ownership"
+        ],
+        "reviewOf": [
+          "en.a1.family"
+        ],
+        "production": {
+          "promptFr": "Point to a book near you and a phone farther away. Say that the book is yours and ask who the phone belongs to.",
+          "promptFa": "به کتابی نزدیک خودتان و گوشی‌ای کمی دورتر اشاره کنید. بگویید کتاب مال شماست و بپرسید گوشی مال چه کسی است.",
+          "sampleAnswer": "This is my book. Whose phone is that?",
+          "checklistFr": [
+            "Use this for the book.",
+            "Say that the book is yours.",
+            "Ask about the phone with whose and that."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Where is Rob's key?",
+          "options": {
+            "a": "In his bag",
+            "b": "On the chair"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+ "round1": [
+  {
+   "id": "R2-1",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q2",
+   "problem": "Both Maya and Sam say “What is your name?” in the dialogue. The isolated stimulus leaves the speaker and addressee unspecified, although the question names both.",
+   "suggestedFix": "Label the excerpt as Maya’s line to Sam or ask what information the question requests."
+  },
+  {
+   "id": "R2-2",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "lessons[1].study.listening",
+   "problem": "The selected audio contains two ages, nine and ten, but never names Ava. Her name is spoken only in the excluded turn t1, so the audio alone does not identify which age is hers.",
+   "suggestedFix": "Include t1 so listeners hear Leo address Ava before she answers, or use a speaker reference that listeners can resolve from the selected clip."
+  },
+  {
+   "id": "R2-3",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "lessons[1].study.production",
+   "problem": "The task asks learners to give their actual age, but the lesson supplies only numbers one through ten. Learners older than ten cannot complete the task using the language taught.",
+   "suggestedFix": "Let learners introduce themselves using a fictional profile with an age from one to ten, and match the sample and checklist to that option."
+  },
+  {
+   "id": "R2-4",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.q1",
+   "problem": "The stimulus “Her name is Ella” leaves “her” unresolved. The keyed answer is visible, but identifying the person as the sister in the photo requires the preceding turn.",
+   "suggestedFix": "Include “Is this your sister?” and Nina’s full reply so the relationship is established by the stimulus."
+  },
+  {
+   "id": "R2-5",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "lessons[1].study.listening",
+   "problem": "The clip contains two keys and never names Rob. The prompt requires the learner to map a voice to Rob before interpreting “my key,” but the selected audio does not establish that mapping.",
+   "suggestedFix": "Ask where the second speaker keeps his key, or identify Rob by name in the clip."
+  },
+  {
+   "id": "R2-6",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "lessons[1].vocabulary",
+   "problem": "The list covers the five objects but omits “table,” “chair,” “on,” and “in.” The lesson’s comprehension items and the unit assessment rely on these location words and phrases.",
+   "suggestedFix": "Gloss “on the table,” “on the chair,” and “in my bag” before the location questions so learners encounter them as reusable phrases."
+  },
+  {
+   "id": "R2-7",
+   "severity": "major",
+   "file": "drafts/en/bundle/index.json",
+   "location": "units[1].assessmentQuestions",
+   "problem": "The only Unit 2 assessment item can be answered by matching “sister” to “on the chair.” It does not check the objects lesson’s stated goal of asking who something belongs to.",
+   "suggestedFix": "Add a short situation that asks the learner to select the question they would use to find an object’s owner, with one correct “Whose …?” option."
+  },
+  {
+   "id": "R2-8",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[0].blocks[0,2,4]",
+   "problem": "The be note describes “is” as the form for one person or thing, which overlaps with singular “I” and “you.” It also says “am” always follows “I” and that “be” can never be omitted, generalizing beyond the complete present-tense clauses taught here.",
+   "suggestedFix": "State the present-tense forms by subject and limit the explanation to complete clauses that use be. Explain that when I is the subject of present-tense be, its form is am."
+  },
+  {
+   "id": "R2-9",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[1].blocks[1]",
+   "problem": "The usage note says every English sentence must contain a subject pronoun such as I or she. The draft itself uses noun subjects in “My brother is at home” and an imperative with no overt subject in “Look!”",
+   "suggestedFix": "Teach that ordinary statements need an explicit subject, which can be a noun phrase or a pronoun. Use “It is my bag” to illustrate when a pronoun supplies the subject."
+  },
+  {
+   "id": "R2-10",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[5].blocks[4]",
+   "problem": "The correction of “This is I bag” tells learners that a possessive adjective must follow “is.” The choice is governed by the noun “bag,” and the objects lesson itself models “That pen is yours.”",
+   "suggestedFix": "Explain that “my” goes before “bag” to show ownership and that “I” is a subject pronoun."
+  },
+  {
+   "id": "R2-11",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[6].blocks[2]",
+   "problem": "The pattern “number + plural noun” gives the wrong form for “one,” which this same note explicitly teaches with “one card.”",
+   "suggestedFix": "Show “one + singular noun” and “two through ten + plural noun” as separate patterns."
+  },
+  {
+   "id": "R2-12",
+   "severity": "major",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[8].blocks[0,2,4]",
+   "problem": "The note says a question word is followed immediately by be and the subject. That pattern cannot generate two questions taught in the dialogue, “How old are you?” and “Whose bag is this?” It also leaves out the final “from” in the origin question.",
+   "suggestedFix": "Frame the explanation around the question phrases taught in the lessons and give separate patterns for “What is your name?”, “Where are you from?”, “How are you?”, “How old are you?”, and “Whose + noun + is this/that?”"
+  }
+ ],
+ "round2": [
+  {
+   "id": "R2-1",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.q2",
+   "problem": "A learner can choose Seven by counting the English words in the displayed sequence and picking the seventh entry, even without recognizing six or seven in English. The Persian prompt supplies the number six in Persian.",
+   "suggestedFix": "Test recognition directly. Play or display seven in isolation and ask the learner to choose 6, 7, or 8."
+  },
+  {
+   "id": "R2-2",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.study.listening",
+   "problem": "Sam is the only name spoken in the selected turns. Learners can pick the only name they hear without identifying which speaker gives it.",
+   "suggestedFix": "Include t5 so both speakers give their names, and use Maya and Sam as the choices."
+  },
+  {
+   "id": "R2-3",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.vocabulary",
+   "problem": "The two number-list entries combine ten new spoken forms into two strings. The lesson then asks learners to identify individual numbers and use one to give their age, with no individual number entries to study.",
+   "suggestedFix": "Give each number its own entry with the corresponding Persian meaning. Practice recognition in groups of five before using the numbers to give ages."
+  },
+  {
+   "id": "R2-4",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.q1",
+   "problem": "The stimulus 'Her name is Ella' contains no antecedent for her. The learner needs the preceding question to establish that Ella is the sister in the photo.",
+   "suggestedFix": "Include both turns in the stimulus: 'Is this your sister?' and 'Yes. Her name is Ella.'"
+  },
+  {
+   "id": "R2-5",
+   "severity": "major",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.q1, en.a1.objects.q2",
+   "problem": "Both comprehension items assess location, and the listening item also assesses location. No comprehension item checks who owns an object, even though ownership is the central lesson objective. The Whose cloze checks question form only.",
+   "suggestedFix": "Replace one location item with a short, speaker-labeled exchange from t1–t2 and ask whose bag it is."
+  },
+  {
+   "id": "R2-6",
+   "severity": "minor",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.vocabulary",
+   "problem": "The vocabulary list omits table, chair, on, and in, although these words carry the answer contrasts across both location questions and the listening item.",
+   "suggestedFix": "Gloss the location chunks 'on the table,' 'on the chair,' and 'in my bag' before learners encounter the items that assess them."
+  },
+  {
+   "id": "R2-7",
+   "severity": "minor",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u2.assessment.application.exercise.stimulus",
+   "problem": "The ownership assessment depends on understanding 'You want to know who owns it.' The verb owns and the embedded question introduce a reading demand absent from the unit dialogues, which teach the direct question with Whose.",
+   "suggestedFix": "Keep the English scene short and put the communicative goal in the Persian prompt. Keep the answer choices in English so learners still have to recognize the ownership question."
+  },
+  {
+   "id": "R2-8",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[id=wh-questions].blocks[type=summary]",
+   "problem": "The summary calls How old two question words and says the question word is followed by be and the subject. That wording conflicts with the note's own Whose bag example, where the noun belongs to the opening question phrase.",
+   "suggestedFix": "Explain that the whole opening question phrase comes before be in these examples. Show What, How old, and Whose bag as three parallel examples."
+  },
+  {
+   "id": "R2-9",
+   "severity": "minor",
+   "file": "drafts/en/grammar/notes.json",
+   "location": "notes[id=numbers-1-10].blocks[type=structure].patterns[3]",
+   "problem": "The pattern 'I am two to ten (years old)' reads as if two to ten can be spoken as the age in a personal introduction.",
+   "suggestedFix": "Use a placeholder for one number and illustrate it with 'I am two years old' and 'I am ten years old.'"
+  }
+ ],
+ "round3": [
+  {
+   "id": "EN-A1-01",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q1 and en.a1.greeting.q2",
+   "problem": "A learner can choose both answers by matching a single printed word. Only the correct options repeat “fine” and “name” from the stimuli, so the items do not test understanding of how Sam feels or what Maya asks.",
+   "suggestedFix": "Use a short exchange with two speakers who give different states and ask about different details. Ask about one speaker and draw the distractors from the other speaker’s lines, using taught language."
+  },
+  {
+   "id": "EN-A1-02",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q1, en.a1.greeting.q2, en.a1.intro.q1, and en.a1.intro.q2",
+   "problem": "The standalone stimuli do not identify their speakers, although the prompts ask about named people. The excerpts do not establish that “I” is Sam, Ava, or Leo, or that Maya asks Sam the question.",
+   "suggestedFix": "Label each speaker in the stimulus or include the relevant labeled exchange so the item itself establishes who says what."
+  },
+  {
+   "id": "EN-A1-03",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.q1, en.a1.intro.q2, and en.a1.intro.study.listening",
+   "problem": "The country question prints only one country, the card question uses ten for both Leo’s age and his card count, and the listening excerpt stops before Leo gives his age. Each item can be answered by recognizing a country or number without linking it to the person or detail asked about.",
+   "suggestedFix": "Include both speakers’ country statements, give Leo different age and card numbers, and include both ages in the listening excerpt. Use the competing details as distractors."
+  },
+  {
+   "id": "EN-A1-04",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.study.listening",
+   "problem": "Sam is the only name heard in the selected turns. Learners can pick it without determining which speaker gives their own name. The prompt also requires them to track an ordinal that the lesson has not taught.",
+   "suggestedFix": "Include Maya’s introduction and ask a simple question about who says a particular line, or add another name that is mentioned but not given as the speaker’s own. Keep the prompt within taught language or provide its Persian meaning."
+  },
+  {
+   "id": "EN-A1-05",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.q1, en.a1.family.q2, and en.a1.objects.q1",
+   "problem": "Each stimulus contains only the keyed detail. Ella is its only name, “at home” is its only location, and a phone is the only candidate object in the sentence about the table. The items can be answered without connecting the name to the sister, the place to the brother, or the object to its location.",
+   "suggestedFix": "Include two named family members for the name question, contrast the brother’s location with the family’s, and put the phone and book in different locations in the same stimulus."
+  },
+  {
+   "id": "EN-A1-06",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.objects.q2",
+   "problem": "The prompt names Zoe, the correct option, and never mentions Rob. Selecting the name printed in the prompt yields the right answer without understanding “my bag.”",
+   "suggestedFix": "Use a labeled exchange that names both speakers and contrasts their possessions, then ask who owns the bag without naming its owner in the prompt."
+  },
+  {
+   "id": "EN-A1-07",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.study.listening and en.a1.objects.study.listening",
+   "problem": "The family clip contains only one location, “at the park.” The objects clip contains only one location, “in my bag,” even though the question asks about one speaker’s key. Recognizing the sole place phrase is sufficient in both items.",
+   "suggestedFix": "Include the park and home statements in the family clip. In the objects clip, give both keys distinct locations and ask about one owner, with both heard locations represented in the options."
+  },
+  {
+   "id": "EN-A1-08",
+   "severity": "medium",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u1.assessment.application",
+   "problem": "Every option starts with “My name is Mia,” so the item cannot assess the name component of the stated task. The country can be checked by matching the printed proper noun. For age, every larger candidate number represented by an option is absent from the card, so this is the only component requiring a word-to-digit mapping.",
+   "suggestedFix": "Use two short class cards with different names, countries, and ages, then ask learners to match a spoken or written introduction to the right person. Recombine the card details in the distractors so checking only one field cannot solve the item."
+  },
+  {
+   "id": "EN-A1-09",
+   "severity": "medium",
+   "file": "drafts/en/bundle/index.json",
+   "location": "en.a1.u1.review.application and en.a1.u2.assessment.application",
+   "problem": "These items describe the interaction in English with phrases the lessons do not model, such as “asks how you are” and “want to know who owns it.” Learners must understand this extra language before they can demonstrate the taught greeting or ownership skill.",
+   "suggestedFix": "Give Jay’s direct greeting and question in the first item. For the ownership item, state the communicative goal in Persian and use a short English exchange or a picture of the bag to set the scene."
+  },
+  {
+   "id": "EN-A1-10",
+   "severity": "medium",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.intro.study.goals and en.a1.intro.study.production",
+   "problem": "Counting from one to ten is an explicit objective and can-do statement, but the practice only checks isolated numbers in age and quantity contexts. No task asks the learner to count a set or produce the sequence.",
+   "suggestedFix": "Add a short production task with a supplied set of objects or a picture and ask the learner to count aloud. Keep the age and origin practice."
+  },
+  {
+   "id": "EN-A1-11",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u2.json",
+   "location": "en.a1.family.study.listening.options.b",
+   "problem": "“At school” appears only as a distractor. Neither the lesson nor the grammar notes models it with its Persian meaning, so unfamiliarity with the phrase can make the correct option easier to identify.",
+   "suggestedFix": "Teach “at school” in a short translated example before testing it, or use place phrases already modeled in the lesson."
+  },
+  {
+   "id": "EN-A1-12",
+   "severity": "low",
+   "file": "drafts/en/bundle/a1/en.a1.u1.json",
+   "location": "en.a1.greeting.q4 and en.a1.intro.q4",
+   "problem": "The capitalized first token and punctuated last token reveal both endpoints. In the greeting item, this leaves only two middle tokens to arrange, making the exercise a weak check of question word order. The same token design appears in both Unit 2 reorder tasks.",
+   "suggestedFix": "Present punctuation separately and use neutral token casing where possible. Give a brief Persian meaning cue and check the target word order."
+  }
+ ]
+}

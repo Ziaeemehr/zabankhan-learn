@@ -1,0 +1,166 @@
+{
+  "units": [
+    {
+      "id": "en.a1.u1",
+      "level": "A1",
+      "titleFr": "Hello and Introductions",
+      "titleFa": "سلام و آشنایی",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/en.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u1.review.application",
+          "exercise": {
+            "id": "en.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Jay: Hello! How are you?",
+            "prompt": {
+              "fr": "What can you say?",
+              "fa": "چه می‌توانید بگویید؟"
+            },
+            "options": {
+              "a": "I am from Canada.",
+              "b": "I am fine, thanks.",
+              "c": "My name is Alex."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Hello! How are you?",
+            "feedback": {
+              "fa": "با این جمله می‌گویید حالتان خوب است و تشکر می‌کنید."
+            },
+            "distractorFeedback": {
+              "a": "با این جمله می‌گویید اهل کجا هستید. پرسش دربارهٔ حالتان است.",
+              "c": "با این جمله نامتان را می‌گویید. پرسش دربارهٔ حالتان است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u1.assessment.application",
+          "exercise": {
+            "id": "en.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Name: Ava\nCountry: Canada\nAge: 9\n\nName: Leo\nCountry: United States\nAge: 10",
+            "prompt": {
+              "fr": "What can Ava say?",
+              "fa": "کدام معرفی با کارت آوا جور است؟"
+            },
+            "options": {
+              "a": "My name is Ava. I am from Canada. I am nine years old.",
+              "b": "My name is Ava. I am from the United States. I am ten years old.",
+              "c": "My name is Leo. I am from Canada. I am nine years old."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Name: Ava\nCountry: Canada\nAge: 9",
+            "feedback": {
+              "fa": "نام آوا، کشور کانادا و سن نه سال هر سه با کارت آوا جور هستند."
+            },
+            "distractorFeedback": {
+              "b": "نام آوا درست است، اما کشور و سن در این معرفی از کارت لئو آمده‌اند.",
+              "c": "کشور و سن درست هستند، اما روی کارت نام «آوا» آمده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u2",
+      "level": "A1",
+      "titleFr": "Family and Everyday Objects",
+      "titleFa": "خانواده و وسایل روزمره",
+      "order": 2,
+      "cover": "family",
+      "file": "a1/en.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u2.review.application",
+          "exercise": {
+            "id": "en.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Ruby: I am Ruby. Ben is my brother. Eva is my sister. This is a photo of Eva.",
+            "prompt": {
+              "fr": "Who is this, Ruby?",
+              "fa": "روبی دربارهٔ فردی که در عکس است چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "This is my mother.",
+              "b": "This is my brother.",
+              "c": "This is my sister."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am Ruby. Ben is my brother. Eva is my sister. This is a photo of Eva.",
+            "feedback": {
+              "fa": "فردی که در عکس است اوا، خواهر روبی، است."
+            },
+            "distractorFeedback": {
+              "a": "فردی که در عکس است مادر روبی نیست؛ خواهر اوست.",
+              "b": "بن برادر روبی است، اما در عکس اوا را می‌بینیم."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u2.assessment.application",
+          "exercise": {
+            "id": "en.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن اینکه چیزی مال چه کسی است"
+            },
+            "stimulus": "Kim: That bag is on the chair.\nJay: This is my book.",
+            "prompt": {
+              "fr": "What can you ask?",
+              "fa": "می‌خواهید بدانید کیف روی صندلی مال چه کسی است. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Whose bag is that?",
+              "b": "Where is the bag?",
+              "c": "Whose book is this?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "That bag is on the chair.",
+            "feedback": {
+              "fa": "برای پرسیدن اینکه چیزی مال کیست، پرسش را با Whose شروع می‌کنید."
+            },
+            "distractorFeedback": {
+              "b": "این پرسش جای کیف را می‌پرسد. شما می‌خواهید بدانید کیف مال کیست.",
+              "c": "این پرسش دربارهٔ صاحب کتاب است. شما می‌خواهید دربارهٔ کیف بپرسید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}
