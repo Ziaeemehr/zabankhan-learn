@@ -1,0 +1,588 @@
+{
+  "unit": {
+    "id": "en.a1.u5",
+    "level": "A1",
+    "titleFr": "Directions and Getting Around",
+    "titleFa": "مسیر‌یابی و رفت‌وآمد",
+    "order": 5,
+    "cover": "directions",
+    "file": "a1/en.a1.u5.json",
+    "reviewQuestions": [
+      {
+        "id": "en.a1.u5.review.library",
+        "exercise": {
+          "id": "en.a1.u5.review.library",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "پیدا کردن کتابخانه با راهنمایی مسیر"
+          },
+          "stimulus": "Nina: Go straight and turn left. The library is next to the park.",
+          "prompt": {
+            "fr": "Where is the library?",
+            "fa": "کتابخانه کجاست؟"
+          },
+          "options": {
+            "a": "Next to the park",
+            "b": "Next to the station",
+            "c": "Behind the bus stop"
+          },
+          "acceptedOptionIds": [
+            "a"
+          ],
+          "evidence": "The library is next to the park.",
+          "feedback": {
+            "fa": "کتابخانه کنار پارک است."
+          },
+          "distractorFeedback": {
+            "b": "در راهنمایی، ایستگاه ذکر نشده است.",
+            "c": "در راهنمایی، ایستگاه اتوبوس ذکر نشده است."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ],
+    "assessmentQuestions": [
+      {
+        "id": "en.a1.u5.assessment.bus",
+        "exercise": {
+          "id": "en.a1.u5.assessment.bus",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "فهمیدن شمارهٔ اتوبوس"
+          },
+          "stimulus": "Driver: Take the number 12 bus. It stops near the library.",
+          "prompt": {
+            "fr": "Which bus goes near the library?",
+            "fa": "کدام اتوبوس نزدیک کتابخانه توقف می‌کند؟"
+          },
+          "options": {
+            "a": "Bus 10",
+            "b": "Bus 12",
+            "c": "Bus 20"
+          },
+          "acceptedOptionIds": [
+            "b"
+          ],
+          "evidence": "Take the number 12 bus.",
+          "feedback": {
+            "fa": "راننده می‌گوید سوار اتوبوس شمارهٔ ۱۲ شوید."
+          },
+          "distractorFeedback": {
+            "a": "راننده شمارهٔ ۱۰ را نمی‌گوید.",
+            "c": "راننده شمارهٔ ۲۰ را نمی‌گوید."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en.a1.u5.library",
+      "targetLanguage": "en",
+      "titleFr": "Finding the Library",
+      "objectiveFr": "Ask for and follow directions to the library on foot.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Excuse me. Where is the library?",
+          "persian": "ببخشید. کتابخانه کجاست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Go straight down this street.",
+          "persian": "در این خیابان مستقیم بروید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Do I turn left at the park?",
+          "persian": "کنار پارک به چپ بپیچم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "Yes. Turn left at the park.",
+          "persian": "بله. کنار پارک به چپ بپیچید."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "Is the library near the park?",
+          "persian": "کتابخانه نزدیک پارک است؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Yes, it is next to the park.",
+          "persian": "بله، کنار پارک است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "go straight",
+          "persian": "مستقیم بروید"
+        },
+        {
+          "french": "turn left",
+          "persian": "به چپ بپیچید"
+        },
+        {
+          "french": "street",
+          "persian": "خیابان"
+        },
+        {
+          "french": "next to",
+          "persian": "کنارِ"
+        }
+      ],
+      "usageNoteFa": "برای راهنمایی مسیر از دستورهای کوتاه مانند «Go straight» (مستقیم بروید) و «Turn left» (به چپ بپیچید) استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.u5.library.q1",
+          "exercise": {
+            "id": "en.a1.u5.library.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن محل کتابخانه"
+            },
+            "stimulus": "Maya: Is the library near the park?\nLeo: Yes, it is next to the park.",
+            "prompt": {
+              "fr": "Where is the library?",
+              "fa": "کتابخانه کجاست؟"
+            },
+            "options": {
+              "a": "Next to the park",
+              "b": "On the street",
+              "c": "At the bus stop"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "next to the park",
+            "feedback": {
+              "fa": "کتابخانه کنار پارک است."
+            },
+            "distractorFeedback": {
+              "b": "خیابان بخشی از مسیر است، اما محل کتابخانه نیست.",
+              "c": "ایستگاه اتوبوس در این گفت‌وگو نیامده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u5.library.q2",
+          "exercise": {
+            "id": "en.a1.u5.library.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شناختن دستور پیچیدن به چپ"
+            },
+            "stimulus": "Leo: Yes. Turn left at the park.",
+            "prompt": {
+              "fr": "What should Maya do at the park?",
+              "fa": "مایا باید کنار پارک چه‌کار کند؟"
+            },
+            "options": {
+              "a": "Turn right",
+              "b": "Turn left",
+              "c": "Go back"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Turn left at the park.",
+            "feedback": {
+              "fa": "باید کنار پارک به چپ بپیچد."
+            },
+            "distractorFeedback": {
+              "a": "راهنما می‌گوید به چپ بپیچد، نه راست.",
+              "c": "راهنما نمی‌گوید برگردد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u5.library.q3",
+          "exercise": {
+            "id": "en.a1.u5.library.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژهٔ پرسشی برای پرسیدن مکان"
+            },
+            "stimulus": "___ is the library?",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "Where",
+              "b": "When",
+              "c": "Who"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "is the library?",
+            "feedback": {
+              "fa": "برای پرسیدن مکان از Where استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "When برای پرسیدن زمان است.",
+              "c": "Who برای پرسیدن دربارهٔ یک شخص است."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u5.library.q4",
+          "reorder": {
+            "id": "en.a1.u5.library.q4",
+            "sentence": "Turn left at the park.",
+            "tokens": [
+              "at",
+              "the",
+              "park.",
+              "Turn",
+              "left"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "directions",
+      "grammarNoteIds": [
+        "imperatives",
+        "prepositions-place"
+      ],
+      "unitId": "en.a1.u5",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای راهنمایی مسیر از فعل امری استفاده کنید: «Go straight» یعنی مستقیم بروید و «Turn left» یعنی به چپ بپیچید.",
+          "examplesFr": [
+            "Go straight down this street.",
+            "Turn left at the park."
+          ],
+          "noteId": "imperatives"
+        },
+        {
+          "tipFa": "برای گفتن جای یک مکان می‌توانید از «next to» به معنی «کنارِ» استفاده کنید.",
+          "examplesFr": [
+            "The library is next to the park."
+          ],
+          "noteId": "prepositions-place"
+        }
+      ],
+      "resourceTags": [
+        "directions",
+        "walking"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for and follow directions to a place on foot."
+        ],
+        "goals": [
+          "ask_for_directions",
+          "follow_walking_directions"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask for directions to the library and explain how to get there on foot.",
+          "promptFa": "مسیر کتابخانه را بپرسید و توضیح دهید چگونه پیاده به آنجا بروید.",
+          "sampleAnswer": "Excuse me. Where is the library? Go straight down this street. Turn left at the park. The library is next to the park.",
+          "checklistFr": [
+            "Ask where the library is.",
+            "Give one direction.",
+            "Say where the library is."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Where is the library, and which way does Maya turn?",
+          "options": {
+            "a": "Next to the park; left",
+            "b": "Next to the station; right",
+            "c": "At the bus stop; left"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.u5.bus",
+      "targetLanguage": "en",
+      "titleFr": "Taking the Bus",
+      "objectiveFr": "Ask about a bus and get off near the library.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Excuse me. Does this bus go to the library?",
+          "persian": "ببخشید. این اتوبوس به کتابخانه می‌رود؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Driver",
+          "french": "No. Take the number 12 bus.",
+          "persian": "نه. سوار اتوبوس شمارهٔ ۱۲ شوید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "Where is the bus stop?",
+          "persian": "ایستگاه اتوبوس کجاست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Driver",
+          "french": "It is across from the station.",
+          "persian": "روبروی ایستگاه است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Do I get off near the library?",
+          "persian": "نزدیک کتابخانه پیاده شوم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Driver",
+          "french": "Yes. Get off at the library stop.",
+          "persian": "بله. در ایستگاه کتابخانه پیاده شوید."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bus stop",
+          "persian": "ایستگاه اتوبوس"
+        },
+        {
+          "french": "take the bus",
+          "persian": "سوار اتوبوس شدن"
+        },
+        {
+          "french": "across from",
+          "persian": "روبرویِ"
+        },
+        {
+          "french": "get off",
+          "persian": "پیاده شدن"
+        }
+      ],
+      "usageNoteFa": "برای سوار شدن می‌گوییم «take the bus» و برای پیاده شدن از اتوبوس می‌گوییم «get off».",
+      "questions": [
+        {
+          "id": "en.a1.u5.bus.q1",
+          "exercise": {
+            "id": "en.a1.u5.bus.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پیدا کردن شمارهٔ اتوبوس"
+            },
+            "stimulus": "Driver: No. Take the number 12 bus.",
+            "prompt": {
+              "fr": "Which bus should Nora take?",
+              "fa": "نورا باید سوار کدام اتوبوس شود؟"
+            },
+            "options": {
+              "a": "Number 10",
+              "b": "Number 12",
+              "c": "Number 20"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Take the number 12 bus.",
+            "feedback": {
+              "fa": "نورا باید سوار اتوبوس شمارهٔ ۱۲ شود."
+            },
+            "distractorFeedback": {
+              "a": "راننده شمارهٔ ۱۰ را نمی‌گوید.",
+              "c": "راننده شمارهٔ ۲۰ را نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u5.bus.q2",
+          "exercise": {
+            "id": "en.a1.u5.bus.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن محل ایستگاه اتوبوس"
+            },
+            "stimulus": "Nora: Where is the bus stop?\nDriver: It is across from the station.",
+            "prompt": {
+              "fr": "Where is the bus stop?",
+              "fa": "ایستگاه اتوبوس کجاست؟"
+            },
+            "options": {
+              "a": "Across from the station",
+              "b": "Next to the library",
+              "c": "At the park"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "across from the station",
+            "feedback": {
+              "fa": "ایستگاه اتوبوس روبروی ایستگاه است."
+            },
+            "distractorFeedback": {
+              "b": "راننده می‌گوید روبروی ایستگاه است.",
+              "c": "پارک در پاسخ راننده نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u5.bus.q3",
+          "exercise": {
+            "id": "en.a1.u5.bus.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافه در سؤال دربارهٔ مقصد اتوبوس"
+            },
+            "stimulus": "Does this bus go ___ the library?",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "to",
+              "b": "on",
+              "c": "under"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the library?",
+            "feedback": {
+              "fa": "برای گفتن مقصد می‌گوییم «go to the library»؛ به کتابخانه رفتن."
+            },
+            "distractorFeedback": {
+              "b": "on برای بیان مقصد در این جمله به کار نمی‌رود.",
+              "c": "under معنی «زیر» دارد و اینجا درست نیست."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u5.bus.q4",
+          "reorder": {
+            "id": "en.a1.u5.bus.q4",
+            "sentence": "Take the number 12 bus.",
+            "tokens": [
+              "number",
+              "12",
+              "bus.",
+              "Take",
+              "the"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "train_station",
+      "grammarNoteIds": [
+        "yes-no-questions",
+        "imperatives",
+        "prepositions-place"
+      ],
+      "unitId": "en.a1.u5",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن اینکه اتوبوس به جایی می‌رود، از «Does this bus go ...?» استفاده کنید.",
+          "examplesFr": [
+            "Does this bus go to the library?"
+          ],
+          "noteId": "yes-no-questions"
+        },
+        {
+          "tipFa": "برای گفتن مقصد از «to» استفاده کنید: «go to the library» یعنی به کتابخانه رفتن.",
+          "examplesFr": [
+            "Does this bus go to the library?"
+          ],
+          "noteId": "prepositions-place"
+        }
+      ],
+      "resourceTags": [
+        "directions",
+        "public_transport",
+        "bus"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask which bus to take and where to get off."
+        ],
+        "goals": [
+          "ask_about_bus_route",
+          "use_public_transport"
+        ],
+        "reviewOf": [
+          "en.a1.u5.library"
+        ],
+        "production": {
+          "promptFr": "Ask which bus goes to the library and where to get off.",
+          "promptFa": "بپرسید کدام اتوبوس به کتابخانه می‌رود و کجا باید پیاده شوید.",
+          "sampleAnswer": "Which bus goes to the library? Take the number 12 bus. Where do I get off? Get off at the library stop.",
+          "checklistFr": [
+            "Ask which bus to take.",
+            "Say which bus to take.",
+            "Ask where to get off.",
+            "Say where to get off."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Which bus should Nora take, and where should she get off?",
+          "options": {
+            "a": "Number 12; at the library stop",
+            "b": "Number 10; at the station",
+            "c": "Number 20; at the park"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

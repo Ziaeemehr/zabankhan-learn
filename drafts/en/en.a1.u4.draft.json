@@ -1,0 +1,582 @@
+{
+  "unit": {
+    "id": "en.a1.u4",
+    "level": "A1",
+    "titleFr": "Time and Daily Routines",
+    "titleFa": "زمان و برنامهٔ روزانه",
+    "order": 4,
+    "cover": "meeting",
+    "file": "a1/en.a1.u4.json",
+    "reviewQuestions": [
+      {
+        "id": "en.a1.u4.review.time",
+        "exercise": {
+          "id": "en.a1.u4.review.time",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "فهمیدن ساعت یک قرار"
+          },
+          "stimulus": "Nina: What time is the meeting?\nOmar: It is at nine o'clock.",
+          "prompt": {
+            "fr": "What time is the meeting?",
+            "fa": "جلسه چه ساعتی است؟"
+          },
+          "options": {
+            "a": "At eight o'clock",
+            "b": "At nine o'clock",
+            "c": "At ten o'clock"
+          },
+          "acceptedOptionIds": [
+            "b"
+          ],
+          "evidence": "It is at nine o'clock.",
+          "feedback": {
+            "fa": "عمر می‌گوید جلسه ساعت نه است."
+          },
+          "distractorFeedback": {
+            "a": "در گفت‌وگو ساعت هشت گفته نشده است.",
+            "c": "در گفت‌وگو ساعت ده گفته نشده است."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ],
+    "assessmentQuestions": [
+      {
+        "id": "en.a1.u4.assessment.routine",
+        "exercise": {
+          "id": "en.a1.u4.assessment.routine",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "فهمیدن برنامهٔ صبحگاهی"
+          },
+          "stimulus": "Maya: I get up at seven. Then I have breakfast.",
+          "prompt": {
+            "fr": "What does Maya do at seven?",
+            "fa": "مایا ساعت هفت چه‌کار می‌کند؟"
+          },
+          "options": {
+            "a": "She gets up",
+            "b": "She has lunch",
+            "c": "She goes to bed"
+          },
+          "acceptedOptionIds": [
+            "a"
+          ],
+          "evidence": "I get up at seven.",
+          "feedback": {
+            "fa": "مایا می‌گوید ساعت هفت بیدار می‌شود."
+          },
+          "distractorFeedback": {
+            "b": "مایا دربارهٔ صبحانه می‌گوید، نه ناهار.",
+            "c": "او نمی‌گوید ساعت هفت به رختخواب می‌رود."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en.a1.u4.time",
+      "targetLanguage": "en",
+      "titleFr": "Asking the Time",
+      "objectiveFr": "Ask and answer the time and say when a meeting starts.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lena",
+          "french": "Excuse me. What time is it?",
+          "persian": "ببخشید. ساعت چند است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "It is three o'clock.",
+          "persian": "ساعت سه است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lena",
+          "french": "Thank you. What time is the meeting?",
+          "persian": "ممنون. جلسه چه ساعتی است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "The meeting is at four o'clock.",
+          "persian": "جلسه ساعت چهار است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lena",
+          "french": "Great. See you at four.",
+          "persian": "عالی است. ساعت چهار می‌بینمت."
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "See you then!",
+          "persian": "پس تا ساعت چهار!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "What time is it?",
+          "persian": "ساعت چند است؟"
+        },
+        {
+          "french": "o'clock",
+          "persian": "ساعت (عدد کامل)"
+        },
+        {
+          "french": "meeting",
+          "persian": "جلسه"
+        },
+        {
+          "french": "See you then!",
+          "persian": "پس می‌بینمت!"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن ساعت بگویید «What time is it?». برای گفتن زمان یک برنامه از «at» استفاده کنید: «at four o'clock». ",
+      "questions": [
+        {
+          "id": "en.a1.u4.time.q1",
+          "exercise": {
+            "id": "en.a1.u4.time.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن ساعت جلسه"
+            },
+            "stimulus": "Sam: The meeting is at four o'clock.",
+            "prompt": {
+              "fr": "What time is the meeting?",
+              "fa": "جلسه چه ساعتی است؟"
+            },
+            "options": {
+              "a": "At three o'clock",
+              "b": "At four o'clock",
+              "c": "At five o'clock"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The meeting is at four o'clock.",
+            "feedback": {
+              "fa": "جلسه ساعت چهار است."
+            },
+            "distractorFeedback": {
+              "a": "سه، ساعت فعلی است؛ جلسه ساعت چهار است.",
+              "c": "در جمله ساعت پنج گفته نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u4.time.q2",
+          "exercise": {
+            "id": "en.a1.u4.time.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شناختن پرسش دربارهٔ ساعت"
+            },
+            "stimulus": "Lena: Excuse me. What time is it?",
+            "prompt": {
+              "fr": "What does Lena ask?",
+              "fa": "لنا چه چیزی می‌پرسد؟"
+            },
+            "options": {
+              "a": "The time",
+              "b": "The date",
+              "c": "The place"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "What time is it?",
+            "feedback": {
+              "fa": "لنا ساعت را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "b": "او دربارهٔ تاریخ نمی‌پرسد.",
+              "c": "او دربارهٔ مکان نمی‌پرسد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u4.time.q3",
+          "exercise": {
+            "id": "en.a1.u4.time.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافهٔ زمان"
+            },
+            "stimulus": "The meeting is ___ four o'clock.",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "at",
+              "b": "in",
+              "c": "on"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "four o'clock.",
+            "feedback": {
+              "fa": "برای ساعت مشخص از at استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "برای ساعت مشخص in به کار نمی‌رود.",
+              "c": "برای ساعت مشخص on به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u4.time.q4",
+          "reorder": {
+            "id": "en.a1.u4.time.q4",
+            "sentence": "What time is it?",
+            "tokens": [
+              "it?",
+              "time",
+              "What",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "wh-questions",
+        "be-verb",
+        "prepositions-time"
+      ],
+      "unitId": "en.a1.u4",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن ساعت از «What time is it?» استفاده کنید.",
+          "examplesFr": [
+            "What time is it?"
+          ],
+          "noteId": "wh-questions"
+        },
+        {
+          "tipFa": "برای ساعت مشخص از at استفاده کنید.",
+          "examplesFr": [
+            "The meeting is at four o'clock."
+          ],
+          "noteId": "prepositions-time"
+        }
+      ],
+      "resourceTags": [
+        "time",
+        "meeting"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask and tell the time."
+        ],
+        "goals": [
+          "ask_and_tell_time",
+          "say_meeting_time"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask a classmate the time and say when your meeting starts.",
+          "promptFa": "از هم‌کلاسی خود ساعت را بپرسید و بگویید جلسه‌تان چه ساعتی شروع می‌شود.",
+          "sampleAnswer": "What time is it? It is three o'clock. The meeting is at four.",
+          "checklistFr": [
+            "Ask what time it is.",
+            "Say an hour.",
+            "Say when the meeting is."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What time is the meeting?",
+          "options": {
+            "a": "At three o'clock",
+            "b": "At four o'clock",
+            "c": "At five o'clock"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a1.u4.routine",
+      "targetLanguage": "en",
+      "titleFr": "A Weekday Morning",
+      "objectiveFr": "Talk about a simple weekday routine.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "On weekdays, I get up at seven.",
+          "persian": "روزهای کاری، ساعت هفت بیدار می‌شوم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "What do you do next?",
+          "persian": "بعد از آن چه‌کار می‌کنی؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "I have breakfast at half past seven.",
+          "persian": "ساعت هفت و نیم صبحانه می‌خورم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "Do you walk to school?",
+          "persian": "پیاده به مدرسه می‌روی؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "Yes. I walk to school at eight.",
+          "persian": "بله. ساعت هشت پیاده به مدرسه می‌روم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Have a good day!",
+          "persian": "روز خوبی داشته باشی!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "weekday",
+          "persian": "روز کاری (دوشنبه تا جمعه)"
+        },
+        {
+          "french": "get up",
+          "persian": "از خواب بیدار شدن"
+        },
+        {
+          "french": "have breakfast",
+          "persian": "صبحانه خوردن"
+        },
+        {
+          "french": "walk to school",
+          "persian": "پیاده به مدرسه رفتن"
+        }
+      ],
+      "usageNoteFa": "برای گفتن کارهای روزمره از حال ساده استفاده کنید. در گفتار این درس، «at seven» زمان انجام کار را بیان می‌کند.",
+      "questions": [
+        {
+          "id": "en.a1.u4.routine.q1",
+          "exercise": {
+            "id": "en.a1.u4.routine.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن زمان بیدار شدن"
+            },
+            "stimulus": "Maya: On weekdays, I get up at seven.",
+            "prompt": {
+              "fr": "What time does Maya get up?",
+              "fa": "مایا چه ساعتی بیدار می‌شود؟"
+            },
+            "options": {
+              "a": "At six",
+              "b": "At seven",
+              "c": "At eight"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I get up at seven.",
+            "feedback": {
+              "fa": "مایا ساعت هفت بیدار می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "مایا ساعت شش نمی‌گوید.",
+              "c": "ساعت هشت زمان رفتن او به مدرسه است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u4.routine.q2",
+          "exercise": {
+            "id": "en.a1.u4.routine.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن راه رفتن به مدرسه"
+            },
+            "stimulus": "Maya: Yes. I walk to school at eight.",
+            "prompt": {
+              "fr": "How does Maya go to school?",
+              "fa": "مایا چگونه به مدرسه می‌رود؟"
+            },
+            "options": {
+              "a": "By bus",
+              "b": "By train",
+              "c": "On foot"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I walk to school at eight.",
+            "feedback": {
+              "fa": "مایا پیاده به مدرسه می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "مایا اتوبوس نمی‌گوید.",
+              "b": "مایا قطار نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u4.routine.q3",
+          "exercise": {
+            "id": "en.a1.u4.routine.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در حال ساده"
+            },
+            "stimulus": "I ___ breakfast at half past seven.",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "has",
+              "b": "have",
+              "c": "having"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "breakfast at half past seven.",
+            "feedback": {
+              "fa": "با I از have استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "has با he و she می‌آید، نه I.",
+              "c": "در این جمله به شکل سادهٔ have نیاز داریم."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u4.routine.q4",
+          "reorder": {
+            "id": "en.a1.u4.routine.q4",
+            "sentence": "I have breakfast at half past seven.",
+            "tokens": [
+              "breakfast",
+              "at",
+              "half",
+              "past",
+              "seven.",
+              "I",
+              "have"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "directions",
+      "grammarNoteIds": [
+        "present-simple",
+        "adverbs-of-frequency",
+        "prepositions-time"
+      ],
+      "unitId": "en.a1.u4",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای عادت‌های روزانه از حال ساده استفاده کنید.",
+          "examplesFr": [
+            "I get up at seven."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "برای بیان ساعت انجام کار از at استفاده کنید.",
+          "examplesFr": [
+            "I have breakfast at half past seven."
+          ],
+          "noteId": "prepositions-time"
+        }
+      ],
+      "resourceTags": [
+        "daily_routine",
+        "weekdays",
+        "school"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say a few things I do on a weekday."
+        ],
+        "goals": [
+          "describe_daily_routine"
+        ],
+        "reviewOf": [
+          "en.a1.u4.time"
+        ],
+        "production": {
+          "promptFr": "Say three things you do on a weekday and give the times.",
+          "promptFa": "سه کاری را که در یک روز کاری انجام می‌دهید همراه با ساعت آن‌ها بگویید.",
+          "sampleAnswer": "I get up at seven. I have breakfast at half past seven. I walk to school at eight.",
+          "checklistFr": [
+            "Name three weekday activities.",
+            "Give a time for each activity."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t3",
+            "t5"
+          ],
+          "promptFr": "What does Maya do at half past seven?",
+          "options": {
+            "a": "She gets up",
+            "b": "She has breakfast",
+            "c": "She walks to school"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

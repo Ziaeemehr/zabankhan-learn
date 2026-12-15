@@ -26,3 +26,13 @@ The revised unit passed the Python validator and the app's Android pack decoder
 in a temporary three-unit A1 v3 pack. The [review record](reviews/en.a1.u3-review.md)
 includes the final hashes and reviewer findings. External source checks and owner
 approval are pending. The Debug bundle still contains units 1–2 and audio is deferred.
+
+## Draft batch after the café unit
+
+- [Unit 4 — Time and Daily Routines](en.a1.u4.draft.json) covers asking the time and describing a weekday morning.
+- [Unit 5 — Directions and Getting Around](en.a1.u5.draft.json) covers finding the library and taking the bus.
+
+Luna drafted both units in separate low-effort runs. After edits, a temporary
+A1 v4 pack combining the pilot and drafts passed the Python validator and the app's Android
+pack decoder (5 units, 10 lessons, 50 exercises, 65 dialogue turns). Units 4–5
+await content review. Both reuse existing covers. Audio generation is deferred.
