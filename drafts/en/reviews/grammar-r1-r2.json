@@ -1,0 +1,547 @@
+{
+ "round1": {
+  "found": 68,
+  "applied": 56,
+  "rejected": [
+   3,
+   5,
+   9,
+   11,
+   12,
+   19,
+   28,
+   40,
+   41,
+   63,
+   66,
+   67
+  ],
+  "findings": [
+   {
+    "note": "be-verb",
+    "block": "structure",
+    "problem": "The pattern for I am lists only names and adjectives, excluding the age, origin, and location complements taught in the note.",
+    "fix": "Replace the first pattern with `I + am + ... (I am Sam. / I am fine. / I am nine. / I am from Canada.)`."
+   },
+   {
+    "note": "subject-pronouns",
+    "block": "summary",
+    "problem": "The description of it omits weather expressions, where Persian speakers may leave out the English subject. It also leaves unclear that they can refer to things.",
+    "fix": "Replace the paragraph with: «ضمیر فاعلی می‌تواند جای اسم فاعل بیاید: `I` من، `you` تو یا شما، `he` او (مرد)، `she` او (زن)، `it` برای یک چیز یا حیوان، `we` ما، و `they` برای چند نفر یا چند چیز. در جمله‌ای مثل `It is cold.` (هوا سرد است)، `it` به چیز خاصی اشاره نمی‌کند و در انگلیسی باید بیاید.»"
+   },
+   {
+    "note": "subject-pronouns",
+    "block": "more",
+    "problem": "The rule incorrectly limits he and she for animals to pets.",
+    "fix": "Replace the item with: «برای حیوان هم می‌توان از `he` یا `she` استفاده کرد، مثلاً وقتی می‌دانیم حیوان نر است یا ماده. اگر جنسیتش را ندانیم یا برایمان مهم نباشد، معمولاً `it` به کار می‌بریم.»"
+   },
+   {
+    "note": "subject-pronouns",
+    "block": "infographic",
+    "problem": "The singular column omits singular they even though the note explicitly teaches it.",
+    "fix": "In the row labeled `دیگران`, replace the singular cell with `he / she / it\nهمچنین they برای یک نفر، مثلاً وقتی جنسیت او مشخص نیست`."
+   },
+   {
+    "note": "a-an",
+    "block": "usage",
+    "problem": "The note teaches how to choose a or an but misses a common Persian-speaker error, leaving out the article before a singular job noun.",
+    "fix": "Add: «برای گفتن شغل، پیش از اسمِ مفردِ شغل معمولاً `a` یا `an` می‌آید. برای «من معلمم» بگویید `I am a teacher.` عبارت `I am teacher.` نادرست است.»"
+   },
+   {
+    "note": "plural-s",
+    "block": "summary",
+    "problem": "The opening rule refers to nouns generally, although this counting and pluralization rule applies to countable nouns.",
+    "fix": "Replace the paragraph with: «برای جمع بستن بیشتر اسم‌های شمردنی، `s` را به آخر اسم اضافه کنید. برای مثال، `book` (کتاب) به `books` (کتاب‌ها) تبدیل می‌شود. در شمارش، بعد از عددهای صحیح بزرگ‌تر از یک، اسم شمردنی به‌شکل جمع می‌آید.»"
+   },
+   {
+    "note": "plural-s",
+    "block": "usage",
+    "problem": "The instruction lists final z under the -es rule without showing that some words also double the z, inviting spellings such as quizes.",
+    "fix": "After the sentence listing the endings, add: «در بعضی اسم‌های پایان‌یافته به `z`، مثل `quiz` (آزمون کوتاه)، `z` هم دو بار نوشته می‌شود: `quizzes` (آزمون‌های کوتاه).»"
+   },
+   {
+    "note": "this-that",
+    "block": "mistake",
+    "problem": "The example covers agreement but misses using this or that with plural nouns. Persian uses the same این and آن before singular and plural nouns.",
+    "fix": "Keep the current example and append to `why`: «در فارسی هم «این کتاب» داریم و هم «این کتاب‌ها»، اما در انگلیسی برای جمعِ نزدیک از `these` و برای جمعِ دور از `those` استفاده کنید: `these books` (این کتاب‌ها)، `those books` (آن کتاب‌ها). برای «این‌ها کتاب‌های من هستند» بگویید `These are my books.`»"
+   },
+   {
+    "note": "possessive-adjectives",
+    "block": "summary",
+    "problem": "The list of possessive adjectives omits its, leaving no possessive form for it.",
+    "fix": "Insert «`its` برای یک چیز یا حیوان،» immediately after «`her` او (زن)،». Add: «مثلاً `its tail` یعنی «دمش» و می‌تواند به دم یک حیوان اشاره کند.»"
+   },
+   {
+    "note": "possessive-adjectives",
+    "block": "mistake",
+    "problem": "The correction covers using I instead of my but misses placing the possessor after the noun, as in Persian کیف من.",
+    "fix": "Append to `why`: «در فارسی در «کیف من»، «من» بعد از «کیف» می‌آید. در انگلیسی `my` را قبل از `bag` بیاورید: `my bag`. عبارت `bag my` نادرست است.»"
+   },
+   {
+    "note": "yes-no-questions",
+    "block": "structure",
+    "problem": "The short-answer pattern does not explain that the verb stays uncontracted in affirmative short answers.",
+    "fix": "Append to the paragraph: «در پاسخ کوتاهِ مثبت، شکل کامل فعل را بنویسید یا بگویید: `Yes, I am.` شکل `Yes, I'm.` به‌عنوان پاسخ کامل نادرست است.»"
+   },
+   {
+    "note": "yes-no-questions",
+    "block": "mistake",
+    "problem": "The mistake example tests agreement rather than the lesson's main challenge for Persian speakers, who can ask a yes-or-no question without changing statement order.",
+    "fix": "Set `wrong` to `You are Sam? (as the default question form)` and keep `right` as `Are you Sam?`. Replace `why` with: «در فارسی می‌توان «شما سَم هستید» را با تغییر آهنگ جمله به پرسش تبدیل کرد. شکل معمولِ این پرسش در انگلیسی `Are you Sam?` است. در گفت‌وگوی غیررسمی، `You are Sam?` هم برای گرفتن تأیید یا نشان دادن تعجب ممکن است.»"
+   },
+   {
+    "note": "wh-questions",
+    "block": "mistake",
+    "problem": "The correction explains inversion but misses leaving where in the position where کجا occurs in the Persian question.",
+    "fix": "Append to `why`: «در «شما اهل کجا هستید؟»، «کجا» بعد از فاعل می‌آید. در پرسش معمول انگلیسی، `where` را اول بیاورید: `Where are you from?` شکل `You are from where?` بیشتر برای پرسیدن دوباره یا نشان دادن تعجب به کار می‌رود.»"
+   },
+   {
+    "note": "be-negatives-questions",
+    "block": "structure",
+    "problem": "The negative pattern omits the complement and can be read as a complete sentence pattern.",
+    "fix": "Replace the first pattern with `subject + am / is / are + not + adjective / noun phrase / place expression`."
+   },
+   {
+    "note": "articles-the-zero",
+    "block": "summary",
+    "problem": "The rule for a and an assumes there is a specific thing whose identity the listener does not know yet. It does not cover requests like “I need a pen,” where any suitable pen will do.",
+    "fix": "Replace the summary with `پیش از اسم مفردِ قابل‌شمارش، وقتی برای شنونده مشخص نیست کدام مورد را می‌گوییم یا فرقی ندارد کدام مورد باشد، از a یا an استفاده می‌کنیم. وقتی شنونده می‌تواند تشخیص دهد منظور کدام شخص، چیز یا مقدار است، از the استفاده می‌کنیم. برای صحبت کلی دربارهٔ اسم‌های جمع یا غیرقابل‌شمارش معمولاً حرف تعریف نمی‌آوریم.` Format `a`, `an`, and `the` as inline code."
+   },
+   {
+    "note": "articles-the-zero",
+    "block": "more",
+    "problem": "The note gives a zero-article example but omits the common learner error of adding the when talking about a whole category.",
+    "fix": "Add `برای گفتن «من سگ‌ها را دوست دارم» به معنی کلی، بگویید I like dogs. جملهٔ I like the dogs. یعنی سگ‌های مشخصی را دوست دارم، مثلاً سگ‌هایی که هر دو می‌شناسیم.` Format both English sentences as inline code."
+   },
+   {
+    "note": "irregular-plurals",
+    "block": "structure",
+    "problem": "The blanket statement about plural verb forms suggests that every verb changes with a plural subject. The rule being illustrated applies specifically to is and are.",
+    "fix": "Replace the structure text with `با فاعل مفرد می‌گوییم The child is here. (بچه اینجاست.) با فاعل جمع می‌گوییم The children are here. (بچه‌ها اینجا هستند.)` Format both English sentences as inline code."
+   },
+   {
+    "note": "irregular-plurals",
+    "block": "mistake",
+    "problem": "The correction covers childs but misses the common Persian transfer error of keeping the noun singular after a number, as in two child.",
+    "fix": "Replace `why` with `در فارسی بعد از عدد می‌گوییم «دو بچه». در انگلیسی بعد از two باید شکل جمع را بیاوریم. جمع child می‌شود children، پس می‌گوییم two children.` Format `two`, `child`, `children`, and `two children` as inline code."
+   },
+   {
+    "note": "object-pronouns",
+    "block": "summary",
+    "problem": "Defining an object as someone or something affected by the verb conflicts with the note’s own know and see examples.",
+    "fix": "Replace the summary with `ضمیر مفعولی می‌تواند جای اسمِ شخص یا چیز را در نقش مفعول بگیرد یا بعد از حرف اضافه بیاید. در I know Sara. (سارا را می‌شناسم.)، Sara مفعول است و می‌توانیم به‌جای آن بگوییم her. ضمیرهای مفعولی me، you، him، her، it، us و them هستند.` Format the English sentence, names, and pronouns as inline code."
+   },
+   {
+    "note": "object-pronouns",
+    "block": "more",
+    "problem": "The note omits a common Persian transfer error: dropping an object pronoun when the referent is already understood, even when the English verb requires an object in that sentence.",
+    "fix": "Add `در فارسی وقتی معلوم است دربارهٔ چه چیزی حرف می‌زنیم، می‌توانیم بگوییم «بگذار اینجا». در انگلیسی در این جمله باید مفعول put را بیاوریم: Put it here. (آن را اینجا بگذار.)` Format `put` and `Put it here.` as inline code."
+   },
+   {
+    "note": "possessive-s",
+    "block": "mistake",
+    "problem": "The correction fixes Persian word order but does not explain why the disappears. A learner could apply the stated rule and produce “This is Tom’s the book.”",
+    "fix": "Replace `why` with `در فارسی می‌گوییم «کتاب تام». در انگلیسی اول Tom’s و بعد book می‌آید. چون Tom’s مشخص می‌کند کدام کتاب را می‌گوییم، در این عبارت پیش از book حرف تعریف نمی‌آوریم: This is Tom’s book. (این کتاب تام است.)` Format the English words and sentence as inline code."
+   },
+   {
+    "note": "there-is-are",
+    "block": "structure",
+    "problem": "The singular patterns appear to allow a bare singular countable noun, and the explanation leaves Persian speakers to infer whether existential there means «آنجا».",
+    "fix": "Replace the four patterns with `There is + a/an + singular countable noun`, `There is + uncountable noun phrase`, `There are + plural noun phrase`, `Is there + a/an + singular countable noun?`, `Is there + uncountable noun phrase?`, and `Are there + plural noun phrase?`. Replace the structure text with `در این ساخت، there برای بیان وجود به کار می‌رود. اگر بخواهیم مکان را بگوییم، آن را جداگانه می‌آوریم: There’s a bag here. (اینجا یک کیف هست.) در این مثال، here یعنی «اینجا».` Format the English words and sentence as inline code."
+   },
+   {
+    "note": "present-simple",
+    "block": "structure",
+    "problem": "The spelling guidance presents an incomplete list of -es endings. Common verbs such as miss and pass need -es too.",
+    "fix": "Replace the first sentence of the structure text with `برای بعضی پایان‌ها، از جمله -s، -sh، -ch، -x و -z، معمولاً -es اضافه می‌کنیم: miss → misses، wash → washes، watch → watches، fix → fixes و buzz → buzzes.` Format the endings and verb pairs as inline code."
+   },
+   {
+    "note": "present-simple",
+    "block": "more",
+    "problem": "The note covers a missing third-person ending but omits the common Persian transfer error of dropping the subject because the verb ending signals the person.",
+    "fix": "Add `در فارسی می‌توانیم بگوییم «هر روز پیاده به مدرسه می‌روم» و «من» را حذف کنیم. در جملهٔ خبری انگلیسی فاعل را بیاورید: I walk to school every day.` Format the English sentence as inline code."
+   },
+   {
+    "note": "present-simple-neg-questions",
+    "block": "more",
+    "problem": "The do/does question rule and the Where example leave learners without guidance for ordinary questions where the question word is itself the subject.",
+    "fix": "Add `اگر who خودش فاعلِ پرسش باشد، در پرسش معمولی از do یا does استفاده نمی‌کنیم: Who lives here? (چه کسی اینجا زندگی می‌کند؟)` Format `who`, `do`, `does`, and `Who lives here?` as inline code."
+   },
+   {
+    "note": "adverbs-of-frequency",
+    "block": "usage",
+    "problem": "The Persian translation teaches «بیدار شدن» for `get up`, which means getting out of bed in this example.",
+    "fix": "Replace the first usage item with «برای گفتن عادت‌ها: `I usually get up at seven.` (معمولاً ساعت هفت از تخت بلند می‌شوم.)»"
+   },
+   {
+    "note": "adverbs-of-frequency",
+    "block": "structure",
+    "problem": "The statement pattern with `be` omits the complement shown in the examples, and the only `How often` pattern may lead learners to add `do` or `does` to questions with `be`. The translation of `eat outside` can also suggest eating away from home, while the English means eating outdoors.",
+    "fix": "Change the second pattern to `subject + am / is / are + frequency adverb + complement`. Add `How often + am / is / are + subject + complement?` and the example `How often are you late?` (هر چند وقت یک‌بار دیر می‌کنی؟). Replace the example with initial `sometimes` with `Sometimes we eat in the garden.` (گاهی در باغ غذا می‌خوریم.)"
+   },
+   {
+    "note": "can-cant",
+    "block": "more",
+    "problem": "The short answers use `you` without a question to establish who is answering. Learners may copy `Yes, you can` when answering `Can you ...?` about themselves.",
+    "fix": "Replace the short-answer item with «در جواب کوتاه، ضمیر را از دید پاسخ‌دهنده انتخاب کنید: `Can you swim?` → `Yes, I can.` / `No, I can't.` و `Can I sit here?` → `Yes, you can.` / `No, you can't.`»"
+   },
+   {
+    "note": "imperatives",
+    "block": "more",
+    "problem": "`Can we go now?` can be a request for permission or a suggestion. The note presents it only as a polite suggestion without supplying context.",
+    "fix": "Replace the second item with «پرسش `Can we go now?` (می‌توانیم الان برویم؟) بسته به موقعیت می‌تواند درخواست اجازه یا پیشنهاد باشد. با `Let's go now.` (بیا الان برویم.) مستقیم پیشنهاد می‌دهیم.»"
+   },
+   {
+    "note": "present-continuous",
+    "block": "structure",
+    "problem": "The note tells learners to include the auxiliary but never demonstrates the common omission of `am`, `is`, or `are` before an `-ing` form.",
+    "fix": "Replace «فعل کمکی را هم بیاورید.» with «`am`، `is` یا `are` را حذف نکنید: `I reading a book.` نادرست است. درست: `I am reading a book.` (دارم کتاب می‌خوانم.)»"
+   },
+   {
+    "note": "present-continuous",
+    "block": "ex4",
+    "problem": "The Persian translation can readily be read as a general habit, obscuring the ongoing meaning of the English negative in an introductory tense example.",
+    "fix": "Set `fa` to «الان تلویزیون تماشا نمی‌کنیم.»"
+   },
+   {
+    "note": "prepositions-place",
+    "block": "structure",
+    "problem": "The explanation lists only nouns and noun phrases. For beginners who have not learned that a pronoun can function as a noun phrase, this leaves out a common form and the object pronoun learners need after a preposition.",
+    "fix": "Replace the structure text with «بعد از حرف اضافه می‌توان اسم، گروه اسمی یا ضمیر مفعولی آورد: `between the bank and the shop` (بین بانک و مغازه)، `next to me` (کنار من). بعد از حرف اضافه `me` می‌آید، نه `I`.»"
+   },
+   {
+    "note": "prepositions-time",
+    "block": "more",
+    "problem": "The two fixed examples do not show that the same omission applies when `next`, `last`, `this`, or `every` appears before a day. Learners can overapply the earlier `on + day` rule and write `on next Monday`.",
+    "fix": "Replace the second item with «وقتی عبارت زمان با `next`، `last`، `this` یا `every` شروع می‌شود، معمولاً قبل از آن `at`، `on` یا `in` نمی‌آوریم: `See you next Monday.` (دوشنبهٔ آینده می‌بینمت.) همین الگو را در `last week`، `this morning` و `every day` هم داریم.»"
+   },
+   {
+    "note": "some-any",
+    "block": "ex1",
+    "problem": "The opening A1 example introduces the irregular past form `bought` even though the same use of `some` can be demonstrated with an A1 present-tense form.",
+    "fix": "Set `en` to `I have some apples.`, `fa` to «چند سیب دارم.» and `highlights` to `[[7,11]]`."
+   },
+   {
+    "note": "countable-uncountable",
+    "block": "structure",
+    "problem": "`number + plural countable noun` incorrectly covers `one`. The note also misses the common Persian transfer error of keeping the noun singular after numbers such as two and three.",
+    "fix": "Replace `number + plural countable noun` with two patterns, `one + singular countable noun` and `two / three / ... + plural countable noun`. Add «در فارسی می‌گوییم «سه تخم‌مرغ»، اما در انگلیسی بعد از `three` اسم جمع می‌آید: `three eggs`. بعد از `one`، اسم مفرد است: `one egg`.»"
+   },
+   {
+    "note": "countable-uncountable",
+    "block": "more",
+    "problem": "The note demonstrates `a/an` but misses bare singular count nouns in ordinary sentences, a common transfer error because Persian can say «من ماشین دارم» without an article.",
+    "fix": "Add «اسم مفردِ قابل‌شمارش معمولاً در جمله تنها نمی‌آید. برای «من ماشین دارم» بگویید `I have a car.` شکل `I have car.` نادرست است.»"
+   },
+   {
+    "note": "much-many-a-lot-of",
+    "block": "structure",
+    "problem": "`How much / How many + noun + question` leaves out the countability distinction within the question pattern and can suggest appending a complete question after an object phrase that has already moved to the front.",
+    "fix": "Replace the last pattern with `How much + uncountable noun + rest of the question?` and `How many + plural countable noun + rest of the question?`. Add «در `How many eggs do we need?`، عبارت `how many eggs` اول سؤال می‌آید و `eggs` را دوباره بعد از `need` نمی‌آوریم.»"
+   },
+   {
+    "note": "like-ing",
+    "block": "ex3",
+    "problem": "بیدار شدن یعنی wake up، اما get up در این مثال یعنی از رختخواب بلند شدن.",
+    "fix": "مقدار fa را به «از اینکه صبح زود از رختخواب بلند شویم متنفریم.» تغییر دهید."
+   },
+   {
+    "note": "comparatives-superlatives-basic",
+    "block": "structure",
+    "problem": "دو الگوی تفضیلی به than ختم می‌شوند و نشان نمی‌دهند که بعد از آن باید طرف دوم مقایسه بیاید. همچنین روشن نیست که می‌توان صفت تفضیلی را به‌تنهایی به کار برد.",
+    "fix": "دو الگوی اول را به `short adjective + -er (+ than + person or thing)` و `more + longer adjective (+ than + person or thing)` تغییر دهید. جملهٔ اول توضیح را با «وقتی طرف دوم مقایسه را می‌گویید، پیش از آن `than` بیاورید. در فارسی اینجا «از» می‌گوییم، اما در انگلیسی `from` نمی‌آوریم: `Ben is taller than Sam.` (بن از سَم قدبلندتر است.) اگر طرف دوم از گفت‌وگو معلوم باشد، می‌توانید آن را نگویید: `Ben is taller.` (بن قدبلندتر است.)» جایگزین کنید."
+   },
+   {
+    "note": "past-simple-be",
+    "block": "usage",
+    "problem": "مثال سن شکل درست را نشان می‌دهد، اما جلوی ترجمهٔ لفظی «شش سال داشتم» با had را نمی‌گیرد.",
+    "fix": "آیتم سن را با «برای گفتن سن از `was` یا `were` استفاده کنید: `I was six.` (شش سالم بود.) حتی اگر در فارسی بگویید «شش سال داشتم»، برای بیان سن در انگلیسی از `had` استفاده نکنید.» جایگزین کنید."
+   },
+   {
+    "note": "would-like",
+    "block": "more",
+    "problem": "درس تفاوت بین علاقه به یک فعالیت و خواستن انجام آن را نشان نمی‌دهد. هر دو ممکن است در فارسی با «دوست دارم» بیان شوند.",
+    "fix": "این آیتم را اضافه کنید: «`I like swimming.` یعنی «از شنا کردن خوشم می‌آید.» `I'd like to swim.` یعنی «دلم می‌خواهد شنا کنم.» برای بیان خواسته با `I'd like`، اگر بعدش فعل می‌آید، از `to` و شکل پایهٔ فعل استفاده کنید.»"
+   },
+   {
+    "note": "dates-time-numbers",
+    "block": "structure",
+    "problem": "الگوی ساعت و دقیقه نشان نمی‌دهد که در خوانش عددیِ ساعت‌هایی مثل 9:05 باید صفرِ دقیقه را هم خواند.",
+    "fix": "این بند را اضافه کنید: «برای دقیقه‌های ۰۱ تا ۰۹، در خوانش عددی صفر را `oh` می‌خوانیم: `It's nine oh five.` (ساعت نه و پنج دقیقه است.)»"
+   },
+   {
+    "note": "past-simple-neg-questions",
+    "block": "structure",
+    "problem": "الگوی پرسش با کلمهٔ پرسشی شرط کاربرد did را نمی‌گوید. توضیح پایانی فقط who را مثال می‌زند، در حالی که این نکته برای پرسش‌های فاعلی با what هم صدق می‌کند.",
+    "fix": "الگوی سوم را به `question word (not the subject) + did + subject + base verb?` تغییر دهید. این توضیح را اضافه کنید: «اگر بخش پرسشی خودش فاعل باشد، در سؤال معمولی `did` نمی‌آوریم و فعل اصلی به شکل گذشته می‌آید: `Who called you?` (چه کسی به تو زنگ زد؟) و `What happened?` (چه اتفاقی افتاد؟)» آیتم پایانی بخش `more` دربارهٔ `who` را حذف کنید."
+   },
+   {
+    "note": "past-continuous",
+    "block": "ex2",
+    "problem": "«باران شروع شد» در این جمله ترجمهٔ طبیعیِ it started to rain نیست.",
+    "fix": "مقدار fa را به «داشتیم بازی می‌کردیم که باران گرفت.» تغییر دهید."
+   },
+   {
+    "note": "past-continuous",
+    "block": "mistake",
+    "problem": "توضیح فقط جا انداختن ‎-ing را پوشش می‌دهد. فارسی می‌تواند استمرار را با «می‌ـ» بیان کند، اما در این ساخت انگلیسی حذف was یا were هم جمله را نادرست می‌کند.",
+    "fix": "این جمله را به انتهای why اضافه کنید: «در فارسی «می‌خواندم» می‌تواند کاری را نشان دهد که در جریان بود. در انگلیسی، `was` یا `were` را هم بیاورید: `I was reading.` (داشتم می‌خواندم.) شکل `I reading.` نادرست است.»"
+   },
+   {
+    "note": "present-perfect-basics",
+    "block": "titleFa",
+    "problem": "The title treats the English present perfect and Persian ماضی نقلی as interchangeable. An ongoing situation such as `She has lived here since May` is normally translated into Persian with a present-tense verb.",
+    "fix": "Set `titleFa` to `حال کامل در انگلیسی`."
+   },
+   {
+    "note": "present-perfect-basics",
+    "block": "more",
+    "problem": "The note gives the `for` and `since` rule but misses a likely transfer error. Persian uses the present tense in «از ماه مه اینجا زندگی می‌کند», which can lead learners to write `She lives here since May`.",
+    "fix": "Replace the second item with: `for` با مدت و `since` با زمان شروع می‌آید: `for two years` (به مدت دو سال)، `since May` (از ماه مه). برای وضعیتی که از گذشته تا حال ادامه دارد، در فارسی معمولاً از فعل حال استفاده می‌کنیم. در انگلیسی بگویید `She has lived here since May.` (او از ماه مه اینجا زندگی می‌کند.) شکل `She lives here since May.` در این معنی نادرست است."
+   },
+   {
+    "note": "ever-never-already-yet",
+    "block": "usage",
+    "problem": "Glossing `already` as «قبلاً» without qualification can make learners use it for any past experience. In this example, it marks that eating is complete by the time it matters.",
+    "fix": "Replace the second item with: `already` نشان می‌دهد کاری تا این لحظه انجام شده و گاهی زودتر از انتظار انجام شده است: `I've already eaten, thanks.` (ممنون، غذا خورده‌ام.)"
+   },
+   {
+    "note": "ever-never-already-yet",
+    "block": "ex3",
+    "problem": "The Persian translation drops the meaning of the highlighted word `already`.",
+    "fix": "Set `fa` to `مینا تا همین حالا هم رفته است.`"
+   },
+   {
+    "note": "be-going-to",
+    "block": "usage",
+    "problem": "The Persian translation of the cloud example can read as if rain is already falling, which obscures the future prediction.",
+    "fix": "Replace the second item with: برای پیش‌بینی از روی نشانه: `Look at the clouds. It's going to rain.` (به ابرها نگاه کن. مثل اینکه قرار است باران ببارد.)"
+   },
+   {
+    "note": "comparatives-superlatives-full",
+    "block": "more",
+    "problem": "Describing `not as … as` as generic inequality hides the direction of the comparison. `My room isn't as big as yours` means my room is smaller.",
+    "fix": "Replace the first item with: ساخت `not as … as` نشان می‌دهد که ویژگی در مورد اول کمتر است: `My room isn't as big as yours.` (اتاق من از اتاق تو کوچک‌تر است.)"
+   },
+   {
+    "note": "have-to-must",
+    "block": "summary",
+    "problem": "The gloss reduces `mustn't` to formal prohibition. It can also express a strong instruction or reminder, as in `You mustn't forget your passport`.",
+    "fix": "Replace the summary with: `have to` و `must` هر دو می‌توانند الزام را بیان کنند. `don't have to` یعنی کاری لازم نیست. `mustn't` یعنی حتماً باید از انجام کاری خودداری کرد و در قانون یا دستور می‌تواند ممنوعیت را بیان کند."
+   },
+   {
+    "note": "first-conditional",
+    "block": "structure",
+    "problem": "Both patterns leave the subject of the `if` clause implicit while spelling out the result clause's subject. This makes the template misleading for Persian speakers, who can omit subject pronouns in Persian.",
+    "fix": "Set `patterns` to `[\"if + subject + present-simple verb, subject + will + base verb\", \"subject + will + base verb + if + subject + present-simple verb\"]`."
+   },
+   {
+    "note": "first-conditional",
+    "block": "more",
+    "problem": "The rule for negating the `if` clause omits `be`. As written, it can lead learners to use `don't` or `doesn't` with `be`.",
+    "fix": "Replace the first item with: برای منفی کردن فعل‌هایی مثل `study` در بخش شرط، از `don't` یا `doesn't` با شکل پایهٔ فعل استفاده کنید. اگر فعل شرط `be` است، `not` را بعد از `am`، `is` یا `are` بیاورید: `If she isn't ready, we'll wait.` (اگر آماده نباشد، صبر می‌کنیم.) برای منفی کردن نتیجه، `won't` می‌آید."
+   },
+   {
+    "note": "adverbs-of-manner",
+    "block": "more",
+    "problem": "The note introduces `hard` as an exception to `-ly` but misses the predictable confusion with `hardly`, which changes the meaning substantially.",
+    "fix": "Replace the first item with: بعضی قیدها `-ly` نمی‌گیرند. در `She runs fast.` (او تند می‌دود.)، قید `fast` است. در `She works hard.` (او سخت کار می‌کند.)، `hard` یعنی «با تلاش زیاد». `hardly` یعنی «تقریباً اصلاً»: `She hardly works.` (او تقریباً اصلاً کار نمی‌کند.)"
+   },
+   {
+    "note": "too-enough",
+    "block": "structure",
+    "problem": "The patterns and placement rule omit adverbs. Learners may miss forms such as `early enough` or put `enough` before the adverb.",
+    "fix": "Replace the first two patterns with `too + adjective/adverb (+ to + base verb)` and `adjective/adverb + enough (+ to + base verb)`. Replace the explanation with «`too` قبل از صفت یا قید می‌آید، مثل `too fast` (بیش از حد سریع). `enough` بعد از صفت یا قید و قبل از اسم می‌آید، مثل `big enough` (به‌اندازهٔ کافی بزرگ)، `early enough` (به‌اندازهٔ کافی زود) و `enough food` (غذای کافی).»"
+   },
+   {
+    "note": "too-enough",
+    "block": "ex4",
+    "problem": "Without context, `to see` leaves learners to infer how the speaker's height affects what they can see.",
+    "fix": "Set `en` to `I'm not tall enough to see over the wall.`, `fa` to «قدم آن‌قدر بلند نیست که بتوانم آن طرف دیوار را ببینم.» and `highlights` to [[4,19]]."
+   },
+   {
+    "note": "relative-clauses",
+    "block": "structure",
+    "problem": "The object-relative pattern combines all three relative words after `noun`, so learners could infer that `who` can refer to things and `which` to people in this pattern.",
+    "fix": "Replace `noun + (who / which / that) + subject + verb` with two patterns: `person + (who / that) + subject + verb` and `thing + (which / that) + subject + verb`."
+   },
+   {
+    "note": "gerund-infinitive",
+    "block": "more",
+    "problem": "The note models only same-subject `want to`. It leaves out the common Persian-transfer error `I want that you come`, based on «می‌خواهم (که) بیایی».",
+    "fix": "Add «اگر می‌خواهیم شخص دیگری کاری انجام دهد، بعد از `want` اول اسم یا ضمیر مفعولی، بعد `to` و شکل سادهٔ فعل می‌آید. برای «می‌خواهم بیایی» بگویید `I want you to come.` شکل `I want that you come.` در این کاربرد درست نیست.»"
+   },
+   {
+    "note": "phrasal-verbs",
+    "block": "more",
+    "problem": "The base-form rule explicitly lists `do` and `did` but omits `does`, where learners are likely to retain third-person `-s` on the main verb.",
+    "fix": "Replace the second item with «در سؤال و نفی با `do`، `does` یا `did`، بخش فعلی به شکل ساده می‌آید. `Does she look after him?` (آیا او از او مراقبت می‌کند؟) و `Did you turn it off?` (خاموشش کردی؟)»"
+   },
+   {
+    "note": "reflexive-pronouns",
+    "block": "usage",
+    "problem": "“Find the subject to choose the pronoun” can sound like an instruction to choose any object pronoun from the subject. Learners need the same-person test to distinguish forms such as `me` and `myself`.",
+    "fix": "Replace the first item with «اگر فاعل و مفعول به یک نفر یا یک چیز اشاره کنند، شکل ضمیر انعکاسی را بر اساس فاعل انتخاب کنید. `I hurt myself.` (به خودم آسیب زدم.) اگر فاعل و مفعول متفاوت باشند، از ضمیر مفعولی معمولی استفاده کنید. `She hurt me.` (او به من آسیب زد.)»"
+   },
+   {
+    "note": "possessive-pronouns",
+    "block": "more",
+    "problem": "The note omits a common spelling error. Learners may add a possessive apostrophe to `yours`, `hers`, `ours` or `theirs` by analogy with possessive `’s`.",
+    "fix": "Add «`yours`، `hers`، `ours` و `theirs` بدون آپاستروف نوشته می‌شوند. شکل `your's` نادرست است. درست: `This book is yours.` (این کتاب مال توست.)»"
+   },
+   {
+    "note": "possessive-pronouns",
+    "block": "ex5",
+    "problem": "`Theirs` has no antecedent in the standalone example, so learners cannot tell which noun phrase it replaces.",
+    "fix": "Set `en` to `Our house is near the school. Theirs is next to the park.`, `fa` to «خانهٔ ما نزدیک مدرسه است. خانهٔ آن‌ها کنار پارک است.» and `highlights` to [[30,36]]."
+   },
+   {
+    "note": "quantifiers",
+    "block": "more",
+    "problem": "The Persian translation can be read as a request for the number of chairs. `Do we have a few chairs?` asks whether a small number is available.",
+    "fix": "Replace the first item with «`Do we have a few chairs?` یعنی «آیا چند تا صندلی داریم؟» و جوابش بله یا نه است. اگر می‌خواهید تعداد صندلی‌ها را بدانید، بپرسید `How many chairs do we have?` (چند تا صندلی داریم؟)»"
+   },
+   {
+    "note": "used-to",
+    "block": "structure",
+    "problem": "The comparison covers only one-off events. Learners may infer that the past simple cannot also describe past habits, or miss that `used to` signals a change.",
+    "fix": "Replace the explanation with «بعد از `used to` شکل سادهٔ فعل می‌آید. برای یک اتفاق مشخص که فقط یک بار افتاد، از گذشتهٔ ساده استفاده کنید. `I called her yesterday.` (دیروز به او زنگ زدم.) گذشتهٔ ساده می‌تواند عادت گذشته را هم بیان کند. `I walked to school every day.` (هر روز پیاده به مدرسه می‌رفتم.) با `I used to walk to school every day.` می‌رسانیم که حالا دیگر این عادت را نداریم.»"
+   },
+   {
+    "note": "passive-intro",
+    "block": "structure",
+    "problem": "The negative pattern omits the subject, and both patterns use bare `be` without showing which forms learners should put in a sentence.",
+    "fix": "Replace the third pattern with `subject + (am / is / are / was / were) + not + past participle` and the fourth with `(am / is / are / was / were) + subject + past participle?`."
+   },
+   {
+    "note": "passive-intro",
+    "block": "ex4",
+    "problem": "`The windows weren't closed last night` can describe a state as well as an action. The Persian translation gives only the action reading, and the ambiguity weakens the negative passive example.",
+    "fix": "Set `en` to `The invitations weren't sent yesterday.`, `fa` to «دعوت‌نامه‌ها دیروز فرستاده نشدند.» and `highlights` to [[16,28]]."
+   },
+   {
+    "note": "passive-intro",
+    "block": "more",
+    "problem": "`Were the doors locked?` can ask about the state of the doors or the action of locking them. The Persian gloss teaches only the action reading.",
+    "fix": "Replace the second item with «در سؤال، شکل مناسب `be` قبل از فاعل می‌آید. `Was the email sent yesterday?` (آیا ایمیل دیروز فرستاده شد؟)»"
+   }
+  ]
+ },
+ "round2": {
+  "found": 385,
+  "applied": "terminology normalization + 3 index titles only; remaining ~370 judged subjective style rewrites/noise, not applied",
+  "terms": {
+   "subject pronoun": [
+    "ضمیر فاعلی",
+    "ضمیرهای فاعلی"
+   ],
+   "object pronoun": [
+    "ضمیر مفعولی",
+    "ضمیر مفعولی معمولی",
+    "ضمیرهای مفعولی"
+   ],
+   "possessive adjective": [
+    "صفت",
+    "صفت ملکی"
+   ],
+   "possessive pronoun": [
+    "ضمیر ملکی",
+    "ضمیرهای ملکی"
+   ],
+   "auxiliary verb": [],
+   "simple past": [
+    "گذشته ساده",
+    "گذشتهٔ ساده"
+   ],
+   "present perfect": [
+    "حال کامل",
+    "ماضی نقلی"
+   ],
+   "countable noun": [
+    "اسم جمعِ قابل‌شمارش",
+    "اسم شمارشی",
+    "اسم شمردنی",
+    "اسم قابل‌شمارش",
+    "اسم مفردِ قابل‌شمارش",
+    "اسم‌های قابل‌شمارش",
+    "قابل شمارش",
+    "قابل‌شمارش"
+   ],
+   "uncountable noun": [
+    "اسم غیرشمارشی",
+    "اسم غیرقابل‌شمارش",
+    "غیرقابل شمارش",
+    "غیرقابل‌شمارش"
+   ],
+   "adverb of frequency": [
+    "قید تکرار",
+    "قیدهای تکرار"
+   ],
+   "article": [
+    "حرف تعریف",
+    "حرف تعریف انگلیسی",
+    "حرف تعریف معین",
+    "حرف تعریف نامعین"
+   ],
+   "base verb form": [
+    "شکل ساده",
+    "شکل سادهٔ فعل",
+    "شکل پایه",
+    "شکل پایهٔ فعل",
+    "فعل پایه"
+   ]
+  },
+  "index_findings": [
+   {
+    "where": "grammar-en-index.json / a1-foundations / be / titleFa",
+    "problem": "«فعل بودن» reads like a reference to the Persian verb and does not identify the English form learners will see.",
+    "fix": "فعل «be» (بودن)"
+   },
+   {
+    "where": "grammar-en-index.json / a1-foundations / questions / titleFa",
+    "problem": "«پرسش‌سازی» sounds stiff and is broader than the two notes, both of which teach questions with «be».",
+    "fix": "ساختن پرسش با فعل «be»"
+   },
+   {
+    "where": "grammar-en-index.json / a1-present / ability-and-instructions / titleFa",
+    "problem": "The title leaves out permission, one of the two uses taught in can-cant. «دستور دادن» also reads more naturally here than «بیان دستور».",
+    "fix": "بیان توانایی و اجازه، دستور دادن و پیشنهاد دادن"
+   },
+   {
+    "where": "grammar-en-index.json / a1-place-and-quantity / time-and-numbers / titleFa",
+    "problem": "«زمان» is broad. This branch teaches telling time, and its own note title already uses «ساعت».",
+    "fix": "عددها، تاریخ و ساعت"
+   },
+   {
+    "where": "grammar-en-index.json / a1-place-and-quantity / quantity / titleFa",
+    "problem": "The repeated «و» makes the heading hard to scan, and «مقدار» alone leaves out the explicit distinction between quantity and number taught with much and many.",
+    "fix": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش، مقدار و تعداد"
+   },
+   {
+    "where": "grammar-en-index.json / a1-place-and-quantity / children",
+    "problem": "there-is-are uses countability to explain the choice between there is and there are before countable-uncountable introduces the distinction. All 54 note IDs resolve, each appears once, and every note matches its section’s A1 or A2 level.",
+    "fix": "Order the branches time-and-numbers → quantity → place. Update the section’s titleFa to «۳. زمان، مقدار و مکان در سطح آ۱» and mirror that order in titleEn."
+   },
+   {
+    "where": "grammar-en-index.json / a1-comparisons-and-past / titleFa",
+    "problem": "«گذشته» is broader than the past-simple lessons in this section, and «درخواست مؤدبانه» leaves out polite offers.",
+    "fix": "۴. مقایسه، گذشتهٔ ساده و درخواست‌ها و پیشنهادهای مؤدبانه در سطح آ۱"
+   },
+   {
+    "where": "grammar-en-index.json / a2-sentence-expansion / modifiers / titleFa",
+    "problem": "«چگونگی انجام کار» describes the concept but drops the term «قیدهای حالت» used in the corresponding lesson title.",
+    "fix": "مقایسه، مقدار و تعداد، و قیدهای حالت"
+   },
+   {
+    "where": "grammar-en-index.json / a2-sentence-expansion / verb-patterns / titleFa",
+    "problem": "«ساخت‌های فعلی» is too broad for the lesson on choosing the form of a second verb. «افعال عبارتی» also differs from «فعل‌های عبارتی» in the corresponding note title.",
+    "fix": "الگوهای ترکیب فعل‌ها و فعل‌های عبارتی"
+   },
+   {
+    "where": "grammar-en-index.json / a2-sentence-expansion / clauses-and-passive / titleFa",
+    "problem": "The branch uses «بندهای موصولی» while the note calls the same construction «جمله‌های موصولی».",
+    "fix": "جمله‌های موصولی و ساخت مجهول"
+   }
+  ]
+ }
+}
