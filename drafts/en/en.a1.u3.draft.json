@@ -1,0 +1,582 @@
+{
+  "unit": {
+    "id": "en.a1.u3",
+    "level": "A1",
+    "titleFr": "At a Café",
+    "titleFa": "در کافه",
+    "order": 3,
+    "cover": "cafe",
+    "file": "a1/en.a1.u3.json",
+    "reviewQuestions": [
+      {
+        "id": "en.a1.u3.review.order",
+        "exercise": {
+          "id": "en.a1.u3.review.order",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "سفارش دادن در کافه"
+          },
+          "stimulus": "Alex: Can I have a coffee and a cookie, please?\nServer: Sure.",
+          "prompt": {
+            "fr": "What does Alex order?",
+            "fa": "الکس چه چیزی سفارش می‌دهد؟"
+          },
+          "options": {
+            "a": "Tea and a sandwich",
+            "b": "Coffee and a cookie",
+            "c": "Coffee and a cake"
+          },
+          "acceptedOptionIds": [
+            "b"
+          ],
+          "evidence": "Can I have a coffee and a cookie, please?",
+          "feedback": {
+            "fa": "الکس یک قهوه و یک کلوچه سفارش می‌دهد."
+          },
+          "distractorFeedback": {
+            "a": "در جملهٔ الکس کلمه‌های coffee و cookie آمده‌اند. او چای و ساندویچ سفارش نمی‌دهد.",
+            "c": "الکس کلوچه می‌خواهد، نه کیک."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ],
+    "assessmentQuestions": [
+      {
+        "id": "en.a1.u3.assessment.payment",
+        "exercise": {
+          "id": "en.a1.u3.assessment.payment",
+          "revision": 1,
+          "level": "A1",
+          "targetLanguage": "en",
+          "objective": {
+            "fa": "فهمیدن مبلغ و پرداخت"
+          },
+          "stimulus": "Server: That is six dollars, please.\nMia: Here you go. Ten dollars.",
+          "prompt": {
+            "fr": "How much does the order cost?",
+            "fa": "قیمت سفارش چقدر است؟"
+          },
+          "options": {
+            "a": "Four dollars",
+            "b": "Six dollars",
+            "c": "Eight dollars"
+          },
+          "acceptedOptionIds": [
+            "b"
+          ],
+          "evidence": "That is six dollars, please.",
+          "feedback": {
+            "fa": "فروشنده می‌گوید قیمت سفارش شش دلار است."
+          },
+          "distractorFeedback": {
+            "a": "گارسون مبلغ چهار دلار را نمی‌گوید.",
+            "c": "گارسون مبلغ هشت دلار را نمی‌گوید."
+          }
+        },
+        "skill": "comprehension"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "en.a1.u3.ordering",
+      "targetLanguage": "en",
+      "titleFr": "A Drink and a Snack",
+      "objectiveFr": "Order a drink and a snack at a café.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Alex",
+          "french": "Hi. Can I have a coffee, please?",
+          "persian": "سلام. می‌شود یک قهوه به من بدهید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Server",
+          "french": "Sure. Would you like a small or large coffee?",
+          "persian": "حتماً. قهوهٔ کوچک می‌خواهید یا بزرگ؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Alex",
+          "french": "A small coffee, please. And a cookie.",
+          "persian": "یک قهوهٔ کوچک لطفاً. و یک کلوچه."
+        },
+        {
+          "id": "t4",
+          "speaker": "Server",
+          "french": "Anything else?",
+          "persian": "چیز دیگری هم می‌خواهید؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Alex",
+          "french": "No, that's all. Thanks.",
+          "persian": "نه، همین کافی است. ممنون."
+        },
+        {
+          "id": "t6",
+          "speaker": "Server",
+          "french": "You're welcome.",
+          "persian": "خواهش می‌کنم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "coffee",
+          "persian": "قهوه"
+        },
+        {
+          "french": "cookie",
+          "persian": "کلوچه"
+        },
+        {
+          "french": "small",
+          "persian": "کوچک"
+        },
+        {
+          "french": "large",
+          "persian": "بزرگ"
+        },
+        {
+          "french": "Anything else?",
+          "persian": "چیز دیگری هم می‌خواهید؟"
+        }
+      ],
+      "usageNoteFa": "برای سفارش مؤدبانه می‌توانید بگویید «Can I have ..., please?» یعنی «می‌شود ... به من بدهید؟».",
+      "questions": [
+        {
+          "id": "en.a1.u3.ordering.q1",
+          "exercise": {
+            "id": "en.a1.u3.ordering.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن سفارش الکس"
+            },
+            "stimulus": "Alex: A small coffee, please. And a cookie.",
+            "prompt": {
+              "fr": "What does Alex want?",
+              "fa": "الکس چه می‌خواهد؟"
+            },
+            "options": {
+              "a": "A large coffee and a cookie",
+              "b": "A small coffee and a cookie",
+              "c": "A small coffee and a cake"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "A small coffee, please. And a cookie.",
+            "feedback": {
+              "fa": "الکس یک قهوهٔ کوچک و یک کلوچه می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "الکس قهوهٔ کوچک می‌خواهد، نه بزرگ.",
+              "c": "الکس کلوچه می‌خواهد، نه کیک."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u3.ordering.q2",
+          "exercise": {
+            "id": "en.a1.u3.ordering.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست مؤدبانه با Can I have را شناختن"
+            },
+            "stimulus": "Alex: Can I have a coffee, please?",
+            "prompt": {
+              "fr": "What does Alex ask for in this sentence?",
+              "fa": "الکس در این جمله چه چیزی می‌خواهد؟"
+            },
+            "options": {
+              "a": "A coffee",
+              "b": "A cookie",
+              "c": "A large tea"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Can I have a coffee, please?",
+            "feedback": {
+              "fa": "الکس یک قهوه می‌خواهد."
+            },
+            "distractorFeedback": {
+              "b": "در این جمله الکس قهوه می‌خواهد. کلوچه را در جملهٔ دیگری سفارش می‌دهد.",
+              "c": "الکس چای بزرگ نمی‌خواهد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u3.ordering.q3",
+          "exercise": {
+            "id": "en.a1.u3.ordering.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف تعریف برای یک نوشیدنی"
+            },
+            "stimulus": "Can I have ___ coffee, please?",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "جای خالی را با گزینهٔ درست پر کنید."
+            },
+            "options": {
+              "a": "a",
+              "b": "an",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "coffee, please?",
+            "feedback": {
+              "fa": "اینجا a coffee یعنی یک فنجان یا یک وعده قهوه. برای خودِ قهوه به‌طور کلی نیازی به a نیست."
+            },
+            "distractorFeedback": {
+              "b": "coffee با صدای همخوان آغاز می‌شود؛ اینجا a به کار می‌رود.",
+              "c": "are فعل است و پیش از coffee نمی‌آید."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u3.ordering.q4",
+          "reorder": {
+            "id": "en.a1.u3.ordering.q4",
+            "sentence": "Can I have a coffee, please?",
+            "tokens": [
+              "please?",
+              "a",
+              "Can",
+              "coffee,",
+              "I",
+              "have"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "cafe",
+      "grammarNoteIds": [
+        "a-an",
+        "can-cant"
+      ],
+      "unitId": "en.a1.u3",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست مؤدبانه از «Can I have ..., please?» استفاده کنید.",
+          "examplesFr": [
+            "Can I have a coffee, please?"
+          ],
+          "noteId": "can-cant"
+        },
+        {
+          "tipFa": "برای سفارش یک فنجان می‌توان گفت a coffee. وقتی از قهوه به‌طور کلی حرف می‌زنیم، آن را بدون a می‌آوریم.",
+          "examplesFr": [
+            "Can I have a coffee, please?",
+            "I like coffee."
+          ],
+          "noteId": "a-an"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "cafe"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can order a drink and a snack."
+        ],
+        "goals": [
+          "order_food_and_drink"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Order a drink and a snack at a café.",
+          "promptFa": "در کافه یک نوشیدنی و یک خوراکی سفارش دهید.",
+          "sampleAnswer": "Can I have a cup of tea and a cookie, please?",
+          "checklistFr": [
+            "Ask for a drink.",
+            "Ask for a snack.",
+            "Say please."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3"
+          ],
+          "promptFr": "What does Alex order?",
+          "options": {
+            "a": "A small coffee and a cookie",
+            "b": "A large coffee and a cookie",
+            "c": "A small coffee and a sandwich"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.u3.price",
+      "targetLanguage": "en",
+      "titleFr": "The Price and Payment",
+      "objectiveFr": "Ask about a price and pay at a café.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Mia",
+          "french": "Excuse me. How much is it?",
+          "persian": "ببخشید، قیمتش چقدر است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Server",
+          "french": "That is six dollars, please.",
+          "persian": "شش دلار می‌شود."
+        },
+        {
+          "id": "t3",
+          "speaker": "Mia",
+          "french": "Here you go. Ten dollars.",
+          "persian": "بفرمایید. ده دلار."
+        },
+        {
+          "id": "t4",
+          "speaker": "Server",
+          "french": "Thank you. Here's your change.",
+          "persian": "ممنون. این هم بقیهٔ پولتان."
+        },
+        {
+          "id": "t5",
+          "speaker": "Mia",
+          "french": "Thanks. Have a nice day!",
+          "persian": "ممنون. روز خوبی داشته باشید!"
+        },
+        {
+          "id": "t6",
+          "speaker": "Server",
+          "french": "You too!",
+          "persian": "شما هم همین‌طور!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "How much is ...?",
+          "persian": "... چند است؟"
+        },
+        {
+          "french": "dollar",
+          "persian": "دلار"
+        },
+        {
+          "french": "Here you go.",
+          "persian": "بفرمایید."
+        },
+        {
+          "french": "change",
+          "persian": "بقیهٔ پول"
+        },
+        {
+          "french": "Have a nice day!",
+          "persian": "روز خوبی داشته باشید!"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن قیمت بگویید «How much is ...?» و هنگام دادن پول می‌توانید بگویید «Here you go.»",
+      "questions": [
+        {
+          "id": "en.a1.u3.price.q1",
+          "exercise": {
+            "id": "en.a1.u3.price.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن قیمت سفارش"
+            },
+            "stimulus": "Server: That is six dollars, please.",
+            "prompt": {
+              "fr": "How much is it?",
+              "fa": "مبلغ چقدر است؟"
+            },
+            "options": {
+              "a": "Four dollars",
+              "b": "Six dollars",
+              "c": "Seven dollars"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "That is six dollars, please.",
+            "feedback": {
+              "fa": "مبلغ شش دلار است."
+            },
+            "distractorFeedback": {
+              "a": "گارسون چهار دلار نمی‌گوید.",
+              "c": "گارسون هفت دلار نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u3.price.q2",
+          "exercise": {
+            "id": "en.a1.u3.price.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "عبارت پرسیدن قیمت را شناختن"
+            },
+            "stimulus": "Mia: Excuse me. How much is it?",
+            "prompt": {
+              "fr": "What does Mia want to know?",
+              "fa": "میا می‌خواهد چه چیزی را بداند؟"
+            },
+            "options": {
+              "a": "The price",
+              "b": "The age",
+              "c": "The place"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "How much is it?",
+            "feedback": {
+              "fa": "میا با «How much is it?» قیمت را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "b": "برای پرسیدن سن معمولاً از «How old» استفاده می‌کنیم.",
+              "c": "برای پرسیدن مکان از «Where» استفاده می‌کنیم."
+            }
+          }
+        },
+        {
+          "id": "en.a1.u3.price.q3",
+          "exercise": {
+            "id": "en.a1.u3.price.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب فعل درست برای بیان قیمت"
+            },
+            "stimulus": "That ___ six dollars, please.",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "are",
+              "b": "is",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "six dollars, please.",
+            "feedback": {
+              "fa": "برای گفتن مبلغ از «That is» یا صورت کوتاه «That's» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در این جمله فاعل مفرد That است و are مناسب نیست.",
+              "c": "am با I می‌آید، نه That."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "en.a1.u3.price.q4",
+          "reorder": {
+            "id": "en.a1.u3.price.q4",
+            "sentence": "How much is it?",
+            "tokens": [
+              "it?",
+              "much",
+              "How",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "cafe",
+      "grammarNoteIds": [
+        "wh-questions",
+        "be-verb"
+      ],
+      "unitId": "en.a1.u3",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن قیمت از «How much is ...?» استفاده کنید.",
+          "examplesFr": [
+            "How much is the coffee?"
+          ],
+          "noteId": "wh-questions"
+        }
+      ],
+      "resourceTags": [
+        "money",
+        "cafe"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask how much something costs and pay."
+        ],
+        "goals": [
+          "ask_about_price",
+          "pay_for_food"
+        ],
+        "reviewOf": [
+          "en.a1.u3.ordering"
+        ],
+        "production": {
+          "promptFr": "Ask the price of a drink and snack, then pay.",
+          "promptFa": "قیمت یک نوشیدنی و خوراکی را بپرسید و سپس پول را پرداخت کنید.",
+          "sampleAnswer": "Can I have a cup of tea and a cookie, please? How much is that? Here you go.",
+          "checklistFr": [
+            "Name the drink and the snack.",
+            "Ask the price.",
+            "Say Here you go when you hand over the money."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3"
+          ],
+          "promptFr": "What is the price, and how much cash does Mia hand over?",
+          "options": {
+            "a": "Six dollars; she gives ten.",
+            "b": "Ten dollars; she gives ten.",
+            "c": "Six dollars; she gives six."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}
