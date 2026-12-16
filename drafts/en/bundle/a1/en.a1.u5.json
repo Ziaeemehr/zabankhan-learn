@@ -1,0 +1,548 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.what-time",
+      "targetLanguage": "en",
+      "titleFr": "Asking the Time",
+      "objectiveFr": "Ask and answer about the time and simple daily activities.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nina",
+          "french": "Excuse me. What time is it?",
+          "persian": "ببخشید، ساعت چند است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "It is seven o'clock.",
+          "persian": "ساعت هفت است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nina",
+          "french": "Thank you. I get up at seven.",
+          "persian": "ممنون. ساعت هفت بیدار می‌شوم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "What time do you have breakfast?",
+          "persian": "چه ساعتی صبحانه می‌خوری؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nina",
+          "french": "I have breakfast at eight.",
+          "persian": "ساعت هشت صبحانه می‌خورم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "Do you work in the morning?",
+          "persian": "صبح کار می‌کنی؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Nina",
+          "french": "No, I don't. I study in the morning.",
+          "persian": "نه، کار نمی‌کنم. صبح درس می‌خوانم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "Have a nice day!",
+          "persian": "روز خوبی داشته باشی!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "get up",
+          "persian": "بیدار شدن"
+        },
+        {
+          "french": "seven o'clock",
+          "persian": "ساعت هفت"
+        },
+        {
+          "french": "breakfast",
+          "persian": "صبحانه"
+        },
+        {
+          "french": "morning",
+          "persian": "صبح"
+        },
+        {
+          "french": "study",
+          "persian": "درس خواندن"
+        }
+      ],
+      "usageNoteFa": "برای گفتن ساعت دقیق از «at» استفاده کنید: «at seven». برای بخشی از روز می‌گوییم «in the morning».",
+      "questions": [
+        {
+          "id": "en.a1.what-time.q1",
+          "exercise": {
+            "id": "en.a1.what-time.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن ساعت"
+            },
+            "stimulus": "Nina: What time is it?\nBen: It is seven o'clock.",
+            "prompt": {
+              "fr": "What time is it?",
+              "fa": "ساعت چند است؟"
+            },
+            "options": {
+              "a": "Eight o'clock",
+              "b": "Seven o'clock",
+              "c": "Ten o'clock"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is seven o'clock.",
+            "feedback": {
+              "fa": "ساعت هفت است."
+            },
+            "distractorFeedback": {
+              "c": "ساعت ده در این گفت‌وگو گفته نشده است.",
+              "a": "نینا ساعت هشت صبحانه می‌خورد؛ ساعت فعلی هفت است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.what-time.q2",
+          "exercise": {
+            "id": "en.a1.what-time.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن زمان صبحانه"
+            },
+            "stimulus": "Ben: What time do you have breakfast?\nNina: I have breakfast at eight.",
+            "prompt": {
+              "fr": "What time does Nina have breakfast?",
+              "fa": "نینا چه ساعتی صبحانه می‌خورد؟"
+            },
+            "options": {
+              "a": "At seven",
+              "b": "In the morning",
+              "c": "At eight"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I have breakfast at eight.",
+            "feedback": {
+              "fa": "نینا ساعت هشت صبحانه می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "نینا ساعت هفت بیدار می‌شود؛ صبحانه را ساعت هشت می‌خورد.",
+              "b": "نینا صبح صبحانه می‌خورد، اما ساعت دقیق آن هشت است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.what-time.q3",
+          "exercise": {
+            "id": "en.a1.what-time.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافهٔ درست برای ساعت"
+            },
+            "stimulus": "I have breakfast ___ eight.",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "at",
+              "b": "in",
+              "c": "on"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have breakfast ___ eight.",
+            "feedback": {
+              "fa": "برای گفتن ساعت دقیق از «at» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«In» را در «in the morning» به کار می‌بریم؛ برای ساعت هشت «at» می‌آید.",
+              "c": "برای روزهای هفته از «on» استفاده می‌کنیم؛ برای ساعت هشت «at» می‌آید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.what-time.q4",
+          "reorder": {
+            "id": "en.a1.what-time.q4",
+            "sentence": "I get up at seven.",
+            "tokens": [
+              "I",
+              "get",
+              "at",
+              "up",
+              "seven."
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "wh-questions",
+        "present-simple",
+        "present-simple-neg-questions",
+        "prepositions-time",
+        "dates-time-numbers"
+      ],
+      "unitId": "en.a1.u5",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن ساعت می‌گوییم «What time is it?»",
+          "examplesFr": [
+            "What time is it?",
+            "What time do you have breakfast?"
+          ],
+          "noteId": "wh-questions"
+        },
+        {
+          "tipFa": "برای گفتن ساعت دقیق، «at» را به کار می‌بریم.",
+          "examplesFr": [
+            "at seven",
+            "at eight"
+          ],
+          "noteId": "prepositions-time"
+        }
+      ],
+      "resourceTags": [
+        "time",
+        "daily-routine"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask and tell the time in simple everyday situations."
+        ],
+        "goals": [
+          "ask_time",
+          "tell_time",
+          "talk_about_daily_routine"
+        ],
+        "reviewOf": [
+          "en.a1.daily-routine"
+        ],
+        "production": {
+          "promptFr": "Ask someone the time. Tell them when you get up and have breakfast.",
+          "promptFa": "ساعت را بپرسید. بگویید چه ساعتی بیدار می‌شوید و صبحانه می‌خورید.",
+          "sampleAnswer": "What time is it? I get up at seven. I have breakfast at eight.",
+          "checklistFr": [
+            "Ask what time it is.",
+            "Say one daily activity and its time.",
+            "Use at with a clock time."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t2",
+            "t5"
+          ],
+          "promptFr": "What time does Nina have breakfast?",
+          "options": {
+            "a": "At eight",
+            "b": "At seven",
+            "c": "At ten"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.days-and-plans",
+      "targetLanguage": "en",
+      "titleFr": "Days and Simple Plans",
+      "objectiveFr": "Name days and make simple plans with a friend.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Zoe",
+          "french": "What day is it today?",
+          "persian": "امروز چه روزی است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Rob",
+          "french": "It is Friday.",
+          "persian": "جمعه است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Zoe",
+          "french": "Are you free on Saturday?",
+          "persian": "شنبه وقت داری؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Rob",
+          "french": "Yes, I am free.",
+          "persian": "بله، وقت دارم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Zoe",
+          "french": "Would you like to go to the park?",
+          "persian": "دوست داری به پارک برویم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Rob",
+          "french": "Yes, that sounds good.",
+          "persian": "بله، خوب است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Zoe",
+          "french": "Let's meet on Saturday at ten in the morning.",
+          "persian": "بیایید شنبه ساعت ده صبح همدیگر را ببینیم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Rob",
+          "french": "Great. See you on Saturday!",
+          "persian": "عالی است. شنبه می‌بینمت!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "today",
+          "persian": "امروز"
+        },
+        {
+          "french": "Friday",
+          "persian": "جمعه"
+        },
+        {
+          "french": "Saturday",
+          "persian": "شنبه"
+        },
+        {
+          "french": "free",
+          "persian": "وقت آزاد"
+        },
+        {
+          "french": "park",
+          "persian": "پارک"
+        }
+      ],
+      "usageNoteFa": "برای روزهای هفته معمولاً از «on» استفاده می‌کنیم: «on Saturday». برای گفتن ساعت دقیق از «at» و برای بخشی از روز از «in» استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.days-and-plans.q1",
+          "exercise": {
+            "id": "en.a1.days-and-plans.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن روز امروز"
+            },
+            "stimulus": "Zoe: What day is it today?\nRob: It is Friday.",
+            "prompt": {
+              "fr": "What day is it today?",
+              "fa": "امروز چه روزی است؟"
+            },
+            "options": {
+              "a": "Saturday",
+              "b": "Sunday",
+              "c": "Friday"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is Friday.",
+            "feedback": {
+              "fa": "راب می‌گوید امروز جمعه است."
+            },
+            "distractorFeedback": {
+              "a": "قرار آن‌ها برای شنبه است؛ امروز جمعه است.",
+              "b": "در گفت‌وگو گفته می‌شود امروز جمعه است، نه یکشنبه."
+            }
+          }
+        },
+        {
+          "id": "en.a1.days-and-plans.q2",
+          "exercise": {
+            "id": "en.a1.days-and-plans.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن روز قرار"
+            },
+            "stimulus": "Zoe: Are you free on Saturday?\nRob: Yes, I am free.",
+            "prompt": {
+              "fr": "When is the plan?",
+              "fa": "قرار برای چه روزی است؟"
+            },
+            "options": {
+              "a": "On Saturday",
+              "b": "On Friday",
+              "c": "On Sunday"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Are you free on Saturday?",
+            "feedback": {
+              "fa": "زوئی برای شنبه پیشنهاد قرار می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "جمعه روز امروز است؛ قرار برای شنبه پیشنهاد می‌شود.",
+              "c": "در گفت‌وگو روز یکشنبه مطرح نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.days-and-plans.q3",
+          "exercise": {
+            "id": "en.a1.days-and-plans.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافهٔ درست برای روز"
+            },
+            "stimulus": "Let's meet ___ Saturday",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "at",
+              "b": "on",
+              "c": "in"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Let's meet",
+            "feedback": {
+              "fa": "برای روزهای هفته از «on» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«At» برای زمان دقیق، مثل ساعت ده، می‌آید؛ برای روز از «on» استفاده کنید.",
+              "c": "«In» را با بخشی از روز مثل «in the morning» به کار می‌بریم؛ برای روز از «on» استفاده کنید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.days-and-plans.q4",
+          "reorder": {
+            "id": "en.a1.days-and-plans.q4",
+            "sentence": "Would you like to go to the park?",
+            "tokens": [
+              "go",
+              "like",
+              "to",
+              "park?",
+              "you",
+              "to",
+              "the",
+              "Would"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "wh-questions",
+        "be-verb",
+        "prepositions-time",
+        "would-like",
+        "dates-time-numbers"
+      ],
+      "unitId": "en.a1.u5",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن روز می‌گوییم «What day is it today?»",
+          "examplesFr": [
+            "What day is it today?"
+          ],
+          "noteId": "wh-questions"
+        },
+        {
+          "tipFa": "برای روزهای هفته از «on» استفاده کنید و برای ساعت دقیق از «at».",
+          "examplesFr": [
+            "on Saturday",
+            "at ten"
+          ],
+          "noteId": "prepositions-time"
+        }
+      ],
+      "resourceTags": [
+        "days",
+        "plans",
+        "social-invitations"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say what day it is and make a simple plan with a friend."
+        ],
+        "goals": [
+          "name_days",
+          "invite_someone",
+          "make_a_plan"
+        ],
+        "reviewOf": [
+          "en.a1.daily-routine"
+        ],
+        "production": {
+          "promptFr": "Ask a friend what day it is. Invite them to the park and suggest a day and time.",
+          "promptFa": "از دوستی بپرسید امروز چه روزی است. او را به پارک دعوت کنید و روز و ساعت پیشنهاد دهید.",
+          "sampleAnswer": "What day is it today? Would you like to go to the park on Saturday? Let's meet at ten.",
+          "checklistFr": [
+            "Ask about the day.",
+            "Make a simple invitation.",
+            "Suggest a day and time."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4",
+            "t7"
+          ],
+          "promptFr": "When do Zoe and Rob meet?",
+          "options": {
+            "a": "On Friday at ten in the morning",
+            "b": "On Saturday at ten in the morning",
+            "c": "On Saturday at eight in the morning"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

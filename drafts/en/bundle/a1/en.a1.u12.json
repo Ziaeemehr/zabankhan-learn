@@ -1,0 +1,551 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.work-study-jobs",
+      "targetLanguage": "en",
+      "titleFr": "People at Work",
+      "objectiveFr": "Talk about simple jobs and say what people do at work.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, Sam. Is this your office?",
+          "persian": "سلام، سم. این دفتر کار توست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "Yes. I am a doctor. I work at the city hospital.",
+          "persian": "بله. من پزشک هستم. در بیمارستان شهر کار می‌کنم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Is that your desk?",
+          "persian": "آن میز کارت است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "Yes. My name is on the desk. My sister’s name is on the next desk.",
+          "persian": "بله. اسم من روی میز است. اسم خواهرم روی میز کناری است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "Is your sister a doctor too?",
+          "persian": "خواهرت هم پزشک است؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "No. She is a nurse. She works with me. I see her at work every day.",
+          "persian": "نه. او پرستار است. با من کار می‌کند. هر روز او را در محل کار می‌بینم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "office",
+          "persian": "دفتر کار"
+        },
+        {
+          "french": "doctor",
+          "persian": "پزشک"
+        },
+        {
+          "french": "hospital",
+          "persian": "بیمارستان"
+        },
+        {
+          "french": "desk",
+          "persian": "میز کار"
+        },
+        {
+          "french": "nurse",
+          "persian": "پرستار"
+        }
+      ],
+      "usageNoteFa": "برای گفتن شغل افراد، از a پیش از اسم شغل مفرد استفاده می‌کنیم؛ مثل a doctor و a nurse.",
+      "questions": [
+        {
+          "id": "en.a1.work-study-jobs.q1",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص محل کار سم"
+            },
+            "stimulus": "Sam: Yes. I am a doctor. I work at the city hospital.",
+            "prompt": {
+              "fr": "Where does Sam work?",
+              "fa": "سم کجا کار می‌کند؟"
+            },
+            "options": {
+              "a": "At a school",
+              "b": "At home",
+              "c": "At the city hospital"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I work at the city hospital.",
+            "feedback": {
+              "fa": "سم می‌گوید در بیمارستان شهر کار می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "سم در بیمارستان کار می‌کند، نه مدرسه.",
+              "b": "سم محل کارش را بیمارستان شهر معرفی می‌کند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-jobs.q2",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن شغل خواهر سم"
+            },
+            "stimulus": "Sam: No. She is a nurse. She works with me.",
+            "prompt": {
+              "fr": "What is Sam’s sister’s job?",
+              "fa": "شغل خواهر سم چیست؟"
+            },
+            "options": {
+              "a": "A nurse",
+              "b": "A teacher",
+              "c": "A doctor"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She is a nurse.",
+            "feedback": {
+              "fa": "خواهر سم پرستار است."
+            },
+            "distractorFeedback": {
+              "b": "خواهر سم با سم در بیمارستان کار می‌کند؛ او پرستار است.",
+              "c": "سم پزشک است، اما خواهرش پرستار است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-jobs.q3",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "استفاده از ضمیر مفعولی برای اشاره به خواهر"
+            },
+            "stimulus": "I see ___ at work every day.",
+            "prompt": {
+              "fr": "Sam sees his sister at work. Fill in the blank.",
+              "fa": "سم خواهرش را هر روز در محل کار می‌بیند. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "she",
+              "b": "her",
+              "c": "him"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I see ___ at work every day.",
+            "feedback": {
+              "fa": "در این جمله her ضمیر مفعولی است و به خواهر سم اشاره می‌کند."
+            },
+            "distractorFeedback": {
+              "c": "him برای اشاره به یک مرد به کار می‌رود، اما سم دربارهٔ خواهرش حرف می‌زند.",
+              "a": "she ضمیر فاعلی است؛ اینجا خواهر مفعولِ see است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-jobs.q4",
+          "reorder": {
+            "id": "en.a1.work-study-jobs.q4",
+            "sentence": "She works with me.",
+            "tokens": [
+              "She",
+              "with",
+              "works",
+              "me."
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "present-simple",
+        "possessive-s",
+        "object-pronouns"
+      ],
+      "unitId": "en.a1.u12",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان کاری که به‌طور معمول انجام می‌شود، از شکل سادهٔ فعل استفاده کنید. برای he، she و it معمولاً به فعل s اضافه می‌شود.",
+          "examplesFr": [
+            "I work at the city hospital.",
+            "She works with me."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "برای نشان دادن اینکه چیزی متعلق به یک نفر است، به نام او آپاستروف و s اضافه کنید.",
+          "examplesFr": [
+            "My sister’s name is on the next desk."
+          ],
+          "noteId": "possessive-s"
+        },
+        {
+          "tipFa": "وقتی شخصی مفعول جمله است، از ضمیر مفعولی مثل her استفاده کنید.",
+          "examplesFr": [
+            "I see her at work every day."
+          ],
+          "noteId": "object-pronouns"
+        }
+      ],
+      "resourceTags": [
+        "work",
+        "jobs",
+        "possessives"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can name some jobs and say where people work.",
+          "I can say what a person does at work."
+        ],
+        "goals": [
+          "name_jobs",
+          "describe_work",
+          "use_third_person_present"
+        ],
+        "reviewOf": [
+          "en.a1.u11"
+        ],
+        "production": {
+          "promptFr": "Talk about a person you know or an imaginary person. Say their job, where they work, and one thing they do there.",
+          "promptFa": "دربارهٔ کسی که می‌شناسید یا فردی خیالی صحبت کنید. شغلش، محل کارش و یک کاری را که آنجا انجام می‌دهد بگویید.",
+          "sampleAnswer": "My aunt is a doctor. She works at a hospital. She helps people.",
+          "checklistFr": [
+            "Name a job.",
+            "Say where the person works.",
+            "Say one thing the person does."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What is Sam’s sister’s job?",
+          "options": {
+            "a": "A doctor",
+            "b": "A nurse",
+            "c": "A teacher"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a1.work-study-classroom",
+      "targetLanguage": "en",
+      "titleFr": "In the Classroom",
+      "objectiveFr": "Talk about a class, a teacher, and what people study.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Hello, Ben. Is this your English class?",
+          "persian": "سلام، بن. این کلاس انگلیسی توست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "Yes. Mr. Ray is our teacher. He teaches English.",
+          "persian": "بله. آقای ری معلم ماست. او انگلیسی درس می‌دهد."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Where is your book?",
+          "persian": "کتابت کجاست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "It is on the desk. The teacher’s book is on the chair.",
+          "persian": "روی میز است. کتاب معلم روی صندلی است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "Do you study English every day?",
+          "persian": "هر روز انگلیسی می‌خوانی؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "No, I don’t. I study English on Mondays and Wednesdays. I like it.",
+          "persian": "نه. دوشنبه‌ها و چهارشنبه‌ها انگلیسی می‌خوانم. آن را دوست دارم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "Does Mr. Ray teach math too?",
+          "persian": "آقای ری ریاضی هم درس می‌دهد؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "No, he doesn’t. He teaches English. I see him in class.",
+          "persian": "نه. او انگلیسی درس می‌دهد. او را در کلاس می‌بینم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "class",
+          "persian": "کلاس"
+        },
+        {
+          "french": "teacher",
+          "persian": "معلم"
+        },
+        {
+          "french": "book",
+          "persian": "کتاب"
+        },
+        {
+          "french": "desk",
+          "persian": "میز"
+        },
+        {
+          "french": "study",
+          "persian": "درس خواندن"
+        }
+      ],
+      "usageNoteFa": "برای he و she در زمان حال ساده، معمولاً به فعل s اضافه می‌شود؛ اما در پرسش با does، فعل به شکل ساده می‌آید.",
+      "questions": [
+        {
+          "id": "en.a1.work-study-classroom.q1",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه بن چه روزهایی انگلیسی می‌خواند"
+            },
+            "stimulus": "Ben: No, I don’t. I study English on Mondays and Wednesdays. I like it.",
+            "prompt": {
+              "fr": "When does Ben study English?",
+              "fa": "بن چه روزهایی انگلیسی می‌خواند؟"
+            },
+            "options": {
+              "a": "On Mondays and Wednesdays",
+              "b": "Every day",
+              "c": "On Tuesdays"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I study English on Mondays and Wednesdays.",
+            "feedback": {
+              "fa": "بن می‌گوید دوشنبه‌ها و چهارشنبه‌ها انگلیسی می‌خواند."
+            },
+            "distractorFeedback": {
+              "c": "بن دوشنبه‌ها و چهارشنبه‌ها را نام می‌برد، نه سه‌شنبه‌ها.",
+              "b": "بن می‌گوید هر روز انگلیسی نمی‌خواند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-classroom.q2",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص اینکه آقای ری چه درسی می‌دهد"
+            },
+            "stimulus": "Ava: Does Mr. Ray teach math too?\nBen: No, he doesn’t. He teaches English.",
+            "prompt": {
+              "fr": "What does Mr. Ray teach?",
+              "fa": "آقای ری چه درسی می‌دهد؟"
+            },
+            "options": {
+              "a": "Math",
+              "b": "English",
+              "c": "Science"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "He teaches English.",
+            "feedback": {
+              "fa": "آقای ری انگلیسی درس می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "بن می‌گوید آقای ری ریاضی درس نمی‌دهد.",
+              "c": "در گفت‌وگو گفته می‌شود که او انگلیسی درس می‌دهد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-classroom.q3",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "استفاده از ضمیر مفعولی برای اشاره به معلم"
+            },
+            "stimulus": "I see ___ in class.",
+            "prompt": {
+              "fr": "Ben sees Mr. Ray in class. Fill in the blank.",
+              "fa": "بن آقای ری را در کلاس می‌بیند. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "he",
+              "b": "her",
+              "c": "him"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "in class.",
+            "feedback": {
+              "fa": "him ضمیر مفعولی است و به آقای ری اشاره می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "he ضمیر فاعلی است؛ اینجا آقای ری مفعولِ see است.",
+              "b": "her برای اشاره به یک زن به کار می‌رود، اما جمله دربارهٔ آقای ری است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.work-study-classroom.q4",
+          "reorder": {
+            "id": "en.a1.work-study-classroom.q4",
+            "sentence": "The teacher’s book is on the chair.",
+            "tokens": [
+              "on",
+              "the",
+              "chair.",
+              "book",
+              "The",
+              "is",
+              "teacher’s"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "present-simple",
+        "possessive-s",
+        "object-pronouns"
+      ],
+      "unitId": "en.a1.u12",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان کارهای معمول، از زمان حال ساده استفاده می‌کنیم. برای he و she در جملهٔ خبری معمولاً به فعل s اضافه می‌شود.",
+          "examplesFr": [
+            "He teaches English.",
+            "I study English on Mondays and Wednesdays."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "برای نشان دادن مالکیت، به نام شخص آپاستروف و s اضافه کنید؛ مانند teacher’s book.",
+          "examplesFr": [
+            "The teacher’s book is on the chair."
+          ],
+          "noteId": "possessive-s"
+        },
+        {
+          "tipFa": "پس از فعل‌هایی مانند see، برای اشاره به یک مرد از him استفاده می‌کنیم.",
+          "examplesFr": [
+            "I see him in class."
+          ],
+          "noteId": "object-pronouns"
+        }
+      ],
+      "resourceTags": [
+        "study",
+        "classroom",
+        "present-simple"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say what I study and when I study it.",
+          "I can ask and answer simple questions about a class."
+        ],
+        "goals": [
+          "talk_about_study",
+          "ask_about_school",
+          "use_present_simple_questions"
+        ],
+        "reviewOf": [
+          "en.a1.u11"
+        ],
+        "production": {
+          "promptFr": "Imagine you are in a class. Say what you study, name your teacher, and say when you study.",
+          "promptFa": "تصور کنید در یک کلاس هستید. بگویید چه درسی می‌خوانید، نام معلمتان را بگویید و بگویید چه زمانی درس می‌خوانید.",
+          "sampleAnswer": "I study English. My teacher is Ms. Green. She teaches English. I study on Tuesdays.",
+          "checklistFr": [
+            "Name a subject.",
+            "Say who the teacher is.",
+            "Say when you study."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "promptFr": "When does Ben study English?",
+          "options": {
+            "a": "Every day",
+            "b": "On Fridays",
+            "c": "On Mondays and Wednesdays"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

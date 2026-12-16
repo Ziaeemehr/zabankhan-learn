@@ -1,0 +1,541 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.shopping-basics",
+      "targetLanguage": "en",
+      "titleFr": "Shopping for Everyday Things",
+      "objectiveFr": "Ask for common items, ask their prices, and talk about quantities.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi. Can I have a bag, please?",
+          "persian": "سلام. ممکن است یک کیسه به من بدهید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "Sure. Here you are.",
+          "persian": "حتماً. بفرمایید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "How much is this apple?",
+          "persian": "این سیب چند است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "It is one dollar. We have lots of apples.",
+          "persian": "یک دلار است. سیب زیاد داریم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "How many bananas are there?",
+          "persian": "چند تا موز هست؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "There are lots of bananas. These bananas are two dollars.",
+          "persian": "موز زیاد هست. این موزها دو دلار هستند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "I would like this apple and these bananas, please.",
+          "persian": "لطفاً این سیب و این موزها را می‌خواهم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Sam",
+          "french": "That is three dollars, please.",
+          "persian": "لطفاً جمعاً سه دلار می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bag",
+          "persian": "کیسه"
+        },
+        {
+          "french": "apple",
+          "persian": "سیب"
+        },
+        {
+          "french": "bananas",
+          "persian": "موزها"
+        },
+        {
+          "french": "lots of",
+          "persian": "مقدار زیادی از"
+        },
+        {
+          "french": "dollar",
+          "persian": "دلار"
+        }
+      ],
+      "usageNoteFa": "برای اشاره به یک چیز نزدیک می‌گوییم «this» و برای چند چیز نزدیک «these». «How much» برای اسم‌های غیرقابل‌شمارش یا پرسیدن قیمت و «How many» برای پرسیدن تعداد اسم‌های قابل‌شمارش به‌کار می‌رود.",
+      "questions": [
+        {
+          "id": "en.a1.shopping-basics.q1",
+          "exercise": {
+            "id": "en.a1.shopping-basics.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن قیمت سیب"
+            },
+            "stimulus": "Maya: How much is this apple?\nSam: It is one dollar.",
+            "prompt": {
+              "fr": "How much is the apple?",
+              "fa": "سیب چند است؟"
+            },
+            "options": {
+              "a": "One dollar",
+              "b": "Two dollars",
+              "c": "Three dollars"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "It is one dollar.",
+            "feedback": {
+              "fa": "قیمت سیب یک دلار است."
+            },
+            "distractorFeedback": {
+              "b": "دو دلار قیمت موزهاست، نه سیب.",
+              "c": "سه دلار مبلغ کل خرید است، نه قیمت سیب."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-basics.q2",
+          "exercise": {
+            "id": "en.a1.shopping-basics.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه در جملهٔ فروشنده از چه چیزی به مقدار زیاد گفته می‌شود"
+            },
+            "stimulus": "Sam: It is one dollar. We have lots of apples.",
+            "prompt": {
+              "fr": "What does Sam have lots of?",
+              "fa": "فروشنده در جمله‌ای که می‌گوید از چیزی زیاد دارند، به چه کالایی اشاره می‌کند؟"
+            },
+            "options": {
+              "a": "Bags",
+              "b": "Apples",
+              "c": "Bananas"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We have lots of apples.",
+            "feedback": {
+              "fa": "فروشنده می‌گوید سیب زیاد دارند."
+            },
+            "distractorFeedback": {
+              "a": "در این جمله از کیسه‌ها نامی برده نشده است.",
+              "c": "در این جمله از موزها نامی برده نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-basics.q3",
+          "exercise": {
+            "id": "en.a1.shopping-basics.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژهٔ درست برای پرسیدن تعداد موزها"
+            },
+            "stimulus": "How ___ bananas are there?",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "much",
+              "b": "a lot",
+              "c": "many"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "How ___ bananas are there?",
+            "feedback": {
+              "fa": "برای پرسیدن تعداد موزهای قابل‌شمارش از «How many» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Much» برای اسم‌های غیرقابل‌شمارش به‌کار می‌رود؛ موزها قابل‌شمارش‌اند.",
+              "b": "«A lot» به‌تنهایی در این پرسش نمی‌آید؛ عبارت پرسشی درست «How many» است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-basics.q4",
+          "reorder": {
+            "id": "en.a1.shopping-basics.q4",
+            "sentence": "How much is this apple?",
+            "tokens": [
+              "apple?",
+              "How",
+              "this",
+              "much",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "this-that",
+        "plural-s",
+        "much-many-a-lot-of"
+      ],
+      "unitId": "en.a1.u7",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای اشاره به یک چیز نزدیک از «this» و برای چند چیز نزدیک از «these» استفاده کنید.",
+          "examplesFr": [
+            "How much is this apple?",
+            "These bananas are two dollars."
+          ],
+          "noteId": "this-that"
+        },
+        {
+          "tipFa": "برای پرسیدن تعداد اسم‌های قابل‌شمارشِ جمع از «How many» استفاده کنید. برای بیان مقدار زیاد می‌توان گفت «lots of».",
+          "examplesFr": [
+            "How many bananas are there?",
+            "We have lots of apples."
+          ],
+          "noteId": "much-many-a-lot-of"
+        }
+      ],
+      "resourceTags": [
+        "shopping",
+        "prices",
+        "quantities"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for common goods and understand simple prices.",
+          "I can ask how many items there are."
+        ],
+        "goals": [
+          "ask_for_items",
+          "ask_prices",
+          "ask_about_quantities"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "At a store, ask for a bag and an apple. Ask how much the apple is and how many apples the store has.",
+          "promptFa": "در فروشگاه یک کیسه و یک سیب بخواهید. قیمت سیب و تعداد سیب‌های فروشگاه را بپرسید.",
+          "sampleAnswer": "Can I have a bag and an apple, please? How much is this apple? How many apples are there?",
+          "checklistFr": [
+            "Ask for two items politely.",
+            "Ask the price of one item.",
+            "Ask how many items there are."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "How much is the apple?",
+          "options": {
+            "a": "Three dollars",
+            "b": "Two dollars",
+            "c": "One dollar"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a1.shopping-choices",
+      "targetLanguage": "en",
+      "titleFr": "Choosing Things at a Store",
+      "objectiveFr": "Point to items, ask about quantities, and understand prices.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Excuse me. How much is this shirt?",
+          "persian": "ببخشید. این پیراهن چند است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "It is twenty dollars.",
+          "persian": "بیست دلار است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Do you have lots of shirts?",
+          "persian": "پیراهن زیادی دارید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "Yes, we have lots of shirts. This shirt is small.",
+          "persian": "بله، پیراهن زیادی داریم. این پیراهن کوچک است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "I like it. How many hats are there?",
+          "persian": "از آن خوشم می‌آید. چند تا کلاه هست؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "There are three hats. This hat is five dollars.",
+          "persian": "سه تا کلاه هست. این کلاه پنج دلار است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "I would like this shirt and these hats, please.",
+          "persian": "لطفاً این پیراهن و این کلاه‌ها را می‌خواهم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Leo",
+          "french": "That is thirty-five dollars, please.",
+          "persian": "لطفاً جمعاً سی‌وپنج دلار می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "shirt",
+          "persian": "پیراهن"
+        },
+        {
+          "french": "small",
+          "persian": "کوچک"
+        },
+        {
+          "french": "hat",
+          "persian": "کلاه"
+        },
+        {
+          "french": "lots of",
+          "persian": "مقدار زیادی از"
+        },
+        {
+          "french": "dollars",
+          "persian": "دلار"
+        }
+      ],
+      "usageNoteFa": "«This» برای اشاره به یک چیز نزدیک و «these» برای اشاره به چند چیز نزدیک است. برای پرسیدن تعداد چیزهای قابل‌شمارش از «How many» استفاده می‌کنیم.",
+      "questions": [
+        {
+          "id": "en.a1.shopping-choices.q1",
+          "exercise": {
+            "id": "en.a1.shopping-choices.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن قیمت پیراهن"
+            },
+            "stimulus": "Ava: How much is this shirt?\nLeo: It is twenty dollars.",
+            "prompt": {
+              "fr": "How much is the shirt?",
+              "fa": "پیراهن چند است؟"
+            },
+            "options": {
+              "a": "Five dollars",
+              "b": "Twenty dollars",
+              "c": "Thirty-five dollars"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is twenty dollars.",
+            "feedback": {
+              "fa": "قیمت پیراهن بیست دلار است."
+            },
+            "distractorFeedback": {
+              "a": "پنج دلار قیمت یک کلاه است.",
+              "c": "سی‌وپنج دلار مبلغ کل خرید است، نه قیمت پیراهن."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-choices.q2",
+          "exercise": {
+            "id": "en.a1.shopping-choices.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن تعداد کلاه‌ها"
+            },
+            "stimulus": "Ava: I like it. How many hats are there?\nLeo: There are three hats.",
+            "prompt": {
+              "fr": "How many hats are there?",
+              "fa": "چند تا کلاه هست؟"
+            },
+            "options": {
+              "a": "Two",
+              "b": "Five",
+              "c": "Three"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There are three hats.",
+            "feedback": {
+              "fa": "سه کلاه وجود دارد."
+            },
+            "distractorFeedback": {
+              "a": "در پاسخ فروشنده گفته شده سه کلاه هست، نه دو تا.",
+              "b": "پنج دلار قیمت یک کلاه است؛ تعداد کلاه‌ها سه تاست."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-choices.q3",
+          "exercise": {
+            "id": "en.a1.shopping-choices.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل درست برای اشاره به چند کلاه"
+            },
+            "stimulus": "this shirt and ___ hats, please.",
+            "prompt": {
+              "fr": "Choose the correct word.",
+              "fa": "واژهٔ درست را انتخاب کنید."
+            },
+            "options": {
+              "a": "these",
+              "b": "this",
+              "c": "that"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "this shirt and",
+            "feedback": {
+              "fa": "برای اشاره به چند چیز نزدیک از «these» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "c": "«That» برای یک چیزِ دور و مفرد است؛ «hats» جمع است.",
+              "b": "«This» برای یک چیز مفرد است؛ «hats» جمع است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.shopping-choices.q4",
+          "reorder": {
+            "id": "en.a1.shopping-choices.q4",
+            "sentence": "How many hats are there?",
+            "tokens": [
+              "hats",
+              "are",
+              "many",
+              "there?",
+              "How"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "this-that",
+        "plural-s",
+        "much-many-a-lot-of"
+      ],
+      "unitId": "en.a1.u7",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای اشاره به یک کالای نزدیک می‌گوییم «this shirt» و برای چند کالا «these hats».",
+          "examplesFr": [
+            "This shirt is small.",
+            "These hats are nice."
+          ],
+          "noteId": "this-that"
+        },
+        {
+          "tipFa": "«How many» برای پرسیدن تعداد اسم‌های قابل‌شمارش به‌کار می‌رود و «lots of» یعنی مقدار زیادی.",
+          "examplesFr": [
+            "How many hats are there?",
+            "We have lots of shirts."
+          ],
+          "noteId": "much-many-a-lot-of"
+        }
+      ],
+      "resourceTags": [
+        "shopping",
+        "clothes",
+        "prices",
+        "quantities"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask the price of an item and understand simple prices.",
+          "I can ask about the number of items in a store."
+        ],
+        "goals": [
+          "ask_prices",
+          "ask_about_quantities",
+          "choose_items"
+        ],
+        "reviewOf": [
+          "en.a1.shopping-basics"
+        ],
+        "production": {
+          "promptFr": "Ask a store worker about a shirt and some hats. Ask the shirt price and the number of hats.",
+          "promptFa": "از فروشنده دربارهٔ یک پیراهن و چند کلاه بپرسید. قیمت پیراهن و تعداد کلاه‌ها را بپرسید.",
+          "sampleAnswer": "How much is this shirt? How many hats are there? I would like this shirt, please. Do you have lots of hats?",
+          "checklistFr": [
+            "Ask the price of one item.",
+            "Ask how many items there are.",
+            "Say which item you would like."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "How many hats are there?",
+          "options": {
+            "a": "Three",
+            "b": "Two",
+            "c": "Five"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

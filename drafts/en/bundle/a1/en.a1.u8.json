@@ -1,0 +1,542 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.my-home",
+      "targetLanguage": "en",
+      "titleFr": "My Home",
+      "objectiveFr": "Name rooms and say where things are at home.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nina",
+          "french": "Welcome to my home, Rob.",
+          "persian": "به خانه‌ام خوش آمدی، راب."
+        },
+        {
+          "id": "t2",
+          "speaker": "Rob",
+          "french": "Thank you. Is this the living room?",
+          "persian": "ممنون. این اتاق نشیمن است؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nina",
+          "french": "Yes. There is a sofa.",
+          "persian": "بله. یک مبل هست."
+        },
+        {
+          "id": "t4",
+          "speaker": "Rob",
+          "french": "Where is the kitchen?",
+          "persian": "آشپزخانه کجاست؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nina",
+          "french": "It is next to the dining room.",
+          "persian": "کنار اتاق غذاخوری است."
+        },
+        {
+          "id": "t6",
+          "speaker": "Rob",
+          "french": "Is there a bathroom upstairs?",
+          "persian": "طبقهٔ بالا حمامی هست؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Nina",
+          "french": "Yes. It is near the bedroom.",
+          "persian": "بله. نزدیک اتاق خواب است."
+        },
+        {
+          "id": "t8",
+          "speaker": "Rob",
+          "french": "Your home is lovely.",
+          "persian": "خانه‌ات دوست‌داشتنی است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "home",
+          "persian": "خانه"
+        },
+        {
+          "french": "living room",
+          "persian": "اتاق نشیمن"
+        },
+        {
+          "french": "kitchen",
+          "persian": "آشپزخانه"
+        },
+        {
+          "french": "dining room",
+          "persian": "اتاق غذاخوری"
+        },
+        {
+          "french": "bathroom",
+          "persian": "حمام"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه چیزی در خانه وجود دارد، از «There is a ...» استفاده کنید. برای پرسیدن جای یک اتاق بگویید «Where is ...?»",
+      "questions": [
+        {
+          "id": "en.a1.my-home.q1",
+          "exercise": {
+            "id": "en.a1.my-home.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شناختن اتاقی که راب دربارهٔ آن می‌پرسد"
+            },
+            "stimulus": "Rob: Thank you. Is this the living room?",
+            "prompt": {
+              "fr": "What room does Rob ask about?",
+              "fa": "راب دربارهٔ کدام اتاق می‌پرسد؟"
+            },
+            "options": {
+              "a": "The kitchen",
+              "b": "The living room",
+              "c": "The bedroom"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Is this the living room?",
+            "feedback": {
+              "fa": "راب می‌پرسد آیا این اتاق نشیمن است."
+            },
+            "distractorFeedback": {
+              "c": "راب دربارهٔ اتاق نشیمن می‌پرسد.",
+              "a": "راب دربارهٔ اتاق نشیمن می‌پرسد."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.my-home.q2",
+          "exercise": {
+            "id": "en.a1.my-home.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جای آشپزخانه"
+            },
+            "stimulus": "Nina: It is next to the dining room.",
+            "prompt": {
+              "fr": "Where is the kitchen?",
+              "fa": "آشپزخانه کجاست؟"
+            },
+            "options": {
+              "a": "Near the bedroom",
+              "b": "Upstairs",
+              "c": "Next to the dining room"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is next to the dining room.",
+            "feedback": {
+              "fa": "آشپزخانه کنار اتاق غذاخوری است."
+            },
+            "distractorFeedback": {
+              "a": "حمام نزدیک اتاق خواب است؛ آشپزخانه کنار اتاق غذاخوری است.",
+              "b": "نینا می‌گوید آشپزخانه کنار اتاق غذاخوری است."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.my-home.q3",
+          "exercise": {
+            "id": "en.a1.my-home.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل درست جمله برای معرفی یک مبل"
+            },
+            "stimulus": "There ___ a sofa.",
+            "prompt": {
+              "fr": "Complete the sentence with the words from the dialogue.",
+              "fa": "جمله را با واژه‌های گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "are",
+              "c": "has"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There ___ a sofa.",
+            "feedback": {
+              "fa": "در گفت‌وگو برای معرفی یک مبل از «There is» استفاده شده است."
+            },
+            "distractorFeedback": {
+              "b": "در این جمله از «There is» استفاده شده است.",
+              "c": "جملهٔ گفت‌وگو با «There is» شروع می‌شود."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.my-home.q4",
+          "reorder": {
+            "id": "en.a1.my-home.q4",
+            "sentence": "Where is the kitchen?",
+            "tokens": [
+              "Where",
+              "the",
+              "kitchen?",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "there-is-are",
+        "prepositions-place",
+        "wh-questions"
+      ],
+      "unitId": "en.a1.u8",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن اینکه چیزی در جایی وجود دارد، از «There is» استفاده کنید.",
+          "examplesFr": [
+            "There is a sofa."
+          ],
+          "noteId": "there-is-are"
+        },
+        {
+          "tipFa": "برای پرسیدن جای چیزی، بگویید «Where is the ...?»",
+          "examplesFr": [
+            "Where is the kitchen?"
+          ],
+          "noteId": "wh-questions"
+        }
+      ],
+      "resourceTags": [
+        "home",
+        "rooms"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can name rooms in a home.",
+          "I can say where a room is."
+        ],
+        "goals": [
+          "name_rooms",
+          "describe_room_locations"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Welcome a friend and tell them where the kitchen and bathroom are.",
+          "promptFa": "به دوستتان خوشامد بگویید و بگویید آشپزخانه و حمام کجا هستند.",
+          "sampleAnswer": "Welcome to my home. The kitchen is next to the dining room. The bathroom is near the bedroom.",
+          "checklistFr": [
+            "Welcome your friend.",
+            "Say where the kitchen is.",
+            "Say where the bathroom is."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Where is the bathroom?",
+          "options": {
+            "a": "Near the bedroom",
+            "b": "Next to the dining room",
+            "c": "In front of the bedroom"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.in-my-room",
+      "targetLanguage": "en",
+      "titleFr": "In My Room",
+      "objectiveFr": "Talk about furniture and say where objects are.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Zoe",
+          "french": "This is my bedroom, Ben.",
+          "persian": "این اتاق خواب من است، بن."
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "It is nice. Is there a bed?",
+          "persian": "قشنگ است. تختی هست؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Zoe",
+          "french": "Yes. The bed is next to the window.",
+          "persian": "بله. تخت کنار پنجره است."
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "Where is your desk?",
+          "persian": "میز تحریرت کجاست؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Zoe",
+          "french": "It is in front of the chair.",
+          "persian": "جلوی صندلی است."
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "Are your books on the desk?",
+          "persian": "کتاب‌هایت روی میز تحریر هستند؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Zoe",
+          "french": "No. They are on the shelf.",
+          "persian": "نه. آن‌ها روی قفسه هستند."
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "I like your room.",
+          "persian": "اتاقت را دوست دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bedroom",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "bed",
+          "persian": "تخت"
+        },
+        {
+          "french": "window",
+          "persian": "پنجره"
+        },
+        {
+          "french": "desk",
+          "persian": "میز تحریر"
+        },
+        {
+          "french": "chair",
+          "persian": "صندلی"
+        }
+      ],
+      "usageNoteFa": "حرف اضافه‌های «next to»، «in front of» و «on» جای چیزها را نشان می‌دهند.",
+      "questions": [
+        {
+          "id": "en.a1.in-my-room.q1",
+          "exercise": {
+            "id": "en.a1.in-my-room.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جای تخت"
+            },
+            "stimulus": "Zoe: Yes. The bed is next to the window.",
+            "prompt": {
+              "fr": "Where is the bed?",
+              "fa": "تخت کجاست؟"
+            },
+            "options": {
+              "a": "In front of the chair",
+              "b": "On the shelf",
+              "c": "Next to the window"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The bed is next to the window.",
+            "feedback": {
+              "fa": "تخت کنار پنجره است."
+            },
+            "distractorFeedback": {
+              "a": "میز تحریر جلوی صندلی است؛ تخت کنار پنجره است.",
+              "b": "کتاب‌ها روی قفسه هستند؛ تخت کنار پنجره است."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.in-my-room.q2",
+          "exercise": {
+            "id": "en.a1.in-my-room.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جای کتاب‌ها"
+            },
+            "stimulus": "Zoe: No. They are on the shelf.",
+            "prompt": {
+              "fr": "Where are the books?",
+              "fa": "کتاب‌ها کجا هستند؟"
+            },
+            "options": {
+              "a": "On the shelf",
+              "b": "On the desk",
+              "c": "Next to the window"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "They are on the shelf.",
+            "feedback": {
+              "fa": "کتاب‌ها روی قفسه هستند."
+            },
+            "distractorFeedback": {
+              "b": "زویی می‌گوید کتاب‌ها روی قفسه هستند.",
+              "c": "تخت کنار پنجره است؛ کتاب‌ها روی قفسه هستند."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.in-my-room.q3",
+          "exercise": {
+            "id": "en.a1.in-my-room.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافهٔ درست برای گفتن جای تخت"
+            },
+            "stimulus": "Yes. The bed is ___ the window.",
+            "prompt": {
+              "fr": "Complete the sentence with the words from the dialogue.",
+              "fa": "جمله را با واژه‌های گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "under",
+              "b": "next to",
+              "c": "in front of"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Yes. The bed is",
+            "feedback": {
+              "fa": "در گفت‌وگو تخت کنار پنجره است؛ از «next to» استفاده کنید."
+            },
+            "distractorFeedback": {
+              "a": "تخت زیر پنجره نیست؛ در گفت‌وگو کنار پنجره است.",
+              "c": "تخت جلوی پنجره نیست؛ در گفت‌وگو کنار پنجره است."
+            }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.a1.in-my-room.q4",
+          "reorder": {
+            "id": "en.a1.in-my-room.q4",
+            "sentence": "The bed is next to the window.",
+            "tokens": [
+              "the",
+              "is",
+              "next",
+              "to",
+              "The",
+              "window.",
+              "bed"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "prepositions-place",
+        "there-is-are",
+        "yes-no-questions"
+      ],
+      "unitId": "en.a1.u8",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن اینکه چیزی کنار چیز دیگری است، از «next to» استفاده کنید.",
+          "examplesFr": [
+            "The bed is next to the window."
+          ],
+          "noteId": "prepositions-place"
+        },
+        {
+          "tipFa": "برای پرسیدن دربارهٔ وجود یک وسیله، بگویید «Is there a ...?»",
+          "examplesFr": [
+            "Is there a bed?"
+          ],
+          "noteId": "there-is-are"
+        }
+      ],
+      "resourceTags": [
+        "home",
+        "rooms",
+        "furniture"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can name furniture in a bedroom.",
+          "I can say where objects are."
+        ],
+        "goals": [
+          "name_furniture",
+          "describe_objects_in_room"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Describe your bedroom and say where your bed and books are.",
+          "promptFa": "اتاق خوابتان را توصیف کنید و بگویید تخت و کتاب‌هایتان کجا هستند.",
+          "sampleAnswer": "This is my bedroom. The bed is next to the window. My books are on the shelf.",
+          "checklistFr": [
+            "Name your bedroom.",
+            "Say where the bed is.",
+            "Say where the books are."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t2",
+            "t3",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Where are Zoe's books?",
+          "options": {
+            "a": "On the desk",
+            "b": "On the shelf",
+            "c": "Next to the window"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

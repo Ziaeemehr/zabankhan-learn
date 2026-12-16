@@ -26,3 +26,5 @@ The revised unit passed the Python validator and the app's Android pack decoder
 in a temporary three-unit A1 v3 pack. The [review record](reviews/en.a1.u3-review.md)
 includes the final hashes and reviewer findings. External source checks and owner
 approval are pending. The Debug bundle still contains units 1–2 and audio is deferred.
+
+Units 3-15 (30 lessons in total) are now in `bundle/` as drafts; see `reviews/a1-u4-u15-review.md`. The published pack is unchanged.

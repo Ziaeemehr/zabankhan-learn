@@ -161,6 +161,1059 @@
           "skill": "comprehension"
         }
       ]
+    },
+    {
+      "id": "en.a1.u3",
+      "level": "A1",
+      "titleFr": "At a Café",
+      "titleFa": "در کافه",
+      "order": 3,
+      "cover": "cafe",
+      "file": "a1/en.a1.u3.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u3.review.order",
+          "exercise": {
+            "id": "en.a1.u3.review.order",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "سفارش دادن در کافه"
+            },
+            "stimulus": "Alex: Can I have a coffee and a cookie, please?\nServer: Sure.",
+            "prompt": {
+              "fr": "What does Alex order?",
+              "fa": "الکس چه چیزی سفارش می‌دهد؟"
+            },
+            "options": {
+              "a": "Tea and a sandwich",
+              "b": "Coffee and a cookie",
+              "c": "Coffee and a cake"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Can I have a coffee and a cookie, please?",
+            "feedback": {
+              "fa": "الکس یک قهوه و یک کلوچه سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "در جملهٔ الکس کلمه‌های coffee و cookie آمده‌اند. او چای و ساندویچ سفارش نمی‌دهد.",
+              "c": "الکس کلوچه می‌خواهد، نه کیک."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u3.assessment.payment",
+          "exercise": {
+            "id": "en.a1.u3.assessment.payment",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن مبلغ و پرداخت"
+            },
+            "stimulus": "Server: That is six dollars, please.\nMia: Here you go. Ten dollars.",
+            "prompt": {
+              "fr": "How much does the order cost?",
+              "fa": "قیمت سفارش چقدر است؟"
+            },
+            "options": {
+              "a": "Four dollars",
+              "b": "Six dollars",
+              "c": "Eight dollars"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "That is six dollars, please.",
+            "feedback": {
+              "fa": "فروشنده می‌گوید قیمت سفارش شش دلار است."
+            },
+            "distractorFeedback": {
+              "a": "گارسون مبلغ چهار دلار را نمی‌گوید.",
+              "c": "گارسون مبلغ هشت دلار را نمی‌گوید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u4",
+      "level": "A1",
+      "titleFr": "Daily Routine",
+      "titleFa": "برنامهٔ روزانه",
+      "order": 4,
+      "cover": "meeting",
+      "file": "a1/en.a1.u4.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u4.review.application",
+          "exercise": {
+            "id": "en.a1.u4.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری زبان برنامهٔ روزانه در موقعیتی تازه"
+            },
+            "stimulus": "Nora: I get up at six o'clock. I usually walk to the park. I sometimes drink tea there.",
+            "prompt": {
+              "fr": "What does Nora usually do?",
+              "fa": "نورا معمولاً چه‌کار می‌کند؟"
+            },
+            "options": {
+              "a": "She drinks tea at the park.",
+              "b": "She walks to the park.",
+              "c": "She gets up at seven o'clock."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I usually walk to the park.",
+            "feedback": {
+              "fa": "نورا می‌گوید معمولاً پیاده به پارک می‌رود."
+            },
+            "distractorFeedback": {
+              "c": "نورا می‌گوید ساعت شش بیدار می‌شود.",
+              "a": "نورا گاهی در پارک چای می‌نوشد؛ این کار را معمولاً انجام نمی‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u4.assessment.application",
+          "exercise": {
+            "id": "en.a1.u4.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ کارهای روزانه در موقعیتی تازه"
+            },
+            "stimulus": "Alex: I go to the library after class. I usually read there.",
+            "prompt": {
+              "fr": "You want to know what Alex does after class. What do you ask?",
+              "fa": "می‌خواهید بدانید الکس بعد از کلاس چه‌کار می‌کند. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Does Alex go to work?",
+              "b": "What time does Alex get up?",
+              "c": "What does Alex do after class?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I go to the library after class.",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ فعالیت الکس بعد از کلاس می‌پرسید: «What does Alex do after class?»"
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ ساعت بیدار شدن است.",
+              "a": "این پرسش می‌پرسد آیا الکس به محل کار می‌رود؛ اطلاعات موردنظر دربارهٔ بعد از کلاس است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u5",
+      "level": "A1",
+      "titleFr": "Time and Days",
+      "titleFa": "ساعت و روزهای هفته",
+      "order": 5,
+      "cover": "meeting",
+      "file": "a1/en.a1.u5.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u5.review.application",
+          "exercise": {
+            "id": "en.a1.u5.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها دربارهٔ روز و ساعت در موقعیتی تازه"
+            },
+            "stimulus": "Mia: Are you free on Sunday?\nJay: Yes. Let's meet at nine in the morning.",
+            "prompt": {
+              "fr": "When can Mia and Jay meet?",
+              "fa": "میا و جِی چه زمانی می‌توانند همدیگر را ببینند؟"
+            },
+            "options": {
+              "a": "On Sunday at ten in the morning",
+              "b": "On Saturday at nine in the morning",
+              "c": "On Sunday at nine in the morning"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Let's meet at nine in the morning.",
+            "feedback": {
+              "fa": "آن‌ها یکشنبه ساعت نه صبح قرار می‌گذارند."
+            },
+            "distractorFeedback": {
+              "b": "روز قرار یکشنبه است، نه شنبه.",
+              "a": "ساعت قرار نه صبح است، نه ده."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u5.assessment.application",
+          "exercise": {
+            "id": "en.a1.u5.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن زمان باز شدن یک کتابخانه در موقعیتی تازه"
+            },
+            "stimulus": "A sign says: The library is open on Tuesday. It opens at eight in the morning.",
+            "prompt": {
+              "fr": "You want to ask about the opening time. What do you ask?",
+              "fa": "می‌خواهید ساعت باز شدن کتابخانه را بپرسید. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "What time does the library open?",
+              "b": "What day is it today?",
+              "c": "Are you free on Tuesday?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "It opens at eight in the morning.",
+            "feedback": {
+              "fa": "برای پرسیدن ساعت باز شدن کتابخانه می‌پرسید: «What time does the library open?»"
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ روز امروز است، نه ساعت باز شدن کتابخانه.",
+              "c": "این پرسش می‌پرسد کسی سه‌شنبه وقت آزاد دارد یا نه."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u6",
+      "level": "A1",
+      "titleFr": "Food I Like",
+      "titleFa": "غذایی که دوست دارم",
+      "order": 6,
+      "cover": "market",
+      "file": "a1/en.a1.u6.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u6.review.application",
+          "exercise": {
+            "id": "en.a1.u6.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری زبان غذا در موقعیتی تازه"
+            },
+            "stimulus": "Mia: We have some bread and eggs at home.\nNoah: I like eggs. I do not like bread.",
+            "prompt": {
+              "fr": "What can Noah say about breakfast?",
+              "fa": "نوآ دربارهٔ صبحانه چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "I like eggs.",
+              "b": "I like bread.",
+              "c": "I like milk."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I like eggs.",
+            "feedback": {
+              "fa": "نوآ می‌گوید تخم‌مرغ دوست دارد."
+            },
+            "distractorFeedback": {
+              "b": "نوآ می‌گوید نان را دوست ندارد.",
+              "c": "در گفت‌وگو چیزی دربارهٔ دوست داشتن شیر گفته نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u6.assessment.application",
+          "exercise": {
+            "id": "en.a1.u6.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ داشتن نان در خانه"
+            },
+            "stimulus": "Rita: We have apples and milk.\nOmar: We do not have bread.",
+            "prompt": {
+              "fr": "You want to know if there is any bread. What can you ask?",
+              "fa": "می‌خواهید بدانید آیا نانی هست. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Do we like apples?",
+              "b": "Do we have any bread?",
+              "c": "Is the milk good?"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We do not have bread.",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ وجود نان می‌توانید بگویید «Do we have any bread?»."
+            },
+            "distractorFeedback": {
+              "a": "این پرسش دربارهٔ دوست داشتن سیب است.",
+              "c": "این پرسش دربارهٔ کیفیت شیر است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u7",
+      "level": "A1",
+      "titleFr": "Shopping",
+      "titleFa": "خرید",
+      "order": 7,
+      "cover": "market",
+      "file": "a1/en.a1.u7.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u7.review.application",
+          "exercise": {
+            "id": "en.a1.u7.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن قیمت چند قلم کالا در موقعیتی تازه"
+            },
+            "stimulus": "At a market:\nMia: How much are these oranges?\nJay: They are four dollars.\nMia: And this pear?\nJay: It is one dollar.",
+            "prompt": {
+              "fr": "What can Mia say about the oranges?",
+              "fa": "میا دربارهٔ پرتقال‌ها چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "They are one dollar.",
+              "b": "They are four dollars.",
+              "c": "It is four dollars."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "They are four dollars.",
+            "feedback": {
+              "fa": "پرتقال‌ها چهار دلار هستند. برای چند پرتقال از «They are» استفاده شده است."
+            },
+            "distractorFeedback": {
+              "a": "یک دلار قیمت گلابی است، نه پرتقال‌ها.",
+              "c": "پرتقال‌ها جمع هستند؛ متن می‌گوید «They are four dollars»."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u7.assessment.application",
+          "exercise": {
+            "id": "en.a1.u7.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن اینکه چند عدد از یک کالای قابل‌شمارش موجود است"
+            },
+            "stimulus": "In a store:\nKim: I need apples for lunch.\nJay: We have lots of apples.",
+            "prompt": {
+              "fr": "Kim wants to know the number of apples. What can she ask?",
+              "fa": "کیم می‌خواهد تعداد سیب‌های موجود را بداند. چه می‌تواند بپرسد؟"
+            },
+            "options": {
+              "a": "How much apples do you have?",
+              "b": "How much is this apple?",
+              "c": "How many apples do you have?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We have lots of apples.",
+            "feedback": {
+              "fa": "برای پرسیدن تعداد اسم‌های جمعِ قابل‌شمارش، از «How many» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "برای پرسیدن تعداد سیب‌های قابل‌شمارش باید بگوییم «How many apples».",
+              "b": "این پرسش قیمت یک سیب را می‌پرسد، نه تعداد سیب‌ها را."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u8",
+      "level": "A1",
+      "titleFr": "My Home",
+      "titleFa": "خانهٔ من",
+      "order": 8,
+      "cover": "family",
+      "file": "a1/en.a1.u8.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u8.review.application",
+          "exercise": {
+            "id": "en.a1.u8.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها برای گفتن جای وسایل در موقعیتی تازه"
+            },
+            "stimulus": "Mia: This is our office. There is a desk and a chair.\nMia: The chair is next to the desk.",
+            "prompt": {
+              "fr": "Where is the chair?",
+              "fa": "صندلی کجاست؟"
+            },
+            "options": {
+              "a": "On the desk",
+              "b": "In front of the desk",
+              "c": "Next to the desk"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The chair is next to the desk.",
+            "feedback": {
+              "fa": "میا می‌گوید صندلی کنار میز تحریر است."
+            },
+            "distractorFeedback": {
+              "b": "میا می‌گوید صندلی کنار میز تحریر است.",
+              "a": "صندلی روی میز نیست؛ کنار آن است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u8.assessment.application",
+          "exercise": {
+            "id": "en.a1.u8.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ وجود وسیله‌ای در موقعیتی تازه"
+            },
+            "stimulus": "Lee: My classroom is small.\nLee: There is a board on the wall.",
+            "prompt": {
+              "fr": "What can you ask to find out if there is a clock in the classroom?",
+              "fa": "برای پرسیدن اینکه در کلاس ساعت هست، چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Is there a clock in the classroom?",
+              "b": "Where is the board?",
+              "c": "Is the classroom large?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "My classroom is small.",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ وجود یک وسیله می‌توانید بگویید «Is there a ...?»."
+            },
+            "distractorFeedback": {
+              "b": "این پرسش جای تخته را می‌پرسد، نه اینکه ساعت وجود دارد یا نه.",
+              "c": "این پرسش دربارهٔ اندازهٔ کلاس است، نه وجود ساعت."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u9",
+      "level": "A1",
+      "titleFr": "Around Town",
+      "titleFa": "در شهر",
+      "order": 9,
+      "cover": "directions",
+      "file": "a1/en.a1.u9.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u9.review.application",
+          "exercise": {
+            "id": "en.a1.u9.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Mia is new in town. She wants to take a bus.",
+            "prompt": {
+              "fr": "Mia wants to find the bus stop. What can she ask?",
+              "fa": "میا می‌خواهد ایستگاه اتوبوس را پیدا کند. چه چیزی می‌تواند بپرسد؟"
+            },
+            "options": {
+              "a": "Where is the bus stop?",
+              "b": "Where is the shop?",
+              "c": "Is the school at home?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Mia is new in town. She wants to take a bus.",
+            "feedback": {
+              "fa": "برای پرسیدن جای ایستگاه اتوبوس می‌پرسیم: «Where is the bus stop?»"
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ مغازه است. میا دنبال ایستگاه اتوبوس می‌گردد.",
+              "c": "در متن، مدرسه روبه‌روی خانه معرفی نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u9.assessment.application",
+          "exercise": {
+            "id": "en.a1.u9.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "دادن یک دستور ساده برای رسیدن به مکان"
+            },
+            "stimulus": "Nora: The post office is next to the bank. The park is near the school.",
+            "prompt": {
+              "fr": "You are at the bank. What can you tell a visitor who wants the post office?",
+              "fa": "شما در بانک هستید. به مسافری که می‌خواهد به ادارهٔ پست برود چه می‌گویید؟"
+            },
+            "options": {
+              "a": "Go to the school. The post office is near it.",
+              "b": "Go to the bank. The post office is next to it.",
+              "c": "Turn left. The park is next to the post office."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The post office is next to the bank.",
+            "feedback": {
+              "fa": "ادارهٔ پست کنار بانک است؛ پس می‌توانید بگویید به بانک بروید."
+            },
+            "distractorFeedback": {
+              "c": "متن دربارهٔ پیچیدن به چپ چیزی نمی‌گوید و پارک را کنار ادارهٔ پست نمی‌گذارد.",
+              "a": "پارک نزدیک مدرسه است؛ ادارهٔ پست کنار بانک است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u10",
+      "level": "A1",
+      "titleFr": "Free Time",
+      "titleFa": "اوقات فراغت",
+      "order": 10,
+      "cover": "meeting",
+      "file": "a1/en.a1.u10.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u10.review.application",
+          "exercise": {
+            "id": "en.a1.u10.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ توانایی در موقعیتی تازه"
+            },
+            "stimulus": "Mia: I play the piano at home.\nJay: I can sing, but I can’t play the piano.",
+            "prompt": {
+              "fr": "What can you ask Mia about her ability?",
+              "fa": "می‌خواهید دربارهٔ توانایی میا بپرسید. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Do you like tea?",
+              "b": "Can you play the piano?",
+              "c": "Where is your home?"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I play the piano at home.",
+            "feedback": {
+              "fa": "می‌توانید بپرسید آیا میا پیانو می‌زند."
+            },
+            "distractorFeedback": {
+              "c": "این پرسش جای خانه را می‌پرسد، نه توانایی میا.",
+              "a": "این پرسش دربارهٔ نوشیدنی مورد علاقه است، نه توانایی میا."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u10.assessment.application",
+          "exercise": {
+            "id": "en.a1.u10.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن اینکه فعالیتی را دوست دارید"
+            },
+            "stimulus": "Ava: I like reading at home.\nBen: I like music, too.",
+            "prompt": {
+              "fr": "You enjoy reading. What can you say to Ava?",
+              "fa": "از کتاب‌خواندن لذت می‌برید. به اوا چه می‌گویید؟"
+            },
+            "options": {
+              "a": "Do you like music?",
+              "b": "I can’t read.",
+              "c": "I like reading, too."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I like reading at home.",
+            "feedback": {
+              "fa": "برای گفتن اینکه کتاب‌خواندن را دوست دارید، می‌گویید I like reading."
+            },
+            "distractorFeedback": {
+              "b": "این گزینه می‌گوید نمی‌توانید بخوانید، اما می‌خواهید از علاقه‌تان بگویید.",
+              "a": "این گزینه دربارهٔ علاقهٔ اوا به موسیقی می‌پرسد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u11",
+      "level": "A1",
+      "titleFr": "Weather and Clothes",
+      "titleFa": "آب‌وهوا و لباس‌ها",
+      "order": 11,
+      "cover": "market",
+      "file": "a1/en.a1.u11.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u11.review.application",
+          "exercise": {
+            "id": "en.a1.u11.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری زبان آب‌وهوا و لباس‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Mina: Look at the children in the garden. It is cold, and they are wearing coats.\nReza: What is Sara wearing?\nMina: She is wearing a red coat.",
+            "prompt": {
+              "fr": "What can Reza say about Sara?",
+              "fa": "رضا دربارهٔ لباس سارا چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "She is wearing a hat.",
+              "b": "She is wearing a blue dress.",
+              "c": "She is wearing a red coat."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "She is wearing a red coat.",
+            "feedback": {
+              "fa": "سارا یک کت قرمز پوشیده است."
+            },
+            "distractorFeedback": {
+              "b": "در متن گفته شده سارا کت قرمز پوشیده است، نه لباس آبی.",
+              "a": "در متن گفته شده سارا کت قرمز پوشیده است؛ اشاره‌ای به کلاه نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u11.assessment.application",
+          "exercise": {
+            "id": "en.a1.u11.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ لباس کسی در موقعیتی تازه"
+            },
+            "stimulus": "At the bus stop, Amir sees Leila. She has a yellow umbrella and a green jacket.",
+            "prompt": {
+              "fr": "What can Amir ask about Leila?",
+              "fa": "امیر برای پرسیدن دربارهٔ لباس لیلا چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "What is she wearing?",
+              "b": "What is she eating?",
+              "c": "Where is she working?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She has a yellow umbrella and a green jacket.",
+            "feedback": {
+              "fa": "امیر می‌تواند بپرسد لیلا چه لباسی پوشیده است."
+            },
+            "distractorFeedback": {
+              "b": "متن دربارهٔ خوردن چیزی نیست؛ دربارهٔ وسایل و لباس لیلاست.",
+              "c": "متن چیزی دربارهٔ محل کار لیلا نمی‌گوید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u12",
+      "level": "A1",
+      "titleFr": "Work and Study",
+      "titleFa": "کار و درس",
+      "order": 12,
+      "cover": "meeting",
+      "file": "a1/en.a1.u12.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u12.review.application",
+          "exercise": {
+            "id": "en.a1.u12.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کارگیری زبان آموخته‌شده در موقعیتی تازه"
+            },
+            "stimulus": "Mia: This is my new school. My teacher is Mr. Lee. He teaches English.\nMia: My friend Sara studies here too. I help her with English.",
+            "prompt": {
+              "fr": "Who teaches English?",
+              "fa": "چه کسی انگلیسی درس می‌دهد؟"
+            },
+            "options": {
+              "a": "Mr. Lee",
+              "b": "Sara",
+              "c": "Mia"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "My teacher is Mr. Lee. He teaches English.",
+            "feedback": {
+              "fa": "آقای لی معلم میا است و انگلیسی درس می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "سارا دوست میا است و اینجا درس می‌خواند.",
+              "c": "میا دربارهٔ معلمش حرف می‌زند؛ او آقای لی است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u12.assessment.application",
+          "exercise": {
+            "id": "en.a1.u12.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه کسی در موقعیتی تازه چه کاری انجام می‌دهد"
+            },
+            "stimulus": "Nora: This is my brother’s office. He works with computers.\nNora: I visit him after class. He helps me with my homework.",
+            "prompt": {
+              "fr": "What does Nora’s brother do?",
+              "fa": "برادر نورا چه کاری انجام می‌دهد؟"
+            },
+            "options": {
+              "a": "He studies after class.",
+              "b": "He works with computers.",
+              "c": "He teaches Nora."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "He works with computers.",
+            "feedback": {
+              "fa": "نورا می‌گوید برادرش با کامپیوترها کار می‌کند."
+            },
+            "distractorFeedback": {
+              "c": "برادرش در تکالیف به نورا کمک می‌کند، اما نگفته که معلم اوست.",
+              "a": "نورا بعد از کلاس به دیدن برادرش می‌رود؛ نگفته که او درس می‌خواند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u13",
+      "level": "A1",
+      "titleFr": "Travel and Transport",
+      "titleFa": "سفر و وسایل حمل‌ونقل",
+      "order": 13,
+      "cover": "train_station",
+      "file": "a1/en.a1.u13.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u13.review.application",
+          "exercise": {
+            "id": "en.a1.u13.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست بلیت برای یک سفر کوتاه"
+            },
+            "stimulus": "At the station:\nMia: I would like a ticket to the museum, please.\nThe museum is two stops from here.",
+            "prompt": {
+              "fr": "What does Mia want?",
+              "fa": "میا چه می‌خواهد؟"
+            },
+            "options": {
+              "a": "A ticket to the airport.",
+              "b": "A ticket to the museum.",
+              "c": "A ticket to the hotel."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I would like a ticket to the museum, please.",
+            "feedback": {
+              "fa": "میا یک بلیت به مقصد موزه می‌خواهد."
+            },
+            "distractorFeedback": {
+              "c": "میا مقصد را موزه می‌گوید، نه هتل.",
+              "a": "میا مقصد را موزه می‌گوید، نه فرودگاه."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u13.assessment.application",
+          "exercise": {
+            "id": "en.a1.u13.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن زمان حرکت قطار در موقعیتی تازه"
+            },
+            "stimulus": "At the bus station:\nAva: I would like a ticket to the lake, please.\nSam: The bus leaves at nine.",
+            "prompt": {
+              "fr": "You want to know the bus time. What do you ask?",
+              "fa": "می‌خواهید زمان حرکت اتوبوس را بدانید. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Would you like a bus ticket?",
+              "b": "Where is the lake?",
+              "c": "What time does the bus leave?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The bus leaves at nine.",
+            "feedback": {
+              "fa": "برای پرسیدن زمان حرکت اتوبوس می‌پرسید: What time does the bus leave? یعنی اتوبوس چه ساعتی حرکت می‌کند؟"
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ جای دریاچه است، نه زمان حرکت اتوبوس.",
+              "a": "این پرسش می‌پرسد آیا کسی بلیت اتوبوس می‌خواهد؛ شما می‌خواهید زمان حرکت را بدانید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u14",
+      "level": "A1",
+      "titleFr": "How Are You Feeling?",
+      "titleFa": "حالت چطور است؟",
+      "order": 14,
+      "cover": "family",
+      "file": "a1/en.a1.u14.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u14.review.application",
+          "exercise": {
+            "id": "en.a1.u14.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ حال یک دوست در موقعیتی تازه"
+            },
+            "stimulus": "At school, Mia says, I am not well. I have got a headache.",
+            "prompt": {
+              "fr": "What can you ask Mia?",
+              "fa": "میا در مدرسه می‌گوید حالش خوب نیست و سردرد دارد. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Is this your bag?",
+              "b": "Have you got a book?",
+              "c": "Are you all right?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am not well.",
+            "feedback": {
+              "fa": "برای پرسیدن حال میا می‌توانید بگویید: «حالت خوب است؟»"
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ داشتن کتاب است، نه حال میا.",
+              "a": "این پرسش دربارهٔ صاحب کیف است، نه حال میا."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u14.assessment.application",
+          "exercise": {
+            "id": "en.a1.u14.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه همکلاسی حالش خوب نیست"
+            },
+            "stimulus": "At the library, Eli says, I have got a cough. I am not well today.",
+            "prompt": {
+              "fr": "What can you say to Eli?",
+              "fa": "الی در کتابخانه می‌گوید سرفه دارد و امروز حالش خوب نیست. چه پاسخی می‌دهید؟"
+            },
+            "options": {
+              "a": "I am sorry. You can rest.",
+              "b": "That is a nice bag.",
+              "c": "I am from Canada."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am not well today.",
+            "feedback": {
+              "fa": "وقتی کسی حالش خوب نیست، ابراز تأسف می‌کنید و پیشنهاد استراحت می‌دهید."
+            },
+            "distractorFeedback": {
+              "b": "این جمله دربارهٔ کیف است و به حال الی ربطی ندارد.",
+              "c": "این جمله می‌گوید اهل کجا هستید و پاسخ مناسبی نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a1.u15",
+      "level": "A1",
+      "titleFr": "Last Weekend",
+      "titleFa": "آخر هفتهٔ گذشته",
+      "order": 15,
+      "cover": "family",
+      "file": "a1/en.a1.u15.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a1.u15.review.application",
+          "exercise": {
+            "id": "en.a1.u15.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن اینکه دیروز کجا بودید"
+            },
+            "stimulus": "Mina: I was at the library yesterday. I read a book there.",
+            "prompt": {
+              "fr": "Where was Mina yesterday?",
+              "fa": "مینا دیروز کجا بود؟"
+            },
+            "options": {
+              "a": "At the library",
+              "b": "At home",
+              "c": "At school"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I was at the library yesterday.",
+            "feedback": {
+              "fa": "مینا می‌گوید دیروز در کتابخانه بود."
+            },
+            "distractorFeedback": {
+              "b": "مینا نگفت در خانه بود؛ گفت در کتابخانه بود.",
+              "c": "مینا نگفت در مدرسه بود؛ گفت در کتابخانه بود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a1.u15.assessment.application",
+          "exercise": {
+            "id": "en.a1.u15.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ کارهای آخر هفتهٔ گذشته"
+            },
+            "stimulus": "Omid: I was at home on Saturday. I cooked dinner and watched a film.",
+            "prompt": {
+              "fr": "What can you ask Omid about his weekend?",
+              "fa": "می‌خواهید از امید دربارهٔ کاری که آخر هفتهٔ گذشته انجام داده بپرسید. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Where are you now?",
+              "b": "What did you cook?",
+              "c": "Do you like films?"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I cooked dinner",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ کاری که امید در گذشته انجام داده، می‌توانید بپرسید چه چیزی پخته است."
+            },
+            "distractorFeedback": {
+              "c": "این پرسش دربارهٔ علاقهٔ کلی اوست؛ شما می‌خواهید دربارهٔ کاری که انجام داده بپرسید.",
+              "a": "این پرسش دربارهٔ جای فعلی امید است؛ او دربارهٔ آخر هفتهٔ گذشته حرف زده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,541 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.food-and-cafe-favourites",
+      "targetLanguage": "en",
+      "titleFr": "Food I Like",
+      "objectiveFr": "Name familiar foods and drinks, say what you like, and talk about food at home.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "What food do you like, Ben?",
+          "persian": "بن، چه غذایی دوست داری؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "I like rice and chicken. I eat rice at home.",
+          "persian": "برنج و مرغ دوست دارم. در خانه برنج می‌خورم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Do you like vegetables?",
+          "persian": "سبزیجات دوست داری؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "Yes. I like tomatoes and salad. We have some tomatoes in the kitchen.",
+          "persian": "بله. گوجه‌فرنگی و سالاد دوست دارم. در آشپزخانه کمی گوجه‌فرنگی داریم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "I like fruit. I eat an apple every day.",
+          "persian": "من میوه دوست دارم. هر روز یک سیب می‌خورم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "I do not like milk, but I like juice. Is there any juice at home?",
+          "persian": "من شیر دوست ندارم، اما آب‌میوه دوست دارم. در خانه آب‌میوه‌ای هست؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "Yes, there is some juice in the fridge. Would you like some water too?",
+          "persian": "بله، کمی آب‌میوه در یخچال هست. کمی آب هم میل داری؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "Yes, please. Thank you.",
+          "persian": "بله، لطفاً. ممنون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "rice",
+          "persian": "برنج"
+        },
+        {
+          "french": "chicken",
+          "persian": "مرغ"
+        },
+        {
+          "french": "vegetables",
+          "persian": "سبزیجات"
+        },
+        {
+          "french": "tomatoes",
+          "persian": "گوجه‌فرنگی"
+        },
+        {
+          "french": "salad",
+          "persian": "سالاد"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه چیزی را دوست دارید از «I like...» و برای گفتن اینکه دوست ندارید از «I do not like...» استفاده کنید. برای پرسیدن دربارهٔ وجود چیزی هم می‌توانید بگویید «Is there any ...?»",
+      "questions": [
+        {
+          "id": "en.a1.food-and-cafe-favourites.q1",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن غذایی که بن دوست دارد"
+            },
+            "stimulus": "Ava: What food do you like, Ben?\nBen: I like rice and chicken. I eat rice at home.",
+            "prompt": {
+              "fr": "What food does Ben like?",
+              "fa": "بن چه غذایی دوست دارد؟"
+            },
+            "options": {
+              "a": "Apples and bread",
+              "b": "Milk and juice",
+              "c": "Rice and chicken"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I like rice and chicken.",
+            "feedback": {
+              "fa": "بن می‌گوید برنج و مرغ دوست دارد."
+            },
+            "distractorFeedback": {
+              "a": "سیب و نان در این بخش به‌عنوان غذاهای مورد علاقهٔ بن نیامده‌اند.",
+              "b": "بن شیر را دوست ندارد و دربارهٔ دوست داشتن آب‌میوه هم در این بخش چیزی نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.q2",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن نوشیدنی‌ای که بن دوست ندارد"
+            },
+            "stimulus": "Ben: I do not like milk, but I like juice. Is there any juice at home?",
+            "prompt": {
+              "fr": "What does Ben not like?",
+              "fa": "بن چه چیزی را دوست ندارد؟"
+            },
+            "options": {
+              "a": "Milk",
+              "b": "Juice",
+              "c": "Water"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I do not like milk",
+            "feedback": {
+              "fa": "بن می‌گوید شیر دوست ندارد."
+            },
+            "distractorFeedback": {
+              "b": "بن می‌گوید آب‌میوه را دوست دارد.",
+              "c": "در این جمله از آب صحبت نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.q3",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه در آشپزخانه چه خوراکی‌ای دارند"
+            },
+            "stimulus": "Ben: Yes. I like tomatoes and salad. We have some tomatoes in the kitchen.",
+            "prompt": {
+              "fr": "What food do they have in the kitchen?",
+              "fa": "آن‌ها در آشپزخانه چه خوراکی‌ای دارند؟"
+            },
+            "options": {
+              "a": "Apples",
+              "b": "Tomatoes",
+              "c": "Chicken"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We have some tomatoes in the kitchen.",
+            "feedback": {
+              "fa": "بن می‌گوید در آشپزخانه کمی گوجه‌فرنگی دارند."
+            },
+            "distractorFeedback": {
+              "c": "مرغ در گفت‌وگو به‌عنوان غذایی که بن دوست دارد آمده، اما گفته نشده در آشپزخانه هست.",
+              "a": "در این بخش گفته نشده که در آشپزخانه سیب دارند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.q4",
+          "reorder": {
+            "id": "en.a1.food-and-cafe-favourites.q4",
+            "sentence": "I eat an apple every day.",
+            "tokens": [
+              "an",
+              "day.",
+              "eat",
+              "apple",
+              "I",
+              "every"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "present-simple",
+        "present-simple-neg-questions",
+        "a-an",
+        "countable-uncountable",
+        "some-any",
+        "there-is-are"
+      ],
+      "unitId": "en.a1.u6",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن سلیقه از «I like...» استفاده کنید.",
+          "examplesFr": [
+            "I like rice and chicken."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "برای منفی کردن جمله با «I»، از «do not» پیش از فعل استفاده کنید.",
+          "examplesFr": [
+            "I do not like milk."
+          ],
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "tipFa": "برای پرسیدن دربارهٔ وجود چیزی، در پرسش‌های ساده از «any» استفاده کنید.",
+          "examplesFr": [
+            "Is there any juice at home?"
+          ],
+          "noteId": "some-any"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "likes",
+        "home-food"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can name familiar food and drinks and say what I like and do not like.",
+          "I can ask if food or drinks are at home."
+        ],
+        "goals": [
+          "name_food_and_drinks",
+          "say_what_i_like",
+          "say_what_i_do_not_like",
+          "ask_about_food_at_home"
+        ],
+        "reviewOf": [
+          "en.a1.food-and-cafe-ordering"
+        ],
+        "production": {
+          "promptFr": "Tell a classmate about food and drinks you like and ask if one is at home.",
+          "promptFa": "به هم‌کلاسی خود دربارهٔ غذاها و نوشیدنی‌هایی که دوست دارید بگویید و بپرسید آیا یکی از آن‌ها در خانه هست.",
+          "sampleAnswer": "I like apples. I do not like milk. Is there any juice at home?",
+          "checklistFr": [
+            "Name one food you like.",
+            "Name one food or drink you do not like.",
+            "Ask if a food or drink is at home."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Is there any juice at home?",
+          "options": {
+            "a": "No, there is no juice at home.",
+            "b": "Yes, there is some juice in the fridge."
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a1.food-prep-at-home",
+      "targetLanguage": "en",
+      "titleFr": "Food at Home",
+      "objectiveFr": "Ask about food at home and prepare a simple meal together.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "We have some rice and tomatoes. Do we have any eggs?",
+          "persian": "کمی برنج و گوجه‌فرنگی داریم. تخم‌مرغی هم داریم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Yes, we have some eggs in the fridge.",
+          "persian": "بله، کمی تخم‌مرغ در یخچال داریم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Great. I like eggs with rice.",
+          "persian": "عالی است. تخم‌مرغ با برنج دوست دارم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "Do you want some tomatoes?",
+          "persian": "کمی گوجه‌فرنگی می‌خواهی؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "Yes, please. I do not like salad today.",
+          "persian": "بله، لطفاً. امروز سالاد دوست ندارم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Here are the tomatoes. The pan is on the table.",
+          "persian": "بفرما گوجه‌فرنگی‌ها. ماهیتابه روی میز است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Thank you. The eggs are good. We have a simple meal now.",
+          "persian": "ممنون. تخم‌مرغ‌ها خوب هستند. حالا یک غذای ساده داریم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "eggs",
+          "persian": "تخم‌مرغ"
+        },
+        {
+          "french": "fridge",
+          "persian": "یخچال"
+        },
+        {
+          "french": "rice",
+          "persian": "برنج"
+        },
+        {
+          "french": "tomatoes",
+          "persian": "گوجه‌فرنگی"
+        },
+        {
+          "french": "pan",
+          "persian": "ماهیتابه"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن دربارهٔ خوراکی‌های شمارش‌پذیر و ناشمارش‌پذیر در خانه، می‌توانید در پرسش از «any» و در پاسخ مثبت از «some» استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.food-prep-at-home.q1",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه تخم‌مرغ‌ها کجا هستند"
+            },
+            "stimulus": "Leo: Yes, we have some eggs in the fridge.",
+            "prompt": {
+              "fr": "Where are the eggs?",
+              "fa": "تخم‌مرغ‌ها کجا هستند؟"
+            },
+            "options": {
+              "a": "In the fridge",
+              "b": "On the table"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "some eggs in the fridge.",
+            "feedback": {
+              "fa": "تخم‌مرغ‌ها در یخچال هستند."
+            },
+            "distractorFeedback": {
+              "b": "ماهیتابه روی میز است؛ تخم‌مرغ‌ها در یخچال هستند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-prep-at-home.q2",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن غذایی که مایا امروز دوست ندارد"
+            },
+            "stimulus": "Maya: Yes, please. I do not like salad today.",
+            "prompt": {
+              "fr": "What does Maya not like today?",
+              "fa": "مایا امروز چه چیزی را دوست ندارد؟"
+            },
+            "options": {
+              "a": "Rice",
+              "b": "Salad"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I do not like salad today.",
+            "feedback": {
+              "fa": "مایا می‌گوید امروز سالاد دوست ندارد."
+            },
+            "distractorFeedback": {
+              "a": "مایا می‌گوید تخم‌مرغ با برنج دوست دارد؛ سالاد را امروز دوست ندارد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-prep-at-home.q3",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژهٔ مناسب برای پرسیدن دربارهٔ تخم‌مرغ"
+            },
+            "stimulus": "Do we have ___ eggs?",
+            "prompt": {
+              "fr": "Choose the word to complete the question.",
+              "fa": "واژهٔ مناسب را برای کامل کردن پرسش انتخاب کنید."
+            },
+            "options": {
+              "a": "any",
+              "b": "some"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do we have",
+            "feedback": {
+              "fa": "در این پرسش از «any» استفاده شده است."
+            },
+            "distractorFeedback": {
+              "b": "برای پرسش دربارهٔ داشتن تخم‌مرغ از «any» استفاده می‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.a1.food-prep-at-home.q4",
+          "reorder": {
+            "id": "en.a1.food-prep-at-home.q4",
+            "sentence": "The pan is on the table.",
+            "tokens": [
+              "table.",
+              "the",
+              "is",
+              "on",
+              "pan",
+              "The"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "present-simple-neg-questions",
+        "countable-uncountable",
+        "some-any",
+        "there-is-are",
+        "prepositions-place"
+      ],
+      "unitId": "en.a1.u6",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن دربارهٔ چیزی که دارید، از «Do we have...?» استفاده کنید و در پرسش از «any» کمک بگیرید.",
+          "examplesFr": [
+            "Do we have any eggs?"
+          ],
+          "noteId": "some-any"
+        },
+        {
+          "tipFa": "برای گفتن جای چیزی، از «on» برای روی سطح استفاده کنید.",
+          "examplesFr": [
+            "The pan is on the table."
+          ],
+          "noteId": "prepositions-place"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "home",
+        "some-any"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask what food is at home and talk about a simple meal."
+        ],
+        "goals": [
+          "ask_about_food_at_home",
+          "name_food_at_home",
+          "prepare_a_simple_meal"
+        ],
+        "reviewOf": [
+          "en.a1.food-and-cafe-favourites"
+        ],
+        "production": {
+          "promptFr": "Tell a classmate what food you have at home and ask about one more item.",
+          "promptFa": "به هم‌کلاسی خود بگویید در خانه چه خوراکی‌هایی دارید و دربارهٔ یک خوراکی دیگر بپرسید.",
+          "sampleAnswer": "We have some rice and eggs. Do we have any tomatoes?",
+          "checklistFr": [
+            "Name two foods at home.",
+            "Ask if you have one more food.",
+            "Use some or any."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t6"
+          ],
+          "promptFr": "Do we have any eggs?",
+          "options": {
+            "a": "Yes, we have some eggs in the fridge.",
+            "b": "No, we do not have eggs."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

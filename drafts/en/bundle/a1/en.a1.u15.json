@@ -1,0 +1,561 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.last-weekend-1",
+      "targetLanguage": "en",
+      "titleFr": "A Day at the Park",
+      "objectiveFr": "Say where you were and talk about a simple activity in the past.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, Sam. How was your Sunday?",
+          "persian": "سلام، سم. یکشنبه‌ات چطور بود؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "It was good. I was at the park with my brother.",
+          "persian": "خوب بود. با برادرم در پارک بودم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Was the park busy?",
+          "persian": "پارک شلوغ بود؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "No, it was quiet. We walked by the lake.",
+          "persian": "نه، خلوت بود. کنار دریاچه قدم زدیم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "Did you play football?",
+          "persian": "فوتبال بازی کردید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "No, we played a game on my phone. Then we watched the ducks.",
+          "persian": "نه، با گوشی‌ام بازی کردیم. بعد اردک‌ها را تماشا کردیم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "That sounds nice. Were you tired?",
+          "persian": "خوب به نظر می‌رسد. خسته بودید؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Sam",
+          "french": "A little. I was home at six.",
+          "persian": "کمی. ساعت شش خانه بودم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Sunday",
+          "persian": "یکشنبه"
+        },
+        {
+          "french": "park",
+          "persian": "پارک"
+        },
+        {
+          "french": "quiet",
+          "persian": "خلوت"
+        },
+        {
+          "french": "walked",
+          "persian": "قدم زد"
+        },
+        {
+          "french": "watched",
+          "persian": "تماشا کرد"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه در گذشته کجا بودید، از was یا were استفاده کنید. برای کارهای تمام‌شده، مانند walked، از شکل گذشتهٔ فعل استفاده می‌کنید.",
+      "questions": [
+        {
+          "id": "en.a1.last-weekend-1.q1",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه سم یکشنبه کجا بود"
+            },
+            "stimulus": "Maya: Hi, Sam. How was your Sunday?\nSam: It was good. I was at the park with my brother.",
+            "prompt": {
+              "fr": "Where was Sam on Sunday?",
+              "fa": "سم یکشنبه کجا بود؟"
+            },
+            "options": {
+              "a": "At school",
+              "b": "At home",
+              "c": "At the park"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I was at the park with my brother.",
+            "feedback": {
+              "fa": "سم می‌گوید با برادرش در پارک بود."
+            },
+            "distractorFeedback": {
+              "b": "سم در پایان روز به خانه رفت، اما یکشنبه در پارک بود.",
+              "a": "سم نگفت در مدرسه بود؛ گفت در پارک بود."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-1.q2",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن کاری که سم و برادرش انجام دادند"
+            },
+            "stimulus": "Sam: No, it was quiet. We walked by the lake.",
+            "prompt": {
+              "fr": "What did Sam and his brother do?",
+              "fa": "سم و برادرش چه کار کردند؟"
+            },
+            "options": {
+              "a": "They walked by the lake.",
+              "b": "They played football.",
+              "c": "They cooked dinner."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We walked by the lake.",
+            "feedback": {
+              "fa": "آن‌ها کنار دریاچه قدم زدند."
+            },
+            "distractorFeedback": {
+              "b": "سم گفت فوتبال بازی نکردند؛ کنار دریاچه قدم زدند.",
+              "c": "در گفت‌وگو گفته نشد که آن‌ها شام پختند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-1.q3",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل گذشتهٔ فعل در یک جمله"
+            },
+            "stimulus": "Sam: We walked by the lake.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "walk",
+              "b": "walked",
+              "c": "walking"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We walked by the lake.",
+            "feedback": {
+              "fa": "برای کاری که در گذشته انجام شده، از walked استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "walk شکل سادهٔ فعل است؛ در گفت‌وگو دربارهٔ گذشته از walked استفاده شده است.",
+              "c": "walking به‌تنهایی جمله را کامل نمی‌کند؛ شکل گذشتهٔ فعل walked است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-1.q4",
+          "reorder": {
+            "id": "en.a1.last-weekend-1.q4",
+            "sentence": "Was the park busy?",
+            "tokens": [
+              "busy?",
+              "park",
+              "Was",
+              "the"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "past-simple-be",
+        "past-simple-regular",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a1.u15",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن «بودم» یا «بود»، از was و برای «بودیم» یا «بودند» از were استفاده کنید.",
+          "examplesFr": [
+            "I was at the park.",
+            "We were tired."
+          ],
+          "noteId": "past-simple-be"
+        },
+        {
+          "tipFa": "برای بسیاری از فعل‌ها، برای حرف زدن دربارهٔ گذشته به آخر فعل ed اضافه می‌کنیم: walk می‌شود walked.",
+          "examplesFr": [
+            "We walked by the lake.",
+            "We watched the ducks."
+          ],
+          "noteId": "past-simple-regular"
+        },
+        {
+          "tipFa": "بعضی فعل‌های رایج شکل گذشتهٔ ویژه دارند؛ مثلاً go می‌شود went.",
+          "examplesFr": [
+            "I went to the park.",
+            "We saw the ducks."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "weekend",
+        "past-simple"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say where I was and talk about a simple activity in the past."
+        ],
+        "goals": [
+          "say_where_i_was",
+          "talk_about_past_activities",
+          "ask_about_the_past"
+        ],
+        "reviewOf": [
+          "en.a1.travel"
+        ],
+        "production": {
+          "promptFr": "Talk about one day last weekend. Say where you were and name two things you did.",
+          "promptFa": "دربارهٔ یک روز از آخر هفتهٔ گذشته صحبت کنید. بگویید کجا بودید و دو کاری را که انجام دادید نام ببرید.",
+          "sampleAnswer": "I was at home on Saturday. I cooked lunch and watched a film.",
+          "checklistFr": [
+            "Say where you were.",
+            "Name two things you did."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What did Sam and his brother watch?",
+          "options": {
+            "a": "A film",
+            "b": "The ducks",
+            "c": "A game"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a1.last-weekend-2",
+      "targetLanguage": "en",
+      "titleFr": "A Visit to Grandma",
+      "objectiveFr": "Talk about a past visit using was, went, and saw.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Leo",
+          "french": "Hi, Ava. How was your weekend?",
+          "persian": "سلام، اوا. آخر هفته‌ات چطور بود؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ava",
+          "french": "It was lovely. I went to my grandma's house on Saturday.",
+          "persian": "خیلی خوب بود. شنبه به خانهٔ مادربزرگم رفتم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Leo",
+          "french": "Was she at home?",
+          "persian": "او خانه بود؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ava",
+          "french": "Yes, she was. We cooked soup together.",
+          "persian": "بله، خانه بود. با هم سوپ پختیم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Leo",
+          "french": "What did you do after lunch?",
+          "persian": "بعد از ناهار چه کار کردید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Ava",
+          "french": "We looked at old photos and talked about my family.",
+          "persian": "به عکس‌های قدیمی نگاه کردیم و دربارهٔ خانواده‌ام حرف زدیم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Leo",
+          "french": "Did you see your cousins?",
+          "persian": "پسرعموها و دخترعموهایت را دیدی؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Ava",
+          "french": "Yes. They were there, too. We had tea before I went home.",
+          "persian": "بله. آن‌ها هم آنجا بودند. پیش از اینکه به خانه بروم، چای خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "weekend",
+          "persian": "آخر هفته"
+        },
+        {
+          "french": "grandma",
+          "persian": "مادربزرگ"
+        },
+        {
+          "french": "together",
+          "persian": "با هم"
+        },
+        {
+          "french": "photos",
+          "persian": "عکس‌ها"
+        },
+        {
+          "french": "cousins",
+          "persian": "پسرعموها و دخترعموها"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه به جایی رفتید، از went استفاده کنید. فعل‌های go و have شکل گذشتهٔ ویژه دارند: went و had.",
+      "questions": [
+        {
+          "id": "en.a1.last-weekend-2.q1",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه اوا به کجا رفت"
+            },
+            "stimulus": "Ava: It was lovely. I went to my grandma's house on Saturday.",
+            "prompt": {
+              "fr": "Where did Ava go on Saturday?",
+              "fa": "اوا شنبه به کجا رفت؟"
+            },
+            "options": {
+              "a": "To her grandma's house",
+              "b": "To the park",
+              "c": "To school"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I went to my grandma's house on Saturday.",
+            "feedback": {
+              "fa": "اوا شنبه به خانهٔ مادربزرگش رفت."
+            },
+            "distractorFeedback": {
+              "b": "اوا نگفت به پارک رفت؛ به خانهٔ مادربزرگش رفت.",
+              "c": "اوا نگفت به مدرسه رفت؛ به خانهٔ مادربزرگش رفت."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-2.q2",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن کاری که اوا بعد از ناهار انجام داد"
+            },
+            "stimulus": "Ava: We looked at old photos and talked about my family.",
+            "prompt": {
+              "fr": "What did Ava look at?",
+              "fa": "اوا به چه چیزی نگاه کرد؟"
+            },
+            "options": {
+              "a": "A film",
+              "b": "Old photos",
+              "c": "A map"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We looked at old photos",
+            "feedback": {
+              "fa": "اوا به عکس‌های قدیمی نگاه کرد."
+            },
+            "distractorFeedback": {
+              "c": "در گفت‌وگو از نقشه حرفی نیست؛ اوا عکس‌ها را نگاه کرد.",
+              "a": "در گفت‌وگو از تماشای فیلم حرفی نیست؛ اوا عکس‌ها را نگاه کرد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-2.q3",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل گذشتهٔ فعل go"
+            },
+            "stimulus": "I ___ to my grandma's house on Saturday.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "go",
+              "b": "goes",
+              "c": "went"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "to my grandma's house on Saturday.",
+            "feedback": {
+              "fa": "شکل گذشتهٔ go، واژهٔ went است."
+            },
+            "distractorFeedback": {
+              "a": "go شکل سادهٔ فعل است؛ جمله دربارهٔ شنبهٔ گذشته است.",
+              "b": "goes برای he، she یا it در زمان حال به کار می‌رود؛ شکل گذشته went است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.last-weekend-2.q4",
+          "reorder": {
+            "id": "en.a1.last-weekend-2.q4",
+            "sentence": "Was she at home?",
+            "tokens": [
+              "home?",
+              "at",
+              "Was",
+              "she"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "past-simple-be",
+        "past-simple-regular",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a1.u15",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "در پرسش دربارهٔ گذشته، was یا were را پیش از فاعل می‌آوریم.",
+          "examplesFr": [
+            "Was she at home?",
+            "Were they there?"
+          ],
+          "noteId": "past-simple-be"
+        },
+        {
+          "tipFa": "برای پرسیدن دربارهٔ کاری که در گذشته انجام شده، از did و شکل سادهٔ فعل استفاده کنید. پاسخ می‌تواند فعل را در شکل گذشته بیاورد.",
+          "examplesFr": [
+            "What did you do?",
+            "We cooked soup."
+          ],
+          "noteId": "past-simple-regular"
+        },
+        {
+          "tipFa": "شکل گذشتهٔ بعضی فعل‌ها با افزودن ed ساخته نمی‌شود؛ برای نمونه go به went و have به had تبدیل می‌شود.",
+          "examplesFr": [
+            "I went to my grandma's house.",
+            "We had tea."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "family",
+        "weekend",
+        "past-simple"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about a past visit and say what I did."
+        ],
+        "goals": [
+          "talk_about_a_past_visit",
+          "use_went_and_had",
+          "ask_what_someone_did"
+        ],
+        "reviewOf": [
+          "en.a1.family"
+        ],
+        "production": {
+          "promptFr": "Talk about a visit to a friend or family member last weekend. Say where you went and one thing you did.",
+          "promptFa": "دربارهٔ دیدار از یک دوست یا عضو خانواده در آخر هفتهٔ گذشته صحبت کنید. بگویید کجا رفتید و یک کاری را که انجام دادید بگویید.",
+          "sampleAnswer": "I went to my aunt's house. We had tea and looked at photos.",
+          "checklistFr": [
+            "Say where you went.",
+            "Name one thing you did."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Who was at the house, too?",
+          "options": {
+            "a": "Ava's teachers",
+            "b": "Leo's friends",
+            "c": "Ava's cousins"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

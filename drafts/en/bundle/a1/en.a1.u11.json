@@ -1,0 +1,527 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.weather.today",
+      "targetLanguage": "en",
+      "titleFr": "What Is the Weather Like?",
+      "objectiveFr": "Say what the weather is like and what people are wearing.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, Sam. It is sunny today.",
+          "persian": "سلام، سم. امروز هوا آفتابی است."
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "Yes. The sky is blue, and the sun is shining.",
+          "persian": "بله. آسمان آبی است و خورشید می‌تابد."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "What are you wearing?",
+          "persian": "چه لباسی پوشیده‌ای؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "I am wearing a white shirt and blue jeans.",
+          "persian": "یک پیراهن سفید و شلوار جین آبی پوشیده‌ام."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "I am wearing a dress. Are you wearing a hat?",
+          "persian": "من یک پیراهن زنانه پوشیده‌ام. کلاه سر گذاشته‌ای؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "No, I am not. It is warm today.",
+          "persian": "نه. امروز هوا گرم است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Look! Ben is wearing a green jacket.",
+          "persian": "نگاه کن! بن یک کت سبز پوشیده است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "sunny",
+          "persian": "آفتابی"
+        },
+        {
+          "french": "sky",
+          "persian": "آسمان"
+        },
+        {
+          "french": "shirt",
+          "persian": "پیراهن"
+        },
+        {
+          "french": "jeans",
+          "persian": "شلوار جین"
+        },
+        {
+          "french": "jacket",
+          "persian": "کت"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه کسی در همین لحظه چه لباسی پوشیده است، از ساختار am/is/are wearing استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.weather.today.q1",
+          "exercise": {
+            "id": "en.a1.weather.today.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن وضعیت هوا"
+            },
+            "stimulus": "Maya: Hi, Sam. It is sunny today.\nSam: Yes. The sky is blue, and the sun is shining.",
+            "prompt": {
+              "fr": "What is the weather like today?",
+              "fa": "امروز هوا چطور است؟"
+            },
+            "options": {
+              "a": "Rainy",
+              "b": "Sunny",
+              "c": "Cold"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is sunny today.",
+            "feedback": {
+              "fa": "مایا می‌گوید امروز هوا آفتابی است."
+            },
+            "distractorFeedback": {
+              "c": "در متن گفته نشده هوا سرد است؛ امروز آفتابی است.",
+              "a": "در متن گفته نشده هوا بارانی است؛ امروز آفتابی است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.today.q2",
+          "exercise": {
+            "id": "en.a1.weather.today.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن لباس سم"
+            },
+            "stimulus": "Sam: I am wearing a white shirt and blue jeans.",
+            "prompt": {
+              "fr": "What is Sam wearing?",
+              "fa": "سم چه لباسی پوشیده است؟"
+            },
+            "options": {
+              "a": "A dress",
+              "b": "A green jacket",
+              "c": "A white shirt and blue jeans"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am wearing a white shirt and blue jeans.",
+            "feedback": {
+              "fa": "سم پیراهن سفید و شلوار جین آبی پوشیده است."
+            },
+            "distractorFeedback": {
+              "b": "کت سبز را بن پوشیده است، نه سم.",
+              "a": "مایا پیراهن زنانه پوشیده است، نه سم."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.today.q3",
+          "exercise": {
+            "id": "en.a1.weather.today.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کاربردن شکل درست فعل be در زمان حال استمراری"
+            },
+            "stimulus": "I ___ wearing a white shirt and blue jeans.",
+            "prompt": {
+              "fr": "Choose the word to complete the sentence.",
+              "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I ___ wearing a white shirt and blue jeans.",
+            "feedback": {
+              "fa": "با I از am استفاده می‌کنیم: I am wearing."
+            },
+            "distractorFeedback": {
+              "b": "is با he، she یا it می‌آید؛ این جمله با I شروع شده است.",
+              "c": "are با you، we یا they می‌آید؛ این جمله با I شروع شده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.today.q4",
+          "reorder": {
+            "id": "en.a1.weather.today.q4",
+            "sentence": "The sky is blue, and the sun is shining.",
+            "tokens": [
+              "is",
+              "sun",
+              "The",
+              "sky",
+              "the",
+              "and",
+              "blue,",
+              "shining.",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "present-continuous",
+        "be-verb"
+      ],
+      "unitId": "en.a1.u11",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن کاری که همین حالا در جریان است، شکل مناسب فعل be را پیش از فعلِ ingدار بیاورید: I am wearing.",
+          "examplesFr": [
+            "I am wearing a white shirt.",
+            "Ben is wearing a green jacket."
+          ],
+          "noteId": "present-continuous"
+        }
+      ],
+      "resourceTags": [
+        "weather",
+        "clothes",
+        "present-continuous"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say what the weather is like and what people are wearing."
+        ],
+        "goals": [
+          "describe_weather",
+          "name_clothes",
+          "use_present_continuous"
+        ],
+        "reviewOf": [
+          "en.a1.u10"
+        ],
+        "production": {
+          "promptFr": "Describe the weather today and say what you are wearing. Then describe what one other person is wearing.",
+          "promptFa": "هوای امروز را توصیف کنید و بگویید چه لباسی پوشیده‌اید. بعد لباس یک نفر دیگر را هم توصیف کنید.",
+          "sampleAnswer": "It is sunny today. I am wearing a blue shirt. My friend is wearing a coat.",
+          "checklistFr": [
+            "Say what the weather is like.",
+            "Say what you are wearing.",
+            "Say what another person is wearing."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What is Sam wearing?",
+          "options": {
+            "a": "A white shirt and blue jeans",
+            "b": "A dress",
+            "c": "A green jacket"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.weather.rainy",
+      "targetLanguage": "en",
+      "titleFr": "A Rainy Day",
+      "objectiveFr": "Talk about rainy weather and clothes people are wearing.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Leo, look outside. It is raining.",
+          "persian": "لئو، بیرون را نگاه کن. باران می‌بارد."
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Yes, and it is windy too.",
+          "persian": "بله، هوا باد هم دارد."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "I am wearing my boots and a raincoat.",
+          "persian": "چکمه‌ها و بارانی‌ام را پوشیده‌ام."
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "Good idea. I am wearing a warm sweater.",
+          "persian": "فکر خوبی است. من یک پلیور گرم پوشیده‌ام."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "Is Nina carrying an umbrella?",
+          "persian": "نینا چتر همراهش دارد؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Yes. She is carrying a red umbrella and wearing a hat.",
+          "persian": "بله. او یک چتر قرمز همراه دارد و کلاه سر گذاشته است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "We are staying inside after class.",
+          "persian": "بعد از کلاس داخل می‌مانیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "raining",
+          "persian": "بارانی؛ در حال باریدن"
+        },
+        {
+          "french": "windy",
+          "persian": "بادخیز"
+        },
+        {
+          "french": "boots",
+          "persian": "چکمه"
+        },
+        {
+          "french": "raincoat",
+          "persian": "بارانی"
+        },
+        {
+          "french": "umbrella",
+          "persian": "چتر"
+        }
+      ],
+      "usageNoteFa": "برای توصیف کاری که اکنون در جریان است، از فعل be و شکل ingدار فعل استفاده کنید؛ مانند is raining.",
+      "questions": [
+        {
+          "id": "en.a1.weather.rainy.q1",
+          "exercise": {
+            "id": "en.a1.weather.rainy.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن وضعیت هوا"
+            },
+            "stimulus": "Ava: Leo, look outside. It is raining.\nLeo: Yes, and it is windy too.",
+            "prompt": {
+              "fr": "What is the weather like?",
+              "fa": "هوا چطور است؟"
+            },
+            "options": {
+              "a": "Cold and snowy",
+              "b": "Sunny and warm",
+              "c": "Rainy and windy"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is raining.\nLeo: Yes, and it is windy too.",
+            "feedback": {
+              "fa": "باران می‌بارد و هوا بادخیز است."
+            },
+            "distractorFeedback": {
+              "b": "متن می‌گوید باران می‌بارد و هوا بادخیز است.",
+              "a": "در متن اشاره‌ای به برف یا سردی هوا نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.rainy.q2",
+          "exercise": {
+            "id": "en.a1.weather.rainy.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه نینا چه چیزی همراه دارد"
+            },
+            "stimulus": "Leo: Yes. She is carrying a red umbrella and wearing a hat.",
+            "prompt": {
+              "fr": "What is Nina carrying?",
+              "fa": "نینا چه چیزی همراه دارد؟"
+            },
+            "options": {
+              "a": "A red umbrella",
+              "b": "A raincoat",
+              "c": "A warm sweater"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She is carrying a red umbrella",
+            "feedback": {
+              "fa": "نینا یک چتر قرمز همراه دارد."
+            },
+            "distractorFeedback": {
+              "b": "بارانی آواست؛ نینا چتر قرمز همراه دارد.",
+              "c": "لئو پلیور گرم پوشیده است؛ نینا چتر قرمز همراه دارد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.rainy.q3",
+          "exercise": {
+            "id": "en.a1.weather.rainy.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "به‌کاربردن شکل درست فعل be در جملهٔ زمان حال استمراری"
+            },
+            "stimulus": "She ___ carrying a red umbrella",
+            "prompt": {
+              "fr": "Choose the word to complete the sentence.",
+              "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "carrying a red umbrella",
+            "feedback": {
+              "fa": "برای she از is استفاده می‌کنیم: She is carrying."
+            },
+            "distractorFeedback": {
+              "c": "are با you، we یا they می‌آید، نه Nina یا she.",
+              "a": "am با I می‌آید، نه Nina یا she."
+            }
+          }
+        },
+        {
+          "id": "en.a1.weather.rainy.q4",
+          "reorder": {
+            "id": "en.a1.weather.rainy.q4",
+            "sentence": "I am wearing my boots and a raincoat.",
+            "tokens": [
+              "and",
+              "boots",
+              "a",
+              "am",
+              "raincoat.",
+              "my",
+              "I",
+              "wearing"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "present-continuous",
+        "be-verb"
+      ],
+      "unitId": "en.a1.u11",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "با he، she یا it از is و با we یا they از are استفاده کنید؛ سپس فعل را با ing بیاورید.",
+          "examplesFr": [
+            "She is carrying a red umbrella.",
+            "We are staying inside."
+          ],
+          "noteId": "present-continuous"
+        }
+      ],
+      "resourceTags": [
+        "weather",
+        "clothes",
+        "present-continuous"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about rainy weather and clothes people are wearing."
+        ],
+        "goals": [
+          "describe_rainy_weather",
+          "talk_about_clothes",
+          "ask_about_what_people_are_doing"
+        ],
+        "reviewOf": [
+          "en.a1.weather.today"
+        ],
+        "production": {
+          "promptFr": "Imagine it is rainy and windy. Say what you are wearing and what one friend is carrying.",
+          "promptFa": "تصور کنید هوا بارانی و بادخیز است. بگویید چه لباسی پوشیده‌اید و یکی از دوستانتان چه چیزی همراه دارد.",
+          "sampleAnswer": "It is raining and windy. I am wearing boots and a coat. My friend is carrying an umbrella.",
+          "checklistFr": [
+            "Describe the weather.",
+            "Say what you are wearing.",
+            "Say what your friend is carrying."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What is Nina carrying?",
+          "options": {
+            "a": "A raincoat",
+            "b": "A red umbrella",
+            "c": "A warm sweater"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

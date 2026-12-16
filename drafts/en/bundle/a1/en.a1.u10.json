@@ -1,0 +1,544 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.free-time.hobbies",
+      "targetLanguage": "en",
+      "titleFr": "Free Time Hobbies",
+      "objectiveFr": "Talk about hobbies you like and ask about another person’s hobbies.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, Sam. What do you like doing after school?",
+          "persian": "سلام، سم. بعد از مدرسه دوست داری چه‌کار کنی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "I like drawing and listening to music.",
+          "persian": "من نقاشی‌کشیدن و گوش‌دادن به موسیقی را دوست دارم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Do you like reading, too?",
+          "persian": "کتاب‌خواندن را هم دوست داری؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "Yes, I do. I read at home in the evening.",
+          "persian": "بله. عصرها در خانه کتاب می‌خوانم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "I like playing games with my sister.",
+          "persian": "من بازی‌کردن با خواهرم را دوست دارم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "That sounds fun. Do you like music?",
+          "persian": "چه جالب. موسیقی را دوست داری؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Yes. I like listening to music, too.",
+          "persian": "بله. من هم گوش‌دادن به موسیقی را دوست دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "drawing",
+          "persian": "نقاشی‌کشیدن"
+        },
+        {
+          "french": "listening to music",
+          "persian": "گوش‌دادن به موسیقی"
+        },
+        {
+          "french": "reading",
+          "persian": "کتاب‌خواندن"
+        },
+        {
+          "french": "playing games",
+          "persian": "بازی‌کردن"
+        },
+        {
+          "french": "after school",
+          "persian": "بعد از مدرسه"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه فعالیتی را دوست دارید، از like و شکل ing فعل استفاده کنید؛ مانند I like reading.",
+      "questions": [
+        {
+          "id": "en.a1.free-time.hobbies.q1",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص فعالیت‌هایی که سم دوست دارد"
+            },
+            "stimulus": "Sam: I like drawing and listening to music.",
+            "prompt": {
+              "fr": "What does Sam like?",
+              "fa": "سم چه فعالیت‌هایی را دوست دارد؟"
+            },
+            "options": {
+              "a": "Drawing and listening to music",
+              "b": "Reading and playing games",
+              "c": "Cooking and swimming"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I like drawing and listening to music.",
+            "feedback": {
+              "fa": "سم نقاشی‌کشیدن و گوش‌دادن به موسیقی را دوست دارد."
+            },
+            "distractorFeedback": {
+              "b": "سم در این جمله نقاشی‌کشیدن و گوش‌دادن به موسیقی را می‌گوید.",
+              "c": "سم در این جمله نقاشی‌کشیدن و گوش‌دادن به موسیقی را می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.hobbies.q2",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه سم کجا کتاب می‌خواند"
+            },
+            "stimulus": "Sam: Yes, I do. I read at home in the evening.",
+            "prompt": {
+              "fr": "Where does Sam read?",
+              "fa": "سم کجا کتاب می‌خواند؟"
+            },
+            "options": {
+              "a": "At school",
+              "b": "At home",
+              "c": "At the park"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I read at home in the evening.",
+            "feedback": {
+              "fa": "سم می‌گوید در خانه کتاب می‌خواند."
+            },
+            "distractorFeedback": {
+              "a": "سم در خانه کتاب می‌خواند، نه در مدرسه.",
+              "c": "سم در خانه کتاب می‌خواند، نه در پارک."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.hobbies.q3",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل‌کردن جمله دربارهٔ علاقه به فعالیت"
+            },
+            "stimulus": "I like ___ games with my sister.",
+            "prompt": {
+              "fr": "Maya talks about an activity she enjoys. Complete the sentence.",
+              "fa": "مایا دربارهٔ فعالیتی که دوست دارد حرف می‌زند. جمله را کامل کنید."
+            },
+            "options": {
+              "a": "play",
+              "b": "plays",
+              "c": "playing"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I like ___ games with my sister.",
+            "feedback": {
+              "fa": "بعد از like برای بیان علاقه به فعالیت، playing به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "پس از like برای بیان علاقه به این فعالیت، شکل playing لازم است.",
+              "b": "پس از like برای بیان علاقه به این فعالیت، شکل playing لازم است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.hobbies.q4",
+          "reorder": {
+            "id": "en.a1.free-time.hobbies.q4",
+            "sentence": "I like drawing and listening to music.",
+            "tokens": [
+              "like",
+              "to",
+              "drawing",
+              "music.",
+              "and",
+              "I",
+              "listening"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "like-ing",
+        "present-simple",
+        "yes-no-questions"
+      ],
+      "unitId": "en.a1.u10",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "بعد از like، برای نام‌بردن از فعالیت، فعل را با ing بیاورید؛ مانند like reading و like playing.",
+          "examplesFr": [
+            "I like drawing.",
+            "I like playing games."
+          ],
+          "noteId": "like-ing"
+        },
+        {
+          "tipFa": "برای پرسیدن دربارهٔ علاقه، از Do you like و سپس نام فعالیت استفاده کنید.",
+          "examplesFr": [
+            "Do you like reading?",
+            "Do you like music?"
+          ],
+          "noteId": "yes-no-questions"
+        }
+      ],
+      "resourceTags": [
+        "free-time",
+        "hobbies"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about free-time activities I like.",
+          "I can ask someone about their hobbies."
+        ],
+        "goals": [
+          "talk_about_hobbies",
+          "ask_about_hobbies",
+          "use_like_ing"
+        ],
+        "reviewOf": [
+          "en.a1.u9"
+        ],
+        "production": {
+          "promptFr": "Talk to a partner about free-time activities. Say two activities you like and ask which activity your partner likes.",
+          "promptFa": "با یک نفر دربارهٔ فعالیت‌های اوقات فراغت گفت‌وگو کنید. دو فعالیتی را که دوست دارید بگویید و بپرسید او چه فعالیتی را دوست دارد.",
+          "sampleAnswer": "I like reading and drawing. Do you like playing games?",
+          "checklistFr": [
+            "Say two activities you like.",
+            "Use like with an activity ending in ing.",
+            "Ask your partner about an activity."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What does Maya like doing with her sister?",
+          "options": {
+            "a": "Reading books",
+            "b": "Listening to music",
+            "c": "Playing games"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a1.free-time.abilities",
+      "targetLanguage": "en",
+      "titleFr": "Things We Can Do",
+      "objectiveFr": "Say what you can and cannot do and ask about another person’s abilities.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Hi, Leo. Can you swim?",
+          "persian": "سلام، لئو. می‌توانی شنا کنی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Yes, I can. I can swim in the pool.",
+          "persian": "بله. می‌توانم در استخر شنا کنم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Can you ride a bike?",
+          "persian": "می‌توانی دوچرخه‌سواری کنی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "No, I can’t. But I can play football.",
+          "persian": "نه. اما می‌توانم فوتبال بازی کنم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "I can play the piano, but I can’t sing.",
+          "persian": "من می‌توانم پیانو بزنم، اما نمی‌توانم آواز بخوانم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Can you draw?",
+          "persian": "می‌توانی نقاشی بکشی؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "Yes, I can. I like drawing at home.",
+          "persian": "بله. می‌توانم. دوست دارم در خانه نقاشی بکشم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "swim",
+          "persian": "شناکردن"
+        },
+        {
+          "french": "pool",
+          "persian": "استخر"
+        },
+        {
+          "french": "ride a bike",
+          "persian": "دوچرخه‌سواری‌کردن"
+        },
+        {
+          "french": "play football",
+          "persian": "فوتبال‌بازی‌کردن"
+        },
+        {
+          "french": "sing",
+          "persian": "آوازخواندن"
+        }
+      ],
+      "usageNoteFa": "برای گفتن توانایی از can و برای ناتوانی از can’t استفاده کنید. در پرسش، can پیش از فاعل می‌آید.",
+      "questions": [
+        {
+          "id": "en.a1.free-time.abilities.q1",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص توانایی لئو در شنا"
+            },
+            "stimulus": "Leo: Yes, I can. I can swim in the pool.",
+            "prompt": {
+              "fr": "Can Leo swim?",
+              "fa": "آیا لئو می‌تواند شنا کند؟"
+            },
+            "options": {
+              "a": "No, he can’t.",
+              "b": "Yes, he can.",
+              "c": "Yes, he can ride a bike."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I can swim in the pool.",
+            "feedback": {
+              "fa": "لئو می‌گوید که می‌تواند در استخر شنا کند."
+            },
+            "distractorFeedback": {
+              "c": "لئو می‌تواند شنا کند؛ دوچرخه‌سواری را در این گفت‌وگو بلد نیست.",
+              "a": "لئو می‌گوید که می‌تواند شنا کند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.abilities.q2",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لئو چه کاری را نمی‌تواند انجام دهد"
+            },
+            "stimulus": "Leo: No, I can’t. But I can play football.",
+            "prompt": {
+              "fr": "What can’t Leo do?",
+              "fa": "لئو چه کاری را نمی‌تواند انجام دهد؟"
+            },
+            "options": {
+              "a": "Swim",
+              "b": "Play football",
+              "c": "Ride a bike"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "No, I can’t.",
+            "feedback": {
+              "fa": "لئو در پاسخ به پرسش دربارهٔ دوچرخه‌سواری می‌گوید که نمی‌تواند این کار را انجام دهد."
+            },
+            "distractorFeedback": {
+              "a": "لئو می‌گوید که می‌تواند شنا کند.",
+              "b": "لئو می‌گوید که می‌تواند فوتبال بازی کند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.abilities.q3",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل‌کردن پرسش دربارهٔ توانایی"
+            },
+            "stimulus": "___ you draw?",
+            "prompt": {
+              "fr": "Ask about someone's ability. Complete the question.",
+              "fa": "دربارهٔ توانایی یک نفر بپرسید. پرسش را کامل کنید."
+            },
+            "options": {
+              "a": "Can",
+              "b": "Are",
+              "c": "Do"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "you draw?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ توانایی، Can را پیش از you می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "برای پرسیدن دربارهٔ توانایی از Can استفاده می‌کنیم، نه Are.",
+              "c": "برای پرسیدن دربارهٔ توانایی از Can استفاده می‌کنیم، نه Do."
+            }
+          }
+        },
+        {
+          "id": "en.a1.free-time.abilities.q4",
+          "reorder": {
+            "id": "en.a1.free-time.abilities.q4",
+            "sentence": "I can play the piano, but I can’t sing.",
+            "tokens": [
+              "piano,",
+              "but",
+              "I",
+              "can",
+              "play",
+              "sing.",
+              "I",
+              "can’t",
+              "the"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "can-cant",
+        "like-ing",
+        "yes-no-questions"
+      ],
+      "unitId": "en.a1.u10",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان توانایی از can + فعل ساده استفاده کنید؛ برای منفی‌کردن بگویید can’t + فعل ساده.",
+          "examplesFr": [
+            "I can swim.",
+            "I can’t sing."
+          ],
+          "noteId": "can-cant"
+        },
+        {
+          "tipFa": "در پرسش دربارهٔ توانایی، can پیش از فاعل می‌آید.",
+          "examplesFr": [
+            "Can you swim?",
+            "Can you draw?"
+          ],
+          "noteId": "can-cant"
+        }
+      ],
+      "resourceTags": [
+        "free-time",
+        "abilities"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say what I can and cannot do.",
+          "I can ask someone about an ability."
+        ],
+        "goals": [
+          "talk_about_abilities",
+          "ask_about_abilities",
+          "use_can_and_cant"
+        ],
+        "reviewOf": [
+          "en.a1.u10.hobbies"
+        ],
+        "production": {
+          "promptFr": "Tell a partner about two things you can do and one thing you cannot do. Ask what your partner can do.",
+          "promptFa": "به یک نفر بگویید چه دو کاری را می‌توانید انجام دهید و چه کاری را نمی‌توانید انجام دهید. از او بپرسید چه کاری می‌تواند انجام دهد.",
+          "sampleAnswer": "I can swim and draw. I can’t sing. Can you play football?",
+          "checklistFr": [
+            "Say two things you can do.",
+            "Say one thing you cannot do.",
+            "Ask a question with can."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What can Ava do?",
+          "options": {
+            "a": "She can play the piano.",
+            "b": "She can sing.",
+            "c": "She can ride a bike."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

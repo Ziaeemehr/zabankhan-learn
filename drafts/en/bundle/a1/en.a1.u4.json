@@ -1,0 +1,528 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.daily-routine-morning",
+      "targetLanguage": "en",
+      "titleFr": "My Morning Routine",
+      "objectiveFr": "Talk about simple morning activities and say when you do them.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "What time do you get up, Sam?",
+          "persian": "سَم، چه ساعتی بیدار می‌شوی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "I get up at seven o'clock.",
+          "persian": "ساعت هفت بیدار می‌شوم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Do you have breakfast at home?",
+          "persian": "در خانه صبحانه می‌خوری؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "Yes. I have bread and tea.",
+          "persian": "بله. نان و چای می‌خورم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "I usually drink coffee in the morning.",
+          "persian": "من معمولاً صبح‌ها قهوه می‌نوشم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "Then I go to work by bus.",
+          "persian": "بعد با اتوبوس به محل کار می‌روم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "I walk to school. It is near my home.",
+          "persian": "من پیاده به مدرسه می‌روم. مدرسه نزدیک خانه‌ام است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "get up",
+          "persian": "بیدار شدن"
+        },
+        {
+          "french": "breakfast",
+          "persian": "صبحانه"
+        },
+        {
+          "french": "bread",
+          "persian": "نان"
+        },
+        {
+          "french": "coffee",
+          "persian": "قهوه"
+        },
+        {
+          "french": "go to work",
+          "persian": "به محل کار رفتن"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن ساعت انجام کار روزمره می‌گویید «What time do you…?» و در پاسخ، پیش از ساعت از «at» استفاده می‌کنید.",
+      "questions": [
+        {
+          "id": "en.a1.daily-routine-morning.q1",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن ساعت بیدار شدن سَم"
+            },
+            "stimulus": "Sam: I get up at seven o'clock.",
+            "prompt": {
+              "fr": "What time does Sam get up?",
+              "fa": "سَم چه ساعتی بیدار می‌شود؟"
+            },
+            "options": {
+              "a": "At seven o'clock",
+              "b": "At eight o'clock",
+              "c": "At six o'clock"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "at seven o'clock",
+            "feedback": {
+              "fa": "سَم می‌گوید ساعت هفت بیدار می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "سَم ساعت هشت بیدار نمی‌شود؛ او ساعت هفت بیدار می‌شود.",
+              "c": "سَم ساعت شش بیدار نمی‌شود؛ او ساعت هفت بیدار می‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-morning.q2",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن خوراکی‌های صبحانهٔ سَم"
+            },
+            "stimulus": "Maya: Do you have breakfast at home?\nSam: Yes. I have bread and tea.",
+            "prompt": {
+              "fr": "What does Sam have for breakfast?",
+              "fa": "سَم برای صبحانه چه می‌خورد؟"
+            },
+            "options": {
+              "a": "Bread and coffee",
+              "b": "Bread and tea",
+              "c": "Tea and eggs"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have bread and tea.",
+            "feedback": {
+              "fa": "سَم برای صبحانه نان و چای می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "سَم قهوه نمی‌خورد؛ می‌گوید نان و چای می‌خورد.",
+              "c": "سَم تخم‌مرغ نمی‌خورد؛ می‌گوید نان و چای می‌خورد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-morning.q3",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل با I"
+            },
+            "stimulus": "Then I ___ to work by bus.",
+            "prompt": {
+              "fr": "Choose the correct word to complete the sentence.",
+              "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
+            },
+            "options": {
+              "a": "going",
+              "b": "goes",
+              "c": "go"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Then I ___ to work by bus.",
+            "feedback": {
+              "fa": "با «I» از شکل سادهٔ فعل استفاده می‌کنیم: «I go»."
+            },
+            "distractorFeedback": {
+              "b": "با «I» نمی‌گوییم «I goes»؛ شکل درست «I go» است.",
+              "a": "در این جمله از شکل سادهٔ فعل «go» استفاده می‌شود، نه «going»."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-morning.q4",
+          "reorder": {
+            "id": "en.a1.daily-routine-morning.q4",
+            "sentence": "I usually drink coffee in the morning.",
+            "tokens": [
+              "the",
+              "in",
+              "morning.",
+              "coffee",
+              "I",
+              "drink",
+              "usually"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "present-simple",
+        "yes-no-questions",
+        "prepositions-time"
+      ],
+      "unitId": "en.a1.u4",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان عادت‌های روزانه از حال ساده استفاده می‌کنیم: «I get up».",
+          "examplesFr": [
+            "I get up at seven o'clock.",
+            "I go to work by bus."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "برای پرسیدن دربارهٔ کارهای روزانهٔ مخاطب از «Do you…?» استفاده می‌کنیم.",
+          "examplesFr": [
+            "Do you have breakfast at home?"
+          ],
+          "noteId": "yes-no-questions"
+        }
+      ],
+      "resourceTags": [
+        "daily-routine",
+        "morning"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about simple morning activities and say when I do them."
+        ],
+        "goals": [
+          "talk_about_daily_routine",
+          "say_when_i_do_routine_activities"
+        ],
+        "reviewOf": [
+          "en.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Tell a classmate about your morning routine. Say when you get up and what you have for breakfast.",
+          "promptFa": "دربارهٔ برنامهٔ صبحگاهی‌تان به هم‌کلاسی خود بگویید. بگویید چه ساعتی بیدار می‌شوید و برای صبحانه چه می‌خورید.",
+          "sampleAnswer": "I get up at seven o'clock. I have bread and tea for breakfast.",
+          "checklistFr": [
+            "Say what time you get up.",
+            "Say what you have for breakfast."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What does Sam have for breakfast?",
+          "options": {
+            "a": "Tea and eggs",
+            "b": "Bread and coffee",
+            "c": "Bread and tea"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a1.daily-routine-after-work",
+      "targetLanguage": "en",
+      "titleFr": "After Work",
+      "objectiveFr": "Talk about everyday activities and how often you do them.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Sam",
+          "french": "What do you do after work, Maya?",
+          "persian": "مایا، بعد از کار چه‌کار می‌کنی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Maya",
+          "french": "I go home and cook dinner.",
+          "persian": "به خانه می‌روم و شام می‌پزم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Sam",
+          "french": "Do you watch television in the evening?",
+          "persian": "عصرها تلویزیون تماشا می‌کنی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Maya",
+          "french": "Sometimes. I usually read a book.",
+          "persian": "گاهی. من معمولاً کتاب می‌خوانم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Sam",
+          "french": "I sometimes play football with my friends.",
+          "persian": "من گاهی با دوستانم فوتبال بازی می‌کنم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Maya",
+          "french": "Do you go to bed late?",
+          "persian": "دیر می‌خوابی؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Sam",
+          "french": "No. I go to bed at ten o'clock.",
+          "persian": "نه. ساعت ده می‌خوابم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "after work",
+          "persian": "بعد از کار"
+        },
+        {
+          "french": "cook dinner",
+          "persian": "شام پختن"
+        },
+        {
+          "french": "in the evening",
+          "persian": "عصرها"
+        },
+        {
+          "french": "sometimes",
+          "persian": "گاهی"
+        },
+        {
+          "french": "usually",
+          "persian": "معمولاً"
+        }
+      ],
+      "usageNoteFa": "قیدهایی مانند «usually» و «sometimes» معمولاً پیش از فعل اصلی می‌آیند؛ برای نمونه: «I usually read» و «I sometimes play».",
+      "questions": [
+        {
+          "id": "en.a1.daily-routine-after-work.q1",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن کار مایا بعد از کار"
+            },
+            "stimulus": "Sam: What do you do after work, Maya?\nMaya: I go home and cook dinner.",
+            "prompt": {
+              "fr": "What does Maya do after work?",
+              "fa": "مایا بعد از کار چه‌کار می‌کند؟"
+            },
+            "options": {
+              "a": "She plays football.",
+              "b": "She cooks dinner.",
+              "c": "She reads a book."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I go home and cook dinner.",
+            "feedback": {
+              "fa": "مایا به خانه می‌رود و شام می‌پزد."
+            },
+            "distractorFeedback": {
+              "a": "سَم گاهی فوتبال بازی می‌کند؛ مایا بعد از کار شام می‌پزد.",
+              "c": "مایا معمولاً کتاب می‌خواند، اما بعد از کار به خانه می‌رود و شام می‌پزد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.q2",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن کاری که مایا معمولاً عصر انجام می‌دهد"
+            },
+            "stimulus": "Sam: Do you watch television in the evening?\nMaya: Sometimes. I usually read a book.",
+            "prompt": {
+              "fr": "What does Maya usually do in the evening?",
+              "fa": "مایا معمولاً عصرها چه‌کار می‌کند؟"
+            },
+            "options": {
+              "a": "She plays football.",
+              "b": "She watches television.",
+              "c": "She reads a book."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I usually read a book.",
+            "feedback": {
+              "fa": "مایا می‌گوید معمولاً کتاب می‌خواند."
+            },
+            "distractorFeedback": {
+              "b": "مایا تلویزیون را گاهی تماشا می‌کند؛ معمولاً کتاب می‌خواند.",
+              "a": "سَم گاهی فوتبال بازی می‌کند؛ مایا معمولاً کتاب می‌خواند."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.q3",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب جای مناسب قید تکرار"
+            },
+            "stimulus": "I ___ read a book.",
+            "prompt": {
+              "fr": "Choose the correct word to complete the sentence.",
+              "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
+            },
+            "options": {
+              "a": "usually",
+              "b": "usual",
+              "c": "usually read"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I ___ read a book.",
+            "feedback": {
+              "fa": "«Usually» قید تکرار است و پیش از فعل اصلی می‌آید: «I usually read»."
+            },
+            "distractorFeedback": {
+              "c": "اگر «usually read» را در جای خالی بگذاریم، «read» دوبار می‌آید. فقط «usually» را بنویسید.",
+              "b": "«Usual» صفت است؛ در این جمله به قید «usually» نیاز داریم."
+            }
+          }
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.q4",
+          "reorder": {
+            "id": "en.a1.daily-routine-after-work.q4",
+            "sentence": "I usually read a book.",
+            "tokens": [
+              "read",
+              "usually",
+              "a",
+              "book.",
+              "I"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "meeting",
+      "grammarNoteIds": [
+        "present-simple",
+        "adverbs-of-frequency",
+        "yes-no-questions",
+        "prepositions-time"
+      ],
+      "unitId": "en.a1.u4",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان عادت از حال ساده استفاده می‌کنیم: «I cook dinner».",
+          "examplesFr": [
+            "I go home and cook dinner."
+          ],
+          "noteId": "present-simple"
+        },
+        {
+          "tipFa": "«Usually» و «sometimes» پیش از فعل اصلی می‌آیند و میزان تکرار کار را نشان می‌دهند.",
+          "examplesFr": [
+            "I usually read a book.",
+            "I sometimes play football."
+          ],
+          "noteId": "adverbs-of-frequency"
+        }
+      ],
+      "resourceTags": [
+        "daily-routine",
+        "evening"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can describe simple everyday activities and say how often I do them."
+        ],
+        "goals": [
+          "talk_about_evening_routine",
+          "say_how_often_i_do_activities"
+        ],
+        "reviewOf": [
+          "en.a1.daily-routine-morning"
+        ],
+        "production": {
+          "promptFr": "Tell a classmate what you usually do after work and when you go to bed.",
+          "promptFa": "به هم‌کلاسی خود بگویید معمولاً بعد از کار چه‌کار می‌کنید و چه ساعتی می‌خوابید.",
+          "sampleAnswer": "I go home and cook dinner. I usually read a book. I go to bed at ten o'clock.",
+          "checklistFr": [
+            "Say what you do after work.",
+            "Use usually or sometimes.",
+            "Say when you go to bed."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What does Maya usually do in the evening?",
+          "options": {
+            "a": "She reads a book.",
+            "b": "She watches television.",
+            "c": "She plays football."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

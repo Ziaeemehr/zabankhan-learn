@@ -1,0 +1,543 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.city-map",
+      "targetLanguage": "en",
+      "titleFr": "A Walk in Town",
+      "objectiveFr": "Ask where places are and follow simple directions.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Excuse me, where is the museum?",
+          "persian": "ببخشید، موزه کجاست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "It is near the park.",
+          "persian": "نزدیک پارک است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Is the bank near the museum?",
+          "persian": "بانک نزدیک موزه است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "No. The bank is next to the library.",
+          "persian": "نه. بانک کنار کتابخانه است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "How do I get to the bank?",
+          "persian": "چطور به بانک بروم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "Go straight and turn left.",
+          "persian": "مستقیم برو و به چپ بپیچ."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Is it far?",
+          "persian": "دور است؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Sam",
+          "french": "No. It is across from the café.",
+          "persian": "نه. روبه‌روی کافه است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "museum",
+          "persian": "موزه"
+        },
+        {
+          "french": "park",
+          "persian": "پارک"
+        },
+        {
+          "french": "bank",
+          "persian": "بانک"
+        },
+        {
+          "french": "library",
+          "persian": "کتابخانه"
+        },
+        {
+          "french": "turn left",
+          "persian": "به چپ پیچیدن"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن جای یک مکان می‌توانید بگویید «Where is the ...?» و برای راهنمایی از فعل ساده استفاده کنید: «Go straight», «Turn left».",
+      "questions": [
+        {
+          "id": "en.a1.city-map.q1",
+          "exercise": {
+            "id": "en.a1.city-map.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جای بانک"
+            },
+            "stimulus": "Maya: Is the bank near the museum?\nSam: No. The bank is next to the library.\nMaya: Is it far?\nSam: No. It is across from the café.",
+            "prompt": {
+              "fr": "Where is the bank?",
+              "fa": "بانک کجاست؟"
+            },
+            "options": {
+              "a": "Across from the museum",
+              "b": "Near the park",
+              "c": "Next to the library"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Sam: No. The bank is next to the library.",
+            "feedback": {
+              "fa": "سَم می‌گوید بانک کنار کتابخانه است."
+            },
+            "distractorFeedback": {
+              "b": "موزه نزدیک پارک است؛ بانک کنار کتابخانه است.",
+              "a": "در گفت‌وگو گفته می‌شود بانک روبه‌روی کافه است، نه موزه."
+            }
+          }
+        },
+        {
+          "id": "en.a1.city-map.q2",
+          "exercise": {
+            "id": "en.a1.city-map.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جهت حرکت"
+            },
+            "stimulus": "Sam: Go straight and turn left.",
+            "prompt": {
+              "fr": "What should Maya do?",
+              "fa": "مایا باید چه کار کند؟"
+            },
+            "options": {
+              "a": "Turn left",
+              "b": "Turn right",
+              "c": "Stop here"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Go straight and turn left.",
+            "feedback": {
+              "fa": "سَم می‌گوید مستقیم برود و به چپ بپیچد."
+            },
+            "distractorFeedback": {
+              "c": "سَم می‌گوید به چپ بپیچد، نه اینکه همان‌جا بایستد.",
+              "b": "سَم می‌گوید به چپ بپیچد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.city-map.q3",
+          "exercise": {
+            "id": "en.a1.city-map.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب حرف اضافهٔ مکان"
+            },
+            "stimulus": "The bank is ___ the library.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "under",
+              "b": "next to",
+              "c": "behind"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The bank is ___ the library.",
+            "feedback": {
+              "fa": "بانک کنار کتابخانه است؛ برای «کنار» از «next to» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«under» به معنی زیر است، اما بانک کنار کتابخانه است.",
+              "c": "«behind» به معنی پشت است، اما بانک کنار کتابخانه است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.city-map.q4",
+          "reorder": {
+            "id": "en.a1.city-map.q4",
+            "sentence": "Go straight and turn left.",
+            "tokens": [
+              "left.",
+              "Go",
+              "straight",
+              "and",
+              "turn"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "directions",
+      "grammarNoteIds": [
+        "wh-questions",
+        "yes-no-questions",
+        "prepositions-place",
+        "imperatives"
+      ],
+      "unitId": "en.a1.u9",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن جای یک مکان، از «Where is ...?» استفاده کنید.",
+          "examplesFr": [
+            "Where is the museum?"
+          ],
+          "noteId": "wh-questions"
+        },
+        {
+          "tipFa": "در دستور مسیر از شکل سادهٔ فعل استفاده کنید: «Go straight»، «Turn left».",
+          "examplesFr": [
+            "Go straight and turn left."
+          ],
+          "noteId": "imperatives"
+        },
+        {
+          "tipFa": "برای گفتن اینکه جایی کنار مکان دیگری است، از «next to» استفاده کنید.",
+          "examplesFr": [
+            "It is next to the library."
+          ],
+          "noteId": "prepositions-place"
+        }
+      ],
+      "resourceTags": [
+        "places",
+        "directions"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say where places are and follow simple directions."
+        ],
+        "goals": [
+          "ask_for_a_place",
+          "understand_directions"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask where the library is. Then give a simple direction to it.",
+          "promptFa": "بپرسید کتابخانه کجاست و بعد یک مسیر ساده برای رسیدن به آن بگویید.",
+          "sampleAnswer": "Where is the library? Go straight and turn left.",
+          "checklistFr": [
+            "Ask where the library is.",
+            "Give a simple direction."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What does Sam say to do?",
+          "options": {
+            "a": "Go straight and turn right.",
+            "b": "Go straight and turn left.",
+            "c": "Turn left and go back."
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a1.find-the-cafe",
+      "targetLanguage": "en",
+      "titleFr": "Finding the Café",
+      "objectiveFr": "Ask if a place is nearby and follow simple directions.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Is there a café near here?",
+          "persian": "اینجا کافه‌ای نزدیک هست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Yes, there is one on this street.",
+          "persian": "بله، یک کافه در این خیابان هست."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Is it next to the hotel?",
+          "persian": "کنار هتل است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "No, it is opposite the supermarket.",
+          "persian": "نه، روبه‌روی سوپرمارکت است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "How can I get there?",
+          "persian": "چطور می‌توانم به آنجا بروم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Walk past the hotel and turn right.",
+          "persian": "از کنار هتل رد شو و به راست بپیچ."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "Is the café far from here?",
+          "persian": "کافه از اینجا دور است؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Leo",
+          "french": "No, it is very close.",
+          "persian": "نه، خیلی نزدیک است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "café",
+          "persian": "کافه"
+        },
+        {
+          "french": "street",
+          "persian": "خیابان"
+        },
+        {
+          "french": "hotel",
+          "persian": "هتل"
+        },
+        {
+          "french": "supermarket",
+          "persian": "سوپرمارکت"
+        },
+        {
+          "french": "turn right",
+          "persian": "به راست پیچیدن"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن اینکه کافه‌ای نزدیک هست، می‌توانید بگویید «Is there a café near here?» و برای نشان دادن جهت بگویید «Turn right».",
+      "questions": [
+        {
+          "id": "en.a1.find-the-cafe.q1",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پیدا کردن مکان کافه"
+            },
+            "stimulus": "Leo: No, it is opposite the supermarket.",
+            "prompt": {
+              "fr": "Where is the café?",
+              "fa": "کافه کجاست؟"
+            },
+            "options": {
+              "a": "Opposite the supermarket",
+              "b": "Next to the hotel",
+              "c": "In the park"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "opposite the supermarket.",
+            "feedback": {
+              "fa": "کافه روبه‌روی سوپرمارکت است."
+            },
+            "distractorFeedback": {
+              "c": "در متن گفته شده کافه روبه‌روی سوپرمارکت است.",
+              "b": "کافه روبه‌روی سوپرمارکت است، نه کنار هتل."
+            }
+          }
+        },
+        {
+          "id": "en.a1.find-the-cafe.q2",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جهت حرکت"
+            },
+            "stimulus": "Leo: Walk past the hotel and turn right.",
+            "prompt": {
+              "fr": "Which way should Ava turn?",
+              "fa": "آوا باید به کدام طرف بپیچد؟"
+            },
+            "options": {
+              "a": "Left",
+              "b": "Right",
+              "c": "Straight"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "turn right.",
+            "feedback": {
+              "fa": "لئو می‌گوید به راست بپیچد."
+            },
+            "distractorFeedback": {
+              "c": "دستور این است که به راست بپیچد.",
+              "a": "لئو می‌گوید به راست بپیچد."
+            }
+          }
+        },
+        {
+          "id": "en.a1.find-the-cafe.q3",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب ساختار درست برای پرسیدن وجود"
+            },
+            "stimulus": "___ there a café near here?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Are",
+              "b": "Do",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "there a café near here?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ وجود یک کافه، می‌گوییم «Is there a café ...?»."
+            },
+            "distractorFeedback": {
+              "a": "برای یک کافه از «Is there» استفاده می‌کنیم، نه «Are there».",
+              "b": "در این پرسش ساختار درست «Is there» است، نه «Do there»."
+            }
+          }
+        },
+        {
+          "id": "en.a1.find-the-cafe.q4",
+          "reorder": {
+            "id": "en.a1.find-the-cafe.q4",
+            "sentence": "Is there a café near here?",
+            "tokens": [
+              "near",
+              "here?",
+              "café",
+              "a",
+              "Is",
+              "there"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "directions",
+      "grammarNoteIds": [
+        "there-is-are",
+        "yes-no-questions",
+        "prepositions-place",
+        "imperatives"
+      ],
+      "unitId": "en.a1.u9",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن وجود یک مکان، «Is there a ...?» بگویید.",
+          "examplesFr": [
+            "Is there a café near here?"
+          ],
+          "noteId": "there-is-are"
+        },
+        {
+          "tipFa": "برای راهنمایی از شکل سادهٔ فعل استفاده کنید: «Walk past ...», «Turn right».",
+          "examplesFr": [
+            "Walk past the hotel and turn right."
+          ],
+          "noteId": "imperatives"
+        },
+        {
+          "tipFa": "برای گفتن «روبروی»، می‌توانید از «opposite» استفاده کنید.",
+          "examplesFr": [
+            "It is opposite the supermarket."
+          ],
+          "noteId": "prepositions-place"
+        }
+      ],
+      "resourceTags": [
+        "places",
+        "directions"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask if a place is near here.",
+          "I can follow a short direction."
+        ],
+        "goals": [
+          "ask_if_place_exists",
+          "follow_directions"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask if there is a library near here and ask how to get there.",
+          "promptFa": "بپرسید آیا کتابخانه‌ای نزدیک اینجاست و چطور می‌توانید به آنجا بروید.",
+          "sampleAnswer": "Is there a library near here? How can I get there?",
+          "checklistFr": [
+            "Ask if a library is nearby.",
+            "Ask how to get there."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Is the café next to the hotel?",
+          "options": {
+            "a": "Yes",
+            "b": "No"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

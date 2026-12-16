@@ -1,0 +1,547 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.travel.ticket",
+      "targetLanguage": "en",
+      "titleFr": "A Train Ticket",
+      "objectiveFr": "Ask for a train ticket and find out the departure time.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hello. I would like a ticket to Boston, please.",
+          "persian": "سلام. لطفاً یک بلیت به مقصد بوستون می‌خواهم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "One way or round trip?",
+          "persian": "یک‌طرفه یا رفت‌وبرگشت؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Round trip, please. How much is it?",
+          "persian": "رفت‌وبرگشت، لطفاً. قیمتش چقدر است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "It is twenty dollars.",
+          "persian": "بیست دلار است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "What time does the train leave?",
+          "persian": "قطار چه ساعتی حرکت می‌کند؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "It leaves at ten fifteen, from platform two.",
+          "persian": "ساعت ده و پانزده دقیقه، از سکوی دو حرکت می‌کند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Thank you. Here you are.",
+          "persian": "ممنون. بفرمایید."
+        },
+        {
+          "id": "t8",
+          "speaker": "Sam",
+          "french": "Thank you. Have a nice trip!",
+          "persian": "ممنون. سفر خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "ticket",
+          "persian": "بلیت"
+        },
+        {
+          "french": "round trip",
+          "persian": "رفت‌وبرگشت"
+        },
+        {
+          "french": "dollars",
+          "persian": "دلار"
+        },
+        {
+          "french": "train",
+          "persian": "قطار"
+        },
+        {
+          "french": "platform",
+          "persian": "سکو"
+        }
+      ],
+      "usageNoteFa": "برای درخواست مؤدبانه می‌توانید بگویید «I would like ...». برای پرسیدن زمان، از «What time» استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.travel.ticket.q1",
+          "exercise": {
+            "id": "en.a1.travel.ticket.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص مقصد بلیت مایا"
+            },
+            "stimulus": "Maya: Hello. I would like a ticket to Boston, please.",
+            "prompt": {
+              "fr": "Where does Maya want to go?",
+              "fa": "مایا می‌خواهد به کجا برود؟"
+            },
+            "options": {
+              "a": "Boston",
+              "b": "Chicago",
+              "c": "New York"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "a ticket to Boston",
+            "feedback": {
+              "fa": "مایا بلیت به مقصد بوستون می‌خواهد."
+            },
+            "distractorFeedback": {
+              "b": "مقصد گفته‌شده بوستون است، نه شیکاگو.",
+              "c": "مقصد گفته‌شده بوستون است، نه نیویورک."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.ticket.q2",
+          "exercise": {
+            "id": "en.a1.travel.ticket.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن قیمت بلیت"
+            },
+            "stimulus": "Sam: It is twenty dollars.",
+            "prompt": {
+              "fr": "How much is the ticket?",
+              "fa": "قیمت بلیت چقدر است؟"
+            },
+            "options": {
+              "a": "Ten dollars",
+              "b": "Twenty dollars",
+              "c": "Two dollars"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is twenty dollars.",
+            "feedback": {
+              "fa": "قیمت بلیت بیست دلار است."
+            },
+            "distractorFeedback": {
+              "a": "قیمت گفته‌شده بیست دلار است، نه ده دلار.",
+              "c": "قیمت گفته‌شده بیست دلار است، نه دو دلار."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.ticket.q3",
+          "exercise": {
+            "id": "en.a1.travel.ticket.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن زمان حرکت قطار"
+            },
+            "stimulus": "Maya: What time does the train leave?",
+            "prompt": {
+              "fr": "Maya wants to know the train time. Choose her question.",
+              "fa": "مایا می‌خواهد زمان حرکت قطار را بداند. پرسش او را انتخاب کنید."
+            },
+            "options": {
+              "a": "How much is the ticket?",
+              "b": "Where is platform two?",
+              "c": "What time does the train leave?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "What time does the train leave?",
+            "feedback": {
+              "fa": "مایا با What time زمان حرکت قطار را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "b": "این پرسش دربارهٔ جای سکو است، نه زمان حرکت.",
+              "a": "این پرسش قیمت بلیت را می‌پرسد، نه زمان حرکت."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.ticket.q4",
+          "reorder": {
+            "id": "en.a1.travel.ticket.q4",
+            "sentence": "What time does the train leave?",
+            "tokens": [
+              "the",
+              "What",
+              "train",
+              "time",
+              "leave?",
+              "does"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "train_station",
+      "grammarNoteIds": [
+        "would-like",
+        "wh-questions"
+      ],
+      "unitId": "en.a1.u13",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست مؤدبانهٔ بلیت بگویید «I would like a ticket, please».",
+          "examplesFr": [
+            "I would like a ticket to Boston, please."
+          ],
+          "noteId": "would-like"
+        },
+        {
+          "tipFa": "برای پرسیدن زمان از «What time» استفاده کنید و بعد بگویید چه چیزی را می‌پرسید.",
+          "examplesFr": [
+            "What time does the train leave?"
+          ],
+          "noteId": "wh-questions"
+        }
+      ],
+      "resourceTags": [
+        "travel",
+        "transport",
+        "tickets"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for a train ticket.",
+          "I can ask when a train leaves."
+        ],
+        "goals": [
+          "ask_for_a_ticket",
+          "ask_about_departure_time",
+          "understand_basic_ticket_information"
+        ],
+        "reviewOf": [
+          "en.a1.u7.shopping",
+          "en.a1.u5.time"
+        ],
+        "production": {
+          "promptFr": "Imagine you are at a train station. Ask for a round-trip ticket to a place and ask what time the train leaves.",
+          "promptFa": "تصور کنید در ایستگاه قطار هستید. یک بلیت رفت‌وبرگشت به مقصدی بخواهید و بپرسید قطار چه ساعتی حرکت می‌کند.",
+          "sampleAnswer": "I would like a round-trip ticket to Boston, please. What time does the train leave?",
+          "checklistFr": [
+            "Ask for a ticket politely.",
+            "Say where you want to go.",
+            "Ask what time the train leaves."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What time does the train leave?",
+          "options": {
+            "a": "At two fifteen",
+            "b": "At ten fifty",
+            "c": "At ten fifteen"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a1.travel.bus",
+      "targetLanguage": "en",
+      "titleFr": "Taking the Bus",
+      "objectiveFr": "Ask for a bus ticket and understand a simple route.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Excuse me. I would like a bus ticket to the airport, please.",
+          "persian": "ببخشید. لطفاً یک بلیت اتوبوس به مقصد فرودگاه می‌خواهم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Of course. One ticket?",
+          "persian": "حتماً. یک بلیت؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Yes, please. Where is the bus stop?",
+          "persian": "بله، لطفاً. ایستگاه اتوبوس کجاست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "It is outside, next to the hotel.",
+          "persian": "بیرون است، کنار هتل."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "Does the bus go to the airport?",
+          "persian": "این اتوبوس به فرودگاه می‌رود؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Yes. It leaves in five minutes.",
+          "persian": "بله. پنج دقیقهٔ دیگر حرکت می‌کند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ava",
+          "french": "Great. How much is the ticket?",
+          "persian": "عالی است. قیمت بلیت چقدر است؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Leo",
+          "french": "Four dollars, please.",
+          "persian": "لطفاً چهار دلار."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bus",
+          "persian": "اتوبوس"
+        },
+        {
+          "french": "airport",
+          "persian": "فرودگاه"
+        },
+        {
+          "french": "stop",
+          "persian": "ایستگاه"
+        },
+        {
+          "french": "outside",
+          "persian": "بیرون"
+        },
+        {
+          "french": "leaves",
+          "persian": "حرکت می‌کند"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن مقصد می‌توانید بگویید «Does the bus go to ...?» و برای پرسیدن مکان از «Where is ...?» استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a1.travel.bus.q1",
+          "exercise": {
+            "id": "en.a1.travel.bus.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص مقصد اتوبوس"
+            },
+            "stimulus": "Ava: Excuse me. I would like a bus ticket to the airport, please.",
+            "prompt": {
+              "fr": "Where does Ava want to go?",
+              "fa": "اوا می‌خواهد به کجا برود؟"
+            },
+            "options": {
+              "a": "The hotel",
+              "b": "The airport",
+              "c": "The train station"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "a bus ticket to the airport",
+            "feedback": {
+              "fa": "اوا بلیت اتوبوس به مقصد فرودگاه می‌خواهد."
+            },
+            "distractorFeedback": {
+              "c": "اوا بلیت قطار نمی‌خواهد؛ مقصدش فرودگاه است.",
+              "a": "هتل محل ایستگاه اتوبوس است؛ مقصد اوا فرودگاه است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.bus.q2",
+          "exercise": {
+            "id": "en.a1.travel.bus.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن محل ایستگاه اتوبوس"
+            },
+            "stimulus": "Leo: It is outside, next to the hotel.",
+            "prompt": {
+              "fr": "Where is the bus stop?",
+              "fa": "ایستگاه اتوبوس کجاست؟"
+            },
+            "options": {
+              "a": "Inside the hotel",
+              "b": "At the airport",
+              "c": "Outside, next to the hotel"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "outside, next to the hotel",
+            "feedback": {
+              "fa": "ایستگاه بیرون و کنار هتل است."
+            },
+            "distractorFeedback": {
+              "a": "ایستگاه داخل هتل نیست؛ بیرون و کنار آن است.",
+              "b": "فرودگاه مقصد اتوبوس است، نه محل ایستگاه."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.bus.q3",
+          "exercise": {
+            "id": "en.a1.travel.bus.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تمرین پرسیدن مقصد اتوبوس"
+            },
+            "stimulus": "Ava: Does the bus go to the airport?",
+            "prompt": {
+              "fr": "Ava wants to know the bus destination. Choose her question.",
+              "fa": "اوا می‌خواهد مقصد اتوبوس را بداند. پرسش او را انتخاب کنید."
+            },
+            "options": {
+              "a": "Does the bus go to the airport?",
+              "b": "How much is the ticket?",
+              "c": "Where is the hotel?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Does the bus go to the airport?",
+            "feedback": {
+              "fa": "اوا می‌پرسد آیا اتوبوس به فرودگاه می‌رود."
+            },
+            "distractorFeedback": {
+              "b": "این پرسش قیمت بلیت را می‌پرسد، نه مقصد اتوبوس.",
+              "c": "این پرسش جای هتل را می‌پرسد، نه مقصد اتوبوس."
+            }
+          }
+        },
+        {
+          "id": "en.a1.travel.bus.q4",
+          "reorder": {
+            "id": "en.a1.travel.bus.q4",
+            "sentence": "Where is the bus stop?",
+            "tokens": [
+              "bus",
+              "Where",
+              "the",
+              "stop?",
+              "is"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "train_station",
+      "grammarNoteIds": [
+        "would-like",
+        "wh-questions"
+      ],
+      "unitId": "en.a1.u13",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست بلیت مؤدبانه، «I would like» را پیش از چیزی که می‌خواهید بیاورید.",
+          "examplesFr": [
+            "I would like a bus ticket, please."
+          ],
+          "noteId": "would-like"
+        },
+        {
+          "tipFa": "برای پرسیدن جای یک مکان یا چیز از «Where is ...?» استفاده کنید.",
+          "examplesFr": [
+            "Where is the bus stop?"
+          ],
+          "noteId": "wh-questions"
+        }
+      ],
+      "resourceTags": [
+        "travel",
+        "bus",
+        "directions"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for a bus ticket.",
+          "I can ask where a bus stop is."
+        ],
+        "goals": [
+          "ask_for_a_bus_ticket",
+          "ask_where_a_stop_is",
+          "understand_a_simple_bus_route"
+        ],
+        "reviewOf": [
+          "en.a1.u9.around-town",
+          "en.a1.u7.shopping"
+        ],
+        "production": {
+          "promptFr": "Imagine you are at a hotel. Ask for a bus ticket to the airport and ask where the bus stop is.",
+          "promptFa": "تصور کنید در هتل هستید. یک بلیت اتوبوس به مقصد فرودگاه بخواهید و بپرسید ایستگاه اتوبوس کجاست.",
+          "sampleAnswer": "I would like a bus ticket to the airport, please. Where is the bus stop?",
+          "checklistFr": [
+            "Ask for a bus ticket politely.",
+            "Say your destination.",
+            "Ask where the bus stop is."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Where is the bus stop?",
+          "options": {
+            "a": "Outside, next to the hotel",
+            "b": "Inside the airport",
+            "c": "Next to the train station"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

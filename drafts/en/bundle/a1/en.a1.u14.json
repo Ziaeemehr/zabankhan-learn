@@ -1,0 +1,522 @@
+{
+  "lessons": [
+    {
+      "id": "en.a1.feelings-check-in",
+      "targetLanguage": "en",
+      "titleFr": "A Quick Check-In",
+      "objectiveFr": "Ask how someone feels and say when you are not well.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, Sam. Are you all right?",
+          "persian": "سلام، سم. حالت خوب است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "I am not very well. I have got a headache.",
+          "persian": "حالم خیلی خوب نیست. سردرد دارم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Oh, I am sorry. Are you tired too?",
+          "persian": "اوه، متأسفم. خسته هم هستی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "Yes, I am tired. I have got a cold.",
+          "persian": "بله، خسته‌ام. سرما خورده‌ام."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "You can rest and drink some water.",
+          "persian": "می‌توانی استراحت کنی و کمی آب بنوشی."
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "Thanks, Maya. I am not at school today.",
+          "persian": "ممنون، مایا. امروز مدرسه نیستم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "all right",
+          "persian": "خوب؛ سرحال"
+        },
+        {
+          "french": "headache",
+          "persian": "سردرد"
+        },
+        {
+          "french": "tired",
+          "persian": "خسته"
+        },
+        {
+          "french": "cold",
+          "persian": "سرماخوردگی"
+        },
+        {
+          "french": "rest",
+          "persian": "استراحت کردن"
+        }
+      ],
+      "usageNoteFa": "برای گفتن اینکه حالتان خوب نیست، می‌توانید بگویید «I am not well». برای گفتن اینکه سردرد دارید، بگویید «I have got a headache».",
+      "questions": [
+        {
+          "id": "en.a1.feelings-check-in.q1",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه سم چه مشکلی دارد"
+            },
+            "stimulus": "Sam: I am not very well. I have got a headache.",
+            "prompt": {
+              "fr": "What is wrong with Sam?",
+              "fa": "چه مشکلی برای سم پیش آمده است؟"
+            },
+            "options": {
+              "a": "He has got a book.",
+              "b": "He has got a headache.",
+              "c": "He is at home."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have got a headache.",
+            "feedback": {
+              "fa": "سم می‌گوید سردرد دارد."
+            },
+            "distractorFeedback": {
+              "c": "سم می‌گوید امروز مدرسه نیست، اما نمی‌گوید خانه است.",
+              "a": "سم دربارهٔ کتاب چیزی نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-check-in.q2",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه سم چه احساسی دارد"
+            },
+            "stimulus": "Maya: Oh, I am sorry. Are you tired too?\nSam: Yes, I am tired. I have got a cold.",
+            "prompt": {
+              "fr": "How does Sam feel?",
+              "fa": "سم چه احساسی دارد؟"
+            },
+            "options": {
+              "a": "He is happy.",
+              "b": "He is hungry.",
+              "c": "He is tired."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Yes, I am tired.",
+            "feedback": {
+              "fa": "سم می‌گوید خسته است."
+            },
+            "distractorFeedback": {
+              "b": "سم نمی‌گوید گرسنه است.",
+              "a": "سم نمی‌گوید خوشحال است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-check-in.q3",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جملهٔ منفی با be"
+            },
+            "stimulus": "I ___ not very well.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I ___ not very well.",
+            "feedback": {
+              "fa": "با I از am استفاده می‌کنیم: «I am not very well»."
+            },
+            "distractorFeedback": {
+              "b": "برای I از is استفاده نمی‌کنیم.",
+              "c": "برای I از are استفاده نمی‌کنیم."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-check-in.q4",
+          "reorder": {
+            "id": "en.a1.feelings-check-in.q4",
+            "sentence": "Are you all right?",
+            "tokens": [
+              "you",
+              "right?",
+              "all",
+              "Are"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "have-got",
+        "be-negatives-questions"
+      ],
+      "unitId": "en.a1.u14",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای پرسیدن دربارهٔ حال کسی، am یا are را پیش از فاعل می‌آوریم؛ برای پرسش با you از «Are you ...?» استفاده کنید.",
+          "examplesFr": [
+            "Are you all right?",
+            "Are you tired too?"
+          ],
+          "noteId": "be-negatives-questions"
+        },
+        {
+          "tipFa": "برای گفتن اینکه سردرد یا سرماخوردگی دارید، می‌توانید از «have got» استفاده کنید.",
+          "examplesFr": [
+            "I have got a headache.",
+            "I have got a cold."
+          ],
+          "noteId": "have-got"
+        }
+      ],
+      "resourceTags": [
+        "health",
+        "feelings"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask how someone feels.",
+          "I can say that I am not well."
+        ],
+        "goals": [
+          "ask_about_feelings",
+          "describe_simple_health",
+          "use_have_got"
+        ],
+        "reviewOf": [
+          "en.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Imagine a classmate feels unwell. Ask how they are, say how you feel, and mention one simple health problem.",
+          "promptFa": "تصور کنید همکلاسی‌تان حالش خوب نیست. حالش را بپرسید، از حال خود بگویید و یک مشکل ساده را نام ببرید.",
+          "sampleAnswer": "Are you all right? I am not very well. I have got a headache.",
+          "checklistFr": [
+            "Ask how the other person feels.",
+            "Say that you are not well.",
+            "Name one simple health problem."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What has Sam got?",
+          "options": {
+            "a": "A headache and a cold",
+            "b": "A new book",
+            "c": "A bag"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a1.feelings-at-home",
+      "targetLanguage": "en",
+      "titleFr": "A Quiet Day at Home",
+      "objectiveFr": "Ask about a simple health problem and say that you are not well.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ava",
+          "french": "Hello, Leo. Are you at home today?",
+          "persian": "سلام، لئو. امروز خانه‌ای؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "Yes, I am. I am not at work.",
+          "persian": "بله. سر کار نیستم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ava",
+          "french": "Are you all right?",
+          "persian": "حالت خوب است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "No, I am not. I have got a sore throat.",
+          "persian": "نه، خوب نیستم. گلودرد دارم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ava",
+          "french": "I am sorry. Have you got some water?",
+          "persian": "متأسفم. کمی آب داری؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "Yes, I have. I can rest now.",
+          "persian": "بله. حالا می‌توانم استراحت کنم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "home",
+          "persian": "خانه"
+        },
+        {
+          "french": "work",
+          "persian": "کار؛ محل کار"
+        },
+        {
+          "french": "sore throat",
+          "persian": "گلودرد"
+        },
+        {
+          "french": "water",
+          "persian": "آب"
+        },
+        {
+          "french": "rest",
+          "persian": "استراحت کردن"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن اینکه کسی چیزی دارد، می‌توانید بگویید «Have you got ...?». پاسخ کوتاه می‌تواند «Yes, I have» باشد.",
+      "questions": [
+        {
+          "id": "en.a1.feelings-at-home.q1",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لئو کجا است"
+            },
+            "stimulus": "Ava: Hello, Leo. Are you at home today?\nLeo: Yes, I am. I am not at work.",
+            "prompt": {
+              "fr": "Where is Leo today?",
+              "fa": "لئو امروز کجاست؟"
+            },
+            "options": {
+              "a": "At school",
+              "b": "At work",
+              "c": "At home"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Are you at home today?",
+            "feedback": {
+              "fa": "لئو می‌گوید امروز خانه است."
+            },
+            "distractorFeedback": {
+              "b": "لئو می‌گوید سر کار نیست.",
+              "a": "در گفت‌وگو گفته نمی‌شود که لئو مدرسه است."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-at-home.q2",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لئو چه مشکلی دارد"
+            },
+            "stimulus": "Leo: No, I am not. I have got a sore throat.",
+            "prompt": {
+              "fr": "What has Leo got?",
+              "fa": "لئو چه مشکلی دارد؟"
+            },
+            "options": {
+              "a": "A sore throat",
+              "b": "A new phone",
+              "c": "A book"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have got a sore throat.",
+            "feedback": {
+              "fa": "لئو می‌گوید گلودرد دارد."
+            },
+            "distractorFeedback": {
+              "b": "لئو دربارهٔ تلفن چیزی نمی‌گوید.",
+              "c": "لئو دربارهٔ کتاب چیزی نمی‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-at-home.q3",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پاسخ کوتاه به پرسش دربارهٔ داشتن آب"
+            },
+            "stimulus": "Have you got some water?",
+            "prompt": {
+              "fr": "Leo has water. Choose his answer.",
+              "fa": "لئو آب دارد. پاسخ او را انتخاب کنید."
+            },
+            "options": {
+              "a": "No, I am not.",
+              "b": "Yes, I have.",
+              "c": "Yes, it is."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Have you got some water?",
+            "feedback": {
+              "fa": "برای پاسخ مثبت کوتاه به پرسش «Have you got ...?» می‌گوییم «Yes, I have»."
+            },
+            "distractorFeedback": {
+              "c": "این پاسخ با پرسش دربارهٔ آب سازگار نیست.",
+              "a": "این پاسخ برای پرسش با am یا are است، نه have got."
+            }
+          }
+        },
+        {
+          "id": "en.a1.feelings-at-home.q4",
+          "reorder": {
+            "id": "en.a1.feelings-at-home.q4",
+            "sentence": "I am not at work.",
+            "tokens": [
+              "at",
+              "I",
+              "am",
+              "work.",
+              "not"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "family",
+      "grammarNoteIds": [
+        "have-got",
+        "be-negatives-questions"
+      ],
+      "unitId": "en.a1.u14",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای منفی کردن جمله با be از «am not» یا «is not» و «are not» استفاده کنید؛ در پرسش، be پیش از فاعل می‌آید.",
+          "examplesFr": [
+            "I am not at work.",
+            "Are you at home today?"
+          ],
+          "noteId": "be-negatives-questions"
+        },
+        {
+          "tipFa": "پرسش «Have you got ...?» دربارهٔ داشتن چیزی است و می‌توان با «Yes, I have» پاسخ کوتاه داد.",
+          "examplesFr": [
+            "Have you got some water?",
+            "Yes, I have."
+          ],
+          "noteId": "have-got"
+        }
+      ],
+      "resourceTags": [
+        "health",
+        "home",
+        "feelings"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask if someone is all right.",
+          "I can say that I have got a simple health problem."
+        ],
+        "goals": [
+          "ask_about_health",
+          "use_have_got_questions",
+          "use_be_negatives"
+        ],
+        "reviewOf": [
+          "en.a1.feelings-check-in"
+        ],
+        "production": {
+          "promptFr": "Imagine a friend is at home and feels unwell. Ask if they are all right, ask about one simple problem, and say one thing they can do.",
+          "promptFa": "تصور کنید دوستتان در خانه است و حالش خوب نیست. حالش را بپرسید، دربارهٔ یک مشکل ساده سؤال کنید و بگویید چه کاری می‌تواند انجام دهد.",
+          "sampleAnswer": "Are you all right? Have you got a headache? You can rest.",
+          "checklistFr": [
+            "Ask if the friend is all right.",
+            "Ask about one simple health problem.",
+            "Suggest rest or water."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What can Leo do now?",
+          "options": {
+            "a": "Go to work",
+            "b": "Rest",
+            "c": "Buy a book"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}
