@@ -8,7 +8,6 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-PACK_FILE = "packs/en/a1-v1.json"
 PERSIAN_KEYS = {"fa", "persian", "titleFa", "tipFa", "usageNoteFa", "promptFa", "distractorFeedback"}
 QUOTES = re.compile(r"""["«»‹›“”„‟‘‚‛「」『』]|(?<!\w)['’]|['’](?!\w)""")
 
@@ -46,6 +45,8 @@ def check_question(question, ids):
         accepted = exercise["acceptedOptionIds"]
         require(exercise["id"] == question_id, f"{question_id}: exercise ID mismatch")
         check_options(options, question_id)
+        require(exercise["evidence"] and exercise["evidence"] in exercise["stimulus"],
+                f"{question_id}: evidence must appear in the stimulus")
         require(len(accepted) == 1 and accepted[0] in options, f"{question_id}: invalid accepted option")
         require(set(exercise["distractorFeedback"]) == set(options) - set(accepted),
                 f"{question_id}: feedback must cover exactly the wrong options")
@@ -59,15 +60,19 @@ def check_question(question, ids):
 
 
 def main():
-    body = (ROOT / PACK_FILE).read_bytes()
-    pack = json.loads(body)
     catalog = json.loads((ROOT / "catalog-en.json").read_text(encoding="utf-8"))
-    check_text(pack, "pack")
     check_text(catalog, "catalog")
-    entries = [p for p in catalog["packs"] if (p["language"], p["level"], p["version"]) == ("en", "A1", 1)]
-    require(len(entries) == 1, "catalog: expected exactly one English A1 v1 entry")
-    entry = entries[0]
-    require(entry["file"] == PACK_FILE, "catalog: incorrect pack path")
+    entries = [p for p in catalog["packs"] if (p["language"], p["level"]) == ("en", "A1")]
+    require(bool(entries), "catalog: missing English A1 entry")
+    version = max(p["version"] for p in entries)
+    latest = [p for p in entries if p["version"] == version]
+    require(len(latest) == 1, "catalog: duplicate latest English A1 entry")
+    entry = latest[0]
+    pack_file = f"packs/en/a1-v{version}.json"
+    require(entry["file"] == pack_file, "catalog: incorrect pack path")
+    body = (ROOT / pack_file).read_bytes()
+    pack = json.loads(body)
+    check_text(pack, "pack")
     require(entry["sha256"] == hashlib.sha256(body).hexdigest(), "catalog: SHA-256 mismatch")
     require(entry["bytes"] == len(body), "catalog: byte count mismatch")
     units, lessons = pack["units"], pack["lessons"]
@@ -83,6 +88,16 @@ def main():
     for lesson in lessons:
         for question in lesson["questions"]:
             check_question(question, ids)
+            if "reorder" in question:
+                line = question["reorder"]["sentence"]
+            else:
+                exercise = question["exercise"]
+                stimulus = exercise["stimulus"]
+                answer = exercise["options"][exercise["acceptedOptionIds"][0]]
+                line = stimulus.replace("___", answer) if "___" in stimulus else None
+            if line is not None:
+                require(any(line in turn["french"] for turn in lesson["turns"]),
+                        f"{question['id']}: completed line must appear in the dialogue")
             question_count += 1
         listening = lesson["study"]["listening"]
         turn_ids = {turn["id"] for turn in lesson["turns"]}
@@ -95,7 +110,7 @@ def main():
     duplicates = sorted(item_id for item_id, count in Counter(ids).items() if count > 1)
     require(not duplicates, f"duplicate unit, lesson, or exercise IDs: {duplicates}")
 
-    print(f"OK English A1 v1: {len(units)} units, {len(lessons)} lessons, {question_count} exercises, "
+    print(f"OK English A1 v{version}: {len(units)} units, {len(lessons)} lessons, {question_count} exercises, "
           f"{turn_count} turns, {len(lessons)} listening activities, {len(body)} bytes (SHA-256 verified)")
 
 

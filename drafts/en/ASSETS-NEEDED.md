@@ -47,7 +47,7 @@ Record one American English clip per dialogue turn, using the speaker and Englis
 | --- | --- |
 | `meeting` | Reuse the app's language-independent `lesson_meeting` drawable for unit 1 and both of its lessons. |
 | `family` | Reuse the app's language-independent `lesson_family` drawable for unit 2 and the family lesson. |
-| `objects` | Create a cover for the objects lesson. The app has no drawable for this key. Depict a bag, phone, book, pen, and key near a table and chair. |
+| `objects` | Generated cover at `images/en/a1/everyday-objects.webp`, referenced directly from English A1 pack v2. |
 
 ## Inline image
 
