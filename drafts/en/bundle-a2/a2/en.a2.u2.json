@@ -1,0 +1,532 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.phone-call",
+      "targetLanguage": "en",
+      "titleFr": "Can I Speak to Lily?",
+      "objectiveFr": "Ask to speak to someone and leave a message.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ben",
+          "french": "Hello?",
+          "persian": "الو؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Mia",
+          "french": "Hi, Ben. This is Mia. Can I speak to Lily?",
+          "persian": "سلام بن، میا هستم. می‌توانم با لیلی صحبت کنم؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Ben",
+          "french": "She is at school. She will be home at four.",
+          "persian": "مدرسه است. ساعت چهار به خانه می‌رسد."
+        },
+        {
+          "id": "t4",
+          "speaker": "Mia",
+          "french": "Could you ask her to call me back?",
+          "persian": "می‌شود از او بخواهی بعداً به من زنگ بزند؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Ben",
+          "french": "Of course. I will tell her.",
+          "persian": "حتماً. به او می‌گویم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Mia",
+          "french": "Thanks. I want to ask her about our homework.",
+          "persian": "ممنون. می‌خواهم دربارهٔ تکلیفمان از او بپرسم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ben",
+          "french": "OK. Bye, Mia.",
+          "persian": "باشه. خداحافظ میا."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "This is Mia.",
+          "persian": "میا هستم."
+        },
+        {
+          "french": "speak to",
+          "persian": "با کسی صحبت کردن"
+        },
+        {
+          "french": "call back",
+          "persian": "بعد از تماسِ کسی، دوباره به او زنگ زدن"
+        },
+        {
+          "french": "tell her",
+          "persian": "به او گفتن"
+        },
+        {
+          "french": "homework",
+          "persian": "تکلیف"
+        }
+      ],
+      "usageNoteFa": "پشت تلفن اول خودتان را معرفی کنید. اگر کسی که با او کار دارید در دسترس نیست، می‌توانید پیغام بگذارید.",
+      "questions": [
+        {
+          "id": "en.a2.phone-call.q1",
+          "exercise": {
+            "id": "en.a2.phone-call.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه تماس‌گیرنده با چه کسی کار دارد"
+            },
+            "stimulus": "Mia: Hi, Ben. This is Mia. Can I speak to Lily?",
+            "prompt": {
+              "fr": "Who does Mia want to speak to?",
+              "fa": "میا می‌خواهد با چه کسی صحبت کند؟"
+            },
+            "options": {
+              "a": "Ben",
+              "b": "Lily",
+              "c": "Alex"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Can I speak to Lily?",
+            "feedback": {
+              "fa": "میا می‌خواهد با لیلی صحبت کند."
+            },
+            "distractorFeedback": {
+              "a": "بن تلفن را جواب داده است؛ میا با لیلی کار دارد.",
+              "c": "میا سراغ لیلی را می‌گیرد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.phone-call.q2",
+          "exercise": {
+            "id": "en.a2.phone-call.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن موضوع پیغام"
+            },
+            "stimulus": "Mia: Thanks. I want to ask her about our homework.",
+            "prompt": {
+              "fr": "What does Mia want to ask Lily about?",
+              "fa": "میا می‌خواهد دربارهٔ چه چیزی از لیلی بپرسد؟"
+            },
+            "options": {
+              "a": "Their homework",
+              "b": "A film",
+              "c": "A birthday party"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "about our homework",
+            "feedback": {
+              "fa": "میا می‌خواهد دربارهٔ تکلیفشان بپرسد."
+            },
+            "distractorFeedback": {
+              "b": "میا دربارهٔ تکلیفشان سؤال دارد.",
+              "c": "موضوع پرسش میا تکلیفشان است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.phone-call.q3",
+          "exercise": {
+            "id": "en.a2.phone-call.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای که قول دادن را نشان می‌دهد"
+            },
+            "stimulus": "I ___ her.",
+            "prompt": {
+              "fr": "Choose the words that complete the sentence.",
+              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "will tells",
+              "b": "will told",
+              "c": "will tell"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "her.",
+            "feedback": {
+              "fa": "بن قول می‌دهد پیغام را به لیلی برساند."
+            },
+            "distractorFeedback": {
+              "a": "در این قول، فعل به شکل ساده می‌آید.",
+              "b": "این قول دربارهٔ کاری است که هنوز انجام نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.phone-call.q4",
+          "reorder": {
+            "id": "en.a2.phone-call.q4",
+            "sentence": "Can I speak to Lily?",
+            "tokens": [
+              "to",
+              "Lily?",
+              "speak",
+              "Can",
+              "I"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.phone-call.webp",
+      "grammarNoteIds": [
+        "could-requests",
+        "will"
+      ],
+      "unitId": "en.a2.u2",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست مؤدبانه، بعد از Could you شکل سادهٔ فعل را بیاورید. میا با Could you ask از بن می‌خواهد پیغامش را برساند.",
+          "examplesFr": [
+            "Could you ask her to call me back?"
+          ],
+          "noteId": "could-requests"
+        },
+        {
+          "tipFa": "برای قول دادن در همان لحظه از will و شکل سادهٔ فعل استفاده کنید. بن با I will tell her قول می‌دهد پیغام را برساند.",
+          "examplesFr": [
+            "I will tell her."
+          ],
+          "noteId": "will"
+        }
+      ],
+      "resourceTags": [
+        "phone-calls",
+        "messages"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask to speak to someone and leave a short message."
+        ],
+        "goals": [
+          "ask_to_speak_to_someone",
+          "ask_for_a_call_back"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Call a friend. Say who you are, ask to speak to your friend, and ask for a call back.",
+          "promptFa": "به یکی از دوستانتان زنگ بزنید. خودتان را معرفی کنید، بخواهید با دوستتان صحبت کنید و پیغام بگذارید که به شما زنگ بزند.",
+          "sampleAnswer": "Hi. This is Alex. Can I speak to Lily? Could you ask her to call me back?",
+          "checklistFr": [
+            "Say who you are.",
+            "Ask to speak to your friend.",
+            "Ask for a call back."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t2",
+            "t3"
+          ],
+          "promptFr": "When will Lily be home?",
+          "options": {
+            "a": "At two",
+            "b": "At four",
+            "c": "At six"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.make-appointment",
+      "targetLanguage": "en",
+      "titleFr": "A Dentist Appointment",
+      "objectiveFr": "Book a dentist appointment and check when to arrive.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Good morning. This is Nora. How can I help?",
+          "persian": "صبح بخیر، نورا هستم. چه کمکی از دستم برمی‌آید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Omar",
+          "french": "Hi. Could I make an appointment with the dentist?",
+          "persian": "سلام. می‌شود از دندان‌پزشک وقت بگیرم؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "Yes. We have an opening on Tuesday at ten.",
+          "persian": "بله، سه‌شنبه ساعت ده وقت داریم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Omar",
+          "french": "I have to work on Tuesday. Do you have any time on Wednesday?",
+          "persian": "سه‌شنبه باید کار کنم. چهارشنبه وقت دارید؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Yes, at eleven. Could you come ten minutes early?",
+          "persian": "بله، ساعت یازده. می‌شود ده دقیقه زودتر بیایید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Omar",
+          "french": "Wednesday at eleven? Great. I will be there at ten fifty.",
+          "persian": "چهارشنبه ساعت یازده؟ خیلی خوب. ساعت ده و پنجاه دقیقه آنجا خواهم بود."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "Great. Could I have your name, please?",
+          "persian": "خیلی خوب. لطفاً اسمتان را می‌فرمایید؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Omar",
+          "french": "It is Omar Ali. Thanks for your help.",
+          "persian": "عمر علی هستم. ممنون از کمکتان."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "make an appointment",
+          "persian": "وقت گرفتن"
+        },
+        {
+          "french": "dentist",
+          "persian": "دندان‌پزشک"
+        },
+        {
+          "french": "I have to work",
+          "persian": "باید کار کنم"
+        },
+        {
+          "french": "an opening",
+          "persian": "وقت خالی"
+        },
+        {
+          "french": "ten minutes early",
+          "persian": "ده دقیقه زودتر از وقت نوبت"
+        }
+      ],
+      "usageNoteFa": "وقتی وقت می‌گیرید، روز و ساعت را دوباره بگویید. اگر باید زودتر برسید، ساعت رسیدن را هم مشخص کنید.",
+      "questions": [
+        {
+          "id": "en.a2.make-appointment.q1",
+          "exercise": {
+            "id": "en.a2.make-appointment.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن دلیل انتخاب روز دیگری برای نوبت"
+            },
+            "stimulus": "Omar: I have to work on Tuesday. Do you have any time on Wednesday?",
+            "prompt": {
+              "fr": "Why does Omar ask about Wednesday?",
+              "fa": "چرا عمر دربارهٔ چهارشنبه می‌پرسد؟"
+            },
+            "options": {
+              "a": "He has to go to school on Tuesday.",
+              "b": "He has to work on Tuesday.",
+              "c": "He has to travel on Tuesday."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have to work on Tuesday.",
+            "feedback": {
+              "fa": "عمر سه‌شنبه باید سر کار برود."
+            },
+            "distractorFeedback": {
+              "a": "عمر گفت سه‌شنبه باید سر کار برود.",
+              "c": "عمر از کار حرف می‌زند و اشاره‌ای به سفر نمی‌کند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.make-appointment.q2",
+          "exercise": {
+            "id": "en.a2.make-appointment.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص ساعت نوبت دندان‌پزشکی"
+            },
+            "stimulus": "Nora: Yes. We have an opening on Tuesday at ten.\nOmar: I have to work on Tuesday. Do you have any time on Wednesday?\nNora: Yes, at eleven. Could you come ten minutes early?",
+            "prompt": {
+              "fr": "What time is the appointment on Wednesday?",
+              "fa": "نوبت چهارشنبه چه ساعتی است؟"
+            },
+            "options": {
+              "a": "At ten",
+              "b": "At ten fifty",
+              "c": "At eleven"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Yes, at eleven.",
+            "feedback": {
+              "fa": "نوبت چهارشنبه ساعت یازده است."
+            },
+            "distractorFeedback": {
+              "a": "ساعت ده برای سه‌شنبه پیشنهاد شد.",
+              "b": "ساعت ده و پنجاه دقیقه زمان رسیدن عمر است؛ نوبتش ساعت یازده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.make-appointment.q3",
+          "exercise": {
+            "id": "en.a2.make-appointment.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای دربارهٔ کاری که باید انجام شود"
+            },
+            "stimulus": "I ___ work on Tuesday.",
+            "prompt": {
+              "fr": "Choose the words that complete the sentence.",
+              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "have to",
+              "b": "has to",
+              "c": "having to"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "work on Tuesday.",
+            "feedback": {
+              "fa": "عمر می‌گوید سه‌شنبه باید سر کار برود."
+            },
+            "distractorFeedback": {
+              "b": "با I از have to استفاده می‌کنیم. در زمان حال، با he، she و it از has to استفاده می‌کنیم.",
+              "c": "در این جمله برای بیان وظیفهٔ گوینده، شکل ساده لازم است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.make-appointment.q4",
+          "reorder": {
+            "id": "en.a2.make-appointment.q4",
+            "sentence": "Could you come ten minutes early?",
+            "tokens": [
+              "minutes",
+              "you",
+              "early?",
+              "ten",
+              "Could",
+              "come"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.make-appointment.webp",
+      "grammarNoteIds": [
+        "could-requests",
+        "will",
+        "have-to-must"
+      ],
+      "unitId": "en.a2.u2",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "بعد از Could I یا Could you شکل سادهٔ فعل می‌آید. عمر با Could I make وقت می‌گیرد و نورا با Could you come از او می‌خواهد زودتر بیاید.",
+          "examplesFr": [
+            "Could I make an appointment with the dentist?",
+            "Could you come ten minutes early?"
+          ],
+          "noteId": "could-requests"
+        },
+        {
+          "tipFa": "برای تأیید ساعت رسیدنتان از will و شکل سادهٔ فعل استفاده کنید. عمر با I will be there می‌گوید چه ساعتی آنجا خواهد بود.",
+          "examplesFr": [
+            "Wednesday at eleven? Great. I will be there at ten fifty."
+          ],
+          "noteId": "will"
+        },
+        {
+          "tipFa": "برای گفتن اینکه انجام کاری لازم است، بعد از have to شکل سادهٔ فعل را بیاورید. I have to work یعنی «باید کار کنم».",
+          "examplesFr": [
+            "I have to work on Tuesday."
+          ],
+          "noteId": "have-to-must"
+        }
+      ],
+      "resourceTags": [
+        "appointments",
+        "dentist",
+        "time"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can book a dentist appointment and say when I will arrive."
+        ],
+        "goals": [
+          "ask_for_an_appointment",
+          "confirm_arrival_time"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask for a dentist appointment and explain why Tuesday is difficult. Your appointment is Wednesday at eleven, and the receptionist asks you to come ten minutes early. Confirm your appointment time and say when you will arrive.",
+          "promptFa": "از دندان‌پزشک وقت بگیرید و بگویید چرا سه‌شنبه نمی‌توانید بروید. نوبتتان چهارشنبه ساعت یازده است و مسئول پذیرش می‌خواهد ده دقیقه زودتر بیایید. روز و ساعت نوبت را تأیید کنید و بگویید چه ساعتی می‌رسید.",
+          "sampleAnswer": "Could I make an appointment with the dentist? I have to work on Tuesday. Wednesday at eleven? Great. I will be there at ten fifty.",
+          "checklistFr": [
+            "Ask for an appointment.",
+            "Give a reason Tuesday is difficult.",
+            "Confirm the appointment is Wednesday at eleven.",
+            "Say when you will arrive on Wednesday."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "How many minutes early does Nora ask Omar to come?",
+          "options": {
+            "a": "Five minutes",
+            "b": "Ten minutes",
+            "c": "Fifteen minutes"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

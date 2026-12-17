@@ -1,0 +1,292 @@
+{
+  "round1": [
+    {
+      "id": "R1-1",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u1.json",
+      "location": "en.a2.last-week-trip.q2.exercise.prompt",
+      "problem": "The question asks why the group chose to stay on the beach. The clip only explains why they did not swim. Staying on the beach is a different claim.",
+      "suggestedFix": "Ask “Why didn’t Ben and his classmates swim?” / «چرا بن و هم‌مدرسه‌ای‌هایش شنا نکردند؟». Keep the cold water as the answer.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-2",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u1.json",
+      "location": "en.a2.last-week-trip.q3.exercise.prompt.fa; en.a2.what-happened.q3.exercise.prompt.fa",
+      "problem": "The Persian prompts omit “from the conversation,” and the isolated sentences admit both the present and the past. “No, we do not go by train” and “What do you do after school?” are valid with the information shown.",
+      "suggestedFix": "Restore «طبق گفت‌وگو» in both prompts and put «در سفر هفتهٔ پیش» or «دربارهٔ دیروز» in the corresponding prompt or stimulus.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-3",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u4.json",
+      "location": "en.a2.clothes-sizes.q3.exercise.prompt.fa",
+      "problem": "The Persian prompt asks only for a completion. Both “The blue one is big enough” and “The blue one is too small” are valid English and the stimulus gives no fit information.",
+      "suggestedFix": "Specify that the answer must reproduce what Nina said after trying on the blue jacket. Give the relevant scene context or use a distractor that cannot complete the sentence.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-4",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u4.json",
+      "location": "en.a2.clothes-sizes.q4.reorder",
+      "problem": "The same tokens form “Can I try on this jacket in a medium?” and “Can I try this jacket on in a medium?” Both particle positions are standard.",
+      "suggestedFix": "Accept both orders if supported. Otherwise use a sentence such as “Can I try it on in a medium?” where the object pronoun fixes the particle position.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-5",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u5.json",
+      "location": "en.a2.asking-directions.q3.exercise.prompt.fa",
+      "problem": "The English prompt requires the dialogue wording. The Persian prompt omits that constraint, so “Go straight and go inside the bakery” is also a valid completion in isolation.",
+      "suggestedFix": "Ask for the word Nora uses when she tells Ben to pass the bakery, or use a distractor that cannot fit the sentence.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-6",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u9.json",
+      "location": "en.a2.have-you-ever.q3.exercise.prompt.fa",
+      "problem": "The Persian prompt omits the requirement to reproduce Lily’s line. “I have twice been there” is grammatical, even though “I have been there twice” is more usual.",
+      "suggestedFix": "State in both languages that Lily has zero visits, or replace “twice” with a distractor that cannot fit the blank.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-7",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.make-appointment.study.production.sampleAnswer",
+      "problem": "The sample gives eleven as the arrival time. In the model dialogue eleven is the appointment time, and the receptionist asks Omar to arrive ten minutes early.",
+      "suggestedFix": "Explicitly give the appointment and early-arrival instruction in the production prompt, then model “I’ll be there at ten fifty on Wednesday.”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-8",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u1.json",
+      "location": "en.a2.last-week-trip.grammarTips[0].tipFa; en.a2.what-happened.grammarTips[0].tipFa",
+      "problem": "Both tips present the bare main verb as a rule for past-simple questions generally. “How was your school trip?” in the same unit is a direct counterexample. Past-simple forms of be do not take did.",
+      "suggestedFix": "Scope the rule to questions and negatives formed with did or did not. Briefly contrast was/were using the opening question.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-9",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.make-appointment.q3.exercise.distractorFeedback.b",
+      "problem": "The feedback says has to is for talking about another person’s obligation. It would also reject the correct form you have to and misses singular things such as “The train has to stop.”",
+      "suggestedFix": "Say «با I از have to استفاده می‌کنیم. در زمان حال، با he، she و it از has to استفاده می‌کنیم.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-10",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u8.json",
+      "location": "en.a2.my-friend.grammarTips[0].tipFa",
+      "problem": "The tip places an identifying relative clause after a person’s name or title. In the example, who sits next to you identifies a person by modifying the common noun girl. A proper name normally already identifies its referent.",
+      "suggestedFix": "Say «برای مشخص کردن منظورمان از یک نفر، می‌توانیم بعد از اسم‌هایی مثل girl توضیحی با who بیاوریم.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-11",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u1.json",
+      "location": "en.a2.last-week-trip.grammarTips[1].tipFa",
+      "problem": "The tip glosses took as «گرفتن», but took the bus means «با اتوبوس رفتن» here.",
+      "suggestedFix": "Name the two English pairs go → went and take → took, and gloss took the bus as «با اتوبوس رفتیم».",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-12",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u1.json",
+      "location": "en.a2.what-happened.turns.t5–t7; vocabulary[4].persian; q1.exercise.prompt.fr",
+      "problem": "An unexplained question about eating alone followed by “the game” makes the conversation sound staged. The vocabulary gloss «با کسی شریک شدن» suggests becoming partners, and “miss football” assumes a scheduled activity.",
+      "suggestedFix": "Give Mina a reason to ask about the sandwich or shorten that exchange, identify the televised match, gloss share as «چیزی را با کسی تقسیم کردن», and ask “Why didn’t Leo play football yesterday?”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-13",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.phone-call.grammarTips[*].tipFa; en.a2.make-appointment.grammarTips[*].tipFa",
+      "problem": "The tips paraphrase what the speakers are doing in Persian but omit the English forms they are meant to teach. For example, the phone tip explains «می‌شود» without naming Could you, and the promise tip never names will.",
+      "suggestedFix": "State the patterns with the English cues in each relevant tip, such as Could you / Could I + base verb, will + base verb, and have to + base verb, tied to the existing examples.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-14",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.make-appointment.turns.t3–t4; vocabulary[2–4].persian",
+      "problem": "“We have a time” and “Is Wednesday free?” sound less idiomatic for booking an appointment. The glossary overstates have to work as being forced to go in, translates availability as «آزاد», and defines bare early as the comparative “earlier than scheduled.”",
+      "suggestedFix": "Use “We have an opening on Tuesday at ten” or “We can see you on Tuesday at ten,” followed by “Do you have any time on Wednesday?” Gloss “I have to work” as «باید کار کنم» and “ten minutes early” as «ده دقیقه زودتر از وقت نوبت».",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-15",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u3.json",
+      "location": "en.a2.at-the-doctor.grammarTips[0].tipFa; en.a2.pharmacy-advice.grammarTips[0].tipFa",
+      "problem": "The tips never identify should and should not. The doctor tip calls the construction an unspecified «عبارت», and the pharmacy tip just says to express negative advice negatively.",
+      "suggestedFix": "Name should / should not before the bare verb, with the matching Persian meanings «بهتر است» and «بهتر است … نـ».",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-16",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u4.json",
+      "location": "en.a2.clothes-sizes.turns.t1.persian",
+      "problem": "«در اندازهٔ متوسط امتحان کنم» sounds like a literal translation and does not clearly say Nina wants to try the jacket on.",
+      "suggestedFix": "Use «می‌توانم سایز متوسطِ این کاپشن را پرو کنم؟»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-17",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u4.json",
+      "location": "en.a2.choosing-a-gift.turns.t1–t6; q1.exercise.feedback.fa",
+      "problem": "Eli appears to be shopping but proposes a bag he already owns, with no indication that he is pointing to his own bag. The exchange also jumps from “This book” to Maya liking animals without saying what the book is about. The Persian feedback uses «مال خود اوست», which can point to Dan.",
+      "suggestedFix": "Have Eli refer to a bag he is carrying or likes, introduce “this book about animals,” and say «دن می‌گوید کیف آبی مال الی است.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-18",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u4.assessment.application.exercise.stimulus",
+      "problem": "The feedback implies the affordable book suits Maya because it is about animals. The stimulus only says she likes books about animals and never identifies this book’s subject.",
+      "suggestedFix": "Change Dan’s line to “This book about animals is ten dollars.” Update the evidence to match.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-19",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u5.json",
+      "location": "en.a2.recipe-shopping.grammarTips[*].tipFa; en.a2.at-the-restaurant.grammarTips[*].tipFa",
+      "problem": "The learner sees Persian paraphrases but no explicit mapping to a few with countable plurals, a little with uncountable nouns, or some versus any in offers and availability questions. The restaurant also repeats A1 some/any practice and has an empty reviewOf despite its direct A1 prerequisites.",
+      "suggestedFix": "Name the English forms in the tips and link the restaurant lesson to en.a1.u3.ordering and en.a1.food-and-cafe-favourites. Make a little and a glass of the explicit A2 additions.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-20",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u5.json",
+      "location": "en.a2.at-the-restaurant.turns.t3–t7",
+      "problem": "Mia follows an offer of salad by asking for salad again, then orders water and asks for juice before deciding on water again. This sounds like multiple grammar examples stacked into one service exchange.",
+      "suggestedFix": "Use “Yes, just a little, please” after the salad offer. Ask about apple juice first and order a glass of water when it is unavailable.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-21",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u6.json",
+      "location": "en.a2.asking-directions.turns.t4.persian; vocabulary[2].persian; q1.exercise",
+      "problem": "“At the next corner” means the next street corner or junction in this route. «سرِ پیچ بعدی» can send a learner to a bend in the road instead. The same issue occurs in the unit review.",
+      "suggestedFix": "Use «سرِ خیابان بعدی» or «سرِ تقاطع بعدی» consistently in the route, glossary, related feedback, and index review.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-22",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u6.json",
+      "location": "en.a2.bus-and-train-times.turns.t5.persian",
+      "problem": "«آیا باید قطارم را عوض کنم؟» can sound like changing a booking. Sara is asking about transferring between trains on the journey.",
+      "suggestedFix": "Use «باید بین راه قطار عوض کنم؟» and match the glossary to that sense.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-23",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u6.review.application.exercise.stimulus; en.a2.u6.assessment.application.exercise.stimulus",
+      "problem": "Both clips keep the responder’s “No” or “Yes” while cutting the line it answers. The transport clip also drops the destination, leaving the connection between bus and train implicit.",
+      "suggestedFix": "Include Ben’s question about the bakery and Sara’s question about the train, respectively. Include Hill Town in the transport scenario.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-24",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u7.json",
+      "location": "en.a2.weekend-plans.turns.t3–t4,t8",
+      "problem": "«من هم» suggests Ben already mentioned going to the park, and «بله، خیلی دوست دارم» sounds unfinished as an acceptance. The last line abruptly makes Nora and Ben coworkers even though these names are used in a school-trip exchange in Unit 1.",
+      "suggestedFix": "Remove «هم» from Nora’s line, use «آره، با کمال میل. چه ساعتی؟» for Ben, and use a neutral closing such as “See you on Saturday, then!”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-25",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u7.json",
+      "location": "en.a2.invitation.objectiveFr; study.canDoFr; turns.t1–t6",
+      "problem": "The stated objective includes accepting an invitation, but the only invitation is declined. Alex later accepts a day and Mia accepts a suggestion. The clear invitation-acceptance example is in the preceding lesson.",
+      "suggestedFix": "Make this lesson’s objective declining politely and proposing another arrangement, or model an explicit acceptance of a renewed invitation.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-26",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u8.json",
+      "location": "en.a2.my-city.usageNoteFa; study.production.promptFr; vocabulary[0].persian",
+      "problem": "The dialogue and sample discuss where someone grew up. «زادگاه» specifically means birthplace, which can be a different city. The glossary also pins grew up to third-person singular.",
+      "suggestedFix": "Use «شهری که در آن بزرگ شده‌اید» for the task and usage note. Gloss grow up as «بزرگ شدن» or I grew up as «بزرگ شدم».",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-27",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u8.review.application.exercise.prompt; options.a",
+      "problem": "The question asks which description Nora can give, but the clip never rules out Lily wearing a hat. Glasses are the only feature supported by the clip.",
+      "suggestedFix": "Ask which description matches what Nora says, or make option a contradict something the clip establishes, such as “She is the girl who doesn’t wear glasses.”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-28",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u9.json",
+      "location": "en.a2.travel-experiences.turns.t6.persian; vocabulary[2–3].persian; grammarTips[1].tipFa; q2.exercise.feedback.fa",
+      "problem": "In this exchange already confirms that the tickets have been bought by now. «از قبل» can suggest a separate earlier arrangement. The paired yet questions naturally use no separate Persian equivalent here, while the negative uses «هنوز».",
+      "suggestedFix": "Use «آره، بلیت‌ها را خریده‌ام» in the dialogue. Explain the contextual contrast between already in a confirmation and yet in a question or negative, using the existing examples.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-29",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u10.assessment.application.exercise.distractorFeedback.b",
+      "problem": "«قبل از تماس مشغول آشپزی بود» can suggest the cooking had stopped when the call began. Lina says she was cooking when the phone rang. The clip itself does not contain that earlier line.",
+      "suggestedFix": "Say «وقتی تلفن زنگ زد، لینا مشغول آشپزی بود. وسط تماس کلیدها را دید.» Include the earlier line in the stimulus or keep the feedback to what the clip establishes.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-30",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "could-requests.blocks[3].items.ex2.fa",
+      "problem": "“Can you help me with this bag?” leaves the kind of help open. «برای حمل این کیف» specifically means help carrying it.",
+      "suggestedFix": "Use «می‌شود با این کیف کمکم کنی؟» with context, or make the English example “Can you help me carry this bag?” and update its highlighted span.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-31",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "suggestions-invitations.blocks[1].markdown[1]; blocks[3].items.ex5.fa",
+      "problem": "The standalone Persian «خیلی دوست دارم» sounds unfinished as a response to an invitation. “I’d love to” is a complete, enthusiastic acceptance in English.",
+      "suggestedFix": "Use «با کمال میل» or «خیلی هم خوشحال می‌شوم» in both places.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R1-32",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "connectors-basic.blocks[3].items.ex4.fa",
+      "problem": "In Persian, گوش دادن normally takes به. «موسیقی گوش می‌دهم» omits it in an otherwise standard-register example.",
+      "suggestedFix": "Use «وقتی آشپزی می‌کنم، به موسیقی گوش می‌دهم.»",
+      "resolution": "fixed"
+    }
+  ]
+}

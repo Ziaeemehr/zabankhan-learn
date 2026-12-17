@@ -1,0 +1,814 @@
+{
+  "units": [
+    {
+      "id": "en.a2.u1",
+      "level": "A2",
+      "titleFr": "Last Week",
+      "titleFa": "هفتهٔ گذشته",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a2/en.a2.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u1.review.application",
+          "exercise": {
+            "id": "en.a2.u1.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه بن چه کاری انجام نداد"
+            },
+            "stimulus": "Nora: Did you swim in the sea?\nBen: No, we did not swim. The water was cold.",
+            "prompt": {
+              "fr": "Did Ben swim in the sea?",
+              "fa": "بن در دریا شنا کرد؟"
+            },
+            "options": {
+              "a": "Yes, he did.",
+              "b": "No, he did not.",
+              "c": "We do not know."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "we did not swim.",
+            "feedback": {
+              "fa": "بن می‌گوید که شنا نکردند."
+            },
+            "distractorFeedback": {
+              "a": "بن می‌گوید که شنا نکردند چون آب سرد بود.",
+              "c": "بن به روشنی می‌گوید که شنا نکردند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u1.assessment.application",
+          "exercise": {
+            "id": "en.a2.u1.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب پرسشی دربارهٔ تماشای بازی دیروز"
+            },
+            "stimulus": "Mina: Did you play football after school yesterday, Leo?\nLeo: No, I did not play football. It rained all afternoon.\nMina: Did you watch the football match on TV?\nLeo: Yes, I did. My sister watched it with me.",
+            "prompt": {
+              "fr": "Which question asks if Leo watched the game yesterday?",
+              "fa": "کدام سؤال می‌پرسد که آیا لئو دیروز بازی را تماشا کرد؟"
+            },
+            "options": {
+              "a": "Do you watch football every week?",
+              "b": "Did you play football yesterday?",
+              "c": "Did you watch the football match on TV?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Did you watch the football match on TV?",
+            "feedback": {
+              "fa": "این سؤال دربارهٔ تماشای همان بازی از تلویزیون است."
+            },
+            "distractorFeedback": {
+              "a": "این سؤال دربارهٔ عادت هفتگی لئوست.",
+              "b": "این سؤال دربارهٔ فوتبال بازی کردن لئوست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u2",
+      "level": "A2",
+      "titleFr": "Phone Calls and Appointments",
+      "titleFa": "تماس تلفنی و وقت ملاقات",
+      "order": 2,
+      "cover": "meeting",
+      "file": "a2/en.a2.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u2.review.application",
+          "exercise": {
+            "id": "en.a2.u2.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب پاسخ مناسب وقتی کسی پیغام می‌گذارد"
+            },
+            "stimulus": "Mia: Could you ask her to call me back?",
+            "prompt": {
+              "fr": "What can Ben say to show he will pass on the message?",
+              "fa": "بن چه می‌تواند بگوید تا نشان دهد پیغام را می‌رساند؟"
+            },
+            "options": {
+              "a": "I will call you now.",
+              "b": "I will tell her.",
+              "c": "I will speak to you at school."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could you ask her to call me back?",
+            "feedback": {
+              "fa": "بن می‌تواند قول بدهد پیغام را به لیلی برساند."
+            },
+            "distractorFeedback": {
+              "a": "میا می‌خواهد لیلی به او زنگ بزند.",
+              "c": "میا پیغام گذاشته است و دربارهٔ صحبت کردن در مدرسه چیزی نگفته است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u2.assessment.application",
+          "exercise": {
+            "id": "en.a2.u2.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تأیید ساعت رسیدن به مطب پیش از نوبت"
+            },
+            "stimulus": "Nora: Yes, at eleven. Could you come ten minutes early?",
+            "prompt": {
+              "fr": "What can Omar say to confirm he will come ten minutes early?",
+              "fa": "عمر برای تأیید اینکه ده دقیقه زودتر می‌رسد چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "I will be there at eleven ten.",
+              "b": "I will be there at eleven.",
+              "c": "I will be there at ten fifty."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "at eleven. Could you come ten minutes early?",
+            "feedback": {
+              "fa": "ده دقیقه پیش از ساعت یازده، ساعت ده و پنجاه دقیقه است."
+            },
+            "distractorFeedback": {
+              "a": "ساعت یازده و ده دقیقه، ده دقیقه بعد از نوبت است.",
+              "b": "ساعت یازده زمان نوبت است؛ عمر باید ده دقیقه زودتر برسد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u3",
+      "level": "A2",
+      "titleFr": "Health and the Doctor",
+      "titleFa": "سلامتی و پزشک",
+      "order": 3,
+      "cover": "family",
+      "file": "a2/en.a2.u3.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u3.review.application",
+          "exercise": {
+            "id": "en.a2.u3.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص علائم سرماخوردگی در گفت‌وگو با پزشک"
+            },
+            "stimulus": "Ben: My throat hurts, and I have a cough.",
+            "prompt": {
+              "fr": "Which two symptoms does Ben describe?",
+              "fa": "بن کدام دو علامت را بیان می‌کند؟"
+            },
+            "options": {
+              "a": "A headache and a cough",
+              "b": "A sore throat and a cough",
+              "c": "A sore throat and a stuffy nose"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My throat hurts, and I have a cough.",
+            "feedback": {
+              "fa": "بن می‌گوید گلویش درد می‌کند و سرفه هم می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "بن از گلودرد و سرفه می‌گوید، نه سردرد.",
+              "c": "بن از گلودرد و سرفه می‌گوید، نه گرفتگی بینی."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u3.assessment.application",
+          "exercise": {
+            "id": "en.a2.u3.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسیدن دربارهٔ روش استفاده از اسپری"
+            },
+            "stimulus": "Sara: She is eight. She has a stuffy nose. Do you have anything for that?\nNina: Yes. This spray is for children. You should read the label carefully.",
+            "prompt": {
+              "fr": "What can Sara ask to find out how to use the spray?",
+              "fa": "سارا چه سؤالی می‌تواند بپرسد تا بداند چطور از اسپری استفاده کند؟"
+            },
+            "options": {
+              "a": "How much is the spray?",
+              "b": "Where is the spray?",
+              "c": "How do I use the spray?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "You should read the label carefully.",
+            "feedback": {
+              "fa": "با این سؤال سارا می‌تواند روش استفاده از اسپری را بپرسد."
+            },
+            "distractorFeedback": {
+              "a": "این سؤال دربارهٔ قیمت اسپری است.",
+              "b": "این سؤال دربارهٔ محل اسپری است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u4",
+      "level": "A2",
+      "titleFr": "Shopping: Prices and Sizes",
+      "titleFa": "خرید: قیمت و اندازه",
+      "order": 4,
+      "cover": "market",
+      "file": "a2/en.a2.u4.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u4.review.application",
+          "exercise": {
+            "id": "en.a2.u4.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب لباس با توجه به قیمت"
+            },
+            "stimulus": "Nina: The blue one is big enough. How much is it?\nBen: It is twenty dollars. The green one is thirty dollars.",
+            "prompt": {
+              "fr": "You have twenty dollars. Which jacket can you buy?",
+              "fa": "بیست دلار دارید. کدام کاپشن را می‌توانید بخرید؟"
+            },
+            "options": {
+              "a": "The green jacket",
+              "b": "Both jackets",
+              "c": "The blue jacket"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is twenty dollars.",
+            "feedback": {
+              "fa": "با بیست دلار می‌توانید کاپشن آبی را بخرید."
+            },
+            "distractorFeedback": {
+              "a": "کاپشن سبز سی دلار است.",
+              "b": "بیست دلار فقط برای کاپشن آبی کافی است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u4.assessment.application",
+          "exercise": {
+            "id": "en.a2.u4.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب هدیه‌ای با قیمت مناسب برای دوستدار حیوانات"
+            },
+            "stimulus": "Eli: How much is the red bag?\nDan: It is fifteen dollars. This book about animals is ten dollars.\nEli: The bag is more expensive than the book.\nDan: Yes, and Maya loves books about animals.",
+            "prompt": {
+              "fr": "You have twelve dollars and want a gift for Maya. What can you buy?",
+              "fa": "دوازده دلار دارید و می‌خواهید برای مایا هدیه بخرید. چه چیزی می‌توانید بخرید؟"
+            },
+            "options": {
+              "a": "The red bag",
+              "b": "The book",
+              "c": "The bag and the book"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "This book about animals is ten dollars.",
+            "feedback": {
+              "fa": "این کتاب دربارهٔ حیوانات است و ده دلار قیمت دارد. مایا هم کتاب‌های مربوط به حیوانات را دوست دارد."
+            },
+            "distractorFeedback": {
+              "a": "کیف پانزده دلار است و دوازده دلار کافی نیست.",
+              "c": "برای خرید هر دو باید بیست‌وپنج دلار بپردازید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u5",
+      "level": "A2",
+      "titleFr": "Food and Quantities",
+      "titleFa": "غذا و مقدار",
+      "order": 5,
+      "cover": "market",
+      "file": "a2/en.a2.u5.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u5.review.application",
+          "exercise": {
+            "id": "en.a2.u5.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه آدم چه چیزهایی می‌خرد"
+            },
+            "stimulus": "Adam: I will buy bread and tomatoes at the market.",
+            "prompt": {
+              "fr": "What will Adam buy at the market?",
+              "fa": "آدم از بازار چه می‌خرد؟"
+            },
+            "options": {
+              "a": "Bread and tomatoes",
+              "b": "Oil and tomatoes",
+              "c": "Bread and oil"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "bread and tomatoes",
+            "feedback": {
+              "fa": "آدم نان و گوجه می‌خرد."
+            },
+            "distractorFeedback": {
+              "b": "او به‌جای روغن نان می‌خرد.",
+              "c": "او همراه نان گوجه می‌خرد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u5.assessment.application",
+          "exercise": {
+            "id": "en.a2.u5.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "سفارش دادن نوشیدنی موجود در رستوران"
+            },
+            "stimulus": "Mia: Do you have any apple juice?\nElla: Sorry, we only have orange juice.",
+            "prompt": {
+              "fr": "You want juice. What can you order here?",
+              "fa": "آب‌میوه می‌خواهید. اینجا چه می‌توانید سفارش بدهید؟"
+            },
+            "options": {
+              "a": "Apple juice, please.",
+              "b": "Orange juice, please.",
+              "c": "Grape juice, please."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "we only have orange juice",
+            "feedback": {
+              "fa": "تنها آب‌میوه‌ای که دارند، آب پرتقال است."
+            },
+            "distractorFeedback": {
+              "a": "آب سیب ندارند.",
+              "c": "آب انگور ندارند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u6",
+      "level": "A2",
+      "titleFr": "Directions and Transport",
+      "titleFa": "مسیریابی و حمل‌ونقل",
+      "order": 6,
+      "cover": "directions",
+      "file": "a2/en.a2.u6.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u6.review.application",
+          "exercise": {
+            "id": "en.a2.u6.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "دنبال کردن مسیر تا کتابخانه"
+            },
+            "stimulus": "Nora: Go straight and go past the bakery.\nBen: Do I turn at the bakery?\nNora: No, turn left at the next corner. Then cross the street at the lights.\nNora: You will see it on your right. It is next to the park.",
+            "prompt": {
+              "fr": "You are looking for the library and have just gone past the bakery. What should you do at the next corner?",
+              "fa": "دنبال کتابخانه می‌گردید و تازه از جلوی نانوایی رد شده‌اید. سرِ تقاطع بعدی چه کار می‌کنید؟"
+            },
+            "options": {
+              "a": "Turn right",
+              "b": "Turn left",
+              "c": "Stop and wait"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "turn left at the next corner",
+            "feedback": {
+              "fa": "برای رسیدن به کتابخانه، سرِ تقاطع بعدی به چپ بپیچید."
+            },
+            "distractorFeedback": {
+              "a": "نورا می‌گوید سرِ تقاطع به چپ بپیچید. کتابخانه بعد از عبور از خیابان سمت راست است.",
+              "c": "نورا می‌گوید سرِ تقاطع بعدی به چپ بپیچید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u6.assessment.application",
+          "exercise": {
+            "id": "en.a2.u6.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب وسیلهٔ نقلیه بر اساس ساعت حرکت"
+            },
+            "stimulus": "Sara: Excuse me. What time is the next bus to Hill Town?\nDavid: The next bus leaves at eleven from bus stop four.\nSara: Is there a train to Hill Town before eleven?\nDavid: Yes. The train leaves at ten fifteen from platform two.",
+            "prompt": {
+              "fr": "You need to leave for Hill Town before ten thirty. Where should you go?",
+              "fa": "باید قبل از ساعت ده و نیم به مقصد هیل‌تاون راه بیفتید. کجا باید بروید؟"
+            },
+            "options": {
+              "a": "To bus stop four",
+              "b": "To platform four",
+              "c": "To platform two"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "ten fifteen from platform two",
+            "feedback": {
+              "fa": "قطار ساعت ده و ربع از سکوی شمارهٔ دو حرکت می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "اتوبوس ساعت یازده حرکت می‌کند، یعنی بعد از ده و نیم.",
+              "b": "عدد چهار شمارهٔ ایستگاه اتوبوس است. قطار از سکوی شمارهٔ دو حرکت می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u7",
+      "level": "A2",
+      "titleFr": "Plans and Invitations",
+      "titleFa": "برنامه‌ها و دعوت‌ها",
+      "order": 7,
+      "cover": "meeting",
+      "file": "a2/en.a2.u7.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u7.review.application",
+          "exercise": {
+            "id": "en.a2.u7.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب پرسشی دربارهٔ زمان یک برنامه"
+            },
+            "stimulus": "Ben: I am going to ride my bike on Saturday morning.",
+            "prompt": {
+              "fr": "What can you ask Ben to find out what time his bike ride starts?",
+              "fa": "برای اینکه بفهمید بن چه ساعتی دوچرخه‌سواری را شروع می‌کند، چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "Where are you going to ride your bike?",
+              "b": "Who are you going to go with?",
+              "c": "What time are you going to start?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am going to ride my bike on Saturday morning.",
+            "feedback": {
+              "fa": "بن می‌گوید شنبه صبح دوچرخه‌سواری می‌کند. این پرسش به شما کمک می‌کند ساعت شروع را بفهمید."
+            },
+            "distractorFeedback": {
+              "a": "این پرسش دربارهٔ مسیر یا محل دوچرخه‌سواری است.",
+              "b": "این پرسش دربارهٔ همراه بن است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u7.assessment.application",
+          "exercise": {
+            "id": "en.a2.u7.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "رد مؤدبانهٔ دعوت و پیشنهاد روزی دیگر"
+            },
+            "stimulus": "Mia: Would you like to play basketball after school on Friday, Alex?",
+            "prompt": {
+              "fr": "You cannot play on Friday. What can you say to Mia to suggest another day?",
+              "fa": "جمعه نمی‌توانید بازی کنید. برای اینکه روز دیگری پیشنهاد دهید، به میا چه می‌گویید؟"
+            },
+            "options": {
+              "a": "Thanks. What time on Friday?",
+              "b": "Thanks for asking, but I cannot on Friday. What about Sunday?",
+              "c": "Yes, I would love to play on Friday."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "after school on Friday",
+            "feedback": {
+              "fa": "با این پاسخ از میا تشکر می‌کنید، می‌گویید جمعه نمی‌توانید و یکشنبه را پیشنهاد می‌دهید."
+            },
+            "distractorFeedback": {
+              "a": "این پرسش هنوز دربارهٔ ساعت بازی در روز جمعه است.",
+              "c": "با این جمله دعوت جمعه را قبول می‌کنید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u8",
+      "level": "A2",
+      "titleFr": "Describing People and Places",
+      "titleFa": "توصیف افراد و مکان‌ها",
+      "order": 8,
+      "cover": "family",
+      "file": "a2/en.a2.u8.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u8.review.application",
+          "exercise": {
+            "id": "en.a2.u8.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "معرفی یک دوست با توصیف ظاهرش"
+            },
+            "stimulus": "Martin: Of course. Is she the girl who sits next to you in class?\nNora: Yes. She has curly hair and wears glasses.",
+            "prompt": {
+              "fr": "Which description matches what Nora says about Lily?",
+              "fa": "کدام توصیف با گفتهٔ نورا دربارهٔ لیلی مطابقت دارد؟"
+            },
+            "options": {
+              "a": "She is the girl who wears a hat.",
+              "b": "She is the girl who wears glasses.",
+              "c": "She is the girl who has straight hair."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "She has curly hair and wears glasses.",
+            "feedback": {
+              "fa": "نورا می‌گوید لیلی عینک می‌زند."
+            },
+            "distractorFeedback": {
+              "a": "نورا هنگام توصیف لیلی از عینکش می‌گوید.",
+              "c": "نورا می‌گوید موهای لیلی فرفری است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u8.assessment.application",
+          "exercise": {
+            "id": "en.a2.u8.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پیشنهاد دادن جایی برای پیاده‌روی"
+            },
+            "stimulus": "Anna: That sounds fun. Is there a good place for a walk?\nSam: Yes, there is a path by the river where people go for walks.",
+            "prompt": {
+              "fr": "What can Sam say to a visitor who wants to go for a walk?",
+              "fa": "سم به مسافری که می‌خواهد قدم بزند چه می‌تواند بگوید؟"
+            },
+            "options": {
+              "a": "You can see old trains at the museum.",
+              "b": "York is smaller than London.",
+              "c": "There is a path where you can walk by the river."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "there is a path by the river where people go for walks.",
+            "feedback": {
+              "fa": "سم می‌تواند مسیر کنار رودخانه را برای پیاده‌روی پیشنهاد کند."
+            },
+            "distractorFeedback": {
+              "a": "این پیشنهاد برای دیدن قطار است. سم برای پیاده‌روی مسیر کنار رودخانه را معرفی می‌کند.",
+              "b": "این جمله اندازهٔ دو شهر را مقایسه می‌کند. مسافر دنبال جایی برای قدم زدن است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u9",
+      "level": "A2",
+      "titleFr": "Experiences",
+      "titleFa": "تجربه‌ها",
+      "order": 9,
+      "cover": "train_station",
+      "file": "a2/en.a2.u9.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u9.review.application",
+          "exercise": {
+            "id": "en.a2.u9.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لیلی قبلاً به موزه رفته است یا نه"
+            },
+            "stimulus": "Lily: Grandma, have you ever been to the train museum?\nRose: Yes, I have been there twice.\nLily: When did you go last?\nRose: I went last summer. I saw a very old train.\nLily: Can we go together? I have never been there.",
+            "prompt": {
+              "fr": "Has Lily ever been to the train museum?",
+              "fa": "لیلی تا حالا به موزهٔ قطار رفته است؟"
+            },
+            "options": {
+              "a": "Yes, she went last summer.",
+              "b": "No, she has never been there.",
+              "c": "Yes, she has been there twice."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have never been there.",
+            "feedback": {
+              "fa": "لیلی می‌گوید تا حالا به موزه نرفته است."
+            },
+            "distractorFeedback": {
+              "a": "رز تابستان گذشته به موزه رفت.",
+              "c": "رز دو بار به موزه رفته است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u9.assessment.application",
+          "exercise": {
+            "id": "en.a2.u9.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب پرسشی دربارهٔ تجربهٔ سفر به یک شهر"
+            },
+            "stimulus": "Ben: Yes, I have been to York twice.",
+            "prompt": {
+              "fr": "You want to know if a friend has ever visited York. What can you ask?",
+              "fa": "می‌خواهید بدانید دوستتان تا حالا به یورک رفته است یا نه. چه می‌پرسید؟"
+            },
+            "options": {
+              "a": "When are you going to York?",
+              "b": "Do you live in York?",
+              "c": "Have you ever been to York?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I have been to York twice.",
+            "feedback": {
+              "fa": "با این سؤال می‌پرسید دوستتان تا حالا به یورک رفته است یا نه."
+            },
+            "distractorFeedback": {
+              "a": "این سؤال دربارهٔ زمان سفر بعدی است.",
+              "b": "این سؤال دربارهٔ محل زندگی دوستتان است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u10",
+      "level": "A2",
+      "titleFr": "Rules, Reasons and Stories",
+      "titleFa": "قوانین، دلیل‌ها و ماجراها",
+      "order": 10,
+      "cover": "meeting",
+      "file": "a2/en.a2.u10.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u10.review.application",
+          "exercise": {
+            "id": "en.a2.u10.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص کاری که برای رعایت قانون خانه لازم است"
+            },
+            "stimulus": "Kate: We talk at dinner, so you have to leave your phone in your room.",
+            "prompt": {
+              "fr": "Ben is ready to eat dinner. What does he have to do with his phone?",
+              "fa": "بن آمادهٔ شام خوردن است. باید با گوشی‌اش چه کار کند؟"
+            },
+            "options": {
+              "a": "Put it on the dinner table.",
+              "b": "Leave it in his room.",
+              "c": "Take it to school."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "leave your phone in your room",
+            "feedback": {
+              "fa": "بن باید موقع شام گوشی‌اش را در اتاقش بگذارد."
+            },
+            "distractorFeedback": {
+              "a": "گوشی باید در اتاق بن بماند.",
+              "c": "این قانون برای زمان شام در خانه است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u10.assessment.application",
+          "exercise": {
+            "id": "en.a2.u10.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص اتفاقی که هنگام انجام کاری رخ داد"
+            },
+            "stimulus": "Lina: I was cooking when the phone rang.\nOmar: Who called?\nLina: My sister called. She could not find her keys.\nOmar: Did you help her?\nLina: Yes. I was talking to her when I saw her keys on the kitchen table.\nOmar: So the keys were at your place?\nLina: Yes. I took them to her and missed my bus.",
+            "prompt": {
+              "fr": "Lina was talking to her sister. What happened during the call?",
+              "fa": "لینا داشت با خواهرش حرف می‌زد. در حین تماس چه اتفاقی افتاد؟"
+            },
+            "options": {
+              "a": "She missed her bus.",
+              "b": "She started cooking.",
+              "c": "She saw the keys."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "when I saw her keys on the kitchen table",
+            "feedback": {
+              "fa": "لینا در حین تماس کلیدها را روی میز آشپزخانه دید."
+            },
+            "distractorFeedback": {
+              "a": "لینا بعد از تماس از اتوبوس جا ماند.",
+              "b": "وقتی تلفن زنگ زد، لینا مشغول آشپزی بود. وسط تماس کلیدها را دید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}

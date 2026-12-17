@@ -1,0 +1,157 @@
+{
+  "round2": [
+    {
+      "id": "R2-1",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u4.json",
+      "location": "en.a2.clothes-sizes.q3.exercise.prompt; options.c",
+      "problem": "The round 1 revision adds that Nina buys the jacket. That does not establish how it fits: she could buy a jacket that is too small, for example as a gift. Both “big enough” and “too small” still complete the standalone stimulus grammatically.",
+      "suggestedFix": "Say in both prompts that Nina tries on the jacket and it fits her, or replace “too small” with an ungrammatical completion such as “too enough big.”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-2",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u6.assessment.application.exercise.stimulus",
+      "problem": "The bus is explicitly going to Hill Town, but the train’s destination is only implied by Sara’s change of transport. The correct platform depends on that train also serving Hill Town.",
+      "suggestedFix": "Make Sara ask “Is there a train to Hill Town before eleven?” so platform two follows from the clip.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-3",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/index.json",
+      "location": "en.a2.u9.review.application.exercise.stimulus",
+      "problem": "The clip never names the train museum. “There” has no antecedent, so Lily’s line alone does not establish which place she has never visited.",
+      "suggestedFix": "Include the opening exchange naming the train museum, or have Lily say “I have never been to the train museum.”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-4",
+      "severity": "major",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u8.json",
+      "location": "en.a2.my-friend.q1.exercise.prompt; options.c",
+      "problem": "The open question asks what Lily looks like. The dialogue establishes curly hair and glasses but never rules out a hat, so option c can also describe her appearance. This is the lesson question, separate from the unit review repaired in round 1.",
+      "suggestedFix": "Ask “How does Nora describe Lily?” / «نورا ظاهر لیلی را چطور توصیف می‌کند؟», or change option c to “She has straight hair and wears a hat.”",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-5",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u8.json",
+      "location": "en.a2.my-friend.turns.t1–t2,t4,t6,t8",
+      "problem": "Nora calls Ben “Dad” here. The recurring Ben is a school pupil in last-week-trip and school-rules, where Nora appears as Ben’s peer in the trip conversation. Reusing the same pair as a parent and child makes their roles inconsistent across units.",
+      "suggestedFix": "Give the father a distinct name and update his speaker labels in the lesson and its question clips, including the Unit 8 review in index.json.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-6",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.phone-call.turns.t4.persian; vocabulary[2].persian",
+      "problem": "The dialogue translation drops the return-call meaning of “call me back.” The glossary then uses «در جواب تماس» for a new call made after the current call has ended.",
+      "suggestedFix": "Use «می‌شود از او بخواهی در جوابِ تماس من به من زنگ بزند؟» or, more conversationally, «می‌شود از او بخواهی بعداً به من زنگ بزند؟». Gloss the phrase as «بعد از تماسِ کسی، دوباره به او زنگ زدن».",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-7",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u2.json",
+      "location": "en.a2.make-appointment.usageNoteFa; turns.t6; study.production.sampleAnswer",
+      "problem": "The usage note tells learners to repeat the appointment day and time. Omar repeats only the arrival time, and the production sample says Wednesday at ten fifty without confirming the eleven o’clock appointment.",
+      "suggestedFix": "Model both times in the sample, for example “Wednesday at eleven? Great. I’ll be there at ten fifty.” Alternatively, scope the usage note to confirming the time you will arrive.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-8",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u3.json",
+      "location": "en.a2.at-the-doctor.q3.exercise.distractorFeedback.b",
+      "problem": "The feedback treats “You do drink plenty of water” as a statement of habit. The relevant distinction is that do emphasizes an assertion, whereas should gives advice. Emphatic do does not itself mark a habit.",
+      "suggestedFix": "Use «اینجا پزشک توصیه می‌کند. برای توصیه از should و شکل سادهٔ فعل استفاده می‌کنیم.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-9",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u6.json",
+      "location": "en.a2.asking-directions.q1.exercise.distractorFeedback.a",
+      "problem": "The feedback says Ben must go past the bakery, but the exercise clip starts with his question about turning there and omits the instruction to pass it.",
+      "suggestedFix": "Point to the line learners hear, for example «نورا می‌گوید سرِ تقاطع بعدی بپیچد.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-10",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u7.json",
+      "location": "en.a2.weekend-plans.grammarTips[0–2].tipFa; en.a2.invitation.grammarTips[0–2].tipFa",
+      "problem": "The tips paraphrase plans, invitations, suggestions and decisions in Persian without identifying the English patterns that distinguish them. A learner has to infer which words in the examples signal each function.",
+      "suggestedFix": "Name and map be going to + base verb for plans, Would you like to + base verb for invitations, Let’s / Why don’t we + base verb for suggestions, and will + base verb for decisions made while speaking.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-11",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u8.json",
+      "location": "en.a2.my-city.grammarTips[0–1].tipFa",
+      "problem": "The relative-clause tip never identifies which or where, and the comparison tip describes relative size and rank without showing how smaller than differs in form from the most peaceful.",
+      "suggestedFix": "Use the existing sentences to show noun + which + verb, place + where + subject + verb, smaller than for the two-city comparison, and the most + adjective for the superlative.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-12",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u9.json",
+      "location": "en.a2.have-you-ever.grammarTips[0–1].tipFa; en.a2.travel-experiences.grammarTips[0].tipFa",
+      "problem": "The tips linked to the present perfect only mention omitting visit dates or giving a visit count. That also describes possible simple-past sentences. The ever/never tip gives Persian meanings without locating either word in the English construction.",
+      "suggestedFix": "Use have/has + past participle for experience up to now, show Have you ever been …? and I have never been …, and pair one of those examples with “I went last summer” to show the finished-time use of the simple past.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-13",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u9.json",
+      "location": "en.a2.travel-experiences.usageNoteFa; q3.exercise.distractorFeedback.a",
+      "problem": "The Persian note and feedback equate “has not arrived yet” with the train being en route. The sentence establishes only that it has not arrived by now. It could still be waiting to depart.",
+      "suggestedFix": "Use «اگر قطار هنوز به ایستگاه نرسیده است، می‌توانید بگویید No, it hasn’t arrived yet.» In the feedback, explain that yet goes at the end of this negative sentence.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-14",
+      "severity": "minor",
+      "file": "drafts/en/bundle-a2/a2/en.a2.u10.json",
+      "location": "en.a2.school-rules.grammarTips[0–1].tipFa; en.a2.a-busy-morning.grammarTips[0].tipFa",
+      "problem": "The tips describe necessity, prohibition, cause and background actions without pointing out the English cues. In particular, the rule lesson switches from cause after because to result after so, but never names either word in the tip.",
+      "suggestedFix": "Tie must and have to to obligations, must not to prohibitions, because to the reason and so to the result. In the morning lesson, point to was + verb-ing for the action already in progress and rang or saw for the event.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-15",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "could-requests.blocks[0–1]",
+      "problem": "Could I is presented only as a way to ask permission, but the linked appointment lesson uses “Could I make an appointment?” as a polite request for a service. The note leaves that use unexplained.",
+      "suggestedFix": "Mention that Could I also introduces polite service requests and give the booking line as an example alongside the permission examples.",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-16",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "suggestions-invitations.blocks[3].items.ex6.fa",
+      "problem": "“I’m working tonight” gives an existing commitment as the reason for declining. «امشب کار می‌کنم» can read as a simple statement rather than a clear explanation that work makes the speaker unavailable.",
+      "suggestedFix": "Use «متأسفم، نمی‌توانم. امشب سرِ کارم.»",
+      "resolution": "fixed"
+    },
+    {
+      "id": "R2-17",
+      "severity": "minor",
+      "file": "drafts/en/grammar/notes.json",
+      "location": "connectors-basic.blocks[2].patterns; blocks[4].right",
+      "problem": "The structure list teaches only a because-clause after the main clause, while the correction models a because-clause before it. The note explains the comma for an opening when-clause but leaves the corresponding because pattern implicit.",
+      "suggestedFix": "Add “Because + reason clause, + main clause” and use the existing correction as its example.",
+      "resolution": "fixed"
+    }
+  ]
+}

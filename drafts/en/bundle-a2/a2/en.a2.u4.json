@@ -1,0 +1,526 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.clothes-sizes",
+      "targetLanguage": "en",
+      "titleFr": "Trying On a Jacket",
+      "objectiveFr": "Ask for a size, check how clothes fit, and compare prices.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nina",
+          "french": "I like this jacket. Can I try it on in a medium?",
+          "persian": "از این کاپشن خوشم می‌آید. می‌توانم سایز متوسطش را پرو کنم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "Of course. Here you are.",
+          "persian": "حتماً. بفرمایید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nina",
+          "french": "This jacket is too big. Do you have a small?",
+          "persian": "این کاپشن برایم خیلی بزرگ است. اندازهٔ کوچک دارید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "Yes. Try this blue one.",
+          "persian": "بله. این آبی را امتحان کنید."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nina",
+          "french": "The blue one is big enough. How much is it?",
+          "persian": "کاپشن آبی به اندازهٔ کافی بزرگ است. قیمتش چقدر است؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "It is twenty dollars. The green one is thirty dollars.",
+          "persian": "بیست دلار است. کاپشن سبز سی دلار است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nina",
+          "french": "The blue one is cheaper. I will take it.",
+          "persian": "کاپشن آبی ارزان‌تر است. همین را می‌خرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "try on",
+          "persian": "پرو کردن"
+        },
+        {
+          "french": "jacket",
+          "persian": "کاپشن"
+        },
+        {
+          "french": "medium",
+          "persian": "اندازهٔ متوسط"
+        },
+        {
+          "french": "big enough",
+          "persian": "به اندازهٔ کافی بزرگ"
+        },
+        {
+          "french": "cheaper",
+          "persian": "ارزان‌تر"
+        }
+      ],
+      "usageNoteFa": "هنگام خرید لباس می‌توانید اندازهٔ دیگری بخواهید، لباس را پرو کنید و پیش از خرید قیمت‌ها را مقایسه کنید.",
+      "questions": [
+        {
+          "id": "en.a2.clothes-sizes.q1",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن دلیل درخواست اندازهٔ کوچک"
+            },
+            "stimulus": "Nina: This jacket is too big. Do you have a small?\nBen: Yes. Try this blue one.",
+            "prompt": {
+              "fr": "Why does Nina ask for a small?",
+              "fa": "چرا نینا اندازهٔ کوچک می‌خواهد؟"
+            },
+            "options": {
+              "a": "The jacket is too small.",
+              "b": "The jacket is too big.",
+              "c": "The jacket is too expensive."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "This jacket is too big.",
+            "feedback": {
+              "fa": "کاپشن برای نینا خیلی بزرگ است."
+            },
+            "distractorFeedback": {
+              "a": "کاپشن برای نینا بزرگ است، نه کوچک.",
+              "c": "دلیل نینا اندازهٔ کاپشن است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.clothes-sizes.q2",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تشخیص قیمت کمتر"
+            },
+            "stimulus": "Nina: The blue one is big enough. How much is it?\nBen: It is twenty dollars. The green one is thirty dollars.\nNina: The blue one is cheaper. I will take it.",
+            "prompt": {
+              "fr": "Which jacket costs less?",
+              "fa": "کدام کاپشن ارزان‌تر است؟"
+            },
+            "options": {
+              "a": "The green jacket",
+              "b": "They cost the same.",
+              "c": "The blue jacket"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The blue one is cheaper.",
+            "feedback": {
+              "fa": "کاپشن آبی بیست دلار و کاپشن سبز سی دلار است."
+            },
+            "distractorFeedback": {
+              "a": "کاپشن سبز ده دلار گران‌تر است.",
+              "b": "قیمت‌ها فرق دارند. کاپشن آبی ارزان‌تر است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.clothes-sizes.q3",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان اینکه اندازهٔ لباس مناسب است"
+            },
+            "stimulus": "The blue one is ___.",
+            "prompt": {
+              "fr": "Nina tries on the blue jacket and it fits her. Complete what she says about its size.",
+              "fa": "نینا کاپشن آبی را پرو می‌کند و اندازه‌اش مناسب است. جمله‌ای را که دربارهٔ اندازهٔ آن می‌گوید کامل کنید."
+            },
+            "options": {
+              "a": "big enough",
+              "b": "enough big",
+              "c": "too small"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The blue one is",
+            "feedback": {
+              "fa": "نینا می‌گوید کاپشن آبی به اندازهٔ کافی بزرگ است."
+            },
+            "distractorFeedback": {
+              "b": "در عبارت «به اندازهٔ کافی بزرگ»، در انگلیسی صفت اول می‌آید.",
+              "c": "نینا می‌گوید اندازهٔ کاپشن آبی مناسب است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.clothes-sizes.q4",
+          "reorder": {
+            "id": "en.a2.clothes-sizes.q4",
+            "sentence": "Can I try it on in a medium?",
+            "tokens": [
+              "try",
+              "on",
+              "a",
+              "I",
+              "it",
+              "in",
+              "medium?",
+              "Can"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.clothes-sizes.webp",
+      "grammarNoteIds": [
+        "comparatives-superlatives-full",
+        "too-enough"
+      ],
+      "unitId": "en.a2.u4",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای مقایسهٔ قیمت دو چیز می‌توانید بگویید یکی از دیگری ارزان‌تر است. اگر معلوم باشد دربارهٔ کدام دو چیز حرف می‌زنید، لازم نیست نام هر دو را تکرار کنید.",
+          "examplesFr": [
+            "The blue one is cheaper."
+          ],
+          "noteId": "comparatives-superlatives-full"
+        },
+        {
+          "tipFa": "وقتی اندازه از حد مناسب بیشتر باشد، می‌گویید لباس برایتان خیلی بزرگ است. وقتی اندازه کافی باشد، در انگلیسی واژه‌ای که معنی «به اندازهٔ کافی» می‌دهد بعد از صفت می‌آید.",
+          "examplesFr": [
+            "This jacket is too big.",
+            "The blue one is big enough."
+          ],
+          "noteId": "too-enough"
+        }
+      ],
+      "resourceTags": [
+        "shopping",
+        "clothes",
+        "sizes",
+        "prices"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for a different size and say which item is cheaper."
+        ],
+        "goals": [
+          "ask_for_a_size",
+          "describe_how_clothes_fit",
+          "compare_prices"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "You are in a clothes shop. Ask for a size, say how one item fits, and compare two prices.",
+          "promptFa": "در لباس‌فروشی هستید. یک اندازه بخواهید، بگویید یکی از لباس‌ها چطور به تنتان می‌نشیند و دو قیمت را مقایسه کنید.",
+          "sampleAnswer": "Do you have this shirt in a small? The medium is too big. The white shirt is cheaper than the black one.",
+          "checklistFr": [
+            "Ask for a size.",
+            "Say how an item fits.",
+            "Compare two prices."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "How much is the blue jacket?",
+          "options": {
+            "a": "Ten dollars",
+            "b": "Twenty dollars",
+            "c": "Thirty dollars"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.choosing-a-gift",
+      "targetLanguage": "en",
+      "titleFr": "A Birthday Gift for Maya",
+      "objectiveFr": "Compare two gifts and explain which one you want to buy.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Eli",
+          "french": "Dad, I need a birthday gift for Maya. She likes this blue bag I am carrying.",
+          "persian": "بابا، برای مایا یک هدیهٔ تولد می‌خواهم. از این کیف آبی که همراهم است خوشش می‌آید."
+        },
+        {
+          "id": "t2",
+          "speaker": "Dan",
+          "french": "That blue bag is yours. How about this red one for Maya?",
+          "persian": "آن کیف آبی مال خودت است. این کیف قرمز برای مایا چطور است؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Eli",
+          "french": "How much is the red bag?",
+          "persian": "قیمت کیف قرمز چقدر است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Dan",
+          "french": "It is fifteen dollars. This book about animals is ten dollars.",
+          "persian": "پانزده دلار است. این کتاب دربارهٔ حیوانات ده دلار است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Eli",
+          "french": "The bag is more expensive than the book.",
+          "persian": "کیف از کتاب گران‌تر است."
+        },
+        {
+          "id": "t6",
+          "speaker": "Dan",
+          "french": "Yes, and Maya loves books about animals.",
+          "persian": "بله، مایا هم خیلی دوست دارد دربارهٔ حیوانات کتاب بخواند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Eli",
+          "french": "I will get the book for her.",
+          "persian": "کتاب را برایش می‌خرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "birthday gift",
+          "persian": "هدیهٔ تولد"
+        },
+        {
+          "french": "yours",
+          "persian": "مال تو"
+        },
+        {
+          "french": "bag",
+          "persian": "کیف"
+        },
+        {
+          "french": "more expensive",
+          "persian": "گران‌تر"
+        },
+        {
+          "french": "get",
+          "persian": "خریدن"
+        }
+      ],
+      "usageNoteFa": "برای انتخاب هدیه، هم به قیمت نگاه کنید و هم به چیزی که طرف مقابل دوست دارد.",
+      "questions": [
+        {
+          "id": "en.a2.choosing-a-gift.q1",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه کیف آبی مال چه کسی است"
+            },
+            "stimulus": "Eli: Dad, I need a birthday gift for Maya. She likes this blue bag I am carrying.\nDan: That blue bag is yours. How about this red one for Maya?",
+            "prompt": {
+              "fr": "Whose bag is the blue one?",
+              "fa": "کیف آبی مال چه کسی است؟"
+            },
+            "options": {
+              "a": "It belongs to Maya.",
+              "b": "It belongs to Dan.",
+              "c": "It belongs to Eli."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "That blue bag is yours.",
+            "feedback": {
+              "fa": "دن می‌گوید کیف آبی مال الی است."
+            },
+            "distractorFeedback": {
+              "a": "مایا قرار است هدیه بگیرد، اما کیف آبی مال الی است.",
+              "b": "دن می‌گوید کیف آبی مال الی است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.choosing-a-gift.q2",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه الی چه هدیه‌ای انتخاب می‌کند"
+            },
+            "stimulus": "Eli: The bag is more expensive than the book.\nDan: Yes, and Maya loves books about animals.\nEli: I will get the book for her.",
+            "prompt": {
+              "fr": "What will Eli buy for Maya?",
+              "fa": "الی برای مایا چه می‌خرد؟"
+            },
+            "options": {
+              "a": "A book",
+              "b": "A bag",
+              "c": "A toy"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I will get the book for her.",
+            "feedback": {
+              "fa": "الی برای مایا کتاب می‌خرد."
+            },
+            "distractorFeedback": {
+              "b": "الی قیمت کیف را مقایسه می‌کند و کتاب را انتخاب می‌کند.",
+              "c": "الی می‌گوید کتاب می‌خرد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.choosing-a-gift.q3",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن مقایسهٔ قیمت دو هدیه"
+            },
+            "stimulus": "The bag is ___ than the book.",
+            "prompt": {
+              "fr": "Choose the words from the conversation.",
+              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "expensive",
+              "b": "more expensive",
+              "c": "most expensive"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "than the book.",
+            "feedback": {
+              "fa": "الی می‌گوید کیف از کتاب گران‌تر است."
+            },
+            "distractorFeedback": {
+              "a": "برای مقایسهٔ قیمت دو چیز به صورت مقایسه‌ای صفت نیاز دارید.",
+              "c": "اینجا قیمت دو چیز با هم مقایسه می‌شود و صحبت از گران‌ترین گزینه نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.choosing-a-gift.q4",
+          "reorder": {
+            "id": "en.a2.choosing-a-gift.q4",
+            "sentence": "How much is the red bag?",
+            "tokens": [
+              "is",
+              "red",
+              "much",
+              "the",
+              "bag?",
+              "How"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.choosing-a-gift.webp",
+      "grammarNoteIds": [
+        "comparatives-superlatives-full",
+        "possessive-pronouns"
+      ],
+      "unitId": "en.a2.u4",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "در انگلیسی برای گفتن اینکه چیزی از چیز دیگری گران‌تر است، قبل از صفت واژه‌ای می‌آید که معنی «بیشتر» می‌دهد.",
+          "examplesFr": [
+            "The bag is more expensive than the book."
+          ],
+          "noteId": "comparatives-superlatives-full"
+        },
+        {
+          "tipFa": "وقتی معلوم است دربارهٔ چه چیزی حرف می‌زنید، می‌توانید بگویید آن چیز مال چه کسی است، بدون اینکه نام آن را بعد از واژهٔ مالکیت دوباره بیاورید.",
+          "examplesFr": [
+            "That blue bag is yours."
+          ],
+          "noteId": "possessive-pronouns"
+        }
+      ],
+      "resourceTags": [
+        "shopping",
+        "birthday",
+        "gifts",
+        "prices"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can compare two birthday gifts and say which one I will buy."
+        ],
+        "goals": [
+          "compare_gift_prices",
+          "choose_a_birthday_gift",
+          "give_a_reason_for_a_choice"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Choose between two birthday gifts. Say which costs more and give a reason for your choice.",
+          "promptFa": "از بین دو هدیهٔ تولد یکی را انتخاب کنید. بگویید کدام گران‌تر است و دلیل انتخابتان را بگویید.",
+          "sampleAnswer": "The game is more expensive than the book. I will buy the game because my brother loves games.",
+          "checklistFr": [
+            "Name two gifts.",
+            "Say which costs more.",
+            "Say what you will buy and why."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "How much is the red bag?",
+          "options": {
+            "a": "Fifteen dollars",
+            "b": "Ten dollars",
+            "c": "Twenty dollars"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

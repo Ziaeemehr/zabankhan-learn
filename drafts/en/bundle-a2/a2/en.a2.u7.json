@@ -1,0 +1,543 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.weekend-plans",
+      "targetLanguage": "en",
+      "titleFr": "Saturday at the Park",
+      "objectiveFr": "Talk about your weekend plans and arrange to meet a friend.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Are you going to do anything this weekend, Ben?",
+          "persian": "بن، برای آخر هفته برنامه‌ای داری؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "I am going to ride my bike on Saturday morning.",
+          "persian": "می‌خواهم شنبه صبح دوچرخه‌سواری کنم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "I am going to the park that morning. Would you like to meet there?",
+          "persian": "من آن روز صبح به پارک می‌روم. دوست داری آنجا همدیگر را ببینیم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "Yes, I would love to. What time?",
+          "persian": "آره، با کمال میل. چه ساعتی؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Let's meet at ten by the lake.",
+          "persian": "بیا ساعت ده کنار دریاچه همدیگر را ببینیم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "Great. I will bring some sandwiches.",
+          "persian": "عالیه. من چند تا ساندویچ می‌آورم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "Thanks. I will bring some water.",
+          "persian": "ممنون. من هم کمی آب می‌آورم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "See you on Saturday, then!",
+          "persian": "پس شنبه می‌بینمت!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "this weekend",
+          "persian": "این آخر هفته"
+        },
+        {
+          "french": "ride my bike",
+          "persian": "دوچرخه‌سواری کردن"
+        },
+        {
+          "french": "meet",
+          "persian": "همدیگر را دیدن"
+        },
+        {
+          "french": "by the lake",
+          "persian": "کنار دریاچه"
+        },
+        {
+          "french": "bring",
+          "persian": "آوردن"
+        }
+      ],
+      "usageNoteFa": "برای حرف زدن دربارهٔ برنامهٔ آخر هفته، بگویید چه کاری در نظر دارید و چه زمانی می‌خواهید آن را انجام دهید. اگر برای دیدن کسی قرار می‌گذارید، زمان و جای قرار را هم مشخص کنید.",
+      "questions": [
+        {
+          "id": "en.a2.weekend-plans.q1",
+          "exercise": {
+            "id": "en.a2.weekend-plans.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن برنامهٔ بن برای شنبه صبح"
+            },
+            "stimulus": "Nora: Are you going to do anything this weekend, Ben?\nBen: I am going to ride my bike on Saturday morning.",
+            "prompt": {
+              "fr": "What is Ben going to do on Saturday morning?",
+              "fa": "بن شنبه صبح می‌خواهد چه کار کند؟"
+            },
+            "options": {
+              "a": "Ride his bike",
+              "b": "Go to work",
+              "c": "Go swimming"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "ride my bike on Saturday morning",
+            "feedback": {
+              "fa": "بن می‌خواهد شنبه صبح دوچرخه‌سواری کند."
+            },
+            "distractorFeedback": {
+              "b": "بن می‌گوید شنبه صبح دوچرخه‌سواری می‌کند.",
+              "c": "دوچرخه‌سواری برنامهٔ بن برای شنبه صبح است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.weekend-plans.q2",
+          "exercise": {
+            "id": "en.a2.weekend-plans.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن جای قرار"
+            },
+            "stimulus": "Ben: Yes, I would love to. What time?\nNora: Let's meet at ten by the lake.",
+            "prompt": {
+              "fr": "Where are they going to meet?",
+              "fa": "قرار است کجا همدیگر را ببینند؟"
+            },
+            "options": {
+              "a": "At work",
+              "b": "By the lake",
+              "c": "At a café"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "by the lake",
+            "feedback": {
+              "fa": "نورا پیشنهاد می‌کند کنار دریاچه همدیگر را ببینند."
+            },
+            "distractorFeedback": {
+              "a": "قرارشان کنار دریاچه است.",
+              "c": "نورا کنار دریاچه را برای قرار پیشنهاد می‌کند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.weekend-plans.q3",
+          "exercise": {
+            "id": "en.a2.weekend-plans.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای دربارهٔ یک برنامه"
+            },
+            "stimulus": "I ___ ride my bike on Saturday morning.",
+            "prompt": {
+              "fr": "Choose the words from the conversation.",
+              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "am going",
+              "b": "is going to",
+              "c": "am going to"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "ride my bike on Saturday morning.",
+            "feedback": {
+              "fa": "بن می‌گوید می‌خواهد شنبه صبح دوچرخه‌سواری کند."
+            },
+            "distractorFeedback": {
+              "a": "این عبارت همراه با ادامهٔ جمله، برنامهٔ بن را کامل بیان نمی‌کند.",
+              "b": "بن دربارهٔ برنامهٔ خودش حرف می‌زند. این گزینه با فاعل جمله سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.weekend-plans.q4",
+          "reorder": {
+            "id": "en.a2.weekend-plans.q4",
+            "sentence": "Would you like to meet there?",
+            "tokens": [
+              "there?",
+              "to",
+              "Would",
+              "meet",
+              "you",
+              "like"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.weekend-plans.webp",
+      "grammarNoteIds": [
+        "be-going-to",
+        "suggestions-invitations",
+        "will"
+      ],
+      "unitId": "en.a2.u7",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای برنامه‌ای که از قبل دارید، از be going to و شکل سادهٔ فعل استفاده کنید. در مثال، am شکل be است.",
+          "examplesFr": [
+            "I am going to ride my bike on Saturday morning."
+          ],
+          "noteId": "be-going-to"
+        },
+        {
+          "tipFa": "برای دعوت از Would you like to و شکل سادهٔ فعل استفاده کنید. برای پیشنهاد از Let's یا Why don't we و شکل سادهٔ فعل استفاده کنید.",
+          "examplesFr": [
+            "Would you like to meet there?",
+            "Let's meet at ten by the lake."
+          ],
+          "noteId": "suggestions-invitations"
+        },
+        {
+          "tipFa": "برای تصمیمی که همان لحظه می‌گیرید، از will و شکل سادهٔ فعل استفاده کنید.",
+          "examplesFr": [
+            "I will bring some sandwiches.",
+            "I will bring some water."
+          ],
+          "noteId": "will"
+        }
+      ],
+      "resourceTags": [
+        "weekend",
+        "plans",
+        "going-to"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about my weekend plans and say when and where to meet."
+        ],
+        "goals": [
+          "describe_weekend_plans",
+          "invite_a_friend",
+          "set_a_time_and_place"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Say what you are going to do this weekend. Invite a friend and suggest a time and place.",
+          "promptFa": "بگویید آخر هفته می‌خواهید چه کار کنید. دوستی را دعوت کنید و زمان و جایی برای دیدار پیشنهاد دهید.",
+          "sampleAnswer": "I am going to walk in the park on Sunday. Would you like to come? Let's meet at eleven by the lake.",
+          "checklistFr": [
+            "Say what you are going to do.",
+            "Invite a friend.",
+            "Suggest a time and place."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What will Ben bring?",
+          "options": {
+            "a": "Water",
+            "b": "Fruit",
+            "c": "Sandwiches"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a2.invitation",
+      "targetLanguage": "en",
+      "titleFr": "Basketball on Sunday",
+      "objectiveFr": "Invite a friend, decline politely, and suggest another day.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Mia",
+          "french": "Would you like to play basketball after school on Friday, Alex?",
+          "persian": "الکس، دوست داری جمعه بعد از مدرسه بسکتبال بازی کنیم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Alex",
+          "french": "Thanks for asking, but I cannot on Friday. I am going to visit my grandma.",
+          "persian": "ممنون که دعوتم کردی، ولی جمعه نمی‌توانم. قرار است به دیدن مادربزرگم بروم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Mia",
+          "french": "No problem. What about Sunday?",
+          "persian": "اشکالی ندارد. یکشنبه چطور؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Alex",
+          "french": "Sunday is good for me. Why don't we play at the park?",
+          "persian": "یکشنبه برایم خوب است. چطور است در پارک بازی کنیم؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Mia",
+          "french": "Good idea. Let's meet at three.",
+          "persian": "فکر خوبی است. بیا ساعت سه همدیگر را ببینیم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Alex",
+          "french": "Three is fine. I will bring my ball.",
+          "persian": "ساعت سه خوب است. توپم را می‌آورم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "after school",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "thanks for asking",
+          "persian": "ممنون که دعوتم کردی"
+        },
+        {
+          "french": "visit",
+          "persian": "به دیدن کسی رفتن"
+        },
+        {
+          "french": "no problem",
+          "persian": "اشکالی ندارد"
+        },
+        {
+          "french": "good idea",
+          "persian": "فکر خوبی است"
+        }
+      ],
+      "usageNoteFa": "اگر نمی‌توانید دعوتی را قبول کنید، اول تشکر کنید و اگر خواستید دلیل کوتاهی بیاورید. اگر هنوز دوست دارید همدیگر را ببینید، روز دیگری پیشنهاد دهید.",
+      "questions": [
+        {
+          "id": "en.a2.invitation.q1",
+          "exercise": {
+            "id": "en.a2.invitation.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن دلیل رد دعوت جمعه"
+            },
+            "stimulus": "Mia: Would you like to play basketball after school on Friday, Alex?\nAlex: Thanks for asking, but I cannot on Friday. I am going to visit my grandma.",
+            "prompt": {
+              "fr": "Why is Alex busy on Friday?",
+              "fa": "چرا الکس جمعه وقت ندارد؟"
+            },
+            "options": {
+              "a": "He has a class.",
+              "b": "He is going to visit his grandma.",
+              "c": "He is going to play football."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I am going to visit my grandma.",
+            "feedback": {
+              "fa": "الکس قرار است جمعه به دیدن مادربزرگش برود."
+            },
+            "distractorFeedback": {
+              "a": "الکس دربارهٔ کلاس حرف نمی‌زند. قرار است مادربزرگش را ببیند.",
+              "c": "برنامهٔ جمعهٔ الکس دیدن مادربزرگش است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.invitation.q2",
+          "exercise": {
+            "id": "en.a2.invitation.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن روزی که برای الکس مناسب است"
+            },
+            "stimulus": "Mia: No problem. What about Sunday?\nAlex: Sunday is good for me. Why don't we play at the park?",
+            "prompt": {
+              "fr": "Which day is good for Alex?",
+              "fa": "کدام روز برای الکس مناسب است؟"
+            },
+            "options": {
+              "a": "Friday",
+              "b": "Saturday",
+              "c": "Sunday"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Sunday is good for me.",
+            "feedback": {
+              "fa": "الکس می‌گوید یکشنبه برایش مناسب است."
+            },
+            "distractorFeedback": {
+              "a": "الکس روز یکشنبه را قبول می‌کند.",
+              "b": "روزی که الکس قبول می‌کند یکشنبه است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.invitation.q3",
+          "exercise": {
+            "id": "en.a2.invitation.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن یک دعوت دوستانه"
+            },
+            "stimulus": "Would you ___ basketball after school on Friday, Alex?",
+            "prompt": {
+              "fr": "Choose the words from the conversation.",
+              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "like to play",
+              "b": "like play",
+              "c": "like to playing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "basketball after school on Friday, Alex?",
+            "feedback": {
+              "fa": "میا از الکس می‌پرسد دوست دارد جمعه بعد از مدرسه بسکتبال بازی کند یا نه."
+            },
+            "distractorFeedback": {
+              "b": "در این گزینه بخشی از عبارت دعوت جا افتاده است.",
+              "c": "در این گزینه شکل فعلِ بازی کردن با عبارت دعوت هماهنگ نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.invitation.q4",
+          "reorder": {
+            "id": "en.a2.invitation.q4",
+            "sentence": "Why don't we play at the park?",
+            "tokens": [
+              "the",
+              "Why",
+              "park?",
+              "we",
+              "at",
+              "don't",
+              "play"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.invitation.webp",
+      "grammarNoteIds": [
+        "be-going-to",
+        "suggestions-invitations",
+        "will"
+      ],
+      "unitId": "en.a2.u7",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان برنامه‌ای که از قبل دارید، از be going to و شکل سادهٔ فعل استفاده کنید. مثلاً می‌توانید با این ساختار دلیل رد دعوت را بگویید.",
+          "examplesFr": [
+            "I am going to visit my grandma."
+          ],
+          "noteId": "be-going-to"
+        },
+        {
+          "tipFa": "برای دعوت از Would you like to و شکل سادهٔ فعل استفاده کنید. برای پیشنهاد از Let's یا Why don't we و شکل سادهٔ فعل استفاده کنید.",
+          "examplesFr": [
+            "Would you like to play basketball after school on Friday, Alex?",
+            "Why don't we play at the park?",
+            "Let's meet at three."
+          ],
+          "noteId": "suggestions-invitations"
+        },
+        {
+          "tipFa": "برای تصمیمی که همان لحظه می‌گیرید، از will و شکل سادهٔ فعل استفاده کنید. در مثال، گوینده همان لحظه تصمیم می‌گیرد توپش را بیاورد.",
+          "examplesFr": [
+            "I will bring my ball."
+          ],
+          "noteId": "will"
+        }
+      ],
+      "resourceTags": [
+        "invitations",
+        "suggestions",
+        "sports"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can invite a friend, decline an invitation politely, and suggest another day."
+        ],
+        "goals": [
+          "invite_a_friend_to_play",
+          "decline_politely",
+          "suggest_another_day"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Write a short chat. Invite a friend to play a game. Have your friend say no politely, give a reason, and suggest another day.",
+          "promptFa": "یک گفت‌وگوی کوتاه بنویسید. دوستی را به بازی دعوت کنید. دوستتان مؤدبانه دعوت را رد کند، دلیلش را بگوید و روز دیگری پیشنهاد دهد.",
+          "sampleAnswer": "Would you like to play tennis on Saturday?\nThanks for asking, but I cannot on Saturday. I am going to have lunch with my family. Why don't we play on Sunday?\nGood idea!",
+          "checklistFr": [
+            "Invite a friend to play.",
+            "Say no politely and give a reason.",
+            "Suggest another day."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What time will they meet?",
+          "options": {
+            "a": "At two",
+            "b": "At three",
+            "c": "At four"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

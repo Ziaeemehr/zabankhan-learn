@@ -1,0 +1,522 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.asking-directions",
+      "targetLanguage": "en",
+      "titleFr": "Asking for Directions",
+      "objectiveFr": "Ask for and give directions with several steps.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ben",
+          "french": "Excuse me. How do I get to the library? I am meeting my mum there.",
+          "persian": "ببخشید، چطور به کتابخانه بروم؟ قرار است مادرم را آنجا ببینم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Nora",
+          "french": "Go straight and go past the bakery.",
+          "persian": "مستقیم برو و از جلوی نانوایی رد شو."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ben",
+          "french": "Do I turn at the bakery?",
+          "persian": "کنار نانوایی بپیچم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Nora",
+          "french": "No, turn left at the next corner. Then cross the street at the lights.",
+          "persian": "نه، سرِ تقاطع بعدی به چپ بپیچ. بعد همان‌جا که چراغ راهنمایی هست از خیابان رد شو."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ben",
+          "french": "Where is the library after I cross?",
+          "persian": "بعد از اینکه از خیابان رد شدم، کتابخانه کجاست؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Nora",
+          "french": "You will see it on your right. It is next to the park.",
+          "persian": "سمت راستت آن را می‌بینی. کنار پارک است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ben",
+          "french": "How long does it take to walk there?",
+          "persian": "پیاده تا آنجا چقدر طول می‌کشد؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Nora",
+          "french": "It takes ten minutes from here.",
+          "persian": "از اینجا ده دقیقه طول می‌کشد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "go straight",
+          "persian": "مستقیم رفتن"
+        },
+        {
+          "french": "go past",
+          "persian": "از جلوی جایی رد شدن"
+        },
+        {
+          "french": "corner",
+          "persian": "سرِ تقاطع"
+        },
+        {
+          "french": "cross the street",
+          "persian": "از خیابان رد شدن"
+        },
+        {
+          "french": "on your right",
+          "persian": "سمت راستتان"
+        }
+      ],
+      "usageNoteFa": "برای اینکه مسیر را راحت‌تر دنبال کنند، کارها را به ترتیب بگویید. در پایان هم بگویید پیاده چقدر طول می‌کشد.",
+      "questions": [
+        {
+          "id": "en.a2.asking-directions.q1",
+          "exercise": {
+            "id": "en.a2.asking-directions.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن محل پیچیدن"
+            },
+            "stimulus": "Ben: Do I turn at the bakery?\nNora: No, turn left at the next corner. Then cross the street at the lights.",
+            "prompt": {
+              "fr": "Where should Ben turn left?",
+              "fa": "بن کجا باید به چپ بپیچد؟"
+            },
+            "options": {
+              "a": "At the bakery",
+              "b": "At the next corner",
+              "c": "At the traffic lights"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "turn left at the next corner",
+            "feedback": {
+              "fa": "بن باید سرِ تقاطع بعدی به چپ بپیچد."
+            },
+            "distractorFeedback": {
+              "a": "نورا می‌گوید سرِ تقاطع بعدی به چپ بپیچد.",
+              "c": "بن کنار چراغ راهنمایی از خیابان رد می‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.a2.asking-directions.q2",
+          "exercise": {
+            "id": "en.a2.asking-directions.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پیدا کردن کتابخانه با کمک یک نشانه"
+            },
+            "stimulus": "Ben: Where is the library after I cross?\nNora: You will see it on your right. It is next to the park.",
+            "prompt": {
+              "fr": "What is next to the library?",
+              "fa": "کنار کتابخانه چیست؟"
+            },
+            "options": {
+              "a": "A school",
+              "b": "A bus stop",
+              "c": "A park"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is next to the park.",
+            "feedback": {
+              "fa": "کتابخانه کنار پارک است."
+            },
+            "distractorFeedback": {
+              "a": "نورا می‌گوید کتابخانه کنار پارک است.",
+              "b": "نورا پارک را به‌عنوان نشانه می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.asking-directions.q3",
+          "exercise": {
+            "id": "en.a2.asking-directions.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن دستور عبور از کنار یک مکان"
+            },
+            "stimulus": "Go straight and go ___ the bakery.",
+            "prompt": {
+              "fr": "Choose the word Nora uses to tell Ben to pass the bakery.",
+              "fa": "نورا با کدام واژه به بن می‌گوید از جلوی نانوایی رد شود؟"
+            },
+            "options": {
+              "a": "past",
+              "b": "inside",
+              "c": "back"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the bakery.",
+            "feedback": {
+              "fa": "نورا می‌گوید مستقیم برو و از جلوی نانوایی رد شو."
+            },
+            "distractorFeedback": {
+              "b": "بن باید از جلوی نانوایی رد شود.",
+              "c": "بن باید مستقیم به راهش ادامه دهد و از جلوی نانوایی رد شود."
+            }
+          }
+        },
+        {
+          "id": "en.a2.asking-directions.q4",
+          "reorder": {
+            "id": "en.a2.asking-directions.q4",
+            "sentence": "It takes ten minutes from here.",
+            "tokens": [
+              "minutes",
+              "here.",
+              "It",
+              "from",
+              "ten",
+              "takes"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.asking-directions.webp",
+      "grammarNoteIds": [
+        "prepositions-place",
+        "will"
+      ],
+      "unitId": "en.a2.u6",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای مشخص کردن جای یک ساختمان، می‌توانید بگویید کنار چه جایی است.",
+          "examplesFr": [
+            "It is next to the park."
+          ],
+          "noteId": "prepositions-place"
+        },
+        {
+          "tipFa": "در راهنمایی مسیر می‌توانید بگویید کسی در ادامهٔ راه چه چیزی خواهد دید.",
+          "examplesFr": [
+            "You will see it on your right."
+          ],
+          "noteId": "will"
+        }
+      ],
+      "resourceTags": [
+        "directions",
+        "walking"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for and give directions with several steps."
+        ],
+        "goals": [
+          "ask_for_directions",
+          "give_directions",
+          "say_how_long_a_walk_takes"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Give directions to a library. Say where to turn and how long it takes to walk there.",
+          "promptFa": "مسیر رسیدن به یک کتابخانه را توضیح دهید. بگویید کجا باید پیچید و پیاده چقدر طول می‌کشد.",
+          "sampleAnswer": "Go past the bank. Turn right at the corner. The library is next to the park. It takes ten minutes on foot.",
+          "checklistFr": [
+            "Give the steps in order.",
+            "Say where to turn.",
+            "Say how long the walk takes."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "How long does it take to walk to the library?",
+          "options": {
+            "a": "Five minutes",
+            "b": "Ten minutes",
+            "c": "Fifteen minutes"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.bus-and-train-times",
+      "targetLanguage": "en",
+      "titleFr": "Bus and Train Times",
+      "objectiveFr": "Ask about bus and train times and find the right stop or platform.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Sara",
+          "french": "Excuse me. What time is the next bus to Hill Town?",
+          "persian": "ببخشید، اتوبوس بعدی به هیل‌تاون چه ساعتی حرکت می‌کند؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "David",
+          "french": "The next bus leaves at eleven from bus stop four.",
+          "persian": "اتوبوس بعدی ساعت یازده از ایستگاه شمارهٔ چهار حرکت می‌کند."
+        },
+        {
+          "id": "t3",
+          "speaker": "Sara",
+          "french": "Is there a train to Hill Town before eleven?",
+          "persian": "قبل از ساعت یازده قطاری به هیل‌تاون می‌رود؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "David",
+          "french": "Yes. The train leaves at ten fifteen from platform two.",
+          "persian": "بله. قطار ساعت ده و ربع از سکوی شمارهٔ دو حرکت می‌کند."
+        },
+        {
+          "id": "t5",
+          "speaker": "Sara",
+          "french": "Do I have to change trains?",
+          "persian": "باید بین راه قطار عوض کنم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "David",
+          "french": "No, but you have to buy a ticket before you get on.",
+          "persian": "نه، ولی باید قبل از سوار شدن بلیت بخرید."
+        },
+        {
+          "id": "t7",
+          "speaker": "Sara",
+          "french": "Where can I buy a ticket?",
+          "persian": "از کجا می‌توانم بلیت بخرم؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "David",
+          "french": "There is a ticket machine next to the stairs.",
+          "persian": "کنار پله‌ها یک دستگاه فروش بلیت هست."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "bus stop",
+          "persian": "ایستگاه اتوبوس"
+        },
+        {
+          "french": "leaves",
+          "persian": "حرکت می‌کند"
+        },
+        {
+          "french": "platform",
+          "persian": "سکوی قطار"
+        },
+        {
+          "french": "change trains",
+          "persian": "بین راه قطار عوض کردن"
+        },
+        {
+          "french": "ticket machine",
+          "persian": "دستگاه فروش بلیت"
+        }
+      ],
+      "usageNoteFa": "وقتی ساعت حرکت را می‌پرسید، شمارهٔ ایستگاه اتوبوس یا سکوی قطار را هم بپرسید تا بدانید کجا باید سوار شوید.",
+      "questions": [
+        {
+          "id": "en.a2.bus-and-train-times.q1",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن ساعت حرکت اتوبوس"
+            },
+            "stimulus": "Sara: Excuse me. What time is the next bus to Hill Town?\nDavid: The next bus leaves at eleven from bus stop four.",
+            "prompt": {
+              "fr": "What time does the bus leave?",
+              "fa": "اتوبوس چه ساعتی حرکت می‌کند؟"
+            },
+            "options": {
+              "a": "At ten",
+              "b": "At eleven",
+              "c": "At twelve"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "leaves at eleven",
+            "feedback": {
+              "fa": "اتوبوس ساعت یازده حرکت می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "دیوید می‌گوید اتوبوس ساعت یازده حرکت می‌کند.",
+              "c": "اتوبوس ساعت یازده حرکت می‌کند، یک ساعت قبل از دوازده."
+            }
+          }
+        },
+        {
+          "id": "en.a2.bus-and-train-times.q2",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پیدا کردن سکوی قطار"
+            },
+            "stimulus": "Sara: Is there a train to Hill Town before eleven?\nDavid: Yes. The train leaves at ten fifteen from platform two.",
+            "prompt": {
+              "fr": "Which platform does the train leave from?",
+              "fa": "قطار از کدام سکو حرکت می‌کند؟"
+            },
+            "options": {
+              "a": "Platform two",
+              "b": "Platform three",
+              "c": "Platform four"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "from platform two.",
+            "feedback": {
+              "fa": "قطار از سکوی شمارهٔ دو حرکت می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "دیوید شمارهٔ سکو را دو می‌گوید.",
+              "c": "شمارهٔ سکوی قطار دو است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.bus-and-train-times.q3",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله دربارهٔ محل حرکت قطار"
+            },
+            "stimulus": "The train leaves at ten fifteen ___ platform two.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "to",
+              "b": "between",
+              "c": "from"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "platform two.",
+            "feedback": {
+              "fa": "سکوی شمارهٔ دو جایی است که قطار از آن حرکت می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "سکوی شمارهٔ دو محل حرکت قطار است.",
+              "b": "دیوید یک سکو را مشخص می‌کند: سکوی شمارهٔ دو."
+            }
+          }
+        },
+        {
+          "id": "en.a2.bus-and-train-times.q4",
+          "reorder": {
+            "id": "en.a2.bus-and-train-times.q4",
+            "sentence": "Do I have to change trains?",
+            "tokens": [
+              "trains?",
+              "have",
+              "I",
+              "change",
+              "Do",
+              "to"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.bus-and-train-times.webp",
+      "grammarNoteIds": [
+        "have-to-must"
+      ],
+      "unitId": "en.a2.u6",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "وقتی می‌خواهید بدانید انجام کاری لازم است یا نه، بپرسید آیا باید آن کار را انجام دهید.",
+          "examplesFr": [
+            "Do I have to change trains?"
+          ],
+          "noteId": "have-to-must"
+        }
+      ],
+      "resourceTags": [
+        "transport",
+        "bus",
+        "train"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask about bus and train times and find the right stop or platform."
+        ],
+        "goals": [
+          "ask_about_departure_times",
+          "find_a_stop_or_platform",
+          "ask_about_changing_trains"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "A traveller asks about the next train. Give the time and platform. Say what the traveller has to do before getting on.",
+          "promptFa": "مسافری دربارهٔ قطار بعدی می‌پرسد. ساعت حرکت و شمارهٔ سکو را بگویید. توضیح دهید مسافر پیش از سوار شدن چه کاری باید انجام دهد.",
+          "sampleAnswer": "The next train leaves at nine thirty from platform three. You have to buy a ticket before you get on.",
+          "checklistFr": [
+            "Give the time and platform.",
+            "Say what the traveller has to do."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Where is the ticket machine?",
+          "options": {
+            "a": "By bus stop four",
+            "b": "On platform two",
+            "c": "Next to the stairs"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

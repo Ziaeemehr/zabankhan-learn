@@ -1,0 +1,555 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.have-you-ever",
+      "targetLanguage": "en",
+      "titleFr": "Have You Ever Been There?",
+      "objectiveFr": "Ask about a life experience and say when it happened.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lily",
+          "french": "Grandma, have you ever been to the train museum?",
+          "persian": "مامان‌بزرگ، تا حالا به موزهٔ قطار رفته‌ای؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Rose",
+          "french": "Yes, I have been there twice.",
+          "persian": "بله، دو بار به آنجا رفته‌ام."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lily",
+          "french": "When did you go last?",
+          "persian": "آخرین بار کی رفتی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Rose",
+          "french": "I went last summer. I saw a very old train.",
+          "persian": "تابستان گذشته رفتم. یک قطار خیلی قدیمی دیدم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lily",
+          "french": "Can we go together? I have never been there.",
+          "persian": "می‌شود با هم برویم؟ من تا حالا آنجا نرفته‌ام."
+        },
+        {
+          "id": "t6",
+          "speaker": "Rose",
+          "french": "Of course. We can go on Saturday.",
+          "persian": "البته. می‌توانیم شنبه برویم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Lily",
+          "french": "Great! Can I take my camera?",
+          "persian": "عالی است! می‌توانم دوربینم را ببرم؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Rose",
+          "french": "Yes. You can take a photo of the old train.",
+          "persian": "بله. می‌توانی از قطار قدیمی عکس بگیری."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "train museum",
+          "persian": "موزهٔ قطار"
+        },
+        {
+          "french": "ever",
+          "persian": "تا حالا"
+        },
+        {
+          "french": "twice",
+          "persian": "دو بار"
+        },
+        {
+          "french": "never",
+          "persian": "هیچ‌وقت"
+        },
+        {
+          "french": "camera",
+          "persian": "دوربین"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن دربارهٔ تجربهٔ کسی، می‌توانید بپرسید «تا حالا به آنجا رفته‌ای؟». اگر جوابش مثبت بود، از او بپرسید آخرین بار کی رفته است.",
+      "questions": [
+        {
+          "id": "en.a2.have-you-ever.q1",
+          "exercise": {
+            "id": "en.a2.have-you-ever.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن تعداد دفعات بازدید رز از موزه"
+            },
+            "stimulus": "Lily: Grandma, have you ever been to the train museum?\nRose: Yes, I have been there twice.",
+            "prompt": {
+              "fr": "How many times has Rose been to the train museum?",
+              "fa": "رز چند بار به موزهٔ قطار رفته است؟"
+            },
+            "options": {
+              "a": "Once",
+              "b": "Twice",
+              "c": "Three times"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have been there twice.",
+            "feedback": {
+              "fa": "رز دو بار به موزهٔ قطار رفته است."
+            },
+            "distractorFeedback": {
+              "a": "رز دو بار به موزه رفته است.",
+              "c": "رز می‌گوید دو بار به موزه رفته است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.have-you-ever.q2",
+          "exercise": {
+            "id": "en.a2.have-you-ever.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه رز در موزه چه دید"
+            },
+            "stimulus": "Lily: When did you go last?\nRose: I went last summer. I saw a very old train.",
+            "prompt": {
+              "fr": "What did Rose see at the museum?",
+              "fa": "رز در موزه چه دید؟"
+            },
+            "options": {
+              "a": "An old train",
+              "b": "A new train",
+              "c": "An old bus"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I saw a very old train.",
+            "feedback": {
+              "fa": "رز یک قطار خیلی قدیمی دید."
+            },
+            "distractorFeedback": {
+              "b": "قطاری که رز دید خیلی قدیمی بود.",
+              "c": "رز یک قطار دید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.have-you-ever.q3",
+          "exercise": {
+            "id": "en.a2.have-you-ever.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای دربارهٔ تجربه‌ای که لیلی نداشته است"
+            },
+            "stimulus": "I have ___ been there.",
+            "prompt": {
+              "fr": "Lily hasn't visited the museum. Complete her line from the conversation.",
+              "fa": "لیلی تا حالا به موزه نرفته است. جملهٔ او را طبق گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "ever",
+              "b": "twice",
+              "c": "never"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "been there.",
+            "feedback": {
+              "fa": "لیلی می‌گوید تا حالا به آنجا نرفته است."
+            },
+            "distractorFeedback": {
+              "a": "لیلی دارد می‌گوید تا حالا به آنجا نرفته است.",
+              "b": "لیلی هنوز به آنجا نرفته است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.have-you-ever.q4",
+          "reorder": {
+            "id": "en.a2.have-you-ever.q4",
+            "sentence": "Grandma, have you ever been to the train museum?",
+            "tokens": [
+              "you",
+              "museum?",
+              "ever",
+              "train",
+              "Grandma,",
+              "to",
+              "have",
+              "the",
+              "been"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.have-you-ever.webp",
+      "grammarNoteIds": [
+        "present-perfect-basics",
+        "ever-never-already-yet",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u9",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان تجربه تا زمان حال از have یا has و شکل سوم فعل (past participle) استفاده کنید. در I have been there twice، واژهٔ been شکل سوم فعل است. در I went last summer، گذشتهٔ ساده زمان مشخصِ یک سفر تمام‌شده را بیان می‌کند.",
+          "examplesFr": [
+            "Yes, I have been there twice."
+          ],
+          "noteId": "present-perfect-basics"
+        },
+        {
+          "tipFa": "در Have you ever been …?، واژهٔ ever بعد از فاعل می‌آید و یعنی «تا حالا». در I have never been …، واژهٔ never بعد از have می‌آید و یعنی «هیچ‌وقت».",
+          "examplesFr": [
+            "Grandma, have you ever been to the train museum?",
+            "I have never been there."
+          ],
+          "noteId": "ever-never-already-yet"
+        },
+        {
+          "tipFa": "وقتی زمان یک سفر تمام‌شده را می‌گویید، از شکل گذشتهٔ فعل استفاده کنید. شکل گذشتهٔ بعضی فعل‌ها، مثل رفتن و دیدن، ویژه است.",
+          "examplesFr": [
+            "I went last summer.",
+            "I saw a very old train."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "family",
+        "museum",
+        "present-perfect"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask about a life experience and say when it happened."
+        ],
+        "goals": [
+          "ask_about_life_experiences",
+          "say_how_many_times",
+          "say_when_i_went"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask if someone has ever been to a place. Then say when you went there.",
+          "promptFa": "از کسی بپرسید تا حالا به جایی رفته است یا نه. بعد بگویید خودتان کی به آنجا رفتید.",
+          "sampleAnswer": "Have you ever been to the city museum? I went there last month.",
+          "checklistFr": [
+            "Ask about a visit.",
+            "Say when you went."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6",
+            "t7",
+            "t8"
+          ],
+          "promptFr": "When can Lily and Rose go to the museum?",
+          "options": {
+            "a": "On Friday",
+            "b": "On Sunday",
+            "c": "On Saturday"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a2.travel-experiences",
+      "targetLanguage": "en",
+      "titleFr": "At the Train Station",
+      "objectiveFr": "Talk about places you have visited and check what is ready for a trip.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Have you ever been to York?",
+          "persian": "تا حالا به یورک رفته‌ای؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "Yes, I have been to York twice.",
+          "persian": "بله، دو بار به یورک رفته‌ام."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "I have never been there. Is it nice?",
+          "persian": "من تا حالا آنجا نرفته‌ام. شهر قشنگی است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "Yes. I saw the old city walls last year.",
+          "persian": "بله. پارسال دیوارهای قدیمی شهر را دیدم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Have you bought our tickets yet?",
+          "persian": "بلیت‌هایمان را خریده‌ای؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "Yes. I have already bought our tickets.",
+          "persian": "آره، بلیت‌هایمان را خریده‌ام."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "Great! Has our train arrived yet?",
+          "persian": "عالی است! قطارمان رسیده؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "No, it has not arrived yet. We have time for tea.",
+          "persian": "نه، هنوز نرسیده. وقت داریم چای بخوریم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "city walls",
+          "persian": "دیوارهای شهر"
+        },
+        {
+          "french": "ticket",
+          "persian": "بلیت"
+        },
+        {
+          "french": "already",
+          "persian": "تا الان، برای تأیید انجام شدن کار"
+        },
+        {
+          "french": "yet",
+          "persian": "در جملهٔ منفی «هنوز». در این پرسش‌ها واژهٔ جداگانه‌ای در ترجمه نمی‌آید."
+        },
+        {
+          "french": "arrive",
+          "persian": "رسیدن"
+        }
+      ],
+      "usageNoteFa": "در ایستگاه می‌توانید بپرسید بلیت‌ها را خریده‌اند یا قطار رسیده است. اگر قطار هنوز به ایستگاه نرسیده است، می‌توانید بگویید No, it hasn’t arrived yet.",
+      "questions": [
+        {
+          "id": "en.a2.travel-experiences.q1",
+          "exercise": {
+            "id": "en.a2.travel-experiences.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه چه کسی قبلاً به یورک رفته است"
+            },
+            "stimulus": "Nora: Have you ever been to York?\nBen: Yes, I have been to York twice.\nNora: I have never been there. Is it nice?",
+            "prompt": {
+              "fr": "Who has been to York before?",
+              "fa": "چه کسی قبلاً به یورک رفته است؟"
+            },
+            "options": {
+              "a": "Nora",
+              "b": "Nora and Ben",
+              "c": "Ben"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I have been to York twice.",
+            "feedback": {
+              "fa": "بن دو بار به یورک رفته و نورا تا حالا به آنجا نرفته است."
+            },
+            "distractorFeedback": {
+              "a": "نورا می‌گوید تا حالا به یورک نرفته است.",
+              "b": "از بین این دو نفر، فقط بن به یورک رفته است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.travel-experiences.q2",
+          "exercise": {
+            "id": "en.a2.travel-experiences.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه بلیت‌ها را خریده‌اند یا نه"
+            },
+            "stimulus": "Nora: Have you bought our tickets yet?\nBen: Yes. I have already bought our tickets.",
+            "prompt": {
+              "fr": "Have they bought their tickets yet?",
+              "fa": "بلیت‌هایشان را خریده‌اند؟"
+            },
+            "options": {
+              "a": "Yes, Ben has bought them.",
+              "b": "No, they have not bought them yet.",
+              "c": "Yes, Nora has bought them."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have already bought our tickets.",
+            "feedback": {
+              "fa": "بن تأیید می‌کند که بلیت‌ها را خریده است."
+            },
+            "distractorFeedback": {
+              "b": "بلیت‌ها آماده‌اند؛ بن آن‌ها را خریده است.",
+              "c": "بن می‌گوید خودش بلیت‌ها را خریده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.travel-experiences.q3",
+          "exercise": {
+            "id": "en.a2.travel-experiences.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای دربارهٔ کاری که هنوز انجام نشده است"
+            },
+            "stimulus": "No, it has not arrived ___.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "already",
+              "b": "yet",
+              "c": "never"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "it has not arrived",
+            "feedback": {
+              "fa": "بن می‌گوید قطار هنوز نرسیده است."
+            },
+            "distractorFeedback": {
+              "a": "در این جملهٔ منفی، yet به معنی «هنوز» است و در پایان جمله می‌آید.",
+              "c": "بن دربارهٔ قطار امروز حرف می‌زند که هنوز نرسیده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.travel-experiences.q4",
+          "reorder": {
+            "id": "en.a2.travel-experiences.q4",
+            "sentence": "Have you bought our tickets yet?",
+            "tokens": [
+              "yet?",
+              "our",
+              "bought",
+              "Have",
+              "tickets",
+              "you"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.travel-experiences.webp",
+      "grammarNoteIds": [
+        "present-perfect-basics",
+        "ever-never-already-yet",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u9",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان تجربه تا زمان حال از have یا has و شکل سوم فعل (past participle) استفاده کنید. در I have been to York twice، واژهٔ been شکل سوم فعل است و twice تعداد سفرها تا امروز را نشان می‌دهد.",
+          "examplesFr": [
+            "Yes, I have been to York twice."
+          ],
+          "noteId": "present-perfect-basics"
+        },
+        {
+          "tipFa": "در I have already bought our tickets، واژهٔ already تأکید می‌کند که بن بلیت‌ها را خریده است. در Have you bought our tickets yet? با yet می‌پرسیم آیا خرید انجام شده و در فارسی لازم نیست واژه‌ای جداگانه بیاوریم. در No, it has not arrived yet، واژهٔ yet به معنی «هنوز» است.",
+          "examplesFr": [
+            "I have already bought our tickets.",
+            "Have you bought our tickets yet?",
+            "No, it has not arrived yet."
+          ],
+          "noteId": "ever-never-already-yet"
+        },
+        {
+          "tipFa": "برای دیدن چیزی در زمانی مشخص، مثل پارسال، فعل را به شکل گذشته می‌آوریم. فعل دیدن در گذشته شکل ویژه‌ای دارد.",
+          "examplesFr": [
+            "I saw the old city walls last year."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "travel",
+        "train-station",
+        "present-perfect"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can talk about a place I have been to and ask if something has happened yet."
+        ],
+        "goals": [
+          "talk_about_places_i_have_visited",
+          "ask_if_something_has_happened",
+          "say_what_is_ready"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Say where you have been. Then ask a friend if they have bought the tickets for your next trip.",
+          "promptFa": "بگویید قبلاً به کجا رفته‌اید. بعد از دوستتان بپرسید بلیت‌های سفر بعدی‌تان را خریده است یا نه.",
+          "sampleAnswer": "I have been to London twice. Have you bought our tickets for Saturday yet?",
+          "checklistFr": [
+            "Say where you have been.",
+            "Ask if the tickets are ready."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "What do Nora and Ben have time for?",
+          "options": {
+            "a": "Lunch",
+            "b": "Tea",
+            "c": "A walk"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

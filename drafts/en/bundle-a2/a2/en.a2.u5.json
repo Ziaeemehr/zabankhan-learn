@@ -1,0 +1,537 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.recipe-shopping",
+      "targetLanguage": "en",
+      "titleFr": "Shopping for Tomato Soup",
+      "objectiveFr": "Ask about amounts and make a shopping list for a recipe.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Can we make tomato soup for dinner, Dad?",
+          "persian": "بابا، می‌شود برای شام سوپ گوجه درست کنیم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Adam",
+          "french": "Sure. How many tomatoes do we need?",
+          "persian": "حتماً. چند تا گوجه لازم داریم؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "We need six tomatoes. We only have a few.",
+          "persian": "شش تا گوجه لازم داریم. فقط چند تا داریم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Adam",
+          "french": "How much oil do we need?",
+          "persian": "چقدر روغن لازم داریم؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Just a little. We have enough oil.",
+          "persian": "فقط کمی. به اندازهٔ کافی روغن داریم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Adam",
+          "french": "Do we have any bread to eat with the soup?",
+          "persian": "نان داریم که با سوپ بخوریم؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "No, we need some bread.",
+          "persian": "نه، کمی نان لازم داریم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Adam",
+          "french": "I will buy bread and tomatoes at the market.",
+          "persian": "از بازار نان و گوجه می‌خرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "tomato soup",
+          "persian": "سوپ گوجه"
+        },
+        {
+          "french": "a few",
+          "persian": "چند تا"
+        },
+        {
+          "french": "oil",
+          "persian": "روغن"
+        },
+        {
+          "french": "a little",
+          "persian": "کمی"
+        },
+        {
+          "french": "enough",
+          "persian": "به اندازهٔ کافی"
+        }
+      ],
+      "usageNoteFa": "وقتی چیزی به اندازهٔ کافی در خانه دارید، لازم نیست آن را در فهرست خرید بنویسید.",
+      "questions": [
+        {
+          "id": "en.a2.recipe-shopping.q1",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن تعداد گوجه‌های لازم"
+            },
+            "stimulus": "Adam: Sure. How many tomatoes do we need?\nNora: We need six tomatoes. We only have a few.",
+            "prompt": {
+              "fr": "How many tomatoes do they need?",
+              "fa": "چند تا گوجه لازم دارند؟"
+            },
+            "options": {
+              "a": "Four",
+              "b": "Six",
+              "c": "Eight"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We need six tomatoes.",
+            "feedback": {
+              "fa": "نورا می‌گوید شش تا گوجه لازم دارند."
+            },
+            "distractorFeedback": {
+              "a": "نورا می‌گوید شش تا لازم دارند.",
+              "c": "تعداد لازم شش تاست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.recipe-shopping.q2",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه روغن کافی دارند"
+            },
+            "stimulus": "Adam: How much oil do we need?\nNora: Just a little. We have enough oil.",
+            "prompt": {
+              "fr": "Do they have enough oil?",
+              "fa": "آیا به اندازهٔ کافی روغن دارند؟"
+            },
+            "options": {
+              "a": "Yes, they do.",
+              "b": "No, they have no oil.",
+              "c": "No, they need more oil."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We have enough oil.",
+            "feedback": {
+              "fa": "روغنشان برای سوپ کافی است."
+            },
+            "distractorFeedback": {
+              "b": "آن‌ها روغن دارند.",
+              "c": "نورا می‌گوید روغن بیشتری لازم ندارند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.recipe-shopping.q3",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژهٔ مناسب برای پرسیدن مقدار روغن"
+            },
+            "stimulus": "How ___ oil do we need?",
+            "prompt": {
+              "fr": "Choose the word that completes the question.",
+              "fa": "واژه‌ای را انتخاب کنید که پرسش را کامل می‌کند."
+            },
+            "options": {
+              "a": "many",
+              "b": "few",
+              "c": "much"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "oil do we need?",
+            "feedback": {
+              "fa": "روغن را در این پرسش با مقدارش می‌سنجیم."
+            },
+            "distractorFeedback": {
+              "a": "این شکل پرسش برای شمردن چیزهاست. برای روغن مقدار را می‌پرسیم.",
+              "b": "پرسش دربارهٔ مقدار روغن است. روغن را در اینجا دانه‌دانه نمی‌شماریم."
+            }
+          }
+        },
+        {
+          "id": "en.a2.recipe-shopping.q4",
+          "reorder": {
+            "id": "en.a2.recipe-shopping.q4",
+            "sentence": "How many tomatoes do we need?",
+            "tokens": [
+              "tomatoes",
+              "need?",
+              "How",
+              "we",
+              "many",
+              "do"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.recipe-shopping.webp",
+      "grammarNoteIds": [
+        "quantifiers",
+        "much-many-a-lot-of"
+      ],
+      "unitId": "en.a2.u5",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "از a few برای تعداد کمِ اسم‌های جمعِ قابل‌شمارش مثل tomatoes و از a little برای مقدار کمِ اسم‌های غیرقابل‌شمارش مثل oil استفاده می‌کنیم. enough oil یعنی «به اندازهٔ کافی روغن».",
+          "examplesFr": [
+            "We only have a few.",
+            "Just a little.",
+            "We have enough oil."
+          ],
+          "noteId": "quantifiers"
+        },
+        {
+          "tipFa": "با How many تعداد چیزهای قابل‌شمارش مثل گوجه‌ها را می‌پرسیم. با How much مقدار چیزهای غیرقابل‌شمارش مثل روغن را می‌پرسیم.",
+          "examplesFr": [
+            "How many tomatoes do we need?",
+            "How much oil do we need?"
+          ],
+          "noteId": "much-many-a-lot-of"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "shopping",
+        "quantities"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask how much or how many and say what I need to buy."
+        ],
+        "goals": [
+          "ask_about_amounts",
+          "say_what_is_enough",
+          "make_a_shopping_list"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Plan a simple soup. Say how many tomatoes you need, how much oil you need, and what you will buy.",
+          "promptFa": "برای یک سوپ ساده برنامه‌ریزی کنید. بگویید چند تا گوجه و چقدر روغن لازم دارید و چه چیزی می‌خرید.",
+          "sampleAnswer": "I need four tomatoes and a little oil. I have enough oil. I will buy tomatoes.",
+          "checklistFr": [
+            "Say how many tomatoes you need.",
+            "Say how much oil you need.",
+            "Say what you will buy."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What do they need to eat with the soup?",
+          "options": {
+            "a": "Rice",
+            "b": "Salad",
+            "c": "Bread"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a2.at-the-restaurant",
+      "targetLanguage": "en",
+      "titleFr": "Ordering Lunch",
+      "objectiveFr": "Order food and ask if a drink is available.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ella",
+          "french": "Hi. Are you ready to order?",
+          "persian": "سلام. آماده‌اید سفارش بدهید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Mia",
+          "french": "Yes, I would like the chicken with rice, please.",
+          "persian": "بله، لطفاً برای من مرغ با برنج بیاورید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ella",
+          "french": "Would you like some salad with that?",
+          "persian": "کنار غذا کمی سالاد میل دارید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Mia",
+          "french": "Yes, just a little, please.",
+          "persian": "بله، فقط کمی، لطفاً."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ella",
+          "french": "Of course. Would you like anything to drink?",
+          "persian": "حتماً. چیزی برای نوشیدن میل دارید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Mia",
+          "french": "Do you have any apple juice?",
+          "persian": "آب سیب دارید؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Ella",
+          "french": "Sorry, we only have orange juice.",
+          "persian": "ببخشید، فقط آب پرتقال داریم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Mia",
+          "french": "A glass of water, please. Thank you.",
+          "persian": "پس یک لیوان آب، لطفاً. ممنون."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "order",
+          "persian": "سفارش دادن"
+        },
+        {
+          "french": "rice",
+          "persian": "برنج"
+        },
+        {
+          "french": "salad",
+          "persian": "سالاد"
+        },
+        {
+          "french": "a glass of water",
+          "persian": "یک لیوان آب"
+        },
+        {
+          "french": "apple juice",
+          "persian": "آب سیب"
+        }
+      ],
+      "usageNoteFa": "برای سفارش مؤدبانه، نام غذا یا نوشیدنی را بگویید و در پایان از عبارت «لطفاً» استفاده کنید.",
+      "questions": [
+        {
+          "id": "en.a2.at-the-restaurant.q1",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن غذای اصلی سفارش‌داده‌شده"
+            },
+            "stimulus": "Ella: Hi. Are you ready to order?\nMia: Yes, I would like the chicken with rice, please.",
+            "prompt": {
+              "fr": "What does Mia order?",
+              "fa": "میا چه غذایی سفارش می‌دهد؟"
+            },
+            "options": {
+              "a": "Chicken with bread",
+              "b": "Fish with rice",
+              "c": "Chicken with rice"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "the chicken with rice",
+            "feedback": {
+              "fa": "میا مرغ با برنج سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "میا کنار مرغ برنج می‌خواهد.",
+              "b": "میا مرغ سفارش می‌دهد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-restaurant.q2",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه میا در پایان چه نوشیدنی‌ای می‌خواهد"
+            },
+            "stimulus": "Mia: Do you have any apple juice?\nElla: Sorry, we only have orange juice.\nMia: A glass of water, please. Thank you.",
+            "prompt": {
+              "fr": "What does Mia decide to drink?",
+              "fa": "میا تصمیم می‌گیرد چه بنوشد؟"
+            },
+            "options": {
+              "a": "Water",
+              "b": "Orange juice",
+              "c": "Apple juice"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "A glass of water, please.",
+            "feedback": {
+              "fa": "میا در پایان فقط آب می‌خواهد."
+            },
+            "distractorFeedback": {
+              "b": "الا آب پرتقال دارد، اما میا فقط آب می‌خواهد.",
+              "c": "میا دربارهٔ آب سیب می‌پرسد، اما در پایان آب می‌خواهد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-restaurant.q3",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان مقدار کمی سالاد"
+            },
+            "stimulus": "Yes, just ___, please.",
+            "prompt": {
+              "fr": "Mia wants a small amount of salad. Complete her reply.",
+              "fa": "میا مقدار کمی سالاد می‌خواهد. پاسخ او را کامل کنید."
+            },
+            "options": {
+              "a": "a few",
+              "b": "a little",
+              "c": "many"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "just",
+            "feedback": {
+              "fa": "میا مقدار کمی سالاد می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "این عبارت برای تعداد کم است. میا کمی سالاد می‌خواهد.",
+              "c": "این واژه برای تعداد زیاد است. میا کمی سالاد می‌خواهد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-restaurant.q4",
+          "reorder": {
+            "id": "en.a2.at-the-restaurant.q4",
+            "sentence": "Do you have any apple juice?",
+            "tokens": [
+              "any",
+              "juice?",
+              "you",
+              "Do",
+              "apple",
+              "have"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.at-the-restaurant.webp",
+      "grammarNoteIds": [
+        "some-any",
+        "countable-uncountable"
+      ],
+      "unitId": "en.a2.u5",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "در پیشنهاد سالاد از some استفاده می‌کنیم. وقتی می‌پرسیم آب سیب موجود است یا نه، از any استفاده می‌کنیم.",
+          "examplesFr": [
+            "Would you like some salad with that?",
+            "Do you have any apple juice?"
+          ],
+          "noteId": "some-any"
+        },
+        {
+          "tipFa": "سالاد و آب در این گفت‌وگو غیرقابل‌شمارش‌اند. با a little مقدار کمی سالاد می‌خواهیم و با a glass of water یک لیوان آب سفارش می‌دهیم. glass قابل‌شمارش است.",
+          "examplesFr": [
+            "Yes, just a little, please.",
+            "A glass of water, please."
+          ],
+          "noteId": "countable-uncountable"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "restaurant",
+        "ordering"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can order a meal, ask for a little salad, and order a glass of water."
+        ],
+        "goals": [
+          "order_a_meal",
+          "ask_for_a_small_amount",
+          "ask_if_a_drink_is_available"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Order a main dish and a glass of water. Then ask for a little salad.",
+          "promptFa": "یک غذای اصلی و یک لیوان آب سفارش دهید. بعد کمی سالاد بخواهید.",
+          "sampleAnswer": "I would like chicken with rice and a glass of water, please. Can I have a little salad?",
+          "checklistFr": [
+            "Order a main dish.",
+            "Order a glass of water.",
+            "Ask for a little salad."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What does Ella offer with the chicken?",
+          "options": {
+            "a": "Soup",
+            "b": "Salad",
+            "c": "Bread"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

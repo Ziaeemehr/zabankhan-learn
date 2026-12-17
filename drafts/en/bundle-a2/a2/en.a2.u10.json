@@ -1,0 +1,527 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.school-rules",
+      "targetLanguage": "en",
+      "titleFr": "Phones at School and at Home",
+      "objectiveFr": "Explain rules at school and at home and give a reason.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ben",
+          "french": "Mum, can I take my phone to school?",
+          "persian": "مامان، می‌توانم گوشی‌ام را به مدرسه ببرم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Kate",
+          "french": "Yes, but you must turn it off in class.",
+          "persian": "بله، ولی سر کلاس باید خاموشش کنی."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ben",
+          "french": "Do I have to leave it in my bag?",
+          "persian": "آیا باید آن را در کیفم بگذارم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Kate",
+          "french": "Yes. You must not use it in class because it can make noise.",
+          "persian": "بله. نباید سر کلاس از آن استفاده کنی، چون ممکن است صدا بدهد."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ben",
+          "french": "Can I use it at dinner tonight?",
+          "persian": "امشب موقع شام می‌توانم از آن استفاده کنم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Kate",
+          "french": "We talk at dinner, so you have to leave your phone in your room.",
+          "persian": "موقع شام با هم حرف می‌زنیم، پس باید گوشی‌ات را در اتاقت بگذاری."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ben",
+          "french": "Can I call Max after dinner?",
+          "persian": "بعد از شام می‌توانم به مکس زنگ بزنم؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Kate",
+          "french": "Yes, you can call him after dinner.",
+          "persian": "بله، بعد از شام می‌توانی به او زنگ بزنی."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "turn off",
+          "persian": "خاموش کردن"
+        },
+        {
+          "french": "in class",
+          "persian": "سر کلاس"
+        },
+        {
+          "french": "make noise",
+          "persian": "صدا ایجاد کردن"
+        },
+        {
+          "french": "at dinner",
+          "persian": "موقع شام"
+        },
+        {
+          "french": "after dinner",
+          "persian": "بعد از شام"
+        }
+      ],
+      "usageNoteFa": "برای توضیح یک قانون، بگویید چه کاری لازم یا ممنوع است. اگر لازم بود، دلیل قانون را هم بگویید.",
+      "questions": [
+        {
+          "id": "en.a2.school-rules.q1",
+          "exercise": {
+            "id": "en.a2.school-rules.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن قانون استفاده از گوشی سر کلاس"
+            },
+            "stimulus": "Ben: Mum, can I take my phone to school?\nKate: Yes, but you must turn it off in class.",
+            "prompt": {
+              "fr": "What must Ben do with his phone in class?",
+              "fa": "بن سر کلاس باید با گوشی‌اش چه کار کند؟"
+            },
+            "options": {
+              "a": "Turn it off.",
+              "b": "Call his mum.",
+              "c": "Leave it at home."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "you must turn it off in class",
+            "feedback": {
+              "fa": "بن باید سر کلاس گوشی‌اش را خاموش کند."
+            },
+            "distractorFeedback": {
+              "b": "مادر بن از او می‌خواهد گوشی را خاموش کند.",
+              "c": "بن می‌تواند گوشی را به مدرسه ببرد، ولی باید سر کلاس خاموشش کند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.school-rules.q2",
+          "exercise": {
+            "id": "en.a2.school-rules.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن دلیل قانون خانه"
+            },
+            "stimulus": "Ben: Can I use it at dinner tonight?\nKate: We talk at dinner, so you have to leave your phone in your room.",
+            "prompt": {
+              "fr": "Why does Ben have to leave his phone in his room at dinner?",
+              "fa": "چرا بن موقع شام باید گوشی‌اش را در اتاقش بگذارد؟"
+            },
+            "options": {
+              "a": "He wants to sleep.",
+              "b": "The family talks at dinner.",
+              "c": "He has to call Max."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We talk at dinner",
+            "feedback": {
+              "fa": "خانواده موقع شام با هم حرف می‌زنند."
+            },
+            "distractorFeedback": {
+              "a": "دلیل این قانون گفت‌وگوی خانواده موقع شام است.",
+              "c": "بن می‌خواهد بعد از شام به مکس زنگ بزند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.school-rules.q3",
+          "exercise": {
+            "id": "en.a2.school-rules.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای که دلیل یک قانون را می‌گوید"
+            },
+            "stimulus": "You must not use it in class ___ it can make noise.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "but",
+              "b": "so",
+              "c": "because"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "it can make noise.",
+            "feedback": {
+              "fa": "صدای گوشی دلیل ممنوع بودن استفاده از آن سر کلاس است."
+            },
+            "distractorFeedback": {
+              "a": "این بخش دلیل قانون را می‌گوید و در برابر بخش اول قرار نمی‌گیرد.",
+              "b": "صدای گوشی دلیل این قانون است، نه نتیجهٔ آن."
+            }
+          }
+        },
+        {
+          "id": "en.a2.school-rules.q4",
+          "reorder": {
+            "id": "en.a2.school-rules.q4",
+            "sentence": "Do I have to leave it in my bag?",
+            "tokens": [
+              "leave",
+              "Do",
+              "bag?",
+              "have",
+              "in",
+              "I",
+              "my",
+              "to",
+              "it"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.school-rules.webp",
+      "grammarNoteIds": [
+        "have-to-must",
+        "connectors-basic"
+      ],
+      "unitId": "en.a2.u10",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان الزام از must یا have to و شکل سادهٔ فعل استفاده کنید. برای بیان ممنوعیت از must not و شکل سادهٔ فعل استفاده کنید.",
+          "examplesFr": [
+            "Yes, but you must turn it off in class.",
+            "You must not use it in class because it can make noise.",
+            "We talk at dinner, so you have to leave your phone in your room."
+          ],
+          "noteId": "have-to-must"
+        },
+        {
+          "tipFa": "بعد از because دلیل می‌آید، مثل because it can make noise. بعد از so نتیجه می‌آید، مثل so you have to leave your phone in your room.",
+          "examplesFr": [
+            "You must not use it in class because it can make noise.",
+            "We talk at dinner, so you have to leave your phone in your room."
+          ],
+          "noteId": "connectors-basic"
+        }
+      ],
+      "resourceTags": [
+        "school",
+        "house-rules",
+        "have-to-must",
+        "connectors-basic"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can explain a rule and give a reason."
+        ],
+        "goals": [
+          "explain_school_rules",
+          "explain_house_rules",
+          "give_a_reason"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Say one rule at school and one rule at home. Give a reason for one rule.",
+          "promptFa": "یک قانون مدرسه و یک قانون خانه را بگویید. دلیل یکی از آن‌ها را هم بگویید.",
+          "sampleAnswer": "We must not run in class because it is not safe. At home, I have to wash my hands before dinner.",
+          "checklistFr": [
+            "Say one rule at school.",
+            "Say one rule at home.",
+            "Give a reason."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "When can Ben call Max?",
+          "options": {
+            "a": "Before school",
+            "b": "At dinner",
+            "c": "After dinner"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "en.a2.a-busy-morning",
+      "targetLanguage": "en",
+      "titleFr": "A Busy Morning",
+      "objectiveFr": "Say what you were doing when something happened.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Omar",
+          "french": "Why were you late this morning, Lina?",
+          "persian": "لینا، چرا امروز صبح دیر رسیدی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Lina",
+          "french": "I was cooking when the phone rang.",
+          "persian": "داشتم آشپزی می‌کردم که تلفن زنگ زد."
+        },
+        {
+          "id": "t3",
+          "speaker": "Omar",
+          "french": "Who called?",
+          "persian": "چه کسی زنگ زد؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Lina",
+          "french": "My sister called. She could not find her keys.",
+          "persian": "خواهرم زنگ زد. کلیدهایش را پیدا نمی‌کرد."
+        },
+        {
+          "id": "t5",
+          "speaker": "Omar",
+          "french": "Did you help her?",
+          "persian": "کمکش کردی؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Lina",
+          "french": "Yes. I was talking to her when I saw her keys on the kitchen table.",
+          "persian": "بله. داشتم با او حرف می‌زدم که کلیدهایش را روی میز آشپزخانه دیدم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Omar",
+          "french": "So the keys were at your place?",
+          "persian": "پس کلیدها خانهٔ تو بود؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Lina",
+          "french": "Yes. I took them to her and missed my bus.",
+          "persian": "بله. کلیدها را برایش بردم و از اتوبوس جا ماندم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "rang",
+          "persian": "زنگ زد"
+        },
+        {
+          "french": "keys",
+          "persian": "کلیدها"
+        },
+        {
+          "french": "kitchen table",
+          "persian": "میز آشپزخانه"
+        },
+        {
+          "french": "missed my bus",
+          "persian": "از اتوبوس جا ماندم"
+        }
+      ],
+      "usageNoteFa": "در یک داستان، می‌توانید هم کاری را که در جریان بود بگویید و هم اتفاقی را که در همان زمان افتاد.",
+      "questions": [
+        {
+          "id": "en.a2.a-busy-morning.q1",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لینا هنگام زنگ زدن تلفن مشغول چه کاری بود"
+            },
+            "stimulus": "Lina: I was cooking when the phone rang.",
+            "prompt": {
+              "fr": "What was Lina doing when the phone rang?",
+              "fa": "وقتی تلفن زنگ زد، لینا مشغول چه کاری بود؟"
+            },
+            "options": {
+              "a": "She was looking for her keys.",
+              "b": "She was cooking.",
+              "c": "She was waiting for the bus."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I was cooking",
+            "feedback": {
+              "fa": "وقتی تلفن زنگ زد، لینا داشت آشپزی می‌کرد."
+            },
+            "distractorFeedback": {
+              "a": "خواهر لینا دنبال کلیدهایش بود.",
+              "c": "لینا بعد از تماس از اتوبوس جا ماند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.a-busy-morning.q2",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لینا کلیدها را کجا پیدا کرد"
+            },
+            "stimulus": "Omar: Did you help her?\nLina: Yes. I was talking to her when I saw her keys on the kitchen table.",
+            "prompt": {
+              "fr": "Where did Lina see the keys?",
+              "fa": "لینا کلیدها را کجا دید؟"
+            },
+            "options": {
+              "a": "In her bag",
+              "b": "By the door",
+              "c": "On the kitchen table"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "on the kitchen table",
+            "feedback": {
+              "fa": "لینا کلیدها را روی میز آشپزخانه دید."
+            },
+            "distractorFeedback": {
+              "a": "کلیدها روی میز آشپزخانه بودند.",
+              "b": "لینا کلیدها را در آشپزخانه، روی میز دید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.a-busy-morning.q3",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله دربارهٔ کاری که در گذشته در جریان بود"
+            },
+            "stimulus": "I ___ cooking when the phone rang.",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "was",
+              "b": "were",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "when the phone rang.",
+            "feedback": {
+              "fa": "لینا دربارهٔ کاری حرف می‌زند که خودش در گذشته مشغول انجامش بود."
+            },
+            "distractorFeedback": {
+              "b": "فاعل جمله اول‌شخص مفرد است و فعل کمکی باید با آن هماهنگ باشد.",
+              "c": "تلفن در گذشته زنگ زد و آشپزی هم همان موقع در جریان بود."
+            }
+          }
+        },
+        {
+          "id": "en.a2.a-busy-morning.q4",
+          "reorder": {
+            "id": "en.a2.a-busy-morning.q4",
+            "sentence": "I was cooking when the phone rang.",
+            "tokens": [
+              "rang.",
+              "cooking",
+              "the",
+              "I",
+              "when",
+              "was",
+              "phone"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.a-busy-morning.webp",
+      "grammarNoteIds": [
+        "past-continuous"
+      ],
+      "unitId": "en.a2.u10",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای کاری که در گذشته در جریان بود، از was و فعل با پسوند -ing استفاده کنید، مثل was cooking یا was talking. اتفاقی را که در همان زمان افتاد با گذشتهٔ ساده بیان کنید، مثل rang یا saw.",
+          "examplesFr": [
+            "I was cooking when the phone rang.",
+            "I was talking to her when I saw her keys on the kitchen table."
+          ],
+          "noteId": "past-continuous"
+        }
+      ],
+      "resourceTags": [
+        "morning",
+        "past-continuous"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can say what I was doing when something happened."
+        ],
+        "goals": [
+          "describe_an_action_in_progress",
+          "tell_a_short_past_story"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Tell a short story about yesterday morning. Say what you were doing when something happened and what you did next.",
+          "promptFa": "ماجرای کوتاهی از دیروز صبح تعریف کنید. بگویید وقتی اتفاقی افتاد مشغول چه کاری بودید و بعد چه کردید.",
+          "sampleAnswer": "I was eating breakfast when my friend called. I answered the phone.",
+          "checklistFr": [
+            "Say what you were doing.",
+            "Say what happened at that moment.",
+            "Say what you did next."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What could the caller not find?",
+          "options": {
+            "a": "Her keys",
+            "b": "Her bag",
+            "c": "Her phone"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

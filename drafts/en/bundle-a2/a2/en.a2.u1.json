@@ -1,0 +1,537 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.last-week-trip",
+      "targetLanguage": "en",
+      "titleFr": "A Trip to the Beach",
+      "objectiveFr": "Ask and answer questions about a trip last week.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "How was your school trip last week, Ben?",
+          "persian": "بن، گردش مدرسه‌تان هفتهٔ پیش چطور بود؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "It was great. We went to the beach.",
+          "persian": "خیلی خوب بود. رفتیم ساحل."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "Did you go by train?",
+          "persian": "با قطار رفتید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "No, we did not go by train. We took the bus.",
+          "persian": "نه، با قطار نرفتیم. با اتوبوس رفتیم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Did you swim in the sea?",
+          "persian": "در دریا شنا کردید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "No, we did not swim. The water was cold.",
+          "persian": "نه، شنا نکردیم. آب سرد بود."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "What did you do there?",
+          "persian": "آنجا چه کار کردید؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "We played on the beach and took photos.",
+          "persian": "در ساحل بازی کردیم و عکس گرفتیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "school trip",
+          "persian": "گردش مدرسه"
+        },
+        {
+          "french": "beach",
+          "persian": "ساحل"
+        },
+        {
+          "french": "by train",
+          "persian": "با قطار"
+        },
+        {
+          "french": "swim",
+          "persian": "شنا کردن"
+        },
+        {
+          "french": "take photos",
+          "persian": "عکس گرفتن"
+        }
+      ],
+      "usageNoteFa": "وقتی دربارهٔ سفری حرف می‌زنید، می‌توانید بگویید چطور رفتید، چه کار کردید و چه کار نکردید.",
+      "questions": [
+        {
+          "id": "en.a2.last-week-trip.q1",
+          "exercise": {
+            "id": "en.a2.last-week-trip.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه بن و هم‌مدرسه‌ای‌هایش چطور به ساحل رفتند"
+            },
+            "stimulus": "Nora: Did you go by train?\nBen: No, we did not go by train. We took the bus.",
+            "prompt": {
+              "fr": "How did Ben get to the beach?",
+              "fa": "بن چطور به ساحل رفت؟"
+            },
+            "options": {
+              "a": "By train",
+              "b": "By bus",
+              "c": "By car"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We took the bus.",
+            "feedback": {
+              "fa": "بن و هم‌مدرسه‌ای‌هایش با اتوبوس رفتند."
+            },
+            "distractorFeedback": {
+              "a": "بن می‌گوید با قطار نرفتند.",
+              "c": "بن می‌گوید با اتوبوس رفتند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.last-week-trip.q2",
+          "exercise": {
+            "id": "en.a2.last-week-trip.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن دلیل شنا نکردن بن و هم‌مدرسه‌ای‌هایش"
+            },
+            "stimulus": "Nora: Did you swim in the sea?\nBen: No, we did not swim. The water was cold.",
+            "prompt": {
+              "fr": "Why didn't Ben and his classmates swim?",
+              "fa": "چرا بن و هم‌مدرسه‌ای‌هایش شنا نکردند؟"
+            },
+            "options": {
+              "a": "It started to rain.",
+              "b": "It was time to go home.",
+              "c": "The water was cold."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The water was cold.",
+            "feedback": {
+              "fa": "آن‌ها شنا نکردند چون آب سرد بود."
+            },
+            "distractorFeedback": {
+              "a": "بن از باران حرفی نمی‌زند. دلیلش سردی آب بود.",
+              "b": "بن نمی‌گوید وقت رفتن بود. می‌گوید آب سرد بود."
+            }
+          }
+        },
+        {
+          "id": "en.a2.last-week-trip.q3",
+          "exercise": {
+            "id": "en.a2.last-week-trip.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جملهٔ منفی دربارهٔ سفر با قطار"
+            },
+            "stimulus": "No, we ___ by train.",
+            "prompt": {
+              "fr": "Complete Ben's line about last week's trip.",
+              "fa": "طبق گفت‌وگو، جملهٔ بن دربارهٔ سفر هفتهٔ پیش را کامل کنید."
+            },
+            "options": {
+              "a": "did not go",
+              "b": "did not went",
+              "c": "do not go"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "by train.",
+            "feedback": {
+              "fa": "بن می‌گوید که در سفر هفتهٔ پیش با قطار نرفتند."
+            },
+            "distractorFeedback": {
+              "b": "بعد از did not، فعل اصلی به شکل ساده می‌آید.",
+              "c": "این سفر هفتهٔ پیش بود و جمله دربارهٔ گذشته است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.last-week-trip.q4",
+          "reorder": {
+            "id": "en.a2.last-week-trip.q4",
+            "sentence": "Did you swim in the sea?",
+            "tokens": [
+              "sea?",
+              "swim",
+              "Did",
+              "the",
+              "you",
+              "in"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.last-week-trip.webp",
+      "grammarNoteIds": [
+        "past-simple-neg-questions",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u1",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "در گذشتهٔ ساده، بعد از فاعل در پرسش‌هایی با did و بعد از did not در جمله‌های منفی، شکل سادهٔ فعل می‌آید. برای پرسش با was یا were از did استفاده نمی‌کنیم.",
+          "examplesFr": [
+            "Did you swim in the sea?",
+            "No, we did not swim.",
+            "How was your school trip last week, Ben?"
+          ],
+          "noteId": "past-simple-neg-questions"
+        },
+        {
+          "tipFa": "بعضی فعل‌ها در جملهٔ مثبتِ گذشته شکل ویژه‌ای دارند، مثل go → went و take → took. در این گفت‌وگو We took the bus یعنی «با اتوبوس رفتیم».",
+          "examplesFr": [
+            "We went to the beach.",
+            "We took the bus."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "travel",
+        "past-simple"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask about a trip and say what I did and did not do."
+        ],
+        "goals": [
+          "ask_about_a_past_trip",
+          "say_how_i_travelled",
+          "say_what_i_did_not_do"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Talk about a trip you took. Say where you went and one thing you did not do. Then ask a friend a question about a trip.",
+          "promptFa": "دربارهٔ سفری که رفتید صحبت کنید. بگویید کجا رفتید و چه کاری را انجام ندادید. بعد از دوستی دربارهٔ سفرش یک سؤال بپرسید.",
+          "sampleAnswer": "I went to the mountains last week. I did not take any photos. Did you go to the mountains last week?",
+          "checklistFr": [
+            "Say where you went.",
+            "Say one thing you did not do.",
+            "Ask a question about a past trip."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "What did Ben and his classmates do on the beach?",
+          "options": {
+            "a": "They swam.",
+            "b": "They took photos.",
+            "c": "They rode bikes."
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.what-happened",
+      "targetLanguage": "en",
+      "titleFr": "What Happened Yesterday?",
+      "objectiveFr": "Ask what someone did yesterday and give a negative answer.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Mina",
+          "french": "Did you play football after school yesterday, Leo?",
+          "persian": "لئو، دیروز بعد از مدرسه فوتبال بازی کردی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Leo",
+          "french": "No, I did not play football. It rained all afternoon.",
+          "persian": "نه، فوتبال بازی نکردم. تمام بعدازظهر باران بارید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Mina",
+          "french": "What did you do after school?",
+          "persian": "بعد از مدرسه چه کار کردی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Leo",
+          "french": "I went home and made a sandwich.",
+          "persian": "رفتم خانه و یک ساندویچ درست کردم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Mina",
+          "french": "Did you make one for your sister too?",
+          "persian": "برای خواهرت هم یک ساندویچ درست کردی؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Leo",
+          "french": "No, we shared mine.",
+          "persian": "نه، ساندویچم را با هم خوردیم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Mina",
+          "french": "Did you watch the football match on TV?",
+          "persian": "مسابقهٔ فوتبال را از تلویزیون تماشا کردی؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Leo",
+          "french": "Yes, I did. My sister watched it with me.",
+          "persian": "آره، تماشا کردم. خواهرم هم با من تماشا کرد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "after school",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "all afternoon",
+          "persian": "تمام بعدازظهر"
+        },
+        {
+          "french": "make a sandwich",
+          "persian": "ساندویچ درست کردن"
+        },
+        {
+          "french": "too",
+          "persian": "هم"
+        },
+        {
+          "french": "share",
+          "persian": "چیزی را با کسی تقسیم کردن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف اتفاق‌های دیروز، می‌توانید اول بگویید چه کاری انجام نشد و بعد توضیح بدهید چه اتفاقی افتاد.",
+      "questions": [
+        {
+          "id": "en.a2.what-happened.q1",
+          "exercise": {
+            "id": "en.a2.what-happened.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه چرا لئو فوتبال بازی نکرد"
+            },
+            "stimulus": "Mina: Did you play football after school yesterday, Leo?\nLeo: No, I did not play football. It rained all afternoon.",
+            "prompt": {
+              "fr": "Why didn't Leo play football yesterday?",
+              "fa": "چرا لئو دیروز فوتبال بازی نکرد؟"
+            },
+            "options": {
+              "a": "He had homework.",
+              "b": "He felt sick.",
+              "c": "It rained all afternoon."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It rained all afternoon.",
+            "feedback": {
+              "fa": "لئو می‌گوید تمام بعدازظهر باران بارید."
+            },
+            "distractorFeedback": {
+              "a": "لئو از تکلیف مدرسه حرفی نمی‌زند. می‌گوید باران بارید.",
+              "b": "لئو نمی‌گوید مریض بود. می‌گوید باران بارید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.what-happened.q2",
+          "exercise": {
+            "id": "en.a2.what-happened.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لئو بعد از مدرسه چه چیزی درست کرد"
+            },
+            "stimulus": "Mina: What did you do after school?\nLeo: I went home and made a sandwich.",
+            "prompt": {
+              "fr": "What did Leo make after school?",
+              "fa": "لئو بعد از مدرسه چه چیزی درست کرد؟"
+            },
+            "options": {
+              "a": "A sandwich",
+              "b": "A cake",
+              "c": "A salad"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "made a sandwich",
+            "feedback": {
+              "fa": "لئو به خانه رفت و یک ساندویچ درست کرد."
+            },
+            "distractorFeedback": {
+              "b": "لئو ساندویچ درست کرد. حرفی از کیک نزد.",
+              "c": "لئو ساندویچ درست کرد. حرفی از سالاد نزد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.what-happened.q3",
+          "exercise": {
+            "id": "en.a2.what-happened.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن پرسش دربارهٔ اتفاق‌های بعد از مدرسه"
+            },
+            "stimulus": "What ___ after school?",
+            "prompt": {
+              "fr": "Complete Mina's question about yesterday.",
+              "fa": "طبق گفت‌وگو، پرسش مینا دربارهٔ دیروز را کامل کنید."
+            },
+            "options": {
+              "a": "do you do",
+              "b": "did you do",
+              "c": "did you did"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "after school?",
+            "feedback": {
+              "fa": "مینا می‌پرسد لئو دیروز بعد از مدرسه چه کار کرد."
+            },
+            "distractorFeedback": {
+              "a": "این پرسش دربارهٔ کارهای دیروز است و زمان گذشته می‌خواهد.",
+              "c": "در پرسشِ گذشته با did، فعل اصلی به شکل ساده می‌آید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.what-happened.q4",
+          "reorder": {
+            "id": "en.a2.what-happened.q4",
+            "sentence": "Did you watch the football match on TV?",
+            "tokens": [
+              "watch",
+              "football",
+              "on",
+              "you",
+              "the",
+              "match",
+              "TV?",
+              "Did"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.what-happened.webp",
+      "grammarNoteIds": [
+        "past-simple-neg-questions",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u1",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "در پرسش‌های گذشته با did و در جمله‌های منفی با did not، فعل اصلی به شکل ساده می‌آید. برای پرسش با was یا were از did استفاده نمی‌کنیم.",
+          "examplesFr": [
+            "Did you play football after school yesterday, Leo?",
+            "No, I did not play football."
+          ],
+          "noteId": "past-simple-neg-questions"
+        },
+        {
+          "tipFa": "بعضی فعل‌های رایج، مثل «رفتن» و «درست کردن»، در جملهٔ مثبتِ گذشته شکل ویژه‌ای دارند.",
+          "examplesFr": [
+            "I went home and made a sandwich."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "school",
+        "football",
+        "past-simple"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask what happened yesterday and say what I did instead."
+        ],
+        "goals": [
+          "ask_about_yesterday",
+          "give_a_negative_answer",
+          "say_what_i_did_instead"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Ask a friend about yesterday. Then say one thing you did not do yesterday and what you did instead.",
+          "promptFa": "از دوستی دربارهٔ دیروز سؤال کنید. بعد بگویید دیروز چه کاری را انجام ندادید و به جایش چه کار کردید.",
+          "sampleAnswer": "Did you go to the park yesterday? I did not go to the park. I stayed home and read a book.",
+          "checklistFr": [
+            "Ask a question about yesterday.",
+            "Say one thing you did not do.",
+            "Say what you did instead."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Who watched the football match with Leo?",
+          "options": {
+            "a": "His brother",
+            "b": "His friend",
+            "c": "His sister"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

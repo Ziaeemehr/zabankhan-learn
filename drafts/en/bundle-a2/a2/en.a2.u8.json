@@ -1,0 +1,537 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.my-friend",
+      "targetLanguage": "en",
+      "titleFr": "My Friend",
+      "objectiveFr": "Describe the way a friend looks and say what they are like.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nora",
+          "french": "Dad, can my friend Lily come over after school?",
+          "persian": "بابا، می‌شود دوستم لیلی بعد از مدرسه به خانه‌مان بیاید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Martin",
+          "french": "Of course. Is she the girl who sits next to you in class?",
+          "persian": "البته. همان دختری است که در کلاس کنار تو می‌نشیند؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nora",
+          "french": "Yes. She has curly hair and wears glasses.",
+          "persian": "بله. موهای فرفری دارد و عینک می‌زند."
+        },
+        {
+          "id": "t4",
+          "speaker": "Martin",
+          "french": "Oh, I remember her. Is she taller than you?",
+          "persian": "آهان، یادم آمد. از تو قدبلندتر است؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nora",
+          "french": "Yes, a little. She is kind and she always helps me with maths.",
+          "persian": "بله، کمی. مهربان است و همیشه در ریاضی به من کمک می‌کند."
+        },
+        {
+          "id": "t6",
+          "speaker": "Martin",
+          "french": "What do you two like to do after school?",
+          "persian": "شما دوتا دوست دارید بعد از مدرسه چه کار کنید؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Nora",
+          "french": "We like to draw together. Can we use the kitchen table?",
+          "persian": "دوست داریم با هم نقاشی بکشیم. می‌شود از میز آشپزخانه استفاده کنیم؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Martin",
+          "french": "Sure. I can put some paper on the table for you.",
+          "persian": "حتماً. می‌توانم برایتان چند برگ کاغذ روی میز بگذارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "curly hair",
+          "persian": "موی فرفری"
+        },
+        {
+          "french": "wears glasses",
+          "persian": "عینک می‌زند"
+        },
+        {
+          "french": "taller",
+          "persian": "قدبلندتر"
+        },
+        {
+          "french": "kind",
+          "persian": "مهربان"
+        },
+        {
+          "french": "draw",
+          "persian": "نقاشی کشیدن"
+        }
+      ],
+      "usageNoteFa": "نورا برای معرفی دوستش هم از ظاهر او می‌گوید و هم از اخلاقش. با گفتن اینکه لیلی چطور کمکش می‌کند، نمونه‌ای از مهربانی او می‌آورد.",
+      "questions": [
+        {
+          "id": "en.a2.my-friend.q1",
+          "exercise": {
+            "id": "en.a2.my-friend.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن توصیف ظاهر لیلی"
+            },
+            "stimulus": "Martin: Of course. Is she the girl who sits next to you in class?\nNora: Yes. She has curly hair and wears glasses.",
+            "prompt": {
+              "fr": "How does Nora describe Lily?",
+              "fa": "نورا ظاهر لیلی را چطور توصیف می‌کند؟"
+            },
+            "options": {
+              "a": "She has curly hair and wears glasses.",
+              "b": "She has straight hair and wears glasses.",
+              "c": "She has curly hair and wears a hat."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She has curly hair and wears glasses.",
+            "feedback": {
+              "fa": "لیلی موهای فرفری دارد و عینک می‌زند."
+            },
+            "distractorFeedback": {
+              "b": "موهای لیلی فرفری است.",
+              "c": "نورا گفت لیلی عینک می‌زند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-friend.q2",
+          "exercise": {
+            "id": "en.a2.my-friend.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه لیلی چطور به نورا کمک می‌کند"
+            },
+            "stimulus": "Nora: Yes, a little. She is kind and she always helps me with maths.",
+            "prompt": {
+              "fr": "What does Lily help Nora with?",
+              "fa": "لیلی در چه درسی به نورا کمک می‌کند؟"
+            },
+            "options": {
+              "a": "English",
+              "b": "Art",
+              "c": "Maths"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "she always helps me with maths.",
+            "feedback": {
+              "fa": "لیلی همیشه در ریاضی به نورا کمک می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "نورا گفت لیلی در ریاضی کمکش می‌کند.",
+              "b": "درسی که نورا نام می‌برد ریاضی است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-friend.q3",
+          "exercise": {
+            "id": "en.a2.my-friend.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن پرسش دربارهٔ دختری در کلاس"
+            },
+            "stimulus": "Is she the girl ___ sits next to you in class?",
+            "prompt": {
+              "fr": "Choose the word from the conversation.",
+              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+            },
+            "options": {
+              "a": "where",
+              "b": "who",
+              "c": "than"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "sits next to you in class?",
+            "feedback": {
+              "fa": "بخش پایانی پرسش توضیح می‌دهد منظور کدام دختر است."
+            },
+            "distractorFeedback": {
+              "a": "اینجا توضیح دربارهٔ یک نفر است. این گزینه برای معرفی مکان به کار می‌رود.",
+              "c": "این گزینه برای مقایسه است. در این پرسش می‌خواهیم بدانیم منظور کدام دختر است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-friend.q4",
+          "reorder": {
+            "id": "en.a2.my-friend.q4",
+            "sentence": "Is she taller than you?",
+            "tokens": [
+              "you?",
+              "than",
+              "Is",
+              "taller",
+              "she"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.my-friend.webp",
+      "grammarNoteIds": [
+        "relative-clauses",
+        "comparatives-superlatives-full"
+      ],
+      "unitId": "en.a2.u8",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای مشخص کردن منظورمان از یک نفر، می‌توانیم بعد از اسم‌هایی مثل girl توضیحی با who بیاوریم.",
+          "examplesFr": [
+            "Is she the girl who sits next to you in class?"
+          ],
+          "noteId": "relative-clauses"
+        },
+        {
+          "tipFa": "برای مقایسهٔ قد دو نفر، اول ویژگی را به شکل مقایسه‌ای می‌آوریم و بعد می‌گوییم با چه کسی مقایسه می‌شود.",
+          "examplesFr": [
+            "Is she taller than you?"
+          ],
+          "noteId": "comparatives-superlatives-full"
+        }
+      ],
+      "resourceTags": [
+        "friends",
+        "appearance",
+        "personality"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can describe a friend and compare our heights."
+        ],
+        "goals": [
+          "describe_appearance",
+          "describe_personality",
+          "compare_two_people"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Describe a friend. Say one thing about how they look, one thing about their character, and one way you are different.",
+          "promptFa": "یکی از دوستانتان را توصیف کنید. یک ویژگی ظاهری، یک ویژگی اخلاقی و یک تفاوت بین خودتان و او را بگویید.",
+          "sampleAnswer": "My friend Adam has short hair. He is a kind boy who helps me in class. He is taller than me.",
+          "checklistFr": [
+            "Describe how your friend looks.",
+            "Say what your friend is like.",
+            "Make one comparison."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t6",
+            "t7"
+          ],
+          "promptFr": "What do Nora and Lily like to do together?",
+          "options": {
+            "a": "Read",
+            "b": "Draw",
+            "c": "Play football"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.my-city",
+      "targetLanguage": "en",
+      "titleFr": "My City",
+      "objectiveFr": "Describe your hometown, compare it with another city, and talk about places to visit.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Anna",
+          "french": "Sam, where did you grow up?",
+          "persian": "سم، کجا بزرگ شدی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sam",
+          "french": "I grew up in York. It is smaller than London.",
+          "persian": "در یورک بزرگ شدم. از لندن کوچک‌تر است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Anna",
+          "french": "What can I see there?",
+          "persian": "آنجا چه جاهایی را می‌توانم ببینم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Sam",
+          "french": "There is a museum which has lots of old trains.",
+          "persian": "موزه‌ای هست که قطارهای قدیمی زیادی دارد."
+        },
+        {
+          "id": "t5",
+          "speaker": "Anna",
+          "french": "That sounds fun. Is there a good place for a walk?",
+          "persian": "جالب به نظر می‌رسد. جای خوبی برای قدم زدن هست؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Sam",
+          "french": "Yes, there is a path by the river where people go for walks.",
+          "persian": "بله، کنار رودخانه راهی هست که مردم آنجا پیاده‌روی می‌کنند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Anna",
+          "french": "What is your favourite place in York?",
+          "persian": "جای موردعلاقه‌ات در یورک کجاست؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Sam",
+          "french": "The park by the river. It is the most peaceful place in the city.",
+          "persian": "پارک کنار رودخانه. آرام‌ترین جای شهر است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "grow up",
+          "persian": "بزرگ شدن"
+        },
+        {
+          "french": "museum",
+          "persian": "موزه"
+        },
+        {
+          "french": "path",
+          "persian": "مسیر"
+        },
+        {
+          "french": "river",
+          "persian": "رودخانه"
+        },
+        {
+          "french": "peaceful",
+          "persian": "آرام"
+        }
+      ],
+      "usageNoteFa": "برای معرفی شهری که در آن بزرگ شده‌اید می‌توانید از اندازهٔ شهر شروع کنید. بعد یک جای دیدنی را نام ببرید و بگویید مردم آنجا چه کار می‌کنند یا چه چیزی می‌بینند.",
+      "questions": [
+        {
+          "id": "en.a2.my-city.q1",
+          "exercise": {
+            "id": "en.a2.my-city.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن مقایسهٔ یورک و لندن"
+            },
+            "stimulus": "Sam: I grew up in York. It is smaller than London.",
+            "prompt": {
+              "fr": "How does Sam compare York with London?",
+              "fa": "سم یورک را چطور با لندن مقایسه می‌کند؟"
+            },
+            "options": {
+              "a": "York is bigger than London.",
+              "b": "York is smaller than London.",
+              "c": "York is as big as London."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is smaller than London.",
+            "feedback": {
+              "fa": "سم می‌گوید یورک از لندن کوچک‌تر است."
+            },
+            "distractorFeedback": {
+              "a": "سم یورک را شهر کوچک‌تر معرفی می‌کند.",
+              "c": "به گفتهٔ سم، اندازهٔ دو شهر یکی نیست و یورک کوچک‌تر است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-city.q2",
+          "exercise": {
+            "id": "en.a2.my-city.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه در موزه چه چیزی می‌شود دید"
+            },
+            "stimulus": "Anna: What can I see there?\nSam: There is a museum which has lots of old trains.",
+            "prompt": {
+              "fr": "What can Anna see at the museum?",
+              "fa": "آنا در موزه چه چیزی می‌تواند ببیند؟"
+            },
+            "options": {
+              "a": "Old trains",
+              "b": "Old boats",
+              "c": "Old planes"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "lots of old trains",
+            "feedback": {
+              "fa": "در موزه قطارهای قدیمی زیادی هست."
+            },
+            "distractorFeedback": {
+              "b": "سم از قطارهای قدیمی حرف می‌زند.",
+              "c": "سم می‌گوید در موزه قطارهای قدیمی هست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-city.q3",
+          "exercise": {
+            "id": "en.a2.my-city.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله دربارهٔ آرام‌ترین جای شهر"
+            },
+            "stimulus": "It is ___ peaceful place in the city.",
+            "prompt": {
+              "fr": "Choose the words from the conversation.",
+              "fa": "واژه‌هایی را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کنند."
+            },
+            "options": {
+              "a": "more than",
+              "b": "as",
+              "c": "the most"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "peaceful place in the city.",
+            "feedback": {
+              "fa": "سم می‌گوید این پارک از همهٔ جاهای شهر آرام‌تر است."
+            },
+            "distractorFeedback": {
+              "a": "در این جمله سم آرام‌ترین جا را در کل شهر مشخص می‌کند.",
+              "b": "سم نمی‌گوید دو جا به یک اندازه آرام‌اند. او آرام‌ترین جا را معرفی می‌کند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.my-city.q4",
+          "reorder": {
+            "id": "en.a2.my-city.q4",
+            "sentence": "There is a museum which has lots of old trains.",
+            "tokens": [
+              "museum",
+              "trains.",
+              "a",
+              "old",
+              "has",
+              "There",
+              "of",
+              "which",
+              "is",
+              "lots"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.my-city.webp",
+      "grammarNoteIds": [
+        "relative-clauses",
+        "comparatives-superlatives-full"
+      ],
+      "unitId": "en.a2.u8",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای توصیف یک چیز، بعد از اسم از which و سپس فعل استفاده کنید، مثل a museum which has lots of old trains. برای توصیف یک مکان، بعد از نام مکان از where، سپس فاعل و فعل استفاده کنید، مثل a path by the river where people go for walks.",
+          "examplesFr": [
+            "There is a museum which has lots of old trains.",
+            "Yes, there is a path by the river where people go for walks."
+          ],
+          "noteId": "relative-clauses"
+        },
+        {
+          "tipFa": "برای مقایسهٔ دو شهر از smaller than استفاده می‌کنیم: It is smaller than London. برای بیان بالاترین درجه از the most و صفت استفاده می‌کنیم، مثل the most peaceful place in the city.",
+          "examplesFr": [
+            "It is smaller than London.",
+            "It is the most peaceful place in the city."
+          ],
+          "noteId": "comparatives-superlatives-full"
+        }
+      ],
+      "resourceTags": [
+        "hometown",
+        "city",
+        "places"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can describe my hometown and say what people can do there."
+        ],
+        "goals": [
+          "compare_two_cities",
+          "describe_places",
+          "name_a_favourite_place"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Describe the city where you grew up. Compare it with another city and name a place where people can do something.",
+          "promptFa": "شهری را که در آن بزرگ شده‌اید توصیف کنید. آن را با شهری دیگر مقایسه کنید و جایی را نام ببرید که مردم می‌توانند در آن کاری انجام دهند.",
+          "sampleAnswer": "I grew up in Bath. It is smaller than London. There is a park where people can play football. It is the most peaceful place in town.",
+          "checklistFr": [
+            "Name the city where you grew up.",
+            "Compare it with another city.",
+            "Say what people can do in one place."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t7",
+            "t8"
+          ],
+          "promptFr": "Which place in York does Sam like best?",
+          "options": {
+            "a": "The museum",
+            "b": "The train station",
+            "c": "The park by the river"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

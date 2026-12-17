@@ -1,0 +1,518 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.at-the-doctor",
+      "targetLanguage": "en",
+      "titleFr": "At the Doctor",
+      "objectiveFr": "Describe common cold symptoms and understand simple advice.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Dr Patel",
+          "french": "Hi, Ben. How do you feel today?",
+          "persian": "سلام بن. امروز حالت چطور است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Ben",
+          "french": "My throat hurts, and I have a cough.",
+          "persian": "گلویم درد می‌کند و سرفه هم می‌کنم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Dr Patel",
+          "french": "When did your cough start?",
+          "persian": "از کی سرفه می‌کنی؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Ben",
+          "french": "It started last night.",
+          "persian": "از دیشب شروع شد."
+        },
+        {
+          "id": "t5",
+          "speaker": "Dr Patel",
+          "french": "You have a cold. You should drink plenty of water.",
+          "persian": "سرما خورده‌ای. بهتر است آب زیاد بخوری."
+        },
+        {
+          "id": "t6",
+          "speaker": "Ben",
+          "french": "Can I play football after school?",
+          "persian": "می‌توانم بعد از مدرسه فوتبال بازی کنم؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Dr Patel",
+          "french": "You should not play football today. You should rest at home.",
+          "persian": "بهتر است امروز فوتبال بازی نکنی. بهتر است در خانه استراحت کنی."
+        },
+        {
+          "id": "t8",
+          "speaker": "Ben",
+          "french": "OK. I can read a book at home.",
+          "persian": "باشه. می‌توانم در خانه کتاب بخوانم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "throat",
+          "persian": "گلو"
+        },
+        {
+          "french": "cough",
+          "persian": "سرفه"
+        },
+        {
+          "french": "cold",
+          "persian": "سرماخوردگی"
+        },
+        {
+          "french": "plenty of water",
+          "persian": "آب زیاد"
+        },
+        {
+          "french": "rest",
+          "persian": "استراحت کردن"
+        }
+      ],
+      "usageNoteFa": "اگر پزشک از شما پرسید حالتان چطور است، بگویید کجای بدنتان درد می‌کند و از چه زمانی این حال را دارید.",
+      "questions": [
+        {
+          "id": "en.a2.at-the-doctor.q1",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه کجای بدن بن درد می‌کند"
+            },
+            "stimulus": "Dr Patel: Hi, Ben. How do you feel today?\nBen: My throat hurts, and I have a cough.",
+            "prompt": {
+              "fr": "What hurts?",
+              "fa": "کجای بدن بن درد می‌کند؟"
+            },
+            "options": {
+              "a": "His head",
+              "b": "His throat",
+              "c": "His leg"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My throat hurts",
+            "feedback": {
+              "fa": "بن می‌گوید گلویش درد می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "بن از گلودرد می‌گوید و حرفی از سردرد نمی‌زند.",
+              "c": "بن می‌گوید گلویش درد می‌کند و حرفی از پا درد نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-doctor.q2",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن توصیهٔ پزشک دربارهٔ استراحت"
+            },
+            "stimulus": "Ben: Can I play football after school?\nDr Patel: You should not play football today. You should rest at home.",
+            "prompt": {
+              "fr": "Where should Ben rest?",
+              "fa": "بن بهتر است کجا استراحت کند؟"
+            },
+            "options": {
+              "a": "At home",
+              "b": "At school",
+              "c": "At the park"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should rest at home.",
+            "feedback": {
+              "fa": "پزشک به بن می‌گوید بهتر است در خانه استراحت کند."
+            },
+            "distractorFeedback": {
+              "b": "پزشک توصیه می‌کند بن در خانه استراحت کند.",
+              "c": "پزشک خانه را برای استراحت پیشنهاد می‌کند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-doctor.q3",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کامل کردن جمله‌ای که یک توصیهٔ مثبت را بیان می‌کند"
+            },
+            "stimulus": "You ___ drink plenty of water.",
+            "prompt": {
+              "fr": "Complete the advice with the word from the conversation.",
+              "fa": "توصیه را با واژه‌ای از گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "should not",
+              "b": "do",
+              "c": "should"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "drink plenty of water.",
+            "feedback": {
+              "fa": "پزشک توصیه می‌کند که بن آب زیاد بخورد."
+            },
+            "distractorFeedback": {
+              "a": "پزشک به بن توصیه می‌کند آب زیاد بخورد، نه اینکه از آن پرهیز کند.",
+              "b": "در این جمله do برای تأکید است. پزشک توصیه می‌کند و برای توصیه از should و شکل سادهٔ فعل استفاده می‌کنیم."
+            }
+          }
+        },
+        {
+          "id": "en.a2.at-the-doctor.q4",
+          "reorder": {
+            "id": "en.a2.at-the-doctor.q4",
+            "sentence": "You should not play football today.",
+            "tokens": [
+              "football",
+              "today.",
+              "should",
+              "You",
+              "play",
+              "not"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.at-the-doctor.webp",
+      "grammarNoteIds": [
+        "should"
+      ],
+      "unitId": "en.a2.u3",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای توصیه، should را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است» است. برای توصیهٔ منفی، should not را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است … نـ» است.",
+          "examplesFr": [
+            "You should drink plenty of water.",
+            "You should not play football today."
+          ],
+          "noteId": "should"
+        }
+      ],
+      "resourceTags": [
+        "health",
+        "doctor",
+        "symptoms",
+        "should"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can tell a doctor how I feel and understand simple advice."
+        ],
+        "goals": [
+          "describe_cold_symptoms",
+          "understand_advice"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Imagine you are at the doctor. Say what hurts and when it started.",
+          "promptFa": "فرض کنید نزد پزشک هستید. بگویید کجای بدنتان درد می‌کند و درد از کی شروع شده است.",
+          "sampleAnswer": "My head hurts. It started this morning.",
+          "checklistFr": [
+            "Say what hurts.",
+            "Say when it started."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "When did the cough start?",
+          "options": {
+            "a": "This morning",
+            "b": "Last night",
+            "c": "Two days ago"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "en.a2.pharmacy-advice",
+      "targetLanguage": "en",
+      "titleFr": "At the Pharmacy",
+      "objectiveFr": "Ask a pharmacist for help and understand advice about medicine.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Sara",
+          "french": "Hello. My daughter Lily has a cold.",
+          "persian": "سلام. دخترم لیلی سرما خورده است."
+        },
+        {
+          "id": "t2",
+          "speaker": "Nina",
+          "french": "How old is she?",
+          "persian": "چند سالش است؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Sara",
+          "french": "She is eight. She has a stuffy nose. Do you have anything for that?",
+          "persian": "هشت سالش است. بینی‌اش گرفته. چیزی برای گرفتگی بینی دارید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Nina",
+          "french": "Yes. This spray is for children. You should read the label carefully.",
+          "persian": "بله. این اسپری مخصوص بچه‌هاست. بهتر است برچسبش را با دقت بخوانید."
+        },
+        {
+          "id": "t5",
+          "speaker": "Sara",
+          "french": "Can I give her my cold medicine too?",
+          "persian": "می‌توانم داروی سرماخوردگی خودم را هم به او بدهم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Nina",
+          "french": "You should not give her medicine for adults.",
+          "persian": "بهتر است به او داروی مخصوص بزرگسالان ندهید."
+        },
+        {
+          "id": "t7",
+          "speaker": "Sara",
+          "french": "All right. I will take the spray.",
+          "persian": "باشه. اسپری را می‌خرم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "stuffy nose",
+          "persian": "گرفتگی بینی"
+        },
+        {
+          "french": "spray",
+          "persian": "اسپری"
+        },
+        {
+          "french": "label",
+          "persian": "برچسب"
+        },
+        {
+          "french": "carefully",
+          "persian": "با دقت"
+        },
+        {
+          "french": "medicine",
+          "persian": "دارو"
+        }
+      ],
+      "usageNoteFa": "در داروخانه، برای پرسیدن اینکه چیزی برای رفع یک مشکل دارند یا نه، اول مشکل را بگویید و بعد بپرسید چه چیزی برای آن دارند.",
+      "questions": [
+        {
+          "id": "en.a2.pharmacy-advice.q1",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه داروساز چه چیزی پیشنهاد می‌کند"
+            },
+            "stimulus": "Sara: She is eight. She has a stuffy nose. Do you have anything for that?\nNina: Yes. This spray is for children. You should read the label carefully.",
+            "prompt": {
+              "fr": "What does Nina offer Sara?",
+              "fa": "نینا چه چیزی به سارا پیشنهاد می‌کند؟"
+            },
+            "options": {
+              "a": "Medicine for adults",
+              "b": "Tea",
+              "c": "A spray for children"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "This spray is for children.",
+            "feedback": {
+              "fa": "نینا اسپری مخصوص کودکان را پیشنهاد می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "نینا اسپری مخصوص کودکان را پیشنهاد می‌کند.",
+              "b": "نینا اسپری پیشنهاد می‌کند و حرفی از چای نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.pharmacy-advice.q2",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه سارا بهتر است چه دارویی به لیلی ندهد"
+            },
+            "stimulus": "Sara: Can I give her my cold medicine too?\nNina: You should not give her medicine for adults.",
+            "prompt": {
+              "fr": "What should Sara avoid giving Lily?",
+              "fa": "سارا بهتر است چه چیزی به لیلی ندهد؟"
+            },
+            "options": {
+              "a": "Medicine for adults",
+              "b": "Medicine for children",
+              "c": "Water"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should not give her medicine for adults.",
+            "feedback": {
+              "fa": "نینا می‌گوید بهتر است سارا به لیلی داروی مخصوص بزرگسالان ندهد."
+            },
+            "distractorFeedback": {
+              "b": "توصیهٔ نینا دربارهٔ داروی مخصوص بزرگسالان است.",
+              "c": "توصیهٔ نینا دربارهٔ داروی مخصوص بزرگسالان است و ربطی به آب ندارد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.pharmacy-advice.q3",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب واژه‌ای که شیوهٔ خواندن برچسب را نشان می‌دهد"
+            },
+            "stimulus": "You should read the label ___.",
+            "prompt": {
+              "fr": "Complete the advice with the word from the conversation.",
+              "fa": "توصیه را با واژه‌ای از گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "careful",
+              "b": "carefully",
+              "c": "care"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "read the label",
+            "feedback": {
+              "fa": "نینا می‌گوید بهتر است سارا برچسب را با دقت بخواند."
+            },
+            "distractorFeedback": {
+              "a": "در این جمله باید بگوییم سارا چطور برچسب را بخواند: با دقت.",
+              "c": "اینجا واژه‌ای لازم است که شیوهٔ خواندن را نشان بدهد: با دقت."
+            }
+          }
+        },
+        {
+          "id": "en.a2.pharmacy-advice.q4",
+          "reorder": {
+            "id": "en.a2.pharmacy-advice.q4",
+            "sentence": "Do you have anything for that?",
+            "tokens": [
+              "that?",
+              "have",
+              "you",
+              "anything",
+              "Do",
+              "for"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.pharmacy-advice.webp",
+      "grammarNoteIds": [
+        "should",
+        "adverbs-of-manner"
+      ],
+      "unitId": "en.a2.u3",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای توصیه، should را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است» است. برای توصیهٔ منفی، should not را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است … نـ» است.",
+          "examplesFr": [
+            "You should not give her medicine for adults."
+          ],
+          "noteId": "should"
+        },
+        {
+          "tipFa": "قید حالت نشان می‌دهد کاری چطور انجام می‌شود. در این جمله، «با دقت» شیوهٔ خواندن برچسب را نشان می‌دهد.",
+          "examplesFr": [
+            "You should read the label carefully."
+          ],
+          "noteId": "adverbs-of-manner"
+        }
+      ],
+      "resourceTags": [
+        "health",
+        "pharmacy",
+        "medicine",
+        "should"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask for help at a pharmacy and understand simple advice about medicine."
+        ],
+        "goals": [
+          "ask_for_help_at_a_pharmacy",
+          "understand_medicine_advice"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Imagine you are at a pharmacy. Say how old your child is, describe one symptom, and ask for help.",
+          "promptFa": "فرض کنید در داروخانه هستید. سن فرزندتان را بگویید، یکی از علائمش را شرح دهید و کمک بخواهید.",
+          "sampleAnswer": "My son is nine. He has a stuffy nose. Do you have anything for that?",
+          "checklistFr": [
+            "Say how old your child is.",
+            "Describe one symptom.",
+            "Ask for something for that symptom."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t2",
+            "t3"
+          ],
+          "promptFr": "How old is Lily?",
+          "options": {
+            "a": "Seven",
+            "b": "Nine",
+            "c": "Eight"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}
