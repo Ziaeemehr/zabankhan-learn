@@ -1,0 +1,660 @@
+{
+  "lessons": [
+    {
+      "id": "en.b1.u12.l1",
+      "targetLanguage": "en",
+      "titleFr": "News and Events — The bridge reopens",
+      "objectiveFr": "Follow a report about a bridge repair and explain what has changed.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nina",
+          "french": "Did you see the city update about Oak Bridge?",
+          "persian": "خبر شهرداری دربارهٔ پل اوک را دیدید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Marcus",
+          "french": "Yes. Part of it was damaged in last month’s storm.",
+          "persian": "بله. بخشی از آن در طوفان ماه گذشته آسیب دید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Nina",
+          "french": "That explains the long detour I had to take.",
+          "persian": "پس معلوم شد چرا مجبور شدم از مسیر انحرافی طولانی بروم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Marcus",
+          "french": "The east side has been repaired, but the west sidewalk is still closed.",
+          "persian": "سمت شرقی تعمیر شده، اما پیاده‌روی غربی هنوز بسته است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nina",
+          "french": "Is work being done there today?",
+          "persian": "امروز آنجا کار انجام می‌شود؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Marcus",
+          "french": "Yes, new lights are being installed along the sidewalk.",
+          "persian": "بله، چراغ‌های تازه‌ای در امتداد پیاده‌رو نصب می‌شوند."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nina",
+          "french": "Were the lights part of the original plan?",
+          "persian": "چراغ‌ها بخشی از برنامهٔ اولیه بودند؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Marcus",
+          "french": "No. They were added after people said the path felt unsafe at night.",
+          "persian": "نه. بعد از اینکه مردم گفتند مسیر شب‌ها امن به نظر نمی‌رسد، این چراغ‌ها به برنامه اضافه شدند."
+        },
+        {
+          "id": "t9",
+          "speaker": "Nina",
+          "french": "That is a useful change. When will the bridge fully reopen?",
+          "persian": "تغییر مفیدی است. پل چه زمانی کاملاً بازگشایی می‌شود؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Marcus",
+          "french": "The opening date has been announced: Saturday at noon.",
+          "persian": "تاریخ بازگشایی اعلام شده است: شنبه ظهر."
+        },
+        {
+          "id": "t11",
+          "speaker": "Nina",
+          "french": "I promised my sister we would bike across it this weekend.",
+          "persian": "به خواهرم قول داده‌ام این آخر هفته با دوچرخه از روی آن رد شویم."
+        },
+        {
+          "id": "t12",
+          "speaker": "Marcus",
+          "french": "You can. The update says the work will be finished by Friday evening.",
+          "persian": "می‌توانید. در اطلاعیه آمده که کار تا عصر جمعه تمام می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "detour",
+          "persian": "مسیر جایگزین"
+        },
+        {
+          "french": "sidewalk",
+          "persian": "پیاده‌رو"
+        },
+        {
+          "french": "install",
+          "persian": "نصب کردن"
+        },
+        {
+          "french": "unsafe",
+          "persian": "ناامن"
+        },
+        {
+          "french": "opening date",
+          "persian": "تاریخ بازگشایی"
+        },
+        {
+          "french": "noon",
+          "persian": "ظهر"
+        }
+      ],
+      "usageNoteFa": "در خبرها معمولاً نتیجه یا موضوع را برجسته می‌کنیم و عامل را حذف می‌کنیم: was damaged، has been announced. برای کارِ در حال انجام از is being + قسمت سوم فعل استفاده می‌شود. در فارسی این تفاوت‌ها همیشه با ساخت مجهول جداگانه نشان داده نمی‌شوند؛ زمان و ادامه‌دار بودن کار را از be و شکل فعل در انگلیسی تشخیص دهید.",
+      "questions": [
+        {
+          "id": "en.b1.u12.l1.q1",
+          "exercise": {
+            "id": "en.b1.u12.l1.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Nina: Did you see the city update about Oak Bridge?\nMarcus: The east side has been repaired, but the west sidewalk is still closed.",
+            "prompt": {
+              "fr": "What is still closed?",
+              "fa": "چه چیزی هنوز بسته است؟"
+            },
+            "options": {
+              "a": "The west sidewalk",
+              "b": "The east side",
+              "c": "The whole city"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The east side has been repaired, but the west sidewalk is still closed.",
+            "feedback": {
+              "fa": "سمت غربی پیاده‌رو هنوز بسته است."
+            },
+            "distractorFeedback": {
+              "b": "مسیر شرقی تعمیر شده است.",
+              "c": "گفت‌وگو نمی‌گوید کل شهر بسته است."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l1.q2",
+          "exercise": {
+            "id": "en.b1.u12.l1.q2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Nina: Is work being done there today?\nMarcus: Yes, new lights are being installed along the sidewalk.",
+            "prompt": {
+              "fr": "When will the bridge reopen?",
+              "fa": "پل چه زمانی بازگشایی می‌شود؟"
+            },
+            "options": {
+              "a": "Saturday at noon",
+              "b": "Friday morning",
+              "c": "Sunday evening"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Yes, new lights are being installed along the sidewalk.",
+            "feedback": {
+              "fa": "تاریخ اعلام‌شده شنبه ظهر است."
+            },
+            "distractorFeedback": {
+              "b": "جمعه زمان پایان کار است، نه بازگشایی.",
+              "c": "یکشنبه در گفت‌وگو مطرح نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l1.q3",
+          "exercise": {
+            "id": "en.b1.u12.l1.q3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "new lights are being ___ along the sidewalk.",
+            "prompt": {
+              "fr": "Complete the sentence from the dialogue.",
+              "fa": "جمله را بر اساس گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "installed",
+              "b": "repaired",
+              "c": "announced"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "new lights are being",
+            "feedback": {
+              "fa": "چراغ‌های تازه در امتداد پیاده‌رو نصب می‌شوند."
+            },
+            "distractorFeedback": {
+              "b": "چراغ‌ها نصب می‌شوند، نه تعمیر یا اعلام.",
+              "c": "چراغ‌ها نصب می‌شوند، نه اینکه اعلام شوند."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l1.q4",
+          "reorder": {
+            "id": "en.b1.u12.l1.q4",
+            "sentence": "The east side has been repaired, but the west sidewalk is still closed.",
+            "tokens": [
+              "side",
+              "is",
+              "still",
+              "been",
+              "east",
+              "The",
+              "has",
+              "but",
+              "sidewalk",
+              "closed.",
+              "repaired,",
+              "the",
+              "west"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l1.q5",
+          "exercise": {
+            "id": "en.b1.u12.l1.q5",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Nina: I promised my sister we would bike across it this weekend.\nMarcus: You can. The update says the work will be finished by Friday evening.",
+            "prompt": {
+              "fr": "What does the update say about the work?",
+              "fa": "اطلاعیه دربارهٔ زمان پایان کار چه می‌گوید؟"
+            },
+            "options": {
+              "a": "It will be finished by Friday evening",
+              "b": "It will continue until Sunday",
+              "c": "It has already been canceled"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You can. The update says the work will be finished by Friday evening.",
+            "feedback": {
+              "fa": "در اطلاعیه گفته شده کار تا عصر جمعه تمام می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "یکشنبه در گفت‌وگو مطرح نشده است.",
+              "c": "کار لغو نشده است."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "B1",
+      "cover": "images/en/b1/en.b1.u12.l1.webp",
+      "grammarNoteIds": [
+        "passive-basics"
+      ],
+      "unitId": "en.b1.u12",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "در مجهول، be را حذف نکنید: نگویید The sidewalk still repaired؛ بگویید is still being repaired. برای نتیجه‌ای که تا حالا اهمیت دارد، has been + قسمت سوم می‌آید؛ برای رویداد تمام‌شده در زمان مشخص، was + قسمت سوم. عامل با by اختیاری است.",
+          "examplesFr": [
+            "The east side has been repaired, but the west sidewalk is still closed.",
+            "Yes, new lights are being installed along the sidewalk.",
+            "The opening date has been announced: Saturday at noon."
+          ],
+          "noteId": "passive-basics"
+        }
+      ],
+      "resourceTags": [
+        "news",
+        "b1"
+      ],
+      "study": {
+        "canDoFr": [
+          "Follow a report about a bridge repair and explain what has changed."
+        ],
+        "goals": [
+          "understand_news",
+          "explain_ideas",
+          "share_experiences"
+        ],
+        "reviewOf": [
+          "en.b1.u11.l1",
+          "en.b1.u11.l2"
+        ],
+        "production": {
+          "promptFr": "Summarize the update, explain what changed, and say what is happening now.",
+          "promptFa": "اطلاعیه را خلاصه کنید، توضیح دهید چه چیزی تغییر کرده و اکنون چه کاری در حال انجام است.",
+          "sampleAnswer": "The east side of Oak Bridge has been repaired, but the west sidewalk is still closed. New lights are being installed, and the opening date has been announced for Saturday at noon.",
+          "checklistFr": [
+            "Explain what happened.",
+            "Use a passive form for a completed action.",
+            "Describe work in progress."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What is still closed?",
+          "options": {
+            "a": "The west sidewalk",
+            "b": "The east side",
+            "c": "The whole city"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.b1.u12.l2",
+      "targetLanguage": "en",
+      "titleFr": "News and Events — A festival moves indoors",
+      "objectiveFr": "Follow a weather-related event update and explain the changes.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Tessa",
+          "french": "The neighborhood festival is tomorrow, but the forecast looks rough.",
+          "persian": "جشنوارهٔ محله فرداست، اما پیش‌بینی هوا خوب به نظر نمی‌رسد."
+        },
+        {
+          "id": "t2",
+          "speaker": "Luis",
+          "french": "I saw the update. The outdoor stage was damaged by the wind last night.",
+          "persian": "اطلاعیه را دیدم. صحنهٔ روباز دیشب بر اثر باد آسیب دید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Tessa",
+          "french": "Oh no. Has the music program been canceled?",
+          "persian": "وای نه. برنامهٔ موسیقی لغو شده است؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Luis",
+          "french": "No, it has been moved to the school gym.",
+          "persian": "نه، برنامه به سالن ورزشی مدرسه منتقل شده است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Tessa",
+          "french": "Is the gym being prepared now?",
+          "persian": "الان سالن ورزشی را آماده می‌کنند؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Luis",
+          "french": "Yes. Chairs are being set up, and the sound system is being tested.",
+          "persian": "بله. صندلی‌ها چیده می‌شوند و دستگاه صوتی در حال آزمایش است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Tessa",
+          "french": "Will the food stalls move inside too?",
+          "persian": "غرفه‌های غذا هم به داخل منتقل می‌شوند؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Luis",
+          "french": "Most of them will. The organizers have asked each vendor to confirm by six.",
+          "persian": "بیشترشان بله. برگزارکنندگان از هر فروشنده خواسته‌اند تا ساعت شش تأیید کند."
+        },
+        {
+          "id": "t9",
+          "speaker": "Tessa",
+          "french": "I am bringing a table for the book sale. Should I take it to the gym?",
+          "persian": "من برای فروش کتاب میز می‌آورم. آن را به سالن ببرم؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Luis",
+          "french": "Yes, but the entrance has been changed to the side door.",
+          "persian": "بله، اما ورودی به درِ کناری تغییر کرده است."
+        },
+        {
+          "id": "t11",
+          "speaker": "Tessa",
+          "french": "Thanks. I will tell the volunteers so nobody waits outside.",
+          "persian": "ممنون. به داوطلب‌ها می‌گویم تا کسی بیرون منتظر نماند."
+        },
+        {
+          "id": "t12",
+          "speaker": "Luis",
+          "french": "Good idea. A new map is being posted on the festival page now.",
+          "persian": "فکر خوبی است. نقشهٔ تازه‌ای همین حالا در صفحهٔ جشنواره منتشر می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "forecast",
+          "persian": "پیش‌بینی هوا"
+        },
+        {
+          "french": "outdoor stage",
+          "persian": "صحنهٔ روباز"
+        },
+        {
+          "french": "gym",
+          "persian": "سالن ورزشی"
+        },
+        {
+          "french": "sound system",
+          "persian": "دستگاه صوتی"
+        },
+        {
+          "french": "vendor",
+          "persian": "فروشنده"
+        },
+        {
+          "french": "side door",
+          "persian": "درِ کناری"
+        }
+      ],
+      "usageNoteFa": "برای خبرهای رویدادی، مجهول کمک می‌کند روی چیزی که تغییر کرده تمرکز کنید: was damaged، has been moved. وقتی کار اکنون در جریان است، بگویید is being tested. برای پرسش دربارهٔ نتیجهٔ تا حالا، جای has را پیش از فاعل می‌آوریم: Has the program been canceled؟",
+      "questions": [
+        {
+          "id": "en.b1.u12.l2.q1",
+          "exercise": {
+            "id": "en.b1.u12.l2.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Tessa: The neighborhood festival is tomorrow, but the forecast looks rough.\nLuis: No, it has been moved to the school gym.",
+            "prompt": {
+              "fr": "Where was the music program moved?",
+              "fa": "برنامهٔ موسیقی به کجا منتقل شد؟"
+            },
+            "options": {
+              "a": "The school gym",
+              "b": "The outdoor stage",
+              "c": "The side door"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "No, it has been moved to the school gym.",
+            "feedback": {
+              "fa": "برنامه به سالن ورزشی مدرسه منتقل شده است."
+            },
+            "distractorFeedback": {
+              "b": "صحنهٔ روباز آسیب دیده است.",
+              "c": "در کناری ورودی تازه است، نه محل برنامه."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l2.q2",
+          "exercise": {
+            "id": "en.b1.u12.l2.q2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Tessa: Is the gym being prepared now?\nLuis: Yes. Chairs are being set up, and the sound system is being tested.",
+            "prompt": {
+              "fr": "What is being tested?",
+              "fa": "چه چیزی در حال آزمایش است؟"
+            },
+            "options": {
+              "a": "The sound system",
+              "b": "The book sale",
+              "c": "The weather forecast"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Yes. Chairs are being set up, and the sound system is being tested.",
+            "feedback": {
+              "fa": "دستگاه صوتی در حال آزمایش است."
+            },
+            "distractorFeedback": {
+              "b": "فروش کتاب آزمایش نمی‌شود.",
+              "c": "پیش‌بینی هوا آزمایش نمی‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l2.q3",
+          "exercise": {
+            "id": "en.b1.u12.l2.q3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Chairs are being ___ up,",
+            "prompt": {
+              "fr": "Complete the sentence from the dialogue.",
+              "fa": "جمله را بر اساس گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "set",
+              "b": "moved",
+              "c": "canceled"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Chairs are being",
+            "feedback": {
+              "fa": "صندلی‌ها در سالن چیده می‌شوند."
+            },
+            "distractorFeedback": {
+              "b": "در عبارت set up، منظور آماده و چیده شدن است.",
+              "c": "صندلی‌ها لغو نمی‌شوند."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l2.q4",
+          "reorder": {
+            "id": "en.b1.u12.l2.q4",
+            "sentence": "the entrance has been changed to the side door.",
+            "tokens": [
+              "the",
+              "been",
+              "to",
+              "the",
+              "entrance",
+              "door.",
+              "changed",
+              "side",
+              "has"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u12.l2.q5",
+          "exercise": {
+            "id": "en.b1.u12.l2.q5",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Tessa: Thanks. I will tell the volunteers so nobody waits outside.\nLuis: Good idea. A new map is being posted on the festival page now.",
+            "prompt": {
+              "fr": "What is being posted on the festival page?",
+              "fa": "چه چیزی در صفحهٔ جشنواره منتشر می‌شود؟"
+            },
+            "options": {
+              "a": "A new map.",
+              "b": "It will continue until Sunday",
+              "c": "It has already been canceled"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "A new map is being posted on the festival page now.",
+            "feedback": {
+              "fa": "نقشهٔ تازه‌ای در صفحهٔ جشنواره منتشر می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "یکشنبه در گفت‌وگو مطرح نشده است.",
+              "c": "کار لغو نشده است."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "B1",
+      "cover": "images/en/b1/en.b1.u12.l2.webp",
+      "grammarNoteIds": [
+        "passive-basics"
+      ],
+      "unitId": "en.b1.u12",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "ترتیب واژه‌ها در پرسش مجهول مهم است: Has the program been canceled؟ نه Has been canceled the program؟ در مجهولِ استمراری، هر دو بخش be لازم‌اند: is being prepared. قسمت سوم فعل را بعد از be بیاورید، نه شکل گذشتهٔ ساده را.",
+          "examplesFr": [
+            "No, it has been moved to the school gym.",
+            "Yes. Chairs are being set up, and the sound system is being tested.",
+            "Yes, but the entrance has been changed to the side door."
+          ],
+          "noteId": "passive-basics"
+        }
+      ],
+      "resourceTags": [
+        "news",
+        "b1"
+      ],
+      "study": {
+        "canDoFr": [
+          "Follow a weather-related event update and explain the changes."
+        ],
+        "goals": [
+          "understand_news",
+          "explain_ideas",
+          "share_experiences"
+        ],
+        "reviewOf": [
+          "en.b1.u11.l2",
+          "en.b1.u12.l1"
+        ],
+        "production": {
+          "promptFr": "Summarize the update, explain what changed, and say what is happening now.",
+          "promptFa": "اطلاعیه را خلاصه کنید، توضیح دهید چه چیزی تغییر کرده و اکنون چه کاری در حال انجام است.",
+          "sampleAnswer": "The outdoor stage was damaged by the wind. The music program has been moved to the school gym. Chairs are being set up, and the sound system is being tested.",
+          "checklistFr": [
+            "Explain what happened.",
+            "Use a passive form for a completed action.",
+            "Describe work in progress."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Where will the music program take place?",
+          "options": {
+            "a": "The school gym",
+            "b": "The outdoor stage",
+            "c": "The library"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

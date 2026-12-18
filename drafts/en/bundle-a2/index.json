@@ -809,6 +809,812 @@
           "skill": "comprehension"
         }
       ]
+    },
+    {
+      "id": "en.a2.u11",
+      "level": "A2",
+      "titleFr": "Home and Housing",
+      "titleFa": "خانه و محل زندگی",
+      "order": 11,
+      "cover": "meeting",
+      "file": "a2/en.a2.u11.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u11.review.home",
+          "exercise": {
+            "id": "en.a2.u11.review.home",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک توصیف مکان در خانه"
+            },
+            "stimulus": "Maya: The owner says a dresser is next to the window in that room.",
+            "prompt": {
+              "fr": "Where is the dresser?",
+              "fa": "دراور کجاست؟"
+            },
+            "options": {
+              "a": "It is next to the window.",
+              "b": "It is under the bed.",
+              "c": "It is in the kitchen."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "next to the window",
+            "feedback": {
+              "fa": "مکان در گفت‌وگو به‌صراحت گفته شده است."
+            },
+            "distractorFeedback": {
+              "b": "این مکان در گفت‌وگو گفته نشده است.",
+              "c": "این مکان در گفت‌وگو گفته نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u11.assessment.home",
+          "exercise": {
+            "id": "en.a2.u11.assessment.home",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک توصیف مکان در خانه"
+            },
+            "stimulus": "Daniel: Once I move the boxes, we can put the rug in the middle of the room.",
+            "prompt": {
+              "fr": "Where can Sofia and Daniel put the rug?",
+              "fa": "سوفیا و دنیل فرش را کجا می‌توانند بگذارند؟"
+            },
+            "options": {
+              "a": "In the middle of the room.",
+              "b": "In front of the closet.",
+              "c": "Beside the door."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "in the middle of the room",
+            "feedback": {
+              "fa": "مکان در گفت‌وگو به‌صراحت گفته شده است."
+            },
+            "distractorFeedback": {
+              "b": "این مکان در گفت‌وگو گفته نشده است.",
+              "c": "این مکان در گفت‌وگو گفته نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u12",
+      "level": "A2",
+      "titleFr": "Jobs and Work Routines",
+      "titleFa": "کار و برنامه‌های روزانه",
+      "order": 12,
+      "cover": "family",
+      "file": "a2/en.a2.u12.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u12.review.application",
+          "exercise": {
+            "id": "en.a2.u12.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فهمیدن اینکه چرا لوئیس میزها را تنها می‌چیند"
+            },
+            "stimulus": "Maya: Do you always set the tables by yourself?\nLuis: No, a coworker often helps, but she is staying home sick today.",
+            "prompt": {
+              "fr": "Why is Luis working alone?",
+              "fa": "چرا لوئیس تنها کار می‌کند؟"
+            },
+            "options": {
+              "a": "A coworker is sick.",
+              "b": "The hotel is closed.",
+              "c": "The coffee is ready."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "a coworker often helps, but she is staying home sick today.",
+            "feedback": {
+              "fa": "همکار لوئیس بیمار است و امروز سر کار نیامده است."
+            },
+            "distractorFeedback": {
+              "b": "گفت‌وگو می‌گوید هتل باز است و مهمان‌ها می‌آیند.",
+              "c": "آماده شدن قهوه بعدتر اتفاق می‌افتد و دلیل تنها کار کردن لوئیس نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u12.assessment.application",
+          "exercise": {
+            "id": "en.a2.u12.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "انتخاب جمله‌ای دربارهٔ وظیفهٔ معمول اریک"
+            },
+            "stimulus": "Nina: What do you do at the bike shop, Eric?\nEric: I check the bikes and answer customer questions.",
+            "prompt": {
+              "fr": "What does Eric do at the shop?",
+              "fa": "اریک در فروشگاه چه کار می‌کند؟"
+            },
+            "options": {
+              "a": "He checks bikes and answers customer questions.",
+              "b": "He is tightening the brakes today.",
+              "c": "He calls the customer if work takes longer."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I check the bikes and answer customer questions.",
+            "feedback": {
+              "fa": "این جمله وظایف معمول اریک در فروشگاه را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "سفت کردن ترمزها کار موقتی امروز اوست.",
+              "c": "تماس با مشتری در صورت تأخیر، موقعیتی خاص است نه شرح وظیفهٔ اصلی او."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u13",
+      "level": "A2",
+      "titleFr": "Weather and Seasons",
+      "titleFa": "آب‌وهوا و فصل‌ها",
+      "order": 13,
+      "cover": "market",
+      "file": "a2/en.a2.u13.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u13.review.application",
+          "exercise": {
+            "id": "en.a2.u13.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Nina: The forecast says rain will start at noon tomorrow.\nOmar: Our picnic is planned for one, so that is a problem.",
+            "prompt": {
+              "fr": "Why are Nina and Omar changing their picnic plan?",
+              "fa": "چرا نینا و عمر برنامهٔ پیک‌نیکشان را تغییر می‌دهند؟"
+            },
+            "options": {
+              "a": "Rain is expected during the picnic.",
+              "b": "The park is closed all day.",
+              "c": "Their food is not ready."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "rain will start at noon tomorrow",
+            "feedback": {
+              "fa": "باران برای زمان پیک‌نیک پیش‌بینی شده است."
+            },
+            "distractorFeedback": {
+              "b": "در گفت‌وگو گفته نمی‌شود پارک تعطیل است.",
+              "c": "آماده نبودن غذا مطرح نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u13.assessment.application",
+          "exercise": {
+            "id": "en.a2.u13.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Maya: The temperature will be low on Saturday, and rain is expected near the coast.\nLeo: I planned to walk the trail with you, but I do not have warm clothes.",
+            "prompt": {
+              "fr": "What is the weather expected to be like?",
+              "fa": "هوای پیش‌بینی‌شده چه وضعی دارد؟"
+            },
+            "options": {
+              "a": "Warm and sunny.",
+              "b": "Cold, with rain near the coast.",
+              "c": "Hot and windy."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The temperature will be low on Saturday, and rain is expected near the coast",
+            "feedback": {
+              "fa": "دما پایین و باران نزدیک ساحل پیش‌بینی شده است."
+            },
+            "distractorFeedback": {
+              "a": "هوا گرم و آفتابی پیش‌بینی نشده است.",
+              "c": "گرما و باد در گفت‌وگو مطرح نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u14",
+      "level": "A2",
+      "titleFr": "Hobbies and Sports",
+      "titleFa": "سرگرمی‌ها و ورزش",
+      "order": 14,
+      "cover": "directions",
+      "file": "a2/en.a2.u14.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u14.review.application",
+          "exercise": {
+            "id": "en.a2.u14.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "چه کاری برای مبتدی‌ای که از صخره‌نوردی لذت می‌برد امن است؟"
+            },
+            "stimulus": "Maya: That is okay. I enjoy learning new sports, and the club has a beginner group. Luis: Please ask. I can climb a little, but I cannot tie the safety rope yet.",
+            "prompt": {
+              "fr": "A beginner wants to try climbing. What is a good next step?",
+              "fa": "چه کاری برای مبتدی‌ای که از صخره‌نوردی لذت می‌برد امن است؟"
+            },
+            "options": {
+              "a": "Join the beginner group and learn from the coach",
+              "b": "Climb alone without a rope",
+              "c": "Skip the club and ride in the rain"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the club has a beginner group",
+            "feedback": {
+              "fa": "گروه مبتدی برای شروع مناسب است و مربی گره طناب ایمنی را آموزش می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "لوئیس هنوز بستن طناب را بلد نیست و نباید تنها صعود کند.",
+              "c": "گفت‌وگو دربارهٔ باشگاه سنگ‌نوردی است و بارانی در کار نیست."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u14.assessment.application",
+          "exercise": {
+            "id": "en.a2.u14.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اگر مسیر دوچرخه‌سواری خیس باشد، چه برنامه‌ای پیشنهاد شده است؟"
+            },
+            "stimulus": "Nina: The club has an indoor bike room, but it is small. We can practice there if the path is wet.",
+            "prompt": {
+              "fr": "The river path is wet. What can Nina and Jordan do?",
+              "fa": "اگر مسیر دوچرخه‌سواری خیس باشد، چه برنامه‌ای پیشنهاد شده است؟"
+            },
+            "options": {
+              "a": "Practice in the indoor bike room",
+              "b": "Ride on the wet path at night",
+              "c": "Meet at the swimming pool"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "practice there if the path is wet",
+            "feedback": {
+              "fa": "آن‌ها می‌توانند در اتاق سرپوشیده تمرین کنند."
+            },
+            "distractorFeedback": {
+              "b": "گفت‌وگو نمی‌گوید در مسیر خیس یا شب دوچرخه‌سواری کنند.",
+              "c": "استخر در این برنامه مطرح نشده است."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u15",
+      "level": "A2",
+      "titleFr": "Hotels and Trips",
+      "titleFa": "هتل و سفر",
+      "order": 15,
+      "cover": "train_station",
+      "file": "a2/en.a2.u15.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u15.review.application",
+          "exercise": {
+            "id": "en.a2.u15.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد درخواست مؤدبانه در موقعیت هتل و سفر"
+            },
+            "stimulus": "Maya: Could I have a room away from the elevator? I am a light sleeper.\nJordan: Of course. I can put you on the third floor, at the end of the hall.",
+            "prompt": {
+              "fr": "Which room does Maya request?",
+              "fa": "مایا چه اتاقی درخواست می‌کند؟"
+            },
+            "options": {
+              "a": "A room away from the elevator.",
+              "b": "A room next to the breakfast room.",
+              "c": "A room on the first floor."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could I have a room away from the elevator?",
+            "feedback": {
+              "fa": "مایا اتاقی دور از آسانسور درخواست می‌کند چون خوابش سبک است."
+            },
+            "distractorFeedback": {
+              "b": "مایا دربارهٔ اتاق صبحانه چیزی نمی‌گوید.",
+              "c": "جردن اتاق طبقهٔ سوم را پیشنهاد می‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u15.assessment.application",
+          "exercise": {
+            "id": "en.a2.u15.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد درخواست مؤدبانه در موقعیت هتل و سفر"
+            },
+            "stimulus": "Noah: Could you keep my suitcase here while I go out?\nPriya: Certainly. I will put it in our luggage room and give you this claim ticket.",
+            "prompt": {
+              "fr": "What does Priya give Noah?",
+              "fa": "پریا چه چیزی به نوآ می‌دهد؟"
+            },
+            "options": {
+              "a": "A claim ticket.",
+              "b": "A room key.",
+              "c": "A museum ticket."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "give you this claim ticket.",
+            "feedback": {
+              "fa": "پریا برای تحویل گرفتن چمدان، رسیدی به نوآ می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "اتاق هنوز آماده نیست و کلید مطرح نشده است.",
+              "c": "پریا بلیت موزه نمی‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u16",
+      "level": "A2",
+      "titleFr": "At a Restaurant",
+      "titleFa": "در رستوران",
+      "order": 16,
+      "cover": "meeting",
+      "file": "a2/en.a2.u16.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u16.review.order",
+          "exercise": {
+            "id": "en.a2.u16.review.order",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های رستوران"
+            },
+            "stimulus": "Jordan: I would like a bowl of soup, please. Is there any cream in it?\nRosa: There is a little cream, but I can bring the vegetable soup instead. It has no cream.",
+            "prompt": {
+              "fr": "Which soup does Jordan choose?",
+              "fa": "جردن کدام سوپ را انتخاب می‌کند؟"
+            },
+            "options": {
+              "a": "The vegetable soup.",
+              "b": "The tomato soup.",
+              "c": "The turkey soup."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I can bring the vegetable soup instead",
+            "feedback": {
+              "fa": "جردن سوپ سبزیجات را به‌جای سوپی که خامه دارد انتخاب می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "سوپ گوجه‌فرنگی اشتباهی آورده شده بود.",
+              "c": "ساندویچ بوقلمون غذاست، نه سوپ."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u16.assessment.polite",
+          "exercise": {
+            "id": "en.a2.u16.assessment.polite",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های رستوران"
+            },
+            "stimulus": "Priya: Could I have a copy of the corrected check, please?\nEvan: Here you are. There is one coffee and two meals now. Is everything correct?",
+            "prompt": {
+              "fr": "Which request is polite and asks for a corrected bill copy?",
+              "fa": "کدام درخواست مؤدبانه برای دریافت نسخهٔ اصلاح‌شدهٔ صورت‌حساب است؟"
+            },
+            "options": {
+              "a": "Could I have a copy of the corrected check, please?",
+              "b": "Give me the bill now.",
+              "c": "I want two more coffees."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could I have a copy of the corrected check, please?",
+            "feedback": {
+              "fa": "این جمله با Could I have درخواست مؤدبانه‌ای برای نسخهٔ اصلاح‌شده است."
+            },
+            "distractorFeedback": {
+              "b": "این جمله لحن دستوری دارد و در گفت‌وگو هم نیامده است.",
+              "c": "درخواست قهوهٔ بیشتر دربارهٔ نسخهٔ صورت‌حساب نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u17",
+      "level": "A2",
+      "titleFr": "Phones, Apps and Messages",
+      "titleFa": "تلفن، برنامه‌ها و پیام‌ها",
+      "order": 17,
+      "cover": "family",
+      "file": "a2/en.a2.u17.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u17.review.application",
+          "exercise": {
+            "id": "en.a2.u17.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Sofia: I sent it, but it went to the neighbors chat by mistake.\nMarcus: Send a short note there, then open the right chat.",
+            "prompt": {
+              "fr": "What should Sofia do next?",
+              "fa": "سوفیا باید بعد چه کار کند؟"
+            },
+            "options": {
+              "a": "Open the right chat and send the photo there.",
+              "b": "Wait for the neighbors to plan the picnic.",
+              "c": "Take a new photo of the plan."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "open the right chat",
+            "feedback": {
+              "fa": "مارکوس می‌گوید گفت‌وگوی درست را باز کند و عکس را آنجا بفرستد."
+            },
+            "distractorFeedback": {
+              "b": "عکس تازه‌ای لازم نیست؛ تصویر برنامه را دارد.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u17.assessment.application",
+          "exercise": {
+            "id": "en.a2.u17.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Eli: The Wi-Fi is on, but the signal is weak on the bus.\nNora: Wait until you get home, then try again.",
+            "prompt": {
+              "fr": "Why should Eli wait until he gets home?",
+              "fa": "چرا الی باید تا رسیدن به خانه صبر کند؟"
+            },
+            "options": {
+              "a": "The signal on the bus is weak.",
+              "b": "He needs to take another class photo.",
+              "c": "The family chat is missing."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the signal is weak on the bus",
+            "feedback": {
+              "fa": "ضعیف بودن آنتن اتوبوس دلیل صبر کردن است."
+            },
+            "distractorFeedback": {
+              "b": "گفت‌وگوی خانوادگی در این موقعیت مطرح نیست.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u18",
+      "level": "A2",
+      "titleFr": "Comparing Things",
+      "titleFa": "مقایسهٔ چیزها",
+      "order": 18,
+      "cover": "market",
+      "file": "a2/en.a2.u18.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u18.review.application",
+          "exercise": {
+            "id": "en.a2.u18.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مقایسهٔ گزینه‌ها و انتخاب بر اساس شرایط"
+            },
+            "stimulus": "Rosa: That changes things. I take calls on the bus every morning.\nMark: Then the blue pair is the better choice for your routine.",
+            "prompt": {
+              "fr": "Which pair does Rosa decide to choose?",
+              "fa": "رزا تصمیم می‌گیرد کدام مدل را انتخاب کند؟"
+            },
+            "options": {
+              "a": "The blue pair",
+              "b": "The black pair",
+              "c": "She buys both pairs"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the blue pair is the better choice",
+            "feedback": {
+              "fa": "مدل آبی میکروفون دارد و برای تماس‌های روزانهٔ رزا کاربردی‌تر است."
+            },
+            "distractorFeedback": {
+              "b": "مدل مشکی میکروفون ندارد.",
+              "c": "در گفت‌وگو گفته نمی‌شود که هر دو مدل را می‌خرد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u18.assessment.application",
+          "exercise": {
+            "id": "en.a2.u18.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مقایسهٔ گزینه‌ها و انتخاب بر اساس شرایط"
+            },
+            "stimulus": "Lena: The science museum has the newer exhibits, though.\nOmar: The science museum stays open later, and the walk from here is easy.",
+            "prompt": {
+              "fr": "Which museum is open later?",
+              "fa": "کدام موزه دیرتر باز می‌ماند؟"
+            },
+            "options": {
+              "a": "The history museum",
+              "b": "The science museum",
+              "c": "Both museums close at the same time"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The science museum stays open later",
+            "feedback": {
+              "fa": "عمر می‌گوید موزهٔ علوم دیرتر باز می‌ماند و برای بعدازظهر وقت بیشتری می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "گفت‌وگو فقط برای موزهٔ تاریخ از بازدید ساعت دو می‌گوید.",
+              "c": "عمر می‌گوید موزهٔ علوم دیرتر باز می‌ماند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u19",
+      "level": "A2",
+      "titleFr": "Predictions and Promises",
+      "titleFa": "پیش‌بینی و قول دادن",
+      "order": 19,
+      "cover": "directions",
+      "file": "a2/en.a2.u19.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u19.review.weekend-weather",
+          "exercise": {
+            "id": "en.a2.u19.review.weekend-weather",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور پیش‌بینی و قول دربارهٔ برنامهٔ آخر هفته"
+            },
+            "stimulus": "Maya: The forecast says rain may start at three.\nNoah: I promise I will message everyone before we leave.",
+            "prompt": {
+              "fr": "What does Noah promise?",
+              "fa": "نوآ چه قولی می‌دهد؟"
+            },
+            "options": {
+              "a": "He will message everyone.",
+              "b": "He will cancel the picnic.",
+              "c": "He will bring the fruit."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I promise I will message everyone",
+            "feedback": {
+              "fa": "نوآ قول می‌دهد پیش از حرکت به همه پیام بدهد."
+            },
+            "distractorFeedback": {
+              "b": "لغو پیک‌نیک در متن گفته نشده است.",
+              "c": "میوه را لنا و راب می‌آورند."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u19.assessment.predictions",
+          "exercise": {
+            "id": "en.a2.u19.assessment.predictions",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ارزیابی پیش‌بینی و برنامهٔ جایگزین"
+            },
+            "stimulus": "Ethan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.",
+            "prompt": {
+              "fr": "What will they do if rain makes the field unsafe?",
+              "fa": "اگر باران زمین را برای بازی نامناسب کند، چه خواهند کرد؟"
+            },
+            "options": {
+              "a": "Use the gym after ten thirty.",
+              "b": "Play on the wet field.",
+              "c": "Cancel every weekend game."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the gym is free after ten thirty",
+            "feedback": {
+              "fa": "آن‌ها پس از ده‌ونیم می‌توانند از سالن ورزشی استفاده کنند."
+            },
+            "distractorFeedback": {
+              "b": "پریا می‌گوید زمین ممکن است بیش از حد لغزنده باشد.",
+              "c": "لغو همهٔ بازی‌ها مطرح نشده است."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.a2.u20",
+      "level": "A2",
+      "titleFr": "Then and Now",
+      "titleFa": "آن زمان و اکنون",
+      "order": 20,
+      "cover": "train_station",
+      "file": "a2/en.a2.u20.json",
+      "reviewQuestions": [
+        {
+          "id": "en.a2.u20.review.application",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "en.a2.u20.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک تغییر محل نانوایی در محله"
+            },
+            "stimulus": "Nora: The bakery closed last year. My mother used to buy bread there after work.\nLuis: A small grocery store is there now.",
+            "prompt": {
+              "fr": "What is in the old bakery now?",
+              "fa": "حالا در محل نانوایی قدیمی چه چیزی هست؟"
+            },
+            "options": {
+              "a": "A small grocery store",
+              "b": "A library",
+              "c": "A bus stop"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "A small grocery store is there now.",
+            "feedback": {
+              "fa": "حالا یک خواربارفروشی کوچک در محل نانوایی است."
+            },
+            "distractorFeedback": {
+              "b": "کتابخانه نزدیک آنجاست، اما جای نانوایی را نگرفته است.",
+              "c": "ایستگاه اتوبوس جابه‌جا شده، اما در محل نانوایی نیست."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.a2.u20.assessment.application",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "en.a2.u20.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مقایسهٔ عادت گذشته و مسیر کنونی"
+            },
+            "stimulus": "Arman: We used to start beside the wooden bridge, but that entrance is closed now.\nMina: The sign says the bridge is open again, so why is the old entrance closed?\nArman: They repaired the bridge last month, and the entrance moved to the north side.",
+            "prompt": {
+              "fr": "Which statement is true?",
+              "fa": "کدام جمله درست است؟"
+            },
+            "options": {
+              "a": "They use the old entrance now.",
+              "b": "They used to start beside the bridge, and the entrance moved north.",
+              "c": "The bridge is closed because the park shuts in spring."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "the entrance moved to the north side",
+            "feedback": {
+              "fa": "آن‌ها قبلاً کنار پل شروع می‌کردند و ورودی اکنون به سمت شمال منتقل شده است."
+            },
+            "distractorFeedback": {
+              "a": "ورودی قدیمی حالا بسته است.",
+              "c": "پل دوباره باز است؛ بسته شدن پارک در گفت‌وگو مطرح نشده است."
+            }
+          }
+        }
+      ]
     }
   ]
 }

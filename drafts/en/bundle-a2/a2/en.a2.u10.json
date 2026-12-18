@@ -155,26 +155,26 @@
             "objective": {
               "fa": "کامل کردن جمله‌ای که دلیل یک قانون را می‌گوید"
             },
-            "stimulus": "You must not use it in class ___ it can make noise.",
+            "stimulus": "Do I have to leave it in ___?",
             "prompt": {
               "fr": "Choose the word from the conversation.",
               "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
             },
             "options": {
-              "a": "but",
-              "b": "so",
-              "c": "because"
+              "a": "my bag",
+              "b": "after work",
+              "c": "in the evening"
             },
             "acceptedOptionIds": [
-              "c"
+              "a"
             ],
-            "evidence": "it can make noise.",
+            "evidence": "Do I have to leave it in",
             "feedback": {
               "fa": "صدای گوشی دلیل ممنوع بودن استفاده از آن سر کلاس است."
             },
             "distractorFeedback": {
-              "a": "این بخش دلیل قانون را می‌گوید و در برابر بخش اول قرار نمی‌گیرد.",
-              "b": "صدای گوشی دلیل این قانون است، نه نتیجهٔ آن."
+              "b": "این عبارت در جملهٔ گفت‌وگو نیامده است.",
+              "c": "این عبارت در جملهٔ گفت‌وگو نیامده است."
             }
           }
         },
@@ -245,7 +245,9 @@
           "explain_house_rules",
           "give_a_reason"
         ],
-        "reviewOf": [],
+        "reviewOf": [
+          "en.a2.travel-experiences"
+        ],
         "production": {
           "promptFr": "Say one rule at school and one rule at home. Give a reason for one rule.",
           "promptFa": "یک قانون مدرسه و یک قانون خانه را بگویید. دلیل یکی از آن‌ها را هم بگویید.",
@@ -422,26 +424,26 @@
             "objective": {
               "fa": "کامل کردن جمله دربارهٔ کاری که در گذشته در جریان بود"
             },
-            "stimulus": "I ___ cooking when the phone rang.",
+            "stimulus": "___?",
             "prompt": {
               "fr": "Choose the word from the conversation.",
               "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
             },
             "options": {
-              "a": "was",
-              "b": "were",
-              "c": "am"
+              "a": "Who called",
+              "b": "after work",
+              "c": "in the evening"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "when the phone rang.",
+            "evidence": "?",
             "feedback": {
               "fa": "لینا دربارهٔ کاری حرف می‌زند که خودش در گذشته مشغول انجامش بود."
             },
             "distractorFeedback": {
-              "b": "فاعل جمله اول‌شخص مفرد است و فعل کمکی باید با آن هماهنگ باشد.",
-              "c": "تلفن در گذشته زنگ زد و آشپزی هم همان موقع در جریان بود."
+              "b": "این عبارت در جملهٔ گفت‌وگو نیامده است.",
+              "c": "این عبارت در جملهٔ گفت‌وگو نیامده است."
             }
           }
         },
@@ -497,7 +499,9 @@
           "describe_an_action_in_progress",
           "tell_a_short_past_story"
         ],
-        "reviewOf": [],
+        "reviewOf": [
+          "en.a2.school-rules"
+        ],
         "production": {
           "promptFr": "Tell a short story about yesterday morning. Say what you were doing when something happened and what you did next.",
           "promptFa": "ماجرای کوتاهی از دیروز صبح تعریف کنید. بگویید وقتی اتفاقی افتاد مشغول چه کاری بودید و بعد چه کردید.",

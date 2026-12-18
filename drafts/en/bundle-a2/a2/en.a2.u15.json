@@ -1,0 +1,673 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.u15.l1",
+      "targetLanguage": "en",
+      "titleFr": "A Date Mix-Up at Check-In",
+      "objectiveFr": "Explain a booking error and make polite requests at a hotel.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Hi, I have a reservation for two nights, starting Friday.",
+          "persian": "سلام، برای دو شب از جمعه رزرو دارم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Jordan",
+          "french": "Welcome to the Lakeview Inn. Could I see your confirmation email?",
+          "persian": "به مهمان‌سرای لیک‌ویو خوش آمدید. ممکن است ایمیل تأیید رزروتان را ببینم؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "Sure. It says Friday and Saturday, but your screen shows Saturday and Sunday.",
+          "persian": "حتماً. در ایمیل جمعه و شنبه نوشته شده، اما صفحهٔ شما شنبه و یکشنبه را نشان می‌دهد."
+        },
+        {
+          "id": "t4",
+          "speaker": "Jordan",
+          "french": "You are right. I entered the dates incorrectly. Could I check your booking number?",
+          "persian": "حق با شماست. تاریخ‌ها را اشتباه وارد کرده‌ام. ممکن است شمارهٔ رزروتان را بررسی کنم؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "It is 4821. I booked online last week.",
+          "persian": "شماره‌اش ۴۸۲۱ است. هفتهٔ پیش آنلاین رزرو کردم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Jordan",
+          "french": "Thanks. I found the original reservation, and the room is available Friday.",
+          "persian": "ممنون. رزرو اصلی را پیدا کردم و اتاق روز جمعه در دسترس است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Great. Could I have a room away from the elevator? I am a light sleeper.",
+          "persian": "عالی است. ممکن است اتاقی دور از آسانسور داشته باشم؟ خوابم سبک است."
+        },
+        {
+          "id": "t8",
+          "speaker": "Jordan",
+          "french": "Of course. I can put you on the third floor, at the end of the hall.",
+          "persian": "البته. می‌توانم اتاقی در طبقهٔ سوم، انتهای راهرو به شما بدهم."
+        },
+        {
+          "id": "t9",
+          "speaker": "Maya",
+          "french": "That sounds much better. Is breakfast part of the price?",
+          "persian": "این خیلی بهتر است. صبحانه هم جزو هزینه است؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Jordan",
+          "french": "Yes, it is included. I have changed your dates and added your room request.",
+          "persian": "بله، شامل هزینه است. تاریخ‌ها را اصلاح کردم و درخواست اتاقتان را هم ثبت کردم."
+        },
+        {
+          "id": "t11",
+          "speaker": "Maya",
+          "french": "Could I get a new confirmation email before I leave?",
+          "persian": "ممکن است پیش از رفتنم ایمیل تأیید تازه‌ای دریافت کنم؟"
+        },
+        {
+          "id": "t12",
+          "speaker": "Jordan",
+          "french": "Certainly. It should arrive in a minute. Your reservation is now correct.",
+          "persian": "حتماً. باید تا یک دقیقهٔ دیگر برسد. رزروتان حالا درست است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "confirmation email",
+          "persian": "ایمیل تأیید رزرو"
+        },
+        {
+          "french": "booking number",
+          "persian": "شمارهٔ رزرو"
+        },
+        {
+          "french": "available",
+          "persian": "در دسترس، خالی"
+        },
+        {
+          "french": "elevator",
+          "persian": "آسانسور"
+        },
+        {
+          "french": "light sleeper",
+          "persian": "کسی که خواب سبکی دارد"
+        },
+        {
+          "french": "included",
+          "persian": "شامل هزینه"
+        },
+        {
+          "french": "reservation",
+          "persian": "رزرو"
+        }
+      ],
+      "usageNoteFa": "برای درخواست مؤدبانه از Could I + فعل ساده؟ یا Could you + فعل ساده؟ استفاده کنید؛ بعد از could، فعل با to نمی‌آید. برای اسم مفرد شمارش‌پذیر معمولاً a یا an لازم است، مانند a room و an email. برای رویداد تمام‌شده در زمان مشخص گذشته، از گذشتهٔ ساده استفاده کنید: I booked last week.",
+      "questions": [
+        {
+          "id": "en.a2.u15.l1.q1",
+          "exercise": {
+            "id": "en.a2.u15.l1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Maya: Sure. It says Friday and Saturday, but your screen shows Saturday and Sunday.\nJordan: You are right. I entered the dates incorrectly. Could I check your booking number?",
+            "prompt": {
+              "fr": "What was wrong with the reservation?",
+              "fa": "اشکال رزرو چه بود؟"
+            },
+            "options": {
+              "a": "The dates were entered incorrectly.",
+              "b": "The room was already occupied.",
+              "c": "Breakfast was not included."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I entered the dates incorrectly.",
+            "feedback": {
+              "fa": "تاریخ‌ها اشتباه ثبت شده بود و جردن آن را اصلاح کرد."
+            },
+            "distractorFeedback": {
+              "b": "جردن می‌گوید اتاق جمعه در دسترس است.",
+              "c": "جردن تأیید می‌کند که صبحانه شامل هزینه است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l1.q2",
+          "exercise": {
+            "id": "en.a2.u15.l1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Maya: Great. Could I have a room away from the elevator? I am a light sleeper.\nJordan: Of course. I can put you on the third floor, at the end of the hall.",
+            "prompt": {
+              "fr": "Why does Maya ask for a room away from the elevator?",
+              "fa": "چرا مایا اتاقی دور از آسانسور می‌خواهد؟"
+            },
+            "options": {
+              "a": "She is a light sleeper.",
+              "b": "She wants to use the stairs.",
+              "c": "Her friend is on the third floor."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am a light sleeper.",
+            "feedback": {
+              "fa": "مایا می‌گوید خوابش سبک است."
+            },
+            "distractorFeedback": {
+              "b": "او دربارهٔ استفاده از پله‌ها چیزی نمی‌گوید.",
+              "c": "هیچ دوستی در این بخش از گفت‌وگو مطرح نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l1.q3",
+          "exercise": {
+            "id": "en.a2.u15.l1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "I booked online ___.",
+            "prompt": {
+              "fr": "When did Maya book online?",
+              "fa": "مایا چه زمانی آنلاین رزرو کرد؟"
+            },
+            "options": {
+              "a": "last week",
+              "b": "last month",
+              "c": "yesterday"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I booked online ",
+            "feedback": {
+              "fa": "مایا می‌گوید هفتهٔ پیش آنلاین رزرو کرده است."
+            },
+            "distractorFeedback": {
+              "b": "مایا ماه گذشته را نمی‌گوید.",
+              "c": "رزرو او دیروز نبوده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l1.q4",
+          "reorder": {
+            "id": "en.a2.u15.l1.q4",
+            "sentence": "Could I see your confirmation email?",
+            "tokens": [
+              "your",
+              "Could",
+              "email?",
+              "see",
+              "confirmation",
+              "I"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l1.q5",
+          "exercise": {
+            "id": "en.a2.u15.l1.q5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Maya: Could I get a new confirmation email before I leave?\nJordan: Certainly. It should arrive in a minute. Your reservation is now correct.",
+            "prompt": {
+              "fr": "When should Maya receive the new email?",
+              "fa": "مایا چه زمانی باید ایمیل تازه را دریافت کند؟"
+            },
+            "options": {
+              "a": "In about a minute.",
+              "b": "After breakfast on Saturday.",
+              "c": "When she books another room."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "It should arrive in a minute.",
+            "feedback": {
+              "fa": "جردن می‌گوید ایمیل تا یک دقیقهٔ دیگر می‌رسد."
+            },
+            "distractorFeedback": {
+              "b": "جردن زمان صبحانه را برای ارسال ایمیل مطرح نمی‌کند.",
+              "c": "رزرو مایا اصلاح شده و نیازی به رزرو دوباره نیست."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.u15.l1.webp",
+      "grammarNoteIds": [
+        "could-requests",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u15",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "Could I و Could you درخواست را مؤدبانه می‌کنند. پس از could، فعل ساده و بدون to می‌آید؛ در انگلیسی پیش از room و email مفرد، حرف تعریف را فراموش نکنید.",
+          "examplesFr": [
+            "Could I see your confirmation email?",
+            "Could I have a room away from the elevator?"
+          ],
+          "noteId": "could-requests"
+        },
+        {
+          "tipFa": "وقتی زمان گذشته مشخص است، گذشتهٔ ساده به کار می‌رود. booked با last week به کار رفته و شکل گذشتهٔ book است.",
+          "examplesFr": [
+            "I booked online last week."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "hotels",
+        "travel",
+        "a2"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can explain a hotel booking error and make polite requests."
+        ],
+        "goals": [
+          "explain_a_booking_problem",
+          "make_polite_hotel_requests"
+        ],
+        "reviewOf": [
+          "en.a2.u14.l1",
+          "en.a2.u14.l2"
+        ],
+        "production": {
+          "promptFr": "Explain a date problem with a hotel reservation and ask for one room change.",
+          "promptFa": "اشکال تاریخ رزرو هتل را توضیح دهید و یک تغییر برای اتاق درخواست کنید.",
+          "sampleAnswer": "My reservation is for Friday, but the dates are wrong. Could I have a room away from the elevator?",
+          "checklistFr": [
+            "Explain the problem clearly.",
+            "Use a polite request with could."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "What does the guest say about the dates?",
+          "options": {
+            "a": "It says Friday and Saturday, but your screen shows Saturday and Sunday.",
+            "b": "I booked a room for Sunday only.",
+            "c": "The hotel is closed on Friday."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a2.u15.l2",
+      "targetLanguage": "en",
+      "titleFr": "A Room That Is Not Ready",
+      "objectiveFr": "Ask the hotel to store luggage and make a simple travel plan.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Noah",
+          "french": "Hello, I booked a room for two nights. Could I check in now?",
+          "persian": "سلام، برای دو شب اتاق رزرو کرده‌ام. ممکن است الان اتاق را تحویل بگیرم؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Priya",
+          "french": "I am sorry, the room is not ready yet. The last guest left late.",
+          "persian": "متأسفم، اتاق هنوز آماده نیست. مهمان قبلی دیر اتاق را تحویل داده است."
+        },
+        {
+          "id": "t3",
+          "speaker": "Noah",
+          "french": "That is fine. Could you keep my suitcase here while I go out?",
+          "persian": "اشکالی ندارد. ممکن است تا وقتی بیرون می‌روم چمدانم را اینجا نگه دارید؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Priya",
+          "french": "Certainly. I will put it in our luggage room and give you this claim ticket.",
+          "persian": "حتماً. آن را در اتاق نگهداری بار می‌گذارم و این رسید را به شما می‌دهم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Noah",
+          "french": "Thanks. Can I take the number 6 bus to the science museum?",
+          "persian": "ممنون. می‌توانم با اتوبوس شمارهٔ ۶ به موزهٔ علوم بروم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Priya",
+          "french": "Yes, but the bus stop moved across the street during road work.",
+          "persian": "بله، اما ایستگاه اتوبوس به‌خاطر تعمیرات خیابان به آن طرف خیابان منتقل شده است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Noah",
+          "french": "I see. Could I have a map? I do not know this neighborhood.",
+          "persian": "متوجه شدم. ممکن است نقشه‌ای داشته باشم؟ من این محله را نمی‌شناسم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Priya",
+          "french": "Here you are. The museum is three stops away, and the bus comes every twenty minutes.",
+          "persian": "بفرمایید. موزه سه ایستگاه با اینجا فاصله دارد و اتوبوس هر بیست دقیقه می‌آید."
+        },
+        {
+          "id": "t9",
+          "speaker": "Noah",
+          "french": "The next bus is in twenty-five minutes, so I will walk to the park first.",
+          "persian": "اتوبوس بعدی بیست‌وپنج دقیقهٔ دیگر می‌رسد، پس اول تا پارک پیاده می‌روم."
+        },
+        {
+          "id": "t10",
+          "speaker": "Priya",
+          "french": "Good idea. Your room should be ready by three. Could I text you when it is ready?",
+          "persian": "فکر خوبی است. اتاقتان باید تا ساعت سه آماده شود. می‌توانم وقتی آماده شد به شما پیامک بدهم؟"
+        },
+        {
+          "id": "t11",
+          "speaker": "Noah",
+          "french": "Yes, please. Can I come back here for my suitcase then?",
+          "persian": "بله، لطفاً. می‌توانم آن موقع برای گرفتن چمدانم به اینجا برگردم؟"
+        },
+        {
+          "id": "t12",
+          "speaker": "Priya",
+          "french": "Of course. Bring the claim ticket, and I will take you to your room.",
+          "persian": "البته. رسید را بیاورید تا شما را به اتاقتان راهنمایی کنم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "luggage room",
+          "persian": "اتاق نگهداری بار"
+        },
+        {
+          "french": "claim ticket",
+          "persian": "رسید تحویل بار"
+        },
+        {
+          "french": "bus stop",
+          "persian": "ایستگاه اتوبوس"
+        },
+        {
+          "french": "road work",
+          "persian": "تعمیرات خیابان"
+        },
+        {
+          "french": "neighborhood",
+          "persian": "محله"
+        },
+        {
+          "french": "three stops away",
+          "persian": "سه ایستگاه فاصله"
+        },
+        {
+          "french": "come back",
+          "persian": "برگشتن"
+        }
+      ],
+      "usageNoteFa": "Can I برای پرسیدن اجازه یا امکان معمولی رایج است؛ Could I معمولاً مؤدبانه‌تر است و Could you از کسی درخواست انجام کاری می‌کند. پس از can و could، فعل ساده بدون to می‌آید. در جملهٔ شرطی زمانی با when، برای آینده پس از when معمولاً حال ساده می‌آید: when it is ready، نه when it will be ready.",
+      "questions": [
+        {
+          "id": "en.a2.u15.l2.q1",
+          "exercise": {
+            "id": "en.a2.u15.l2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Priya: I am sorry, the room is not ready yet. The last guest left late.\nNoah: That is fine. Could you keep my suitcase here while I go out?",
+            "prompt": {
+              "fr": "Why does Noah leave his suitcase at the hotel?",
+              "fa": "چرا نوآ چمدانش را در هتل می‌گذارد؟"
+            },
+            "options": {
+              "a": "His room is not ready yet.",
+              "b": "The museum does not allow bags.",
+              "c": "He is checking out today."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the room is not ready yet.",
+            "feedback": {
+              "fa": "اتاق هنوز آماده نیست و نوآ می‌خواهد بیرون برود."
+            },
+            "distractorFeedback": {
+              "b": "موزه در گفت‌وگو محدودیتی برای چمدان اعلام نکرده است.",
+              "c": "نوآ برای دو شب اتاق رزرو کرده و قصد تحویل اتاق را ندارد."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l2.q2",
+          "exercise": {
+            "id": "en.a2.u15.l2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Priya: Here you are. The museum is three stops away, and the bus comes every twenty minutes.\nNoah: The next bus is in twenty-five minutes, so I will walk to the park first.",
+            "prompt": {
+              "fr": "Why will Noah walk to the park first?",
+              "fa": "چرا نوآ اول تا پارک پیاده می‌رود؟"
+            },
+            "options": {
+              "a": "The next bus comes in twenty-five minutes.",
+              "b": "The museum is closed today.",
+              "c": "The bus stop is inside the park."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The next bus is in twenty-five minutes,",
+            "feedback": {
+              "fa": "نوآ می‌گوید اتوبوس بعدی بیست‌وپنج دقیقهٔ دیگر می‌رسد."
+            },
+            "distractorFeedback": {
+              "b": "هیچ‌کس نمی‌گوید موزه امروز تعطیل است.",
+              "c": "ایستگاه به آن طرف خیابان منتقل شده، نه داخل پارک."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l2.q3",
+          "exercise": {
+            "id": "en.a2.u15.l2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "The museum is three stops away, and the bus comes every ___ minutes.",
+            "prompt": {
+              "fr": "The bus comes every ___ minutes.",
+              "fa": "اتوبوس هر چند دقیقه می‌آید؟"
+            },
+            "options": {
+              "a": "twenty",
+              "b": "fifteen",
+              "c": "thirty"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the bus comes every ",
+            "feedback": {
+              "fa": "روزا می‌گوید اتوبوس هر بیست دقیقه می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در گفت‌وگو فاصلهٔ پانزده‌دقیقه‌ای گفته نشده است.",
+              "c": "در گفت‌وگو فاصلهٔ سی‌دقیقه‌ای گفته نشده است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l2.q4",
+          "reorder": {
+            "id": "en.a2.u15.l2.q4",
+            "sentence": "I will put it in our luggage room and give you this claim ticket.",
+            "tokens": [
+              "our",
+              "I",
+              "luggage",
+              "give",
+              "will",
+              "ticket.",
+              "put",
+              "this",
+              "it",
+              "room",
+              "you",
+              "and",
+              "in",
+              "claim"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u15.l2.q5",
+          "exercise": {
+            "id": "en.a2.u15.l2.q5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Priya: Good idea. Your room should be ready by three. Could I text you when it is ready?\nNoah: Yes, please. Can I come back here for my suitcase then?\nPriya: Of course. Bring the claim ticket, and I will take you to your room.",
+            "prompt": {
+              "fr": "What should Noah bring when he returns?",
+              "fa": "نوآ هنگام برگشتن چه چیزی باید بیاورد؟"
+            },
+            "options": {
+              "a": "The claim ticket.",
+              "b": "A bus pass.",
+              "c": "A museum map."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Bring the claim ticket,",
+            "feedback": {
+              "fa": "او باید رسید نگهداری چمدان را بیاورد."
+            },
+            "distractorFeedback": {
+              "b": "در گفت‌وگو گفته نشده که برای برگشتن کارت اتوبوس لازم است.",
+              "c": "نقشه برای پیدا کردن مسیر بود و پریا آن را درخواست نمی‌کند."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.u15.l2.webp",
+      "grammarNoteIds": [
+        "could-requests",
+        "past-simple-irregular"
+      ],
+      "unitId": "en.a2.u15",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "Can I دربارهٔ اجازه یا امکان روزمره است؛ Could I درخواست را ملایم‌تر می‌کند. Could you درخواست از مخاطب است. پس از هرکدام فعل ساده می‌آید، نه مصدر با to.",
+          "examplesFr": [
+            "Can I take the number 6 bus to the science museum?",
+            "Could you keep my suitcase here?"
+          ],
+          "noteId": "could-requests"
+        },
+        {
+          "tipFa": "برای رویداد تمام‌شده در گذشته از گذشتهٔ ساده استفاده کنید؛ left شکل گذشتهٔ leave است.",
+          "examplesFr": [
+            "The last guest left late."
+          ],
+          "noteId": "past-simple-irregular"
+        }
+      ],
+      "resourceTags": [
+        "hotels",
+        "travel",
+        "a2"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can ask a hotel to store my luggage and plan a short trip nearby."
+        ],
+        "goals": [
+          "request_luggage_storage",
+          "ask_for_local_travel_information"
+        ],
+        "reviewOf": [
+          "en.a2.u15.l1"
+        ],
+        "production": {
+          "promptFr": "Explain that your room is delayed, ask the hotel to store your bag, and make a simple plan nearby.",
+          "promptFa": "توضیح دهید اتاقتان با تأخیر آماده می‌شود، از هتل بخواهید چمدانتان را نگه دارد و برای اطراف برنامه‌ای ساده بچینید.",
+          "sampleAnswer": "My room is not ready yet. Could you keep my suitcase here? Can I take the bus to the museum?",
+          "checklistFr": [
+            "Explain the hotel problem.",
+            "Use a polite request and a travel question."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Where did the bus stop move?",
+          "options": {
+            "a": "Across the street.",
+            "b": "Inside the hotel.",
+            "c": "Next to the museum."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

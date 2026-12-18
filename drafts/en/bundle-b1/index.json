@@ -1,0 +1,1614 @@
+{
+  "units": [
+    {
+      "id": "en.b1.u1",
+      "level": "B1",
+      "titleFr": "Catching Up",
+      "titleFa": "دیدار دوباره",
+      "order": 1,
+      "cover": "conversation",
+      "file": "b1/en.b1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u1.review.application",
+          "exercise": {
+            "id": "en.b1.u1.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور خبر تازه و تجربهٔ کاری در دیدار دوباره"
+            },
+            "stimulus": "Maya: Daniel, I have not seen you since the office moved downtown.\nDaniel: I have just moved back after three years in Seattle.\nMaya: Have you found a job here yet?",
+            "prompt": {
+              "fr": "What has Daniel done recently?",
+              "fa": "دنیل اخیراً چه کاری انجام داده است؟"
+            },
+            "options": {
+              "a": "He has moved back to town.",
+              "b": "He has found a job.",
+              "c": "He has closed the old office."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have just moved back after three years in Seattle.",
+            "feedback": {
+              "fa": "او تازه بعد از سه سال به شهر برگشته است."
+            },
+            "distractorFeedback": {
+              "b": "دنیل هنوز پیشنهاد کاری دریافت نکرده است.",
+              "c": "دفتر فقط منتقل شده؛ دنیل آن را نبسته است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u1.assessment.application",
+          "exercise": {
+            "id": "en.b1.u1.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد حال کامل برای تجربه و yet برای کار انجام‌نشده"
+            },
+            "stimulus": "Luis: Have you settled in at the new apartment yet?\nTessa: I have not unpacked everything yet.\nLuis: Have you ever tried the new place on Oak Street?",
+            "prompt": {
+              "fr": "Which question asks about Luis experience up to now?",
+              "fa": "کدام پرسش دربارهٔ تجربهٔ لوئیس تا اکنون است؟"
+            },
+            "options": {
+              "a": "Have you ever tried the new place on Oak Street?",
+              "b": "Did you eat there last Saturday?",
+              "c": "Are you eating there now?"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Have you ever tried the new place on Oak Street?",
+            "feedback": {
+              "fa": "پرسش با حال کامل دربارهٔ تجربه تا اکنون سؤال می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "این گزینه دربارهٔ زمان مشخصی در گذشته است.",
+              "c": "این گزینه دربارهٔ کاری در حال انجام است، نه تجربه تا اکنون."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u2",
+      "level": "B1",
+      "titleFr": "Telling Stories",
+      "titleFa": "تعریف کردن ماجرا",
+      "order": 2,
+      "cover": "conversation",
+      "file": "b1/en.b1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u2.review.application",
+          "exercise": {
+            "id": "en.b1.u2.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور روایت در گذشتهٔ ساده و استمراری"
+            },
+            "stimulus": "Marcus: Suddenly, one box split open, and cans rolled across the floor.\nMarcus: Nina held the box together while I picked up the cans.",
+            "prompt": {
+              "fr": "What was Marcus doing while Nina held the box?",
+              "fa": "بر اساس داستان پاسخ دهید."
+            },
+            "options": {
+              "a": "Picking up the cans.",
+              "b": "Checking the list.",
+              "c": "Driving the truck."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "while I picked up the cans",
+            "feedback": {
+              "fa": "مارکوس قوطی‌ها را جمع می‌کرد."
+            },
+            "distractorFeedback": {
+              "b": "او فهرست را بررسی نمی‌کرد.",
+              "c": "او رانندهٔ کامیون نبود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u2.assessment.application",
+          "exercise": {
+            "id": "en.b1.u2.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور روایت در گذشتهٔ ساده و استمراری"
+            },
+            "stimulus": "Rosa: We were rehearsing the final scene when the lights suddenly went out.\nRosa: While Ben was checking the fuse box, we moved the chairs near the windows.\nRosa: In the end, a reporter who was visiting the school wrote about our quick fix.",
+            "prompt": {
+              "fr": "Which action was in progress when the lights went out?",
+              "fa": "بر اساس داستان پاسخ دهید."
+            },
+            "options": {
+              "a": "They were rehearsing the final scene.",
+              "b": "They moved the chairs.",
+              "c": "The reporter wrote a story."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We were rehearsing the final scene when the lights suddenly went out.",
+            "feedback": {
+              "fa": "تمرین ادامه داشت و خاموش شدن چراغ‌ها رخداد کوتاه بود."
+            },
+            "distractorFeedback": {
+              "b": "جابجایی صندلی‌ها بعدتر انجام شد.",
+              "c": "خبرنگار در پایان دربارهٔ ماجرا نوشت."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u3",
+      "level": "B1",
+      "titleFr": "Work and Job Interviews",
+      "titleFa": "کار و مصاحبهٔ شغلی",
+      "order": 3,
+      "cover": "conversation",
+      "file": "b1/en.b1.u3.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u3.review.interview-experience",
+          "exercise": {
+            "id": "en.b1.u3.review.interview-experience",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور تجربه و پاسخ‌گویی در مصاحبهٔ شغلی"
+            },
+            "stimulus": "Luis: I have worked with customers for four years.\nElena: I have helped customers by phone for six years.",
+            "prompt": {
+              "fr": "Which statement describes experience that began in the past and continues now?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "Luis has four years of customer experience.",
+              "b": "Luis booked two customers at the same time last spring.",
+              "c": "Elena changed an account address last month."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have worked with customers for four years.",
+            "feedback": {
+              "fa": "لوئیس تجربهٔ کاری چهار ساله‌اش را با حال کامل بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "این یک رویداد مشخص و تمام‌شده در بهار گذشته است.",
+              "c": "این اتفاق مشخص در گذشته است و گفتهٔ النا نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u3.assessment.interview-response",
+          "exercise": {
+            "id": "en.b1.u3.assessment.interview-response",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور تجربه و پاسخ‌گویی در مصاحبهٔ شغلی"
+            },
+            "stimulus": "Dana: What have you learned from your work?\nLuis: I have learned to stay calm when several people need help at once.",
+            "prompt": {
+              "fr": "Which answer best explains a strength Luis has developed?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "I learned it last spring.",
+              "b": "I have learned to stay calm when several people need help at once.",
+              "c": "I will learn it next year."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have learned to stay calm when several people need help at once.",
+            "feedback": {
+              "fa": "این پاسخ مهارتی را بیان می‌کند که لوئیس تا امروز کسب کرده است."
+            },
+            "distractorFeedback": {
+              "a": "این جمله فقط به یک زمان مشخص در گذشته اشاره دارد.",
+              "c": "این پاسخ دربارهٔ برنامهٔ آینده است، نه مهارت فعلی او."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u4",
+      "level": "B1",
+      "titleFr": "Opinions and Polite Disagreement",
+      "titleFa": "نظر و مخالفت مؤدبانه",
+      "order": 4,
+      "cover": "conversation",
+      "file": "b1/en.b1.u4.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u4.review.application",
+          "exercise": {
+            "id": "en.b1.u4.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان نظر و مخالفت مؤدبانه در موقعیت گروهی"
+            },
+            "stimulus": "Maya: I see your point, but some parents have soccer games with their kids then.\nEli: Good point. We could meet at one and work for two hours.",
+            "prompt": {
+              "fr": "How does Eli respond to Maya concern?",
+              "fa": "الی چگونه به نگرانی مایا پاسخ می‌دهد؟"
+            },
+            "options": {
+              "a": "He considers it and suggests a later start.",
+              "b": "He says the cleanup is canceled.",
+              "c": "He changes the event to Sunday."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Good point. We could meet at one and work for two hours.",
+            "feedback": {
+              "fa": "او نگرانی را می‌پذیرد و زمان دیرتری پیشنهاد می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "او برنامه را لغو نمی‌کند.",
+              "c": "یکشنبه گزینه نیست چون پارک بسته است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u4.assessment.application",
+          "exercise": {
+            "id": "en.b1.u4.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان نظر و مخالفت مؤدبانه در موقعیت گروهی"
+            },
+            "stimulus": "Nina: I see your point, but we need five minutes to choose the book for next month.\nOmar: I agree. We can keep the reviews short.",
+            "prompt": {
+              "fr": "Which reply politely agrees and offers a solution?",
+              "fa": "کدام پاسخ مؤدبانه موافقت می‌کند و راه‌حلی می‌دهد؟"
+            },
+            "options": {
+              "a": "I agree. We can keep the reviews short.",
+              "b": "You are wrong about the time.",
+              "c": "The meeting has been canceled."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I agree. We can keep the reviews short.",
+            "feedback": {
+              "fa": "این پاسخ هم موافقت می‌کند و هم راه‌حل عملی می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "این پاسخ مخالفت تند است.",
+              "c": "جلسه لغو نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u5",
+      "level": "B1",
+      "titleFr": "Advice and Suggestions",
+      "titleFa": "توصیه و پیشنهاد",
+      "order": 5,
+      "cover": "conversation",
+      "file": "b1/en.b1.u5.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u5.review.advice",
+          "exercise": {
+            "id": "en.b1.u5.review.advice",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور توصیه و پیشنهاد برای حل یک مشکل"
+            },
+            "stimulus": "Nia: There is one at seven fifty, but the station is on the other side of town.\nEvan: Why don’t you ask your neighbor Luis for a ride to that station?\nNia: He can drive me, and the office just texted that ten fifteen is fine.",
+            "prompt": {
+              "fr": "Which suggestion helps Nia arrive on time?",
+              "fa": "کدام پیشنهاد به نیا کمک می‌کند به‌موقع برسد؟"
+            },
+            "options": {
+              "a": "Ask Luis for a ride to the train station.",
+              "b": "Ask the office to cancel the interview.",
+              "c": "Take the bus after the interview."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "He can drive me",
+            "feedback": {
+              "fa": "لوئیس او را به ایستگاه می‌رساند و دفتر نیز ساعت دیرتری را پذیرفته است."
+            },
+            "distractorFeedback": {
+              "b": "دفتر زمان جدید را پذیرفته، نه لغو مصاحبه را.",
+              "c": "اتوبوس پیش از مصاحبه به‌موقع نمی‌رسد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u5.assessment.suggestion",
+          "exercise": {
+            "id": "en.b1.u5.assessment.suggestion",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "سنجش کاربرد ساختارهای توصیه در موقعیتی تازه"
+            },
+            "stimulus": "Rosa: My train may be delayed, and I have a meeting at ten.\nLee: You should call the office and let them know.\nRosa: I will do that now.",
+            "prompt": {
+              "fr": "Which sentence gives correct and practical advice?",
+              "fa": "کدام جمله توصیه‌ای درست و کاربردی می‌دهد؟"
+            },
+            "options": {
+              "a": "You should call the office and let them know.",
+              "b": "You should to call the office now.",
+              "c": "If I were you, I will ignore the meeting."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should call the office and let them know.",
+            "feedback": {
+              "fa": "پس از should فعل ساده می‌آید و این توصیه راهی عملی پیشنهاد می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "پس از should، to نمی‌آید.",
+              "c": "در توصیهٔ فرضی از would استفاده می‌شود و نادیده گرفتن جلسه عملی نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u6",
+      "level": "B1",
+      "titleFr": "Hypotheticals",
+      "titleFa": "فرض‌های ممکن و خیالی",
+      "order": 6,
+      "cover": "conversation",
+      "file": "b1/en.b1.u6.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u6.review.application",
+          "exercise": {
+            "id": "en.b1.u6.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو و کاربرد شرطی‌ها"
+            },
+            "stimulus": "Maya: If we had a second cart, we’d move both crates at once.\nLuis: I could borrow one from the school, but only if the caretaker is there.\nMaya: What would you do if he were out?\nLuis: I’d carry one crate at a time with you.",
+            "prompt": {
+              "fr": "What would Luis do if the caretaker were out?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "Carry one crate at a time with Maya",
+              "b": "Leave the trees at the nursery",
+              "c": "Cancel the planting day"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I’d carry one crate at a time with you",
+            "feedback": {
+              "fa": "او می‌گوید جعبه‌ها را یکی‌یکی با مایا حمل می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "آن‌ها نهال‌ها را از نهالستان تحویل می‌گیرند و آنجا رها نمی‌کنند.",
+              "c": "لغو روز کاشت مطرح نشده است."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u6.assessment.application",
+          "exercise": {
+            "id": "en.b1.u6.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو و کاربرد شرطی‌ها"
+            },
+            "stimulus": "Leila: If the file is too large, we can compress it.\nJordan: What would you do if they offered only morning interviews?\nLeila: I would ask my instructor about changing one class.",
+            "prompt": {
+              "fr": "Which line describes an imagined situation and response?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "If the file is too large, we can compress it.",
+              "b": "What would you do if they offered only morning interviews?",
+              "c": "I would ask my instructor about changing one class."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I would ask my instructor about changing one class",
+            "feedback": {
+              "fa": "این پاسخ با would موقعیتی فرضی را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این جمله برنامه‌ای برای یک مشکل محتمل واقعی است.",
+              "b": "این پرسش فرضی است، اما پاسخ مورد نظر جمله‌ای است که واکنش فرضی را بیان می‌کند."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u7",
+      "level": "B1",
+      "titleFr": "Health and Lifestyle",
+      "titleFa": "سلامت و سبک زندگی",
+      "order": 7,
+      "cover": "conversation",
+      "file": "b1/en.b1.u7.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u7.review.q1",
+          "exercise": {
+            "id": "en.b1.u7.review.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کدام برنامه عادت سالم را با توصیه‌ای سنجیده ترکیب می‌کند؟"
+            },
+            "stimulus": "Mina: You should move your last coffee to lunchtime and keep a sleep diary for a week.\nAisha: I will try the walks first and skip the race if I am not ready.",
+            "prompt": {
+              "fr": "Which plan combines a healthy routine with sensible advice?",
+              "fa": "کدام برنامه عادت سالم را با توصیه‌ای سنجیده ترکیب می‌کند؟"
+            },
+            "options": {
+              "a": "Keep a sleep diary and return to walking carefully",
+              "b": "Drink coffee late and run through pain",
+              "c": "Skip meals and avoid drinking water"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "keep a sleep diary",
+            "feedback": {
+              "fa": "ثبت خواب و بازگشت تدریجی به پیاده‌روی هر دو برنامه‌های محتاطانه‌ای هستند."
+            },
+            "distractorFeedback": {
+              "b": "این گزینه با توصیهٔ تغییر زمان قهوه و پرهیز از دویدن با درد ناسازگار است.",
+              "c": "در گفت‌وگو توصیه شده غذا و آب را حذف نکند."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u7.assessment.q1",
+          "exercise": {
+            "id": "en.b1.u7.assessment.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کدام پاسخ توصیه‌ای طبیعی می‌دهد و واژه‌های مقدار را درست به کار می‌برد؟"
+            },
+            "stimulus": "Nora: I feel tired after work and want to start exercising again.\nEli: There is a short path near the park, and I have some fruit at home.",
+            "prompt": {
+              "fr": "Which reply gives natural advice and uses quantity words correctly?",
+              "fa": "کدام پاسخ توصیه‌ای طبیعی می‌دهد و واژه‌های مقدار را درست به کار می‌برد؟"
+            },
+            "options": {
+              "a": "You should start with a short walk, and you can bring a few pieces of fruit.",
+              "b": "You should to run every day and drink many water.",
+              "c": "You should runs before bed and eat a little apples."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "want to start exercising again",
+            "feedback": {
+              "fa": "پس از should فعل ساده می‌آید؛ a few با اسم جمع قابل‌شمارش pieces درست است."
+            },
+            "distractorFeedback": {
+              "b": "پس از should، to نمی‌آید و water غیرقابل‌شمارش است.",
+              "c": "پس از should فعل ساده می‌آید و a little با اسم جمع apples نمی‌آید."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u8",
+      "level": "B1",
+      "titleFr": "Travel Problems and Solutions",
+      "titleFa": "مشکل‌های سفر و راه‌حل‌ها",
+      "order": 8,
+      "cover": "conversation",
+      "file": "b1/en.b1.u8.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u8.review.connection",
+          "exercise": {
+            "id": "en.b1.u8.review.connection",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور گذشتهٔ کامل و حل مشکل سفر"
+            },
+            "stimulus": "Maya: They had checked the schedule before I arrived.\nMaya: The agent rebooked me without an extra fee.",
+            "prompt": {
+              "fr": "What happened before Maya arrived?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "The staff checked the schedule.",
+              "b": "The new train left.",
+              "c": "She received a meal."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "They had checked the schedule",
+            "feedback": {
+              "fa": "کارکنان پیش از رسیدن مایا برنامهٔ حرکت را بررسی کرده بودند."
+            },
+            "distractorFeedback": {
+              "b": "قطار جدید هنوز حرکت نکرده بود.",
+              "c": "دریافت بن بعدتر رخ داد."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u8.assessment.luggage",
+          "exercise": {
+            "id": "en.b1.u8.assessment.luggage",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور گذشتهٔ کامل و حل مشکل سفر"
+            },
+            "stimulus": "Ethan: The airline has found the bag, but it was sent to the wrong airport.\nEthan: I called the desk. They had arranged delivery for this morning, but no one had called me.",
+            "prompt": {
+              "fr": "Which sentence correctly describes what happened first?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "The airline had arranged delivery before Ethan called.",
+              "b": "The airline arranged delivery after Ethan called.",
+              "c": "Ethan had delivered the suitcase himself."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "They had arranged delivery for this morning",
+            "feedback": {
+              "fa": "شرکت هواپیمایی پیش از تماس ایتن تحویل را هماهنگ کرده بود."
+            },
+            "distractorFeedback": {
+              "b": "این گزینه ترتیب رویدادها را برعکس می‌کند.",
+              "c": "خود ایتن چمدان را تحویل نداده است."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u9",
+      "level": "B1",
+      "titleFr": "Technology and Social Media",
+      "titleFa": "فناوری و شبکه‌های اجتماعی",
+      "order": 9,
+      "cover": "conversation",
+      "file": "b1/en.b1.u9.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u9.review.privacy",
+          "exercise": {
+            "id": "en.b1.u9.review.privacy",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "چه چیزی در عکس مسیر پیاده‌روی را آشکار کرد؟"
+            },
+            "stimulus": "Maya: I found the trail name in a tag, so I removed it and asked my cousin to do the same.",
+            "prompt": {
+              "fr": "What revealed the hiking route?",
+              "fa": "چه چیزی مسیر پیاده‌روی را آشکار کرد؟"
+            },
+            "options": {
+              "a": "A tag with the trail name",
+              "b": "A message from the teacher",
+              "c": "A public class schedule"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the trail name in a tag",
+            "feedback": {
+              "fa": "برچسب نام مسیر را نشان می‌داد و محل را قابل‌شناسایی می‌کرد."
+            },
+            "distractorFeedback": {
+              "b": "پیام معلم در این موقعیت مطرح نیست.",
+              "c": "برنامهٔ کلاس ارتباطی با عکس مسیر ندارد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u9.assessment.habits",
+          "exercise": {
+            "id": "en.b1.u9.assessment.habits",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "چگونه آوا هم تمرکز کرد و هم خبر تغییر اتاق را دریافت کرد؟"
+            },
+            "stimulus": "Noah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.\nAva: I did that this morning, and I finished the outline without checking the chat.",
+            "prompt": {
+              "fr": "How did Ava stay focused and still get the room update?",
+              "fa": "آوا چگونه تمرکز کرد و در عین حال خبر تغییر اتاق را دریافت کرد؟"
+            },
+            "options": {
+              "a": "She muted other alerts and asked Lina to text her about a room change.",
+              "b": "She turned off her phone and ignored Lina.",
+              "c": "She checked every notification while writing."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "text you if the room changes",
+            "feedback": {
+              "fa": "آوا دریافت پیام مهم لینا را حفظ کرد و اعلان‌های دیگر را کنار گذاشت تا روی کارش تمرکز کند."
+            },
+            "distractorFeedback": {
+              "b": "او پیام لینا را دریافت کرد و او را نادیده نگرفت.",
+              "c": "او طرح کلی را بدون بررسی گفت‌وگو نوشت."
+            }
+          },
+          "skill": "application"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u10",
+      "level": "B1",
+      "titleFr": "Money and Banking",
+      "titleFa": "پول و بانکداری",
+      "order": 10,
+      "cover": "conversation",
+      "file": "b1/en.b1.u10.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u10.review.budget",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "en.b1.u10.review.budget",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور موضوع و ساختار این واحد"
+            },
+            "stimulus": "Maya: I wish I had checked the balance before I ordered takeout.",
+            "prompt": {
+              "fr": "What does Maya regret?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "She did not check the balance before ordering takeout.",
+              "b": "She paid the rent late.",
+              "c": "She forgot to pay both bills."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Maya: I wish I had checked the balance before I ordered takeout.",
+            "feedback": {
+              "fa": "این گزینه با جزئیات و برنامهٔ گفته‌شده در گفت‌وگو هماهنگ است."
+            },
+            "distractorFeedback": {
+              "b": "اجاره به‌موقع پرداخت شده است؛ این گزینه دلیل پشیمانی نیست.",
+              "c": "آن‌ها دربارهٔ قبض‌ها برنامه‌ریزی کرده‌اند و قبضی را فراموش نکرده‌اند."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u10.assessment.card",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "en.b1.u10.assessment.card",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور موضوع و ساختار این واحد"
+            },
+            "stimulus": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.",
+            "prompt": {
+              "fr": "What should Rosa do if she sees a second payment?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "Call the bank and share the receipt details.",
+              "b": "Pay the same amount again.",
+              "c": "Throw away the receipt and close her account."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.",
+            "feedback": {
+              "fa": "این گزینه با جزئیات و برنامهٔ گفته‌شده در گفت‌وگو هماهنگ است."
+            },
+            "distractorFeedback": {
+              "b": "پرداخت دوباره مشکل را حل نمی‌کند و در گفت‌وگو چنین کاری پیشنهاد نشده است.",
+              "c": "گفت‌وگو توصیه می‌کند رسید را نگه دارد تا پرداخت روشن شود."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u11",
+      "level": "B1",
+      "titleFr": "Studying and Education",
+      "titleFa": "تحصیل و آموزش",
+      "order": 11,
+      "cover": "conversation",
+      "file": "b1/en.b1.u11.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u11.review.application",
+          "exercise": {
+            "id": "en.b1.u11.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک مطلب و کاربرد زبان در موقعیت‌های درسی"
+            },
+            "stimulus": "Maya: I made a schedule with two short review sessions each day instead of one long session.\nOmar: I am getting used to speaking without reading every line.",
+            "prompt": {
+              "fr": "Which statement describes a change both learners are making?",
+              "fa": "کدام جمله تغییری را توصیف می‌کند که هر دو زبان‌آموز در حال انجام آن هستند؟"
+            },
+            "options": {
+              "a": "They are changing how they study or prepare.",
+              "b": "They have both left their courses.",
+              "c": "They are avoiding all practice."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I made a schedule with two short review sessions each day instead of one long session.",
+            "feedback": {
+              "fa": "هر دو روش آماده شدن خود را تغییر داده‌اند: مایا برنامه‌ریزی می‌کند و عمر از روی یادداشت‌ها صحبت می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "هیچ‌کدام دوره‌شان را ترک نکرده‌اند.",
+              "c": "هر دو برای درس یا ارائه تمرین می‌کنند."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u11.assessment.application",
+          "exercise": {
+            "id": "en.b1.u11.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک مطلب و کاربرد زبان در موقعیت‌های درسی"
+            },
+            "stimulus": "Maya: I used to reread my biology notes all night before a test.\nOmar: I used to read from a full page, but I am getting used to speaking from notes.",
+            "prompt": {
+              "fr": "Which sentence correctly describes a past habit that is changing now?",
+              "fa": "کدام جمله عادت گذشته‌ای را که اکنون در حال تغییر است، درست بیان می‌کند؟"
+            },
+            "options": {
+              "a": "I used to study all night, but now I am getting used to shorter sessions.",
+              "b": "I used to studying all night, but now I getting used to shorter sessions.",
+              "c": "I get used to study all night, but now I used to shorter sessions."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I used to reread my biology notes all night before a test.",
+            "feedback": {
+              "fa": "پس از used to فعل ساده می‌آید؛ پس از get used to اسم یا فعل ing می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "بعد از used to فعل ساده لازم است و در بخش دوم فعل am جا افتاده است.",
+              "c": "ساخت هر دو بخش نادرست است؛ پس از get used to باید اسم یا فعل ing بیاید."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u12",
+      "level": "B1",
+      "titleFr": "News and Events",
+      "titleFa": "خبرها و رویدادها",
+      "order": 12,
+      "cover": "conversation",
+      "file": "b1/en.b1.u12.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u12.review.application",
+          "exercise": {
+            "id": "en.b1.u12.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور خبرها و ساخت مجهول"
+            },
+            "stimulus": "Nina: The east side has been repaired.\nMarcus: The opening date has been announced: Saturday at noon.",
+            "prompt": {
+              "fr": "What has been announced?",
+              "fa": "بر اساس خبر پاسخ دهید."
+            },
+            "options": {
+              "a": "The opening date",
+              "b": "The repair cost",
+              "c": "A new bus route"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The opening date has been announced: Saturday at noon.",
+            "feedback": {
+              "fa": "تاریخ بازگشایی برای شنبه ظهر اعلام شده است."
+            },
+            "distractorFeedback": {
+              "b": "هزینهٔ تعمیر در گفت‌وگو ذکر نمی‌شود.",
+              "c": "مسیر اتوبوس موضوع خبر نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u12.assessment.application",
+          "exercise": {
+            "id": "en.b1.u12.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور خبرها و ساخت مجهول"
+            },
+            "stimulus": "Luis: The music program has been moved to the school gym.\nTessa: Chairs are being set up, and the sound system is being tested.",
+            "prompt": {
+              "fr": "What is happening now?",
+              "fa": "بر اساس خبر پاسخ دهید."
+            },
+            "options": {
+              "a": "The gym is being prepared",
+              "b": "The festival is being canceled",
+              "c": "The stage is being sold"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Chairs are being set up, and the sound system is being tested.",
+            "feedback": {
+              "fa": "سالن برای برنامه آماده می‌شود؛ صندلی‌ها چیده و دستگاه صوتی آزمایش می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "برنامه لغو نشده و به سالن منتقل شده است.",
+              "c": "فروش صحنه مطرح نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u13",
+      "level": "B1",
+      "titleFr": "Reported Speech",
+      "titleFa": "نقل غیرمستقیم",
+      "order": 13,
+      "cover": "conversation",
+      "file": "b1/en.b1.u13.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u13.review.application",
+          "exercise": {
+            "id": "en.b1.u13.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد نقل غیرمستقیم در موقعیتی تازه"
+            },
+            "stimulus": "Rosa: The coach said that practice would start at five.\nSam: Did she say why?\nRosa: She told me that the gym was booked earlier.",
+            "prompt": {
+              "fr": "Why would practice start at five?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "The gym was booked earlier",
+              "b": "The coach had left",
+              "c": "The team had canceled"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She told me that the gym was booked earlier.",
+            "feedback": {
+              "fa": "مربی گفت سالن پیش از آن زمان رزرو شده بود."
+            },
+            "distractorFeedback": {
+              "b": "رزرو سالن دلیل شروع دیرتر تمرین بود.",
+              "c": "تمرین لغو نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u13.assessment.application",
+          "exercise": {
+            "id": "en.b1.u13.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد نقل غیرمستقیم در موقعیتی تازه"
+            },
+            "stimulus": "Omar: Did the manager answer your message?\nLena: Yes. She said that the package had arrived.\nOmar: What did she ask you to do?\nLena: She told me to pick it up before closing.",
+            "prompt": {
+              "fr": "How should Lena report the manager request?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "She told me to pick it up before closing.",
+              "b": "She said me pick it up before closing.",
+              "c": "She asked that I picked it up before closing."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She told me to pick it up before closing.",
+            "feedback": {
+              "fa": "برای نقل درخواست، told me to ساختار درست است."
+            },
+            "distractorFeedback": {
+              "b": "این جمله ساختار told به‌علاوهٔ شنونده و to را ندارد.",
+              "c": "این جمله از نظر ساختار نقل درخواست درست نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u14",
+      "level": "B1",
+      "titleFr": "Describing People and Things",
+      "titleFa": "توصیف افراد و چیزها",
+      "order": 14,
+      "cover": "conversation",
+      "file": "b1/en.b1.u14.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u14.review.application",
+          "exercise": {
+            "id": "en.b1.u14.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور توصیف دقیق افراد، چیزها و مکان‌ها"
+            },
+            "stimulus": "Dean: I checked the cord, which has a split near the plug. We should not send that one.",
+            "prompt": {
+              "fr": "Why should they avoid the brass lamp?",
+              "fa": "چرا نباید چراغ برنجی را بفرستند؟"
+            },
+            "options": {
+              "a": "Its cord is split near the plug",
+              "b": "Its shade points down",
+              "c": "Its switch is missing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I checked the cord, which has a split near the plug.",
+            "feedback": {
+              "fa": "سیم چراغ نزدیک دوشاخه شکاف دارد."
+            },
+            "distractorFeedback": {
+              "b": "کلاهک رو به پایین برای مطالعه مناسب است.",
+              "c": "گم شدن کلید مطرح نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u14.assessment.application",
+          "exercise": {
+            "id": "en.b1.u14.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور توصیف دقیق افراد، چیزها و مکان‌ها"
+            },
+            "stimulus": "Rosa: The cabinet is in the room where the volunteers store tools.",
+            "prompt": {
+              "fr": "Which phrase correctly describes the room?",
+              "fa": "کدام عبارت اتاق را درست توصیف می‌کند؟"
+            },
+            "options": {
+              "a": "the room where volunteers store tools",
+              "b": "the room who volunteers store tools",
+              "c": "the room which volunteers store tools where"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the room where the volunteers store tools.",
+            "feedback": {
+              "fa": "where برای مکانی به کار می‌رود و پس از آن جملهٔ کامل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "who برای اشخاص است.",
+              "c": "ترتیب واژه‌ها و جای where در این عبارت نادرست است."
+            }
+          },
+          "skill": "grammar"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u15",
+      "level": "B1",
+      "titleFr": "Phrasal Verbs in Daily Life",
+      "titleFa": "افعال عبارتی در زندگی روزمره",
+      "order": 15,
+      "cover": "conversation",
+      "file": "b1/en.b1.u15.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u15.review.application",
+          "exercise": {
+            "id": "en.b1.u15.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد فعل‌های عبارتی در موقعیت روزمره"
+            },
+            "stimulus": "Nina: Yes, but the shop had run out of blue paper, so I chose green.\nLeo: Green will be easy to see.",
+            "prompt": {
+              "fr": "What does run out of mean here?",
+              "fa": "در اینجا run out of چه معنایی دارد؟"
+            },
+            "options": {
+              "a": "There was no blue paper left.",
+              "b": "They bought extra blue paper.",
+              "c": "They changed the event time."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "run out of blue paper",
+            "feedback": {
+              "fa": "این ترکیب یعنی چیزی تمام شده یا دیگر موجود نیست."
+            },
+            "distractorFeedback": {
+              "b": "خرید کاغذ اضافه گفته نشده است.",
+              "c": "زمان برنامه تغییر نکرده است."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u15.assessment.application",
+          "exercise": {
+            "id": "en.b1.u15.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد فعل‌های عبارتی در موقعیت روزمره"
+            },
+            "stimulus": "Ava: Could you look after my cat, Juniper, this Saturday? My train leaves at eight.\nBen: You do not need to. I will turn down my dinner invitation and stay until nine.",
+            "prompt": {
+              "fr": "Why will Ben turn down the invitation?",
+              "fa": "چرا بن دعوت را رد می‌کند؟"
+            },
+            "options": {
+              "a": "He wanted to stay near Pepper.",
+              "b": "He had run out of gas.",
+              "c": "He wanted to pick up a package."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "stay until nine",
+            "feedback": {
+              "fa": "کریس می‌گوید پیشنهاد را رد کرد تا نزدیک بماند."
+            },
+            "distractorFeedback": {
+              "b": "تمام شدن بنزین مطرح نشده است.",
+              "c": "تحویل گرفتن بسته به گفت‌وگو مربوط نیست."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u16",
+      "level": "B1",
+      "titleFr": "Complaints and Customer Service",
+      "titleFa": "شکایت و خدمات مشتری",
+      "order": 16,
+      "cover": "conversation",
+      "file": "b1/en.b1.u16.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u16.review.request",
+          "exercise": {
+            "id": "en.b1.u16.review.request",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک درخواست تعمیر و پاسخ فروشگاه"
+            },
+            "stimulus": "Lena: Could you fix the port today and call me with the screen estimate?",
+            "prompt": {
+              "fr": "What does Lena ask Carlos to do?",
+              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+            },
+            "options": {
+              "a": "Repair the charging port and call with the screen estimate.",
+              "b": "Replace the screen without asking.",
+              "c": "Give her a new phone."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could you fix the port today and call me with the screen estimate?",
+            "feedback": {
+              "fa": "لنا درخواست می‌کند درگاه را تعمیر کنند و دربارهٔ هزینهٔ صفحه‌نمایش تماس بگیرند."
+            },
+            "distractorFeedback": {
+              "b": "کارلوس قول می‌دهد پیش از کار دیگری تماس بگیرد.",
+              "c": "تحویل گوشی جدید در گفت‌وگو مطرح نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u16.assessment.refund",
+          "exercise": {
+            "id": "en.b1.u16.assessment.refund",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک پاسخ خدمات مشتری دربارهٔ پیگیری بازپرداخت"
+            },
+            "stimulus": "Jenna: I cannot give an exact date, but I’ll email you when the billing team approves the refund.",
+            "prompt": {
+              "fr": "What does Jenna promise to do after the refund is approved?",
+              "fa": "جنا پس از تأیید بازپرداخت قول می‌دهد چه کاری انجام دهد؟"
+            },
+            "options": {
+              "a": "Email Malik.",
+              "b": "Cancel his membership.",
+              "c": "Send him a new gym key."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I’ll email you when the billing team approves the refund.",
+            "feedback": {
+              "fa": "جنا قول می‌دهد پس از تأیید بازپرداخت به مالک ایمیل بزند."
+            },
+            "distractorFeedback": {
+              "b": "هیچ صحبتی از لغو عضویت نشده است.",
+              "c": "در گفت‌وگو ارسال کلید تازه مطرح نمی‌شود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u17",
+      "level": "B1",
+      "titleFr": "Environment and City Life",
+      "titleFa": "محیط زیست و زندگی شهری",
+      "order": 17,
+      "cover": "conversation",
+      "file": "b1/en.b1.u17.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u17.review.recycle-plan",
+          "exercise": {
+            "id": "en.b1.u17.review.recycle-plan",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور بازیافت و شرط محتمل"
+            },
+            "stimulus": "Nina: The paper bin fills up faster than the glass bin.\nMarcus: If we flatten the boxes, we will make room for more paper.",
+            "prompt": {
+              "fr": "What change will make more room in the paper bin?",
+              "fa": "بر اساس موقعیت پاسخ دهید."
+            },
+            "options": {
+              "a": "Flattening the boxes",
+              "b": "Adding more glass",
+              "c": "Moving the collection day"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "If we flatten the boxes, we will make room for more paper.",
+            "feedback": {
+              "fa": "تا کردن جعبه‌ها برای کاغذ فضای بیشتری باز می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "گفت‌وگو نمی‌گوید شیشهٔ بیشتری اضافه کنند.",
+              "c": "تغییر روز جمع‌آوری پیشنهاد نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u17.assessment.commute",
+          "exercise": {
+            "id": "en.b1.u17.assessment.commute",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ارزیابی مقایسهٔ گزینه‌های رفت‌وآمد"
+            },
+            "stimulus": "Jordan: The train is faster than the bus at rush hour.\nPriya: The rental station is closer than the train station.",
+            "prompt": {
+              "fr": "Which option is closer to the travelers?",
+              "fa": "بر اساس موقعیت پاسخ دهید."
+            },
+            "options": {
+              "a": "The bike rental station",
+              "b": "The train station",
+              "c": "The museum entrance"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The rental station is closer than the train station.",
+            "feedback": {
+              "fa": "ایستگاه کرایه از ایستگاه قطار نزدیک‌تر است."
+            },
+            "distractorFeedback": {
+              "b": "مقایسه می‌گوید ایستگاه قطار دورتر است.",
+              "c": "در موقعیت، نزدیکی ورودی موزه مطرح نشده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u18",
+      "level": "B1",
+      "titleFr": "Culture, Food and Customs",
+      "titleFa": "فرهنگ، غذا و رسم‌ها",
+      "order": 18,
+      "cover": "conversation",
+      "file": "b1/en.b1.u18.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u18.review.application",
+          "exercise": {
+            "id": "en.b1.u18.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد نکته‌های این واحد"
+            },
+            "stimulus": "Nora: People usually bring a dish to share, and it is common to label the ingredients.\nLuis: I will write corn salad and list the ingredients underneath.",
+            "prompt": {
+              "fr": "Which sentence describes a usual festival custom?",
+              "fa": "کدام جمله یک رسم معمول جشنواره را بیان می‌کند؟"
+            },
+            "options": {
+              "a": "People usually bring a dish to share.",
+              "b": "The table moves into the hall because of the weather.",
+              "c": "Luis plans to bring tea to dinner."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nora: People usually bring a dish to share, and it is common to label the ingredients.",
+            "feedback": {
+              "fa": "این جمله با usually یک عادت تکرارشونده را توصیف می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "این جمله دربارهٔ تغییر برنامه به‌دلیل هواست، نه رسم جشنواره.",
+              "c": "چای برای شام خانهٔ پریا است، نه جشنواره."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u18.assessment.application",
+          "exercise": {
+            "id": "en.b1.u18.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد نکته‌های این واحد"
+            },
+            "stimulus": "Maya: She said people usually wait for her grandfather before they start eating.\nMaya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "prompt": {
+              "fr": "A guest must leave dinner early. What is a polite choice?",
+              "fa": "مهمانی باید شام را زودتر ترک کند. انتخاب مؤدبانه چیست؟"
+            },
+            "options": {
+              "a": "Tell the host privately and thank them",
+              "b": "Leave without a word",
+              "c": "Ask everyone to stop eating"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Maya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "feedback": {
+              "fa": "مایا توصیه می‌کند مهمان خصوصی به پریا خبر بدهد و پیش از رفتن از میزبان تشکر کند."
+            },
+            "distractorFeedback": {
+              "b": "رفتن بی‌خبر خلاف توصیهٔ مایا است.",
+              "c": "در گفت‌وگو گفته نمی‌شود که غذا خوردن دیگران را متوقف کنند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u19",
+      "level": "B1",
+      "titleFr": "Relationships and Feelings",
+      "titleFa": "روابط و احساسات",
+      "order": 19,
+      "cover": "conversation",
+      "file": "b1/en.b1.u19.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u19.review.apology",
+          "exercise": {
+            "id": "en.b1.u19.review.apology",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک موقعیت و بیان پشیمانی در روابط نزدیک"
+            },
+            "stimulus": "Elena: I explained that the comment made me feel small.\nJordan: I should have waited until we were alone before asking about work.",
+            "prompt": {
+              "fr": "What did Jordan recognize he should have done?",
+              "fa": "جردن پذیرفت بهتر بود چه کاری انجام دهد؟"
+            },
+            "options": {
+              "a": "Wait until they were alone before asking about work.",
+              "b": "Cancel the next family dinner.",
+              "c": "Choose a new job for Elena."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I should have waited until we were alone before asking about work.",
+            "feedback": {
+              "fa": "او پذیرفت بهتر بود تا خلوت شدن صبر می‌کرد و بعد دربارهٔ کار می‌پرسید."
+            },
+            "distractorFeedback": {
+              "b": "جردن قرار نیست شغل النا را انتخاب کند.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u19.assessment.repair",
+          "exercise": {
+            "id": "en.b1.u19.assessment.repair",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک موقعیت و بیان پشیمانی در روابط نزدیک"
+            },
+            "stimulus": "Rosa: I should have made her event a priority.\nBen: Could you ask if she wants help taking the paintings down?\nRosa: I will meet her there after work.",
+            "prompt": {
+              "fr": "Which action is Rosa taking to repair the situation?",
+              "fa": "رزا برای جبران موقعیت چه کاری انجام می‌دهد؟"
+            },
+            "options": {
+              "a": "She will help her sister at the gallery.",
+              "b": "She will ask her sister to cancel the show.",
+              "c": "She will make an excuse and stay home."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I will meet her there after work.",
+            "feedback": {
+              "fa": "رزا بعد از کار برای کمک به خواهرش به گالری می‌رود."
+            },
+            "distractorFeedback": {
+              "b": "رزا قصد بهانه آوردن و ماندن در خانه را ندارد.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "en.b1.u20",
+      "level": "B1",
+      "titleFr": "Planning a Project at Work",
+      "titleFa": "برنامه‌ریزی پروژه در محل کار",
+      "order": 20,
+      "cover": "conversation",
+      "file": "b1/en.b1.u20.json",
+      "reviewQuestions": [
+        {
+          "id": "en.b1.u20.review.application",
+          "exercise": {
+            "id": "en.b1.u20.review.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مرور تعیین مسئولیت و مهلت در برنامهٔ راه‌اندازی"
+            },
+            "stimulus": "Maya: I will ask Nina to send the estimate by two, and I will add that deadline to the task list.\nEli: Then I can review the budget as soon as she sends it. I will finish by four.",
+            "prompt": {
+              "fr": "What is the agreed order of work?",
+              "fa": "ترتیب توافق‌شدهٔ کارها چیست؟"
+            },
+            "options": {
+              "a": "Nina sends the estimate by two, then Eli reviews the budget by four.",
+              "b": "Eli sends the estimate by two, then Nina reviews the design by four.",
+              "c": "Luis sends the budget by two, then Eli tests the page by four."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I will ask Nina to send the estimate by two",
+            "feedback": {
+              "fa": "ابتدا نینا برآورد را تا ساعت دو می‌فرستد و سپس الی بودجه را تا ساعت چهار بررسی می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "نینا مسئول ارسال برآورد است و الی بودجه را بررسی می‌کند؛ بررسی طراحی در این برنامه نیست.",
+              "c": "لوئیس آزمایش تلفن را انجام می‌دهد و مسئول ارسال بودجه نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "en.b1.u20.assessment.application",
+          "exercise": {
+            "id": "en.b1.u20.assessment.application",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "سنجش نتیجه‌گیری از نشانه‌ها و برنامه‌ریزی جایگزین برای اتاق کارگاه"
+            },
+            "stimulus": "Rosa: It must be in use all morning; the training team added four sessions yesterday.\nBen: Then it cannot be free at ten, even though I made our booking first.",
+            "prompt": {
+              "fr": "What does Rosa conclude from the calendar?",
+              "fa": "رازا با توجه به تقویم به چه نتیجه‌ای می‌رسد؟"
+            },
+            "options": {
+              "a": "The large room is probably in use all morning.",
+              "b": "The training sessions have been canceled.",
+              "c": "The small room is definitely unavailable after eleven."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the training team added four sessions yesterday",
+            "feedback": {
+              "fa": "ثبت چهار جلسهٔ آموزشی نشانه‌ای است که رازا بر اساس آن نتیجه می‌گیرد اتاق بزرگ تمام صبح در اختیار آن‌هاست."
+            },
+            "distractorFeedback": {
+              "b": "هیچ‌جا گفته نشده که جلسه‌های آموزشی لغو شده‌اند.",
+              "c": "برعکس، رازا احتمال می‌دهد اتاق کوچک بعد از یازده آزاد باشد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}

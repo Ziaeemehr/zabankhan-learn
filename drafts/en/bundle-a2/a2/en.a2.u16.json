@@ -1,0 +1,693 @@
+{
+  "lessons": [
+    {
+      "id": "en.a2.u16.l1",
+      "targetLanguage": "en",
+      "titleFr": "A Quick Lunch Before a Meeting",
+      "objectiveFr": "Order lunch quickly, ask about an ingredient, and politely correct a mistaken dish.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Jordan",
+          "french": "Hi, we have a reservation for two at noon. I am Jordan Lee.",
+          "persian": "سلام، برای ساعت دوازده برای دو نفر میز رزرو کرده‌ایم. من جردن لی هستم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Rosa",
+          "french": "Welcome, Jordan. I will get you a table by the window. Would you like the lunch menu?",
+          "persian": "خوش آمدید، جردن. میزی کنار پنجره برایتان آماده می‌کنم. منوی ناهار را میل دارید؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Jordan",
+          "french": "Yes, please. My coworker and I would like to order quickly because we have a meeting at one.",
+          "persian": "بله، لطفاً. همکارم و من می‌خواهیم زود سفارش بدهیم، چون ساعت یک جلسه داریم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Rosa",
+          "french": "The soup is ready now, and the turkey sandwich comes with a side salad.",
+          "persian": "سوپ همین حالا آماده است و ساندویچ بوقلمون با یک سالاد کوچک سرو می‌شود."
+        },
+        {
+          "id": "t5",
+          "speaker": "Jordan",
+          "french": "I would like a bowl of soup, please. Is there any cream in it?",
+          "persian": "یک کاسه سوپ می‌خواهم، لطفاً. داخلش خامه هست؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Rosa",
+          "french": "There is a little cream, but I can bring the vegetable soup instead. It has no cream.",
+          "persian": "کمی خامه دارد، اما می‌توانم به جایش سوپ سبزیجات بیاورم. آن خامه ندارد."
+        },
+        {
+          "id": "t7",
+          "speaker": "Jordan",
+          "french": "That would be great. My coworker would like the turkey sandwich, with the dressing on the side.",
+          "persian": "عالی می‌شود. همکارم ساندویچ بوقلمون را با سس سالاد در ظرفی جدا می‌خواهد."
+        },
+        {
+          "id": "t8",
+          "speaker": "Rosa",
+          "french": "Of course. Would you like anything to drink?",
+          "persian": "حتماً. نوشیدنی دیگری میل دارید؟"
+        },
+        {
+          "id": "t9",
+          "speaker": "Jordan",
+          "french": "We would like two glasses of water, please. No ice for me.",
+          "persian": "دو لیوان آب می‌خواهیم، لطفاً. برای من یخ نگذارید."
+        },
+        {
+          "id": "t10",
+          "speaker": "Rosa",
+          "french": "I am sorry, I brought the tomato soup by mistake. I will replace it with the vegetable soup right away.",
+          "persian": "ببخشید، اشتباهی سوپ گوجه‌فرنگی آوردم. همین حالا آن را با سوپ سبزیجات عوض می‌کنم."
+        },
+        {
+          "id": "t11",
+          "speaker": "Jordan",
+          "french": "Thanks for fixing that. Could we have the check when you bring the sandwich? We need to leave soon.",
+          "persian": "ممنون که درستش کردید. وقتی ساندویچ را می‌آورید، ممکن است صورت‌حساب را هم بیاورید؟ باید زود برویم."
+        },
+        {
+          "id": "t12",
+          "speaker": "Rosa",
+          "french": "Certainly. The sandwich and the new soup will be ready in a minute, and I will bring the check too.",
+          "persian": "حتماً. ساندویچ و سوپ تازه تا یک دقیقهٔ دیگر آماده می‌شوند و صورت‌حساب را هم می‌آورم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "meeting",
+          "persian": "جلسه"
+        },
+        {
+          "french": "side salad",
+          "persian": "سالاد همراه غذا"
+        },
+        {
+          "french": "cream",
+          "persian": "خامه"
+        },
+        {
+          "french": "instead",
+          "persian": "به‌جای آن"
+        },
+        {
+          "french": "dressing",
+          "persian": "سس سالاد"
+        },
+        {
+          "french": "replace",
+          "persian": "عوض کردن"
+        },
+        {
+          "french": "right away",
+          "persian": "همین حالا"
+        }
+      ],
+      "usageNoteFa": "برای سفارش مؤدبانه، would like را با اسم به کار ببرید: I would like a bowl of soup. بعد از would، فعل ساده می‌آید؛ نه شکل سوم‌شخص. Soup و water معمولاً غیرقابل‌شمارش‌اند، پس برای شمردن می‌گوییم a bowl of soup و two glasses of water. برای پرسیدن دربارهٔ مقدار کمی از مادهٔ غیرقابل‌شمارش، any در پرسش رایج است.",
+      "questions": [
+        {
+          "id": "en.a2.u16.l1.q1",
+          "exercise": {
+            "id": "en.a2.u16.l1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Jordan: Yes, please. My coworker and I would like to order quickly because we have a meeting at one.\nRosa: The soup is ready now, and the turkey sandwich comes with a side salad.",
+            "prompt": {
+              "fr": "Why do they want to order quickly?",
+              "fa": "چرا آن‌ها می‌خواهند زود سفارش بدهند؟"
+            },
+            "options": {
+              "a": "They have a meeting at one.",
+              "b": "The restaurant is closing.",
+              "c": "Their table is not ready."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "we have a meeting at one",
+            "feedback": {
+              "fa": "جلسهٔ آن‌ها ساعت یک است."
+            },
+            "distractorFeedback": {
+              "b": "They have a meeting at one.",
+              "c": "Rosa آماده بودن سوپ را می‌گوید، نه بسته شدن رستوران را."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l1.q2",
+          "exercise": {
+            "id": "en.a2.u16.l1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Jordan: I would like a bowl of soup, please. Is there any cream in it?\nRosa: There is a little cream, but I can bring the vegetable soup instead. It has no cream.",
+            "prompt": {
+              "fr": "Why does Rosa offer another soup?",
+              "fa": "چرا رزا سوپ دیگری پیشنهاد می‌کند؟"
+            },
+            "options": {
+              "a": "The first soup has cream.",
+              "b": "The first soup is cold.",
+              "c": "The turkey sandwich is not ready."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There is a little cream",
+            "feedback": {
+              "fa": "سوپ اول کمی خامه دارد و سوپ سبزیجات خامه ندارد."
+            },
+            "distractorFeedback": {
+              "b": "سوپ سرد بودنش مطرح نشده است.",
+              "c": "آماده نبودن ساندویچ دلیل پیشنهاد سوپ دیگر نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l1.q3",
+          "exercise": {
+            "id": "en.a2.u16.l1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "We would like two ___ of water, please. No ice for me.",
+            "prompt": {
+              "fr": "Complete Jordan’s order.",
+              "fa": "سفارش جردن را کامل کنید."
+            },
+            "options": {
+              "a": "glasses",
+              "b": "bowls",
+              "c": "slices"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "two ___ of water",
+            "feedback": {
+              "fa": "برای آب از glasses استفاده شده است، چون لیوان‌ها شمردنی‌اند."
+            },
+            "distractorFeedback": {
+              "b": "bowls برای کاسه است و اینجا دربارهٔ آب نوشیدنی صحبت می‌شود.",
+              "c": "slices یعنی برش‌ها و برای لیوان آب مناسب نیست."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l1.q4",
+          "reorder": {
+            "id": "en.a2.u16.l1.q4",
+            "sentence": "Would you like anything to drink?",
+            "tokens": [
+              "like",
+              "anything",
+              "to",
+              "drink?",
+              "Would",
+              "you"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l1.q5",
+          "exercise": {
+            "id": "en.a2.u16.l1.q5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Jordan: Thanks for fixing that. Could we have the check when you bring the sandwich? We need to leave soon.\nRosa: Certainly. The sandwich and the new soup will be ready in a minute, and I will bring the check too.",
+            "prompt": {
+              "fr": "What does Jordan ask Rosa to bring?",
+              "fa": "جردن از رزا می‌خواهد چه چیزی بیاورد؟"
+            },
+            "options": {
+              "a": "The check with the sandwich.",
+              "b": "A second lunch menu.",
+              "c": "A glass of cream."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could we have the check",
+            "feedback": {
+              "fa": "جردن درخواست می‌کند صورت‌حساب را همراه غذا بیاورند."
+            },
+            "distractorFeedback": {
+              "b": "او منوی دیگری نمی‌خواهد.",
+              "c": "خامه بخشی از سفارش او نیست."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.u16.l1.webp",
+      "grammarNoteIds": [
+        "would-like",
+        "countable-uncountable",
+        "could-requests"
+      ],
+      "unitId": "en.a2.u16",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "در سفارش، would like + اسم به کار می‌رود. فعل بعد از would همیشه ساده است؛ فاعل سوم‌شخص هم s نمی‌گیرد. فارسی‌زبان‌ها گاهی به فعل بعد از would شناسه می‌افزایند.",
+          "examplesFr": [
+            "I would like a bowl of soup, please.",
+            "My coworker would like the turkey sandwich."
+          ],
+          "noteId": "would-like"
+        },
+        {
+          "tipFa": "اسم‌هایی مانند soup و water معمولاً غیرقابل‌شمارش‌اند و با عدد مستقیم نمی‌آیند. برای شمردن، ظرف یا واحد می‌آوریم: a bowl of soup و two glasses of water.",
+          "examplesFr": [
+            "a bowl of soup",
+            "two glasses of water"
+          ],
+          "noteId": "countable-uncountable"
+        },
+        {
+          "tipFa": "برای درخواست مؤدبانه از Could we have ...? استفاده کنید. در پرسش با any، ترتیب انگلیسی فعل کمکی و فاعل را حفظ کنید: Is there any cream? نه Is any cream there?",
+          "examplesFr": [
+            "Could we have the check?",
+            "Is there any cream in it?"
+          ],
+          "noteId": "could-requests"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "restaurant",
+        "ordering",
+        "a2"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can order lunch, ask about ingredients, and correct a mistake politely."
+        ],
+        "goals": [
+          "order_lunch",
+          "ask_about_ingredients",
+          "correct_a_mistake_politely"
+        ],
+        "reviewOf": [
+          "en.a2.u15.l2"
+        ],
+        "production": {
+          "promptFr": "Role-play a quick lunch order. Ask about one ingredient and politely request a different dish if needed.",
+          "promptFa": "سفارش یک ناهار سریع را نقش‌آفرینی کنید. دربارهٔ یکی از مواد سؤال کنید و اگر لازم بود مؤدبانه غذای دیگری بخواهید.",
+          "sampleAnswer": "I would like a bowl of soup, please. Is there any cream in it? Could I have the vegetable soup instead?",
+          "checklistFr": [
+            "Use would like to order.",
+            "Ask about an ingredient.",
+            "Make a polite request."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Which soup has no cream?",
+          "options": {
+            "a": "The vegetable soup.",
+            "b": "The tomato soup.",
+            "c": "The turkey soup."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "en.a2.u16.l2",
+      "targetLanguage": "en",
+      "titleFr": "A Mistake on the Check",
+      "objectiveFr": "Politely point out a billing mistake, confirm the correction, and choose a way to pay.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Priya",
+          "french": "Excuse me, could we have the check, please? We are ready to go.",
+          "persian": "ببخشید، ممکن است صورت‌حساب را بیاورید؟ آمادهٔ رفتن هستیم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Evan",
+          "french": "Of course. I will bring it right over. Did you enjoy the meal?",
+          "persian": "حتماً. همین الان آن را می‌آورم. از غذا لذت بردید؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Priya",
+          "french": "Yes, thank you. We would like to pay separately if that is possible.",
+          "persian": "بله، ممنون. اگر ممکن باشد، می‌خواهیم جداگانه پرداخت کنیم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Evan",
+          "french": "That is fine. Here is the check. I have put the two meals on separate lines.",
+          "persian": "اشکالی ندارد. این هم صورت‌حساب. هزینهٔ دو غذا را در دو ردیف جدا نوشته‌ام."
+        },
+        {
+          "id": "t5",
+          "speaker": "Priya",
+          "french": "I think there is a small mistake. We ordered one coffee, but the check shows two coffees.",
+          "persian": "فکر می‌کنم یک اشتباه کوچک هست. ما یک قهوه سفارش دادیم، اما در صورت‌حساب دو قهوه ثبت شده است."
+        },
+        {
+          "id": "t6",
+          "speaker": "Evan",
+          "french": "You are right. I am sorry about that. I will check the order and correct it.",
+          "persian": "حق با شماست. بابتش عذر می‌خواهم. سفارش را بررسی می‌کنم و اصلاحش می‌کنم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Priya",
+          "french": "Thanks. We would also like a little more time to check the total before we pay.",
+          "persian": "ممنون. پیش از پرداخت کمی وقت بیشتر هم می‌خواهیم تا مبلغ کل را بررسی کنیم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Evan",
+          "french": "Certainly. The dessert is not on this check, and I removed the extra coffee.",
+          "persian": "حتماً. دسر در این صورت‌حساب نیست و قهوهٔ اضافه را هم حذف کردم."
+        },
+        {
+          "id": "t9",
+          "speaker": "Priya",
+          "french": "Could I have a copy of the corrected check, please?",
+          "persian": "ممکن است یک نسخه از صورت‌حساب اصلاح‌شده به من بدهید؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Evan",
+          "french": "Here you are. There is one coffee and two meals now. Is everything correct?",
+          "persian": "بفرمایید. حالا یک قهوه و دو غذا ثبت شده است. همه‌چیز درست است؟"
+        },
+        {
+          "id": "t11",
+          "speaker": "Priya",
+          "french": "Yes, it is. We would like to pay by card.",
+          "persian": "بله، درست است. می‌خواهیم با کارت پرداخت کنیم."
+        },
+        {
+          "id": "t12",
+          "speaker": "Evan",
+          "french": "No problem. The card reader is ready. Thank you for telling me about the mistake.",
+          "persian": "حتماً. دستگاه کارت‌خوان آماده است. ممنون که اشتباه را به من گفتید."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "check",
+          "persian": "صورت‌حساب"
+        },
+        {
+          "french": "separately",
+          "persian": "جداگانه"
+        },
+        {
+          "french": "mistake",
+          "persian": "اشتباه"
+        },
+        {
+          "french": "total",
+          "persian": "مبلغ کل"
+        },
+        {
+          "french": "dessert",
+          "persian": "دسر"
+        },
+        {
+          "french": "corrected check",
+          "persian": "صورت‌حساب اصلاح‌شده"
+        },
+        {
+          "french": "card reader",
+          "persian": "دستگاه کارت‌خوان"
+        }
+      ],
+      "usageNoteFa": "برای درخواست مؤدبانه از Could I have ...? یا We would like ... استفاده کنید؛ بعد از would فعل ساده می‌آید. در انگلیسی برخلاف فارسی معمولاً پیش از اسم مفرد قابل‌شمارش به a یا the نیاز است: a copy، the check. برای اسم غیرقابل‌شمارش مانند time می‌گوییم a little time، اما coffee وقتی منظور نوع نوشیدنی است غیرقابل‌شمارش است و هنگام سفارش تعداد، one coffee یعنی یک فنجان قهوه.",
+      "questions": [
+        {
+          "id": "en.a2.u16.l2.q1",
+          "exercise": {
+            "id": "en.a2.u16.l2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Priya: I think there is a small mistake. We ordered one coffee, but the check shows two coffees.\nEvan: You are right. I am sorry about that. I will check the order and correct it.",
+            "prompt": {
+              "fr": "What is the mistake on the check?",
+              "fa": "اشتباه صورت‌حساب چیست؟"
+            },
+            "options": {
+              "a": "It lists two coffees instead of one.",
+              "b": "It lists two desserts.",
+              "c": "It has no meals on it."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "the check shows two coffees",
+            "feedback": {
+              "fa": "در سفارش یک قهوه بوده، اما دو قهوه ثبت شده است."
+            },
+            "distractorFeedback": {
+              "b": "گفت‌وگو نمی‌گوید دو دسر سفارش داده‌اند.",
+              "c": "دو غذا در صورت‌حساب نوشته شده‌اند."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l2.q2",
+          "exercise": {
+            "id": "en.a2.u16.l2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Priya: Yes, thank you. We would like to pay separately if that is possible.\nEvan: That is fine. Here is the check. I have put the two meals on separate lines.",
+            "prompt": {
+              "fr": "How does Priya want to pay?",
+              "fa": "پریا چگونه می‌خواهد پرداخت کند؟"
+            },
+            "options": {
+              "a": "Separately.",
+              "b": "With cash only.",
+              "c": "After ordering dessert."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "pay separately",
+            "feedback": {
+              "fa": "پریا می‌خواهد هزینه‌ها را جداگانه پرداخت کند."
+            },
+            "distractorFeedback": {
+              "b": "در گفت‌وگو دربارهٔ پرداخت نقدی صحبت نشده است.",
+              "c": "دسر سفارش نداده‌اند و زمان پرداخت موضوع دیگری است."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l2.q3",
+          "exercise": {
+            "id": "en.a2.u16.l2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "We would like to pay by ___.",
+            "prompt": {
+              "fr": "Complete Priya’s sentence.",
+              "fa": "جملهٔ پریا را کامل کنید."
+            },
+            "options": {
+              "a": "card",
+              "b": "cash",
+              "c": "check"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "pay by ___",
+            "feedback": {
+              "fa": "پریا پرداخت با کارت را انتخاب می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "او پول نقد را انتخاب نمی‌کند.",
+              "c": "check صورت‌حساب است، نه روش پرداخت در این جمله."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l2.q4",
+          "reorder": {
+            "id": "en.a2.u16.l2.q4",
+            "sentence": "Could I have a copy of the corrected check, please?",
+            "tokens": [
+              "have",
+              "a",
+              "copy",
+              "of",
+              "the",
+              "corrected",
+              "check,",
+              "please?",
+              "Could",
+              "I"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        },
+        {
+          "id": "en.a2.u16.l2.q5",
+          "exercise": {
+            "id": "en.a2.u16.l2.q5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+            },
+            "stimulus": "Evan: Here you are. There is one coffee and two meals now. Is everything correct?\nPriya: Yes, it is. We would like to pay by card.",
+            "prompt": {
+              "fr": "What does Priya do after checking the new bill?",
+              "fa": "پریا پس از بررسی صورت‌حساب تازه چه می‌کند؟"
+            },
+            "options": {
+              "a": "She says it is correct and pays by card.",
+              "b": "She orders two more coffees.",
+              "c": "She asks to remove both meals."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Yes, it is. We would like to pay by card.",
+            "feedback": {
+              "fa": "پریا صورت‌حساب را تأیید می‌کند و پرداخت با کارت را می‌خواهد."
+            },
+            "distractorFeedback": {
+              "b": "او قهوهٔ بیشتری سفارش نمی‌دهد.",
+              "c": "او هزینهٔ غذاها را حذف نمی‌خواهد؛ مبلغ اشتباه قهوه اصلاح شده است."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "cover": "images/en/a2/en.a2.u16.l2.webp",
+      "grammarNoteIds": [
+        "would-like",
+        "could-requests",
+        "countable-uncountable"
+      ],
+      "unitId": "en.a2.u16",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست یا بیان خواسته از would like + اسم استفاده کنید؛ پس از would شکل سادهٔ فعل می‌آید. در پرسش، would پیش از فاعل می‌آید: Would you like ...?",
+          "examplesFr": [
+            "We would like to pay separately.",
+            "We would like to pay by card."
+          ],
+          "noteId": "would-like"
+        },
+        {
+          "tipFa": "در درخواست مؤدبانه، Could I have ...? ترتیب فعل کمکی و فاعل دارد. اسم مفرد قابل‌شمارش معمولاً حرف تعریف می‌خواهد: a copy، the check. فارسی‌زبان‌ها اغلب a/an را جا می‌اندازند.",
+          "examplesFr": [
+            "Could I have a copy of the corrected check?"
+          ],
+          "noteId": "could-requests"
+        },
+        {
+          "tipFa": "coffee معمولاً غیرقابل‌شمارش است، اما در کافه می‌توان گفت one coffee یا two coffees و منظور یک یا دو فنجان است. برای مبلغ کلی از the total استفاده کنید.",
+          "examplesFr": [
+            "We ordered one coffee.",
+            "The check shows two coffees."
+          ],
+          "noteId": "countable-uncountable"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "restaurant",
+        "ordering",
+        "a2"
+      ],
+      "study": {
+        "canDoFr": [
+          "I can politely point out a mistake on a restaurant check and ask to pay by card."
+        ],
+        "goals": [
+          "ask_for_the_check",
+          "explain_a_billing_mistake",
+          "choose_a_payment_method"
+        ],
+        "reviewOf": [
+          "en.a2.u16.l1"
+        ],
+        "production": {
+          "promptFr": "Role-play checking a restaurant bill. Explain one small mistake, ask for a corrected copy, and say how you want to pay.",
+          "promptFa": "بررسی صورت‌حساب رستوران را نقش‌آفرینی کنید. یک اشتباه کوچک را توضیح دهید، نسخهٔ اصلاح‌شده بخواهید و بگویید چگونه می‌خواهید پرداخت کنید.",
+          "sampleAnswer": "Excuse me, I think there is a mistake. We ordered one coffee, but the check shows two. Could I have a corrected copy? We would like to pay by card.",
+          "checklistFr": [
+            "Explain the mistake politely.",
+            "Use a polite request.",
+            "Say how you will pay."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "What does Evan say he will do?",
+          "options": {
+            "a": "Check the order and correct the bill.",
+            "b": "Bring another dessert.",
+            "c": "Ask them to leave."
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

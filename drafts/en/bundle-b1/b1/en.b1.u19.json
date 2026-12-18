@@ -1,0 +1,652 @@
+{
+  "lessons": [
+    {
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Maya",
+          "french": "Did you talk to Jordan after the family dinner?",
+          "persian": "بعد از شام خانوادگی با جردن صحبت کردی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Elena",
+          "french": "Yes. I felt hurt when he joked about my new job in front of everyone.",
+          "persian": "بله. وقتی جردن جلوی همه دربارهٔ کار جدیدم شوخی کرد، ناراحت شدم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Maya",
+          "french": "I can see why. He should have asked if you were comfortable with that joke.",
+          "persian": "می‌فهمم چرا ناراحت شدی. بهتر بود از تو می‌پرسید که با آن شوخی راحت هستی یا نه."
+        },
+        {
+          "id": "t4",
+          "speaker": "Elena",
+          "french": "I could have answered calmly instead of leaving the table.",
+          "persian": "می‌توانستم به‌جای ترک میز، آرام جواب بدهم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Maya",
+          "french": "What happened when you called him yesterday?",
+          "persian": "وقتی دیروز به او زنگ زدی چه اتفاقی افتاد؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Elena",
+          "french": "I explained that the comment made me feel small, especially because I had just started the job.",
+          "persian": "توضیح دادم که آن حرف باعث شد احساس کنم تحقیر شده‌ام، به‌خصوص چون تازه کارم را شروع کرده بودم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Maya",
+          "french": "Did he understand what bothered you?",
+          "persian": "فهمید چه چیزی ناراحتت کرده بود؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Elena",
+          "french": "He did. He said he should have waited until we were alone before asking about work.",
+          "persian": "بله. گفت بهتر بود تا وقتی تنها شویم صبر می‌کرد و بعد دربارهٔ کار می‌پرسید."
+        },
+        {
+          "id": "t9",
+          "speaker": "Maya",
+          "french": "That sounds like a real apology. Did you tell him what you need now?",
+          "persian": "این عذرخواهی واقعی به نظر می‌رسد. به او گفتی حالا چه چیزی از او می‌خواهی؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Elena",
+          "french": "I asked him to listen first and not turn serious news into a joke.",
+          "persian": "از او خواستم اول گوش کند و خبرهای جدی را دستمایهٔ شوخی نکند."
+        },
+        {
+          "id": "t11",
+          "speaker": "Maya",
+          "french": "He said he should have asked me privately before joking. It helped to hear that.",
+          "persian": "گفت بهتر بود پیش از شوخی کردن، خصوصی از من می‌پرسید. شنیدن این حرف برایم دلگرم‌کننده بود."
+        },
+        {
+          "id": "t12",
+          "speaker": "Elena",
+          "french": "He apologized again and offered to check in before the next family dinner. We are meeting for lunch on Saturday.",
+          "persian": "دوباره عذرخواهی کرد و پیشنهاد داد پیش از شام خانوادگی بعدی حالم را بپرسد. شنبه برای ناهار همدیگر را می‌بینیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "hurt",
+          "persian": "ناراحت و آزرده"
+        },
+        {
+          "french": "joke",
+          "persian": "شوخی"
+        },
+        {
+          "french": "comfortable",
+          "persian": "راحت"
+        },
+        {
+          "french": "comment",
+          "persian": "اظهارنظر"
+        },
+        {
+          "french": "apologize",
+          "persian": "عذرخواهی کردن"
+        },
+        {
+          "french": "alone",
+          "persian": "تنها"
+        },
+        {
+          "french": "check in",
+          "persian": "احوال کسی را پرسیدن"
+        }
+      ],
+      "usageNoteFa": "برای پشیمانی از کاری که در گذشته انجام نشده، should have + شکل سوم فعل را به کار ببرید: should have asked. برای کاری که امکان انجامش بود اما انجام نشد، could have + شکل سوم فعل می‌آید. در فارسی این تفاوت همیشه با ساختی جداگانه بیان نمی‌شود؛ بعد از have شکل سادهٔ فعل نیاورید.",
+      "questions": [
+        {
+          "id": "en.b1.u19.l1.q1",
+          "exercise": {
+            "id": "en.b1.u19.l1.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Maya: Did you talk to Jordan after the family dinner?\nElena: Yes. I felt hurt when he joked about my new job in front of everyone.",
+            "prompt": {
+              "fr": "Why did Elena feel hurt?",
+              "fa": "چرا النا ناراحت شد؟"
+            },
+            "options": {
+              "a": "Jordan joked about her new job in front of the family.",
+              "b": "Jordan forgot her birthday.",
+              "c": "Jordan canceled their lunch."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I felt hurt when he joked about my new job in front of everyone.",
+            "feedback": {
+              "fa": "شوخی جردن دربارهٔ کار جدید النا جلوی همه باعث ناراحتی او شد."
+            },
+            "distractorFeedback": {
+              "b": "جردن ناهار را لغو نکرد.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l1.q2",
+          "exercise": {
+            "id": "en.b1.u19.l1.q2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Maya: That sounds like a real apology. Did you tell him what you need now?\nElena: I asked him to listen first and not turn serious news into a joke.",
+            "prompt": {
+              "fr": "What did Elena ask Jordan to do?",
+              "fa": "النا از جردن چه خواست؟"
+            },
+            "options": {
+              "a": "Listen first and not joke about serious news.",
+              "b": "Choose a different job for her.",
+              "c": "Leave the next family dinner early."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I asked him to listen first and not turn serious news into a joke.",
+            "feedback": {
+              "fa": "النا خواست اول به حرفش گوش کند و خبر جدی را به شوخی نگیرد."
+            },
+            "distractorFeedback": {
+              "b": "درخواست او ترک زودهنگام شام بعدی نبود.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l1.q3",
+          "exercise": {
+            "id": "en.b1.u19.l1.q3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Maya: He said he should have asked me privately before joking. It helped to hear that.\nElena: He apologized again and offered to check in before the next family dinner. We are meeting for lunch on Saturday.",
+            "prompt": {
+              "fr": "What will Elena and Jordan do on Saturday?",
+              "fa": "النا و جردن شنبه چه کار خواهند کرد؟"
+            },
+            "options": {
+              "a": "Meet for lunch.",
+              "b": "Go to another book club.",
+              "c": "Look for a new job."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We are meeting for lunch on Saturday.",
+            "feedback": {
+              "fa": "آن‌ها شنبه برای ناهار همدیگر را می‌بینند."
+            },
+            "distractorFeedback": {
+              "b": "آن‌ها دنبال کار تازه نمی‌گردند.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l1.q4",
+          "exercise": {
+            "id": "en.b1.u19.l1.q4",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تکمیل ساخت دستوری با توجه به گفت‌وگو"
+            },
+            "stimulus": "He should have ___ if you were comfortable with that joke.",
+            "prompt": {
+              "fr": "Complete the sentence from the conversation.",
+              "fa": "جمله را با توجه به گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "asked",
+              "b": "tell",
+              "c": "telling"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "He should have ___ if you were comfortable with that joke.",
+            "feedback": {
+              "fa": "بعد از should have شکل سوم فعل می‌آید؛ این شکل در جملهٔ گفت‌وگو به کار رفته است."
+            },
+            "distractorFeedback": {
+              "b": "پس از have باید شکل سوم فعل بیاید.",
+              "c": "پس از have از فعل ing استفاده نمی‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l1.q5",
+          "reorder": {
+            "id": "en.b1.u19.l1.q5",
+            "sentence": "We are meeting for lunch on Saturday.",
+            "tokens": [
+              "are",
+              "for",
+              "on",
+              "We",
+              "meeting",
+              "lunch",
+              "Saturday."
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب جملهٔ پایانی گفت‌وگو بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "B1",
+      "cover": "images/en/b1/en.b1.u19.l1.webp",
+      "grammarNoteIds": [
+        "should-have-could-have"
+      ],
+      "unitId": "en.b1.u19",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای پشیمانی از کاری که در گذشته انجام نشده، should have + شکل سوم فعل را به کار ببرید: should have asked. برای کاری که امکان انجامش بود اما انجام نشد، could have + شکل سوم فعل می‌آید. در فارسی این تفاوت همیشه با ساختی جداگانه بیان نمی‌شود؛ بعد از have شکل سادهٔ فعل نیاورید.",
+          "examplesFr": [
+            "He should have asked if you were comfortable.",
+            "I could have answered calmly."
+          ],
+          "noteId": "should-have-could-have"
+        }
+      ],
+      "resourceTags": [],
+      "study": {
+        "canDoFr": [
+          "I can explain how a disagreement made someone feel, apologize, and discuss what could have gone better."
+        ],
+        "goals": [
+          "share_experiences",
+          "explain_ideas",
+          "respond_naturally"
+        ],
+        "reviewOf": [
+          "en.b1.u18.l1",
+          "en.b1.u18.l2"
+        ],
+        "production": {
+          "promptFr": "Describe a time when a family member made a joke that hurt someone. Explain how they could repair the situation.",
+          "promptFa": "موقعیتی را شرح دهید که شوخی یکی از اعضای خانواده کسی را رنجانده است. توضیح دهید چگونه می‌توانند رابطه را ترمیم کنند.",
+          "sampleAnswer": "My cousin joked about my new job, and I felt hurt. He should have asked first, and I could have explained my feelings calmly.",
+          "checklistFr": [
+            "Explain what happened and how someone felt.",
+            "Use should have or could have for a past choice.",
+            "Suggest a respectful next step."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Why did Elena leave the table?",
+          "options": {
+            "a": "She felt hurt by a joke.",
+            "b": "She had to catch a train.",
+            "c": "She wanted to order lunch."
+          },
+          "correctOptionId": "a"
+        }
+      },
+      "id": "en.b1.u19.l1",
+      "targetLanguage": "en",
+      "titleFr": "Relationships and Feelings — Speaking honestly after a hurtful joke",
+      "objectiveFr": "Explain how a hurtful joke affected a friendship and discuss better choices."
+    },
+    {
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Ben",
+          "french": "You sounded upset after your call with your sister. Is everything okay?",
+          "persian": "بعد از تماس با خواهرت ناراحت به نظر می‌رسیدی. همه‌چیز خوب است؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Rosa",
+          "french": "We argued because I forgot her art show. She had saved me a seat.",
+          "persian": "بحثمان شد چون نمایشگاه هنری‌اش را فراموش کردم. او برایم جا نگه داشته بود."
+        },
+        {
+          "id": "t3",
+          "speaker": "Ben",
+          "french": "You should have put it on your calendar when she told you.",
+          "persian": "وقتی به تو گفته بود، بهتر بود آن را در تقویمت یادداشت می‌کردی."
+        },
+        {
+          "id": "t4",
+          "speaker": "Rosa",
+          "french": "I know. I could have asked her to text me the time, too.",
+          "persian": "می‌دانم. می‌توانستم از او بخواهم ساعت را هم برایم پیامک کند."
+        },
+        {
+          "id": "t5",
+          "speaker": "Ben",
+          "french": "Have you apologized yet?",
+          "persian": "تا حالا عذرخواهی کرده‌ای؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Rosa",
+          "french": "I called this morning. I said I was sorry and that I should have made her event a priority.",
+          "persian": "امروز صبح زنگ زدم. گفتم متأسفم و بهتر بود برنامهٔ او را در اولویت می‌گذاشتم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Ben",
+          "french": "How did she respond?",
+          "persian": "او چه واکنشی نشان داد؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Rosa",
+          "french": "She said she was disappointed, but she appreciated that I called.",
+          "persian": "گفت ناامید شده بود، اما از اینکه زنگ زدم قدردانی کرد."
+        },
+        {
+          "id": "t9",
+          "speaker": "Ben",
+          "french": "Could you ask if she wants help taking the paintings down?",
+          "persian": "می‌توانی بپرسی آیا برای پایین آوردن تابلوها کمک می‌خواهد؟"
+        },
+        {
+          "id": "t10",
+          "speaker": "Rosa",
+          "french": "I did. The gallery closes tomorrow, so I will meet her there after work.",
+          "persian": "پرسیدم. گالری فردا تعطیل می‌شود، پس بعد از کار آنجا می‌بینمش."
+        },
+        {
+          "id": "t11",
+          "speaker": "Ben",
+          "french": "That gives you time to talk while you help.",
+          "persian": "این فرصت را می‌دهد که هنگام کمک کردن با هم حرف بزنید."
+        },
+        {
+          "id": "t12",
+          "speaker": "Rosa",
+          "french": "Yes. I could have made excuses, but I told her the truth. She said we can plan another day together.",
+          "persian": "بله. می‌توانستم بهانه بیاورم، اما حقیقت را به او گفتم. گفت می‌توانیم برای روز دیگری با هم برنامه بگذاریم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "argue",
+          "persian": "بحث کردن"
+        },
+        {
+          "french": "art show",
+          "persian": "نمایشگاه هنری"
+        },
+        {
+          "french": "save a seat",
+          "persian": "جا نگه داشتن"
+        },
+        {
+          "french": "calendar",
+          "persian": "تقویم"
+        },
+        {
+          "french": "disappointed",
+          "persian": "ناامید"
+        },
+        {
+          "french": "gallery",
+          "persian": "گالری"
+        },
+        {
+          "french": "make excuses",
+          "persian": "بهانه آوردن"
+        }
+      ],
+      "usageNoteFa": "برای بیان پشیمانی دربارهٔ گذشته، should have یا could have را همراه شکل سوم فعل بیاورید. should have معمولاً می‌گوید چه کاری بهتر بود انجام شود؛ could have بر امکان انجام آن تأکید می‌کند. فارسی‌زبانان گاهی بعد از have شکل سادهٔ فعل می‌آورند؛ بگویید should have made و could have asked.",
+      "questions": [
+        {
+          "id": "en.b1.u19.l2.q1",
+          "exercise": {
+            "id": "en.b1.u19.l2.q1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Ben: You sounded upset after your call with your sister. Is everything okay?\nRosa: We argued because I forgot her art show. She had saved me a seat.",
+            "prompt": {
+              "fr": "Why were Rosa and her sister upset with each other?",
+              "fa": "چرا رزا و خواهرش از هم ناراحت شدند؟"
+            },
+            "options": {
+              "a": "Rosa forgot her sister’s art show.",
+              "b": "Her sister lost Rosa’s paintings.",
+              "c": "Rosa canceled a family dinner."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We argued because I forgot her art show.",
+            "feedback": {
+              "fa": "رزا نمایشگاه هنری خواهرش را فراموش کرده بود و به همین دلیل بحث کردند."
+            },
+            "distractorFeedback": {
+              "b": "لغو شام خانوادگی مطرح نیست.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l2.q2",
+          "exercise": {
+            "id": "en.b1.u19.l2.q2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Ben: How did she respond?\nRosa: She said she was disappointed, but she appreciated that I called.",
+            "prompt": {
+              "fr": "How did Rosa’s sister respond to the apology?",
+              "fa": "خواهر رزا در پاسخ به عذرخواهی چه واکنشی نشان داد؟"
+            },
+            "options": {
+              "a": "She was disappointed but appreciated the call.",
+              "b": "She asked Rosa to leave the gallery.",
+              "c": "She said she had not saved a seat."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She said she was disappointed, but she appreciated that I called.",
+            "feedback": {
+              "fa": "خواهرش هنوز ناامید بود، اما از تماس رزا قدردانی کرد."
+            },
+            "distractorFeedback": {
+              "b": "خواهرش گفته بود برای رزا جا نگه داشته است.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l2.q3",
+          "exercise": {
+            "id": "en.b1.u19.l2.q3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Ben: Could you ask if she wants help taking the paintings down?\nRosa: I did. The gallery closes tomorrow, so I will meet her there after work.",
+            "prompt": {
+              "fr": "Where will Rosa meet her sister?",
+              "fa": "رزا خواهرش را کجا خواهد دید؟"
+            },
+            "options": {
+              "a": "At the gallery.",
+              "b": "At a train station.",
+              "c": "At Rosa’s office."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I will meet her there after work.",
+            "feedback": {
+              "fa": "رزا بعد از کار خواهرش را در گالری می‌بیند."
+            },
+            "distractorFeedback": {
+              "b": "قرارشان در محل کار رزا نیست.",
+              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l2.q4",
+          "exercise": {
+            "id": "en.b1.u19.l2.q4",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تکمیل ساخت دستوری با توجه به گفت‌وگو"
+            },
+            "stimulus": "I should have ___ her event a priority.",
+            "prompt": {
+              "fr": "Complete the sentence from the conversation.",
+              "fa": "جمله را با توجه به گفت‌وگو کامل کنید."
+            },
+            "options": {
+              "a": "made",
+              "b": "tell",
+              "c": "telling"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I should have ___ her event a priority.",
+            "feedback": {
+              "fa": "بعد از should have شکل سوم فعل می‌آید؛ این شکل در جملهٔ گفت‌وگو به کار رفته است."
+            },
+            "distractorFeedback": {
+              "b": "پس از have باید شکل سوم فعل بیاید.",
+              "c": "پس از have از فعل ing استفاده نمی‌شود."
+            }
+          }
+        },
+        {
+          "id": "en.b1.u19.l2.q5",
+          "reorder": {
+            "id": "en.b1.u19.l2.q5",
+            "sentence": "She said we can plan another day together.",
+            "tokens": [
+              "said",
+              "can",
+              "another",
+              "together.",
+              "She",
+              "we",
+              "plan",
+              "day"
+            ],
+            "prompt": {
+              "fr": "Put the words in order.",
+              "fa": "واژه‌ها را به ترتیب جملهٔ پایانی گفت‌وگو بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "B1",
+      "cover": "images/en/b1/en.b1.u19.l2.webp",
+      "grammarNoteIds": [
+        "should-have-could-have"
+      ],
+      "unitId": "en.b1.u19",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای بیان پشیمانی دربارهٔ گذشته، should have یا could have را همراه شکل سوم فعل بیاورید. should have معمولاً می‌گوید چه کاری بهتر بود انجام شود؛ could have بر امکان انجام آن تأکید می‌کند. فارسی‌زبانان گاهی بعد از have شکل سادهٔ فعل می‌آورند؛ بگویید should have made و could have asked.",
+          "examplesFr": [
+            "I could have asked her to text me the time.",
+            "I should have made her event a priority."
+          ],
+          "noteId": "should-have-could-have"
+        }
+      ],
+      "resourceTags": [],
+      "study": {
+        "canDoFr": [
+          "I can apologize for a mistake, describe someone’s feelings, and suggest how to reconnect."
+        ],
+        "goals": [
+          "share_experiences",
+          "explain_ideas",
+          "respond_naturally"
+        ],
+        "reviewOf": [
+          "en.b1.u19.l1"
+        ],
+        "production": {
+          "promptFr": "Describe a time you forgot an important plan with someone close to you. Explain what you should have done and how you repaired it.",
+          "promptFa": "موقعیتی را شرح دهید که برنامهٔ مهمی را با یکی از نزدیکانتان فراموش کردید. بگویید چه کاری بهتر بود انجام دهید و چگونه جبران کردید.",
+          "sampleAnswer": "I forgot my sister’s art show. I should have put it on my calendar, and I could have asked her to remind me. I apologized and offered to help.",
+          "checklistFr": [
+            "Explain what happened and how someone felt.",
+            "Use should have or could have for a past choice.",
+            "Suggest a respectful next step."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Why did Rosa and her sister argue?",
+          "options": {
+            "a": "Rosa forgot the art show.",
+            "b": "Rosa lost a painting.",
+            "c": "Her sister canceled dinner."
+          },
+          "correctOptionId": "a"
+        }
+      },
+      "id": "en.b1.u19.l2",
+      "targetLanguage": "en",
+      "titleFr": "Relationships and Feelings — Making things right after a missed event",
+      "objectiveFr": "Apologize for forgetting an important family event and suggest a way to reconnect."
+    }
+  ]
+}
