@@ -19,6 +19,7 @@ import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+VIOLATIONS = {}
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUTPUT = ROOT / "images/fr/infographics"
@@ -36,7 +37,7 @@ CSS = """
 }
 body { margin:0; width:1080px; height:1920px; padding:52px 44px 56px; background:#fdfcf8;
   color:#14274b; font:700 32px/1.2 Arial, "Helvetica Neue", system-ui, sans-serif;
-  display:flex; flex-direction:column; gap:24px }
+  display:flex; flex-direction:column; justify-content:space-between; gap:24px }
 [lang=fa] { font-family:Vazirmatn, Arial, system-ui, sans-serif; font-weight:600 }
 bdi { font-family:Arial, system-ui, sans-serif; font-weight:700 }
 p, h1 { margin:0 }
@@ -49,32 +50,33 @@ p, h1 { margin:0 }
 h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap; direction:ltr; color:#14274b }
 .sub { font-size:32px; color:#5a6783; margin-top:4px; text-align:left }
 .card { border-radius:34px; padding:24px 30px; display:flex; flex-direction:column; justify-content:center }
-.dia { background:#e8f0fb; flex:1; padding:30px 28px 26px }
-.dia .stage > * { zoom:var(--z,1.3) }
-.tl .now ~ .x {}
-.dia .stage { flex:1; display:flex; flex-direction:column; justify-content:center; min-height:0 }
+.dia { background:#e8f0fb; flex:0 0 auto; padding:48px 28px 40px }
+.hd { display:flex; flex-direction:column; gap:16px }
+.dia .stage { flex:0 0 auto; padding:0; display:flex; flex-direction:column; justify-content:center; min-height:0 }
 .formula { text-align:center; font-size:52px; font-weight:800; padding-top:14px; border-top:3px solid #c9d7ee;
-  margin-top:10px; white-space:nowrap; direction:ltr }
+  margin-top:20px; white-space:nowrap; direction:ltr }
 .ex { background:#fff3dc; flex:0 0 auto; gap:22px; padding:30px }
-.exi { background:#fff; border-radius:26px; padding:34px 30px; border-left:8px solid #f3d9a6 }
-.exi p:first-child { font-size:45px; line-height:1.25; direction:ltr }
-.exi p+p { font-size:38px; color:#4a5670; margin-top:4px; text-align:right }
+.exi { background:#fff; border-radius:26px; padding:42px 30px; border-left:8px solid #f3d9a6 }
+.exi p:first-child { font-size:44px; line-height:1.25; direction:ltr }
+.exi p+p { font-size:34px; color:#4a5670; margin-top:4px; text-align:right }
 .ex b, .formula b { font-weight:850 }
 .ex .hl, .hl { font-weight:850 }
 .bot { background:#ece7fa; flex:0 0 auto; min-height:230px; padding:22px 32px }
 .cols { display:flex; gap:28px; flex-wrap:wrap }
 .cols > div { flex:1 }
 .cols h3 { margin:0 0 6px; font-size:36px }
-.cols p { font-size:34px; font-weight:600; line-height:1.25; unicode-bidi:plaintext; text-align:left }
+.cols .fa { font-size:30px }
+.cols p { font-size:34px; font-weight:600; line-height:1.25; text-align:left }
+.cols p.fa { text-align:right }
 .note p:first-child { font-size:38px; direction:ltr }
-.note p+p { font-size:34px; color:#4a5670; margin-top:6px; text-align:right }
+.note p+p { font-size:30px; color:#4a5670; margin-top:6px; text-align:right }
 /* timeline */
 .tl { display:flex; align-items:flex-start; direction:ltr; position:relative }
 .trk { position:absolute; left:0; right:0; top:130px; height:120px; border-radius:60px; background:var(--tk) }
 .tl .cell { display:flex; flex-direction:column; align-items:center; text-align:center; min-width:0 }
 .tl .g { height:250px; width:100%; display:flex; flex-direction:column; justify-content:flex-end; position:relative }
-.tl .lab { font-size:36px; font-weight:800; line-height:1.1; position:absolute; bottom:196px; left:50%; transform:translateX(-50%); white-space:nowrap }
-.tl .bar { height:120px; display:flex; align-items:center; justify-content:center; font-size:42px; font-weight:800 }
+.tl .lab { font-size:40px; font-weight:800; line-height:1.1; position:absolute; bottom:196px; left:50%; transform:translateX(-50%); white-space:nowrap }
+.tl .bar { height:120px; display:flex; align-items:center; justify-content:center; font-size:44px; font-weight:800 }
 .tl .bar.f { border-radius:42px 0 0 42px } .tl .bar.l { border-radius:0 42px 42px 0 } .tl .bar.f.l { border-radius:42px }
 .tl .pt { height:120px; position:relative; display:flex; align-items:center; justify-content:center }
 .tl.track .cell { z-index:1 }
@@ -90,58 +92,54 @@ h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap
 .tl .cap-l { border-top:4px solid; width:60%; margin-top:10px; padding-top:8px }
 /* tree */
 .tree { display:flex; flex-direction:column; align-items:center }
-.root { max-width:100%; background:#14274b; color:#fff; border-radius:30px; padding:22px 42px; font-size:56px; font-weight:800; text-align:center }
+.root { max-width:100%; background:#14274b; color:#fff; border-radius:30px; padding:22px 42px; font-size:60px; font-weight:800; text-align:center }
 .stem { width:4px; height:34px; background:#9fb0d0 }
 .kids { display:flex; gap:16px; width:100%; direction:ltr }
 .kid { flex:1; display:flex; flex-direction:column; align-items:center; position:relative; padding-top:34px; min-width:0 }
 .kid::before { content:""; position:absolute; top:0; left:50%; width:4px; height:34px; background:#9fb0d0; margin-left:-2px }
 .kid::after { content:""; position:absolute; top:0; left:-8px; right:-8px; height:4px; background:#9fb0d0 }
 .kid:first-child::after { left:50% } .kid:last-child::after { right:50% } .kid:only-child::after { display:none }
-.leaf { width:100%; flex:0 0 auto; border-radius:26px; padding:46px 14px 48px; text-align:center; display:flex; flex-direction:column; gap:8px; justify-content:center }
-.leaf .cond { font-size:36px; line-height:1.25; color:#14274b }
-.leaf .ans { font-size:66px; font-weight:850; line-height:1 }
+.leaf { width:100%; flex:0 0 auto; border-radius:26px; padding:64px 14px 66px; text-align:center; display:flex; flex-direction:column; gap:8px; justify-content:center }
+.leaf .cond { font-size:34px; line-height:1.25; color:#14274b }
+.leaf .ans { font-size:64px; font-weight:850; line-height:1 }
 /* split */
 .split { display:flex; gap:16px; align-items:stretch; direction:ltr }
-.panel { flex:1; border-radius:28px; padding:50px 18px; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:10px; min-width:0 }
-.panel .big { font-size:62px; font-weight:850; line-height:1.05 }
-.panel .s { font-size:34px; line-height:1.3; color:#14274b }
+.panel { flex:1; border-radius:28px; padding:84px 18px; text-align:center; display:flex; flex-direction:column; justify-content:center; gap:10px; min-width:0 }
+.panel .big { font-size:64px; font-weight:850; line-height:1.05 }
+.panel .s { font-size:40px; line-height:1.3; color:#14274b }
+.panel .s.fa { font-size:34px }
 .mid { align-self:center; width:62px; height:62px; flex:0 0 62px; border-radius:50%; background:#14274b; color:#fff; display:grid; place-items:center; font-size:34px; margin:0 -6px; z-index:1 }
 /* grid */
 .gwrap { display:flex; flex-direction:column; gap:14px; align-items:center }
 .gverb { background:#14274b; color:#fff; border-radius:24px; padding:6px 30px; font-size:40px }
 .grid { display:grid; gap:14px; width:100%; direction:ltr }
-.gc { background:#fff; border-radius:24px; padding:40px 10px; text-align:center }
-.gc small { display:block; font-size:30px; color:#5a6783; font-weight:600 }
-.gc > span { display:block; font-size:54px; font-weight:850; white-space:nowrap }
+.gc { background:#fff; border-radius:24px; padding:38px 10px; text-align:center }
+.gc small { display:block; font-size:32px; color:#5a6783; font-weight:600 }
+.gc > span { display:block; font-size:56px; font-weight:850; white-space:nowrap }
 /* strip */
 .rows { display:flex; flex-direction:column; gap:22px }
-.rl { font-size:32px; color:#5a6783; margin-bottom:10px }
+.rows.tight .sb > b { padding:34px 8px }
+.rl { font-size:34px; color:#5a6783; margin-bottom:10px }
 .strip { display:flex; gap:10px; direction:ltr; align-items:flex-start }
 .sb { flex:auto; text-align:center; min-width:0 }
-.sb > b { display:block; border-radius:20px; padding:44px 8px; font-size:56px; font-weight:850; white-space:nowrap }
-.sb small { display:block; font-size:30px; font-weight:600; margin-top:6px; line-height:1.2; color:#4a5670 }
+.sb > b { display:block; border-radius:20px; padding:66px 8px; font-size:64px; font-weight:850; white-space:nowrap }
+.sb small { display:block; font-size:34px; font-weight:600; margin-top:6px; line-height:1.2; color:#4a5670 }
 /* scale */
 .scale { display:flex; align-items:flex-end; gap:14px; direction:ltr }
 .st { flex:1; text-align:center; min-width:0 }
-.st b { display:flex; align-items:center; justify-content:center; border-radius:22px 22px 0 0; font-size:46px; font-weight:850; padding:0 6px }
-.st small { display:block; font-size:30px; font-weight:600; margin-top:8px; color:#4a5670 }
+.st b { display:flex; align-items:center; justify-content:center; border-radius:22px 22px 0 0; font-size:56px; font-weight:850; padding:0 6px }
+.st small { display:block; font-size:34px; font-weight:600; margin-top:8px; color:#4a5670 }
 .axis { height:8px; background:#14274b; border-radius:4px; margin-top:10px; position:relative }
 .axis::after { content:""; position:absolute; right:-4px; top:-12px; border:16px solid transparent; border-left:26px solid #14274b; border-right:0 }
-.axl { display:flex; justify-content:space-between; font-size:30px; color:#5a6783; margin-top:10px; direction:ltr }
+.axl { display:flex; justify-content:space-between; font-size:34px; color:#5a6783; margin-top:10px; direction:ltr }
 """
 
 JS = """
-const gst = document.querySelector('.stage');
-if (gst.dataset.grow) {
-  const c = gst.firstElementChild, room = gst.clientHeight * 0.92;
-  let g = parseFloat(getComputedStyle(gst).getPropertyValue('--z')) || 1;
-  while (g < 2.1) {
-    c.style.zoom = g + 0.05;
-    if (c.getBoundingClientRect().height > room || document.body.scrollHeight > 1920) { c.style.zoom = g; break; }
-    g += 0.05;
-  }
-  gst.style.setProperty('--z', g);
-}
+const AR = /[\u0600-\u06FF]/;
+const fitText = (el, avail) => {
+  let s = parseFloat(getComputedStyle(el).fontSize);
+  while (s > 30 && el.scrollWidth > avail()) { s -= 1; el.style.fontSize = s + 'px'; }
+};
 for (const el of document.querySelectorAll('[data-fit]')) {
   const inner = document.createElement('span');
   inner.style.cssText = 'display:inline-block;white-space:nowrap';
@@ -152,9 +150,28 @@ for (const el of document.querySelectorAll('[data-fit]')) {
   let s = parseFloat(cs.fontSize);
   while (s > 30 && inner.offsetWidth > avail) { s -= 1; el.style.fontSize = s + 'px'; }
 }
-const stage = document.querySelector('.stage > *');
-let z = parseFloat(getComputedStyle(document.querySelector('.stage')).getPropertyValue('--z')) || 1;
-while (z > 0.6 && document.body.scrollHeight > 1920) { z -= 0.05; stage.style.zoom = z; }
+// French block text must not overflow its box (wrap at spaces only; shrink long words).
+for (const el of document.querySelectorAll('body *')) {
+  if (el.clientWidth > 0 && !AR.test(el.textContent) && el.scrollWidth > el.clientWidth + 1) fitText(el, () => el.clientWidth + 1);
+}
+const viol = [];
+const cards = [...document.querySelectorAll('.card')];
+for (const el of document.querySelectorAll('body *')) {
+  const own = [...el.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('');
+  if (!own.trim()) continue;
+  const fs = parseFloat(getComputedStyle(el).fontSize), r = el.getBoundingClientRect();
+  const tag = (el.className || el.tagName) + ': ' + own.trim().slice(0, 24);
+  if (AR.test(own) && fs > 36) viol.push('persian-size ' + fs + ' ' + tag);
+  if (el.clientWidth > 0 && el.scrollWidth > el.clientWidth + 1) viol.push('overflow-x ' + tag);
+  const card = el.closest('.card');
+  if (card) { const c = card.getBoundingClientRect(); if (r.right > c.right + 1 || r.left < c.left - 1 || r.bottom > c.bottom + 1 || r.top < c.top - 1) viol.push('outside-card ' + tag); }
+  else if (r.right > 1081 || r.bottom > 1921) viol.push('outside-page ' + tag);
+}
+if (document.body.scrollHeight > 1920) viol.push('page-overflow ' + document.body.scrollHeight);
+const out = document.createElement('pre');
+out.id = 'viol'; out.textContent = JSON.stringify(viol);
+out.style.display = 'none';
+document.body.appendChild(out);
 """
 
 
@@ -220,10 +237,10 @@ def split(d):
     out = []
     for n, p in enumerate(d["panels"]):
         r = role(p)
-        sub = f'<div class="s" lang="fa" dir="rtl">{mk(p["fa"])}</div>' if p.get("fa") else ""
+        sub = f'<div class="s fa" lang="fa" dir="rtl">{mk(p["fa"])}</div>' if p.get("fa") else ""
         ex = f'<div class="s" dir="ltr">{mk(p["ex"])}</div>' if p.get("ex") else ""
         out.append(f'<div class="panel" style="{tint(r)}"><div class="big {r}" data-fit>{mk(p["head"])}</div>{ex}{sub}</div>')
-        if n < len(d["panels"]) - 1:
+        if n < len(d["panels"]) - 1 and len(d["panels"]) == 2 and d.get("mid", "≠") in ("≠", "=", "↔"):
             out.append(f'<div class="mid">{mk(d.get("mid", "≠"))}</div>')
     return f'<div class="split">{"".join(out)}</div>'
 
@@ -249,7 +266,7 @@ def strip(d):
         )
         lab = f'<div class="rl" lang="fa" dir="rtl">{mk(row["label"])}</div>' if row.get("label") else ""
         out.append(f'<div>{lab}<div class="strip">{parts}</div></div>')
-    return f'<div class="rows">{"".join(out)}</div>'
+    return f'<div class="rows{" tight" if len(rows) > 1 else ""}">{"".join(out)}</div>'
 
 
 def scale(d):
@@ -267,29 +284,17 @@ def scale(d):
 COMPONENTS = {"timeline": timeline, "tree": tree, "split": split, "grid": grid, "strip": strip, "scale": scale}
 
 
+def trig(text):
+    return ' lang="fa" dir="rtl" class="fa"' if re.search(r"[\u0600-\u06FF]", text) else ' dir="ltr"'
+
+
 def bottom(b):
     if b["type"] == "triggers":
         cols = "".join(
-            f'<div><h3 class="{role(c)}">{mk(c["label"])}</h3><p>{mk(c["items"])}</p></div>' for c in b["cols"]
+            f'<div><h3 class="{role(c)}">{mk(c["label"])}</h3><p{trig(c["items"])}>{mk(c["items"])}</p></div>' for c in b["cols"]
         )
         return f'<div class="card bot"><div class="cols">{cols}</div></div>'
     return f'<div class="card bot note"><p>{mk(b["fr"])}</p>{fa(b["fa"])}</div>'
-
-
-def zoom(d):
-    t = d["type"]
-    if t == "timeline":
-        return 1.12
-    if t == "tree":
-        return 1.45 if len(d["branches"]) <= 2 else 1.25
-    if t == "split":
-        return 1.3 if len(d["panels"]) <= 2 else 1.1
-    if t == "grid":
-        return 1.25
-    if t == "strip":
-        most = max(len(r["parts"]) for r in (d.get("rows") or [{"parts": d["parts"]}]))
-        return 1.0 if most > 4 else 1.2
-    return 1.2
 
 
 def build_html(poster):
@@ -298,10 +303,10 @@ def build_html(poster):
         f'<div class="exi"><p>{mk(e["fr"])}</p>{fa(e["fa"])}</div>' for e in poster["examples"]
     )
     return f"""<!doctype html><html lang="fr"><meta charset="utf-8"><style>{CSS}</style><body>
-<div class="top"><div class="brand"><img src="{(ROOT / "tools/logo.png").as_uri()}" alt="">Zabankhan · <span lang="fa" dir="rtl">زبان‌خوان</span></div>
+<div class="hd"><div class="top"><div class="brand"><img src="{(ROOT / "tools/logo.png").as_uri()}" alt="">Zabankhan · <span lang="fa" dir="rtl">زبان‌خوان</span></div>
 <span class="level">{esc(poster["level"])}</span></div>
-<div class="head"><h1 data-fit>{mk(poster["titleFr"])}</h1>{fa(poster["titleFa"], "sub")}</div>
-<div class="card dia"><div class="stage" style="--z:{d.get("zoom") or zoom(d)}"{" data-grow=1" if d["type"] in ("tree", "split") else ""}>{COMPONENTS[d["type"]](d)}</div><div class="formula" data-fit>{mk(poster["formula"])}</div></div>
+<div class="head"><h1 data-fit>{mk(poster["titleFr"])}</h1>{fa(poster["titleFa"], "sub")}</div></div>
+<div class="card dia"><div class="stage">{COMPONENTS[d["type"]](d)}</div><div class="formula" data-fit>{mk(poster["formula"])}</div></div>
 <div class="card ex">{examples}</div>
 {bottom(poster["bottom"])}
 <script>{JS}</script></body></html>"""
@@ -331,6 +336,13 @@ def render(poster, scratch, destination):
     page = scratch / f'{poster["id"]}.html'
     png = page.with_suffix(".png")
     page.write_text(build_html(poster), encoding="utf-8")
+    dom = subprocess.run([
+        CHROME, "--headless", "--dump-dom", f"--window-size={W},{H}", "--virtual-time-budget=2000",
+        f"--user-data-dir={scratch / 'chrome'}", page.as_uri(),
+    ], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60).stdout.decode()
+    found = re.search(r'<pre id="viol"[^>]*>(.*?)</pre>', dom, re.S)
+    problems = json.loads(html.unescape(found.group(1))) if found else ["check did not run"]
+    VIOLATIONS[poster["id"]] = problems
     subprocess.run([
         CHROME, "--headless", f"--screenshot={png}", f"--window-size={W},{H}",
         "--hide-scrollbars", "--force-device-scale-factor=1", "--virtual-time-budget=2000",
@@ -367,7 +379,7 @@ def main():
                 png = render(p, Path(work), target)
                 if keep:
                     (keep / f'{p["id"]}.png').write_bytes(png.read_bytes())
-                print(target.relative_to(ROOT))
+                print(target.relative_to(ROOT), "VIOLATIONS: " + "; ".join(VIOLATIONS[p["id"]]) if VIOLATIONS[p["id"]] else "ok")
     except subprocess.CalledProcessError as e:
         parser.exit(1, f"{e}\n{(e.stderr or b'').decode(errors='replace')}")
     except (ValueError, KeyError, OSError, subprocess.TimeoutExpired) as e:
