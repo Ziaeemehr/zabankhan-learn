@@ -61,8 +61,8 @@ h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap
 .exi p+p { font-size:38px; color:#4a5670; margin-top:4px; text-align:right }
 .ex b, .formula b { font-weight:850 }
 .ex .hl, .hl { font-weight:850 }
-.bot { background:#ece7fa; flex:0 0 230px; padding:22px 32px }
-.cols { display:flex; gap:28px }
+.bot { background:#ece7fa; flex:0 0 auto; min-height:230px; padding:22px 32px }
+.cols { display:flex; gap:28px; flex-wrap:wrap }
 .cols > div { flex:1 }
 .cols h3 { margin:0 0 6px; font-size:36px }
 .cols p { font-size:34px; font-weight:600; line-height:1.25; unicode-bidi:plaintext; text-align:left }
@@ -131,6 +131,17 @@ h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap
 """
 
 JS = """
+const gst = document.querySelector('.stage');
+if (gst.dataset.grow) {
+  const c = gst.firstElementChild, room = gst.clientHeight * 0.92;
+  let g = parseFloat(getComputedStyle(gst).getPropertyValue('--z')) || 1;
+  while (g < 2.1) {
+    c.style.zoom = g + 0.05;
+    if (c.getBoundingClientRect().height > room || document.body.scrollHeight > 1920) { c.style.zoom = g; break; }
+    g += 0.05;
+  }
+  gst.style.setProperty('--z', g);
+}
 for (const el of document.querySelectorAll('[data-fit]')) {
   const inner = document.createElement('span');
   inner.style.cssText = 'display:inline-block;white-space:nowrap';
@@ -232,7 +243,7 @@ def strip(d):
     out = []
     for row in rows:
         parts = "".join(
-            f'<div class="sb" style="flex:{p.get("w", 1)} 1 0" data-box><b class="{role(p)}" style="{tint(role(p))}" data-fit>{mk(p["t"])}</b>'
+            f'<div class="sb" style="flex:{p.get("w", 1)} 1 0" data-box><b class="{role(p)}" style="{tint(role(p))}" data-fit>{mk(p["t"]).replace("|", "<br>")}</b>'
             + (f'<small lang="fa" dir="rtl">{mk(p["fa"])}</small>' if p.get("fa") else "") + "</div>"
             for p in row["parts"]
         )
@@ -290,7 +301,7 @@ def build_html(poster):
 <div class="top"><div class="brand"><img src="{(ROOT / "tools/logo.png").as_uri()}" alt="">Zabankhan · <span lang="fa" dir="rtl">زبان‌خوان</span></div>
 <span class="level">{esc(poster["level"])}</span></div>
 <div class="head"><h1 data-fit>{mk(poster["titleFr"])}</h1>{fa(poster["titleFa"], "sub")}</div>
-<div class="card dia"><div class="stage" style="--z:{zoom(d)}">{COMPONENTS[d["type"]](d)}</div><div class="formula" data-fit>{mk(poster["formula"])}</div></div>
+<div class="card dia"><div class="stage" style="--z:{d.get("zoom") or zoom(d)}"{" data-grow=1" if d["type"] in ("tree", "split") else ""}>{COMPONENTS[d["type"]](d)}</div><div class="formula" data-fit>{mk(poster["formula"])}</div></div>
 <div class="card ex">{examples}</div>
 {bottom(poster["bottom"])}
 <script>{JS}</script></body></html>"""
