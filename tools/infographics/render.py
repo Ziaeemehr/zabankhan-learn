@@ -18,7 +18,7 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 ORIGINALS = set("""
 articles cause-consequence comparatif-superlatif depuis-pendant-il-y-a
 interrogation negation passe-compose-vs-imparfait phrases-avec-si
-pronoms-cod-coi qui-ou-que y-ou-en
+pronoms-cod-coi qui-ou-que
 """.split())
 
 TEMPLATE = """<!doctype html>
@@ -139,7 +139,7 @@ def validate(posters):
                 or poster_id in seen or poster_id in ORIGINALS):
             raise ValueError(f"Invalid, duplicate or protected poster ID: {poster_id}")
         seen.add(poster_id)
-        if poster["level"] not in {"A1", "A2"} or len(poster["cards"]) not in {3, 4}:
+        if poster["level"] not in {"A1", "A2", "B1"} or len(poster["cards"]) not in {3, 4}:
             raise ValueError(f"Invalid level or card count: {poster_id}")
         for index, card in enumerate(poster["cards"], 1):
             label = f"{poster_id}.cards[{index}]"
