@@ -1,0 +1,461 @@
+[
+  {
+    "id": "verbes-impersonnels",
+    "level": "B1",
+    "titleFr": "Verbes impersonnels",
+    "titleFa": "فعل‌های بی‌شخص",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "Il pleut", "fa": "آب‌وهوا"},
+      {"r": "a", "head": "Il y a", "ex": "Il y a du vent.", "fa": "وجود چیزی"},
+      {"r": "a", "head": "Il faut", "ex": "Il faut partir.", "fa": "لزوم"}
+    ]},
+    "formula": "{a|il} + verbe à la 3ᵉ pers. du singulier",
+    "examples": [
+      {"fr": "{a|Il reste} trois places.", "fa": "سه جا مانده است."},
+      {"fr": "{a|Il est} utile de relire.", "fa": "دوباره خواندن مفید است."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|Il} est + adjectif + de + infinitif", "fa": "این `il` فقط جای فاعل را پر می‌کند."}
+  },
+  {
+    "id": "voix-passive",
+    "level": "B1",
+    "titleFr": "La voix passive",
+    "titleFa": "ساخت جملهٔ مجهول",
+    "diagram": {"type": "strip", "rows": [
+      {"label": "معلوم", "parts": [
+        {"t": "Léa", "r": "c", "fa": "کنندهٔ کار"},
+        {"t": "ouvre", "r": "n"},
+        {"t": "la porte", "r": "a", "fa": "مفعول مستقیم"}
+      ]},
+      {"label": "مجهول", "parts": [
+        {"t": "La porte", "r": "a", "fa": "فاعل"},
+        {"t": "est", "r": "b"},
+        {"t": "ouverte", "r": "b"},
+        {"t": "par Léa", "r": "c", "fa": "کنندهٔ کار"}
+      ]}
+    ]},
+    "formula": "{b|être + part. passé} (+ {c|par + agent})",
+    "examples": [
+      {"fr": "Le pont {b|sera fermé} demain.", "fa": "پل فردا بسته خواهد شد."},
+      {"fr": "La lettre {b|a été signée} {c|par Léa}.", "fa": "لئا نامه را امضا کرد."}
+    ],
+    "bottom": {"type": "note", "fr": "Le COD devient sujet.", "fa": "آوردنِ کنندهٔ کار اختیاری است."}
+  },
+  {
+    "id": "accord-participe-passe",
+    "level": "B1",
+    "titleFr": "Accord du participe passé",
+    "titleFa": "هماهنگی اسم مفعول",
+    "diagram": {"type": "tree", "q": "Avec quoi l’accorder ?", "branches": [
+      {"r": "a", "cond": "با `être` در فعل غیردوضمیره", "ans": "sujet"},
+      {"r": "b", "cond": "با `avoir` و مفعول مستقیم قبل از فعل", "ans": "COD"},
+      {"r": "n", "cond": "با `avoir` در بقیهٔ موارد", "ans": "pas d’accord"}
+    ]},
+    "formula": "Accord → {a|sujet} ou {b|COD placé avant}",
+    "examples": [
+      {"fr": "Elles sont {a|parties} tôt.", "fa": "آن‌ها زود رفتند."},
+      {"fr": "Ces lettres, je les ai {b|écrites}.", "fa": "این نامه‌ها را من نوشتم."}
+    ],
+    "bottom": {"type": "note", "fr": "J’ai écrit ces lettres → je les ai {b|écrites}.", "fa": "جای مفعول مستقیم را ببینید."}
+  },
+  {
+    "id": "conditionnel-passe",
+    "level": "B1",
+    "titleFr": "Le conditionnel passé",
+    "titleFa": "وجه شرطی گذشته",
+    "diagram": {"type": "strip", "rows": [
+      {"parts": [
+        {"t": "J’", "r": "n"},
+        {"t": "aurais", "r": "a", "fa": "فعل کمکی"},
+        {"t": "aimé", "r": "b", "fa": "اسم مفعول"}
+      ]},
+      {"parts": [
+        {"t": "Je", "r": "n"},
+        {"t": "serais", "r": "a", "fa": "فعل کمکی"},
+        {"t": "parti", "r": "b", "fa": "اسم مفعول"}
+      ]}
+    ]},
+    "formula": "{a|Aux. au cond. présent} + {b|part. passé}",
+    "examples": [
+      {"fr": "Tu {a|aurais} {b|pu} prévenir.", "fa": "می‌توانستی خبر بدهی."},
+      {"fr": "{d|Si j’avais su}, je {a|serais} {b|resté}.", "fa": "اگر می‌دانستم، می‌ماندم."}
+    ],
+    "bottom": {"type": "note", "fr": "Regret, reproche, résultat imaginé", "fa": "حسرت، سرزنش یا نتیجهٔ فرضی در گذشته"}
+  },
+  {
+    "id": "conditionnel-present",
+    "level": "B1",
+    "titleFr": "Le conditionnel présent",
+    "titleFa": "وجه شرطی حال",
+    "diagram": {"type": "grid", "verb": "parler", "cols": 3, "cells": [
+      {"p": "je", "f": "parler{a|ais}", "r": "n"},
+      {"p": "tu", "f": "parler{a|ais}", "r": "n"},
+      {"p": "il / elle", "f": "parler{a|ait}", "r": "n"},
+      {"p": "nous", "f": "parler{a|ions}", "r": "n"},
+      {"p": "vous", "f": "parler{a|iez}", "r": "n"},
+      {"p": "ils / elles", "f": "parler{a|aient}", "r": "n"}
+    ]},
+    "formula": "{n|Radical du futur} + {a|term. de l’imparfait}",
+    "examples": [
+      {"fr": "{n|Pourr}{a|iez}-vous répéter ?", "fa": "ممکن است تکرار کنید؟"},
+      {"fr": "Tu {n|devr}{a|ais} dormir plus.", "fa": "بهتر است بیشتر بخوابی."}
+    ],
+    "bottom": {"type": "note", "fr": "Demande polie, souhait, conseil, hypothèse", "fa": "درخواست مؤدبانه، آرزو، توصیه یا نتیجهٔ فرضی"}
+  },
+  {
+    "id": "plus-que-parfait",
+    "level": "B1",
+    "titleFr": "Le plus-que-parfait",
+    "titleFa": "ماضی بعید",
+    "diagram": {"type": "timeline", "items": [
+      {"k": "point", "r": "a", "label": "avait fermé", "w": 3, "fa": "قبلاً بسته بود"},
+      {"k": "point", "r": "b", "label": "suis arrivé", "w": 3, "fa": "بعد رسیدم"},
+      {"k": "now", "r": "n", "label": "maintenant", "w": 185}
+    ]},
+    "formula": "{a|Aux. à l’imparfait + part. passé}",
+    "examples": [
+      {"fr": "Quand je {b|suis arrivé}, le café {a|avait fermé}.", "fa": "وقتی رسیدم، کافه بسته بود."},
+      {"fr": "Il {b|a dit} qu’il {a|était déjà parti}.", "fa": "گفت که پیش از آن رفته بود."}
+    ],
+    "bottom": {"type": "note", "fr": "Auxiliaire : {a|avoir} ou {a|être}", "fa": "کاری که پیش از لحظه‌ای در گذشته انجام شده بود."}
+  },
+  {
+    "id": "absence-article",
+    "level": "B2",
+    "titleFr": "L’absence d’article",
+    "titleFa": "اسم بدون حرف تعریف",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "être", "ex": "être pilote", "fa": "بیان سادهٔ شغل"},
+      {"r": "a", "head": "en / sans", "ex": "en train · sans sel", "fa": "ترکیب‌های رایج"},
+      {"r": "a", "head": "de", "ex": "pas de lait", "fa": "در ساخت منفی"}
+    ]},
+    "formula": "{a|être + métier} · {a|sans + nom}",
+    "examples": [
+      {"fr": "Mon père {a|est boulanger}.", "fa": "پدرم نانواست."},
+      {"fr": "Elle boit son thé {a|sans sucre}.", "fa": "چایش را بدون شکر می‌خورد."}
+    ],
+    "bottom": {"type": "note", "fr": "Quantité et expressions : {a|peu de temps, par hasard}", "fa": "در بعضی عبارت‌های مقدار و ترکیب‌های ثابت هم حرف تعریف نمی‌آید."}
+  },
+  {
+    "id": "accord-du-verbe",
+    "level": "B2",
+    "titleFr": "L’accord du verbe",
+    "titleFa": "هماهنگی فعل و فاعل",
+    "diagram": {"type": "tree", "q": "Quel accord ?", "branches": [
+      {"r": "a", "cond": "tout le monde, chacun, on", "lang": "fr", "ans": "singulier"},
+      {"r": "b", "cond": "la plupart des + nom pluriel", "lang": "fr", "ans": "pluriel"},
+      {"r": "c", "cond": "c’est moi qui…", "lang": "fr", "ans": "1ʳᵉ pers."}
+    ]},
+    "formula": "{n|Sujet} → personne et nombre du verbe",
+    "examples": [
+      {"fr": "Chacun {a|a} sa clé.", "fa": "هرکس کلید خودش را دارد."},
+      {"fr": "C’est moi qui {c|suis} en retard.", "fa": "منم که دیر کرده‌ام."}
+    ],
+    "bottom": {"type": "note", "fr": "Beaucoup de gens {b|attendent}.", "fa": "با `beaucoup de` و اسم جمع، فعل هم جمع است."}
+  },
+  {
+    "id": "comparaison-progressive",
+    "level": "B2",
+    "titleFr": "De plus en plus",
+    "titleFa": "روند، مقایسه و شباهت",
+    "diagram": {"type": "split", "mid": "↔", "panels": [
+      {"r": "a", "head": "Plus", "ex": "de plus en plus chaud", "fa": "روزبه‌روز بیشتر"},
+      {"r": "b", "head": "Moins", "ex": "de moins en moins chaud", "fa": "روزبه‌روز کمتر"}
+    ]},
+    "formula": "{a|Plus} …, {a|plus} / {b|moins} …",
+    "examples": [
+      {"fr": "Il parle {a|de plus en plus} vite.", "fa": "روزبه‌روز تندتر حرف می‌زند."},
+      {"fr": "{a|Plus} je cours, {b|moins} je parle.", "fa": "هرچه بیشتر می‌دوم، کمتر حرف می‌زنم."}
+    ],
+    "bottom": {"type": "note", "fr": "{d|comme si} + imparfait / plus-que-parfait", "fa": "`comme si` یعنی «انگار که»."}
+  },
+  {
+    "id": "condition-sans-si",
+    "level": "B2",
+    "titleFr": "La condition sans « si »",
+    "titleFa": "شرط بدون `si`",
+    "diagram": {"type": "tree", "q": "Quel mode ?", "branches": [
+      {"r": "c", "cond": "à condition que", "lang": "fr", "ans": "subjonctif"},
+      {"r": "c", "cond": "à moins que", "lang": "fr", "ans": "subjonctif"},
+      {"r": "b", "cond": "au cas où", "lang": "fr", "ans": "conditionnel"}
+    ]},
+    "formula": "{d|à moins que} + {c|subjonctif}",
+    "examples": [
+      {"fr": "Viens, {d|à moins que} tu {c|sois} malade.", "fa": "بیا، مگر اینکه مریض باشی."},
+      {"fr": "Prends ça {d|au cas où} tu en {b|aurais} besoin.", "fa": "این را بردار، شاید لازم شود."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "d", "label": "à condition que", "items": "به شرطی که"},
+      {"r": "d", "label": "sinon", "items": "وگرنه"}
+    ]}
+  },
+  {
+    "id": "connecteurs-logiques",
+    "level": "B2",
+    "titleFr": "Les connecteurs logiques",
+    "titleFa": "پیونددهنده‌های منطقی",
+    "diagram": {"type": "grid", "cols": 2, "cells": [
+      {"p": "Ordre", "f": "{a|d’abord}", "r": "n"},
+      {"p": "Ajout", "f": "{a|de plus}", "r": "n"},
+      {"p": "Explication", "f": "{a|en effet}", "r": "n"},
+      {"p": "Contraste", "f": "{a|pourtant}", "r": "n"},
+      {"p": "Conséquence", "f": "{a|donc}", "r": "n"},
+      {"p": "Bilan", "f": "{a|en somme}", "r": "n"}
+    ]},
+    "formula": "{a|Connecteur} + virgule + phrase",
+    "examples": [
+      {"fr": "Il est tard. {a|Pourtant}, il fait jour.", "fa": "دیر شده است. با این حال، هوا روشن است."},
+      {"fr": "Il gèle. {a|Par conséquent}, on roule lentement.", "fa": "یخبندان است. در نتیجه جاده لغزنده است."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "Ordre", "items": "d’abord, ensuite"},
+      {"r": "a", "label": "Conséquence", "items": "donc, par conséquent"}
+    ]}
+  },
+  {
+    "id": "faire-causatif",
+    "level": "B2",
+    "titleFr": "Faire + infinitif",
+    "titleFa": "سبب انجام کاری شدن",
+    "diagram": {"type": "strip", "rows": [
+      {"label": "کسی را به کاری واداشتن", "parts": [
+        {"t": "Je", "r": "n"},
+        {"t": "fais", "r": "a"},
+        {"t": "rire", "r": "b", "fa": "مصدر"},
+        {"t": "Léa", "r": "n"}
+      ]},
+      {"label": "کاری روی خود فاعل", "parts": [
+        {"t": "Léa", "r": "n"},
+        {"t": "se fait", "r": "c"},
+        {"t": "coiffer", "r": "b", "fa": "مصدر"}
+      ]}
+    ]},
+    "formula": "{a|faire} / {c|se faire} + {b|infinitif}",
+    "examples": [
+      {"fr": "Je {a|fais} {b|réparer} mon vélo.", "fa": "دوچرخه‌ام را می‌دهم تعمیر کنند."},
+      {"fr": "Il {c|se fait} {b|raser} chez le barbier.", "fa": "آرایشگر صورتش را اصلاح می‌کند."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|Faire} : provoquer ou faire faire", "fa": "فاعل باعث انجام کار می‌شود یا آن را به دیگری می‌سپارد."}
+  },
+  {
+    "id": "futur-anterieur",
+    "level": "B2",
+    "titleFr": "Le futur antérieur",
+    "titleFa": "آیندهٔ کامل",
+    "diagram": {"type": "timeline", "items": [
+      {"k": "now", "r": "n", "label": "maintenant", "w": 185},
+      {"k": "point", "r": "b", "label": "aurai fini", "w": 3, "fa": "کار تمام شده"},
+      {"k": "point", "r": "c", "label": "arriveras", "w": 3, "fa": "لحظه‌ای در آینده"}
+    ]},
+    "formula": "{b|Aux. au futur simple + part. passé}",
+    "examples": [
+      {"fr": "Quand tu {c|arriveras}, j’{b|aurai fini}.", "fa": "وقتی برسی، کارم را تمام کرده‌ام."},
+      {"fr": "À midi, elles {b|seront déjà parties}.", "fa": "تا ظهر، آن‌ها دیگر رفته‌اند."}
+    ],
+    "bottom": {"type": "note", "fr": "Auxiliaire : {b|avoir} ou {b|être}", "fa": "کار تا لحظه‌ای در آینده تمام شده است."}
+  },
+  {
+    "id": "mise-en-relief",
+    "level": "B2",
+    "titleFr": "La mise en relief",
+    "titleFa": "تأکید بر بخشی از جمله",
+    "diagram": {"type": "tree", "q": "Qu’est-ce qu’on souligne ?", "branches": [
+      {"r": "a", "cond": "فاعل", "ans": "qui"},
+      {"r": "b", "cond": "بخشی دیگر از جمله", "ans": "que"}
+    ]},
+    "formula": "{n|C’est} + élément + {a|qui} / {b|que} …",
+    "examples": [
+      {"fr": "C’est Léa {a|qui} a trouvé la clé.", "fa": "لئا بود که کلید را پیدا کرد."},
+      {"fr": "C’est lundi {b|que} je pars.", "fa": "دوشنبه است که می‌روم."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|Ce qui} compte, c’est le résultat.", "fa": "چیزی که اهمیت دارد نتیجه است."}
+  },
+  {
+    "id": "ne-expletif",
+    "level": "B2",
+    "titleFr": "Le « ne » explétif",
+    "titleFa": "`ne` بدون معنای منفی",
+    "diagram": {"type": "split", "mid": "=", "panels": [
+      {"r": "b", "head": "Avec ne", "ex": "avant qu’il {b|ne} {c|parte}", "fa": "رسمی‌تر"},
+      {"r": "a", "head": "Sans ne", "ex": "avant qu’il {c|parte}", "fa": "همان معنی"}
+    ]},
+    "formula": "avant que + sujet + ({b|ne}) + {c|subjonctif}",
+    "examples": [
+      {"fr": "Pars avant qu’il {b|ne} {c|fasse} nuit.", "fa": "پیش از تاریک شدن هوا برو."},
+      {"fr": "C’est plus loin que je {b|ne} croyais.", "fa": "از آنچه فکر می‌کردم دورتر است."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "c", "label": "Crainte", "items": "avoir peur que, de peur que"},
+      {"r": "c", "label": "Autres cas", "items": "avant que, à moins que"},
+      {"r": "n", "label": "Comparaison", "items": "plus … que, moins … que"}
+    ]}
+  },
+  {
+    "id": "negation-avancee",
+    "level": "B2",
+    "titleFr": "La négation avancée",
+    "titleFa": "نفی و محدود کردن",
+    "diagram": {"type": "split", "panels": [
+      {"r": "d", "head": "ne … ni … ni", "ex": "ni thé ni café", "fa": "نه چای، نه قهوه"},
+      {"r": "b", "head": "ne … que", "ex": "ne lire que ça", "fa": "فقط همین را خواندن"}
+    ]},
+    "formula": "{d|ne … ni … ni} · {b|ne … que} = {b|seulement}",
+    "examples": [
+      {"fr": "Il {d|n’}aime {d|ni} le thé {d|ni} le café.", "fa": "او نه چای دوست دارد نه قهوه."},
+      {"fr": "Elle {b|n’}a {b|que} deux euros.", "fa": "او فقط دو یورو دارد."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "d", "label": "ne … nulle part", "items": "هیچ‌جا"},
+      {"r": "d", "label": "ne … plus jamais", "items": "دیگر هرگز"},
+      {"r": "d", "label": "sans + infinitif", "items": "بدون انجام کاری"}
+    ]}
+  },
+  {
+    "id": "nominalisation",
+    "level": "B2",
+    "titleFr": "La nominalisation",
+    "titleFa": "اسم‌سازی از فعل یا صفت",
+    "diagram": {"type": "strip", "rows": [
+      {"parts": [
+        {"t": "laver", "r": "a", "fa": "فعل"},
+        {"t": "→", "r": "n", "w": 0.3},
+        {"t": "lavage", "r": "b", "fa": "اسم"}
+      ]},
+      {"parts": [
+        {"t": "triste", "r": "c", "fa": "صفت"},
+        {"t": "→", "r": "n", "w": 0.3},
+        {"t": "tristesse", "r": "b", "fa": "اسم"}
+      ]}
+    ]},
+    "formula": "{a|Verbe} / {c|adjectif} → {b|nom}",
+    "examples": [
+      {"fr": "L’{b|augmentation} des prix inquiète.", "fa": "افزایش قیمت‌ها نگران‌کننده است."},
+      {"fr": "La {b|tristesse} de Léa me touche.", "fa": "اندوه لئا متأثرم می‌کند."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "À partir d’un verbe", "items": "-tion, -ment, -age, -ure"},
+      {"r": "c", "label": "À partir d’un adjectif", "items": "-té, -esse, -eur"}
+    ]}
+  },
+  {
+    "id": "participe-present",
+    "level": "B2",
+    "titleFr": "Le participe présent",
+    "titleFa": "صفت فعلی حال",
+    "diagram": {"type": "grid", "verb": "Du présent au participe", "cols": 3, "cells": [
+      {"p": "nous parlons", "f": "parl{a|ant}", "r": "n"},
+      {"p": "nous finissons", "f": "finiss{a|ant}", "r": "n"},
+      {"p": "nous prenons", "f": "pren{a|ant}", "r": "n"}
+    ]},
+    "formula": "Radical de « nous » au présent + {a|-ant}",
+    "examples": [
+      {"fr": "Les élèves {a|parlant} russe sont ici.", "fa": "دانش‌آموزانی که روسی حرف می‌زنند اینجا هستند."},
+      {"fr": "{a|Étant} malade, elle est restée au lit.", "fa": "چون بیمار بود، در رختخواب ماند."}
+    ],
+    "bottom": {"type": "note", "fr": "Invariable et employé sans « en »", "fa": "می‌تواند جای `qui` و فعل بیاید یا علت را برساند."}
+  },
+  {
+    "id": "passe-simple",
+    "level": "B2",
+    "titleFr": "Le passé simple",
+    "titleFa": "گذشتهٔ ساده در روایت",
+    "diagram": {"type": "grid", "verb": "Formes à reconnaître", "cols": 2, "cells": [
+      {"p": "entrer · il", "f": "entr{a|a}", "r": "n"},
+      {"p": "finir · il", "f": "fin{a|it}", "r": "n"},
+      {"p": "lire · il", "f": "l{a|ut}", "r": "n"},
+      {"p": "venir · il", "f": "v{a|int}", "r": "n"}
+    ]},
+    "formula": "Il entr{a|a} ≈ il {b|est entré}",
+    "examples": [
+      {"fr": "Elle {a|ouvrit} la porte et {a|entra}.", "fa": "در را باز کرد و وارد شد."},
+      {"fr": "Ils {a|vinrent} le lendemain.", "fa": "آن‌ها روز بعد آمدند."}
+    ],
+    "bottom": {"type": "note", "fr": "Romans, contes, récits historiques", "fa": "در روایت نوشتاری نقش `passé composé` را دارد."}
+  },
+  {
+    "id": "place-et-sens-adjectif",
+    "level": "B2",
+    "titleFr": "L’adjectif et sa place",
+    "titleFa": "معنی صفت با تغییر جای آن",
+    "diagram": {"type": "split", "panels": [
+      {"r": "a", "head": "Avant", "ex": "mon {a|ancienne} école", "fa": "مدرسهٔ قبلی‌ام"},
+      {"r": "b", "head": "Après", "ex": "une école {b|ancienne}", "fa": "مدرسه‌ای قدیمی"}
+    ]},
+    "formula": "{a|Adj.} + nom ≠ nom + {b|adj.}",
+    "examples": [
+      {"fr": "Il a sa {a|propre} chaise.", "fa": "صندلی خودش را دارد."},
+      {"fr": "Elle met une chemise {b|propre}.", "fa": "پیراهن تمیزی می‌پوشد."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "Souvent avant", "items": "معنای مجازی یا ذهنی"},
+      {"r": "b", "label": "Souvent après", "items": "معنای واقعی یا عینی"}
+    ]}
+  },
+  {
+    "id": "pronoms-doubles",
+    "level": "B2",
+    "titleFr": "Les doubles pronoms",
+    "titleFa": "ترتیب دو ضمیر مفعولی",
+    "diagram": {"type": "strip", "rows": [
+      {"parts": [
+        {"t": "me…", "r": "a", "fa": "`te, se, nous, vous`", "w": 2},
+        {"t": "le…", "r": "b", "fa": "`la, les`"},
+        {"t": "lui…", "r": "c", "fa": "`leur`"},
+        {"t": "y", "r": "n"},
+        {"t": "en", "r": "n"},
+        {"t": "verbe", "r": "n"}
+      ]}
+    ]},
+    "formula": "{a|me…} → {b|le…} → {c|lui…} → {n|y} → {n|en} → verbe",
+    "examples": [
+      {"fr": "Je {a|te} {b|le} prête demain.", "fa": "فردا آن را به تو قرض می‌دهم."},
+      {"fr": "Elle {b|la} {c|lui} montre.", "fa": "آن را به او نشان می‌دهد."}
+    ],
+    "bottom": {"type": "note", "fr": "Il {a|nous} {n|en} parle.", "fa": "دو ضمیرِ پیش از فعل به همین ترتیب می‌آیند."}
+  },
+  {
+    "id": "subjonctif-passe",
+    "level": "B2",
+    "titleFr": "Le subjonctif passé",
+    "titleFa": "ماضی التزامی",
+    "diagram": {"type": "strip", "rows": [
+      {"parts": [
+        {"t": "que", "r": "n"},
+        {"t": "tu", "r": "n"},
+        {"t": "aies", "r": "c", "fa": "فعل کمکی"},
+        {"t": "fini", "r": "b", "fa": "اسم مفعول"}
+      ]},
+      {"parts": [
+        {"t": "que", "r": "n"},
+        {"t": "tu", "r": "n"},
+        {"t": "sois", "r": "c", "fa": "فعل کمکی"},
+        {"t": "venu", "r": "b", "fa": "اسم مفعول"}
+      ]}
+    ]},
+    "formula": "que + {c|aux. au subj. prés.} + {b|part. passé}",
+    "examples": [
+      {"fr": "Je doute qu’il {c|ait} {b|compris}.", "fa": "شک دارم که فهمیده باشد."},
+      {"fr": "Il faut qu’elle {c|soit} {b|rentrée} avant huit heures.", "fa": "باید پیش از ساعت هشت برگشته باشد."}
+    ],
+    "bottom": {"type": "note", "fr": "Action déjà accomplie à un moment donné", "fa": "کار انجام شده یا باید تا مهلتی تمام شده باشد."}
+  },
+  {
+    "id": "subjonctif-vs-indicatif",
+    "level": "B2",
+    "titleFr": "Subjonctif ou indicatif ?",
+    "titleFa": "التزامی یا اخباری؟",
+    "diagram": {"type": "tree", "q": "Quel mode après « que » ?", "branches": [
+      {"r": "a", "cond": "قطعیت یا نظر در جملهٔ مثبت", "ans": "indicatif"},
+      {"r": "c", "cond": "خواسته، احساس، تردید یا لزوم", "ans": "subjonctif"}
+    ]},
+    "formula": "que + {a|indicatif} / {c|subjonctif}",
+    "examples": [
+      {"fr": "Je crois qu’elle {a|est} prête.", "fa": "فکر می‌کنم آماده است."},
+      {"fr": "Je {d|ne} crois {d|pas} qu’elle {c|soit} prête.", "fa": "فکر نمی‌کنم آماده باشد."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "Indicatif", "items": "être certain que, savoir que"},
+      {"r": "c", "label": "Subjonctif", "items": "vouloir que, douter que, il faut que"}
+    ]}
+  }
+]

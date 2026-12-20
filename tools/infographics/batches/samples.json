@@ -1,0 +1,243 @@
+[
+ {
+  "id": "passe-compose-vs-imparfait",
+  "level": "B1",
+  "titleFr": "Passé composé ou imparfait ?",
+  "titleFa": "کدام گذشته؟ زمینه یا رویداد",
+  "diagram": {
+   "type": "timeline",
+   "track": "a",
+   "items": [
+    {
+     "k": "span",
+     "r": "a",
+     "label": "imparfait",
+     "w": 3,
+     "fa": "«اوضاع چطور بود»"
+    },
+    {
+     "k": "point",
+     "r": "b",
+     "label": "",
+     "w": 1,
+     "fa": ""
+    },
+    {
+     "k": "point",
+     "r": "b",
+     "label": "passé composé",
+     "w": 1,
+     "fa": "«چه اتفاقی افتاد»"
+    },
+    {
+     "k": "point",
+     "r": "b",
+     "label": "",
+     "w": 1,
+     "fa": ""
+    }
+   ]
+  },
+  "formula": "{a|Imparfait} + quand + {b|passé composé}",
+  "examples": [
+   {
+    "fr": "Je {a|regardais} la télé quand il {b|est arrivé}.",
+    "fa": "داشتم تلویزیون تماشا می‌کردم که او رسید."
+   },
+   {
+    "fr": "Il {a|faisait} beau, alors nous {b|sommes sortis}.",
+    "fa": "هوا خوب بود، برای همین بیرون رفتیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "r": "a",
+     "label": "Imparfait",
+     "items": "avant, souvent, tous les jours, toujours, pendant que"
+    },
+    {
+     "r": "b",
+     "label": "Passé composé",
+     "items": "hier, soudain, un jour, trois fois, tout à coup"
+    }
+   ]
+  }
+ },
+ {
+  "id": "c-est-vs-il-est",
+  "level": "A2",
+  "titleFr": "C’est ou il est ?",
+  "titleFa": "کدام را بگوییم؟",
+  "diagram": {
+   "type": "tree",
+   "q": "après c’est / il est…",
+   "branches": [
+    {
+     "r": "a",
+     "cond": "اسم با حرف تعریف",
+     "ans": "c’est"
+    },
+    {
+     "r": "b",
+     "cond": "صفت یا شغل بدون حرف تعریف",
+     "ans": "il est"
+    },
+    {
+     "r": "c",
+     "cond": "نظر درباره یک چیز کلی",
+     "ans": "c’est"
+    }
+   ]
+  },
+  "formula": "{a|c’est} + un/le + nom · {b|il est} + adjectif",
+  "examples": [
+   {
+    "fr": "{a|C’est} un médecin.",
+    "fa": "او یک پزشک است."
+   },
+   {
+    "fr": "{b|Il est} médecin.",
+    "fa": "او پزشک است."
+   }
+  ],
+  "bottom": {
+   "type": "note",
+   "fr": "{a|C’est} + déterminant · {b|il est} + profession",
+   "fa": "جزئیات در درس"
+  }
+ },
+ {
+  "id": "qui-ou-que",
+  "level": "A2",
+  "titleFr": "Qui ou que ?",
+  "titleFa": "انتخاب ضمیر موصولی",
+  "diagram": {
+   "type": "tree",
+   "q": "Qu’est-ce qui suit ?",
+   "branches": [
+    {
+     "r": "a",
+     "cond": "بعدش فعل می‌آید",
+     "ans": "qui"
+    },
+    {
+     "r": "b",
+     "cond": "بعدش فاعل می‌آید",
+     "ans": "que"
+    }
+   ]
+  },
+  "formula": "{a|qui} + verbe · {b|que} + sujet + verbe",
+  "examples": [
+   {
+    "fr": "L’homme {a|qui} parle est mon voisin.",
+    "fa": "مردی که حرف می‌زند همسایهٔ من است."
+   },
+   {
+    "fr": "Le film {b|que} je regarde est drôle.",
+    "fa": "فیلمی که می‌بینم بامزه است."
+   }
+  ],
+  "bottom": {
+   "type": "note",
+   "fr": "{b|que} devient {b|qu’} devant une voyelle",
+   "fa": "مثال: `le livre qu’il lit`"
+  }
+ },
+ {
+  "id": "negation",
+  "level": "A1",
+  "titleFr": "La négation",
+  "titleFa": "جملهٔ منفی با ne … pas",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "فعل ساده",
+     "parts": [
+      {
+       "t": "Je",
+       "r": "n",
+       "fa": "فاعل"
+      },
+      {
+       "t": "ne",
+       "r": "d",
+       "fa": "قبل از فعل"
+      },
+      {
+       "t": "parle",
+       "r": "a",
+       "fa": "فعل"
+      },
+      {
+       "t": "pas",
+       "r": "d",
+       "fa": "بعد از فعل"
+      }
+     ]
+    },
+    {
+     "label": "زمان مرکب",
+     "parts": [
+      {
+       "t": "Je",
+       "r": "n"
+      },
+      {
+       "t": "n’",
+       "r": "d"
+      },
+      {
+       "t": "ai",
+       "r": "a",
+       "fa": "کمکی"
+      },
+      {
+       "t": "pas",
+       "r": "d"
+      },
+      {
+       "t": "mangé",
+       "r": "b",
+       "fa": "اسم مفعول"
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "sujet + {d|ne} + verbe + {d|pas}",
+  "examples": [
+   {
+    "fr": "Je {d|ne} parle {d|pas} anglais.",
+    "fa": "من انگلیسی حرف نمی‌زنم."
+   },
+   {
+    "fr": "Il {d|n’}a {d|pas} mangé.",
+    "fa": "او نخورده است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "r": "d",
+     "label": "ne … jamais",
+     "items": "هرگز"
+    },
+    {
+     "r": "d",
+     "label": "ne … rien",
+     "items": "هیچ چیز"
+    },
+    {
+     "r": "d",
+     "label": "ne … personne",
+     "items": "هیچ‌کس"
+    }
+   ]
+  }
+ }
+]

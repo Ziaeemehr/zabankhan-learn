@@ -1,0 +1,450 @@
+[
+  {
+    "id": "indefinis",
+    "level": "A2",
+    "titleFr": "Les indéfinis",
+    "titleFa": "کسی، چیزی، هر و هیچ",
+    "diagram": {"type": "split", "panels": [
+      {"r": "a", "head": "quelqu’un", "ex": "quelque chose", "fa": "کسی یا چیزی"},
+      {"r": "b", "head": "chaque", "ex": "chaque jour", "fa": "هر، یکی‌یکی"},
+      {"r": "d", "head": "aucun", "ex": "aucune réponse", "fa": "حتی یکی هم نه"}
+    ]},
+    "formula": "{b|chaque} / {d|aucun(e)} + nom singulier",
+    "examples": [
+      {"fr": "{a|Quelqu’un} a laissé un message.", "fa": "کسی پیام گذاشته است."},
+      {"fr": "Je {d|n’}ai reçu {d|aucune} lettre.", "fa": "هیچ نامه‌ای دریافت نکرده‌ام."}
+    ],
+    "bottom": {"type": "note", "fr": "{b|Chaque} siège est libre. {b|Chacun} peut s’asseoir.", "fa": "بعد از `chaque` اسم می‌آید. `chacun` یعنی «هرکس»."}
+  },
+  {
+    "id": "tout",
+    "level": "A2",
+    "titleFr": "Tout, toute, tous, toutes",
+    "titleFa": "همهٔ، تمامِ، همه‌چیز",
+    "diagram": {"type": "grid", "verb": "Tout devant un nom", "cols": 2, "cells": [
+      {"p": "masculin singulier", "f": "{a|tout} le mois", "r": "n"},
+      {"p": "féminin singulier", "f": "{a|toute} la nuit", "r": "n"},
+      {"p": "masculin pluriel", "f": "{a|tous} les mois", "r": "n"},
+      {"p": "féminin pluriel", "f": "{a|toutes} les nuits", "r": "n"}
+    ]},
+    "formula": "{a|tout, toute, tous, toutes} + dét. + nom",
+    "examples": [
+      {"fr": "{a|Toutes} mes amies sont là.", "fa": "همهٔ دوستانم اینجا هستند."},
+      {"fr": "{b|Tout} est rangé.", "fa": "همه‌چیز مرتب شده است."}
+    ],
+    "bottom": {"type": "note", "fr": "Sans nom : {b|Tout} va bien. Ils sont {b|tous} là.", "fa": "بدون اسم، `tout` یعنی «همه‌چیز» و `tous` یعنی «همه»."}
+  },
+  {
+    "id": "bon-vs-bien",
+    "level": "A2",
+    "titleFr": "Bon ou bien ?",
+    "titleFa": "فرق صفت و قید",
+    "diagram": {"type": "split", "panels": [
+      {"r": "a", "head": "bon", "ex": "bon, bonne, bons, bonnes", "fa": "اسم را توصیف می‌کند"},
+      {"r": "b", "head": "bien", "ex": "bien jouer", "fa": "فعل را توصیف می‌کند"}
+    ]},
+    "formula": "{a|bon} + nom · verbe + {b|bien}",
+    "examples": [
+      {"fr": "C’est une {a|bonne} idée.", "fa": "فکر خوبی است."},
+      {"fr": "Tu dessines très {b|bien}.", "fa": "خیلی خوب نقاشی می‌کشی."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "Adjectifs", "items": "bon, mauvais, meilleur"},
+      {"r": "b", "label": "Adverbes", "items": "bien, mal, mieux"}
+    ]}
+  },
+  {
+    "id": "c-est-vs-il-est",
+    "level": "A2",
+    "titleFr": "C’est ou il est ?",
+    "titleFa": "معرفی یا توصیف؟",
+    "diagram": {"type": "tree", "q": "Qu’est-ce qui suit ?", "branches": [
+      {"r": "a", "cond": "اسم با حرف تعریف یا اسم خاص", "ans": "c’est"},
+      {"r": "b", "cond": "صفت یا شغل بدون حرف تعریف", "ans": "il / elle est"}
+    ]},
+    "formula": "{a|c’est} + dét. + nom · {b|il est} + adjectif",
+    "examples": [
+      {"fr": "{a|C’est} ma voisine.", "fa": "این همسایهٔ من است."},
+      {"fr": "{b|Elle est} architecte.", "fa": "او معمار است."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|C’est} Nadia. {b|Elle est} marocaine.", "fa": "اسم خاص برای معرفی، صفت ملیت برای توصیف"}
+  },
+  {
+    "id": "deja-encore-toujours",
+    "level": "A2",
+    "titleFr": "Déjà, encore, toujours",
+    "titleFa": "تا حالا، هنوز، همیشه",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "déjà", "ex": "↔ {d|pas encore}", "fa": "تا حالا ↔ هنوز نه"},
+      {"r": "b", "head": "encore", "ex": "↔ {d|ne … plus}", "fa": "هنوز ↔ دیگر نه"},
+      {"r": "c", "head": "toujours", "ex": "↔ {d|ne … jamais}", "fa": "همیشه ↔ هرگز"}
+    ]},
+    "formula": "verbe + {a|déjà} / {b|encore} / {c|toujours}",
+    "examples": [
+      {"fr": "Tu as {a|déjà} payé ? — Non, {d|pas encore}.", "fa": "تا حالا پولش را داده‌ای؟ — نه، هنوز نه."},
+      {"fr": "Ce café est {b|encore} ouvert.", "fa": "این کافه هنوز باز است."}
+    ],
+    "bottom": {"type": "note", "fr": "Il dort {c|toujours} ? (= {b|encore})", "fa": "`toujours` می‌تواند معنی «هنوز» هم بدهد."}
+  },
+  {
+    "id": "savoir-vs-connaitre",
+    "level": "A2",
+    "titleFr": "Savoir ou connaître ?",
+    "titleFa": "دانستن یا شناختن؟",
+    "diagram": {"type": "tree", "q": "Qu’est-ce qu’on sait ou connaît ?", "branches": [
+      {"r": "a", "cond": "مهارت یا اطلاعات", "ans": "savoir"},
+      {"r": "b", "cond": "آشنایی با شخص، جا یا چیز", "ans": "connaître"}
+    ]},
+    "formula": "{a|savoir} + infinitif · {b|connaître} + nom",
+    "examples": [
+      {"fr": "Lina {a|sait} conduire.", "fa": "لینا رانندگی بلد است."},
+      {"fr": "Tu {b|connais} ce quartier ?", "fa": "این محله را می‌شناسی؟"}
+    ],
+    "bottom": {"type": "note", "fr": "Je {a|sais} où il vit. Je le {b|connais}.", "fa": "بعد از `savoir` جمله هم می‌آید و مفعولِ `connaître` می‌تواند ضمیر باشد."}
+  },
+  {
+    "id": "pronoms-possessifs",
+    "level": "A2",
+    "titleFr": "Les pronoms possessifs",
+    "titleFa": "مال من، مال تو، مال او",
+    "diagram": {"type": "grid", "verb": "À toi", "cols": 2, "cells": [
+      {"p": "ton stylo", "f": "le {a|tien}", "r": "n"},
+      {"p": "ta veste", "f": "la {a|tienne}", "r": "n"},
+      {"p": "tes stylos", "f": "les {a|tiens}", "r": "n"},
+      {"p": "tes vestes", "f": "les {a|tiennes}", "r": "n"}
+    ]},
+    "formula": "ton stylo → le {a|tien}",
+    "examples": [
+      {"fr": "Voici mon sac. Où est {a|le tien} ?", "fa": "این کیف من است. مال تو کجاست؟"},
+      {"fr": "J’ai mes clés. Léo cherche {a|les siennes}.", "fa": "کلیدهایم پیش من است. لئو دنبال کلیدهای خودش می‌گردد."}
+    ],
+    "bottom": {"type": "note", "fr": "Le mien, le tien, le sien, le nôtre, le vôtre, le leur", "fa": "ضمیر با اسمِ حذف‌شده در جنس و شمار هماهنگ است."}
+  },
+  {
+    "id": "passe-recent",
+    "level": "A2",
+    "titleFr": "Le passé récent",
+    "titleFa": "کاری که همین الان تمام شد",
+    "diagram": {"type": "timeline", "items": [
+      {"k": "span", "r": "a", "label": "en train de lire", "w": 3, "fa": "خواندن در جریان بود"},
+      {"k": "point", "r": "b", "label": "fin de la lecture", "w": 2, "fa": "خواندن تمام شد"},
+      {"k": "now", "r": "n", "label": "maintenant", "w": 180, "fa": "تازه تمام شده"}
+    ]},
+    "formula": "{b|venir de} + infinitif",
+    "examples": [
+      {"fr": "Je {b|viens de fermer} la porte.", "fa": "همین الان در را بستم."},
+      {"fr": "Lina {a|est en train de lire}.", "fa": "لینا دارد کتاب می‌خواند."}
+    ],
+    "bottom": {"type": "note", "fr": "En cours : {a|être en train de} + infinitif.", "fa": "در این دو ساخت، `venir` و `être` را در زمان حال صرف کنید."}
+  },
+  {
+    "id": "amener-apporter",
+    "level": "B1",
+    "titleFr": "Amener ou apporter ?",
+    "titleFa": "آوردن و با خود بردن",
+    "diagram": {"type": "grid", "cols": 2, "cells": [
+      {"p": "personne · destination", "f": "{a|a}mener", "r": "n"},
+      {"p": "objet · destination", "f": "{a|ap}porter", "r": "n"},
+      {"p": "personne · avec soi", "f": "{b|em}mener", "r": "n"},
+      {"p": "objet · avec soi", "f": "{b|em}porter", "r": "n"}
+    ]},
+    "formula": "{a|amener} qqn · {a|apporter} qqch",
+    "examples": [
+      {"fr": "J’{a|amène} Léa à la fête.", "fa": "لئا را به مهمانی می‌آورم."},
+      {"fr": "J’{b|emporte} mon sac.", "fa": "کیفم را با خودم می‌برم."}
+    ],
+    "bottom": {"type": "note", "fr": "Un animal : {a|amener} ou {b|emmener}.", "fa": "برای حیوان هم مثل آدم از فعل‌های خانوادهٔ `mener` استفاده کنید."}
+  },
+  {
+    "id": "an-vs-annee",
+    "level": "B1",
+    "titleFr": "An ou année ?",
+    "titleFa": "شمارش زمان یا توصیف آن؟",
+    "diagram": {"type": "split", "panels": [
+      {"r": "a", "head": "an", "ex": "deux ans", "fa": "شمردن واحد زمان"},
+      {"r": "b", "head": "année", "ex": "une année difficile", "fa": "توصیف آن مدت"}
+    ]},
+    "formula": "nombre + {a|ans} · {b|année} + adjectif",
+    "examples": [
+      {"fr": "J’habite ici depuis cinq {a|ans}.", "fa": "پنج سال است اینجا زندگی می‌کنم."},
+      {"fr": "On a passé une belle {b|année}.", "fa": "سال خوبی را گذراندیم."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|jour, matin, soir} · {b|journée, matinée, soirée}", "fa": "همین تفاوت را در «روز»، «صبح» و «شب» هم می‌بینیم."}
+  },
+  {
+    "id": "en-vs-dans",
+    "level": "B1",
+    "titleFr": "En ou dans ?",
+    "titleFa": "در چند دقیقه یا چند دقیقهٔ دیگر؟",
+    "diagram": {"type": "timeline", "items": [
+      {"k": "span", "r": "a", "label": "en dix minutes", "w": 3, "fa": "مدت انجام یک کار"},
+      {"k": "now", "r": "n", "label": "maintenant", "w": 175, "fa": "الان"},
+      {"k": "point", "r": "b", "label": "dans dix minutes", "w": 3, "fa": "زمان رویداد بعدی"}
+    ]},
+    "formula": "{a|en} + durée nécessaire · {b|dans} + délai",
+    "examples": [
+      {"fr": "J’ai fait le trajet {a|en} vingt minutes.", "fa": "مسیر را در بیست دقیقه طی کردم."},
+      {"fr": "On se voit {b|dans} vingt minutes.", "fa": "بیست دقیقهٔ دیگر همدیگر را می‌بینیم."}
+    ],
+    "bottom": {"type": "note", "fr": "Lieu : {a|en} Italie · {b|dans} mon sac", "fa": "برای داخلِ جای مشخص: `dans` + اسم با حرف تعریف یا صفت ملکی."}
+  },
+  {
+    "id": "verbes-deux-prepositions",
+    "level": "B1",
+    "titleFr": "Un verbe, deux sens",
+    "titleFa": "تغییر معنی با حرف اضافه",
+    "diagram": {"type": "grid", "cols": 2, "cells": [
+      {"p": "Une pensée", "f": "penser {a|à}", "r": "n"},
+      {"p": "Un avis", "f": "penser {b|de}", "r": "n"},
+      {"p": "Un jeu", "f": "jouer {a|à}", "r": "n"},
+      {"p": "Un instrument", "f": "jouer {b|de}", "r": "n"},
+      {"p": "Une absence ressentie", "f": "manquer {a|à}", "r": "n"},
+      {"p": "Un manque", "f": "manquer {b|de}", "r": "n"}
+    ]},
+    "formula": "verbe + {a|à} / {b|de} + nom",
+    "examples": [
+      {"fr": "Léo joue {a|au} foot et {b|du} violon.", "fa": "لئو فوتبال بازی می‌کند و ویولن می‌زند."},
+      {"fr": "Léo manque {b|de} temps.", "fa": "لئو وقت کم دارد."}
+    ],
+    "bottom": {"type": "note", "fr": "Tu manques {a|à} Léa.", "fa": "لئا دلش برایت تنگ شده است."}
+  },
+  {
+    "id": "ce-qui-ce-que",
+    "level": "B1",
+    "titleFr": "Ce qui, ce que, ce dont",
+    "titleFa": "سه شکل «آنچه»",
+    "diagram": {"type": "tree", "q": "Quel rôle dans la phrase ?", "branches": [
+      {"r": "a", "cond": "فاعل", "ans": "ce qui"},
+      {"r": "b", "cond": "مفعول مستقیم", "ans": "ce que"},
+      {"r": "c", "cond": "متمم با `de`", "ans": "ce dont"}
+    ]},
+    "formula": "{a|ce qui} + verbe · {b|ce que} + sujet + verbe",
+    "examples": [
+      {"fr": "Voilà {a|ce qui} m’inquiète.", "fa": "این همان چیزی است که نگرانم می‌کند."},
+      {"fr": "Montre-moi {b|ce que} tu as acheté.", "fa": "نشانم بده چه خریده‌ای."}
+    ],
+    "bottom": {"type": "note", "fr": "J’ai trouvé {c|ce dont} j’avais besoin.", "fa": "با فعلِ دارای `de`، مثل `avoir besoin de`، از `ce dont` استفاده کنید."}
+  },
+  {
+    "id": "relatifs-composes",
+    "level": "B1",
+    "titleFr": "Les relatifs composés",
+    "titleFa": "ضمیر موصولی بعد از حرف اضافه",
+    "diagram": {"type": "grid", "verb": "Avec / à", "cols": 2, "cells": [
+      {"p": "avec · masculin singulier", "f": "avec {a|lequel}", "r": "n"},
+      {"p": "à · masculin singulier", "f": "{b|auquel}", "r": "n"},
+      {"p": "avec · féminin singulier", "f": "avec {a|laquelle}", "r": "n"},
+      {"p": "à · féminin singulier", "f": "à {b|laquelle}", "r": "n"},
+      {"p": "avec · pluriel", "f": "avec {a|lesquels / lesquelles}", "r": "n"},
+      {"p": "à · pluriel", "f": "{b|auxquels / auxquelles}", "r": "n"}
+    ]},
+    "formula": "nom + préposition + {a|lequel}",
+    "examples": [
+      {"fr": "Voici la clé {a|avec laquelle} j’ouvre la porte.", "fa": "این کلیدی است که با آن در را باز می‌کنم."},
+      {"fr": "C’est le concours {b|auquel} je participe.", "fa": "این مسابقه‌ای است که در آن شرکت می‌کنم."}
+    ],
+    "bottom": {"type": "note", "fr": "Près de + lequel → près {c|duquel}", "fa": "با `de` ساده معمولاً `dont` می‌آید."}
+  },
+  {
+    "id": "avant-que",
+    "level": "B1",
+    "titleFr": "Avant que ou avant de ?",
+    "titleFa": "دو راه برای گفتن «پیش از»",
+    "diagram": {"type": "tree", "q": "Les deux sujets sont-ils les mêmes ?", "branches": [
+      {"r": "a", "cond": "بله، مصدر", "ans": "avant de"},
+      {"r": "c", "cond": "نه، وجه التزامی", "ans": "avant que"}
+    ]},
+    "formula": "{c|avant que} + sujet + {c|subjonctif}",
+    "examples": [
+      {"fr": "Lis le contrat {a|avant de signer}.", "fa": "پیش از امضا قرارداد را بخوان."},
+      {"fr": "Sors {c|avant que} la nuit {c|tombe}.", "fa": "پیش از اینکه هوا تاریک شود، بیرون برو."}
+    ],
+    "bottom": {"type": "note", "fr": "{b|Après avoir signé}, elle est partie.", "fa": "برای کارِ انجام‌شده با همان فاعل: `après` + مصدر گذشته."}
+  },
+  {
+    "id": "bien-que",
+    "level": "B1",
+    "titleFr": "Bien que",
+    "titleFa": "بیان «با اینکه» و «هرچند»",
+    "diagram": {"type": "strip", "rows": [
+      {"parts": [
+        {"t": "Bien qu’", "r": "a", "fa": "با اینکه"},
+        {"t": "il", "r": "n", "fa": "فاعل"},
+        {"t": "fasse", "r": "c", "fa": "فعل التزامی"},
+        {"t": "froid", "r": "n"},
+        {"t": "on sort", "r": "b", "fa": "کار اصلی"}
+      ]}
+    ]},
+    "formula": "{a|bien que} + sujet + {c|subjonctif}",
+    "examples": [
+      {"fr": "On joue {a|bien qu’}il {c|pleuve}.", "fa": "با اینکه باران می‌بارد، بازی می‌کنیم."},
+      {"fr": "{a|Bien qu’}elle {c|soit} malade, elle sourit.", "fa": "با اینکه مریض است، لبخند می‌زند."}
+    ],
+    "bottom": {"type": "note", "fr": "Un fait réel peut suivre {a|bien que}.", "fa": "حتی برای بیان یک واقعیت هم فعل التزامی می‌آید."}
+  },
+  {
+    "id": "conjonctions-de-temps",
+    "level": "B1",
+    "titleFr": "Les conjonctions de temps",
+    "titleFa": "پیوندهای زمانی و وجه فعل",
+    "diagram": {"type": "timeline", "items": [
+      {"k": "span", "r": "a", "label": "pendant que", "w": 3, "fa": "هم‌زمان با کار دیگر"},
+      {"k": "point", "r": "a", "label": "dès que", "w": 2, "fa": "به‌محض اینکه"},
+      {"k": "point", "r": "c", "label": "jusqu’à ce que", "w": 3, "fa": "تا وقتی که"}
+    ]},
+    "formula": "{a|quand} + indicatif · {c|avant que} + subj.",
+    "examples": [
+      {"fr": "{a|Dès que} tu {a|arriveras}, appelle-moi.", "fa": "به محض اینکه رسیدی، به من زنگ بزن."},
+      {"fr": "Reste ici {c|jusqu’à ce qu’}il {c|revienne}.", "fa": "همین‌جا بمان تا او برگردد."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "a", "label": "Indicatif", "items": "quand, pendant que, dès que, depuis que"},
+      {"r": "c", "label": "Subjonctif", "items": "avant que, jusqu’à ce que"}
+    ]}
+  },
+  {
+    "id": "discours-indirect",
+    "level": "B1",
+    "titleFr": "Le discours indirect",
+    "titleFa": "نقل حرف، سؤال یا دستور",
+    "diagram": {"type": "tree", "q": "Qu’est-ce qu’on rapporte ?", "branches": [
+      {"r": "a", "cond": "جملهٔ خبری", "ans": "que"},
+      {"r": "b", "cond": "سؤال بله یا خیر", "ans": "si"},
+      {"r": "c", "cond": "دستور", "ans": "de + infinitif"}
+    ]},
+    "formula": "dire {a|que}… · demander {b|si}… · dire {c|de}…",
+    "examples": [
+      {"fr": "Il a dit {a|qu’}il {a|était} prêt.", "fa": "گفت آماده است."},
+      {"fr": "Elle demande {b|si} tu viens.", "fa": "می‌پرسد که آیا می‌آیی."}
+    ],
+    "bottom": {"type": "note", "fr": "Elle demande {b|ce qui} change, {b|ce que} tu fais.", "fa": "اگر فعل نقل در گذشته باشد، زمان فعلِ بعدی معمولاً یک پله عقب می‌رود."}
+  },
+  {
+    "id": "gerondif",
+    "level": "B1",
+    "titleFr": "Le gérondif",
+    "titleFa": "هم‌زمانی یا شیوهٔ انجام کار",
+    "diagram": {"type": "strip", "rows": [
+      {"label": "حال با `nous`", "parts": [
+        {"t": "nous", "r": "n"}, {"t": "parl-", "r": "a", "fa": "بن"}, {"t": "-ons", "r": "n"}
+      ]},
+      {"label": "ساخت `gérondif`", "parts": [
+        {"t": "en", "r": "c"}, {"t": "parl-", "r": "a", "fa": "همان بن"}, {"t": "-ant", "r": "c"}
+      ]}
+    ]},
+    "formula": "{c|en} + {a|radical de « nous »} + {c|-ant}",
+    "examples": [
+      {"fr": "Elle chante {c|en cuisinant}.", "fa": "موقع آشپزی آواز می‌خواند."},
+      {"fr": "J’apprends {c|en lisant} des BD.", "fa": "با خواندن کتاب‌های مصور یاد می‌گیرم."}
+    ],
+    "bottom": {"type": "note", "fr": "Un seul sujet pour les deux actions.", "fa": "فاعل هر دو کار یکی است."}
+  },
+  {
+    "id": "intensite-consequence",
+    "level": "B1",
+    "titleFr": "Si, tellement, tant… que",
+    "titleFa": "آن‌قدر … که",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "si", "ex": "si vite", "fa": "با صفت یا قید"},
+      {"r": "a", "head": "tant", "ex": "tant de bruit", "fa": "با فعل یا اسم"},
+      {"r": "a", "head": "tellement", "ex": "rire tellement", "fa": "با هر سه ساخت"}
+    ]},
+    "formula": "{a|intensité} + {b|que} + indicatif",
+    "examples": [
+      {"fr": "Il fait {a|si} froid {b|que} l’eau gèle.", "fa": "آن‌قدر هوا سرد است که آب یخ می‌زند."},
+      {"fr": "Il y a {a|tant de} neige {b|qu’}on reste ici.", "fa": "آن‌قدر برف آمده که همین‌جا می‌مانیم."}
+    ],
+    "bottom": {"type": "note", "fr": "{a|tant de / tellement de} + nom", "fa": "پیش از اسم، `de` را هم بیاورید."}
+  },
+  {
+    "id": "interrogation-avancee",
+    "level": "B1",
+    "titleFr": "Qui est-ce qui ou que ?",
+    "titleFa": "پرسش از شخص، چیز و نقش آن",
+    "diagram": {"type": "grid", "cols": 2, "cells": [
+      {"p": "personne · sujet", "f": "{a|Qui} est-ce {c|qui}", "r": "n"},
+      {"p": "personne · objet", "f": "{a|Qui} est-ce {b|que}", "r": "n"},
+      {"p": "chose · sujet", "f": "{a|Qu’}est-ce {c|qui}", "r": "n"},
+      {"p": "chose · objet", "f": "{a|Qu’}est-ce {b|que}", "r": "n"}
+    ]},
+    "formula": "{a|Qui / Qu’} + est-ce + {c|qui} / {b|que}",
+    "examples": [
+      {"fr": "{a|Qui} est-ce {c|qui} a sonné ?", "fa": "چه کسی زنگ زد؟"},
+      {"fr": "{a|Qu’}est-ce {b|que} tu cherches ?", "fa": "دنبال چه می‌گردی؟"}
+    ],
+    "bottom": {"type": "note", "fr": "Lequel ? · À qui ? · De quoi ?", "fa": "برای «کدام‌یک»: `lequel`. حرف اضافه پیش از `qui` یا `quoi` می‌آید."}
+  },
+  {
+    "id": "opposition-concession",
+    "level": "B1",
+    "titleFr": "Opposition et concession",
+    "titleFa": "تضاد و نتیجهٔ خلاف انتظار",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "mais", "ex": "pourtant", "fa": "اما، با این حال"},
+      {"r": "b", "head": "alors que", "ex": "+ indicatif", "fa": "در حالی که"},
+      {"r": "c", "head": "malgré", "ex": "+ nom", "fa": "با وجودِ"}
+    ]},
+    "formula": "{b|alors que} + indicatif · {c|malgré} + nom",
+    "examples": [
+      {"fr": "Il pleut. {a|Pourtant}, elle sort.", "fa": "باران می‌بارد. با این حال بیرون می‌رود."},
+      {"fr": "{c|Malgré} le vent, on joue dehors.", "fa": "با وجود باد، بیرون بازی می‌کنیم."}
+    ],
+    "bottom": {"type": "note", "fr": "{b|Alors que} + indicatif · {c|bien que} + subjonctif", "fa": "در بیان تضاد، به وجه فعل بعد از حرف ربط دقت کنید."}
+  },
+  {
+    "id": "pour-que",
+    "level": "B1",
+    "titleFr": "Pour ou pour que ?",
+    "titleFa": "بیان هدف با «تا»",
+    "diagram": {"type": "tree", "q": "Qui réalise le but ?", "branches": [
+      {"r": "a", "cond": "همان فاعل، مصدر", "ans": "pour"},
+      {"r": "c", "cond": "فاعل دیگر، وجه التزامی", "ans": "pour que"}
+    ]},
+    "formula": "{c|pour que} + sujet + {c|subjonctif}",
+    "examples": [
+      {"fr": "Je cours {a|pour attraper} le bus.", "fa": "می‌دوم تا به اتوبوس برسم."},
+      {"fr": "Je l’écris {c|pour que} tu t’en {c|souviennes}.", "fa": "می‌نویسمش تا یادت بماند."}
+    ],
+    "bottom": {"type": "note", "fr": "Même sujet : {a|pour} + infinitif.", "fa": "بعد از `pour`، برای کار دوم فاعل جداگانه نمی‌آید."}
+  },
+  {
+    "id": "subjonctif-emplois",
+    "level": "B1",
+    "titleFr": "Le subjonctif présent",
+    "titleFa": "وجه التزامی حال",
+    "diagram": {"type": "grid", "verb": "Finir au subjonctif", "cols": 2, "cells": [
+      {"p": "que je", "f": "finiss{c|e}", "r": "n"},
+      {"p": "que nous", "f": "finiss{c|ions}", "r": "n"},
+      {"p": "que tu", "f": "finiss{c|es}", "r": "n"},
+      {"p": "que vous", "f": "finiss{c|iez}", "r": "n"},
+      {"p": "qu’il / qu’elle", "f": "finiss{c|e}", "r": "n"},
+      {"p": "qu’ils / qu’elles", "f": "finiss{c|ent}", "r": "n"}
+    ]},
+    "formula": "que + radical + {c|terminaison}",
+    "examples": [
+      {"fr": "Il faut que tu {c|finisses} ce soir.", "fa": "باید امشب تمامش کنی."},
+      {"fr": "Je doute qu’il {c|puisse} venir.", "fa": "بعید می‌دانم بتواند بیاید."}
+    ],
+    "bottom": {"type": "triggers", "cols": [
+      {"r": "c", "label": "Nécessité et volonté", "items": "il faut que, je veux que"},
+      {"r": "c", "label": "Émotion et doute", "items": "je suis content que, je doute que"}
+    ]}
+  },
+  {
+    "id": "verbes-a-de-infinitif",
+    "level": "B1",
+    "titleFr": "Verbe + infinitif",
+    "titleFa": "مصدر با حرف اضافه یا بدون آن؟",
+    "diagram": {"type": "split", "mid": "·", "panels": [
+      {"r": "a", "head": "direct", "ex": "aimer lire", "fa": "بدون حرف اضافه"},
+      {"r": "b", "head": "à", "ex": "commencer à lire", "fa": "آغاز کردن"},
+      {"r": "c", "head": "de", "ex": "décider de lire", "fa": "تصمیم گرفتن"}
+    ]},
+    "formula": "verbe + ({b|à} / {c|de}) + infinitif",
+    "examples": [
+      {"fr": "Il {a|aime lire} le soir.", "fa": "دوست دارد شب‌ها مطالعه کند."},
+      {"fr": "Léa {b|apprend à} nager et {c|décide de} rester.", "fa": "لئا شنا یاد می‌گیرد و تصمیم می‌گیرد بماند."}
+    ],
+    "bottom": {"type": "note", "fr": "Chaque verbe a sa construction.", "fa": "هر فعل را با ساخت خودش یاد بگیرید."}
+  }
+]

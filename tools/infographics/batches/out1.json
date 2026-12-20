@@ -1,0 +1,1270 @@
+[
+  {
+    "id": "phrases-avec-si",
+    "level": "B1",
+    "titleFr": "Les phrases avec si",
+    "titleFa": "جمله‌های شرطی با `si`",
+    "diagram": {
+      "type": "tree",
+      "q": "Quel temps après si ?",
+      "branches": [
+        {
+          "r": "a",
+          "cond": "Présent",
+          "ans": "futur",
+          "lang": "fr"
+        },
+        {
+          "r": "b",
+          "cond": "Imparfait",
+          "ans": "cond. prés.",
+          "lang": "fr"
+        },
+        {
+          "r": "c",
+          "cond": "Plus-que-parfait",
+          "ans": "cond. passé",
+          "lang": "fr"
+        }
+      ]
+    },
+    "formula": "{d|Si} + condition → résultat",
+    "examples": [
+      {
+        "fr": "{d|Si} tu {a|viens}, je {a|resterai}.",
+        "fa": "اگر بیایی، می‌مانم."
+      },
+      {
+        "fr": "{d|Si} je {b|pouvais}, je {b|viendrais}.",
+        "fa": "اگر می‌توانستم، می‌آمدم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{a|Présent} → futur, présent, impératif",
+      "fa": "بعد از `si` آینده یا وجه شرطی نمی‌آید."
+    }
+  },
+  {
+    "id": "articles",
+    "level": "A1",
+    "titleFr": "Les articles",
+    "titleFa": "حرف تعریف معین، نامعین و جزئی",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Défini",
+          "ex": "le, la, l’, les",
+          "fa": "مشخص یا کلی"
+        },
+        {
+          "r": "b",
+          "head": "Indéfini",
+          "ex": "un, une, des",
+          "fa": "شمردنیِ نامشخص"
+        },
+        {
+          "r": "c",
+          "head": "Partitif",
+          "ex": "du, de la, de l’, des",
+          "fa": "مقدار نامشخص"
+        }
+      ]
+    },
+    "formula": "{a|le} / {b|un} / {c|du} + nom",
+    "examples": [
+      {
+        "fr": "Je prends {b|un} bol et {c|du} lait.",
+        "fa": "یک کاسه و مقداری شیر برمی‌دارم."
+      },
+      {
+        "fr": "{a|Le} bol est sur la table.",
+        "fa": "کاسه روی میز است."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{a|J’aime le thé.} · {c|Je bois du thé.}",
+      "fa": "چای دوست دارم. · چای می‌نوشم."
+    }
+  },
+  {
+    "id": "pronoms-cod-coi",
+    "level": "A2",
+    "titleFr": "Les pronoms COD et COI",
+    "titleFa": "ضمیر مفعول مستقیم و غیرمستقیم",
+    "diagram": {
+      "type": "tree",
+      "q": "Quel complément ?",
+      "branches": [
+        {
+          "r": "a",
+          "cond": "مفعول مستقیم",
+          "ans": "le, la, les"
+        },
+        {
+          "r": "b",
+          "cond": "`à` + شخص",
+          "ans": "lui, leur"
+        }
+      ]
+    },
+    "formula": "sujet + {a|COD} / {b|COI} + verbe",
+    "examples": [
+      {
+        "fr": "Lina ? Je {a|la} vois demain.",
+        "fa": "لینا؟ فردا می‌بینمش."
+      },
+      {
+        "fr": "Lina ? Je {b|lui} téléphone ce soir.",
+        "fa": "لینا؟ امشب به او زنگ می‌زنم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "r": "a",
+          "label": "COD",
+          "items": "le, la, l’, les"
+        },
+        {
+          "r": "n",
+          "label": "COD et COI",
+          "items": "me, te, nous, vous"
+        },
+        {
+          "r": "b",
+          "label": "COI",
+          "items": "lui, leur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "y-ou-en",
+    "level": "A2",
+    "titleFr": "Y ou en ?",
+    "titleFa": "انتخاب بین `y` و `en`",
+    "diagram": {
+      "type": "tree",
+      "q": "Que remplace le pronom ?",
+      "branches": [
+        {
+          "r": "a",
+          "cond": "مکان یا `à` + چیز",
+          "ans": "y"
+        },
+        {
+          "r": "b",
+          "cond": "`de` + اسم",
+          "ans": "en"
+        }
+      ]
+    },
+    "formula": "sujet + {a|y} / {b|en} + verbe",
+    "examples": [
+      {
+        "fr": "Au marché ? J’{a|y} vais à midi.",
+        "fa": "بازار؟ ظهر به آنجا می‌روم."
+      },
+      {
+        "fr": "Des pommes ? J’{b|en} prends deux.",
+        "fa": "سیب؟ دو تا برمی‌دارم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Avec {b|en}, le nombre reste.",
+      "fa": "با `en`، تعداد در جمله می‌ماند."
+    }
+  },
+  {
+    "id": "interrogation",
+    "level": "A1",
+    "titleFr": "Poser une question",
+    "titleFa": "سه شکل سؤال بله یا خیر",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Intonation",
+          "ex": "Tu pars ?",
+          "fa": "گفتاری"
+        },
+        {
+          "r": "b",
+          "head": "Est-ce que",
+          "ex": "Est-ce que tu pars ?",
+          "fa": "خنثی"
+        },
+        {
+          "r": "c",
+          "head": "Inversion",
+          "ex": "Pars-tu ?",
+          "fa": "رسمی"
+        }
+      ]
+    },
+    "formula": "{b|Est-ce que} + sujet + verbe ?",
+    "examples": [
+      {
+        "fr": "{a|Vous travaillez} demain ?",
+        "fa": "فردا کار می‌کنید؟"
+      },
+      {
+        "fr": "{c|Aimes-tu} le chocolat ?",
+        "fa": "شکلات دوست داری؟"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{b|Où est-ce que} tu vas ?",
+      "fa": "واژهٔ پرسشی می‌تواند اول جمله بیاید."
+    }
+  },
+  {
+    "id": "comparatif-superlatif",
+    "level": "A2",
+    "titleFr": "Comparatif et superlatif",
+    "titleFa": "صفت تفضیلی و صفت عالی",
+    "diagram": {
+      "type": "scale",
+      "steps": [
+        {
+          "t": "moins",
+          "r": "a",
+          "fa": "کمتر از"
+        },
+        {
+          "t": "aussi",
+          "r": "b",
+          "fa": "برابر"
+        },
+        {
+          "t": "plus",
+          "r": "c",
+          "fa": "بیشتر از"
+        }
+      ],
+      "ends": [
+        "کمتر",
+        "بیشتر"
+      ]
+    },
+    "formula": "{a|moins}/{b|aussi}/{c|plus} + adjectif + que",
+    "examples": [
+      {
+        "fr": "Léa est {c|plus} rapide {n|que} Zoé.",
+        "fa": "لئا از زوئه سریع‌تر است."
+      },
+      {
+        "fr": "Léa est {n|la} {c|plus} rapide du groupe.",
+        "fa": "لئا سریع‌ترین نفر گروه است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "r": "n",
+          "label": "Superlatif",
+          "items": "le, la, les + {c|plus} / {a|moins}"
+        },
+        {
+          "r": "n",
+          "label": "Avec un nom",
+          "items": "{a|moins de}, {b|autant de}, {c|plus de}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "depuis-pendant-il-y-a",
+    "level": "A2",
+    "titleFr": "Depuis, pendant, il y a",
+    "titleFa": "مدت، ادامه و زمانِ گذشته",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "r": "c",
+          "label": "il y a",
+          "w": 1,
+          "fa": "چند وقت پیش"
+        },
+        {
+          "k": "span",
+          "r": "b",
+          "label": "pendant",
+          "w": 2,
+          "fa": "مدتِ تمام‌شده"
+        },
+        {
+          "k": "span",
+          "r": "a",
+          "label": "depuis",
+          "w": 2,
+          "fa": "از گذشته تا حال"
+        },
+        {
+          "k": "now",
+          "r": "n",
+          "label": "maintenant",
+          "w": 1,
+          "fa": "الان"
+        }
+      ]
+    },
+    "formula": "{a|depuis} / {b|pendant} / {c|il y a} + durée",
+    "examples": [
+      {
+        "fr": "Je danse {a|depuis} trois ans.",
+        "fa": "سه سال است که می‌رقصم."
+      },
+      {
+        "fr": "J’ai nagé {b|pendant} une heure.",
+        "fa": "یک ساعت شنا کردم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "J’ai déménagé {c|il y a} un mois.",
+      "fa": "یک ماه پیش اسباب‌کشی کردم."
+    }
+  },
+  {
+    "id": "cause-consequence",
+    "level": "B1",
+    "titleFr": "Cause et conséquence",
+    "titleFa": "بیان دلیل و نتیجه",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "دلیل را بگو",
+          "parts": [
+            {
+              "t": "Je rentre",
+              "r": "b"
+            },
+            {
+              "t": "parce que",
+              "r": "a",
+              "w": 1.2
+            },
+            {
+              "t": "il pleut",
+              "r": "a"
+            }
+          ]
+        },
+        {
+          "label": "نتیجه را بگو",
+          "parts": [
+            {
+              "t": "Il pleut",
+              "r": "a"
+            },
+            {
+              "t": "donc",
+              "r": "b"
+            },
+            {
+              "t": "je rentre",
+              "r": "b"
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|cause} → {b|donc} → {b|conséquence}",
+    "examples": [
+      {
+        "fr": "{b|Je ris} {a|parce que tu chantes}.",
+        "fa": "می‌خندم چون آواز می‌خوانی."
+      },
+      {
+        "fr": "{a|Il neige}, {b|donc je reste ici}.",
+        "fa": "برف می‌بارد، پس همین‌جا می‌مانم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "r": "a",
+          "label": "Cause + verbe",
+          "items": "comme, puisque, car"
+        },
+        {
+          "r": "a",
+          "label": "Cause + nom",
+          "items": "à cause de, grâce à"
+        },
+        {
+          "r": "b",
+          "label": "Conséquence",
+          "items": "alors, c’est pourquoi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "present",
+    "level": "A1",
+    "titleFr": "Le présent",
+    "titleFa": "زمان حالِ فعل‌های باقاعده",
+    "diagram": {
+      "type": "grid",
+      "verb": "chanter",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "je",
+          "f": "chant{a|e}",
+          "r": "a"
+        },
+        {
+          "p": "nous",
+          "f": "chant{a|ons}",
+          "r": "a"
+        },
+        {
+          "p": "tu",
+          "f": "chant{a|es}",
+          "r": "a"
+        },
+        {
+          "p": "vous",
+          "f": "chant{a|ez}",
+          "r": "a"
+        },
+        {
+          "p": "il / elle",
+          "f": "chant{a|e}",
+          "r": "a"
+        },
+        {
+          "p": "ils / elles",
+          "f": "chant{a|ent}",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "radical + {a|terminaison}",
+    "examples": [
+      {
+        "fr": "Je {a|chante} dans ma chambre.",
+        "fa": "در اتاقم آواز می‌خوانم."
+      },
+      {
+        "fr": "Nous {a|chantons} tous les lundis.",
+        "fa": "هر دوشنبه آواز می‌خوانیم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Présent : action, habitude, fait",
+      "fa": "کارِ همین لحظه، عادت یا واقعیت کلی"
+    }
+  },
+  {
+    "id": "futur",
+    "level": "A2",
+    "titleFr": "Les deux futurs",
+    "titleFa": "آیندهٔ نزدیک و آیندهٔ ساده",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Proche",
+          "ex": "Je vais chanter.",
+          "fa": "قصد یا آیندهٔ نزدیک"
+        },
+        {
+          "r": "c",
+          "head": "Simple",
+          "ex": "Je chanterai.",
+          "fa": "قول یا پیش‌بینی"
+        }
+      ]
+    },
+    "formula": "{a|aller} + infinitif · base + {c|terminaison}",
+    "examples": [
+      {
+        "fr": "Je {a|vais cuisiner} ce soir.",
+        "fa": "امشب می‌خواهم آشپزی کنم."
+      },
+      {
+        "fr": "Je te {c|parlerai} demain.",
+        "fa": "فردا با تو حرف می‌زنم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{c|-ai, -as, -a, -ons, -ez, -ont}",
+      "fa": "پایانه‌های آیندهٔ ساده"
+    }
+  },
+  {
+    "id": "imperatif",
+    "level": "A2",
+    "titleFr": "L’impératif",
+    "titleFa": "وجه امری",
+    "diagram": {
+      "type": "grid",
+      "verb": "écouter",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "tu",
+          "f": "Écout{a|e} !",
+          "r": "a"
+        },
+        {
+          "p": "nous",
+          "f": "Écout{a|ons} !",
+          "r": "a"
+        },
+        {
+          "p": "vous",
+          "f": "Écout{a|ez} !",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "{d|ne} + {a|impératif} + {d|pas}",
+    "examples": [
+      {
+        "fr": "{a|Fermez} la porte !",
+        "fa": "در را ببندید!"
+      },
+      {
+        "fr": "{d|Ne} {a|crie} {d|pas} !",
+        "fa": "داد نزن!"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Pas de sujet : tu écoutes → {a|écoute} !",
+      "fa": "بدون فاعل. برای `tu` در فعل‌های `-er`، بدون `s`."
+    }
+  },
+  {
+    "id": "accord-adjectif",
+    "level": "A1",
+    "titleFr": "L’accord de l’adjectif",
+    "titleFa": "هماهنگی صفت با اسم",
+    "diagram": {
+      "type": "grid",
+      "verb": "grand",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "masc. sing.",
+          "f": "grand",
+          "r": "n"
+        },
+        {
+          "p": "fém. sing.",
+          "f": "grand{a|e}",
+          "r": "a"
+        },
+        {
+          "p": "masc. plur.",
+          "f": "grand{b|s}",
+          "r": "b"
+        },
+        {
+          "p": "fém. plur.",
+          "f": "grand{a|e}{b|s}",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "adjectif + {a|e} (fém.) + {b|s} (pl.)",
+    "examples": [
+      {
+        "fr": "Elle porte une veste noir{a|e}.",
+        "fa": "او یک کت سیاه پوشیده است."
+      },
+      {
+        "fr": "Ces sacs sont vert{b|s}.",
+        "fa": "این کیف‌ها سبز هستند."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "L’adjectif suit souvent le nom.",
+      "fa": "صفت معمولاً بعد از اسم می‌آید."
+    }
+  },
+  {
+    "id": "adjectifs-possessifs",
+    "level": "A1",
+    "titleFr": "Les possessifs",
+    "titleFa": "صفت‌های ملکی",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Masculin",
+          "ex": "mon, ton, son",
+          "fa": "اسم مذکر مفرد"
+        },
+        {
+          "r": "b",
+          "head": "Féminin",
+          "ex": "ma, ta, sa",
+          "fa": "اسم مؤنث مفرد"
+        },
+        {
+          "r": "c",
+          "head": "Pluriel",
+          "ex": "mes, tes, ses",
+          "fa": "اسم جمع"
+        }
+      ]
+    },
+    "formula": "{a|mon} / {b|ma} / {c|mes} + nom",
+    "examples": [
+      {
+        "fr": "{a|Mon} vélo est dans le garage.",
+        "fa": "دوچرخه‌ام در گاراژ است."
+      },
+      {
+        "fr": "Où sont {c|mes} lunettes ?",
+        "fa": "عینکم کجاست؟"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Paul et Léa disent {b|« ma chambre »}.",
+      "fa": "اسمِ بعد از صفت ملکی شکل آن را تعیین می‌کند."
+    }
+  },
+  {
+    "id": "prepositions-de-lieu",
+    "level": "A1",
+    "titleFr": "Les prépositions de lieu",
+    "titleFa": "حرف اضافهٔ مکان",
+    "diagram": {
+      "type": "grid",
+      "verb": "Villes et pays",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "ville",
+          "f": "{a|à} Lyon",
+          "r": "a"
+        },
+        {
+          "p": "pays fém.",
+          "f": "{b|en} Italie",
+          "r": "b"
+        },
+        {
+          "p": "pays masc.",
+          "f": "{c|au} Japon",
+          "r": "c"
+        },
+        {
+          "p": "pays plur.",
+          "f": "{c|aux} Pays-Bas",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|à} / {b|en} / {c|au} / {c|aux} + lieu",
+    "examples": [
+      {
+        "fr": "Je travaille {a|à} Marseille.",
+        "fa": "در مارسی کار می‌کنم."
+      },
+      {
+        "fr": "On part {c|au} Portugal lundi.",
+        "fa": "دوشنبه به پرتغال می‌رویم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Lieu ou destination",
+      "fa": "برای «در» و «به» به کار می‌روند."
+    }
+  },
+  {
+    "id": "quantite",
+    "level": "A1",
+    "titleFr": "Exprimer la quantité",
+    "titleFa": "بیان مقدار با اسم و فعل",
+    "diagram": {
+      "type": "scale",
+      "steps": [
+        {
+          "t": "peu",
+          "r": "a",
+          "fa": "کم"
+        },
+        {
+          "t": "assez",
+          "r": "a",
+          "fa": "به‌اندازهٔ کافی"
+        },
+        {
+          "t": "beaucoup",
+          "r": "a",
+          "fa": "زیاد"
+        },
+        {
+          "t": "trop",
+          "r": "a",
+          "fa": "بیش از حد"
+        }
+      ],
+      "ends": [
+        "مقدار کم",
+        "بیش از حد"
+      ]
+    },
+    "formula": "{a|quantité} + {b|de} + nom",
+    "examples": [
+      {
+        "fr": "Tu lis {a|beaucoup} {b|de} romans.",
+        "fa": "رمان‌های زیادی می‌خوانی."
+      },
+      {
+        "fr": "Tu travailles {a|trop}.",
+        "fa": "بیش از حد کار می‌کنی."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "verbe + {a|quantité} : Il dort {a|peu}.",
+      "fa": "اگر مقدار به فعل مربوط باشد، `de` نمی‌آید."
+    }
+  },
+  {
+    "id": "date-et-heure",
+    "level": "A1",
+    "titleFr": "La date et l’heure",
+    "titleFa": "گفتن تاریخ و ساعت",
+    "diagram": {
+      "type": "grid",
+      "verb": "Quel repère ?",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "heure actuelle",
+          "f": "{a|Il est} midi.",
+          "r": "a"
+        },
+        {
+          "p": "à quelle heure ?",
+          "f": "{b|à} midi",
+          "r": "b"
+        },
+        {
+          "p": "date",
+          "f": "{c|le} 4 juin",
+          "r": "c"
+        },
+        {
+          "p": "mois / année",
+          "f": "{n|en} avril / 2027",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "{a|Il est} + heure · {b|à} + heure",
+    "examples": [
+      {
+        "fr": "{a|Il est} dix heures.",
+        "fa": "ساعت ده است."
+      },
+      {
+        "fr": "Le train part {c|le} 4 juin {b|à} midi.",
+        "fa": "قطار چهارم ژوئن ساعت دوازده ظهر حرکت می‌کند."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Jour : Je pars lundi.",
+      "fa": "روز هفته می‌تواند بدون حرف اضافه بیاید."
+    }
+  },
+  {
+    "id": "verbes-modaux",
+    "level": "A2",
+    "titleFr": "Les verbes modaux",
+    "titleFa": "فعل صرف‌شده + مصدر",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "فعل وجهی",
+          "parts": [
+            {
+              "t": "Je",
+              "r": "n"
+            },
+            {
+              "t": "peux",
+              "r": "a",
+              "fa": "فعل صرف‌شده"
+            },
+            {
+              "t": "sortir",
+              "r": "b",
+              "fa": "مصدر"
+            }
+          ]
+        },
+        {
+          "label": "بیان ضرورت",
+          "parts": [
+            {
+              "t": "Il faut",
+              "r": "a",
+              "fa": "باید"
+            },
+            {
+              "t": "partir",
+              "r": "b",
+              "fa": "مصدر"
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "sujet + {a|modal} + {b|infinitif}",
+    "examples": [
+      {
+        "fr": "Je {a|veux} {b|dormir}.",
+        "fa": "می‌خواهم بخوابم."
+      },
+      {
+        "fr": "Elle {a|sait} {b|nager}.",
+        "fa": "او شنا بلد است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "r": "a",
+          "label": "Capacité",
+          "items": "pouvoir, savoir"
+        },
+        {
+          "r": "a",
+          "label": "Volonté",
+          "items": "vouloir"
+        },
+        {
+          "r": "a",
+          "label": "Obligation",
+          "items": "devoir, il faut"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pronom-on",
+    "level": "A1",
+    "titleFr": "Le pronom on",
+    "titleFa": "سه کاربرد ضمیر `on`",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Nous",
+          "ex": "On mange dehors.",
+          "fa": "ما، در گفتار"
+        },
+        {
+          "r": "b",
+          "head": "Les gens",
+          "ex": "On boit du thé ici.",
+          "fa": "مردم به‌طور کلی"
+        },
+        {
+          "r": "c",
+          "head": "Quelqu’un",
+          "ex": "On frappe à la porte.",
+          "fa": "کسی نامشخص"
+        }
+      ]
+    },
+    "formula": "{n|on} + verbe à la 3ᵉ pers. du sing.",
+    "examples": [
+      {
+        "fr": "{a|On prend} le bus ensemble ?",
+        "fa": "با هم سوار اتوبوس شویم؟"
+      },
+      {
+        "fr": "{c|On a pris} mon vélo !",
+        "fa": "یکی دوچرخه‌ام را برده!"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Même forme : il parle / {n|on parle}.",
+      "fa": "فعل با `on` مثل `il` صرف می‌شود."
+    }
+  },
+  {
+    "id": "tu-vs-vous",
+    "level": "A1",
+    "titleFr": "Tu ou vous ?",
+    "titleFa": "خطاب با «تو» یا «شما»",
+    "diagram": {
+      "type": "tree",
+      "q": "À qui parles-tu ?",
+      "branches": [
+        {
+          "r": "a",
+          "cond": "یک نفرِ نزدیک",
+          "ans": "tu"
+        },
+        {
+          "r": "b",
+          "cond": "یک نفر، رسمی",
+          "ans": "vous"
+        },
+        {
+          "r": "b",
+          "cond": "چند نفر",
+          "ans": "vous"
+        }
+      ]
+    },
+    "formula": "{a|tu parles} · {b|vous parlez}",
+    "examples": [
+      {
+        "fr": "Léo, {a|tu viens} avec moi ?",
+        "fa": "لئو، با من می‌آیی؟"
+      },
+      {
+        "fr": "Madame, {b|vous partez} déjà ?",
+        "fa": "خانم، به این زودی می‌روید؟"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{b|Vous} au pluriel, même entre amis.",
+      "fa": "برای چند نفر، حتی دوستان، از `vous` استفاده می‌کنیم."
+    }
+  },
+  {
+    "id": "genre-et-nombre",
+    "level": "A1",
+    "titleFr": "Genre et nombre",
+    "titleFa": "جنس و شمار اسم‌ها",
+    "diagram": {
+      "type": "grid",
+      "verb": "Singulier → pluriel",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "masc. sing.",
+          "f": "{a|le} chat",
+          "r": "a"
+        },
+        {
+          "p": "fém. sing.",
+          "f": "{b|la} table",
+          "r": "b"
+        },
+        {
+          "p": "masc. plur.",
+          "f": "{c|les} chat{c|s}",
+          "r": "c"
+        },
+        {
+          "p": "fém. plur.",
+          "f": "{c|les} table{c|s}",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "nom singulier + {c|s} → pluriel",
+    "examples": [
+      {
+        "fr": "{a|Le} vélo est neuf.",
+        "fa": "دوچرخه نو است."
+      },
+      {
+        "fr": "{c|Les} fenêtre{c|s} sont ouvertes.",
+        "fa": "پنجره‌ها بازند."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Le {c|-s} du pluriel est souvent muet.",
+      "fa": "پایانهٔ `-s` جمع معمولاً تلفظ نمی‌شود."
+    }
+  },
+  {
+    "id": "demonstratifs",
+    "level": "A1",
+    "titleFr": "Les démonstratifs",
+    "titleFa": "صفت‌ها و ضمیرهای اشاره",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "a",
+          "head": "Avec le nom",
+          "ex": "ce, cet, cette, ces",
+          "fa": "پیش از اسم"
+        },
+        {
+          "r": "b",
+          "head": "Sans le nom",
+          "ex": "celui, celle, ceux, celles",
+          "fa": "به‌جای اسم"
+        }
+      ]
+    },
+    "formula": "{a|ce} + nom · {b|celui} + de / qui / -ci",
+    "examples": [
+      {
+        "fr": "{a|Cet} arbre est grand.",
+        "fa": "این درخت بلند است."
+      },
+      {
+        "fr": "Je prends {b|celle de} Léa.",
+        "fa": "مالِ لئا را برمی‌دارم."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{b|celui-ci} · {b|celui-là}",
+      "fa": "این یکی · آن یکی"
+    }
+  },
+  {
+    "id": "verbes-pronominaux",
+    "level": "A2",
+    "titleFr": "Les verbes pronominaux",
+    "titleFa": "فعل‌های دوضمیره",
+    "diagram": {
+      "type": "grid",
+      "verb": "se laver",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "je",
+          "f": "{a|me} lave",
+          "r": "a"
+        },
+        {
+          "p": "nous",
+          "f": "{a|nous} lavons",
+          "r": "a"
+        },
+        {
+          "p": "tu",
+          "f": "{a|te} laves",
+          "r": "a"
+        },
+        {
+          "p": "vous",
+          "f": "{a|vous} lavez",
+          "r": "a"
+        },
+        {
+          "p": "il / elle",
+          "f": "{a|se} lave",
+          "r": "a"
+        },
+        {
+          "p": "ils / elles",
+          "f": "{a|se} lavent",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "sujet + {a|pronom} + verbe",
+    "examples": [
+      {
+        "fr": "Je {a|m’}habille vite.",
+        "fa": "سریع لباس می‌پوشم."
+      },
+      {
+        "fr": "Ils {a|se} parlent chaque soir.",
+        "fa": "آن‌ها هر شب با هم حرف می‌زنند."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "Réfléchi ou réciproque",
+      "fa": "کار به خودِ فاعل برمی‌گردد یا دوطرفه است."
+    }
+  },
+  {
+    "id": "pronoms-toniques",
+    "level": "A2",
+    "titleFr": "Les pronoms toniques",
+    "titleFa": "ضمیرهای تأکیدی",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "r": "b",
+          "head": "Préposition",
+          "ex": "avec {b|toi}",
+          "fa": "بعد از حرف اضافه"
+        },
+        {
+          "r": "b",
+          "head": "C’est…",
+          "ex": "C’est {b|elle}.",
+          "fa": "بعد از `c’est`"
+        },
+        {
+          "r": "b",
+          "head": "Insistance",
+          "ex": "{b|Moi}, je viens.",
+          "fa": "برای تأکید"
+        }
+      ]
+    },
+    "formula": "préposition / c’est + {b|pronom}",
+    "examples": [
+      {
+        "fr": "Je reste chez {b|eux}.",
+        "fa": "خانهٔ آن‌ها می‌مانم."
+      },
+      {
+        "fr": "Qui est prêt ? — {b|Moi} !",
+        "fa": "چه کسی آماده است؟ — من!"
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "{b|moi, toi, lui, elle, nous, vous, eux, elles}",
+      "fa": "در جواب کوتاه هم می‌آیند."
+    }
+  },
+  {
+    "id": "nombres",
+    "level": "A1",
+    "titleFr": "Les nombres",
+    "titleFa": "عددهای اصلی و ترتیبی",
+    "diagram": {
+      "type": "grid",
+      "verb": "De 70 à 90",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "70 = 60 + 10",
+          "f": "{a|soixante-dix}",
+          "r": "a"
+        },
+        {
+          "p": "80 = 4 × 20",
+          "f": "{a|quatre-vingts}",
+          "r": "a"
+        },
+        {
+          "p": "90 = 80 + 10",
+          "f": "{a|quatre-vingt-dix}",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "nombre + {b|-ième} → ordinal",
+    "examples": [
+      {
+        "fr": "Ça coûte {a|soixante-dix} euros.",
+        "fa": "هفتاد یورو قیمت دارد."
+      },
+      {
+        "fr": "C’est mon quatr{b|ième} voyage.",
+        "fa": "این چهارمین سفرم است."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "vingt-deux · quatre → quatr{b|ième}",
+      "fa": "دهگان و یکان · حذف `e` آخر پیش از `-ième`"
+    }
+  },
+  {
+    "id": "adverbes",
+    "level": "A2",
+    "titleFr": "Les adverbes en -ment",
+    "titleFa": "ساخت و جای قید",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "ساخت قید",
+          "parts": [
+            {
+              "t": "douce",
+              "r": "a",
+              "fa": "صفت مؤنث"
+            },
+            {
+              "t": "-ment",
+              "r": "b",
+              "fa": "پسوند"
+            },
+            {
+              "t": "doucement",
+              "r": "b",
+              "fa": "قید",
+              "w": 1.3
+            }
+          ]
+        },
+        {
+          "label": "جای قید",
+          "parts": [
+            {
+              "t": "Elle",
+              "r": "n"
+            },
+            {
+              "t": "parle",
+              "r": "a",
+              "fa": "فعل"
+            },
+            {
+              "t": "doucement",
+              "r": "b",
+              "fa": "قید",
+              "w": 1.3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "adjectif féminin + {b|-ment}",
+    "examples": [
+      {
+        "fr": "Il répond {b|poliment}.",
+        "fa": "مؤدبانه جواب می‌دهد."
+      },
+      {
+        "fr": "Elle marche {b|rapidement}.",
+        "fa": "او تند راه می‌رود."
+      }
+    ],
+    "bottom": {
+      "type": "note",
+      "fr": "verbe + {b|adverbe} : Il parle {b|bien}.",
+      "fa": "در زمان ساده، قید معمولاً درست بعد از فعل می‌آید."
+    }
+  }
+]
