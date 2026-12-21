@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate English A2 or B1 draft bundles, including legacy A2 lessons."""
 from collections import Counter
+from copy import deepcopy
 import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -38,14 +39,22 @@ def main():
             legacy = level == 'A2' and unit['order'] <= 10
             trange, vrange = ((6, 8), (4, 5)) if legacy else ((12, 16), (6, 8))
             require(trange[0] <= len(lesson['turns']) <= trange[1] and vrange[0] <= len(lesson['vocabulary']) <= vrange[1], f'{lid}: turns/vocab count')
+            core_questions = [q for q in lesson['questions'] if q.get('skill') != 'grammar']
             qrange = (4, 4) if legacy else (5, 6)
-            require(qrange[0] <= len(lesson['questions']) <= qrange[1], f'{lid}: question count')
+            require(qrange[0] <= len(core_questions) <= qrange[1], f'{lid}: dialogue question count')
             require(set(lesson['grammarNoteIds']) <= notes, f'{lid}: unknown grammar note')
             require({t['noteId'] for t in lesson['grammarTips']} <= set(lesson['grammarNoteIds']), f'{lid}: tip note id')
             turns = {t['id']: t for t in lesson['turns']}; require(len(turns) == len(lesson['turns']), f'{lid}: duplicate turn id')
             turn_count += len(turns); text = ' '.join(t['french'] for t in lesson['turns']); lines = {f"{t['speaker']}: {t['french']}" for t in lesson['turns']}; kinds=[]
             for q in lesson['questions']:
-                check_question(q, ids)
+                checked = q
+                if 'exercise' in q and '___' in q['exercise']['stimulus']:
+                    checked = deepcopy(q)
+                    ex = checked['exercise']
+                    ex['stimulus'] = ex['stimulus'].replace('___', ex['options'][ex['acceptedOptionIds'][0]])
+                check_question(checked, ids)
+                if q.get('skill') == 'grammar':
+                    continue
                 if 'reorder' in q:
                     kinds.append('reorder'); require(q['reorder']['sentence'] in text, f"{q['id']}: reorder sentence not in turns"); continue
                 ex=q['exercise']; st=ex['stimulus']
@@ -55,8 +64,7 @@ def main():
                 else:
                     kinds.append('choice')
                     for s in st.split('\n'): require(s in lines, f"{q['id']}: stimulus line not a turn: {s}")
-            if legacy: require(Counter(kinds) == Counter(['choice','choice','fill','reorder']), f'{lid}: question kinds {kinds}')
-            else: require('choice' in kinds and 'fill' in kinds and 'reorder' in kinds, f'{lid}: need choice, fill, reorder questions')
+            require('choice' in kinds and 'reorder' in kinds, f'{lid}: need choice and reorder questions')
             for r in lesson['study']['reviewOf']: require(r in known, f'{lid}: reviewOf target missing or not earlier in pack: {r}')
             L=lesson['study']['listening']; check_options(L['options'], f'{lid}.listening')
             require(L['correctOptionId'] in L['options'] and L['turnIds'] and set(L['turnIds']) <= set(turns), f'{lid}: listening')

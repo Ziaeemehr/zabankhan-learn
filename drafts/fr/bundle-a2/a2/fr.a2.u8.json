@@ -57,8 +57,8 @@
       ],
       "vocabulary": [
         {
-          "french": "un accueil",
-          "persian": "مهمان‌نوازی"
+          "french": "passer un très bon moment",
+          "persian": "وقت بسیار خوبی را گذراندن"
         },
         {
           "french": "oublier",
@@ -122,7 +122,7 @@
             "objective": {
               "fa": "درک قرار"
             },
-            "stimulus": "Oui, jeudi ça me va. Et merci pour le dîner, il était délicieux !",
+            "stimulus": "Mercredi, je ne suis pas là. Tu peux venir jeudi vers dix-huit heures ? Oui, jeudi ça me va.",
             "prompt": {
               "fa": "لینا چه زمانی برای گرفتن کتاب می‌رود؟",
               "fr": "Quand Lina va-t-elle passer prendre son livre ?"
@@ -135,7 +135,7 @@
             "acceptedOptionIds": [
               "o1"
             ],
-            "evidence": "jeudi ça me va",
+            "evidence": "Mercredi, je ne suis pas là. Tu peux venir jeudi vers dix-huit heures ? Oui, jeudi ça me va.",
             "feedback": {
               "fa": "او پیشنهاد پنجشنبه حدود ساعت شش را می‌پذیرد."
             },
@@ -505,7 +505,7 @@
             },
             "stimulus": "mon train pour Marseille ___ annulé.",
             "prompt": {
-              "fa": "پیام دربارهٔ قطاری است که پیش‌تر لغو شده. کدام شکل گذشته درست است؟",
+              "fa": "قطارم لغو شده است. جمله را با شکل درست فعل کامل کنید.",
               "fr": "Complétez : « Mon train ___ annulé. »"
             },
             "options": {
