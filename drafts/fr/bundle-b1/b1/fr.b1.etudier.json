@@ -308,6 +308,81 @@
         "exposé",
         "travail-en-groupe",
         "présentation-orale"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.etudier.expose.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "vérifier le contenu et l’ajuster",
+            "apprendre le texte par cœur",
+            "préparer une autre salle"
+          ],
+          "acceptedAnswers": [
+            "vérifier le contenu et l’ajuster"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.expose.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "transformer le tableau en graphique",
+          "options": [
+            "convertir les données du tableau en représentation visuelle",
+            "supprimer les données inutiles",
+            "remplacer les diapositives par un texte"
+          ],
+          "acceptedAnswers": [
+            "convertir les données du tableau en représentation visuelle"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.expose.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Si les diapositives sont terminées dimanche soir, elles ___ envoyées pour relecture.",
+          "options": [
+            "seront",
+            "étaient",
+            "ont été"
+          ],
+          "acceptedAnswers": [
+            "seront"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.expose.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "À quoi servira le graphique ?",
+          "options": [
+            "montrer la différence entre les deux années",
+            "indiquer les dépenses de la salle",
+            "présenter les questions du groupe"
+          ],
+          "acceptedAnswers": [
+            "montrer la différence entre les deux années"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -618,6 +693,81 @@
         "exposé",
         "répétition",
         "réservation-de-salle"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.etudier.report.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "organiser la séance quand Malik peut participer",
+            "répéter lundi sans Malik",
+            "changer de bâtiment sans réserver"
+          ],
+          "acceptedAnswers": [
+            "organiser la séance quand Malik peut participer"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.report.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "se libérer",
+          "options": [
+            "devenir disponible",
+            "annuler une réunion",
+            "quitter le bâtiment"
+          ],
+          "acceptedAnswers": [
+            "devenir disponible"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.report.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "La salle ___ ouverte jusqu’à dix-neuf heures.",
+          "options": [
+            "reste",
+            "restent",
+            "resté"
+          ],
+          "acceptedAnswers": [
+            "reste"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.report.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi faut-il attendre Malik mercredi ?",
+          "options": [
+            "Il présente les résultats.",
+            "Il réserve toujours la salle.",
+            "Il vérifie le projecteur."
+          ],
+          "acceptedAnswers": [
+            "Il présente les résultats."
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -928,6 +1078,81 @@
         "exposé",
         "présentation-orale",
         "diapositives"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.etudier.retour.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "présenter les idées oralement avec des supports légers",
+            "lire le texte écrit au public",
+            "supprimer le premier résultat"
+          ],
+          "acceptedAnswers": [
+            "présenter les idées oralement avec des supports légers"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.retour.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "annoncer les deux parties",
+          "options": [
+            "présenter le plan dès le début",
+            "résumer les résultats à la fin",
+            "lire toutes les diapositives"
+          ],
+          "acceptedAnswers": [
+            "présenter le plan dès le début"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.retour.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il faut que le plan ___ clair dès le début.",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "soit"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.etudier.retour.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi l’enseignant demande-t-il un exemple ?",
+          "options": [
+            "Un chiffre seul est difficile à retenir.",
+            "Le tableau ne contient aucun résultat.",
+            "Le public connaît déjà l’enquête."
+          ],
+          "acceptedAnswers": [
+            "Un chiffre seul est difficile à retenir."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

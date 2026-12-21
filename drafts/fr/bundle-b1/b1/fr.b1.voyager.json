@@ -317,6 +317,81 @@
         "correspondance",
         "retard",
         "billet"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.voyager.correspondance.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "il répond mieux à la contrainte du dernier bus",
+            "le train direct arrive avant vingt et une heures",
+            "le billet ne peut pas être modifié"
+          ],
+          "acceptedAnswers": [
+            "il répond mieux à la contrainte du dernier bus"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.correspondance.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "sans frais",
+          "options": [
+            "sans payer de supplément",
+            "avec un nouveau billet complet",
+            "après l’heure de départ"
+          ],
+          "acceptedAnswers": [
+            "sans payer de supplément"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.correspondance.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Vous ___ à vingt heures cinquante en changeant à Orléans.",
+          "options": [
+            "arriverez",
+            "arriveriez",
+            "êtes arrivé"
+          ],
+          "acceptedAnswers": [
+            "arriverez"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.correspondance.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi le voyageur veut-il arriver avant vingt et une heures ?",
+          "options": [
+            "La personne qui l’attend doit ensuite prendre son dernier bus.",
+            "La gare ferme à vingt et une heures.",
+            "Il doit changer de train à Tours."
+          ],
+          "acceptedAnswers": [
+            "La personne qui l’attend doit ensuite prendre son dernier bus."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -628,6 +703,81 @@
         "correspondance",
         "métro",
         "budget"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.voyager.trajets.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "la décision dépend de la confirmation du lieu d’arrivée",
+            "le trajet est déjà acheté",
+            "le car arrive trop tard"
+          ],
+          "acceptedAnswers": [
+            "la décision dépend de la confirmation du lieu d’arrivée"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.trajets.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "avoir de la marge",
+          "options": [
+            "disposer d’un peu de temps supplémentaire",
+            "payer une somme en plus",
+            "réduire le temps de trajet"
+          ],
+          "acceptedAnswers": [
+            "disposer d’un peu de temps supplémentaire"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.trajets.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Même s’il ___ un changement, le car arrive à temps pour le métro.",
+          "options": [
+            "y a",
+            "a",
+            "aura"
+          ],
+          "acceptedAnswers": [
+            "y a"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.trajets.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi le train direct n’est-il pas choisi ?",
+          "options": [
+            "Il arrive après le dernier métro.",
+            "Il coûte plus de vingt-cinq euros.",
+            "Il faut changer à Blois."
+          ],
+          "acceptedAnswers": [
+            "Il arrive après le dernier métro."
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -939,6 +1089,81 @@
         "réservation",
         "arrivée-tardive",
         "train"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.voyager.hotel.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "il veut garder accès au code malgré la batterie faible",
+            "il compte laisser la clé dans le train",
+            "il arrivera avant la fermeture de la réception"
+          ],
+          "acceptedAnswers": [
+            "il veut garder accès au code malgré la batterie faible"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.hotel.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "à droite de",
+          "options": [
+            "du côté droit de",
+            "en face de",
+            "au-dessous de"
+          ],
+          "acceptedAnswers": [
+            "du côté droit de"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.hotel.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Si vous ne le ___ pas, appelez le numéro affiché.",
+          "options": [
+            "recevez",
+            "recevrez",
+            "recevoir"
+          ],
+          "acceptedAnswers": [
+            "recevez"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.voyager.hotel.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi l’hôtel propose-t-il d’envoyer le code à l’accompagnant ?",
+          "options": [
+            "Le téléphone du voyageur est presque déchargé.",
+            "La réception ferme le lendemain.",
+            "Le voyageur a perdu son billet."
+          ],
+          "acceptedAnswers": [
+            "Le téléphone du voyageur est presque déchargé."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

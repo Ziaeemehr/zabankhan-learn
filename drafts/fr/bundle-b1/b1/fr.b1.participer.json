@@ -309,6 +309,81 @@
         "réclamation",
         "réunion",
         "participation-à-distance"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.participer.acces.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "l’équipe doit choisir une modalité accessible",
+            "la participante ne veut plus donner son avis",
+            "la salle sera forcément déplacée"
+          ],
+          "acceptedAnswers": [
+            "l’équipe doit choisir une modalité accessible"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.acces.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "après coup",
+          "options": [
+            "plus tard, une fois l’événement passé",
+            "juste avant la réunion",
+            "à l’entrée de la salle"
+          ],
+          "acceptedAnswers": [
+            "plus tard, une fois l’événement passé"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.acces.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Je vous confirmerai la solution avant que la réunion ___ lieu.",
+          "options": [
+            "ait",
+            "a",
+            "aura"
+          ],
+          "acceptedAnswers": [
+            "ait"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.acces.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Comment la participante pourra-t-elle transmettre son avis ?",
+          "options": [
+            "En répondant au courriel avec ses remarques.",
+            "En venant à la salle inaccessible.",
+            "En appelant le gardien."
+          ],
+          "acceptedAnswers": [
+            "En répondant au courriel avec ses remarques."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -619,6 +694,81 @@
         "fête-de-quartier",
         "bénévolat",
         "accueil"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.participer.fete.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "Nora pourrait assurer l’accueil après son départ",
+            "la bénévole restera jusqu’au soir",
+            "le gardien accueillera les voisins"
+          ],
+          "acceptedAnswers": [
+            "Nora pourrait assurer l’accueil après son départ"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.fete.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "prendre le relais",
+          "options": [
+            "continuer une tâche commencée par quelqu’un d’autre",
+            "installer les tables plus tôt",
+            "annuler une activité"
+          ],
+          "acceptedAnswers": [
+            "continuer une tâche commencée par quelqu’un d’autre"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.fete.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Nora prendra l’accueil si elle ___ disponible.",
+          "options": [
+            "est",
+            "soit",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "est"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.fete.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi faut-il demander au gardien de laisser le passage libre ?",
+          "options": [
+            "Pour pouvoir sortir les tables facilement.",
+            "Pour empêcher les voisins d’entrer.",
+            "Pour ranger les listes à l’entrée."
+          ],
+          "acceptedAnswers": [
+            "Pour pouvoir sortir les tables facilement."
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -930,6 +1080,81 @@
         "météo",
         "concert",
         "organisation-d-événement"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.participer.pluie.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "le message doit distinguer les informations confirmées des points à vérifier",
+            "la fête est annulée entièrement",
+            "le concert est déjà reprogrammé"
+          ],
+          "acceptedAnswers": [
+            "le message doit distinguer les informations confirmées des points à vérifier"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.pluie.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "à quoi s’attendre",
+          "options": [
+            "ce qui va probablement se passer",
+            "où trouver une nouvelle date",
+            "qui a envoyé le message"
+          ],
+          "acceptedAnswers": [
+            "ce qui va probablement se passer"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.pluie.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Nous n’avons pas encore ___ de nouvelle date pour le concert.",
+          "options": [
+            "de",
+            "une",
+            "la"
+          ],
+          "acceptedAnswers": [
+            "de"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.participer.pluie.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi faut-il revoir le plan des tables ?",
+          "options": [
+            "La salle est plus petite et les gens doivent circuler.",
+            "Le concert aura lieu dans la cour.",
+            "Les familles arrivent avant quatorze heures."
+          ],
+          "acceptedAnswers": [
+            "La salle est plus petite et les gens doivent circuler."
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

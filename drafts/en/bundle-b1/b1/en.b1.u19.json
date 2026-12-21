@@ -435,7 +435,83 @@
       "id": "en.b1.u19.l1",
       "targetLanguage": "en",
       "titleFr": "Relationships and Feelings — Speaking honestly after a hurtful joke",
-      "objectiveFr": "Explain how a hurtful joke affected a friendship and discuss better choices."
+      "objectiveFr": "Explain how a hurtful joke affected a friendship and discuss better choices.",
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u19.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I explained that the comment made me feel small, especially because I had just started the job.",
+            "Did you talk to Jordan after the family dinner?",
+            "Yes. I felt hurt when he joked about my new job in front of everyone."
+          ],
+          "acceptedAnswers": [
+            "I explained that the comment made me feel small, especially because I had just started the job."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u19.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “hurt” mean?",
+          "options": [
+            "upset because of something another person did",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "upset because of something another person did"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «hurt» به معنی «ناراحت و آزرده» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u19.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I can see why. He should have asked if you ____ comfortable with that joke.”",
+          "options": [
+            "were",
+            "was",
+            "are"
+          ],
+          "acceptedAnswers": [
+            "were"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u19.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "He apologized again and offered to check in before the next family dinner. We are meeting for lunch on Saturday.",
+            "He said he should have asked me privately before joking. It helped to hear that.",
+            "Did you talk to Jordan after the family dinner?"
+          ],
+          "acceptedAnswers": [
+            "He apologized again and offered to check in before the next family dinner. We are meeting for lunch on Saturday."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "turns": [
@@ -872,7 +948,83 @@
       "id": "en.b1.u19.l2",
       "targetLanguage": "en",
       "titleFr": "Relationships and Feelings — Making things right after a missed event",
-      "objectiveFr": "Apologize for forgetting an important family event and suggest a way to reconnect."
+      "objectiveFr": "Apologize for forgetting an important family event and suggest a way to reconnect.",
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u19.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I called this morning. I said I was sorry and that I should have made her event a priority.",
+            "You sounded upset after your call with your sister. Is everything okay?",
+            "We argued because I forgot her art show. She had saved me a seat."
+          ],
+          "acceptedAnswers": [
+            "I called this morning. I said I was sorry and that I should have made her event a priority."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u19.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “argue” mean?",
+          "options": [
+            "to disagree with someone in an angry or serious way",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "to disagree with someone in an angry or serious way"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «argue» به معنی «بحث کردن» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u19.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I called this morning. I said I ____ sorry and that I should have made her event a priority.”",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "acceptedAnswers": [
+            "was"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u19.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Yes. I could have made excuses, but I told her the truth. She said we can plan another day together.",
+            "That gives you time to talk while you help.",
+            "You sounded upset after your call with your sister. Is everything okay?"
+          ],
+          "acceptedAnswers": [
+            "Yes. I could have made excuses, but I told her the truth. She said we can plan another day together."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

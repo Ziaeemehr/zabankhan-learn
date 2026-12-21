@@ -441,7 +441,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u11.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "What do you do during a review session? I used to reread the same page, too.",
+            "I used to reread my biology notes all night before a test, and I was exhausted the next morning.",
+            "Is that why you joined the evening study group for the course?"
+          ],
+          "acceptedAnswers": [
+            "What do you do during a review session? I used to reread the same page, too."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u11.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “schedule” mean?",
+          "options": [
+            "a plan that shows when activities will happen",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a plan that shows when activities will happen"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "در این جمله، «schedule» به معنی «برنامهٔ زمانی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u11.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I used to reread my biology notes all night before a test, and I ____ exhausted the next morning.”",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "acceptedAnswers": [
+            "was"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u11.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Good. You will have time to review without staying up all night.",
+            "Great. I will finish the lab summary tonight, then we can use the practice set tomorrow.",
+            "I used to reread my biology notes all night before a test, and I was exhausted the next morning."
+          ],
+          "acceptedAnswers": [
+            "Good. You will have time to review without staying up all night."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u11.l2",
@@ -888,7 +964,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u11.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Could you use an outline and keep only the main points?",
+            "I used to write down every sentence in class, so I never had time to join the discussion.",
+            "Is that still a problem in your evening project course?"
+          ],
+          "acceptedAnswers": [
+            "Could you use an outline and keep only the main points?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u11.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “outline” mean?",
+          "options": [
+            "a short plan showing the main points",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a short plan showing the main points"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "در این جمله، «outline» به معنی «طرح کلی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u11.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “A little. Our group presentation is due Monday, and I ____ not finished my part.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u11.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Good. Your outline will keep you on time, and Nina’s example will still be included.",
+            "We will meet in the library tomorrow. I am getting used to speaking without reading every line.",
+            "I used to write down every sentence in class, so I never had time to join the discussion."
+          ],
+          "acceptedAnswers": [
+            "Good. Your outline will keep you on time, and Nina’s example will still be included."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

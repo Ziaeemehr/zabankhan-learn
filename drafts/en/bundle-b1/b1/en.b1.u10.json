@@ -461,7 +461,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.bank-question-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Let us list the costs first. The phone bill and the water bill are both due Friday.",
+            "I checked our account after dinner, and the balance is lower than I expected.",
+            "Did the rent come out early, or did we spend more on groceries?"
+          ],
+          "acceptedAnswers": [
+            "Let us list the costs first. The phone bill and the water bill are both due Friday."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.bank-question-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “balance” mean?",
+          "options": [
+            "the amount of money in an account",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "the amount of money in an account"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «balance» به معنی «موجودی حساب» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.bank-question-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “The rent cleared yesterday. I wish I ____ checked the balance before I ordered takeout.”",
+          "options": [
+            "had",
+            "have",
+            "has"
+          ],
+          "acceptedAnswers": [
+            "had"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.bank-question-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. We will review it next Sunday and adjust it if anything changes.",
+            "I have written that plan in my budget, and I hope it helps.",
+            "I checked our account after dinner, and the balance is lower than I expected."
+          ],
+          "acceptedAnswers": [
+            "Great. We will review it next Sunday and adjust it if anything changes."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.bank-question-2",
@@ -923,7 +999,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.bank-question-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "The cashier checked the register. There is only one payment, and she gave you a receipt.",
+            "The card reader showed that my payment was pending at the pharmacy, even though I have money in my account.",
+            "That is frustrating. Did you enter the right PIN?"
+          ],
+          "acceptedAnswers": [
+            "The cashier checked the register. There is only one payment, and she gave you a receipt."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.bank-question-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “card reader” mean?",
+          "options": [
+            "a machine that reads a bank card to take payment",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a machine that reads a bank card to take payment"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «card reader» به معنی «دستگاه کارت‌خوان» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.bank-question-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “The card reader showed that my payment was pending at the pharmacy, even though I ____ money in my account.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.bank-question-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Sounds sensible. The cashier confirmed one payment, so you have the details you need.",
+            "I will check the balance tomorrow morning, and I hope it is clear. I will call if the extra charge is still there.",
+            "The card reader showed that my payment was pending at the pharmacy, even though I have money in my account."
+          ],
+          "acceptedAnswers": [
+            "Sounds sensible. The cashier confirmed one payment, so you have the details you need."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

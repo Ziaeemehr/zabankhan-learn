@@ -459,7 +459,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u16.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Thanks. The warranty covers the charging port, but it does not cover screen damage.",
+            "I dropped my phone yesterday, and now there is a crack near the camera.",
+            "I’m sorry that happened. Would you mind showing me the screen?"
+          ],
+          "acceptedAnswers": [
+            "Thanks. The warranty covers the charging port, but it does not cover screen damage."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u16.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “crack” mean?",
+          "options": [
+            "a narrow line caused by damage",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a narrow line caused by damage"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «crack» به معنی «ترک» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u16.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “Yes, I ____ the warranty email right here.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u16.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Yes. We can finish the covered repair this afternoon, and I’ll call before doing any other work.",
+            "That is a relief. Could you fix the port today and call me with the screen estimate?",
+            "I dropped my phone yesterday, and now there is a crack near the camera."
+          ],
+          "acceptedAnswers": [
+            "Yes. We can finish the covered repair this afternoon, and I’ll call before doing any other work."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u16.l2",
@@ -917,7 +993,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u16.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Thank you. I can see two completed payments on your account.",
+            "Hi, Jenna. I’m calling about my gym membership payment from this morning.",
+            "I can help. What seems to be the problem?"
+          ],
+          "acceptedAnswers": [
+            "Thank you. I can see two completed payments on your account."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u16.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “membership” mean?",
+          "options": [
+            "the state of belonging to a club or service",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "the state of belonging to a club or service"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «membership» به معنی «عضویت» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u16.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “Hi, Jenna. I’m calling about my gym membership payment from this morning.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u16.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "You’re welcome, Malik. I’m sorry for the extra charge, and I’ll follow up as soon as I hear back.",
+            "Thanks for sorting it out. I’ll watch for your email and check the statement later.",
+            "Hi, Jenna. I’m calling about my gym membership payment from this morning."
+          ],
+          "acceptedAnswers": [
+            "You’re welcome, Malik. I’m sorry for the extra charge, and I’ll follow up as soon as I hear back."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

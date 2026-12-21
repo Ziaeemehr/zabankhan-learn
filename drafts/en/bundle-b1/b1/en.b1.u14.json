@@ -486,7 +486,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u14.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "The label says Maya Chen, but I want another detail before I hand it over.",
+            "A visitor left a portfolio near the gallery desk, and the gallery closes in twenty minutes.",
+            "I found the portfolio that has a narrow green strap, but two people are waiting for lost items."
+          ],
+          "acceptedAnswers": [
+            "The label says Maya Chen, but I want another detail before I hand it over."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u14.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “portfolio” mean?",
+          "options": [
+            "a collection of someone’s work",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a collection of someone’s work"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «portfolio» به معنی «پوشهٔ طراحی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u14.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “She described it exactly, so I ____ returned the portfolio to its owner.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t12"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u14.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Maya is relieved, and she is taking the drawing that she needs for tomorrow’s class.",
+            "Good. I will record the return before we close the gallery.",
+            "A visitor left a portfolio near the gallery desk, and the gallery closes in twenty minutes."
+          ],
+          "acceptedAnswers": [
+            "Maya is relieved, and she is taking the drawing that she needs for tomorrow’s class."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u14.l2",
@@ -946,7 +1022,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u14.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "The volunteer who tested it left a note beside the supply cabinet.",
+            "The community center needs one lamp for its reading room before the weekend program starts.",
+            "We have two donated lamps that look alike, and the driver will arrive at noon."
+          ],
+          "acceptedAnswers": [
+            "The volunteer who tested it left a note beside the supply cabinet."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u14.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “brass” mean?",
+          "options": [
+            "a yellow metal made mainly from copper and zinc",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a yellow metal made mainly from copper and zinc"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "در این جمله، «brass» به معنی «برنجی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u14.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “The community center needs one lamp for its reading room before the weekend program starts.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u14.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "The new lamp arrived early, and the reading room is ready for the weekend.",
+            "Great. I will tell the driver to leave both donated lamps for repair.",
+            "The community center needs one lamp for its reading room before the weekend program starts."
+          ],
+          "acceptedAnswers": [
+            "The new lamp arrived early, and the reading room is ready for the weekend."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

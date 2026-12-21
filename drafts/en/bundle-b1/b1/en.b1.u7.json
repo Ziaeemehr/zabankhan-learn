@@ -465,7 +465,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.healthy-habits-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Just note when you go to bed, when you wake up, and how much coffee you have.",
+            "I have been waking up tired since I started the early shift at the bakery.",
+            "How much sleep do you get on a work night?"
+          ],
+          "acceptedAnswers": [
+            "Just note when you go to bed, when you wake up, and how much coffee you have."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.healthy-habits-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “early shift” mean?",
+          "options": [
+            "a work period that begins early in the day",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a work period that begins early in the day"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «early shift» به معنی «شیفت زودهنگام» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.healthy-habits-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I ____ been waking up tired since I started the early shift at the bakery.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.healthy-habits-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. If you still feel tired after a week, we can discuss what to do next.",
+            "That sounds manageable. I will start tonight and set my phone alarm for bedtime.",
+            "I have been waking up tired since I started the early shift at the bakery."
+          ],
+          "acceptedAnswers": [
+            "Great. If you still feel tired after a week, we can discuss what to do next."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.healthy-habits-2",
@@ -923,7 +999,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.healthy-habits-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "That sounds sensible. How much time can you spare each day?",
+            "I signed up for the neighborhood 5K, but I have not run in months.",
+            "When is it?"
+          ],
+          "acceptedAnswers": [
+            "That sounds sensible. How much time can you spare each day?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.healthy-habits-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “5K” mean?",
+          "options": [
+            "a word or phrase used here for 5k",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a word or phrase used here for 5k"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «5K» به معنی «دوی پنج کیلومتری» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.healthy-habits-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I signed up for the neighborhood 5K, but I ____ not run in months.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.healthy-habits-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "That is a healthy choice. Let me know how the first walk goes on Monday.",
+            "I will try the walks first and skip the race if I am not ready.",
+            "I signed up for the neighborhood 5K, but I have not run in months."
+          ],
+          "acceptedAnswers": [
+            "That is a healthy choice. Let me know how the first walk goes on Monday."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

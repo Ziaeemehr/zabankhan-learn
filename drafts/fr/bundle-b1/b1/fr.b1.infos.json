@@ -304,6 +304,81 @@
         "presse-locale",
         "bibliothèque",
         "réunion-publique"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.infos.article.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "il faut distinguer cette opinion des faits confirmés",
+            "le journaliste annonce une date officielle",
+            "les élus ont déjà approuvé le projet"
+          ],
+          "acceptedAnswers": [
+            "il faut distinguer cette opinion des faits confirmés"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.article.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "selon le journaliste",
+          "options": [
+            "d’après l’opinion exprimée dans l’article",
+            "d’après une décision officielle",
+            "d’après les habitants présents"
+          ],
+          "acceptedAnswers": [
+            "d’après l’opinion exprimée dans l’article"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.article.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "L’ouverture n’___ pas encore été décidée.",
+          "options": [
+            "a",
+            "est",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "a"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.article.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Qu’est-ce qui est déjà confirmé ?",
+          "options": [
+            "Une réunion publique aura lieu jeudi.",
+            "La bibliothèque ouvrira bientôt.",
+            "La mairie a choisi la salle définitive."
+          ],
+          "acceptedAnswers": [
+            "Une réunion publique aura lieu jeudi."
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -615,6 +690,81 @@
         "marché",
         "mairie",
         "vérification-des-sources"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.infos.sources.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "son inquiétude n’est pas encore un résultat établi",
+            "le marché a déjà perdu ses clients",
+            "la mairie a annulé l’essai"
+          ],
+          "acceptedAnswers": [
+            "son inquiétude n’est pas encore un résultat établi"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.sources.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "un témoignage",
+          "options": [
+            "le récit ou l’avis d’une personne concernée",
+            "une décision définitive",
+            "une donnée vérifiée par tous"
+          ],
+          "acceptedAnswers": [
+            "le récit ou l’avis d’une personne concernée"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.sources.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "La commerçante craint que ses clients ___ le chemin.",
+          "options": [
+            "ne connaissent pas",
+            "ne connaissent",
+            "ne connaîtraient"
+          ],
+          "acceptedAnswers": [
+            "ne connaissent pas"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.sources.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Quelle source donne la date de l’essai ?",
+          "options": [
+            "Le site de la ville.",
+            "Le témoignage de la commerçante.",
+            "Le journal seulement."
+          ],
+          "acceptedAnswers": [
+            "Le site de la ville."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -926,6 +1076,81 @@
         "horaires",
         "travaux",
         "rectification"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.infos.rectificatif.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "la correction doit limiter l’information au mercredi matin",
+            "la bibliothèque est fermée toute la semaine",
+            "l’entrée par la cour est interdite"
+          ],
+          "acceptedAnswers": [
+            "la correction doit limiter l’information au mercredi matin"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "longer le bâtiment",
+          "options": [
+            "marcher le long du bâtiment",
+            "entrer par la porte principale",
+            "traverser le bâtiment"
+          ],
+          "acceptedAnswers": [
+            "marcher le long du bâtiment"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Les horaires habituels ___ l’après-midi.",
+          "options": [
+            "reprennent",
+            "reprend",
+            "reprendront"
+          ],
+          "acceptedAnswers": [
+            "reprennent"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Quand l’entrée principale sera-t-elle fermée ?",
+          "options": [
+            "Mercredi matin.",
+            "Toute la semaine.",
+            "Mercredi après-midi."
+          ],
+          "acceptedAnswers": [
+            "Mercredi matin."
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

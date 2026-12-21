@@ -456,7 +456,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.interview-practice-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Last spring, I booked two customers for the same time by mistake.",
+            "Welcome, Luis. What interested you in our clinic scheduler position?",
+            "I have worked with customers for four years, and I enjoy helping people find clear answers."
+          ],
+          "acceptedAnswers": [
+            "Last spring, I booked two customers for the same time by mistake."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.interview-practice-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “scheduler” mean?",
+          "options": [
+            "a person or tool that arranges times for appointments",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a person or tool that arranges times for appointments"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «scheduler» به معنی «هماهنگ‌کنندهٔ برنامه یا نوبت‌ها» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.interview-practice-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I ____ worked with customers for four years, and I enjoy helping people find clear answers.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.interview-practice-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Thank you. I have enjoyed speaking with you, and I am available Tuesday or Thursday.",
+            "That works. You have given clear examples, and I would like you to meet the team next week.",
+            "Welcome, Luis. What interested you in our clinic scheduler position?"
+          ],
+          "acceptedAnswers": [
+            "Thank you. I have enjoyed speaking with you, and I am available Tuesday or Thursday."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.interview-practice-2",
@@ -912,7 +988,83 @@
           },
           "correctOptionId": "b"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.interview-practice-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I listen carefully, and I have learned to explain difficult steps in simple words.",
+            "Thanks for joining the video interview, Elena. How did you hear about this support role?",
+            "A former coworker told me about it. I have helped customers by phone for six years."
+          ],
+          "acceptedAnswers": [
+            "I listen carefully, and I have learned to explain difficult steps in simple words."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.interview-practice-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “support role” mean?",
+          "options": [
+            "a job that helps customers or coworkers",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a job that helps customers or coworkers"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «support role» به معنی «سمت پشتیبانی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.interview-practice-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “A former coworker told me about it. I ____ helped customers by phone for six years.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.interview-practice-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great, thank you. I have enjoyed our conversation, and I look forward to hearing from you.",
+            "I will send an updated invite now. Your examples show the patience we need.",
+            "Thanks for joining the video interview, Elena. How did you hear about this support role?"
+          ],
+          "acceptedAnswers": [
+            "Great, thank you. I have enjoyed our conversation, and I look forward to hearing from you."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

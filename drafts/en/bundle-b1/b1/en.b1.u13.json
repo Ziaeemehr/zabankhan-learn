@@ -476,7 +476,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u13.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "She said that the delivery would come before noon today.",
+            "Did you hear from the building manager about the heat?",
+            "Yes. She said that the repair team had checked the boiler yesterday."
+          ],
+          "acceptedAnswers": [
+            "She said that the delivery would come before noon today."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u13.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “boiler” mean?",
+          "options": [
+            "a machine that heats water or a building",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a machine that heats water or a building"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «boiler» به معنی «دیگ گرمایش» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u13.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I did. The manager asked whether I could wait at home, but I ____ a meeting.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t8"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u13.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Thanks. Now we have a plan, even if the part arrives late.",
+            "Good. I will tell you when they call, so you can update the other neighbors.",
+            "Did you hear from the building manager about the heat?"
+          ],
+          "acceptedAnswers": [
+            "Thanks. Now we have a plan, even if the part arrives late."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u13.l2",
@@ -925,7 +1001,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u13.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I did. He said that she could speak for twenty minutes and take questions after.",
+            "Did you speak to the event coordinator about the guest talk?",
+            "Yes. He said that the speaker had changed her train yesterday."
+          ],
+          "acceptedAnswers": [
+            "I did. He said that she could speak for twenty minutes and take questions after."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u13.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “coordinator” mean?",
+          "options": [
+            "a person who organizes an event or activity",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a person who organizes an event or activity"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «coordinator» به معنی «هماهنگ‌کننده» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u13.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “Did you speak to the event coordinator about the guest talk?”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u13.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Perfect. I will meet the speaker at the entrance, and you can greet the guests.",
+            "I will also add that questions are welcome at the end.",
+            "Did you speak to the event coordinator about the guest talk?"
+          ],
+          "acceptedAnswers": [
+            "Perfect. I will meet the speaker at the entrance, and you can greet the guests."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

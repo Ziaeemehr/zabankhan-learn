@@ -452,7 +452,83 @@
           "correctOptionId": "a",
           "promptFr": "What would Luis do if the caretaker were out?"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.what-if-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Good idea. The delivery is in two crates, and the cart has a loose wheel.",
+            "The library garden team has twelve volunteers for Saturday’s planting.",
+            "I printed the sign-up sheet, but the forecast says showers after noon."
+          ],
+          "acceptedAnswers": [
+            "Good idea. The delivery is in two crates, and the cart has a loose wheel."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.what-if-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “sign-up sheet” mean?",
+          "options": [
+            "a page where people write their names to join an activity",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a page where people write their names to join an activity"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «sign-up sheet» به معنی «برگهٔ ثبت‌نام» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.what-if-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “If we ____ a second cart, we’d move both crates at once.”",
+          "options": [
+            "had",
+            "have",
+            "has"
+          ],
+          "acceptedAnswers": [
+            "had"
+          ],
+          "sourceTurnIds": [
+            "t7"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.what-if-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "The nursery can deliver at ten. Our plan will work, even if it rains.",
+            "If the ground gets muddy, we’ll use the paved path and keep the roots covered.",
+            "The library garden team has twelve volunteers for Saturday’s planting."
+          ],
+          "acceptedAnswers": [
+            "The nursery can deliver at ten. Our plan will work, even if it rains."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.what-if-2",
@@ -909,7 +985,83 @@
           "correctOptionId": "a",
           "promptFr": "What would Leila do if they offered only morning interviews?"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.what-if-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "That makes sense. What would you do if they offered only morning interviews?",
+            "I want to apply for a design internship, but I thought the deadline was Friday.",
+            "The internship listing says the deadline is midnight tonight. If your portfolio is ready, we can send the application now."
+          ],
+          "acceptedAnswers": [
+            "That makes sense. What would you do if they offered only morning interviews?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.what-if-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “internship” mean?",
+          "options": [
+            "a temporary work placement for learning a job",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a temporary work placement for learning a job"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «internship» به معنی «دورهٔ کارآموزی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.what-if-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “If I got an interview, I ____ ask whether the schedule could work with my classes.”",
+          "options": [
+            "would",
+            "will",
+            "could"
+          ],
+          "acceptedAnswers": [
+            "would"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.what-if-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Absolutely. Let’s choose a time tomorrow, now that the application is safely in.",
+            "If they offered me an interview, I’d practice my answers with you before class.",
+            "I want to apply for a design internship, but I thought the deadline was Friday."
+          ],
+          "acceptedAnswers": [
+            "Absolutely. Let’s choose a time tomorrow, now that the application is safely in."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ],
   "unitQuestions": null

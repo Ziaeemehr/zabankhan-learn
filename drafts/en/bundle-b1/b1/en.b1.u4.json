@@ -479,7 +479,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.team-discussion-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "That sounds fair. We could meet at one and work for two hours.",
+            "The neighborhood group has to choose a date for the cleanup, and the park is closed on Sunday.",
+            "I think Saturday morning is our best choice because families can come before lunch."
+          ],
+          "acceptedAnswers": [
+            "That sounds fair. We could meet at one and work for two hours."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.team-discussion-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “cleanup” mean?",
+          "options": [
+            "an organized activity to make an area clean",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "an organized activity to make an area clean"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «cleanup» به معنی «پاک‌سازی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.team-discussion-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “The neighborhood group has to choose a date for the cleanup, and the park is closed on Sunday.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.team-discussion-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "I will bring the cleanup supplies and send the final plan tonight.",
+            "Great. I will tell the group we will meet at one by the park entrance.",
+            "The neighborhood group has to choose a date for the cleanup, and the park is closed on Sunday."
+          ],
+          "acceptedAnswers": [
+            "I will bring the cleanup supplies and send the final plan tonight."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.team-discussion-2",
@@ -959,7 +1035,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.team-discussion-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Then they may not want to give a full review. We should make the meeting easy to join.",
+            "The book club wants to discuss the new novel, but we only have forty minutes in the community room.",
+            "I think everyone should give a short review. That way, each person gets a chance to speak."
+          ],
+          "acceptedAnswers": [
+            "Then they may not want to give a full review. We should make the meeting easy to join."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.team-discussion-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “novel” mean?",
+          "options": [
+            "a long fictional book",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a long fictional book"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «novel» به معنی «رمان» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.team-discussion-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “The book club wants to discuss the new novel, but we only have forty minutes in the community room.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.team-discussion-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. I will bring three questions to help us get the discussion started.",
+            "I will send the plan to the members and ask who wants to review the book.",
+            "The book club wants to discuss the new novel, but we only have forty minutes in the community room."
+          ],
+          "acceptedAnswers": [
+            "Great. I will bring three questions to help us get the discussion started."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ],
   "reviewQuestions": [

@@ -471,7 +471,83 @@
       "usageNoteFa": "برای مقایسه، صفت یا قید تفضیلی را با than به معیار مقایسه وصل کنید: faster than the glass bin. برای اسم جمعِ قابل‌شمارش از too many و برای اسم غیرقابل‌شمارش از too much استفاده کنید. در شرط محتمل، بعد از if زمان حال ساده می‌آید، حتی اگر نتیجه با will باشد؛ فارسی‌زبان‌ها گاهی به‌اشتباه will را هم بعد از if می‌آورند.",
       "objectiveFr": "Explain why an apartment recycling area is difficult to use and agree on practical changes.",
       "titleFr": "A Better Recycling Setup",
-      "targetLanguage": "en"
+      "targetLanguage": "en",
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u17.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "If we flatten the boxes, we will make room for more paper.",
+            "The recycling area is a mess again. People left boxes beside the bins this morning.",
+            "I saw them. The paper bin fills up faster than the glass bin."
+          ],
+          "acceptedAnswers": [
+            "If we flatten the boxes, we will make room for more paper."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u17.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “recycling area” mean?",
+          "options": [
+            "a place where materials are sorted for reuse",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a place where materials are sorted for reuse"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «recycling area» به معنی «محوطهٔ بازیافت» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u17.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “The recycling area is a mess again. People left boxes beside the bins this morning.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u17.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Then the area should stay cleaner, and the next pickup will be much easier.",
+            "Great. I will post the sign tomorrow, and I can show the new tenants how to sort things.",
+            "The recycling area is a mess again. People left boxes beside the bins this morning."
+          ],
+          "acceptedAnswers": [
+            "Then the area should stay cleaner, and the next pickup will be much easier."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u17.l2",
@@ -943,7 +1019,83 @@
       "usageNoteFa": "در مقایسه، از صفت تفضیلی همراه than استفاده کنید: faster than the bus. برای مقدار زیادِ اسم جمعِ قابل‌شمارش بگویید too many cars؛ برای اسم غیرقابل‌شمارش too much traffic. در شرط محتمل، پس از if حال ساده می‌آید و نتیجه با will یا can بیان می‌شود. پس از if، will نگذارید.",
       "objectiveFr": "Compare travel options after a traffic delay and choose a bike route to the museum.",
       "titleFr": "A Faster Trip Across Town",
-      "targetLanguage": "en"
+      "targetLanguage": "en",
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u17.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "If the rain holds off, we can ride to the museum in about fifteen minutes.",
+            "The bus is stuck in traffic, and we have been waiting for twenty minutes.",
+            "The next one may be even later. The train is faster than the bus at rush hour."
+          ],
+          "acceptedAnswers": [
+            "If the rain holds off, we can ride to the museum in about fifteen minutes."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u17.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “rush hour” mean?",
+          "options": [
+            "the busy time when many people travel to or from work",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "the busy time when many people travel to or from work"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «rush hour» به معنی «ساعت شلوغی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u17.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “The bus is stuck in traffic, and we ____ been waiting for twenty minutes.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u17.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Deal. We have helmets in our bags, so we can set off as soon as we cross.",
+            "Let us rent the bikes. We will take the quiet route and return them near the museum.",
+            "The bus is stuck in traffic, and we have been waiting for twenty minutes."
+          ],
+          "acceptedAnswers": [
+            "Deal. We have helmets in our bags, so we can set off as soon as we cross."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

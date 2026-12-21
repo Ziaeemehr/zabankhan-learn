@@ -306,6 +306,81 @@
         "concert",
         "musique",
         "spectacle"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.pilot.concert.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "l’expérience s’est améliorée vers la fin",
+            "le concert a été annulé avant la pause",
+            "elle n’a pas entendu la dernière chanson"
+          ],
+          "acceptedAnswers": [
+            "l’expérience s’est améliorée vers la fin"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.concert.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "à peine",
+          "options": [
+            "presque pas",
+            "de plus en plus",
+            "tout à fait"
+          ],
+          "acceptedAnswers": [
+            "presque pas"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.concert.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "La dernière chanson l’___ vraiment émue.",
+          "options": [
+            "a",
+            "est",
+            "avait"
+          ],
+          "acceptedAnswers": [
+            "a"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.concert.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Qu’est-ce qui a changé après la pause ?",
+          "options": [
+            "Le son s’est amélioré et les paroles étaient plus claires.",
+            "La chanteuse a quitté la scène.",
+            "Le public s’est mis à parler davantage."
+          ],
+          "acceptedAnswers": [
+            "Le son s’est amélioré et les paroles étaient plus claires."
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -616,6 +691,81 @@
         "exposition",
         "photographie",
         "patrimoine-local"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.pilot.exposition.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "sa mémoire peut enrichir la visite",
+            "elle n’aime pas les photos anciennes",
+            "elle a déjà prêté toutes les photos"
+          ],
+          "acceptedAnswers": [
+            "sa mémoire peut enrichir la visite"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.exposition.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "valoir le déplacement",
+          "options": [
+            "mériter le temps et le trajet nécessaires",
+            "permettre de se déplacer gratuitement",
+            "être situé près de la maison"
+          ],
+          "acceptedAnswers": [
+            "mériter le temps et le trajet nécessaires"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.exposition.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "J’y ___ avec quelqu’un qui connaît le quartier.",
+          "options": [
+            "retournerais",
+            "retourne",
+            "retournerai"
+          ],
+          "acceptedAnswers": [
+            "retournerais"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.exposition.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Qu’est-ce qui a déçu le visiteur ?",
+          "options": [
+            "Il y avait peu de témoignages.",
+            "Les photos étaient trop récentes.",
+            "Les dates étaient absentes."
+          ],
+          "acceptedAnswers": [
+            "Il y avait peu de témoignages."
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -927,6 +1077,81 @@
         "atelier",
         "médiathèque",
         "annulation"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.pilot.atelier.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "ils ont transformé l’annulation en occasion de pratiquer",
+            "ils ont attendu devant la porte toute la journée",
+            "ils ont abandonné la photographie"
+          ],
+          "acceptedAnswers": [
+            "ils ont transformé l’annulation en occasion de pratiquer"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.atelier.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "échanger des conseils",
+          "options": [
+            "se donner mutuellement des recommandations",
+            "vendre des appareils photo",
+            "annuler une activité"
+          ],
+          "acceptedAnswers": [
+            "se donner mutuellement des recommandations"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.atelier.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "L’atelier a été annulé parce que l’animatrice ___ malade.",
+          "options": [
+            "était",
+            "a été",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "était"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.atelier.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Comment le participant a-t-il finalement utilisé son samedi ?",
+          "options": [
+            "Il est allé à la médiathèque avec deux personnes du groupe.",
+            "Il a suivi l’atelier annulé.",
+            "Il est rentré directement chez lui."
+          ],
+          "acceptedAnswers": [
+            "Il est allé à la médiathèque avec deux personnes du groupe."
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -1235,6 +1460,81 @@
         "arrêt-de-bus",
         "accessibilité",
         "réunion-de-quartier"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.pilot.arret.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "il faut comparer les expériences de plusieurs groupes",
+            "le déplacement profite à tout le monde",
+            "les habitants de la rue refusent tout essai"
+          ],
+          "acceptedAnswers": [
+            "il faut comparer les expériences de plusieurs groupes"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.arret.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "à condition de",
+          "options": [
+            "seulement si",
+            "même si",
+            "parce que"
+          ],
+          "acceptedAnswers": [
+            "seulement si"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.arret.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "La mairie pourrait installer un panneau pendant que l’essai ___ en cours.",
+          "options": [
+            "est",
+            "sera",
+            "était"
+          ],
+          "acceptedAnswers": [
+            "est"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.pilot.arret.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi faut-il interroger aussi les usagers directement à l’arrêt ?",
+          "options": [
+            "Tout le monde ne répondra pas sur Internet.",
+            "La mairie n’a pas de site.",
+            "Les horaires ne sont pas encore affichés."
+          ],
+          "acceptedAnswers": [
+            "Tout le monde ne répondra pas sur Internet."
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

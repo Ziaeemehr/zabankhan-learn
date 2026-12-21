@@ -463,7 +463,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.travel-delay-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Could you ask them to rebook you without an extra fee?",
+            "The train from Albany was delayed, so I missed my connection in New York.",
+            "I am sorry. Had you already bought a ticket for the next train?"
+          ],
+          "acceptedAnswers": [
+            "Could you ask them to rebook you without an extra fee?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.travel-delay-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “miss a connection” mean?",
+          "options": [
+            "arrive too late to take the next train or bus",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "arrive too late to take the next train or bus"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «miss a connection» به معنی «از قطار یا پرواز بعدی جا ماندن» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.travel-delay-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “At least you ____ a confirmed seat now. Have they given you a meal voucher?”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t8"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.travel-delay-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "I am glad it worked out. Send me a message when you arrive.",
+            "Exactly. I have the new ticket and a little time to rest now.",
+            "The train from Albany was delayed, so I missed my connection in New York."
+          ],
+          "acceptedAnswers": [
+            "I am glad it worked out. Send me a message when you arrive."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.travel-delay-2",
@@ -927,7 +1003,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.travel-delay-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Can the airline deliver the suitcase to your hotel?",
+            "My flight landed late last night, and my suitcase never came off the belt.",
+            "Had you checked it at the counter before the flight?"
+          ],
+          "acceptedAnswers": [
+            "Can the airline deliver the suitcase to your hotel?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.travel-delay-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “suitcase” mean?",
+          "options": [
+            "a case used for carrying clothes when travelling",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a case used for carrying clothes when travelling"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «suitcase» به معنی «چمدان» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.travel-delay-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I ____ written it on the form, but the number was hard to read.”",
+          "options": [
+            "had",
+            "have",
+            "has"
+          ],
+          "acceptedAnswers": [
+            "had"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.travel-delay-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "I hope the suitcase arrives before you leave.",
+            "I have saved it. Now I can get ready for my meeting.",
+            "My flight landed late last night, and my suitcase never came off the belt."
+          ],
+          "acceptedAnswers": [
+            "I hope the suitcase arrives before you leave."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

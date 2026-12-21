@@ -308,6 +308,81 @@
         "réparation-de-vélo",
         "atelier",
         "réservation"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.mediation.velo.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "elle peut venir demander de l’aide sans acheter de pièce",
+            "elle doit réparer seule chez elle",
+            "elle doit apporter tous ses outils"
+          ],
+          "acceptedAnswers": [
+            "elle peut venir demander de l’aide sans acheter de pièce"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.velo.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "sur place",
+          "options": [
+            "dans le lieu où l’activité a lieu",
+            "à l’extérieur du quartier",
+            "dans le magasin de pièces"
+          ],
+          "acceptedAnswers": [
+            "dans le lieu où l’activité a lieu"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.velo.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il vaut mieux qu’elle ___ le diagnostic avant d’acheter.",
+          "options": [
+            "attende",
+            "attend",
+            "attendra"
+          ],
+          "acceptedAnswers": [
+            "attende"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.velo.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi vaut-il mieux attendre avant d’acheter une pièce ?",
+          "options": [
+            "La panne n’est pas encore identifiée.",
+            "Les outils sont interdits à l’atelier.",
+            "La voisine ne peut pas réserver."
+          ],
+          "acceptedAnswers": [
+            "La panne n’est pas encore identifiée."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -619,6 +694,81 @@
         "atelier",
         "inscription",
         "retouche"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.mediation.couture.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "la débutante peut apprendre sur place",
+            "elle doit déjà savoir utiliser la machine",
+            "elle doit apporter sa propre machine"
+          ],
+          "acceptedAnswers": [
+            "la débutante peut apprendre sur place"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.couture.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "reprendre un pantalon",
+          "options": [
+            "faire des retouches à un vêtement",
+            "acheter un pantalon plus long",
+            "laver un pantalon à la main"
+          ],
+          "acceptedAnswers": [
+            "faire des retouches à un vêtement"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.couture.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il suffit de s’inscrire ___ mercredi.",
+          "options": [
+            "avant",
+            "pendant",
+            "depuis"
+          ],
+          "acceptedAnswers": [
+            "avant"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.mediation.couture.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Que doit apporter la participante pour vérifier la longueur ?",
+          "options": [
+            "Les chaussures portées avec le pantalon.",
+            "Une machine à coudre.",
+            "Un morceau de tissu neuf."
+          ],
+          "acceptedAnswers": [
+            "Les chaussures portées avec le pantalon."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

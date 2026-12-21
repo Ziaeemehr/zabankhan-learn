@@ -454,7 +454,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u20.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Then I can review the budget as soon as she sends it. I will finish by four.",
+            "We need to launch the new booking page next Friday. Can we agree on the last tasks today?",
+            "Yes. The design is finished, but the price estimate has not arrived."
+          ],
+          "acceptedAnswers": [
+            "Then I can review the budget as soon as she sends it. I will finish by four."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u20.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “estimate” mean?",
+          "options": [
+            "an approximate cost or amount",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "an approximate cost or amount"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «estimate» به معنی «برآورد» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u20.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “We need to launch the new booking page next Friday. Can we agree on the last tasks today?”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u20.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Agreed. I will send the owners and deadlines to everyone now.",
+            "Let us keep Friday as our target and check the estimate at tomorrow’s meeting.",
+            "We need to launch the new booking page next Friday. Can we agree on the last tasks today?"
+          ],
+          "acceptedAnswers": [
+            "Agreed. I will send the owners and deadlines to everyone now."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u20.l2",
@@ -908,7 +984,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u20.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I can call the office manager now and confirm the room.",
+            "We need a room for Thursday’s customer workshop, and the invitations go out tomorrow.",
+            "I booked the large room last week, but the calendar now shows a training session there."
+          ],
+          "acceptedAnswers": [
+            "I can call the office manager now and confirm the room."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u20.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “customer workshop” mean?",
+          "options": [
+            "a meeting where customers take part in an activity",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a meeting where customers take part in an activity"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «customer workshop» به معنی «کارگاه مشتریان» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u20.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I ____ the activity list ready, but the name cards are not printed.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t8"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u20.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. I will print the cards by two, and we are ready for Thursday.",
+            "The manager says the room is free at eleven, so I will update the invitations now.",
+            "We need a room for Thursday’s customer workshop, and the invitations go out tomorrow."
+          ],
+          "acceptedAnswers": [
+            "Great. I will print the cards by two, and we are ready for Thursday."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

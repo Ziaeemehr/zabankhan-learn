@@ -412,7 +412,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.catching-up-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I have kept in touch by email with a few people. We have wanted to meet for months.",
+            "Daniel? I have not seen you since the office moved downtown.",
+            "Maya! I have just moved back after three years in Seattle."
+          ],
+          "acceptedAnswers": [
+            "I have kept in touch by email with a few people. We have wanted to meet for months."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.catching-up-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “moved back” mean?",
+          "options": [
+            "returned to live in a place again",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "returned to live in a place again"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «moved back» به معنی «به محل قبلی برگشته» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.catching-up-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “Daniel? I ____ not seen you since the office moved downtown.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.catching-up-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Done. We have found a place at last, and I will message the team tonight.",
+            "Sure. I have sent you the booking page. Add me, and I will invite the others.",
+            "Daniel? I have not seen you since the office moved downtown."
+          ],
+          "acceptedAnswers": [
+            "Done. We have found a place at last, and I will message the team tonight."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.catching-up-2",
@@ -828,7 +904,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.catching-up-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "No, I have never eaten there. Is it easy to get to by bus?",
+            "Luis, I have not seen you since the neighborhood festival.",
+            "I know. I have been back for only a week, and I have missed everyone."
+          ],
+          "acceptedAnswers": [
+            "No, I have never eaten there. Is it easy to get to by bus?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.catching-up-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “settled in” mean?",
+          "options": [
+            "become comfortable in a new home or place",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "become comfortable in a new home or place"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "در این جمله، «settled in» به معنی «جا افتاده» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.catching-up-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “Luis, I ____ not seen you since the neighborhood festival.”",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "have"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.catching-up-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. We have solved the problem, and I will see you all on Saturday.",
+            "Perfect. I have texted the group, and everyone is happy to meet there.",
+            "Luis, I have not seen you since the neighborhood festival."
+          ],
+          "acceptedAnswers": [
+            "Great. We have solved the problem, and I will see you all on Saturday."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

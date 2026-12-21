@@ -467,7 +467,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.sharing-a-story-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Suddenly, one box split open, and cans rolled across the floor.",
+            "You said your first shift at the food bank was memorable. What happened?",
+            "We were packing boxes for families when the delivery truck arrived early."
+          ],
+          "acceptedAnswers": [
+            "Suddenly, one box split open, and cans rolled across the floor."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “food bank” mean?",
+          "options": [
+            "an organization that gives food to people who need it",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "an organization that gives food to people who need it"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «food bank» به معنی «بانک غذا» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “Not really. I ____ labeling the bags while Nina was checking the list.”",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "acceptedAnswers": [
+            "was"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Yes. In the end, we checked every item and loaded the boxes before lunch.",
+            "Did the list still match the delivery?",
+            "You said your first shift at the food bank was memorable. What happened?"
+          ],
+          "acceptedAnswers": [
+            "Yes. In the end, we checked every item and loaded the boxes before lunch."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.sharing-a-story-2",
@@ -939,7 +1015,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.sharing-a-story-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "No audience was there yet. Suddenly, our teacher opened the side door.",
+            "How did your school play end up in the local paper?",
+            "We were rehearsing the final scene when the lights suddenly went out."
+          ],
+          "acceptedAnswers": [
+            "No audience was there yet. Suddenly, our teacher opened the side door."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “rehearsing” mean?",
+          "options": [
+            "practising for a performance",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "practising for a performance"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «rehearsing» به معنی «تمرین کردن» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I ____ holding the script while Ben was looking for a flashlight.”",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "acceptedAnswers": [
+            "was"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "We did. In the end, a reporter who was visiting the school wrote about our quick fix.",
+            "So you performed after all?",
+            "How did your school play end up in the local paper?"
+          ],
+          "acceptedAnswers": [
+            "We did. In the end, a reporter who was visiting the school wrote about our quick fix."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

@@ -305,6 +305,81 @@
         "travail",
         "dossier-partagé",
         "assistance-informatique"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.travail.accueil.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "elle peut signaler précisément ce qui reste bloqué",
+            "elle n’a encore rien préparé",
+            "elle doit refaire toutes ses notes"
+          ],
+          "acceptedAnswers": [
+            "elle peut signaler précisément ce qui reste bloqué"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.accueil.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "tenir au courant",
+          "options": [
+            "informer quelqu’un de l’évolution",
+            "demander un accès à sa place",
+            "terminer immédiatement le travail"
+          ],
+          "acceptedAnswers": [
+            "informer quelqu’un de l’évolution"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.accueil.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Si tu ne peux pas terminer aujourd’hui, ___ la responsable.",
+          "options": [
+            "préviens",
+            "préviendras",
+            "prévenir"
+          ],
+          "acceptedAnswers": [
+            "préviens"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.accueil.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Quelles informations aideront l’équipe à vérifier l’accès ?",
+          "options": [
+            "Une capture et le moment où l’erreur apparaît.",
+            "Le compte rendu déjà envoyé.",
+            "Le nom de la responsable et l’heure de la pause."
+          ],
+          "acceptedAnswers": [
+            "Une capture et le moment où l’erreur apparaît."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -610,6 +685,81 @@
         "assistance-informatique",
         "planning",
         "dossier-partagé"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.travail.support.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "les autres fichiers s’ouvrent normalement",
+            "tous les documents sont bloqués",
+            "le navigateur ne démarre plus"
+          ],
+          "acceptedAnswers": [
+            "les autres fichiers s’ouvrent normalement"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.support.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "d’où vient l’erreur",
+          "options": [
+            "quelle est l’origine du problème",
+            "où se trouve le bureau",
+            "quand la réunion commence"
+          ],
+          "acceptedAnswers": [
+            "quelle est l’origine du problème"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.support.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Demandez-lui quand la copie ___ faite.",
+          "options": [
+            "a été",
+            "est",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "a été"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.support.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi une copie d’hier pourrait-elle suffire ?",
+          "options": [
+            "Elle permettrait de préparer la discussion sur les absences.",
+            "Elle contient forcément toutes les modifications du jour.",
+            "Elle remplace le lien pour tous les collègues."
+          ],
+          "acceptedAnswers": [
+            "Elle permettrait de préparer la discussion sur les absences."
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -921,6 +1071,81 @@
         "passation",
         "absence",
         "dossier-partagé"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.travail.relais.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "elle peut utiliser le tableau précédent et demander conseil",
+            "elle doit inventer le total",
+            "elle doit attendre le retour de la collègue"
+          ],
+          "acceptedAnswers": [
+            "elle peut utiliser le tableau précédent et demander conseil"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.relais.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "en cas de doute",
+          "options": [
+            "si quelque chose n’est pas certain",
+            "après avoir envoyé le total",
+            "avant de vérifier les dossiers"
+          ],
+          "acceptedAnswers": [
+            "si quelque chose n’est pas certain"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.relais.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il faut qu’elle ___ les deux formulaires avant l’envoi.",
+          "options": [
+            "vérifie",
+            "vérifier",
+            "vérifiera"
+          ],
+          "acceptedAnswers": [
+            "vérifie"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.travail.relais.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Que faire si le justificatif n’est pas arrivé à onze heures ?",
+          "options": [
+            "Signaler le dossier en attente dans le message.",
+            "Compter le formulaire comme complet.",
+            "Supprimer le nom de la personne du tableau."
+          ],
+          "acceptedAnswers": [
+            "Signaler le dossier en attente dans le message."
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]

@@ -438,7 +438,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.phone-habits-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "That makes sense. Have you checked who can see your older posts?",
+            "I posted a photo from our hike, and a stranger recognized the trail from the sign behind us.",
+            "That is such a close call. Did the photo show your live location?"
+          ],
+          "acceptedAnswers": [
+            "That makes sense. Have you checked who can see your older posts?"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.phone-habits-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “trail sign” mean?",
+          "options": [
+            "a notice that gives information about a walking route",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a notice that gives information about a walking route"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "در این جمله، «trail sign» به معنی «تابلوی مسیر پیاده‌روی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.phone-habits-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “No, but I ____ forgotten to crop the trail sign before posting it.”",
+          "options": [
+            "had",
+            "have",
+            "has"
+          ],
+          "acceptedAnswers": [
+            "had"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.phone-habits-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Now you can keep sharing the pictures without giving away the route.",
+            "I found the trail name in a tag, so I removed it and asked my cousin to do the same.",
+            "I posted a photo from our hike, and a stranger recognized the trail from the sign behind us."
+          ],
+          "acceptedAnswers": [
+            "Now you can keep sharing the pictures without giving away the route."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.phone-habits-2",
@@ -881,7 +957,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.phone-habits-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Ask your project partner to text you if the room changes. Then you can leave the other alerts off.",
+            "I keep opening the class group chat while I study, and yesterday I missed a deadline.",
+            "That is such a frustrating habit. Were you waiting for an important message?"
+          ],
+          "acceptedAnswers": [
+            "Ask your project partner to text you if the room changes. Then you can leave the other alerts off."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.phone-habits-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “group chat” mean?",
+          "options": [
+            "an online conversation shared by several people",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "an online conversation shared by several people"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «group chat» به معنی «گفت‌وگوی گروهی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.phone-habits-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “I tried muting it, but I ____ afraid of missing the room change for our presentation.”",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "acceptedAnswers": [
+            "was"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.phone-habits-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Great. You can stay informed without letting every notification interrupt you.",
+            "Yes. She texted me directly, so I found the new room in time and turned in the outline too.",
+            "I keep opening the class group chat while I study, and yesterday I missed a deadline."
+          ],
+          "acceptedAnswers": [
+            "Great. You can stay informed without letting every notification interrupt you."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

@@ -437,7 +437,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u12.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Yes, new lights are being installed along the sidewalk.",
+            "Did you see the city update about Oak Bridge?",
+            "Yes. Part of it was damaged in last month’s storm."
+          ],
+          "acceptedAnswers": [
+            "Yes, new lights are being installed along the sidewalk."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u12.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “detour” mean?",
+          "options": [
+            "a different route used when the usual one is closed",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a different route used when the usual one is closed"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "در این جمله، «detour» به معنی «مسیر جایگزین» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u12.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “That explains the long detour I ____ to take.”",
+          "options": [
+            "had",
+            "have",
+            "has"
+          ],
+          "acceptedAnswers": [
+            "had"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u12.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "You can. The update says the work will be finished by Friday evening.",
+            "I promised my sister we would bike across it this weekend.",
+            "Did you see the city update about Oak Bridge?"
+          ],
+          "acceptedAnswers": [
+            "You can. The update says the work will be finished by Friday evening."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u12.l2",
@@ -871,7 +947,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u12.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "Yes. Chairs are being set up, and the sound system is being tested.",
+            "The neighborhood festival is tomorrow, but the forecast looks rough.",
+            "I saw the update. The outdoor stage was damaged by the wind last night."
+          ],
+          "acceptedAnswers": [
+            "Yes. Chairs are being set up, and the sound system is being tested."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u12.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “forecast” mean?",
+          "options": [
+            "a report about expected weather",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a report about expected weather"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «forecast» به معنی «پیش‌بینی هوا» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u12.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “The neighborhood festival is tomorrow, but the forecast looks rough.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u12.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Good idea. A new map is being posted on the festival page now.",
+            "Thanks. I will tell the volunteers so nobody waits outside.",
+            "The neighborhood festival is tomorrow, but the forecast looks rough."
+          ],
+          "acceptedAnswers": [
+            "Good idea. A new map is being posted on the festival page now."
+          ],
+          "sourceTurnIds": [
+            "t11",
+            "t12"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

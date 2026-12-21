@@ -496,7 +496,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.helpful-advice-1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "It is about twenty meters, and the old hose has a split near the gate.",
+            "The garden tap stopped working, and our open day is Saturday.",
+            "The seedlings need water, and the repair person cannot come until Monday."
+          ],
+          "acceptedAnswers": [
+            "It is about twenty meters, and the old hose has a split near the gate."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.helpful-advice-1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “seedling” mean?",
+          "options": [
+            "a very young plant",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a very young plant"
+          ],
+          "sourceTurnIds": [
+            "t2"
+          ],
+          "feedback": "در این جمله، «seedling» به معنی «نهال» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.helpful-advice-1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “If I ____ you, I would measure the path from the shed to the beds.”",
+          "options": [
+            "were",
+            "was",
+            "are"
+          ],
+          "acceptedAnswers": [
+            "were"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.helpful-advice-1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "The hose reaches every bed, and the neighbors offered to fill the watering cans. We are ready.",
+            "Great. I will put a note on the notice board so volunteers know the plan.",
+            "The garden tap stopped working, and our open day is Saturday."
+          ],
+          "acceptedAnswers": [
+            "The hose reaches every bed, and the neighbors offered to fill the watering cans. We are ready."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.helpful-advice-2",
@@ -999,7 +1075,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.helpful-advice-2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "If I were you, I would leave a short message and ask whether they can start ten minutes later.",
+            "I just noticed that my interview is at nine, but my bus arrives at the station at eight forty-five.",
+            "That leaves almost no time to get across town. Did the email include a phone number?"
+          ],
+          "acceptedAnswers": [
+            "If I were you, I would leave a short message and ask whether they can start ten minutes later."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.helpful-advice-2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “interview” mean?",
+          "options": [
+            "a formal meeting where questions are asked",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a formal meeting where questions are asked"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «interview» به معنی «مصاحبه» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.helpful-advice-2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “If I ____ you, I would leave a short message and ask whether they can start ten minutes later.”",
+          "options": [
+            "were",
+            "was",
+            "are"
+          ],
+          "acceptedAnswers": [
+            "were"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.helpful-advice-2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "That sounds much better. You solved the timing problem and still have time to prepare.",
+            "I confirmed it. The train gets me there early, so I can review my examples calmly.",
+            "I just noticed that my interview is at nine, but my bus arrives at the station at eight forty-five."
+          ],
+          "acceptedAnswers": [
+            "That sounds much better. You solved the timing problem and still have time to prepare."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

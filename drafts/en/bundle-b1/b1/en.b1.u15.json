@@ -457,7 +457,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u15.l1.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "I found a power strip, but the store has run out of the small screwdrivers.",
+            "We are setting up the repair table at the community center, but the power strip is missing.",
+            "I can pick one up from the hardware store before it closes."
+          ],
+          "acceptedAnswers": [
+            "I found a power strip, but the store has run out of the small screwdrivers."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u15.l1.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “power strip” mean?",
+          "options": [
+            "a device that lets several plugs use one wall socket",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a device that lets several plugs use one wall socket"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «power strip» به معنی «چندراهی برق» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u15.l1.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the conversation: “We are setting up the repair table at the community center, but the power strip is missing.”",
+          "options": [
+            "do",
+            "does",
+            "did"
+          ],
+          "acceptedAnswers": [
+            "do"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u15.l1.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Done. The table is ready, and the student can take the lamp home.",
+            "Keep the spare screws, though. Someone may need them for another lamp.",
+            "We are setting up the repair table at the community center, but the power strip is missing."
+          ],
+          "acceptedAnswers": [
+            "Done. The table is ready, and the student can take the lamp home."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     },
     {
       "id": "en.b1.u15.l2",
@@ -919,7 +995,83 @@
           },
           "correctOptionId": "a"
         }
-      }
+      },
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "en.b1.u15.l2.x1",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Which statement does the speaker make in turn 6?",
+          "options": [
+            "No problem. I will set up a reminder so I do not miss her medicine.",
+            "Could you look after my cat, Juniper, this Saturday? My train leaves at eight.",
+            "Yes. I can come over before you leave. When will you be back?"
+          ],
+          "acceptedAnswers": [
+            "No problem. I will set up a reminder so I do not miss her medicine."
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این گزینه همان نکته‌ای را بازگو می‌کند که گوینده در این بخش بیان می‌کند."
+        },
+        {
+          "id": "en.b1.u15.l2.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "In this conversation, what does “pet sitter” mean?",
+          "options": [
+            "a person who cares for an animal while its owner is away",
+            "a plan for doing something later",
+            "a person who helps organize an activity"
+          ],
+          "acceptedAnswers": [
+            "a person who cares for an animal while its owner is away"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "در این جمله، «pet sitter» به معنی «مراقب حیوان خانگی» است و بافت گفت‌وگو این معنا را تأیید می‌کند."
+        },
+        {
+          "id": "en.b1.u15.l2.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Complete the sentence with the form that fits the context: “Thanks. My neighbor usually helps, but she ____ run out of vacation days.”",
+          "options": [
+            "has",
+            "have",
+            "had"
+          ],
+          "acceptedAnswers": [
+            "has"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "شکل فعل باید با زمان و فاعل جمله سازگار باشد."
+        },
+        {
+          "id": "en.b1.u15.l2.x4",
+          "type": "multiple_choice",
+          "skill": "inference",
+          "prompt": "Which conclusion best describes how the situation is resolved?",
+          "options": [
+            "Sounds good. Juniper will be cared for, and Sam can cover the extra time.",
+            "That is very kind. I will text you as soon as I know the new arrival time.",
+            "Could you look after my cat, Juniper, this Saturday? My train leaves at eight."
+          ],
+          "acceptedAnswers": [
+            "Sounds good. Juniper will be cared for, and Sam can cover the extra time."
+          ],
+          "sourceTurnIds": [
+            "t13",
+            "t14"
+          ],
+          "feedback": "پاسخ درست، نتیجهٔ نهایی را بر پایهٔ سرنخ‌های پایانی گفت‌وگو بیان می‌کند."
+        }
+      ]
     }
   ]
 }

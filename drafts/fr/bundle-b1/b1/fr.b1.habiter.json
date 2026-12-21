@@ -308,6 +308,81 @@
         "location",
         "visite-d-appartement",
         "charges"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.habiter.location.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "elle n’a pas encore décidé de louer le studio",
+            "elle a déjà signé le contrat",
+            "elle préfère payer plus sans calculer"
+          ],
+          "acceptedAnswers": [
+            "elle n’a pas encore décidé de louer le studio"
+          ],
+          "sourceTurnIds": [
+            "t1"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.location.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "donner sur une rue calme",
+          "options": [
+            "avoir ses fenêtres orientées vers une rue calme",
+            "se trouver loin de la rue",
+            "donner accès à deux bus"
+          ],
+          "acceptedAnswers": [
+            "avoir ses fenêtres orientées vers une rue calme"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.location.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il faut savoir si le chauffage ___ compris dans les charges.",
+          "options": [
+            "est",
+            "soit",
+            "a"
+          ],
+          "acceptedAnswers": [
+            "est"
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.location.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi la personne préfère-t-elle le studio ?",
+          "options": [
+            "Elle travaille tôt.",
+            "Elle veut habiter dans une rue calme.",
+            "Elle ne prend jamais les transports."
+          ],
+          "acceptedAnswers": [
+            "Elle travaille tôt."
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -614,6 +689,81 @@
         "réparation",
         "infiltration-d-eau",
         "rendez-vous"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.habiter.reparation.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "le créneau n’est pas encore confirmé",
+            "la réparation est déjà terminée",
+            "le locataire doit acheter une fenêtre"
+          ],
+          "acceptedAnswers": [
+            "le créneau n’est pas encore confirmé"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.reparation.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "à portée de main",
+          "options": [
+            "facile à atteindre ou à utiliser rapidement",
+            "rangé dans un tiroir fermé",
+            "posé près de la fenêtre"
+          ],
+          "acceptedAnswers": [
+            "facile à atteindre ou à utiliser rapidement"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.reparation.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Je vous appelle pour que vous ___ un rendez-vous.",
+          "options": [
+            "fixiez",
+            "fixez",
+            "fixer"
+          ],
+          "acceptedAnswers": [
+            "fixiez"
+          ],
+          "sourceTurnIds": [
+            "t6"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.reparation.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Qu’est-ce qui aide à montrer l’origine de la fuite ?",
+          "options": [
+            "Les photos prises après l’averse.",
+            "Une facture de bibliothèque.",
+            "Un appel au voisin."
+          ],
+          "acceptedAnswers": [
+            "Les photos prises après l’averse."
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     },
     {
@@ -925,6 +1075,81 @@
         "chauffage",
         "réparation",
         "rendez-vous"
+      ],
+      "practiceMode": "comprehension_plus_output",
+      "exerciseSpecs": [
+        {
+          "id": "fr.b1.habiter.chauffage.x1",
+          "type": "choice",
+          "skill": "inference",
+          "prompt": "Quelle conclusion peut-on tirer de cet échange ?",
+          "options": [
+            "le technicien peut arriver entre quinze et seize heures",
+            "il arrivera exactement à quinze heures",
+            "le locataire doit partir avant quinze heures"
+          ],
+          "acceptedAnswers": [
+            "le technicien peut arriver entre quinze et seize heures"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.chauffage.x2",
+          "type": "meaning_choice",
+          "skill": "vocabulary",
+          "prompt": "un créneau",
+          "options": [
+            "une période réservée pour un rendez-vous",
+            "une panne de chauffage",
+            "un numéro de téléphone"
+          ],
+          "acceptedAnswers": [
+            "une période réservée pour un rendez-vous"
+          ],
+          "sourceTurnIds": [
+            "t3"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.chauffage.x3",
+          "type": "fill_blank",
+          "skill": "grammar",
+          "prompt": "Il faut que quelqu’un ___ présent pour ouvrir.",
+          "options": [
+            "soit",
+            "est",
+            "sera"
+          ],
+          "acceptedAnswers": [
+            "soit"
+          ],
+          "sourceTurnIds": [
+            "t4"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        },
+        {
+          "id": "fr.b1.habiter.chauffage.x4",
+          "type": "choice",
+          "skill": "reading",
+          "prompt": "Pourquoi le locataire veut-il être appelé à l’arrivée ?",
+          "options": [
+            "La sonnette ne marche pas toujours.",
+            "Il sera absent jeudi.",
+            "Le radiateur se trouve dehors."
+          ],
+          "acceptedAnswers": [
+            "La sonnette ne marche pas toujours."
+          ],
+          "sourceTurnIds": [
+            "t5"
+          ],
+          "feedback": "این پاسخ با اطلاعات متن سازگار است؛ گزینه‌های دیگر با جزئیات گفته‌شده نمی‌خوانند."
+        }
       ]
     }
   ]
