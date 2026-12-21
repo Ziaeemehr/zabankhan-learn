@@ -154,7 +154,8 @@
               "b": "فروش کتاب در گفت‌وگو مطرح نشده است.",
               "c": "هیچ رویداد ورزشی در گفت‌وگو نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-1.q2",
@@ -184,10 +185,11 @@
               "fa": "اگر باران زود شروع شود، زیر سایبان کار می‌کنند."
             },
             "distractorFeedback": {
-              "b": "نهالستان محل تحویل نهال‌هاست، نه محل کار آن‌ها.",
+              "b": "نهالستان نهال‌ها را تحویل می‌دهد؛ محل کار در صورت باران زیر سایبان است.",
               "c": "مدرسه فقط برای قرض گرفتن چرخ‌دستی مطرح شد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-1.q3",
@@ -217,10 +219,11 @@
               "fa": "اگر سرایدار آنجا نباشد، لوئیس می‌گوید جعبه‌ها را یکی‌یکی با مایا حمل می‌کند."
             },
             "distractorFeedback": {
-              "b": "او می‌گوید نهال‌ها را بیرون نمی‌گذارند.",
+              "b": "اگر سرایدار نباشد، لوئیس پیشنهاد می‌کند جعبه‌ها را یکی‌یکی با مایا حمل کند؛ بیرون گذاشتن جعبه‌ها پیشنهاد او نیست.",
               "c": "لغو برنامه مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-1.q4",
@@ -245,15 +248,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "we’ll work under the pavilion",
+            "evidence": "If the rain starts early, we’ll work under the pavilion and plant the small trees first.",
             "feedback": {
               "fa": "در این برنامهٔ محتمل آینده، بعد از if حال ساده می‌آید: starts."
             },
             "distractorFeedback": {
-              "b": "این فعل با معنای جمله و ساختار شرطی آن سازگار نیست.",
-              "c": "این واژه در جمله معنای درستی نمی‌دهد."
+              "b": "started گذشته است، اما اینجا شرط دربارهٔ احتمال واقعی در آینده است.",
+              "c": "با فاعل مفرد the rain، فعل حال ساده s می‌گیرد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
         },
         {
           "id": "en.b1.what-if-1.q5",
@@ -279,6 +284,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.what-if-1.g1",
+          "exercise": {
+            "id": "en.b1.what-if-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if شرطی نوع اول، فعل در حال ساده می‌آید."
+            },
+            "stimulus": "If the rain ___ early, we'll work under the pavilion.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "will start",
+              "b": "starts",
+              "c": "starting"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "If the rain starts early, we'll work under the pavilion.",
+            "feedback": {
+              "fa": "در بند if شرطی نوع اول، فعل در حال ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "برای بیان شرطِ شروع باران، در بند if از will start استفاده نمی‌کنیم.",
+              "c": "starting به‌تنهایی فعل صرف‌شدهٔ بند if نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.what-if-1.g2",
+          "exercise": {
+            "id": "en.b1.what-if-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در نتیجهٔ شرطی نوع دوم، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "If we had a second cart, we would ___ both crates at once.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "moved",
+              "b": "to move",
+              "c": "move"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "If we had a second cart, we would move both crates at once.",
+            "feedback": {
+              "fa": "در نتیجهٔ شرطی نوع دوم، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "moved شکل گذشته است و پس از would شکل ساده لازم است.",
+              "b": "would با مصدر بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.what-if-1.g3",
+          "exercise": {
+            "id": "en.b1.what-if-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if شرط خیالی، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "stimulus": "Imagine we had a second cart. If we ___ one, we could move both crates at once.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "had",
+              "b": "would have",
+              "c": "having"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Imagine we had a second cart. If we had one, we could move both crates at once.",
+            "feedback": {
+              "fa": "در بند if شرط خیالی، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "would have در این مثال برای نتیجهٔ فرضی مناسب است، نه بند if.",
+              "c": "having شکل ing است و به‌تنهایی فعل بند if نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
         }
       ],
       "generation": "llm",
@@ -300,7 +410,10 @@
           "noteId": "first-second-conditional"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "hypotheticals",
+        "tree-planting"
+      ],
       "study": {
         "canDoFr": [
           "Make a practical plan for a likely problem and explain what you would do in an imagined situation."
@@ -331,13 +444,13 @@
             "t9",
             "t10"
           ],
-          "prompt": "What would Luis do if the caretaker were out?",
           "options": {
             "a": "Carry the crates one at a time with Maya.",
             "b": "Wait until the next day.",
             "c": "Leave the crates by the path."
           },
-          "correctOptionId": "a"
+          "correctOptionId": "a",
+          "promptFr": "What would Luis do if the caretaker were out?"
         }
       }
     },
@@ -480,8 +593,8 @@
             },
             "stimulus": "Jordan: The internship listing says the deadline is midnight tonight. If your portfolio is ready, we can send the application now.",
             "prompt": {
-              "fr": "When is the application deadline?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What deadline does the internship listing give?",
+              "fa": "در آگهی کارآموزی چه مهلتی نوشته شده است؟"
             },
             "options": {
               "a": "Midnight tonight",
@@ -493,13 +606,14 @@
             ],
             "evidence": "the deadline is midnight tonight",
             "feedback": {
-              "fa": "مهلت ارسال درخواست نیمه‌شب امشب است."
+              "fa": "طبق آگهی، مهلت نیمه‌شب است؛ بعداً می‌فهمند صفحهٔ درخواست ساعت ده بسته می‌شود."
             },
             "distractorFeedback": {
               "b": "لیلا ابتدا فکر می‌کرد مهلت جمعه است، اما آگهی زمان دیگری را نشان می‌دهد.",
               "c": "هفتهٔ آینده زمان شروع مصاحبه‌هاست، نه مهلت درخواست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-2.q2",
@@ -532,7 +646,8 @@
               "b": "هیچ‌جا گفته نشده که موقعیت پر شده است.",
               "c": "فایل حذف نشده؛ آن‌ها در حال بارگذاری آن هستند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-2.q3",
@@ -565,7 +680,8 @@
               "b": "لیلا می‌گوید پیش از اطلاع از نتیجه قول نمی‌دهد.",
               "c": "او تصمیمی برای رد کردن کارآموزی نگرفته است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.what-if-2.q4",
@@ -590,15 +706,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I’ll check the file names while you review the form",
+            "evidence": "If you finish that caption, I’ll check the file names while you review the form.",
             "feedback": {
               "fa": "این شرط یک برنامهٔ واقعی برای همین امشب است؛ بنابراین بعد از if از حال ساده استفاده می‌کنیم: finish."
             },
             "distractorFeedback": {
-              "b": "این فعل با معنای جمله و ساختار شرطی آن سازگار نیست.",
-              "c": "این واژه در جمله معنای درستی نمی‌دهد."
+              "b": "finished گذشته است، اما این شرط به کاری مربوط است که هنوز می‌توان انجام داد.",
+              "c": "با فاعل you، فعل حال ساده s نمی‌گیرد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
         },
         {
           "id": "en.b1.what-if-2.q5",
@@ -624,6 +742,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.what-if-2.g1",
+          "exercise": {
+            "id": "en.b1.what-if-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if شرط محتمل، فعل را در حال ساده می‌آوریم."
+            },
+            "stimulus": "If the file ___ too large, we can compress it.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "will be",
+              "b": "is",
+              "c": "being"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "If the file is too large, we can compress it.",
+            "feedback": {
+              "fa": "در بند if شرط محتمل، فعل را در حال ساده می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "در شرط مربوط به حجم فایل، is می‌آید؛ زمان آینده را در بند شرط با will نمی‌سازیم.",
+              "c": "being به‌تنهایی فعل صرف‌شدهٔ بند شرط نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.what-if-2.g2",
+          "exercise": {
+            "id": "en.b1.what-if-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در نتیجهٔ شرط خیالی، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "If I got an interview, I would ___ about the schedule.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "asked",
+              "b": "to ask",
+              "c": "ask"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "If I got an interview, I would ask about the schedule.",
+            "feedback": {
+              "fa": "در نتیجهٔ شرط خیالی، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "asked گذشتهٔ فعل است و بعد از would شکل ساده لازم است.",
+              "b": "پس از would، مصدر بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.what-if-2.g3",
+          "exercise": {
+            "id": "en.b1.what-if-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش شرطی، would قبل از فاعل و شکل سادهٔ فعل بعد از فاعل می‌آید."
+            },
+            "stimulus": "What ___ if you got an interview?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "would you do",
+              "b": "you would do",
+              "c": "would you did"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "What would you do if you got an interview?",
+            "feedback": {
+              "fa": "در پرسش شرطی، would قبل از فاعل و شکل سادهٔ فعل بعد از فاعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در پرسش مستقیم، would باید پیش از you بیاید.",
+              "c": "بعد از would و فاعل، do می‌آید، نه did."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
         }
       ],
       "generation": "llm",
@@ -637,15 +860,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "در شرط واقعی آینده، after if از حال ساده استفاده کنید: If the file is too large. برای فرض خیالی می‌گوییم If I got an interview, I would ask؛ بعد از would شکل سادهٔ فعل می‌آید. در سؤال، would پیش از فاعل قرار می‌گیرد: What would you do? فارسی‌زبان‌ها گاهی ترتیب فارسی را نگه می‌دارند یا بعد از would فعل گذشته می‌آورند؛ هر دو را در انگلیسی اصلاح کنید.",
+          "tipFa": "در شرط مربوط به احتمال واقعی در آینده، فعل بند if را در حال ساده بیاورید. برای موقعیت فرضی، در بند if از گذشتهٔ ساده و در نتیجه از would و فعل ساده استفاده کنید.",
           "examplesFr": [
-            "If the file is too large, we can compress it.",
-            "If I got an interview, I would ask about the schedule."
+            "If the file is too large, we can compress it without removing the project notes.",
+            "If I got an interview, I would ask whether the schedule could work with my classes."
           ],
           "noteId": "first-second-conditional"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "hypotheticals",
+        "job-application"
+      ],
       "study": {
         "canDoFr": [
           "Talk about a real deadline and explain what you would do if an interview created a conflict."
@@ -675,13 +901,13 @@
             "t6",
             "t7"
           ],
-          "prompt": "What would Leila do if they offered only morning interviews?",
           "options": {
             "a": "Ask her instructor about changing a class.",
             "b": "Promise to attend every morning.",
             "c": "Cancel her application."
           },
-          "correctOptionId": "a"
+          "correctOptionId": "a",
+          "promptFr": "What would Leila do if they offered only morning interviews?"
         }
       }
     }

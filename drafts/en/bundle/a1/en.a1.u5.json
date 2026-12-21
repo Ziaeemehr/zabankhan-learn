@@ -89,7 +89,7 @@
             "objective": {
               "fa": "فهمیدن ساعت"
             },
-            "stimulus": "Nina: What time is it?\nBen: It is seven o'clock.",
+            "stimulus": "Nina: Excuse me. What time is it?\nBen: It is seven o'clock.\nNina: Thank you. I get up at seven.\nBen: What time do you have breakfast?\nNina: I have breakfast at eight.",
             "prompt": {
               "fr": "What time is it?",
               "fa": "ساعت چند است؟"
@@ -122,14 +122,14 @@
             "objective": {
               "fa": "فهمیدن زمان صبحانه"
             },
-            "stimulus": "Ben: What time do you have breakfast?\nNina: I have breakfast at eight.",
+            "stimulus": "Nina: Thank you. I get up at seven.\nBen: What time do you have breakfast?\nNina: I have breakfast at eight.",
             "prompt": {
               "fr": "What time does Nina have breakfast?",
               "fa": "نینا چه ساعتی صبحانه می‌خورد؟"
             },
             "options": {
               "a": "At seven",
-              "b": "In the morning",
+              "b": "At ten",
               "c": "At eight"
             },
             "acceptedOptionIds": [
@@ -140,8 +140,8 @@
               "fa": "نینا ساعت هشت صبحانه می‌خورد."
             },
             "distractorFeedback": {
-              "a": "نینا ساعت هفت بیدار می‌شود؛ صبحانه را ساعت هشت می‌خورد.",
-              "b": "نینا صبح صبحانه می‌خورد، اما ساعت دقیق آن هشت است."
+              "a": "نینا می‌گوید ساعت هفت از خواب بلند می‌شود؛ صبحانه را ساعت هشت می‌خورد.",
+              "b": "در پاسخ نینا «at eight» آمده است؛ «ten» یعنی ده."
             }
           }
         },
@@ -168,7 +168,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I have breakfast ___ eight.",
+            "evidence": "I have breakfast at eight.",
             "feedback": {
               "fa": "برای گفتن ساعت دقیق از «at» استفاده می‌کنیم."
             },
@@ -176,7 +176,9 @@
               "b": "«In» را در «in the morning» به کار می‌بریم؛ برای ساعت هشت «at» می‌آید.",
               "c": "برای روزهای هفته از «on» استفاده می‌کنیم؛ برای ساعت هشت «at» می‌آید."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
         },
         {
           "id": "en.a1.what-time.q4",
@@ -195,7 +197,183 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "prepositions-time"
+        },
+        {
+          "id": "en.a1.what-time.g1",
+          "exercise": {
+            "id": "en.a1.what-time.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "What ___ is it?",
+            "prompt": {
+              "fr": "Ask what time it is.",
+              "fa": "بپرسید ساعت چند است."
+            },
+            "options": {
+              "a": "day",
+              "b": "place",
+              "c": "time"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "What time is it?",
+            "feedback": {
+              "fa": "«What time» برای پرسیدن ساعت به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "«What day» نام روز را می‌پرسد؛ اینجا پاسخ باید ساعت باشد.",
+              "b": "«Place» یعنی مکان؛ برای پرسیدن اینکه ساعت چند است از «What time» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.what-time.g2",
+          "exercise": {
+            "id": "en.a1.what-time.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "I ___ breakfast at eight.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "has",
+              "c": "having"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have breakfast at eight.",
+            "feedback": {
+              "fa": "برای بیان عادت با «I»، فعل «have» را در شکل پایه می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«has» با سوم‌شخص مفرد می‌آید.",
+              "c": "با «I» در جملهٔ خبری حال ساده شکل پایهٔ فعل می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.what-time.g3",
+          "exercise": {
+            "id": "en.a1.what-time.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی و پرسشی در حال ساده"
+            },
+            "stimulus": "I ___ work in the morning.",
+            "prompt": {
+              "fr": "Say you do not work in the morning.",
+              "fa": "بگویید صبح کار نمی‌کنید."
+            },
+            "options": {
+              "a": "doesn't",
+              "b": "don't",
+              "c": "am not"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I don't work in the morning.",
+            "feedback": {
+              "fa": "در حال ساده برای منفی کردن «I work»، «don't» را پیش از «work» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«doesn't» برای سوم‌شخص مفرد است.",
+              "c": "برای منفی کردن فعل «work» در حال ساده با «I» از «don't» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a1.what-time.g4",
+          "exercise": {
+            "id": "en.a1.what-time.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ زمان"
+            },
+            "stimulus": "I get up ___ seven.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "in",
+              "b": "on",
+              "c": "at"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I get up at seven.",
+            "feedback": {
+              "fa": "پیش از ساعت دقیق «seven» از «at» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«in» با بخش‌های روز مانند «the morning» می‌آید.",
+              "b": "«on» با روزهای هفته می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
+        },
+        {
+          "id": "en.a1.what-time.g5",
+          "exercise": {
+            "id": "en.a1.what-time.g5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "خواندن ساعتِ بدون دقیقه"
+            },
+            "stimulus": "7:00",
+            "prompt": {
+              "fr": "Choose the words for this time.",
+              "fa": "عبارت درست برای این ساعت را انتخاب کنید."
+            },
+            "options": {
+              "a": "seven o'clock",
+              "b": "eight o'clock",
+              "c": "six o'clock"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "seven o'clock",
+            "feedback": {
+              "fa": "وقتی ساعت درست هفت است، می‌گوییم «seven o’clock»."
+            },
+            "distractorFeedback": {
+              "b": "«eight» عدد هشت است و برای ساعت ۸ به کار می‌رود.",
+              "c": "«six» عدد شش است و برای ساعت ۶ به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "dates-time-numbers"
         }
       ],
       "generation": "llm",
@@ -213,7 +391,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای پرسیدن ساعت می‌گوییم «What time is it?»",
+          "tipFa": "با «What time» می‌توان ساعت فعلی یا ساعت انجام کاری را پرسید.",
           "examplesFr": [
             "What time is it?",
             "What time do you have breakfast?"
@@ -221,10 +399,10 @@
           "noteId": "wh-questions"
         },
         {
-          "tipFa": "برای گفتن ساعت دقیق، «at» را به کار می‌بریم.",
+          "tipFa": "برای گفتن اینکه کاری چه ساعتی انجام می‌شود، «at» را پیش از ساعت بیاورید.",
           "examplesFr": [
-            "at seven",
-            "at eight"
+            "I get up at seven.",
+            "I have breakfast at eight."
           ],
           "noteId": "prepositions-time"
         }
@@ -357,7 +535,7 @@
             "objective": {
               "fa": "فهمیدن روز امروز"
             },
-            "stimulus": "Zoe: What day is it today?\nRob: It is Friday.",
+            "stimulus": "Zoe: What day is it today?\nRob: It is Friday.\nZoe: Let's meet on Saturday at ten in the morning.",
             "prompt": {
               "fr": "What day is it today?",
               "fa": "امروز چه روزی است؟"
@@ -376,7 +554,7 @@
             },
             "distractorFeedback": {
               "a": "قرار آن‌ها برای شنبه است؛ امروز جمعه است.",
-              "b": "در گفت‌وگو گفته می‌شود امروز جمعه است، نه یکشنبه."
+              "b": "«Sunday» یعنی یکشنبه؛ راب می‌گوید امروز «Friday»، یعنی جمعه، است."
             }
           }
         },
@@ -390,10 +568,10 @@
             "objective": {
               "fa": "فهمیدن روز قرار"
             },
-            "stimulus": "Zoe: Are you free on Saturday?\nRob: Yes, I am free.",
+            "stimulus": "Rob: It is Friday.\nZoe: Let's meet on Saturday at ten in the morning.\nRob: Great. See you on Saturday!",
             "prompt": {
-              "fr": "When is the plan?",
-              "fa": "قرار برای چه روزی است؟"
+              "fr": "What day do they plan to meet?",
+              "fa": "قرار است چه روزی همدیگر را ببینند؟"
             },
             "options": {
               "a": "On Saturday",
@@ -403,12 +581,12 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Are you free on Saturday?",
+            "evidence": "Let's meet on Saturday at ten in the morning.",
             "feedback": {
-              "fa": "زوئی برای شنبه پیشنهاد قرار می‌دهد."
+              "fa": "زویی می‌گوید شنبه ساعت ده صبح همدیگر را ببینند."
             },
             "distractorFeedback": {
-              "b": "جمعه روز امروز است؛ قرار برای شنبه پیشنهاد می‌شود.",
+              "b": "امروز جمعه است؛ زویی برای شنبه قرار می‌گذارد.",
               "c": "در گفت‌وگو روز یکشنبه مطرح نشده است."
             }
           }
@@ -423,7 +601,7 @@
             "objective": {
               "fa": "انتخاب حرف اضافهٔ درست برای روز"
             },
-            "stimulus": "Let's meet ___ Saturday",
+            "stimulus": "Let's meet ___ Saturday at ten in the morning.",
             "prompt": {
               "fr": "Choose the correct word.",
               "fa": "واژهٔ درست را انتخاب کنید."
@@ -436,7 +614,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Let's meet",
+            "evidence": "Let's meet on Saturday at ten in the morning.",
             "feedback": {
               "fa": "برای روزهای هفته از «on» استفاده می‌کنیم."
             },
@@ -444,7 +622,9 @@
               "a": "«At» برای زمان دقیق، مثل ساعت ده، می‌آید؛ برای روز از «on» استفاده کنید.",
               "c": "«In» را با بخشی از روز مثل «in the morning» به کار می‌بریم؛ برای روز از «on» استفاده کنید."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
         },
         {
           "id": "en.a1.days-and-plans.q4",
@@ -466,7 +646,183 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a1.days-and-plans.g1",
+          "exercise": {
+            "id": "en.a1.days-and-plans.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "What ___ is it today?",
+            "prompt": {
+              "fr": "Ask if it is Friday, Saturday, or another day.",
+              "fa": "نام روز هفته را بپرسید."
+            },
+            "options": {
+              "a": "day",
+              "b": "time",
+              "c": "number"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "What day is it today?",
+            "feedback": {
+              "fa": "برای پرسیدن روز هفته از «What day» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«What time» ساعت را می‌پرسد.",
+              "c": "«What number» شماره یا عدد را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.days-and-plans.g2",
+          "exercise": {
+            "id": "en.a1.days-and-plans.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل بودن: am، is، are"
+            },
+            "stimulus": "It ___ Friday.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is Friday.",
+            "feedback": {
+              "fa": "با فاعل «It» در حال از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» با «I» می‌آید؛ فاعل در جملهٔ گفتن روز هفته «It» است.",
+              "c": "«are» با «you»، «we» یا «they» می‌آید؛ برای «It» در جملهٔ گفتن روز هفته از «is» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-verb"
+        },
+        {
+          "id": "en.a1.days-and-plans.g3",
+          "exercise": {
+            "id": "en.a1.days-and-plans.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ زمان"
+            },
+            "stimulus": "Let's meet on Saturday ___ ten in the morning.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "on",
+              "b": "in",
+              "c": "at"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Let's meet on Saturday at ten in the morning.",
+            "feedback": {
+              "fa": "پیش از ساعت دقیق «ten» از «at» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«on» پیش از نام روز هفته می‌آید.",
+              "b": "«in» برای بخش‌های روز مانند «the morning» به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
+        },
+        {
+          "id": "en.a1.days-and-plans.g4",
+          "exercise": {
+            "id": "en.a1.days-and-plans.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست و تعارف مؤدبانه با would like"
+            },
+            "stimulus": "Would you like ___ to the park?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "to go",
+              "b": "go",
+              "c": "goes"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Would you like to go to the park?",
+            "feedback": {
+              "fa": "در پیشنهاد مؤدبانهٔ انجام یک کار، بعد از «Would you like» می‌گوییم «to go»."
+            },
+            "distractorFeedback": {
+              "b": "«go» به‌تنهایی کافی نیست؛ در این دعوت باید پیش از آن «to» بیاید.",
+              "c": "«goes» شکل حال سادهٔ سوم‌شخص مفرد است؛ پس از «Would you like» برای این دعوت از «to go» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a1.days-and-plans.g5",
+          "exercise": {
+            "id": "en.a1.days-and-plans.g5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "خواندن ساعتِ بدون دقیقه"
+            },
+            "stimulus": "10:00",
+            "prompt": {
+              "fr": "Choose the words for this time.",
+              "fa": "عبارت درست برای این ساعت را انتخاب کنید."
+            },
+            "options": {
+              "a": "two o'clock",
+              "b": "ten o'clock",
+              "c": "twelve o'clock"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "ten o'clock",
+            "feedback": {
+              "fa": "وقتی ساعت درست ده است، می‌گوییم «ten o’clock»."
+            },
+            "distractorFeedback": {
+              "a": "«two» عدد دو است و برای ساعت ۲ به کار می‌رود.",
+              "c": "«twelve» عدد دوازده است و برای ساعت ۱۲ به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "dates-time-numbers"
         }
       ],
       "generation": "llm",
@@ -491,10 +847,9 @@
           "noteId": "wh-questions"
         },
         {
-          "tipFa": "برای روزهای هفته از «on» استفاده کنید و برای ساعت دقیق از «at».",
+          "tipFa": "برای گفتن روز هفته از «on» و برای گفتن ساعت دقیق از «at» استفاده کنید.",
           "examplesFr": [
-            "on Saturday",
-            "at ten"
+            "Let's meet on Saturday at ten in the morning."
           ],
           "noteId": "prepositions-time"
         }

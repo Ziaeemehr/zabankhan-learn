@@ -3,7 +3,7 @@
     {
       "id": "en.a2.u11.l1",
       "targetLanguage": "en",
-      "titleFr": "Home and Housing: Asking About a Rental",
+      "titleFr": "Asking About a Flat",
       "objectiveFr": "Ask about rooms, furniture, rent, and what is included in a rental.",
       "turns": [
         {
@@ -123,8 +123,8 @@
             },
             "stimulus": "Maya: There are two bedrooms, and there is a small kitchen beside the living room.\nEthan: Is there a closet in each bedroom?",
             "prompt": {
-              "fr": "What does the conversation say about the home?",
-              "fa": "گفت‌وگو دربارهٔ خانه چه می‌گوید؟"
+              "fr": "What rooms does Maya describe?",
+              "fa": "مایا چه اتاق‌هایی را توصیف می‌کند؟"
             },
             "options": {
               "a": "There are two bedrooms and a small kitchen beside the living room.",
@@ -136,11 +136,11 @@
             ],
             "evidence": "There are two bedrooms, and there is a small kitchen beside the living room.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "آپارتمان دو اتاق خواب و یک آشپزخانهٔ کوچک کنار پذیرایی دارد."
             },
             "distractorFeedback": {
-              "b": "این گزینه با تعداد اتاق‌ها و محل آشپزخانهٔ گفته‌شده نمی‌خواند.",
-              "c": "گفت‌وگو چنین چیزی نمی‌گوید و تعداد اتاق‌ها متفاوت است."
+              "b": "آپارتمان دو اتاق خواب دارد و آشپزخانه کوچک است.",
+              "c": "مایا از دو اتاق خواب و یک آشپزخانهٔ کوچک حرف می‌زند."
             }
           }
         },
@@ -156,24 +156,24 @@
             },
             "stimulus": "Maya: There is one closet in the main bedroom, but the second room has no closet.\nEthan: That could be a problem for your clothes.",
             "prompt": {
-              "fr": "What is the problem or solution?",
-              "fa": "مشکل یا راه‌حل چیست؟"
+              "fr": "What is missing from the second bedroom?",
+              "fa": "اتاق خواب دوم چه چیزی کم دارد؟"
             },
             "options": {
-              "a": "The second bedroom has no closet.",
-              "b": "The rent is too high.",
-              "c": "The owner canceled the visit."
+              "a": "A closet",
+              "b": "A window",
+              "c": "A door"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "There is one closet in the main bedroom, but the second room has no closet.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "مایا می‌گوید فقط اتاق خواب اصلی کمد دارد."
             },
             "distractorFeedback": {
-              "b": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "c": "این گزینه با مشکل بیان‌شده در گفت‌وگو سازگار نیست."
+              "b": "در اتاق دوم کنار پنجره دراور هست؛ چیزی که ندارد کمد است.",
+              "c": "مایا می‌گوید اتاق دوم کمد ندارد؛ چیزی دربارهٔ نبودن در نمی‌گوید."
             }
           }
         },
@@ -189,8 +189,8 @@
             },
             "stimulus": "The owner says a ___ is next to the window in that room.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "جمله را کامل کنید."
+              "fr": "Complete the owner’s description from the dialogue.",
+              "fa": "توضیح صاحب‌خانه را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "dresser",
@@ -200,13 +200,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The owner says a ___ is next to the window in that room.",
+            "evidence": "The owner says a dresser is next to the window in that room.",
             "feedback": {
-              "fa": "این واژه دقیقاً در جملهٔ گفت‌وگو به کار رفته است."
+              "fa": "صاحب‌خانه می‌گوید کنار پنجرهٔ اتاق دوم یک دراور هست."
             },
             "distractorFeedback": {
-              "b": "این واژه در جملهٔ اصلی نیامده و معنی آن را کامل نمی‌کند.",
-              "c": "این عبارت در جملهٔ اصلی نیامده و با اطلاعات گفت‌وگو سازگار نیست."
+              "b": "اتاق دوم کمد ندارد؛ صاحب‌خانه از دراور حرف می‌زند.",
+              "c": "پنجره جای دراور را مشخص می‌کند؛ وسیله‌ای که کنار آن است دراور است."
             }
           }
         },
@@ -232,8 +232,8 @@
               "are"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -247,28 +247,133 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Maya: Good idea. I will ask when I meet the owner at three.\nEthan: If the bill is reasonable, the flat sounds right for you.",
+            "stimulus": "Ethan: Then ask about the average electric bill before you decide.\nMaya: Good idea. I will ask when I meet the owner at three.",
             "prompt": {
-              "fr": "How does the conversation end?",
-              "fa": "گفت‌وگو چگونه پایان می‌یابد؟"
+              "fr": "What will Maya ask the owner about?",
+              "fa": "مایا دربارهٔ چه چیزی از صاحب‌خانه می‌پرسد؟"
             },
             "options": {
-              "a": "Maya will ask about the electric bill at the meeting.",
-              "b": "Maya decides to cancel the visit.",
-              "c": "Ethan will call the owner instead."
+              "a": "The usual electricity bill",
+              "b": "The water bill",
+              "c": "The time of the visit"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If the bill is reasonable, the flat sounds right for you.",
+            "evidence": "Then ask about the average electric bill before you decide.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "ایتن پیشنهاد می‌کند مایا هزینهٔ معمول برق را از صاحب‌خانه بپرسد."
             },
             "distractorFeedback": {
-              "b": "این تصمیم یا نتیجه در گفت‌وگو بیان نشده است.",
-              "c": "این گزینه با پایان گفت‌وگو مطابقت ندارد."
+              "b": "هزینهٔ آب در اجاره حساب شده؛ مایا دربارهٔ هزینهٔ برق می‌پرسد.",
+              "c": "مایا می‌داند قرار ساعت سه است و می‌خواهد هزینهٔ برق را بپرسد."
             }
           }
+        },
+        {
+          "id": "en.a2.u11.l1.g1",
+          "exercise": {
+            "id": "en.a2.u11.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "there are پیش از اسم جمع"
+            },
+            "stimulus": "There ___ two bedrooms in the flat.",
+            "prompt": {
+              "fr": "Complete the sentence in standard written English.",
+              "fa": "جمله را به انگلیسی نوشتاری معیار کامل کنید."
+            },
+            "options": {
+              "a": "are",
+              "b": "is",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There are two bedrooms in the flat.",
+            "feedback": {
+              "fa": "چون آپارتمان دو اتاق خواب دارد، پیش از two bedrooms از there are استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "there is برای معرفی اسم مفرد است؛ two bedrooms جمع است.",
+              "c": "am با I می‌آید؛ در ساختار معرفی دو اتاق از there are استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a2.u11.l1.g2",
+          "exercise": {
+            "id": "en.a2.u11.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "عبارت next to برای مکان"
+            },
+            "stimulus": "The dresser is ___ the window.",
+            "prompt": {
+              "fr": "Complete the sentence. They are side by side.",
+              "fa": "جمله را کامل کنید. این دو کنار هم هستند."
+            },
+            "options": {
+              "a": "next of",
+              "b": "to next",
+              "c": "next to"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The dresser is next to the window.",
+            "feedback": {
+              "fa": "next to the window یعنی دراور کنار پنجره است."
+            },
+            "distractorFeedback": {
+              "a": "next of عبارت درست برای «کنارِ» نیست؛ بعد از next از to استفاده می‌کنیم.",
+              "b": "to next ترتیب درست عبارت را ندارد؛ برای جای دراور می‌گوییم next to."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a2.u11.l1.g3",
+          "exercise": {
+            "id": "en.a2.u11.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ a separate kitchen?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Are there",
+              "b": "Is there",
+              "c": "Do there is"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Is there a separate kitchen?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ وجود یک آشپزخانه، is را پیش از there می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "Are there برای پرسیدن دربارهٔ اسم جمع است؛ a separate kitchen مفرد است و Is there می‌گیرد.",
+              "c": "برای پرسیدن با there is، خود is را جلو می‌آوریم و از do استفاده نمی‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
         }
       ],
       "generation": "llm",
@@ -283,23 +388,27 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "There is پیش از اسم مفرد و there are پیش از اسم جمع می‌آید؛ در سؤال جای فعل و there عوض می‌شود. در انگلیسی حرف تعریف a/the را پیش از اسم مفرد قابل‌شمارش فراموش نکنید. برای مکان از next to + اسم استفاده کنید.",
+          "tipFa": "برای معرفی یک چیز از there is و برای معرفی چند چیز از there are استفاده می‌کنیم؛ در پرسش is یا are پیش از there می‌آید.",
           "examplesFr": [
-            "How many rooms are there, and is there a separate kitchen?",
-            "There are two bedrooms, and there is a small kitchen beside the living room."
+            "Is there a separate kitchen?",
+            "There are two bedrooms."
           ],
           "noteId": "there-is-are"
         },
         {
-          "tipFa": "برای توضیح جای اشیا، حرف اضافه را پیش از اسم مکان بیاورید و عبارت مکان را پس از فعل و اسم قرار دهید.",
+          "tipFa": "beside و next to هر دو یعنی «کنارِ» و پیش از نام چیزی می‌آیند که جای شیء دیگری را مشخص می‌کند.",
           "examplesFr": [
-            "The owner says a dresser is next to the window in that room.",
-            "Then ask about the average electric bill before you decide."
+            "There is a small kitchen beside the living room.",
+            "A dresser is next to the window."
           ],
           "noteId": "prepositions-place"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "housing",
+        "there-is-are",
+        "prepositions-place"
+      ],
       "study": {
         "canDoFr": [
           "Ask about rooms, furniture, rent, and what is included in a rental."
@@ -339,7 +448,7 @@
     {
       "id": "en.a2.u11.l2",
       "targetLanguage": "en",
-      "titleFr": "Home and Housing: Setting Up a New Room",
+      "titleFr": "Setting Up a New Room",
       "objectiveFr": "Describe where furniture is and solve a small problem while arranging a room.",
       "turns": [
         {
@@ -459,24 +568,24 @@
             },
             "stimulus": "Sofia: There is a wide space between the closet and the door.\nDaniel: The desk can go there, and the chair can stay under it.",
             "prompt": {
-              "fr": "What does the conversation say about the home?",
-              "fa": "گفت‌وگو دربارهٔ خانه چه می‌گوید؟"
+              "fr": "Where can the desk go?",
+              "fa": "میز را کجا می‌توانند بگذارند؟"
             },
             "options": {
-              "a": "There is a wide space between the closet and the door.",
-              "b": "There is one bedroom and a large kitchen.",
-              "c": "There are three bedrooms and no kitchen."
+              "a": "Between the closet and the door",
+              "b": "Under the small table",
+              "c": "In front of the closet"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "There is a wide space between the closet and the door.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "بین کمد و در فضای کافی هست و دنیل پیشنهاد می‌کند میز را همان‌جا بگذارند."
             },
             "distractorFeedback": {
-              "b": "این گزینه با تعداد اتاق‌ها و محل آشپزخانهٔ گفته‌شده نمی‌خواند.",
-              "c": "گفت‌وگو چنین چیزی نمی‌گوید و تعداد اتاق‌ها متفاوت است."
+              "b": "میز کوچک جای چراغ است؛ برای میز تحریر فضای بین کمد و در را در نظر می‌گیرند.",
+              "c": "جلوی کمد جای جعبه‌هاست و راه باز شدن کمد را می‌بندد."
             }
           }
         },
@@ -492,24 +601,24 @@
             },
             "stimulus": "Sofia: There are two boxes in front of the closet, so we cannot open it.\nDaniel: I can move them next to the bookcase.",
             "prompt": {
-              "fr": "What is the problem or solution?",
-              "fa": "مشکل یا راه‌حل چیست؟"
+              "fr": "Why can’t they open the closet?",
+              "fa": "چرا نمی‌توانند درِ کمد را باز کنند؟"
             },
             "options": {
-              "a": "The desk will not fit beside the bed.",
-              "b": "The movers are late.",
-              "c": "The lamp is broken."
+              "a": "Two boxes are in front of it.",
+              "b": "The desk is blocking it.",
+              "c": "They cannot find the key."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "There are two boxes in front of the closet, so we cannot open it.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "دو جعبه جلوی کمد راه باز شدنش را بسته‌اند."
             },
             "distractorFeedback": {
-              "b": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "c": "این گزینه با مشکل بیان‌شده در گفت‌وگو سازگار نیست."
+              "b": "دنیل میز را برای فضای بین کمد و در در نظر می‌گیرد؛ جلوی کمد دو جعبه است.",
+              "c": "مشکل کمد جعبه‌های جلوی آن است؛ در گفت‌وگو حرفی از کلید نیست."
             }
           }
         },
@@ -525,8 +634,8 @@
             },
             "stimulus": "Thanks. There is a ___ on top of the small table, too.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "جمله را کامل کنید."
+              "fr": "Complete Sofia’s sentence from the dialogue.",
+              "fa": "جملهٔ سوفیا را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "lamp",
@@ -536,13 +645,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Thanks. There is a ___ on top of the small table, too.",
+            "evidence": "Thanks. There is a lamp on top of the small table, too.",
             "feedback": {
-              "fa": "این واژه دقیقاً در جملهٔ گفت‌وگو به کار رفته است."
+              "fa": "سوفیا می‌گوید روی میز کوچک چراغی هست."
             },
             "distractorFeedback": {
-              "b": "این واژه در جملهٔ اصلی نیامده و معنی آن را کامل نمی‌کند.",
-              "c": "این عبارت در جملهٔ اصلی نیامده و با اطلاعات گفت‌وگو سازگار نیست."
+              "b": "قالیچه زیر جعبه‌هاست؛ چیزی که روی میز کوچک است چراغ است.",
+              "c": "سوفیا از چراغ روی میز کوچک حرف می‌زند؛ درِ اتاق در این جمله مطرح نیست."
             }
           }
         },
@@ -565,8 +674,8 @@
               "is"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -582,26 +691,131 @@
             },
             "stimulus": "Sofia: Great. There is enough room to walk between the bed frame and the desk now.\nDaniel: And everything is in its place before dinner.",
             "prompt": {
-              "fr": "How does the conversation end?",
-              "fa": "گفت‌وگو چگونه پایان می‌یابد؟"
+              "fr": "When is everything in place?",
+              "fa": "چه زمانی همه‌چیز سر جای خودش است؟"
             },
             "options": {
-              "a": "The room is ready before dinner.",
-              "b": "They leave the boxes in front of the closet.",
-              "c": "They move the bed to the window."
+              "a": "Before dinner",
+              "b": "After dinner",
+              "c": "The next morning"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "And everything is in its place before dinner.",
             "feedback": {
-              "fa": "این پاسخ با اطلاعات مشخص گفت‌وگو مطابقت دارد."
+              "fa": "دنیل می‌گوید پیش از شام همه‌چیز سر جایش است."
             },
             "distractorFeedback": {
-              "b": "این تصمیم یا نتیجه در گفت‌وگو بیان نشده است.",
-              "c": "این گزینه با پایان گفت‌وگو مطابقت ندارد."
+              "b": "چیدن اتاق پیش از شام تمام شده است.",
+              "c": "کار تا صبح روز بعد طول نمی‌کشد؛ دنیل می‌گوید اتاق پیش از شام مرتب است."
             }
           }
+        },
+        {
+          "id": "en.a2.u11.l2.g1",
+          "exercise": {
+            "id": "en.a2.u11.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "there are پیش از اسم جمع"
+            },
+            "stimulus": "There ___ two boxes in front of the closet.",
+            "prompt": {
+              "fr": "Complete the sentence in standard written English.",
+              "fa": "جمله را به انگلیسی نوشتاری معیار کامل کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "am",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There are two boxes in front of the closet.",
+            "feedback": {
+              "fa": "برای معرفی دو جعبهٔ جلوی کمد، از there are پیش از two boxes استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در انگلیسی معیار، برای two boxes به‌جای there is از there are استفاده می‌کنیم.",
+              "b": "am با I می‌آید؛ برای معرفی جعبه‌ها شکل درست there are است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a2.u11.l2.g2",
+          "exercise": {
+            "id": "en.a2.u11.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختار between … and …"
+            },
+            "stimulus": "There is a space ___ the door.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "between the closet",
+              "b": "between the closet and",
+              "c": "between the closet to"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "There is a space between the closet and the door.",
+            "feedback": {
+              "fa": "برای بیان جای چیزی میان دو مکان، بعد از between آن دو را با and پیوند می‌دهیم."
+            },
+            "distractorFeedback": {
+              "a": "در این ساختار بین دو نامِ مکان باید and بیاید.",
+              "c": "برای پیوند دو مکان در این ساختار از and استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a2.u11.l2.g3",
+          "exercise": {
+            "id": "en.a2.u11.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "there is پیش از اسم مفرد"
+            },
+            "stimulus": "There ___ a lamp on the small table.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "are",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There is a lamp on the small table.",
+            "feedback": {
+              "fa": "برای معرفی اسم مفرد در زمان حال از there is استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "there are برای اسم جمع است و اینجا یک چراغ داریم.",
+              "c": "am با I می‌آید و برای معرفی اسم مفرد از there is استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
         }
       ],
       "generation": "llm",
@@ -616,23 +830,27 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "There is + اسم مفرد و there are + اسم جمع است. عبارت مکان معمولاً بعد از اسم و فعل می‌آید: The chair is under the desk. برای between معمولاً دو مکان را با and می‌آوریم: between A and B.",
+          "tipFa": "برای معرفی یک فضای خالی از there is و برای معرفی دو جعبه از there are استفاده می‌کنیم.",
           "examplesFr": [
-            "Is there another space near the window?",
-            "There is a wide space between the closet and the door."
+            "There is a wide space between the closet and the door.",
+            "There are two boxes in front of the closet."
           ],
           "noteId": "there-is-are"
         },
         {
-          "tipFa": "برای توضیح جای اشیا، حرف اضافه را پیش از اسم مکان بیاورید و عبارت مکان را پس از فعل و اسم قرار دهید.",
+          "tipFa": "between A and B یعنی «بینِ A و B»؛ on top of یعنی «رویِ» چیزی.",
           "examplesFr": [
-            "Thanks. There is a lamp on top of the small table, too.",
-            "Once I move the boxes, we can put the rug in the middle of the room."
+            "There is a wide space between the closet and the door.",
+            "There is a lamp on top of the small table, too."
           ],
           "noteId": "prepositions-place"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "moving",
+        "there-is-are",
+        "prepositions-place"
+      ],
       "study": {
         "canDoFr": [
           "Describe where furniture is and solve a small problem while arranging a room."

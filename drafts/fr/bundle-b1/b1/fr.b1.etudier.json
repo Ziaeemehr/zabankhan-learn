@@ -1,0 +1,934 @@
+{
+  "lessons": [
+    {
+      "id": "fr.b1.etudier.expose",
+      "unitId": "fr.b1.etudier",
+      "targetLanguage": "fr",
+      "level": "B1",
+      "titleFr": "Préparer un exposé en groupe",
+      "objectiveFr": "Je peux répartir des tâches et reformuler un accord.",
+      "usageNoteFa": "با «donc» توافق را بازگو کنید. «Si tu m’envoies…» بیان می‌کند که انجام یک کار به انجام کار دیگری بستگی دارد.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "On présente notre travail mardi. Il nous reste à préparer l’introduction et les diapositives. Le professeur nous a donné dix minutes. Il faudra garder un peu de temps pour les questions du groupe.",
+          "persian": "سه‌شنبه کارمان را ارائه می‌کنیم. هنوز مقدمه و اسلایدها را باید آماده کنیم. استاد ده دقیقه به ما داده است. باید کمی وقت برای سؤال‌های گروه نگه داریم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "Je peux faire les diapositives si tu m’envoies les chiffres avant dimanche midi. Je voudrais transformer le tableau en graphique, pour que tout le monde voie la différence entre les deux années.",
+          "persian": "اگر آمار را تا پیش از ظهر یکشنبه بفرستی، می‌توانم اسلایدها را بسازم. می‌خواهم جدول را به نمودار تبدیل کنم تا همه تفاوت دو سال را ببینند."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "D’accord. Je propose qu’on répète lundi après les cours. À la première répétition, chacun pourra expliquer sa partie sans lire. On verra ensuite ce qu’il faut raccourcir.",
+          "persian": "باشه. پیشنهاد می‌کنم دوشنبه بعد از کلاس تمرین کنیم. در تمرین اول هر کس بخش خودش را بدون خواندن توضیح می‌دهد. بعد می‌بینیم چه چیزی را باید کوتاه کنیم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "J’ai un rendez-vous à dix-huit heures. Est-ce qu’on peut commencer à dix-sept heures ? Je dois quitter le bâtiment quelques minutes avant mon rendez-vous, mais on aura le temps de faire un essai.",
+          "persian": "ساعت ۱۸ قرار دارم. می‌توانیم ساعت ۱۷ شروع کنیم؟ باید چند دقیقه پیش از قرارم از ساختمان بروم، ولی برای یک اجرای آزمایشی وقت داریم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "Oui. Je réserverai une salle pour une heure. Je vérifierai qu’il y a un écran dans la salle. Pense à apporter une copie des diapositives.",
+          "persian": "بله، یک اتاق را برای یک ساعت رزرو می‌کنم. بررسی می‌کنم که اتاق نمایشگر داشته باشد. یادت باشد یک نسخه از اسلایدها را بیاوری."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Donc tu m’envoies les chiffres dimanche matin, et on répète lundi à dix-sept heures. Si je termine les diapositives dimanche soir, je te les enverrai pour que tu puisses relire les titres avant lundi.",
+          "persian": "پس یکشنبه صبح آمار را برایم می‌فرستی و دوشنبه ساعت ۱۷ تمرین می‌کنیم. اگر اسلایدها را یکشنبه شب تمام کردم، برایت می‌فرستم تا بتوانی عنوان‌ها را پیش از دوشنبه بازخوانی کنی."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "il nous reste à",
+          "persian": "هنوز باید"
+        },
+        {
+          "french": "une diapositive",
+          "persian": "اسلاید"
+        },
+        {
+          "french": "répartir",
+          "persian": "تقسیم کردن"
+        },
+        {
+          "french": "répéter",
+          "persian": "تمرین یا مرور اجرا"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.etudier.expose.q1",
+          "exercise": {
+            "id": "fr.b1.etudier.expose.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Je peux faire les diapositives si tu m’envoies les chiffres avant dimanche midi.",
+            "evidence": "Je peux faire les diapositives si tu m’envoies les chiffres avant dimanche midi.",
+            "prompt": {
+              "fr": "De quoi dépend la préparation des diapositives ?",
+              "fa": "آماده‌سازی اسلایدها به چه چیزی بستگی دارد؟"
+            },
+            "options": {
+              "b": "Réserver la salle avant de recevoir les chiffres.",
+              "c": "Attendre la répétition de lundi pour obtenir les chiffres.",
+              "a": "Recevoir les chiffres avant dimanche midi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "پل با « si » شرط ساختن اسلایدها را مشخص می‌کند: باید آمار را پیش از ظهر یکشنبه دریافت کند."
+            },
+            "distractorFeedback": {
+              "b": "رزرو سالن شرط ساخت اسلایدها نیست.",
+              "c": "تمرین دوشنبه بعد از زمانی است که اعداد باید برسند."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.expose.q2",
+          "exercise": {
+            "id": "fr.b1.etudier.expose.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Oui. Je réserverai une salle pour une heure.",
+            "evidence": "Oui. Je réserverai une salle pour une heure.",
+            "prompt": {
+              "fr": "Pour combien de temps le groupe prévoit-il de disposer de la salle ?",
+              "fa": "گروه قرار است چه مدت سالن را در اختیار داشته باشد؟"
+            },
+            "options": {
+              "b": "Deux heures.",
+              "a": "Une heure.",
+              "c": "Tout l’après-midi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "رزرو برای یک ساعت است."
+            },
+            "distractorFeedback": {
+              "b": "گروه اتاق را برای یک ساعت می‌گیرد.",
+              "c": "رزرو فقط یک ساعت است و کل بعدازظهر را در بر نمی‌گیرد."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.expose.g1",
+          "exercise": {
+            "id": "fr.b1.etudier.expose.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Si tu m’___ les chiffres avant dimanche midi, je ferai les diapositives.",
+            "evidence": "Si tu m’envoies les chiffres avant dimanche midi, je ferai les diapositives.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "enverras",
+              "b": "envoies",
+              "c": "enverrais"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "feedback": {
+              "fa": "حال اخباری پس از « si » شرطی عملی برای آماده‌کردن اسلایدها را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Enverras » آیندهٔ ساده است؛ در « si tu m’envoies » شرط را با حال اخباری می‌آوریم و آینده در بخش « je ferai » است.",
+              "c": "« Enverrais » شرطی حال است؛ فرستادن آمار در این جمله شرط عملی است و بعد از « si » با حال اخباری می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrases-avec-si"
+        },
+        {
+          "id": "fr.b1.etudier.expose.g2",
+          "exercise": {
+            "id": "fr.b1.etudier.expose.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Je vais transformer le tableau en graphique pour que tout le monde ___ la différence.",
+            "evidence": "Je vais transformer le tableau en graphique pour que tout le monde voie la différence.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "voit",
+              "b": "verra",
+              "c": "voie"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "feedback": {
+              "fa": "« Voie » صورت التزامی فعل « voir » است و پس از « pour que » هدف از رسم نمودار را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Voit » حال اخباری است و پس از « pour que » به کار نمی‌رود.",
+              "b": "« Verra » آیندهٔ اخباری است و پس از « pour que » به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pour-que"
+        },
+        {
+          "id": "fr.b1.etudier.expose.g3",
+          "exercise": {
+            "id": "fr.b1.etudier.expose.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "کدام واژه نتیجه را معرفی می‌کند؟"
+            },
+            "stimulus": "Lina enverra les chiffres dimanche matin, ___ Paul pourra préparer les diapositives dans la journée.",
+            "evidence": "Lina enverra les chiffres dimanche matin, donc Paul pourra préparer les diapositives dans la journée.",
+            "prompt": {
+              "fr": "Quel mot introduit la conséquence ?",
+              "fa": "کدام واژه نتیجه را معرفی می‌کند؟"
+            },
+            "options": {
+              "a": "donc",
+              "b": "parce que",
+              "c": "pourtant"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "« Donc » امکان آماده کردن اسلایدها را نتیجهٔ رسیدن آمار معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "« Parce que » امکان آماده کردن اسلایدها را علت فرستادن آمار معرفی می‌کند، درحالی‌که سؤال نتیجهٔ فرستادن آمار را می‌خواهد.",
+              "c": "« Pourtant » تضاد را نشان می‌دهد؛ آماده کردن اسلایدها نتیجهٔ رسیدن آمار است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "cause-consequence"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "study": {
+        "canDoFr": [
+          "Je peux répartir des tâches et reformuler un accord."
+        ],
+        "goals": [
+          "Je peux répartir des tâches et reformuler un accord."
+        ],
+        "readingText": "Bonjour à tous, notre exposé aura lieu mardi et nous aurons dix minutes, questions comprises. Je propose de consacrer deux minutes à l’introduction, puis de présenter les résultats à l’aide d’un graphique. Si le graphique tient sur une seule page, le public pourra comparer les deux années sans avoir à lire tout le tableau.\n\nJ’enverrai les chiffres dimanche matin, au plus tard à midi. Les diapositives pourront être préparées dans l’après-midi. Dès que la première version sera prête, relisez ensemble les titres et vérifiez que les dates correspondent bien aux chiffres. Nous répéterons lundi à dix-sept heures. J’ai réservé une salle pour une heure, mais l’un de nous doit partir quelques minutes avant dix-huit heures.\n\nCommençons par faire une présentation complète sans nous interrompre. Ensuite, chacun pourra proposer une modification. Si nous dépassons le temps prévu, raccourcissons les explications les moins importantes avant de modifier le graphique. N’oubliez pas d’apporter une copie des diapositives au cas où la connexion ne fonctionnerait pas.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Quel accord permet de préparer les diapositives et de répéter avant mardi ?",
+          "options": {
+            "a": "Faire le graphique lundi et répéter après le rendez-vous de dix-huit heures.",
+            "b": "Recevoir les chiffres dimanche matin, puis répéter lundi à dix-sept heures.",
+            "c": "Réserver la salle dimanche et apporter les chiffres mardi matin."
+          },
+          "correctOptionId": "b"
+        },
+        "production": {
+          "promptFr": "Écrivez au groupe pour résumer la répartition des tâches et confirmer l’heure de répétition.",
+          "promptFa": "به گروه پیام بدهید و خلاصهٔ تقسیم وظایف و ساعت تمرین را تأیید کنید.",
+          "sampleAnswer": "Bonjour, voici ce qu’on a décidé. Je vous envoie les chiffres dimanche matin, et Paul prépare les diapositives ensuite. On répète lundi à 17 heures dans une salle que je vais réserver. La présentation est prévue mardi. Si vous avez un empêchement lundi, merci de proposer un autre horaire aujourd’hui.",
+          "hintFa": "اول نقش هر نفر را بنویسید، بعد زمان تمرین و راه اعلام مشکل را مشخص کنید.",
+          "checklistFr": [
+            "Je nomme les tâches et les personnes.",
+            "Je confirme l’heure de répétition."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Un membre du groupe ne peut plus venir lundi. Proposez une autre organisation et reformulez l’accord possible.",
+          "promptFa": "یکی از اعضا دوشنبه نمی‌تواند بیاید. برنامه‌ای جایگزین مطرح کنید و توافق احتمالی را خلاصه کنید.",
+          "sampleAnswer": "Si lundi est impossible pour toi, on peut répéter l’introduction à deux et t’envoyer l’enregistrement. Tu pourrais ensuite annoter les diapositives. Si ça te convient, on se retrouve dix minutes avant l’exposé pour vérifier les transitions.",
+          "hintFa": "با «si» مشکل را بازگو کنید، کار جایگزین پیشنهاد بدهید و توافق را در یک جمله جمع کنید.",
+          "checklistFr": [
+            "Je propose une nouvelle organisation.",
+            "Je vérifie l’accord de l’autre personne."
+          ]
+        },
+        "reviewOf": [
+          "fr.b1.travail.accueil"
+        ]
+      },
+      "order": 1,
+      "cover": "images/practice-pilot/lesson_pilot_b1_expose.jpg",
+      "grammarTips": [
+        {
+          "tipFa": "« Si » با حال اخباری شرطی ممکن را بیان می‌کند. اینجا آماده‌کردن اسلایدها به دریافت آمار بستگی دارد.",
+          "examplesFr": [
+            "Je peux faire les diapositives si tu m’envoies les chiffres avant dimanche midi."
+          ],
+          "noteId": "phrases-avec-si"
+        }
+      ],
+      "grammarNoteIds": [
+        "phrases-avec-si",
+        "pour-que",
+        "cause-consequence"
+      ],
+      "resourceTags": [
+        "exposé",
+        "travail-en-groupe",
+        "présentation-orale"
+      ]
+    },
+    {
+      "id": "fr.b1.etudier.report",
+      "unitId": "fr.b1.etudier",
+      "level": "B1",
+      "targetLanguage": "fr",
+      "titleFr": "Réorganiser une présentation",
+      "objectiveFr": "Je peux comparer plusieurs créneaux et justifier une organisation.",
+      "order": 2,
+      "cover": "images/practice-pilot/lesson_pilot_b1_report.jpg",
+      "generation": "llm",
+      "status": "draft",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "La salle prévue est fermée mardi. On peut répéter lundi à midi ou mercredi à dix-sept heures. On a besoin d’une salle assez calme pour s’entendre. Le couloir n’est vraiment pas adapté.",
+          "persian": "اتاق تعیین‌شده سه‌شنبه بسته است. می‌توانیم دوشنبه ظهر یا چهارشنبه ساعت ۱۷ تمرین کنیم. اتاقی نسبتاً آرام لازم داریم تا صدای هم را بشنویم. راهرو واقعاً مناسب نیست."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "Lundi, je travaille jusqu’à treize heures. Mercredi, je suis libre, mais Malik a un cours. Comme Malik présente les résultats, ce serait dommage de faire la dernière répétition sans lui.",
+          "persian": "دوشنبه تا ساعت ۱۳ کار می‌کنم. چهارشنبه آزادم، ولی مالک کلاس دارد. چون مالک نتایج را ارائه می‌دهد، حیف است تمرین آخر را بدون او انجام دهیم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "Malik peut se libérer à dix-sept heures trente. La salle reste ouverte jusqu’à dix-neuf heures. On pourrait préparer le matériel pendant qu’il termine son cours, pour commencer dès qu’il arrive.",
+          "persian": "مالک می‌تواند ساعت ۱۷:۳۰ آزاد شود. اتاق تا ساعت ۱۹ باز است. می‌توانیم وقتی کلاسش تمام می‌شود وسایل را آماده کنیم تا به‌محض رسیدنش شروع کنیم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "Alors, on pourrait commencer mercredi à dix-sept heures trente. Je viendrai un peu avant pour vérifier la connexion. La dernière fois, on a perdu du temps avec le projecteur.",
+          "persian": "پس می‌توانیم چهارشنبه ساعت ۱۷:۳۰ شروع کنیم. کمی زودتر می‌آیم تا اتصال را بررسی کنم. دفعهٔ پیش با پروژکتور وقت از دست دادیم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "Oui, à condition de réserver la salle aujourd’hui. Si quelqu’un prend la salle avant nous, je regarderai s’il reste un créneau ailleurs dans le bâtiment.",
+          "persian": "بله، به شرطی که امروز اتاق را رزرو کنیم. اگر کسی قبل از ما اتاق را رزرو کرد، می‌بینم در جای دیگری از ساختمان زمانی خالی هست یا نه."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Je m’en occupe et j’envoie une confirmation au groupe. Je demanderai à chacun de répondre, histoire de vérifier que tout le monde a bien vu le changement.",
+          "persian": "من پیگیری می‌کنم و برای گروه تأیید می‌فرستم. از همه می‌خواهم جواب بدهند تا مطمئن شویم همگی تغییر را دیده‌اند."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un créneau",
+          "persian": "بازهٔ زمانی"
+        },
+        {
+          "french": "se libérer",
+          "persian": "وقت پیدا کردن"
+        },
+        {
+          "french": "à condition de",
+          "persian": "به شرط"
+        },
+        {
+          "french": "je m’en occupe",
+          "persian": "من پیگیری می‌کنم"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.etudier.report.q1",
+          "exercise": {
+            "id": "fr.b1.etudier.report.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "On peut répéter lundi à midi ou mercredi à dix-sept heures. Lundi, je travaille jusqu’à treize heures.",
+            "prompt": {
+              "fr": "Pourquoi Paul écarte-t-il le premier créneau ?",
+              "fa": "پل چرا زمان اول را کنار می‌گذارد؟"
+            },
+            "options": {
+              "c": "La salle est fermée lundi.",
+              "a": "Il travaille jusqu’à 13 h.",
+              "b": "Il a cours mercredi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "On peut répéter lundi à midi ou mercredi à dix-sept heures. Lundi, je travaille jusqu’à treize heures.",
+            "feedback": {
+              "fa": "تمرین اول دوشنبه ظهر است، اما پل آن روز تا ساعت ۱۳ سر کار است."
+            },
+            "distractorFeedback": {
+              "b": "مالیک چهارشنبه کلاس دارد؛ مشکل پل ساعت کاری دوشنبه است.",
+              "c": "اتاق سه‌شنبه بسته است، نه دوشنبه."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.report.q2",
+          "exercise": {
+            "id": "fr.b1.etudier.report.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Oui, à condition de réserver la salle aujourd’hui.",
+            "prompt": {
+              "fr": "Quelle démarche rend possible la répétition de mercredi à l’heure convenue ?",
+              "fa": "چه کاری لازم است تا تمرین چهارشنبه در ساعت توافق‌شده برگزار شود؟"
+            },
+            "options": {
+              "b": "Attendre mercredi pour réserver.",
+              "c": "Changer le sujet.",
+              "a": "Réserver la salle aujourd’hui."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Oui, à condition de réserver la salle aujourd’hui.",
+            "feedback": {
+              "fa": "برای تمرین چهارشنبه باید همین امروز اتاق را رزرو کنند."
+            },
+            "distractorFeedback": {
+              "b": "رزرو باید امروز انجام شود؛ چهارشنبه دیر است.",
+              "c": "شرط تمرین رزرو اتاق است و موضوع ارائه عوض نمی‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.report.g1",
+          "exercise": {
+            "id": "fr.b1.etudier.report.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "On peut répéter mercredi, à condition de ___ la salle aujourd’hui.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "réservons",
+              "b": "réservé",
+              "c": "réserver"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "On peut répéter mercredi, à condition de réserver la salle aujourd’hui.",
+            "feedback": {
+              "fa": "بعد از « à condition de » برای بیان شرط مصدر می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "« Réservons » فعل صرف‌شده است و بعد از « à condition de » نمی‌آید.",
+              "b": "« Réservé » اسم مفعول است و جای مصدر را پس از « à condition de » نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "condition-sans-si"
+        },
+        {
+          "id": "fr.b1.etudier.report.g2",
+          "exercise": {
+            "id": "fr.b1.etudier.report.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "On veut commencer la répétition au moment précis où Malik arrive : « On commence ___ Malik arrive. »",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "dès que",
+              "b": "avant que",
+              "c": "jusqu’à ce que"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "On veut commencer la répétition au moment précis où Malik arrive : « On commence dès que Malik arrive. »",
+            "feedback": {
+              "fa": "« Dès que » شروع تمرین را به لحظهٔ رسیدن مالک پیوند می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "« Avant que » یعنی تمرین پیش از رسیدن مالیک شروع شود و پس از آن وجه التزامی می‌آید.",
+              "c": "« Jusqu’à ce que » رسیدن مالیک را پایان بازه قرار می‌دهد و پس از آن وجه التزامی می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "conjonctions-de-temps"
+        },
+        {
+          "id": "fr.b1.etudier.report.g3",
+          "exercise": {
+            "id": "fr.b1.etudier.report.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Pour proposer une heure de répétition : « On ___ commencer à dix-sept heures trente. »",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "pouvait",
+              "b": "pourrait",
+              "c": "a pu"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Pour proposer une heure de répétition : « On pourrait commencer à dix-sept heures trente. »",
+            "feedback": {
+              "fa": "شرطی حال زمان تمرین را به‌عنوان پیشنهاد مطرح می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Pouvait » امکان شروع تمرین را در گذشته بیان می‌کند و پیشنهاد کنونی نیست.",
+              "c": "« A pu » می‌گوید شروع تمرین در گذشته ممکن شد و پیشنهاد برای آینده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "conditionnel-present"
+        }
+      ],
+      "usageNoteFa": "زمان‌ها را بر اساس حضور همه و مدت دسترسی به اتاق بسنجید. پس از تصمیم، از اعضا تأیید بگیرید.",
+      "grammarTips": [
+        {
+          "tipFa": "« À condition de » با مصدر می‌آید و شرط اجرای پیشنهاد را بیان می‌کند. در این مثال، تمرین چهارشنبه به رزرو اتاق در همان روز بستگی دارد.",
+          "examplesFr": [
+            "On peut répéter mercredi, à condition de réserver la salle aujourd’hui."
+          ],
+          "noteId": "condition-sans-si"
+        }
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux comparer plusieurs créneaux et justifier une organisation."
+        ],
+        "goals": [
+          "Je peux comparer plusieurs créneaux et justifier une organisation."
+        ],
+        "reviewOf": [
+          "fr.b1.etudier.expose"
+        ],
+        "readingText": "La salle que nous avions réservée pour mardi sera fermée. Il nous faut un autre endroit pour répéter, car dans le couloir on n’entend pas bien les personnes qui parlent. On nous a proposé lundi à midi ou mercredi à partir de dix-sept heures. Lundi ne convient pas à Lina, qui travaille jusqu’à treize heures. Mercredi, elle et Paul sont libres à dix-sept heures, alors que le cours de Malik finit à dix-sept heures trente.\n\nComme Malik présente les résultats avec le reste du groupe, je propose de commencer la répétition mercredi à dix-sept heures trente. La salle B reste ouverte jusqu’à dix-neuf heures. Les personnes disponibles plus tôt pourront vérifier le projecteur et ouvrir les diapositives avant son arrivée.\n\nJe vais demander une réservation aujourd’hui. Si la salle n’est plus disponible, je chercherai un autre espace dans le même bâtiment. Dès que j’aurai une confirmation, je vous écrirai. Merci de répondre au message pour confirmer que vous avez bien vu le changement.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Que suggère le groupe pour que Malik puisse participer à la répétition ?",
+          "options": {
+            "a": "Maintenir la répétition à midi le lundi et l’enregistrer pour Malik.",
+            "b": "Commencer mercredi à dix-sept heures sans attendre Malik.",
+            "c": "Réserver la salle aujourd’hui pour répéter mercredi à dix-sept heures trente."
+          },
+          "correctOptionId": "c"
+        },
+        "production": {
+          "promptFr": "Le labo propose mardi à 14 h ou jeudi à 16 h. Deux personnes ont cours mardi. Écrivez au groupe pour justifier l’autre option et demander une confirmation.",
+          "promptFa": "آزمایشگاه سه‌شنبه ۱۴ یا پنجشنبه ۱۶ پیشنهاد داده. دو نفر سه‌شنبه کلاس دارند. علت انتخاب گزینهٔ دیگر را به گروه توضیح دهید و تأیید بخواهید.",
+          "hintFa": "زمان‌های ممکن را مقایسه کنید. دلیل ردّ یکی را بگویید و دربارهٔ تأیید زمان تازه بپرسید.",
+          "sampleAnswer": "Bonjour, je propose jeudi à 16 h. Mardi à 14 h, deux personnes ont cours, alors on ne pourrait pas répéter ensemble. Est-ce que tout le monde peut confirmer le créneau de jeudi avant ce soir ?",
+          "checklistFr": [
+            "Je justifie le choix.",
+            "Je demande une confirmation."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Le groupe accepte jeudi, mais la salle ferme à 16 h 30. Proposez un plan réalisable pour répéter en trente minutes.",
+          "promptFa": "گروه پنجشنبه را می‌پذیرد، اما اتاق ساعت ۱۶:۳۰ می‌بندد. برنامه‌ای برای تمرین در نیم ساعت پیشنهاد دهید.",
+          "hintFa": "محدودیت را تکرار کنید و بگویید کدام بخش‌ها در اولویت‌اند.",
+          "sampleAnswer": "On n’aura que trente minutes. Je propose qu’on répète l’introduction et les transitions sur place. Pour le reste, chacun peut s’enregistrer et envoyer sa partie au groupe.",
+          "checklistFr": [
+            "Je tiens compte de la fermeture.",
+            "Je propose deux actions réalisables."
+          ]
+        }
+      },
+      "grammarNoteIds": [
+        "condition-sans-si",
+        "conjonctions-de-temps",
+        "conditionnel-present"
+      ],
+      "resourceTags": [
+        "exposé",
+        "répétition",
+        "réservation-de-salle"
+      ]
+    },
+    {
+      "id": "fr.b1.etudier.retour",
+      "unitId": "fr.b1.etudier",
+      "level": "B1",
+      "targetLanguage": "fr",
+      "titleFr": "Réagir à un retour sur un exposé",
+      "objectiveFr": "Je peux reformuler une remarque et proposer une correction concrète.",
+      "order": 3,
+      "cover": "images/practice-pilot/lesson_pilot_b1_retour.jpg",
+      "generation": "llm",
+      "status": "draft",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "J’ai relu votre introduction. On comprend le sujet, mais le plan n’est pas encore clair. En vous écoutant, je ne savais pas si vous alliez d’abord raconter l’enquête ou passer directement aux résultats.",
+          "persian": "مقدمهٔ شما را دوباره خواندم. موضوع روشن است، اما ساختار هنوز روشن نیست. وقتی گوش می‌دادم، نمی‌دانستم اول دربارهٔ تحقیق توضیح می‌دهید یا مستقیم سراغ نتایج می‌روید."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "Vous voulez dire qu’il faut annoncer les deux parties dès le début ? On pourrait dire en une phrase comment on a recueilli les réponses, puis annoncer ce qu’on a découvert.",
+          "persian": "یعنی باید دو بخش را همان اول معرفی کنیم؟ می‌توانیم در یک جمله بگوییم چطور پاسخ‌ها را جمع کردیم و بعد یافته‌هایمان را معرفی کنیم."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "Oui. Et donnez un exemple quand vous présentez le premier résultat. Un chiffre seul est difficile à retenir. Choisissez un exemple que le public peut imaginer dans sa vie quotidienne.",
+          "persian": "بله. هنگام ارائهٔ نتیجهٔ اول هم یک مثال بیاورید. به خاطر سپردن عددِ تنها سخت است. مثالی انتخاب کنید که مخاطب بتواند در زندگی روزمره‌اش تصور کند."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "D’accord. Je peux ajouter une phrase de plan et choisir un exemple dans le tableau. Je vais l’expliquer à l’oral. Si je mets tout le texte sur la page, les gens risquent de lire.",
+          "persian": "باشه. می‌توانم یک جمله دربارهٔ ساختار اضافه کنم و از جدول یک نمونه بردارم. شفاهی توضیح می‌دهم. اگر تمام متن را روی صفحه بگذارم، ممکن است مخاطبان سرگرم خواندن شوند."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "Très bien. Envoyez-moi la nouvelle version jeudi, sans refaire toutes les diapositives. Le reste fonctionne déjà bien. Relisez surtout les transitions, pour que l’exemple arrive au bon moment.",
+          "persian": "خیلی خوب. نسخهٔ تازه را پنجشنبه بفرستید. لازم نیست همهٔ اسلایدها را دوباره بسازید. بقیهٔ ارائه همین حالا خوب است. بیشتر گذارها را بازخوانی کنید تا مثال سر جای خودش بیاید."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Je résume : je clarifie le plan, j’ajoute un exemple et je garde le reste. J’indiquerai dans mon message où se trouvent les changements, pour que vous puissiez les repérer facilement.",
+          "persian": "خلاصه کنم: ساختار را روشن می‌کنم، مثال اضافه می‌کنم و بقیه را نگه می‌دارم. در پیامم مشخص می‌کنم تغییرها کجا هستند تا بتوانید راحت پیدایشان کنید."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "annoncer le plan",
+          "persian": "ساختار را معرفی کردن"
+        },
+        {
+          "french": "un résultat",
+          "persian": "نتیجه"
+        },
+        {
+          "french": "une diapositive",
+          "persian": "اسلاید"
+        },
+        {
+          "french": "clarifier",
+          "persian": "روشن کردن"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.etudier.retour.q1",
+          "exercise": {
+            "id": "fr.b1.etudier.retour.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "J’ai relu votre introduction. On comprend le sujet, mais le plan n’est pas encore clair.",
+            "prompt": {
+              "fr": "Quel aspect de l’introduction doit être retravaillé ?",
+              "fa": "کدام بخش از مقدمه نیاز به اصلاح دارد؟"
+            },
+            "options": {
+              "a": "Le plan.",
+              "b": "Le sujet général.",
+              "c": "La date de l’exposé."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "J’ai relu votre introduction. On comprend le sujet, mais le plan n’est pas encore clair.",
+            "feedback": {
+              "fa": "موضوع روشن است، اما ترتیب بخش‌های ارائه باید روشن‌تر شود."
+            },
+            "distractorFeedback": {
+              "b": "گوینده می‌گوید موضوع قابل‌فهم است.",
+              "c": "ایراد به طرح ارائه است و به تاریخ آن ربطی ندارد."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.retour.q2",
+          "exercise": {
+            "id": "fr.b1.etudier.retour.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Je résume : je clarifie le plan, j’ajoute un exemple et je garde le reste. J’indiquerai dans mon message où se trouvent les changements, pour que vous puissiez les repérer facilement.",
+            "prompt": {
+              "fr": "Jusqu’où faut-il aller dans la révision des diapositives ?",
+              "fa": "بازبینی اسلایدها تا چه حد باید پیش برود؟"
+            },
+            "options": {
+              "b": "Refaire toutes les diapositives en gardant le plan actuel.",
+              "c": "Envoyer la version actuelle sans modification.",
+              "a": "Corriger les points demandés et conserver le reste des diapositives."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Je résume : je clarifie le plan, j’ajoute un exemple et je garde le reste. J’indiquerai dans mon message où se trouvent les changements, pour que vous puissiez les repérer facilement.",
+            "feedback": {
+              "fa": "طرح ارائه را روشن می‌کنند، یک مثال اضافه می‌کنند و بقیهٔ اسلایدها را نگه می‌دارند."
+            },
+            "distractorFeedback": {
+              "b": "درخواست این است که همهٔ اسلایدها بازنویسی نشوند.",
+              "c": "نسخه‌ای که پنجشنبه فرستاده می‌شود باید اصلاح‌ها را داشته باشد."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.etudier.retour.g1",
+          "exercise": {
+            "id": "fr.b1.etudier.retour.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Gardez les diapositives actuelles : envoyez la nouvelle version sans ___ toutes les diapositives.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "refaire",
+              "b": "refaites",
+              "c": "refait"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Gardez les diapositives actuelles : envoyez la nouvelle version sans refaire toutes les diapositives.",
+            "feedback": {
+              "fa": "پس از « sans » مصدر بیان می‌کند کدام کار انجام نمی‌شود."
+            },
+            "distractorFeedback": {
+              "b": "« Refaites » می‌تواند شکل امریِ « vous » باشد، اما پس از « sans » در این جمله مصدر « refaire » لازم است.",
+              "c": "« Refait » اسم مفعول است و بعد از « sans » در این جمله مصدر لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "negation-avancee"
+        },
+        {
+          "id": "fr.b1.etudier.retour.g2",
+          "exercise": {
+            "id": "fr.b1.etudier.retour.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Pour donner une consigne aux étudiants : « ___ un exemple pour le premier résultat. »",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "Choisis",
+              "b": "Choisissez",
+              "c": "Vous choisissiez"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Pour donner une consigne aux étudiants : « Choisissez un exemple pour le premier résultat. »",
+            "feedback": {
+              "fa": "« Choisissez » شکل امری برای مخاطبان جمع است."
+            },
+            "distractorFeedback": {
+              "a": "« Choisis » شکل امری برای مخاطب مفرد « tu » است.",
+              "c": "« Vous choisissiez » گذشتهٔ استمراری است و دستور مستقیم نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatif"
+        },
+        {
+          "id": "fr.b1.etudier.retour.g3",
+          "exercise": {
+            "id": "fr.b1.etudier.retour.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Relisez les transitions pour que l’exemple ___ au bon moment.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "arrivera",
+              "b": "arriver",
+              "c": "arrive"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Relisez les transitions pour que l’exemple arrive au bon moment.",
+            "feedback": {
+              "fa": "« Arrive » اینجا التزامی حال است، چون « pour que » هدف از بازبینی جمله‌های رابط را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Arrivera » آیندهٔ اخباری است و پس از « pour que » به کار نمی‌رود.",
+              "b": "مصدر بعد از « pour » ممکن است، ولی « pour que l’exemple » فعل صرف‌شده می‌خواهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pour-que"
+        }
+      ],
+      "usageNoteFa": "بازخورد را ابتدا با واژه‌های خودتان بازگو کنید. سپس مشخص کنید دقیقاً کدام بخش و به چه شکل تغییر می‌کند.",
+      "grammarTips": [
+        {
+          "tipFa": "« Sans + مصدر » کاری را بیان می‌کند که انجام نمی‌شود. اینجا باید نسخهٔ تازه را فرستاد، بدون اینکه همهٔ اسلایدها را از نو ساخت.",
+          "examplesFr": [
+            "Très bien. Envoyez-moi la nouvelle version jeudi, sans refaire toutes les diapositives."
+          ],
+          "noteId": "negation-avancee"
+        }
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux reformuler une remarque et proposer une correction concrète."
+        ],
+        "goals": [
+          "Je peux reformuler une remarque et proposer une correction concrète."
+        ],
+        "reviewOf": [
+          "fr.b1.etudier.report"
+        ],
+        "readingText": "Bonjour, merci pour votre travail. Pendant la répétition, j’ai compris le sujet dès le début. J’avais toutefois du mal à savoir dans quel ordre vous alliez présenter l’enquête et les résultats. Vous pouvez résoudre ce problème avec une phrase qui annonce les deux parties, par exemple en expliquant d’abord comment vous avez recueilli les réponses et ensuite ce que vous avez découvert.\n\nQuand vous expliquerez le premier résultat, choisissez un exemple dans le tableau et présentez-le à l’oral. Essayez de prendre un cas facile à imaginer dans la vie quotidienne. Le public pourra regarder le chiffre sur la diapositive pendant que vous expliquez ce qu’il signifie. Évitez de lire une longue phrase qui apparaît aussi à l’écran.\n\nLes autres diapositives peuvent rester en place. Vérifiez seulement que la transition vers l’exemple est claire. Envoyez-moi la version corrigée jeudi et indiquez dans le courriel où vous avez fait les changements. Je pourrai ainsi relire les passages concernés avant la présentation.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Quelles modifications faut-il envoyer jeudi ?",
+          "options": {
+            "a": "Une annonce du plan et un exemple pour le premier résultat.",
+            "b": "Une série de nouvelles diapositives et un autre sujet.",
+            "c": "Un tableau corrigé en remplacement de toute l’introduction."
+          },
+          "correctOptionId": "a"
+        },
+        "production": {
+          "promptFr": "On vous dit que votre conclusion est trop rapide et qu’il manque un chiffre. Écrivez à votre partenaire pour résumer le retour et répartir les deux corrections.",
+          "promptFa": "می‌گویند نتیجه‌گیری خیلی سریع است و یک عدد کم دارد. بازخورد را برای هم‌گروهی خلاصه و دو اصلاح را بین خودتان تقسیم کنید.",
+          "hintFa": "اول دو نکتهٔ بازخورد را بازگو کنید، بعد برای هر اصلاح مسئول مشخص کنید.",
+          "sampleAnswer": "Bonjour, on nous a demandé de ralentir la conclusion et d’ajouter un chiffre pour préciser le résultat. Je peux réécrire les deux dernières phrases. Peux-tu vérifier le chiffre dans le tableau et l’ajouter à la dernière diapositive ?",
+          "checklistFr": [
+            "Je reformule les deux remarques.",
+            "Je répartis les corrections."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Votre partenaire ne retrouve pas le chiffre. Proposez une solution et indiquez ce que vous direz à la répétition.",
+          "promptFa": "هم‌گروهی عدد را پیدا نمی‌کند. راهی پیشنهاد کنید و بگویید در تمرین چه خواهید گفت.",
+          "hintFa": "اطلاعات نامطمئن را جدا کنید. یک عبارت موقت و راه بررسی پیشنهاد دهید.",
+          "sampleAnswer": "On peut reprendre le tableau d’origine ensemble. Si le chiffre reste incertain, je dirai seulement que le résultat a augmenté et j’expliquerai comment on pourra le vérifier après la répétition.",
+          "checklistFr": [
+            "Je ne présente pas le chiffre comme certain.",
+            "Je propose une étape de vérification."
+          ]
+        }
+      },
+      "grammarNoteIds": [
+        "negation-avancee",
+        "imperatif",
+        "pour-que"
+      ],
+      "resourceTags": [
+        "exposé",
+        "présentation-orale",
+        "diapositives"
+      ]
+    }
+  ]
+}

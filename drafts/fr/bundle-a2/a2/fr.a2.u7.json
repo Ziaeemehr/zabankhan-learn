@@ -1,0 +1,703 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.travail.1",
+      "targetLanguage": "fr",
+      "titleFr": "Une expérience et une annonce",
+      "objectiveFr": "Décrire son emploi et sa formation, puis comprendre une courte annonce au travail.",
+      "turns": [
+        {
+          "id": "travail1_1",
+          "speaker": "Nadia",
+          "french": "Tu travailles dans cette école depuis longtemps ?",
+          "persian": "مدت زیادی است که در این مدرسه کار می‌کنی؟"
+        },
+        {
+          "id": "travail1_2",
+          "speaker": "Romain",
+          "french": "Depuis deux ans. Je suis assistant à la bibliothèque.",
+          "persian": "دو سال است. دستیار کتابخانه هستم."
+        },
+        {
+          "id": "travail1_3",
+          "speaker": "Nadia",
+          "french": "Tu faisais quoi avant ?",
+          "persian": "قبل از این چه کار می‌کردی؟"
+        },
+        {
+          "id": "travail1_4",
+          "speaker": "Romain",
+          "french": "J’ai travaillé dans une librairie pendant un an, puis j’ai suivi une formation de six mois.",
+          "persian": "یک سال در کتاب‌فروشی کار کردم و بعد یک دورهٔ شش‌ماهه گذراندم."
+        },
+        {
+          "id": "travail1_5",
+          "speaker": "Nadia",
+          "french": "Et tu étudies encore le soir ?",
+          "persian": "و هنوز عصرها درس می‌خوانی؟"
+        },
+        {
+          "id": "travail1_6",
+          "speaker": "Romain",
+          "french": "Oui, je prépare un diplôme de bibliothécaire le mardi et le jeudi.",
+          "persian": "بله، سه‌شنبه‌ها و پنجشنبه‌ها برای مدرک کتابداری آماده می‌شوم."
+        },
+        {
+          "id": "travail1_7",
+          "speaker": "Nadia",
+          "french": "Tu as vu l’annonce pour la réunion de l’équipe ?",
+          "persian": "اعلامیهٔ جلسهٔ گروه را دیدی؟"
+        },
+        {
+          "id": "travail1_8",
+          "speaker": "Romain",
+          "french": "Oui : jeudi, à neuf heures, salle B. Il faut apporter son badge.",
+          "persian": "بله: پنجشنبه ساعت نه، اتاق ب. باید کارت ورود را آورد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un assistant / une assistante",
+          "persian": "دستیار"
+        },
+        {
+          "french": "une bibliothèque",
+          "persian": "کتابخانه"
+        },
+        {
+          "french": "une librairie",
+          "persian": "کتاب‌فروشی"
+        },
+        {
+          "french": "suivre une formation",
+          "persian": "دورهٔ آموزشی گذراندن"
+        },
+        {
+          "french": "un badge",
+          "persian": "کارت ورود"
+        }
+      ],
+      "usageNoteFa": "برای توضیح مدت تجربه می‌توان گفت «depuis deux ans»؛ برای یک دورهٔ تمام‌شده، «pendant un an». اعلامیه‌های کوتاه را برای یافتن زمان، مکان و چیزی که باید همراه برد بررسی کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.travail.1.q1",
+          "exercise": {
+            "id": "fr.a2.travail.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعیه"
+            },
+            "stimulus": "Oui : jeudi, à neuf heures, salle B. Il faut apporter son badge.",
+            "prompt": {
+              "fa": "جلسهٔ گروه چه زمانی برگزار می‌شود؟",
+              "fr": "Quand a lieu la réunion de l’équipe ?"
+            },
+            "options": {
+              "o1": "Jeudi à 9 h",
+              "o2": "Mardi à 9 h",
+              "o3": "Jeudi à 10 h"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "jeudi, à neuf heures",
+            "feedback": {
+              "fa": "جلسه پنجشنبه ساعت نه است."
+            },
+            "distractorFeedback": {
+              "o2": "سه‌شنبه اشتباه است؛ سه‌شنبه روز درس رومن است.",
+              "o3": "ساعت ده در اعلامیه نیامده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.travail.1.q2",
+          "exercise": {
+            "id": "fr.a2.travail.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’ai travaillé dans une librairie pendant un an, puis j’ai suivi une formation de six mois.",
+            "prompt": {
+              "fa": "رومن پیش از کار در کتابخانه چه تجربه‌ای داشت؟",
+              "fr": "Quelle expérience Romain avait-il avant son poste à la bibliothèque ?"
+            },
+            "options": {
+              "o1": "Il a travaillé dans une librairie.",
+              "o2": "Il a travaillé dans une école.",
+              "o3": "Il a étudié la médecine."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "travaillé dans une librairie",
+            "feedback": {
+              "fa": "او یک سال در کتاب‌فروشی کار کرده است."
+            },
+            "distractorFeedback": {
+              "o2": "مدرسه محل کار فعلی اوست، نه تجربهٔ پیشین.",
+              "o3": "او از تحصیل برای مدرک کتابداری می‌گوید، نه پزشکی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.travail.1.q3",
+          "exercise": {
+            "id": "fr.a2.travail.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "je ___ un diplôme de bibliothécaire le mardi et le jeudi.",
+            "prompt": {
+              "fa": "کدام صورت درست فعل را برای عادت فعلی با «je» کامل می‌کند؟",
+              "fr": "Complétez avec le verbe au présent : « Je ___ un diplôme le soir. »"
+            },
+            "options": {
+              "o1": "prépare",
+              "o2": "prépares",
+              "o3": "préparent"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "je ___ un diplôme",
+            "feedback": {
+              "fa": "برای «je» می‌گوییم «je prépare»."
+            },
+            "distractorFeedback": {
+              "o2": "«Prépares» با «tu» می‌آید.",
+              "o3": "«Préparent» با «ils/elles» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.travail.1.q4",
+          "reorder": {
+            "id": "fr.a2.travail.1.q4",
+            "sentence": "Il faut apporter son badge.",
+            "tokens": [
+              "badge.",
+              "Il",
+              "apporter",
+              "son",
+              "faut"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «باید کارت ورود را همراه آورد» را بسازید.",
+              "fr": "Remettez les mots dans l’ordre pour reprendre une consigne de l’annonce."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.travail.1.g1",
+          "exercise": {
+            "id": "fr.a2.travail.1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai ___ dans une librairie.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ مرکبِ فعل « travailler » کامل کنید.",
+              "fr": "Complétez la phrase (passé composé de « travailler »)."
+            },
+            "options": {
+              "a": "travailler",
+              "b": "travaille",
+              "c": "travaillé"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’ai travaillé dans une librairie.",
+            "feedback": {
+              "fa": "«travaillé» اسم مفعول «travailler» است و بعد از «ai» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«travailler» مصدر است و بعد از «ai» اسم مفعول لازم است.",
+              "b": "«travaille» صورت زمان حال است و اسم مفعول با «é» نوشته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passe-compose"
+        },
+        {
+          "id": "fr.a2.travail.1.g2",
+          "exercise": {
+            "id": "fr.a2.travail.1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai commencé ici il y a deux ans et j’y travaille encore. → Je travaille ici ___ deux ans.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "il y a",
+              "b": "depuis",
+              "c": "dans"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je travaille ici depuis deux ans.",
+            "feedback": {
+              "fa": "«depuis» مدت کاری را می‌رساند که هنوز ادامه دارد."
+            },
+            "distractorFeedback": {
+              "a": "«il y a» زمان سپری‌شده از یک رویداد گذشته را نشان می‌دهد.",
+              "c": "«dans» فاصله تا یک زمان در آینده را نشان می‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "depuis-pendant-il-y-a"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u7",
+      "order": 1,
+      "grammarNoteIds": [
+        "present",
+        "passe-compose",
+        "depuis-pendant-il-y-a"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "depuis-pendant-il-y-a",
+          "tipFa": "«Depuis» مدتِ ادامه‌دار تا اکنون را می‌رساند؛ «pendant» مدتِ یک دورهٔ تمام‌شده را مشخص می‌کند.",
+          "examplesFr": [
+            "Je travaille ici depuis deux ans.",
+            "J’ai travaillé en librairie pendant un an."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "برای تجربهٔ تمام‌شده در گذشته از passé composé استفاده می‌کنیم.",
+          "examplesFr": [
+            "J’ai travaillé dans une librairie."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "travail",
+        "formation"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux présenter mon poste actuel et une expérience professionnelle récente.",
+          "Je peux relever l’heure, le lieu et le matériel demandé dans une annonce courte."
+        ],
+        "goals": [
+          "describe-current-work",
+          "describe-recent-experience",
+          "understand-short-announcement"
+        ],
+        "reviewOf": [
+          "fr.a2.weekend.2",
+          "fr.a2.enfance.1"
+        ],
+        "readingText": "L’équipe de la bibliothèque se réunit jeudi à neuf heures dans la salle B. La réunion dure trente minutes. Apportez votre badge pour entrer. Nous parlerons des horaires de la bibliothèque et des nouveaux livres. Si vous donnez un cours à cette heure-là, envoyez un message à l’équipe avant mercredi soir. Après la réunion, nous vous enverrons les décisions par courriel.",
+        "production": {
+          "promptFr": "Un nouveau collègue vous demande ce que vous faites et quelle expérience vous aviez avant. Répondez par un court message : présentez votre poste, une expérience ou formation récente et votre horaire d’étude.",
+          "promptFa": "همکار تازه‌ای می‌پرسد چه کاری انجام می‌دهید و پیش از آن چه تجربه‌ای داشته‌اید. در پیامی کوتاه شغل فعلی، یک تجربه یا دورهٔ اخیر و زمان درس‌خواندنتان را توضیح دهید.",
+          "sampleAnswer": "Bonjour, je travaille dans une école comme assistant depuis un an. Avant, j’ai travaillé dans un magasin pendant six mois. Je suis aussi une formation de secrétariat le mercredi soir.",
+          "checklistFr": [
+            "J’ai nommé mon poste actuel et mon lieu de travail.",
+            "J’ai décrit une expérience terminée avec une durée.",
+            "J’ai précisé un horaire ou un jour de formation."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "travail1_1",
+            "travail1_2",
+            "travail1_3",
+            "travail1_4",
+            "travail1_6",
+            "travail1_8"
+          ],
+          "promptFr": "Quelle formation Romain suit-il actuellement, et quand ?",
+          "options": {
+            "a": "Un cours de librairie, le lundi et le mercredi.",
+            "b": "Un diplôme de bibliothécaire, le mardi et le jeudi.",
+            "c": "Une formation de six mois, chaque matin."
+          },
+          "correctOptionId": "b"
+        }
+      },
+      "cover": "images/a2/unit-7/lessonimg_travail_1.webp"
+    },
+    {
+      "id": "fr.a2.travail.2",
+      "targetLanguage": "fr",
+      "titleFr": "Une séance reportée",
+      "objectiveFr": "Présenter son expérience dans l’enseignement et comprendre un changement dans une annonce de formation.",
+      "turns": [
+        {
+          "id": "travail2_1",
+          "speaker": "Samira",
+          "french": "Bonjour, vous avez commencé quand au centre de formation ?",
+          "persian": "سلام، چه زمانی در مرکز آموزشی شروع کردید؟"
+        },
+        {
+          "id": "travail2_2",
+          "speaker": "Émile",
+          "french": "En septembre. Je donne des cours d’informatique aux adultes.",
+          "persian": "در سپتامبر. به بزرگسالان کامپیوتر درس می‌دهم."
+        },
+        {
+          "id": "travail2_3",
+          "speaker": "Samira",
+          "french": "Vous avez déjà travaillé avec des enfants ?",
+          "persian": "قبلاً با کودکان کار کرده‌اید؟"
+        },
+        {
+          "id": "travail2_4",
+          "speaker": "Émile",
+          "french": "Oui, j’ai enseigné dans une école primaire pendant trois ans.",
+          "persian": "بله، سه سال در دبستان تدریس کردم."
+        },
+        {
+          "id": "travail2_5",
+          "speaker": "Samira",
+          "french": "Et la séance d’accueil pour les nouveaux formateurs ?",
+          "persian": "و جلسهٔ معارفه برای مربیان جدید؟"
+        },
+        {
+          "id": "travail2_6",
+          "speaker": "Émile",
+          "french": "Elle est reportée à vendredi, à quatorze heures, dans la salle 4.",
+          "persian": "به جمعه ساعت چهارده در اتاق ۴ منتقل شده است."
+        },
+        {
+          "id": "travail2_7",
+          "speaker": "Samira",
+          "french": "Je peux apporter les formulaires demain ?",
+          "persian": "می‌توانم فرم‌ها را فردا بیاورم؟"
+        },
+        {
+          "id": "travail2_8",
+          "speaker": "Émile",
+          "french": "Oui, mais l’annonce dit d’apporter aussi une pièce d’identité. Elle précise aussi que tous les formulaires doivent être signés.",
+          "persian": "بله، اما اعلامیه می‌گوید کارت شناسایی را هم بیاور. در اطلاعیه همچنین گفته شده که همهٔ فرم‌ها باید امضا شده باشند."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un centre de formation",
+          "persian": "مرکز آموزشی"
+        },
+        {
+          "french": "un adulte",
+          "persian": "بزرگسال"
+        },
+        {
+          "french": "une école primaire",
+          "persian": "دبستان"
+        },
+        {
+          "french": "déplacer une séance",
+          "persian": "جلسه‌ای را جابه‌جا کردن"
+        },
+        {
+          "french": "une pièce d’identité",
+          "persian": "مدرک شناسایی"
+        }
+      ],
+      "usageNoteFa": "برای گفتن تجربهٔ کاری پیشین، مدت آن را با «pendant» مشخص کنید. در یک اطلاعیهٔ تغییر برنامه، زمان و مکان تازه و مدارک لازم را پیدا کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.travail.2.q1",
+          "exercise": {
+            "id": "fr.a2.travail.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعیه"
+            },
+            "stimulus": "Oui, mais l’annonce dit d’apporter aussi une pièce d’identité.",
+            "prompt": {
+              "fa": "مربیان جدید باید چه چیزی همراه بیاورند؟",
+              "fr": "Que doivent apporter les nouveaux formateurs ?"
+            },
+            "options": {
+              "o1": "Une pièce d’identité et les formulaires signés",
+              "o2": "Un ordinateur et un badge",
+              "o3": "Un livre et une photo"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "pièce d’identité",
+            "feedback": {
+              "fa": "اعلامیه کارت شناسایی را لازم می‌داند."
+            },
+            "distractorFeedback": {
+              "o2": "رایانه و کارت ورود در این اعلامیه نیامده‌اند.",
+              "o3": "کتاب و عکس خواسته نشده‌اند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.travail.2.q2",
+          "exercise": {
+            "id": "fr.a2.travail.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, j’ai enseigné dans une école primaire pendant trois ans.",
+            "prompt": {
+              "fa": "امیل پیش از شروع کار در مرکز آموزشی کجا تدریس می‌کرد؟",
+              "fr": "Où Émile enseignait-il avant de travailler au centre ?"
+            },
+            "options": {
+              "o1": "Dans une école primaire.",
+              "o2": "Dans un lycée.",
+              "o3": "Dans une bibliothèque."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "enseigné dans une école primaire",
+            "feedback": {
+              "fa": "او سه سال در دبستان تدریس کرده است."
+            },
+            "distractorFeedback": {
+              "o2": "دبیرستان در گفت‌وگو ذکر نشده است.",
+              "o3": "کتابخانه محل شغل رومن در درس قبلی بود، نه امیل."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.travail.2.q3",
+          "exercise": {
+            "id": "fr.a2.travail.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "j’ai enseigné dans une école primaire ___ trois ans.",
+            "prompt": {
+              "fa": "«Pendant» با چه مدتی در جمله آمده است؟",
+              "fr": "Complétez : « J’ai enseigné dans une école primaire ___ trois ans. »"
+            },
+            "options": {
+              "o1": "pendant",
+              "o2": "depuis",
+              "o3": "dans"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ trois ans",
+            "feedback": {
+              "fa": "«Pendant» مدتِ دورهٔ تمام‌شده را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "«Depuis» معمولاً ادامه تا زمان حال را می‌رساند.",
+              "o3": "«Dans» برای زمانی در آینده یا فاصله تا شروع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "depuis-pendant-il-y-a"
+        },
+        {
+          "id": "fr.a2.travail.2.q4",
+          "reorder": {
+            "id": "fr.a2.travail.2.q4",
+            "sentence": "Elle est reportée à vendredi, à quatorze heures, dans la salle 4.",
+            "tokens": [
+              "quatorze",
+              "à",
+              "Elle",
+              "à",
+              "dans",
+              "salle",
+              "est",
+              "vendredi,",
+              "la",
+              "reportée",
+              "heures,",
+              "4."
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید: «جلسه به جمعه، ساعت چهارده، در اتاق ۴ منتقل شده است.»",
+              "fr": "Remettez les mots dans l’ordre pour reprendre l’annonce."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.travail.2.g1",
+          "exercise": {
+            "id": "fr.a2.travail.2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’___ enseigné dans une école primaire.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ مرکب کامل کنید.",
+              "fr": "Complétez la phrase (passé composé)."
+            },
+            "options": {
+              "a": "ai",
+              "b": "suis",
+              "c": "ont"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "J’ai enseigné dans une école primaire.",
+            "feedback": {
+              "fa": "«enseigner» با «avoir» ساخته می‌شود که با «je» به صورت «ai» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«suis» از «être» است، ولی «enseigner» با «avoir» می‌آید.",
+              "c": "«ont» صورت جمع «avoir» است و با «je» نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passe-compose"
+        },
+        {
+          "id": "fr.a2.travail.2.g2",
+          "exercise": {
+            "id": "fr.a2.travail.2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai commencé en septembre. Vous avez commencé ___ ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "où",
+              "b": "comment",
+              "c": "quand"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’ai commencé en septembre. Vous avez commencé quand ?",
+            "feedback": {
+              "fa": "«quand» زمان شروع را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "a": "«où» مکان شروع را می‌پرسد.",
+              "b": "«comment» چگونگی شروع را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u7",
+      "order": 2,
+      "grammarNoteIds": [
+        "passe-compose",
+        "depuis-pendant-il-y-a",
+        "interrogation"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "«J’ai enseigné» بیانگر تجربه‌ای است که در گذشته پایان یافته است.",
+          "examplesFr": [
+            "J’ai enseigné dans une école primaire pendant trois ans."
+          ]
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن زمان شروع می‌توان از «quand» در ابتدای پرسش استفاده کرد.",
+          "examplesFr": [
+            "Vous avez commencé quand ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "travail",
+        "formation",
+        "annonce"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux expliquer où et à qui je donne des cours.",
+          "Je peux comprendre une annonce qui change l’heure ou le lieu d’une réunion et relever les documents demandés."
+        ],
+        "goals": [
+          "describe-teaching-experience",
+          "understand-announcement-change",
+          "ask-about-work-schedule"
+        ],
+        "reviewOf": [
+          "fr.a2.travail.1",
+          "fr.a2.rendezvous.4"
+        ],
+        "readingText": "La séance d’accueil des nouveaux formateurs aura lieu vendredi à quatorze heures dans la salle quatre. Elle a été reportée, car la salle n’était pas disponible à l’heure prévue. Merci d’apporter une pièce d’identité et vos formulaires signés. Vous pouvez déjà déposer les formulaires à l’accueil demain. Après la séance, un membre de l’équipe vous montrera les salles de cours et répondra à vos questions.",
+        "production": {
+          "promptFr": "Vous écrivez à une collègue pour présenter votre activité de formation et confirmer que vous avez compris le changement de salle et l’objet à apporter.",
+          "promptFa": "به همکارتان پیام دهید و فعالیت آموزشی خود را معرفی کنید؛ سپس تأیید کنید که تغییر ساعت/مکان و وسیلهٔ لازم را درست فهمیده‌اید.",
+          "sampleAnswer": "Bonjour Samira, je donne des cours de français aux adultes depuis septembre. J’ai enseigné dans une école pendant deux ans. J’ai bien noté : la séance est vendredi à 14 h, salle 4. J’apporterai ma pièce d’identité et les formulaires.",
+          "checklistFr": [
+            "J’ai expliqué à qui j’enseigne et depuis quand.",
+            "J’ai repris la nouvelle heure et la nouvelle salle sans les confondre avec l’ancien horaire.",
+            "J’ai nommé le document à apporter."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "travail2_1",
+            "travail2_2",
+            "travail2_3",
+            "travail2_4",
+            "travail2_6",
+            "travail2_8"
+          ],
+          "promptFr": "Quel changement concerne la séance d’accueil ?",
+          "options": {
+            "a": "Elle reste jeudi à 9 h, dans la salle B.",
+            "b": "Elle est reportée à vendredi matin, dans la salle 2.",
+            "c": "Elle est vendredi à 14 h, dans la salle 4."
+          },
+          "correctOptionId": "c"
+        }
+      },
+      "cover": "images/a2/unit-7/lessonimg_travail_2.webp"
+    }
+  ]
+}

@@ -19,10 +19,10 @@
             "objective": {
               "fa": "مرور خبر تازه و تجربهٔ کاری در دیدار دوباره"
             },
-            "stimulus": "Maya: Daniel, I have not seen you since the office moved downtown.\nDaniel: I have just moved back after three years in Seattle.\nMaya: Have you found a job here yet?",
+            "stimulus": "Maya: Daniel? I have not seen you since the office moved downtown.\nDaniel: Maya! I have just moved back after three years in Seattle.\nMaya: Welcome back. Have you found a job here yet?\nDaniel: Not yet. I have talked to two companies, but neither has made an offer.",
             "prompt": {
-              "fr": "What has Daniel done recently?",
-              "fa": "دنیل اخیراً چه کاری انجام داده است؟"
+              "fr": "What recent change does Daniel announce when he greets Maya?",
+              "fa": "دنیل موقع سلام و احوال‌پرسی چه خبر تازه‌ای به مایا می‌دهد؟"
             },
             "options": {
               "a": "He has moved back to town.",
@@ -53,12 +53,12 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "کاربرد حال کامل برای تجربه و yet برای کار انجام‌نشده"
+              "fa": "تشخیص پرسش حال کامل دربارهٔ تجربه تا امروز"
             },
-            "stimulus": "Luis: Have you settled in at the new apartment yet?\nTessa: I have not unpacked everything yet.\nLuis: Have you ever tried the new place on Oak Street?",
+            "stimulus": "Tessa: We have planned a welcome dinner for Saturday. Have you ever tried the new place on Oak Street?\nLuis: No, I have never eaten there. Is it easy to get to by bus?",
             "prompt": {
-              "fr": "Which question asks about Luis experience up to now?",
-              "fa": "کدام پرسش دربارهٔ تجربهٔ لوئیس تا اکنون است؟"
+              "fr": "Which question asks Luis about his experience up to now?",
+              "fa": "کدام پرسش از لوئیس دربارهٔ تجربه‌اش تا امروز می‌پرسد؟"
             },
             "options": {
               "a": "Have you ever tried the new place on Oak Street?",
@@ -70,11 +70,11 @@
             ],
             "evidence": "Have you ever tried the new place on Oak Street?",
             "feedback": {
-              "fa": "پرسش با حال کامل دربارهٔ تجربه تا اکنون سؤال می‌کند."
+              "fa": "Have you ever با حال کامل دربارهٔ تجربهٔ لوئیس تا امروز می‌پرسد."
             },
             "distractorFeedback": {
-              "b": "این گزینه دربارهٔ زمان مشخصی در گذشته است.",
-              "c": "این گزینه دربارهٔ کاری در حال انجام است، نه تجربه تا اکنون."
+              "b": "Did با last Saturday پرسش گذشتهٔ ساده را به شنبهٔ گذشته محدود می‌کند.",
+              "c": "Are you eating با now حال استمراری و کاری در همین لحظه را نشان می‌دهد."
             }
           },
           "skill": "comprehension"
@@ -136,7 +136,7 @@
             "objective": {
               "fa": "مرور روایت در گذشتهٔ ساده و استمراری"
             },
-            "stimulus": "Rosa: We were rehearsing the final scene when the lights suddenly went out.\nRosa: While Ben was checking the fuse box, we moved the chairs near the windows.\nRosa: In the end, a reporter who was visiting the school wrote about our quick fix.",
+            "stimulus": "Rosa: We were rehearsing the final scene when the lights suddenly went out.\nRosa: Yes. While Ben was checking the fuse box, we moved the chairs near the windows.\nRosa: We did. In the end, a reporter who was visiting the school wrote about our quick fix.",
             "prompt": {
               "fr": "Which action was in progress when the lights went out?",
               "fa": "بر اساس داستان پاسخ دهید."
@@ -151,7 +151,7 @@
             ],
             "evidence": "We were rehearsing the final scene when the lights suddenly went out.",
             "feedback": {
-              "fa": "تمرین ادامه داشت و خاموش شدن چراغ‌ها رخداد کوتاه بود."
+              "fa": "were rehearsing گذشتهٔ استمراری است و نشان می‌دهد هنگام خاموش شدن چراغ‌ها تمرین در جریان بود."
             },
             "distractorFeedback": {
               "b": "جابجایی صندلی‌ها بعدتر انجام شد.",
@@ -181,26 +181,26 @@
             "objective": {
               "fa": "مرور تجربه و پاسخ‌گویی در مصاحبهٔ شغلی"
             },
-            "stimulus": "Luis: I have worked with customers for four years.\nElena: I have helped customers by phone for six years.",
+            "stimulus": "Luis: I have worked with customers for four years, and I enjoy helping people find clear answers.\nLuis: Last spring, I booked two customers for the same time by mistake.\nElena: Last month, a customer could not sign in before a payment was due. I checked the account and found an old email address.",
             "prompt": {
               "fr": "Which statement describes experience that began in the past and continues now?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
-              "a": "Luis has four years of customer experience.",
-              "b": "Luis booked two customers at the same time last spring.",
+              "a": "Luis has worked with customers for four years.",
+              "b": "Luis booked two customers for the same time slot last spring.",
               "c": "Elena changed an account address last month."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I have worked with customers for four years.",
+            "evidence": "I have worked with customers for four years",
             "feedback": {
-              "fa": "لوئیس تجربهٔ کاری چهار ساله‌اش را با حال کامل بیان می‌کند."
+              "fa": "لوئیس با حال کامل و for four years از کاری می‌گوید که تا امروز ادامه دارد."
             },
             "distractorFeedback": {
-              "b": "این یک رویداد مشخص و تمام‌شده در بهار گذشته است.",
-              "c": "این اتفاق مشخص در گذشته است و گفتهٔ النا نیست."
+              "b": "رزرو اشتباه رویدادی تمام‌شده در بهار گذشته است.",
+              "c": "النا نشانی ایمیل را در یک رویداد مشخص در گذشته تغییر داد."
             }
           },
           "skill": "comprehension"
@@ -217,10 +217,10 @@
             "objective": {
               "fa": "مرور تجربه و پاسخ‌گویی در مصاحبهٔ شغلی"
             },
-            "stimulus": "Dana: What have you learned from your work?\nLuis: I have learned to stay calm when several people need help at once.",
+            "stimulus": "Dana: What have you learned from that work?\nLuis: I have learned to stay calm when several people need help at once.",
             "prompt": {
               "fr": "Which answer best explains a strength Luis has developed?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fa": "کدام پاسخ مهارتی را توضیح می‌دهد که لوئیس به دست آورده است؟"
             },
             "options": {
               "a": "I learned it last spring.",
@@ -232,10 +232,10 @@
             ],
             "evidence": "I have learned to stay calm when several people need help at once.",
             "feedback": {
-              "fa": "این پاسخ مهارتی را بیان می‌کند که لوئیس تا امروز کسب کرده است."
+              "fa": "لوئیس مشخص می‌کند چه مهارتی به دست آورده است: حفظ آرامش هنگامی که چند نفر هم‌زمان کمک می‌خواهند."
             },
             "distractorFeedback": {
-              "a": "این جمله فقط به یک زمان مشخص در گذشته اشاره دارد.",
+              "a": "ضمیر it توضیح نمی‌دهد لوئیس چه مهارتی یاد گرفته است؛ last spring فقط زمان یادگیری را نشان می‌دهد.",
               "c": "این پاسخ دربارهٔ برنامهٔ آینده است، نه مهارت فعلی او."
             }
           },
@@ -262,9 +262,9 @@
             "objective": {
               "fa": "بیان نظر و مخالفت مؤدبانه در موقعیت گروهی"
             },
-            "stimulus": "Maya: I see your point, but some parents have soccer games with their kids then.\nEli: Good point. We could meet at one and work for two hours.",
+            "stimulus": "Maya: I see your point, but some parents have soccer games with their kids then.\nEli: In my opinion, we should still keep Saturday and start later.\nMaya: I asked the coach, and he said the games usually end by noon.\nEli: That sounds fair. We could meet at one and work for two hours.",
             "prompt": {
-              "fr": "How does Eli respond to Maya concern?",
+              "fr": "How does Eli respond to Maya’s concern?",
               "fa": "الی چگونه به نگرانی مایا پاسخ می‌دهد؟"
             },
             "options": {
@@ -275,7 +275,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Good point. We could meet at one and work for two hours.",
+            "evidence": "We could meet at one and work for two hours.",
             "feedback": {
               "fa": "او نگرانی را می‌پذیرد و زمان دیرتری پیشنهاد می‌کند."
             },
@@ -298,26 +298,26 @@
             "objective": {
               "fa": "بیان نظر و مخالفت مؤدبانه در موقعیت گروهی"
             },
-            "stimulus": "Nina: I see your point, but we need five minutes to choose the book for next month.\nOmar: I agree. We can keep the reviews short.",
+            "stimulus": "Omar: I see your point, but we need five minutes to choose the book for next month.\nNina: Good catch. Let us use one question, three volunteer reviews, and five minutes to choose the book for next month.",
             "prompt": {
               "fr": "Which reply politely agrees and offers a solution?",
               "fa": "کدام پاسخ مؤدبانه موافقت می‌کند و راه‌حلی می‌دهد؟"
             },
             "options": {
-              "a": "I agree. We can keep the reviews short.",
+              "a": "Good catch. Let us use one question, three volunteer reviews, and five minutes to choose the book for next month.",
               "b": "You are wrong about the time.",
               "c": "The meeting has been canceled."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I agree. We can keep the reviews short.",
+            "evidence": "Good catch.",
             "feedback": {
-              "fa": "این پاسخ هم موافقت می‌کند و هم راه‌حل عملی می‌دهد."
+              "fa": "نینا تذکر عمر را می‌پذیرد و برای انتخاب کتاب پنج دقیقه کنار می‌گذارد."
             },
             "distractorFeedback": {
-              "b": "این پاسخ مخالفت تند است.",
-              "c": "جلسه لغو نشده است."
+              "b": "این پاسخ نگرانی طرف مقابل را رد می‌کند و راه‌حلی نمی‌دهد.",
+              "c": "لغو جلسه راه‌حل پیشنهادی نینا نبود؛ او برنامه را تغییر داد."
             }
           },
           "skill": "comprehension"
@@ -345,8 +345,8 @@
             },
             "stimulus": "Nia: There is one at seven fifty, but the station is on the other side of town.\nEvan: Why don’t you ask your neighbor Luis for a ride to that station?\nNia: He can drive me, and the office just texted that ten fifteen is fine.",
             "prompt": {
-              "fr": "Which suggestion helps Nia arrive on time?",
-              "fa": "کدام پیشنهاد به نیا کمک می‌کند به‌موقع برسد؟"
+              "fr": "What does Evan suggest to help Nia get to the train station?",
+              "fa": "اِوَن چه پیشنهادی می‌دهد تا نیا به ایستگاه قطار برسد؟"
             },
             "options": {
               "a": "Ask Luis for a ride to the train station.",
@@ -356,7 +356,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "He can drive me",
+            "evidence": "Why don’t you ask your neighbor Luis for a ride to that station?",
             "feedback": {
               "fa": "لوئیس او را به ایستگاه می‌رساند و دفتر نیز ساعت دیرتری را پذیرفته است."
             },
@@ -379,20 +379,20 @@
             "objective": {
               "fa": "سنجش کاربرد ساختارهای توصیه در موقعیتی تازه"
             },
-            "stimulus": "Rosa: My train may be delayed, and I have a meeting at ten.\nLee: You should call the office and let them know.\nRosa: I will do that now.",
+            "stimulus": "Nia: I just noticed that my interview is at nine, but my bus arrives at the station at eight forty-five.\nEvan: That leaves almost no time to get across town. Did the email include a phone number?\nEvan: You should call the office now and explain the bus schedule honestly.",
             "prompt": {
               "fr": "Which sentence gives correct and practical advice?",
               "fa": "کدام جمله توصیه‌ای درست و کاربردی می‌دهد؟"
             },
             "options": {
-              "a": "You should call the office and let them know.",
+              "a": "You should call the office and explain the bus schedule honestly.",
               "b": "You should to call the office now.",
-              "c": "If I were you, I will ignore the meeting."
+              "c": "If I were you, I will ignore the interview."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "You should call the office and let them know.",
+            "evidence": "You should call the office now and explain the bus schedule honestly.",
             "feedback": {
               "fa": "پس از should فعل ساده می‌آید و این توصیه راهی عملی پیشنهاد می‌دهد."
             },
@@ -424,7 +424,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد شرطی‌ها"
             },
-            "stimulus": "Maya: If we had a second cart, we’d move both crates at once.\nLuis: I could borrow one from the school, but only if the caretaker is there.\nMaya: What would you do if he were out?\nLuis: I’d carry one crate at a time with you.",
+            "stimulus": "Maya: If we had a second cart, we’d move both crates at once.\nLuis: I could borrow one from the school, but only if the caretaker is there.\nMaya: What would you do if he were out?\nLuis: I’d carry one crate at a time with you; that’s safer than lifting them together.",
             "prompt": {
               "fr": "What would Luis do if the caretaker were out?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -442,8 +442,8 @@
               "fa": "او می‌گوید جعبه‌ها را یکی‌یکی با مایا حمل می‌کند."
             },
             "distractorFeedback": {
-              "b": "آن‌ها نهال‌ها را از نهالستان تحویل می‌گیرند و آنجا رها نمی‌کنند.",
-              "c": "لغو روز کاشت مطرح نشده است."
+              "b": "اگر نتوانند چرخ‌دستی را قرض بگیرند، لوئیس پیشنهاد می‌کند جعبه‌ها را یکی‌یکی حمل کنند.",
+              "c": "لوئیس برای ادامهٔ کار راه‌حل پیشنهاد می‌دهد؛ برنامه را لغو نمی‌کند."
             }
           }
         }
@@ -459,10 +459,10 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد شرطی‌ها"
             },
-            "stimulus": "Leila: If the file is too large, we can compress it.\nJordan: What would you do if they offered only morning interviews?\nLeila: I would ask my instructor about changing one class.",
+            "stimulus": "Jordan: If the file is too large, we can compress it without removing the project notes.\nJordan: That makes sense. What would you do if they offered only morning interviews?\nLeila: I would ask my instructor about changing one class; I wouldn’t promise before I knew.",
             "prompt": {
-              "fr": "Which line describes an imagined situation and response?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Which answer says what Leila would do in the imagined interview situation?",
+              "fa": "کدام پاسخ می‌گوید لیلا در موقعیت فرضی مصاحبه چه می‌کرد؟"
             },
             "options": {
               "a": "If the file is too large, we can compress it.",
@@ -474,11 +474,11 @@
             ],
             "evidence": "I would ask my instructor about changing one class",
             "feedback": {
-              "fa": "این پاسخ با would موقعیتی فرضی را بیان می‌کند."
+              "fa": "لیلا می‌گوید اگر فقط مصاحبهٔ صبح ممکن باشد، از مدرسش دربارهٔ جابه‌جایی یک کلاس می‌پرسد."
             },
             "distractorFeedback": {
-              "a": "این جمله برنامه‌ای برای یک مشکل محتمل واقعی است.",
-              "b": "این پرسش فرضی است، اما پاسخ مورد نظر جمله‌ای است که واکنش فرضی را بیان می‌کند."
+              "a": "فشرده کردن فایل راه‌حل مشکل احتمالیِ بارگذاری است.",
+              "b": "این جمله سؤال دربارهٔ وضعیت فرضی است و هنوز اقدام لیلا را بیان نمی‌کند."
             }
           }
         }
@@ -503,26 +503,26 @@
             "objective": {
               "fa": "کدام برنامه عادت سالم را با توصیه‌ای سنجیده ترکیب می‌کند؟"
             },
-            "stimulus": "Mina: You should move your last coffee to lunchtime and keep a sleep diary for a week.\nAisha: I will try the walks first and skip the race if I am not ready.",
+            "stimulus": "Dr. Lee: You should move your last coffee to lunchtime and keep a sleep diary for a week.\nAisha: I will try the walks first and skip the race if I am not ready.",
             "prompt": {
               "fr": "Which plan combines a healthy routine with sensible advice?",
               "fa": "کدام برنامه عادت سالم را با توصیه‌ای سنجیده ترکیب می‌کند؟"
             },
             "options": {
-              "a": "Keep a sleep diary and return to walking carefully",
+              "a": "Keep a sleep diary and start with short walks.",
               "b": "Drink coffee late and run through pain",
               "c": "Skip meals and avoid drinking water"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "keep a sleep diary",
+            "evidence": "keep a sleep diary for a week",
             "feedback": {
-              "fa": "ثبت خواب و بازگشت تدریجی به پیاده‌روی هر دو برنامه‌های محتاطانه‌ای هستند."
+              "fa": "پزشک به مینا پیشنهاد می‌کند زمان خوابش را ثبت کند و عایشا تصمیم می‌گیرد اول پیاده‌روی را امتحان کند."
             },
             "distractorFeedback": {
               "b": "این گزینه با توصیهٔ تغییر زمان قهوه و پرهیز از دویدن با درد ناسازگار است.",
-              "c": "در گفت‌وگو توصیه شده غذا و آب را حذف نکند."
+              "c": "در گفت‌وگوی عایشا، قرار است ناهار بخورد و آب را جرعه‌جرعه بنوشد."
             }
           }
         }
@@ -538,7 +538,7 @@
             "objective": {
               "fa": "کدام پاسخ توصیه‌ای طبیعی می‌دهد و واژه‌های مقدار را درست به کار می‌برد؟"
             },
-            "stimulus": "Nora: I feel tired after work and want to start exercising again.\nEli: There is a short path near the park, and I have some fruit at home.",
+            "stimulus": "Marco: You should not push through pain. Maybe start with a brisk walk and see how it feels.\nMarco: You should pack a few snacks, like a banana or some nuts, so you have something between meals.",
             "prompt": {
               "fr": "Which reply gives natural advice and uses quantity words correctly?",
               "fa": "کدام پاسخ توصیه‌ای طبیعی می‌دهد و واژه‌های مقدار را درست به کار می‌برد؟"
@@ -551,7 +551,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "want to start exercising again",
+            "evidence": "You should pack a few snacks, like a banana or some nuts, so you have something between meals.",
             "feedback": {
               "fa": "پس از should فعل ساده می‌آید؛ a few با اسم جمع قابل‌شمارش pieces درست است."
             },
@@ -582,7 +582,7 @@
             "objective": {
               "fa": "مرور گذشتهٔ کامل و حل مشکل سفر"
             },
-            "stimulus": "Maya: They had checked the schedule before I arrived.\nMaya: The agent rebooked me without an extra fee.",
+            "stimulus": "Maya: They had checked the schedule before I arrived, and one train still had seats.\nMaya: I did. The agent rebooked me, but the new train leaves two hours later.",
             "prompt": {
               "fr": "What happened before Maya arrived?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -595,7 +595,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "They had checked the schedule",
+            "evidence": "They had checked the schedule before I arrived",
             "feedback": {
               "fa": "کارکنان پیش از رسیدن مایا برنامهٔ حرکت را بررسی کرده بودند."
             },
@@ -617,10 +617,10 @@
             "objective": {
               "fa": "مرور گذشتهٔ کامل و حل مشکل سفر"
             },
-            "stimulus": "Ethan: The airline has found the bag, but it was sent to the wrong airport.\nEthan: I called the desk. They had arranged delivery for this morning, but no one had called me.",
+            "stimulus": "Ethan: Yes. The airline has found the bag, but it was sent to the wrong airport.\nEthan: I called the desk. They had arranged delivery for this morning, but no one had called me.",
             "prompt": {
-              "fr": "Which sentence correctly describes what happened first?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "When did the airline arrange delivery, relative to Ethan’s call?",
+              "fa": "شرکت هواپیمایی پیش از تماس ایتن تحویل را هماهنگ کرد یا پس از آن؟"
             },
             "options": {
               "a": "The airline had arranged delivery before Ethan called.",
@@ -632,10 +632,10 @@
             ],
             "evidence": "They had arranged delivery for this morning",
             "feedback": {
-              "fa": "شرکت هواپیمایی پیش از تماس ایتن تحویل را هماهنگ کرده بود."
+              "fa": "had arranged گذشتهٔ کامل است و نشان می‌دهد هماهنگی تحویل پیش از تماس انجام شده بود."
             },
             "distractorFeedback": {
-              "b": "این گزینه ترتیب رویدادها را برعکس می‌کند.",
+              "b": "گذشتهٔ کاملِ had arranged نشان می‌دهد هنگام تماس ایتن، هماهنگی از قبل انجام شده بود.",
               "c": "خود ایتن چمدان را تحویل نداده است."
             }
           }
@@ -663,11 +663,11 @@
             },
             "stimulus": "Maya: I found the trail name in a tag, so I removed it and asked my cousin to do the same.",
             "prompt": {
-              "fr": "What revealed the hiking route?",
-              "fa": "چه چیزی مسیر پیاده‌روی را آشکار کرد؟"
+              "fr": "What did Maya find in the tag she removed?",
+              "fa": "مایا در برچسبی که حذف کرد چه دید؟"
             },
             "options": {
-              "a": "A tag with the trail name",
+              "a": "The name of the hiking trail",
               "b": "A message from the teacher",
               "c": "A public class schedule"
             },
@@ -676,7 +676,7 @@
             ],
             "evidence": "the trail name in a tag",
             "feedback": {
-              "fa": "برچسب نام مسیر را نشان می‌داد و محل را قابل‌شناسایی می‌کرد."
+              "fa": "نام مسیر در یکی از برچسب‌های عکس آمده بود."
             },
             "distractorFeedback": {
               "b": "پیام معلم در این موقعیت مطرح نیست.",
@@ -697,7 +697,7 @@
             "objective": {
               "fa": "چگونه آوا هم تمرکز کرد و هم خبر تغییر اتاق را دریافت کرد؟"
             },
-            "stimulus": "Noah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.\nAva: I did that this morning, and I finished the outline without checking the chat.",
+            "stimulus": "Noah: You could mute the chat and check it during your breaks.\nNoah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.\nAva: I did that this morning, and I finished the outline without checking the chat.\nAva: Yes. She texted me directly, so I found the new room in time and turned in the outline too.",
             "prompt": {
               "fr": "How did Ava stay focused and still get the room update?",
               "fa": "آوا چگونه تمرکز کرد و در عین حال خبر تغییر اتاق را دریافت کرد؟"
@@ -710,13 +710,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "text you if the room changes",
+            "evidence": "She texted me directly",
             "feedback": {
-              "fa": "آوا دریافت پیام مهم لینا را حفظ کرد و اعلان‌های دیگر را کنار گذاشت تا روی کارش تمرکز کند."
+              "fa": "آوا اعلان‌های گروه را کنار گذاشت و لینا تغییر اتاق را مستقیم به او پیامک کرد."
             },
             "distractorFeedback": {
               "b": "او پیام لینا را دریافت کرد و او را نادیده نگرفت.",
-              "c": "او طرح کلی را بدون بررسی گفت‌وگو نوشت."
+              "c": "آوا طرح کلی را بدون سر زدن به گروه پیام‌رسان تمام کرد."
             }
           },
           "skill": "application"
@@ -743,7 +743,7 @@
             "objective": {
               "fa": "مرور موضوع و ساختار این واحد"
             },
-            "stimulus": "Maya: I wish I had checked the balance before I ordered takeout.",
+            "stimulus": "Maya: The rent cleared yesterday. I wish I had checked the balance before I ordered takeout.",
             "prompt": {
               "fr": "What does Maya regret?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -756,13 +756,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Maya: I wish I had checked the balance before I ordered takeout.",
+            "evidence": "I wish I had checked the balance before I ordered takeout.",
             "feedback": {
-              "fa": "این گزینه با جزئیات و برنامهٔ گفته‌شده در گفت‌وگو هماهنگ است."
+              "fa": "مایا پشیمان است که قبل از سفارش غذا موجودی را بررسی نکرد."
             },
             "distractorFeedback": {
-              "b": "اجاره به‌موقع پرداخت شده است؛ این گزینه دلیل پشیمانی نیست.",
-              "c": "آن‌ها دربارهٔ قبض‌ها برنامه‌ریزی کرده‌اند و قبضی را فراموش نکرده‌اند."
+              "b": "اجاره دیروز از حساب کم شد؛ مایا از بررسی نکردن موجودی پشیمان است.",
+              "c": "مایا دربارهٔ سفارش غذا و موجودی حساب اظهار پشیمانی می‌کند."
             }
           }
         }
@@ -779,7 +779,7 @@
             "objective": {
               "fa": "مرور موضوع و ساختار این واحد"
             },
-            "stimulus": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.",
+            "stimulus": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.\nEli: Keep the receipt until it appears correctly. Then you can put it with your monthly statements.\nRosa: I will check the balance tomorrow morning, and I hope it is clear. I will call if the extra charge is still there.",
             "prompt": {
               "fr": "What should Rosa do if she sees a second payment?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -792,13 +792,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.",
+            "evidence": "If the payment appears twice tomorrow, call the bank and give them the receipt details.",
             "feedback": {
-              "fa": "این گزینه با جزئیات و برنامهٔ گفته‌شده در گفت‌وگو هماهنگ است."
+              "fa": "اگر پرداخت دوبار ثبت شود، رزا باید با بانک تماس بگیرد و اطلاعات رسید را بدهد."
             },
             "distractorFeedback": {
-              "b": "پرداخت دوباره مشکل را حل نمی‌کند و در گفت‌وگو چنین کاری پیشنهاد نشده است.",
-              "c": "گفت‌وگو توصیه می‌کند رسید را نگه دارد تا پرداخت روشن شود."
+              "b": "باید برداشت اضافه را به بانک اطلاع دهد، نه دوباره پرداخت کند.",
+              "c": "الی توصیه می‌کند رسید را تا روشن شدن وضعیت پرداخت نگه دارد."
             }
           }
         }
@@ -823,7 +823,7 @@
             "objective": {
               "fa": "درک مطلب و کاربرد زبان در موقعیت‌های درسی"
             },
-            "stimulus": "Maya: I made a schedule with two short review sessions each day instead of one long session.\nOmar: I am getting used to speaking without reading every line.",
+            "stimulus": "Maya: I made a schedule with two short review sessions each day instead of one long session.\nOmar: We will meet in the library tomorrow. I am getting used to speaking without reading every line.",
             "prompt": {
               "fr": "Which statement describes a change both learners are making?",
               "fa": "کدام جمله تغییری را توصیف می‌کند که هر دو زبان‌آموز در حال انجام آن هستند؟"
@@ -838,7 +838,7 @@
             ],
             "evidence": "I made a schedule with two short review sessions each day instead of one long session.",
             "feedback": {
-              "fa": "هر دو روش آماده شدن خود را تغییر داده‌اند: مایا برنامه‌ریزی می‌کند و عمر از روی یادداشت‌ها صحبت می‌کند."
+              "fa": "مایا به‌جای یک نوبت طولانی، در دو نوبت کوتاه مرور می‌کند و عمر تمرین می‌کند از روی یادداشت‌ها صحبت کند."
             },
             "distractorFeedback": {
               "b": "هیچ‌کدام دوره‌شان را ترک نکرده‌اند.",
@@ -858,7 +858,7 @@
             "objective": {
               "fa": "درک مطلب و کاربرد زبان در موقعیت‌های درسی"
             },
-            "stimulus": "Maya: I used to reread my biology notes all night before a test.\nOmar: I used to read from a full page, but I am getting used to speaking from notes.",
+            "stimulus": "Maya: I used to reread my biology notes all night before a test, and I was exhausted the next morning.\nMaya: I am getting used to studying in shorter blocks, but I still lose focus at home.",
             "prompt": {
               "fr": "Which sentence correctly describes a past habit that is changing now?",
               "fa": "کدام جمله عادت گذشته‌ای را که اکنون در حال تغییر است، درست بیان می‌کند؟"
@@ -871,13 +871,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I used to reread my biology notes all night before a test.",
+            "evidence": "I used to reread my biology notes all night before a test",
             "feedback": {
               "fa": "پس از used to فعل ساده می‌آید؛ پس از get used to اسم یا فعل ing می‌آید."
             },
             "distractorFeedback": {
-              "b": "بعد از used to فعل ساده لازم است و در بخش دوم فعل am جا افتاده است.",
-              "c": "ساخت هر دو بخش نادرست است؛ پس از get used to باید اسم یا فعل ing بیاید."
+              "b": "پس از used to باید study بیاید و پیش از getting نیز am لازم است.",
+              "c": "برای عادت گذشته used to با فعل ساده می‌آید؛ برای عادت کردن به جلسه‌های کوتاه‌تر به get used to نیاز داریم."
             }
           }
         }
@@ -902,7 +902,7 @@
             "objective": {
               "fa": "مرور خبرها و ساخت مجهول"
             },
-            "stimulus": "Nina: The east side has been repaired.\nMarcus: The opening date has been announced: Saturday at noon.",
+            "stimulus": "Marcus: The east side has been repaired, but the west sidewalk is still closed.\nMarcus: The opening date has been announced: Saturday at noon.",
             "prompt": {
               "fr": "What has been announced?",
               "fa": "بر اساس خبر پاسخ دهید."
@@ -938,7 +938,7 @@
             "objective": {
               "fa": "مرور خبرها و ساخت مجهول"
             },
-            "stimulus": "Luis: The music program has been moved to the school gym.\nTessa: Chairs are being set up, and the sound system is being tested.",
+            "stimulus": "Tessa: Oh no. Has the music program been canceled?\nLuis: No, it has been moved to the school gym.\nTessa: Is the gym being prepared now?\nLuis: Yes. Chairs are being set up, and the sound system is being tested.",
             "prompt": {
               "fr": "What is happening now?",
               "fa": "بر اساس خبر پاسخ دهید."
@@ -951,7 +951,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Chairs are being set up, and the sound system is being tested.",
+            "evidence": "Yes. Chairs are being set up, and the sound system is being tested.",
             "feedback": {
               "fa": "سالن برای برنامه آماده می‌شود؛ صندلی‌ها چیده و دستگاه صوتی آزمایش می‌شود."
             },
@@ -983,26 +983,26 @@
             "objective": {
               "fa": "کاربرد نقل غیرمستقیم در موقعیتی تازه"
             },
-            "stimulus": "Rosa: The coach said that practice would start at five.\nSam: Did she say why?\nRosa: She told me that the gym was booked earlier.",
+            "stimulus": "Andre: Yes. He said that the speaker had changed her train yesterday.\nAndre: He told me that she would arrive at seven, an hour later than planned.",
             "prompt": {
-              "fr": "Why would practice start at five?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Why would the speaker arrive an hour later than planned?",
+              "fa": "چرا سخنران یک ساعت دیرتر از زمان برنامه‌ریزی‌شده می‌رسید؟"
             },
             "options": {
-              "a": "The gym was booked earlier",
-              "b": "The coach had left",
-              "c": "The team had canceled"
+              "a": "She had changed her train.",
+              "b": "The room had been double-booked.",
+              "c": "The talk had been canceled."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "She told me that the gym was booked earlier.",
+            "evidence": "the speaker had changed her train yesterday",
             "feedback": {
-              "fa": "مربی گفت سالن پیش از آن زمان رزرو شده بود."
+              "fa": "هماهنگ‌کننده گفت سخنران قطارش را عوض کرده بود."
             },
             "distractorFeedback": {
-              "b": "رزرو سالن دلیل شروع دیرتر تمرین بود.",
-              "c": "تمرین لغو نشده است."
+              "b": "اتاق تا ساعت هشت رزرو بود، اما علت تأخیر تغییر قطار بود.",
+              "c": "سخنرانی لغو نشد؛ زمان شروع آن تغییر کرد."
             }
           },
           "skill": "comprehension"
@@ -1019,26 +1019,26 @@
             "objective": {
               "fa": "کاربرد نقل غیرمستقیم در موقعیتی تازه"
             },
-            "stimulus": "Omar: Did the manager answer your message?\nLena: Yes. She said that the package had arrived.\nOmar: What did she ask you to do?\nLena: She told me to pick it up before closing.",
+            "stimulus": "Elena: I work from home today. I can stay until they arrive.\nMarcus: That would help. She asked me to send her your phone number.",
             "prompt": {
-              "fr": "How should Lena report the manager request?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "How can Marcus report the manager’s request to a neighbor?",
+              "fa": "مارکوس چطور می‌تواند درخواست مدیر را برای یکی از همسایه‌ها نقل کند؟"
             },
             "options": {
-              "a": "She told me to pick it up before closing.",
-              "b": "She said me pick it up before closing.",
-              "c": "She asked that I picked it up before closing."
+              "a": "She asked me to send her Elena’s phone number.",
+              "b": "She said me to send her Elena’s phone number.",
+              "c": "She asked me sent her Elena’s phone number."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "She told me to pick it up before closing.",
+            "evidence": "That would help. She asked me to send her your phone number.",
             "feedback": {
-              "fa": "برای نقل درخواست، told me to ساختار درست است."
+              "fa": "برای نقل درخواست، پس از asked و مفعول me، مصدر to send می‌آید."
             },
             "distractorFeedback": {
-              "b": "این جمله ساختار told به‌علاوهٔ شنونده و to را ندارد.",
-              "c": "این جمله از نظر ساختار نقل درخواست درست نیست."
+              "b": "said نمی‌تواند me را به‌عنوان گیرندهٔ مستقیم بگیرد؛ برای نقل این درخواست از asked me to استفاده کنید.",
+              "c": "بعد از asked me برای نقل درخواست، مصدر to send لازم است، نه sent."
             }
           },
           "skill": "comprehension"
@@ -1064,7 +1064,7 @@
             "objective": {
               "fa": "مرور توصیف دقیق افراد، چیزها و مکان‌ها"
             },
-            "stimulus": "Dean: I checked the cord, which has a split near the plug. We should not send that one.",
+            "stimulus": "Rosa: The brass lamp has a shade that points down, so it would be comfortable for reading.\nDean: I checked the cord, which has a split near the plug. We should not send that one.",
             "prompt": {
               "fr": "Why should they avoid the brass lamp?",
               "fa": "چرا نباید چراغ برنجی را بفرستند؟"
@@ -1100,7 +1100,7 @@
             "objective": {
               "fa": "مرور توصیف دقیق افراد، چیزها و مکان‌ها"
             },
-            "stimulus": "Rosa: The cabinet is in the room where the volunteers store tools.",
+            "stimulus": "Rosa: Let us check the note. The cabinet is in the room where the volunteers store tools.",
             "prompt": {
               "fr": "Which phrase correctly describes the room?",
               "fa": "کدام عبارت اتاق را درست توصیف می‌کند؟"
@@ -1113,13 +1113,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the room where the volunteers store tools.",
+            "evidence": "the room where the volunteers store tools",
             "feedback": {
               "fa": "where برای مکانی به کار می‌رود و پس از آن جملهٔ کامل می‌آید."
             },
             "distractorFeedback": {
-              "b": "who برای اشخاص است.",
-              "c": "ترتیب واژه‌ها و جای where در این عبارت نادرست است."
+              "b": "who برای شخص است؛ اینجا دربارهٔ مکان صحبت می‌کنیم.",
+              "c": "فعل store مفعول tools را دارد و بند به نشانهٔ مکان نیاز دارد؛ where یک‌بار در ابتدای بند می‌آید."
             }
           },
           "skill": "grammar"
@@ -1145,26 +1145,26 @@
             "objective": {
               "fa": "کاربرد فعل‌های عبارتی در موقعیت روزمره"
             },
-            "stimulus": "Nina: Yes, but the shop had run out of blue paper, so I chose green.\nLeo: Green will be easy to see.",
+            "stimulus": "Omar: I found a power strip, but the store has run out of the small screwdrivers.",
             "prompt": {
               "fr": "What does run out of mean here?",
               "fa": "در اینجا run out of چه معنایی دارد؟"
             },
             "options": {
-              "a": "There was no blue paper left.",
-              "b": "They bought extra blue paper.",
-              "c": "They changed the event time."
+              "a": "There are no small screwdrivers left in the store.",
+              "b": "The store bought extra small screwdrivers.",
+              "c": "The store has run out of power strips."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "run out of blue paper",
+            "evidence": "the store has run out of the small screwdrivers",
             "feedback": {
-              "fa": "این ترکیب یعنی چیزی تمام شده یا دیگر موجود نیست."
+              "fa": "run out of در اینجا یعنی هیچ پیچ‌گوشتی کوچکی در فروشگاه نمانده است."
             },
             "distractorFeedback": {
-              "b": "خرید کاغذ اضافه گفته نشده است.",
-              "c": "زمان برنامه تغییر نکرده است."
+              "b": "فروشگاه پیچ‌گوشتی اضافه نخریده؛ موجودی‌اش تمام شده است.",
+              "c": "عمر سه‌راهی برق پیدا کرد؛ موجودی پیچ‌گوشتی کوچک تمام شده بود."
             }
           }
         }
@@ -1180,26 +1180,26 @@
             "objective": {
               "fa": "کاربرد فعل‌های عبارتی در موقعیت روزمره"
             },
-            "stimulus": "Ava: Could you look after my cat, Juniper, this Saturday? My train leaves at eight.\nBen: You do not need to. I will turn down my dinner invitation and stay until nine.",
+            "stimulus": "Tessa: Could you look after my cat, Juniper, this Saturday? My train leaves at eight.\nTessa: One small change: my return train was canceled, so I may arrive late Sunday.\nBen: You do not need to. I will turn down my dinner invitation and stay until nine.",
             "prompt": {
               "fr": "Why will Ben turn down the invitation?",
               "fa": "چرا بن دعوت را رد می‌کند؟"
             },
             "options": {
-              "a": "He wanted to stay near Pepper.",
-              "b": "He had run out of gas.",
-              "c": "He wanted to pick up a package."
+              "a": "He wants to stay with Juniper until nine.",
+              "b": "He has run out of gas.",
+              "c": "He wants to pick up a package."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "stay until nine",
+            "evidence": "I will turn down my dinner invitation and stay until nine.",
             "feedback": {
-              "fa": "کریس می‌گوید پیشنهاد را رد کرد تا نزدیک بماند."
+              "fa": "بن دعوت شام را رد می‌کند تا بتواند تا ساعت نه پیش جونیپر بماند."
             },
             "distractorFeedback": {
-              "b": "تمام شدن بنزین مطرح نشده است.",
-              "c": "تحویل گرفتن بسته به گفت‌وگو مربوط نیست."
+              "b": "صحبت از تغییر زمان برگشت تساست؛ بنزین مطرح نیست.",
+              "c": "بن برای مراقبت از جونیپر می‌ماند؛ قرار نیست بسته‌ای تحویل بگیرد."
             }
           }
         }
@@ -1224,7 +1224,7 @@
             "objective": {
               "fa": "درک درخواست تعمیر و پاسخ فروشگاه"
             },
-            "stimulus": "Lena: Could you fix the port today and call me with the screen estimate?",
+            "stimulus": "Lena: That is a relief. Could you fix the port today and call me with the screen estimate?",
             "prompt": {
               "fr": "What does Lena ask Carlos to do?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -1237,7 +1237,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Could you fix the port today and call me with the screen estimate?",
+            "evidence": "That is a relief. Could you fix the port today and call me with the screen estimate?",
             "feedback": {
               "fa": "لنا درخواست می‌کند درگاه را تعمیر کنند و دربارهٔ هزینهٔ صفحه‌نمایش تماس بگیرند."
             },
@@ -1273,7 +1273,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I’ll email you when the billing team approves the refund.",
+            "evidence": "I cannot give an exact date, but I’ll email you when the billing team approves the refund.",
             "feedback": {
               "fa": "جنا قول می‌دهد پس از تأیید بازپرداخت به مالک ایمیل بزند."
             },
@@ -1305,7 +1305,7 @@
             "objective": {
               "fa": "مرور بازیافت و شرط محتمل"
             },
-            "stimulus": "Nina: The paper bin fills up faster than the glass bin.\nMarcus: If we flatten the boxes, we will make room for more paper.",
+            "stimulus": "Marcus: I saw them. The paper bin fills up faster than the glass bin.\nMarcus: If we flatten the boxes, we will make room for more paper.",
             "prompt": {
               "fr": "What change will make more room in the paper bin?",
               "fa": "بر اساس موقعیت پاسخ دهید."
@@ -1320,7 +1320,7 @@
             ],
             "evidence": "If we flatten the boxes, we will make room for more paper.",
             "feedback": {
-              "fa": "تا کردن جعبه‌ها برای کاغذ فضای بیشتری باز می‌کند."
+              "fa": "تخت کردن جعبه‌ها حجمشان را کم می‌کند و در سطل کاغذ جا باز می‌شود."
             },
             "distractorFeedback": {
               "b": "گفت‌وگو نمی‌گوید شیشهٔ بیشتری اضافه کنند.",
@@ -1341,26 +1341,26 @@
             "objective": {
               "fa": "ارزیابی مقایسهٔ گزینه‌های رفت‌وآمد"
             },
-            "stimulus": "Jordan: The train is faster than the bus at rush hour.\nPriya: The rental station is closer than the train station.",
+            "stimulus": "Priya: The next one may be even later. The train is faster than the bus at rush hour.\nPriya: There is a rental station across the street, and it is closer than the train station.",
             "prompt": {
-              "fr": "Which option is closer to the travelers?",
-              "fa": "بر اساس موقعیت پاسخ دهید."
+              "fr": "Which station is closer to Jordan and Priya?",
+              "fa": "کدام ایستگاه به جردن و پریا نزدیک‌تر است؟"
             },
             "options": {
-              "a": "The bike rental station",
+              "a": "The bike rental station.",
               "b": "The train station",
-              "c": "The museum entrance"
+              "c": "Neither station; they are the same distance away."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The rental station is closer than the train station.",
+            "evidence": "it is closer than the train station.",
             "feedback": {
-              "fa": "ایستگاه کرایه از ایستگاه قطار نزدیک‌تر است."
+              "fa": "ایستگاه کرایهٔ دوچرخه از ایستگاه قطار نزدیک‌تر است."
             },
             "distractorFeedback": {
-              "b": "مقایسه می‌گوید ایستگاه قطار دورتر است.",
-              "c": "در موقعیت، نزدیکی ورودی موزه مطرح نشده است."
+              "b": "پریا می‌گوید ایستگاه قطار دورتر است.",
+              "c": "پریا دو ایستگاه را مقایسه می‌کند و می‌گوید ایستگاه کرایه نزدیک‌تر است."
             }
           },
           "skill": "comprehension"
@@ -1386,26 +1386,26 @@
             "objective": {
               "fa": "کاربرد نکته‌های این واحد"
             },
-            "stimulus": "Nora: People usually bring a dish to share, and it is common to label the ingredients.\nLuis: I will write corn salad and list the ingredients underneath.",
+            "stimulus": "Nora: People usually bring a dish to share, and it is common to label the ingredients.\nLuis: Then I will write corn salad and list the ingredients underneath.",
             "prompt": {
               "fr": "Which sentence describes a usual festival custom?",
               "fa": "کدام جمله یک رسم معمول جشنواره را بیان می‌کند؟"
             },
             "options": {
               "a": "People usually bring a dish to share.",
-              "b": "The table moves into the hall because of the weather.",
-              "c": "Luis plans to bring tea to dinner."
+              "b": "They are moving the food table indoors because the weather may turn.",
+              "c": "Luis plans to bring corn salad this Saturday."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Nora: People usually bring a dish to share, and it is common to label the ingredients.",
+            "evidence": "People usually bring a dish to share",
             "feedback": {
               "fa": "این جمله با usually یک عادت تکرارشونده را توصیف می‌کند."
             },
             "distractorFeedback": {
-              "b": "این جمله دربارهٔ تغییر برنامه به‌دلیل هواست، نه رسم جشنواره.",
-              "c": "چای برای شام خانهٔ پریا است، نه جشنواره."
+              "b": "این جابه‌جایی به‌خاطر هواست و یک رسم همیشگی نیست.",
+              "c": "سالاد ذرت انتخاب لوئیس برای همین شنبه است، نه رسم کلی جشنواره."
             }
           },
           "skill": "comprehension"
@@ -1422,7 +1422,7 @@
             "objective": {
               "fa": "کاربرد نکته‌های این واحد"
             },
-            "stimulus": "Maya: She said people usually wait for her grandfather before they start eating.\nMaya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "stimulus": "Ethan: And if I need to leave early, should I explain before dinner?\nMaya: Yes, tell Priya privately. It is common to thank the host before you leave.",
             "prompt": {
               "fr": "A guest must leave dinner early. What is a polite choice?",
               "fa": "مهمانی باید شام را زودتر ترک کند. انتخاب مؤدبانه چیست؟"
@@ -1435,9 +1435,9 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Maya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "evidence": "Yes, tell Priya privately. It is common to thank the host before you leave.",
             "feedback": {
-              "fa": "مایا توصیه می‌کند مهمان خصوصی به پریا خبر بدهد و پیش از رفتن از میزبان تشکر کند."
+              "fa": "مایا می‌گوید مهمان باید در خلوت به پریا خبر بدهد و پیش از رفتن از میزبان تشکر کند."
             },
             "distractorFeedback": {
               "b": "رفتن بی‌خبر خلاف توصیهٔ مایا است.",
@@ -1467,7 +1467,7 @@
             "objective": {
               "fa": "درک موقعیت و بیان پشیمانی در روابط نزدیک"
             },
-            "stimulus": "Elena: I explained that the comment made me feel small.\nJordan: I should have waited until we were alone before asking about work.",
+            "stimulus": "Elena: I explained that the comment made me feel small, especially because I had just started the job.\nElena: He did. He said he should have waited until we were alone before asking about work.",
             "prompt": {
               "fr": "What did Jordan recognize he should have done?",
               "fa": "جردن پذیرفت بهتر بود چه کاری انجام دهد؟"
@@ -1480,13 +1480,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I should have waited until we were alone before asking about work.",
+            "evidence": "he should have waited until we were alone before asking about work",
             "feedback": {
               "fa": "او پذیرفت بهتر بود تا خلوت شدن صبر می‌کرد و بعد دربارهٔ کار می‌پرسید."
             },
             "distractorFeedback": {
-              "b": "جردن قرار نیست شغل النا را انتخاب کند.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "جردن گفت بهتر بود حرفش را خصوصی مطرح کند؛ از لغو شام چیزی نگفت.",
+              "c": "جردن دربارهٔ زمان مناسب پرسیدن حرف زد، نه انتخاب شغل النا."
             }
           },
           "skill": "comprehension"
@@ -1503,7 +1503,7 @@
             "objective": {
               "fa": "درک موقعیت و بیان پشیمانی در روابط نزدیک"
             },
-            "stimulus": "Rosa: I should have made her event a priority.\nBen: Could you ask if she wants help taking the paintings down?\nRosa: I will meet her there after work.",
+            "stimulus": "Ben: Could you ask if she wants help taking the paintings down?\nRosa: I did. The gallery closes tomorrow, so I will meet her there after work.\nBen: That gives you time to talk while you help.",
             "prompt": {
               "fr": "Which action is Rosa taking to repair the situation?",
               "fa": "رزا برای جبران موقعیت چه کاری انجام می‌دهد؟"
@@ -1521,8 +1521,8 @@
               "fa": "رزا بعد از کار برای کمک به خواهرش به گالری می‌رود."
             },
             "distractorFeedback": {
-              "b": "رزا قصد بهانه آوردن و ماندن در خانه را ندارد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "رزا می‌خواهد بعد از کار در گالری به خواهرش کمک کند؛ نمایشگاه را لغو نمی‌کند.",
+              "c": "رزا عذرخواهی کرده و برای دیدن خواهرش به گالری می‌رود."
             }
           },
           "skill": "comprehension"
@@ -1548,7 +1548,7 @@
             "objective": {
               "fa": "مرور تعیین مسئولیت و مهلت در برنامهٔ راه‌اندازی"
             },
-            "stimulus": "Maya: I will ask Nina to send the estimate by two, and I will add that deadline to the task list.\nEli: Then I can review the budget as soon as she sends it. I will finish by four.",
+            "stimulus": "Eli: Then I can review the budget as soon as she sends it. I will finish by four.\nMaya: Good. I will ask Nina to send the estimate by two, and I will add that deadline to the task list.",
             "prompt": {
               "fr": "What is the agreed order of work?",
               "fa": "ترتیب توافق‌شدهٔ کارها چیست؟"
@@ -1566,8 +1566,8 @@
               "fa": "ابتدا نینا برآورد را تا ساعت دو می‌فرستد و سپس الی بودجه را تا ساعت چهار بررسی می‌کند."
             },
             "distractorFeedback": {
-              "b": "نینا مسئول ارسال برآورد است و الی بودجه را بررسی می‌کند؛ بررسی طراحی در این برنامه نیست.",
-              "c": "لوئیس آزمایش تلفن را انجام می‌دهد و مسئول ارسال بودجه نیست."
+              "b": "ارسال برآورد با نیناست و بررسی بودجه با الی؛ طراحی آماده است.",
+              "c": "لوئیس قرار است صفحه را روی گوشی آزمایش کند؛ بررسی بودجه با الی است."
             }
           },
           "skill": "comprehension"
@@ -1584,22 +1584,22 @@
             "objective": {
               "fa": "سنجش نتیجه‌گیری از نشانه‌ها و برنامه‌ریزی جایگزین برای اتاق کارگاه"
             },
-            "stimulus": "Rosa: It must be in use all morning; the training team added four sessions yesterday.\nBen: Then it cannot be free at ten, even though I made our booking first.",
+            "stimulus": "Ben: I booked the large room last week, but the calendar now shows a training session there.\nRosa: It must be in use all morning; the training team added four sessions yesterday.\nBen: Then it cannot be free at ten, even though I made our booking first.\nRosa: The small room might be open after eleven. I saw it empty when I came in.",
             "prompt": {
               "fr": "What does Rosa conclude from the calendar?",
               "fa": "رازا با توجه به تقویم به چه نتیجه‌ای می‌رسد؟"
             },
             "options": {
-              "a": "The large room is probably in use all morning.",
+              "a": "The large room must be in use all morning.",
               "b": "The training sessions have been canceled.",
               "c": "The small room is definitely unavailable after eleven."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the training team added four sessions yesterday",
+            "evidence": "It must be in use all morning; the training team added four sessions yesterday.",
             "feedback": {
-              "fa": "ثبت چهار جلسهٔ آموزشی نشانه‌ای است که رازا بر اساس آن نتیجه می‌گیرد اتاق بزرگ تمام صبح در اختیار آن‌هاست."
+              "fa": "رازا با must be استنباطی قوی می‌کند: چهار جلسهٔ ثبت‌شده نشان می‌دهد اتاق بزرگ تمام صبح در اختیار گروه آموزش است."
             },
             "distractorFeedback": {
               "b": "هیچ‌جا گفته نشده که جلسه‌های آموزشی لغو شده‌اند.",

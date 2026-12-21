@@ -107,8 +107,8 @@
               "fa": "لیلی موهای فرفری دارد و عینک می‌زند."
             },
             "distractorFeedback": {
-              "b": "موهای لیلی فرفری است.",
-              "c": "نورا گفت لیلی عینک می‌زند."
+              "b": "نورا موهای لیلی را با curly توصیف می‌کند که یعنی «فرفری»؛ straight یعنی «صاف».",
+              "c": "wears glasses یعنی «عینک می‌زند»؛ hat یعنی «کلاه»."
             }
           }
         },
@@ -153,28 +153,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "کامل کردن پرسش دربارهٔ دختری در کلاس"
+              "fa": "فهمیدن جای لیلی در کلاس از جملهٔ موصولی با who"
             },
-            "stimulus": "Is she the girl ___ sits next to you in class?",
+            "stimulus": "Martin: Of course. Is she the girl who sits next to you in class?\nNora: Yes. She has curly hair and wears glasses.",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Where does Lily sit in class?",
+              "fa": "لیلی در کلاس کجا می‌نشیند؟"
             },
             "options": {
-              "a": "where",
-              "b": "who",
-              "c": "than"
+              "a": "Behind Nora",
+              "b": "Next to Nora",
+              "c": "Next to the teacher"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "sits next to you in class?",
+            "evidence": "the girl who sits next to you in class",
             "feedback": {
-              "fa": "بخش پایانی پرسش توضیح می‌دهد منظور کدام دختر است."
+              "fa": "عبارت who sits next to you توضیح می‌دهد منظور پدر از آن دختر، کسی است که کنار نورا می‌نشیند."
             },
             "distractorFeedback": {
-              "a": "اینجا توضیح دربارهٔ یک نفر است. این گزینه برای معرفی مکان به کار می‌رود.",
-              "c": "این گزینه برای مقایسه است. در این پرسش می‌خواهیم بدانیم منظور کدام دختر است."
+              "a": "behind یعنی «پشتِ»؛ next to you یعنی لیلی کنار نورا می‌نشیند.",
+              "c": "پدر نورا را با you خطاب می‌کند؛ منظورش کنار نوراست."
             }
           }
         },
@@ -191,10 +191,115 @@
               "she"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.my-friend.g1",
+          "exercise": {
+            "id": "en.a2.my-friend.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد who برای شخص"
+            },
+            "stimulus": "Is she the girl ___ sits next to you in class?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "who",
+              "b": "where",
+              "c": "which"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Is she the girl who sits next to you in class?",
+            "feedback": {
+              "fa": "who به girl برمی‌گردد و فاعلِ sits در جملهٔ وابسته است."
+            },
+            "distractorFeedback": {
+              "b": "where مکان را نشان می‌دهد و نمی‌تواند فاعل sits باشد.",
+              "c": "which در این ساختار برای اشیا به کار می‌رود؛ girl شخص است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.a2.my-friend.g2",
+          "exercise": {
+            "id": "en.a2.my-friend.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "Is Lily ___ than you?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "tall",
+              "b": "more taller",
+              "c": "taller"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Is Lily taller than you?",
+            "feedback": {
+              "fa": "در این مقایسه، «taller» شکل مقایسه‌ای «tall» است."
+            },
+            "distractorFeedback": {
+              "a": "با than به شکل مقایسه‌ای نیاز داریم و «tall» شکل ساده است.",
+              "b": "در «taller» پایان واژه مقایسه را نشان می‌دهد و more اضافه است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.my-friend.g3",
+          "exercise": {
+            "id": "en.a2.my-friend.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد who برای شخص"
+            },
+            "stimulus": "Lily is the friend ___ helps me with maths.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "which",
+              "b": "who",
+              "c": "where"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Lily is the friend who helps me with maths.",
+            "feedback": {
+              "fa": "who به friend برمی‌گردد و فاعلِ helps است."
+            },
+            "distractorFeedback": {
+              "a": "which در این ساختار برای اشیا به کار می‌رود؛ Lily یک شخص است.",
+              "c": "where برای مکان است؛ اینجا واژهٔ موصولی باید فاعل helps باشد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
         }
       ],
       "generation": "llm",
@@ -203,7 +308,7 @@
       "cover": "images/en/a2/en.a2.my-friend.webp",
       "grammarNoteIds": [
         "relative-clauses",
-        "comparatives-superlatives-full"
+        "comparatives-superlatives-basic"
       ],
       "unitId": "en.a2.u8",
       "order": 1,
@@ -216,11 +321,11 @@
           "noteId": "relative-clauses"
         },
         {
-          "tipFa": "برای مقایسهٔ قد دو نفر، اول ویژگی را به شکل مقایسه‌ای می‌آوریم و بعد می‌گوییم با چه کسی مقایسه می‌شود.",
+          "tipFa": "برای مقایسهٔ قد، tall به taller تبدیل می‌شود و than طرف دوم مقایسه را معرفی می‌کند.",
           "examplesFr": [
             "Is she taller than you?"
           ],
-          "noteId": "comparatives-superlatives-full"
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "resourceTags": [
@@ -421,7 +526,7 @@
             "stimulus": "It is ___ peaceful place in the city.",
             "prompt": {
               "fr": "Choose the words from the conversation.",
-              "fa": "واژه‌هایی را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کنند."
+              "fa": "عبارتی را که در گفت‌وگو آمده انتخاب کنید."
             },
             "options": {
               "a": "more than",
@@ -431,13 +536,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "peaceful place in the city.",
+            "evidence": "It is the most peaceful place in the city.",
             "feedback": {
-              "fa": "سم می‌گوید این پارک از همهٔ جاهای شهر آرام‌تر است."
+              "fa": "the most peaceful آرام‌ترین مکان را در میان همهٔ جاهای شهر مشخص می‌کند."
             },
             "distractorFeedback": {
-              "a": "در این جمله سم آرام‌ترین جا را در کل شهر مشخص می‌کند.",
-              "b": "سم نمی‌گوید دو جا به یک اندازه آرام‌اند. او آرام‌ترین جا را معرفی می‌کند."
+              "a": "more than در این جایگاه صفت عالی نمی‌سازد؛ برای «آرام‌ترین» از the most peaceful استفاده می‌کنیم.",
+              "b": "as برای مقایسهٔ برابر در الگوی as … as می‌آید؛ سم یک مکان را آرام‌ترین می‌نامد."
             }
           }
         },
@@ -459,10 +564,115 @@
               "lots"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.my-city.g1",
+          "exercise": {
+            "id": "en.a2.my-city.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد which به‌عنوان فاعل جملهٔ وابسته دربارهٔ یک چیز"
+            },
+            "stimulus": "There is a museum ___ has lots of old trains.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "who",
+              "b": "where",
+              "c": "which"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There is a museum which has lots of old trains.",
+            "feedback": {
+              "fa": "which به museum برمی‌گردد و فاعلِ has است."
+            },
+            "distractorFeedback": {
+              "a": "who برای آدم‌هاست؛ اینجا جملهٔ وابسته دربارهٔ موزه است.",
+              "b": "where مکان را نشان می‌دهد و نمی‌تواند فاعلِ has باشد؛ اینجا به which نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.a2.my-city.g2",
+          "exercise": {
+            "id": "en.a2.my-city.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "York is ___ than London.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "more smaller",
+              "b": "smaller",
+              "c": "small"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "York is smaller than London.",
+            "feedback": {
+              "fa": "در این مقایسه، «smaller» شکل مقایسه‌ای «small» است."
+            },
+            "distractorFeedback": {
+              "a": "در «smaller» پایان واژه مقایسه را نشان می‌دهد و more اضافه است.",
+              "c": "با than به شکل مقایسه‌ای نیاز داریم و «small» شکل ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.my-city.g3",
+          "exercise": {
+            "id": "en.a2.my-city.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بالاترین درجه با the most"
+            },
+            "stimulus": "The park by the river is the ___ place in the city.",
+            "prompt": {
+              "fr": "Complete Sam’s description of the park.",
+              "fa": "توصیف سم از پارک را کامل کنید."
+            },
+            "options": {
+              "a": "most peaceful",
+              "b": "more most peaceful",
+              "c": "peacefulest"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The park by the river is the most peaceful place in the city.",
+            "feedback": {
+              "fa": "the most peaceful بالاترین درجه را در میان مکان‌های شهر نشان می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "most peaceful خودش عالی‌ترین درجهٔ صفت را می‌سازد و افزودن more به آن درست نیست.",
+              "c": "برای ساختن بالاترین درجه با peaceful از most استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "generation": "llm",
@@ -471,26 +681,25 @@
       "cover": "images/en/a2/en.a2.my-city.webp",
       "grammarNoteIds": [
         "relative-clauses",
-        "comparatives-superlatives-full"
+        "comparatives-superlatives-basic"
       ],
       "unitId": "en.a2.u8",
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای توصیف یک چیز، بعد از اسم از which و سپس فعل استفاده کنید، مثل a museum which has lots of old trains. برای توصیف یک مکان، بعد از نام مکان از where، سپس فاعل و فعل استفاده کنید، مثل a path by the river where people go for walks.",
+          "tipFa": "در a museum which has lots of old trains، واژهٔ which به موزه برمی‌گردد و فاعلِ has است.",
           "examplesFr": [
-            "There is a museum which has lots of old trains.",
-            "Yes, there is a path by the river where people go for walks."
+            "There is a museum which has lots of old trains."
           ],
           "noteId": "relative-clauses"
         },
         {
-          "tipFa": "برای مقایسهٔ دو شهر از smaller than استفاده می‌کنیم: It is smaller than London. برای بیان بالاترین درجه از the most و صفت استفاده می‌کنیم، مثل the most peaceful place in the city.",
+          "tipFa": "برای مقایسهٔ اندازه از smaller than و برای آرام‌ترین جا در شهر از the most peaceful استفاده می‌کنیم.",
           "examplesFr": [
             "It is smaller than London.",
             "It is the most peaceful place in the city."
           ],
-          "noteId": "comparatives-superlatives-full"
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "resourceTags": [

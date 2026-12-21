@@ -3,7 +3,7 @@
     {
       "id": "en.a2.u17.l1",
       "targetLanguage": "en",
-      "titleFr": "Phones, Apps and Messages: The Photo in the Wrong Chat",
+      "titleFr": "The Photo in the Wrong Chat",
       "objectiveFr": "Send a picnic plan to the family chat and fix a photo upload problem.",
       "turns": [
         {
@@ -127,7 +127,7 @@
               "fa": "عکس ابتدا به کجا فرستاده شد؟"
             },
             "options": {
-              "a": "To the neighbors chat.",
+              "a": "To the neighbors’ chat.",
               "b": "To the family chat.",
               "c": "To Marcus by text."
             },
@@ -136,11 +136,11 @@
             ],
             "evidence": "it went to the neighbors chat by mistake",
             "feedback": {
-              "fa": "سوفیا می‌گوید عکس اشتباهی به گفت‌وگوی همسایه‌ها رفت."
+              "fa": "سوفیا می‌گوید عکس اول اشتباهی به گروه همسایه‌ها رفت."
             },
             "distractorFeedback": {
-              "b": "در گفت‌وگو گفته نمی‌شود عکس با پیامک برای مارکوس فرستاده شد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "گروه خانواده مقصد درست بود؛ عکس اول به گروه همسایه‌ها رفت.",
+              "c": "مارکوس دربارهٔ ارسال عکس راهنمایی می‌کند؛ سوفیا آن را برای گروه همسایه‌ها فرستاد."
             }
           }
         },
@@ -169,11 +169,11 @@
             ],
             "evidence": "the signal is weak in this room",
             "feedback": {
-              "fa": "ضعیف بودن آنتن در اتاق دلیل توقف بارگذاری است."
+              "fa": "بارگذاری به‌خاطر ضعیف بودن آنتن در اتاق متوقف شد."
             },
             "distractorFeedback": {
-              "b": "تاریک بودن عکس در گفت‌وگو مطرح نشده است.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "سوفیا از ضعیف بودن آنتن می‌گوید؛ از پر بودن حافظه حرفی نمی‌زند.",
+              "c": "دلیل توقف بارگذاری ضعف آنتن است؛ صحبت از تاریکی عکس نیست."
             }
           }
         },
@@ -189,8 +189,8 @@
             },
             "stimulus": "Move near the window ___ the phone can get a stronger signal.",
             "prompt": {
-              "fr": "Complete the sentence from the dialogue.",
-              "fa": "جمله را با توجه به گفت‌وگو کامل کنید."
+              "fr": "Complete the instruction from the dialogue. Give the purpose.",
+              "fa": "دستور را طبق گفت‌وگو کامل کنید و هدف را بگویید."
             },
             "options": {
               "a": "so",
@@ -200,13 +200,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Move near the window",
+            "evidence": "Move near the window so the phone can get a stronger signal.",
             "feedback": {
-              "fa": "اینجا so نتیجه یا هدفِ رفتن نزدیک پنجره را معرفی می‌کند."
+              "fa": "so هدف نزدیک شدن به پنجره را می‌گوید: گرفتن سیگنال قوی‌تر."
             },
             "distractorFeedback": {
-              "b": "در این جمله تضادی وجود ندارد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "because علت را معرفی می‌کند؛ گرفتن سیگنال قوی‌تر اینجا هدف است.",
+              "c": "but تضاد را نشان می‌دهد؛ گرفتن سیگنال بهتر هدف رفتن کنار پنجره است."
             }
           }
         },
@@ -230,8 +230,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -260,13 +260,118 @@
             ],
             "evidence": "we will meet at noon",
             "feedback": {
-              "fa": "او از سوفیا می‌خواهد ساعت دیدار را اضافه کند."
+              "fa": "مارکوس می‌گوید زمان دیدار، یعنی ظهر، را اضافه کند."
             },
             "distractorFeedback": {
-              "b": "رستورانی در گفت‌وگو مطرح نشده است.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "مارکوس عکس تازه نمی‌خواهد؛ می‌گوید زمان دیدار را بنویسد.",
+              "c": "مارکوس دربارهٔ ساعت قرار حرف می‌زند؛ نام رستورانی نمی‌خواهد."
             }
           }
+        },
+        {
+          "id": "en.a2.u17.l1.g1",
+          "exercise": {
+            "id": "en.a2.u17.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل در دستور"
+            },
+            "stimulus": "___ the family chat first.",
+            "prompt": {
+              "fr": "Complete the sentence. Give an instruction.",
+              "fa": "جمله را کامل کنید. دستور بدهید."
+            },
+            "options": {
+              "a": "Open",
+              "b": "Opens",
+              "c": "Opening"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Open the family chat first.",
+            "feedback": {
+              "fa": "برای دستور باز کردن گروه خانواده، جمله را با شکل سادهٔ Open شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "opens شکل سوم‌شخص مفرد است و برای دستور مستقیم به مخاطب به کار نمی‌رود.",
+              "c": "opening شکل ing است؛ دستور باز کردن گروه با Open شروع می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
+        },
+        {
+          "id": "en.a2.u17.l1.g2",
+          "exercise": {
+            "id": "en.a2.u17.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "آوردن دلیل با because"
+            },
+            "stimulus": "The upload stopped ___ the signal was weak.",
+            "prompt": {
+              "fr": "Complete the sentence. Give the reason the upload stopped.",
+              "fa": "جمله را کامل کنید و دلیل توقف بارگذاری را بگویید."
+            },
+            "options": {
+              "a": "so",
+              "b": "or",
+              "c": "because"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The upload stopped because the signal was weak.",
+            "feedback": {
+              "fa": "because ضعیف بودن آنتن را به‌عنوان دلیل توقف بارگذاری معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "so نتیجه می‌آورد؛ ضعف آنتن علت توقف بارگذاری است.",
+              "b": "or دو گزینه را به هم وصل می‌کند؛ اینجا دلیل توقف را با because می‌گوییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "connectors-basic"
+        },
+        {
+          "id": "en.a2.u17.l1.g3",
+          "exercise": {
+            "id": "en.a2.u17.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "دستور منفی با don't"
+            },
+            "stimulus": "___ the photo to the neighbors' chat.",
+            "prompt": {
+              "fr": "Complete the sentence. Give a negative instruction.",
+              "fa": "جمله را کامل کنید. دستور منفی بدهید."
+            },
+            "options": {
+              "a": "Don't sending",
+              "b": "Don't send",
+              "c": "Don't to send"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Don't send the photo to the neighbors' chat.",
+            "feedback": {
+              "fa": "برای منع فرستادن عکس به گروه همسایه‌ها، بعد از Don’t شکل سادهٔ send می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "sending شکل ing است و در دستور منفی بعد از Don’t به شکل سادهٔ send نیاز داریم.",
+              "c": "بعد از Don’t در دستور منفی، send بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
         }
       ],
       "generation": "llm",
@@ -281,23 +386,36 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای دستور، فعل ساده را بدون you در آغاز جمله بیاورید. در دستور منفی از Don’t پیش از فعل ساده استفاده می‌شود.",
+          "tipFa": "برای دستور مستقیم، جمله را با شکل سادهٔ فعل شروع می‌کنیم؛ در دستور منفی از Don’t و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examples": [
             "Open the family chat.",
             "Check the Wi-Fi first."
           ],
-          "noteId": "imperatives"
+          "noteId": "imperatives",
+          "examplesFr": [
+            "Open the family chat and choose the screenshot.",
+            "Don’t send the photo to the neighbors’ chat."
+          ]
         },
         {
-          "tipFa": "because دلیل را می‌آورد و so نتیجه را. در جملهٔ The upload stopped because the signal is weak، ضعف آنتن دلیل است؛ در The signal was weak, so I waited، انتظار نتیجه است.",
+          "tipFa": "because دلیل توقف بارگذاری را معرفی می‌کند؛ so می‌تواند نتیجهٔ بهتر شدن آنتن یا هدف نزدیک شدن به پنجره را نشان دهد.",
           "examples": [
             "The upload stopped because the signal is weak.",
             "The signal is weak, so try again at home."
           ],
-          "noteId": "connectors-basic"
+          "noteId": "connectors-basic",
+          "examplesFr": [
+            "The upload stopped because the signal is weak in this room.",
+            "It is better here, so I can try again.",
+            "Move near the window so the phone can get a stronger signal."
+          ]
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "messages",
+        "imperatives",
+        "connectors-basic"
+      ],
       "study": {
         "canDoFr": [
           "I can give clear instructions in a messaging app.",
@@ -337,8 +455,8 @@
     {
       "id": "en.a2.u17.l2",
       "targetLanguage": "en",
-      "titleFr": "Phones, Apps and Messages: The Photo That Would Not Send",
-      "objectiveFr": "Explain why a class photo is stuck and help a friend send it.",
+      "titleFr": "The Photo That Would Not Send",
+      "objectiveFr": "Follow instructions for sending a class photo when the connection is weak.",
       "turns": [
         {
           "id": "t1",
@@ -457,7 +575,7 @@
             },
             "stimulus": "Eli: Not yet. The message shows a progress bar, but it has not moved.",
             "prompt": {
-              "fr": "What does Eli see on the message?",
+              "fr": "What does Eli see in the message?",
               "fa": "الی در پیام چه می‌بیند؟"
             },
             "options": {
@@ -470,11 +588,11 @@
             ],
             "evidence": "shows a progress bar, but it has not moved",
             "feedback": {
-              "fa": "الی می‌گوید نوار پیشرفت حرکت نکرده است."
+              "fa": "الی نوار پیشرفتی می‌بیند که هنوز حرکت نکرده است."
             },
             "distractorFeedback": {
-              "b": "یادداشتی از معلم مطرح نشده است.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "عکس هنوز به الی نرسیده و او فقط نوار پیشرفت را می‌بیند.",
+              "c": "الی از نوار پیشرفت حرف می‌زند؛ در پیام یادداشتی از معلم نیست."
             }
           }
         },
@@ -488,7 +606,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Eli: The Wi-Fi is on, but the signal is weak on the bus.",
+            "stimulus": "Eli: The Wi-Fi is on, but the signal is weak on the bus.\nNora: Wait until you get home, then try again.",
             "prompt": {
               "fr": "Why does Nora suggest waiting until Eli gets home?",
               "fa": "چرا نورا پیشنهاد می‌کند الی تا رسیدن به خانه صبر کند؟"
@@ -501,13 +619,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the signal is weak on the bus",
+            "evidence": "The Wi-Fi is on, but the signal is weak on the bus.",
             "feedback": {
-              "fa": "آنتن داخل اتوبوس ضعیف است و اتصال بهتری لازم است."
+              "fa": "نورا پیشنهاد می‌کند الی صبر کند چون سیگنال داخل اتوبوس ضعیف است."
             },
             "distractorFeedback": {
-              "b": "در گفت‌وگو درخواستی برای رمز عبور وجود ندارد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "مشکل اتصال ضعیف داخل اتوبوس است؛ گفت‌وگو نمی‌گوید عکس در آلبوم اشتباهی است.",
+              "c": "الی می‌گوید سیگنال داخل اتوبوس ضعیف است؛ در گفت‌وگو درخواستی برای وارد کردن رمز مطرح نمی‌شود."
             }
           }
         },
@@ -523,8 +641,8 @@
             },
             "stimulus": "Wait until you get home, ___ try again.",
             "prompt": {
-              "fr": "Complete the sentence with the result from the dialogue.",
-              "fa": "جمله را با نتیجه‌ای که در گفت‌وگو آمده کامل کنید."
+              "fr": "Complete the instruction from the dialogue. Show what to do next.",
+              "fa": "دستور را طبق گفت‌وگو کامل کنید و بگویید قدم بعدی چیست."
             },
             "options": {
               "a": "then",
@@ -534,13 +652,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Wait until you get home",
+            "evidence": "Wait until you get home, then try again.",
             "feedback": {
               "fa": "then ترتیب دو کار را نشان می‌دهد: اول صبر کردن تا رسیدن به خانه و بعد دوباره امتحان کردن."
             },
             "distractorFeedback": {
-              "b": "بعد از بخش اول، کار بعدی می‌آید؛ اینجا دلیل بیان نمی‌شود.",
-              "c": "در جمله تضادی وجود ندارد."
+              "b": "because دلیل را معرفی می‌کند؛ در این دستور try again کار بعد از رسیدن به خانه است.",
+              "c": "but برای بیان تضاد است؛ اینجا then دو کار را به ترتیب زمانی بیان می‌کند."
             }
           }
         },
@@ -564,8 +682,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -594,13 +712,118 @@
             ],
             "evidence": "I sent the photo with a short note",
             "feedback": {
-              "fa": "الی عکس را همراه یک پیام کوتاه می‌فرستد."
+              "fa": "الی پس از کامل شدن نوار پیشرفت، عکس را همراه یک پیام کوتاه می‌فرستد."
             },
             "distractorFeedback": {
-              "b": "او عکس کلاس را حذف نمی‌کند.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "الی می‌گوید عکس را فرستاد؛ دربارهٔ خاموش کردن وای‌فای چیزی نمی‌گوید.",
+              "c": "الی عکس را حذف نمی‌کند؛ آن را همراه پیام کوتاهی می‌فرستد."
             }
           }
+        },
+        {
+          "id": "en.a2.u17.l2.g1",
+          "exercise": {
+            "id": "en.a2.u17.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل در دستور"
+            },
+            "stimulus": "___ the Wi-Fi first.",
+            "prompt": {
+              "fr": "Complete the sentence. Give an instruction.",
+              "fa": "جمله را کامل کنید. دستور بدهید."
+            },
+            "options": {
+              "a": "Checks",
+              "b": "Checking",
+              "c": "Check"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Check the Wi-Fi first.",
+            "feedback": {
+              "fa": "برای دستور بررسی وای‌فای، فعل سادهٔ Check در ابتدای جمله می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "checks شکل سوم‌شخص مفرد است؛ در دستور مستقیم Check می‌آید.",
+              "b": "checking شکل ing است؛ برای دستور مستقیم از شکل سادهٔ Check استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
+        },
+        {
+          "id": "en.a2.u17.l2.g2",
+          "exercise": {
+            "id": "en.a2.u17.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "آوردن نتیجه با so"
+            },
+            "stimulus": "The upload finished, ___ I sent the photo.",
+            "prompt": {
+              "fr": "Complete the sentence. Say what happened as a result.",
+              "fa": "جمله را کامل کنید و نتیجهٔ بارگذاری را بگویید."
+            },
+            "options": {
+              "a": "or",
+              "b": "so",
+              "c": "because"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The upload finished, so I sent the photo.",
+            "feedback": {
+              "fa": "so نتیجهٔ کامل شدن بارگذاری را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "or گزینهٔ دیگری را معرفی می‌کند و اینجا برای بیان نتیجه از so استفاده می‌کنیم.",
+              "c": "because دلیل را معرفی می‌کند و جملهٔ بعد در اینجا نتیجه است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "connectors-basic"
+        },
+        {
+          "id": "en.a2.u17.l2.g3",
+          "exercise": {
+            "id": "en.a2.u17.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "دستور منفی با don't"
+            },
+            "stimulus": "___ the old message again.",
+            "prompt": {
+              "fr": "Complete the sentence. Give a negative instruction.",
+              "fa": "جمله را کامل کنید. دستور منفی بدهید."
+            },
+            "options": {
+              "a": "Don't send",
+              "b": "Don't to send",
+              "c": "Don't sending"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Don't send the old message again.",
+            "feedback": {
+              "fa": "برای دستورِ دوباره نفرستادن پیام، Don’t send را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "to send بعد از Don’t در دستور منفی نمی‌آید؛ شکل سادهٔ send لازم است.",
+              "c": "sending شکل ing است؛ برای این دستور از Don’t send استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
         }
       ],
       "generation": "llm",
@@ -615,23 +838,35 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای دستور، فعل ساده را بدون you در آغاز جمله بیاورید. در دستور منفی از Don’t پیش از فعل ساده استفاده می‌شود.",
+          "tipFa": "دستور مستقیم با شکل سادهٔ فعل آغاز می‌شود؛ در دستور منفی Don’t پیش از شکل سادهٔ فعل می‌آید.",
           "examples": [
             "Open the family chat.",
             "Check the Wi-Fi first."
           ],
-          "noteId": "imperatives"
+          "noteId": "imperatives",
+          "examplesFr": [
+            "Check the Wi-Fi first.",
+            "Don’t send the old message again."
+          ]
         },
         {
-          "tipFa": "because دلیل را می‌آورد و so نتیجه را. در جملهٔ The upload stopped because the signal is weak، ضعف آنتن دلیل است؛ در The signal was weak, so I waited، انتظار نتیجه است.",
+          "tipFa": "but تضاد را نشان می‌دهد و so نتیجه را معرفی می‌کند؛ الی چون نوار پیشرفت کامل شده بود عکس را فرستاد.",
           "examples": [
             "The upload stopped because the signal is weak.",
             "The signal is weak, so try again at home."
           ],
-          "noteId": "connectors-basic"
+          "noteId": "connectors-basic",
+          "examplesFr": [
+            "The Wi-Fi is on, but the signal is weak on the bus.",
+            "It finished, so I sent the photo with a short note."
+          ]
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "messages",
+        "imperatives",
+        "connectors-basic"
+      ],
       "study": {
         "canDoFr": [
           "I can give clear instructions in a messaging app.",

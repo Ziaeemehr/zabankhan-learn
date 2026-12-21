@@ -85,7 +85,7 @@
       "id": "en.a2.u2",
       "level": "A2",
       "titleFr": "Phone Calls and Appointments",
-      "titleFa": "تماس تلفنی و وقت ملاقات",
+      "titleFa": "تماس تلفنی و گرفتن وقت",
       "order": 2,
       "cover": "meeting",
       "file": "a2/en.a2.u2.json",
@@ -100,7 +100,7 @@
             "objective": {
               "fa": "انتخاب پاسخ مناسب وقتی کسی پیغام می‌گذارد"
             },
-            "stimulus": "Mia: Could you ask her to call me back?",
+            "stimulus": "Mia: Could you ask her to call me back?\nBen: Of course. I will tell her.",
             "prompt": {
               "fr": "What can Ben say to show he will pass on the message?",
               "fa": "بن چه می‌تواند بگوید تا نشان دهد پیغام را می‌رساند؟"
@@ -113,7 +113,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Could you ask her to call me back?",
+            "evidence": "I will tell her.",
             "feedback": {
               "fa": "بن می‌تواند قول بدهد پیغام را به لیلی برساند."
             },
@@ -685,8 +685,8 @@
               "fa": "لیلی می‌گوید تا حالا به موزه نرفته است."
             },
             "distractorFeedback": {
-              "a": "رز تابستان گذشته به موزه رفت.",
-              "c": "رز دو بار به موزه رفته است."
+              "a": "رز تابستان گذشته به موزه رفته است؛ لیلی می‌گوید تا به حال آنجا نرفته.",
+              "c": "twice تعداد دفعات بازدید رز را نشان می‌دهد؛ لیلی دربارهٔ خودش از never استفاده می‌کند."
             }
           },
           "skill": "comprehension"
@@ -703,7 +703,7 @@
             "objective": {
               "fa": "انتخاب پرسشی دربارهٔ تجربهٔ سفر به یک شهر"
             },
-            "stimulus": "Ben: Yes, I have been to York twice.",
+            "stimulus": "Nora: Have you ever been to York?\nBen: Yes, I have been to York twice.",
             "prompt": {
               "fr": "You want to know if a friend has ever visited York. What can you ask?",
               "fa": "می‌خواهید بدانید دوستتان تا حالا به یورک رفته است یا نه. چه می‌پرسید؟"
@@ -716,7 +716,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "I have been to York twice.",
+            "evidence": "Have you ever been to York?",
             "feedback": {
               "fa": "با این سؤال می‌پرسید دوستتان تا حالا به یورک رفته است یا نه."
             },
@@ -797,12 +797,12 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "when I saw her keys on the kitchen table",
+            "evidence": "I was talking to her when I saw her keys on the kitchen table.",
             "feedback": {
               "fa": "لینا در حین تماس کلیدها را روی میز آشپزخانه دید."
             },
             "distractorFeedback": {
-              "a": "لینا بعد از تماس از اتوبوس جا ماند.",
+              "a": "دیدن کلیدها هنگام تماس اتفاق افتاد؛ لینا بعد از بردن کلیدها برای خواهرش می‌گوید از اتوبوس جا ماند.",
               "b": "وقتی تلفن زنگ زد، لینا مشغول آشپزی بود. وسط تماس کلیدها را دید."
             }
           },
@@ -844,11 +844,11 @@
             ],
             "evidence": "next to the window",
             "feedback": {
-              "fa": "مکان در گفت‌وگو به‌صراحت گفته شده است."
+              "fa": "مایا می‌گوید دراور کنار پنجره است."
             },
             "distractorFeedback": {
-              "b": "این مکان در گفت‌وگو گفته نشده است.",
-              "c": "این مکان در گفت‌وگو گفته نشده است."
+              "b": "جای دراور کنار پنجره است؛ مایا نمی‌گوید زیر تخت است.",
+              "c": "دراور در اتاق خواب دوم کنار پنجره است؛ در آشپزخانه نیست."
             }
           },
           "skill": "comprehension"
@@ -863,28 +863,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک توصیف مکان در خانه"
+              "fa": "تشخیص جای پیشنهادی برای جابه‌جایی جعبه‌ها"
             },
-            "stimulus": "Daniel: Once I move the boxes, we can put the rug in the middle of the room.",
+            "stimulus": "Sofia: There are two boxes in front of the closet, so we cannot open it.\nDaniel: I can move them next to the bookcase.",
             "prompt": {
-              "fr": "Where can Sofia and Daniel put the rug?",
-              "fa": "سوفیا و دنیل فرش را کجا می‌توانند بگذارند؟"
+              "fr": "Where does Daniel offer to move the boxes?",
+              "fa": "دنیل پیشنهاد می‌کند جعبه‌ها را کجا بگذارد؟"
             },
             "options": {
-              "a": "In the middle of the room.",
+              "a": "Next to the bookcase.",
               "b": "In front of the closet.",
-              "c": "Beside the door."
+              "c": "Under the desk."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "in the middle of the room",
+            "evidence": "I can move them next to the bookcase.",
             "feedback": {
-              "fa": "مکان در گفت‌وگو به‌صراحت گفته شده است."
+              "fa": "دنیل پیشنهاد می‌کند جعبه‌ها را کنار قفسهٔ کتاب بگذارد."
             },
             "distractorFeedback": {
-              "b": "این مکان در گفت‌وگو گفته نشده است.",
-              "c": "این مکان در گفت‌وگو گفته نشده است."
+              "b": "جعبه‌ها الان جلوی کمدند و راه باز شدنش را بسته‌اند.",
+              "c": "زیر میز جای صندلی است؛ دنیل پیشنهاد می‌دهد جعبه‌ها را کنار قفسهٔ کتاب بگذارد."
             }
           },
           "skill": "comprehension"
@@ -895,7 +895,7 @@
       "id": "en.a2.u12",
       "level": "A2",
       "titleFr": "Jobs and Work Routines",
-      "titleFa": "کار و برنامه‌های روزانه",
+      "titleFa": "شغل‌ها و روال‌های کاری",
       "order": 12,
       "cover": "family",
       "file": "a2/en.a2.u12.json",
@@ -912,8 +912,8 @@
             },
             "stimulus": "Maya: Do you always set the tables by yourself?\nLuis: No, a coworker often helps, but she is staying home sick today.",
             "prompt": {
-              "fr": "Why is Luis working alone?",
-              "fa": "چرا لوئیس تنها کار می‌کند؟"
+              "fr": "Why is Luis setting the tables by himself today?",
+              "fa": "چرا لوئیس امروز میزها را به‌تنهایی می‌چیند؟"
             },
             "options": {
               "a": "A coworker is sick.",
@@ -925,7 +925,7 @@
             ],
             "evidence": "a coworker often helps, but she is staying home sick today.",
             "feedback": {
-              "fa": "همکار لوئیس بیمار است و امروز سر کار نیامده است."
+              "fa": "همکاری که معمولاً در چیدن میزها کمک می‌کند، امروز به‌دلیل بیماری در خانه مانده است."
             },
             "distractorFeedback": {
               "b": "گفت‌وگو می‌گوید هتل باز است و مهمان‌ها می‌آیند.",
@@ -948,8 +948,8 @@
             },
             "stimulus": "Nina: What do you do at the bike shop, Eric?\nEric: I check the bikes and answer customer questions.",
             "prompt": {
-              "fr": "What does Eric do at the shop?",
-              "fa": "اریک در فروشگاه چه کار می‌کند؟"
+              "fr": "Which duties does Eric mention at the start of the dialogue?",
+              "fa": "اریک در آغاز گفت‌وگو به چه وظایفی اشاره می‌کند؟"
             },
             "options": {
               "a": "He checks bikes and answers customer questions.",
@@ -1070,12 +1070,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "چه کاری برای مبتدی‌ای که از صخره‌نوردی لذت می‌برد امن است؟"
+              "fa": "انتخاب راهی برای شروع سنگ‌نوردی با کمک مربی"
             },
-            "stimulus": "Maya: That is okay. I enjoy learning new sports, and the club has a beginner group. Luis: Please ask. I can climb a little, but I cannot tie the safety rope yet.",
+            "stimulus": "Maya: That is okay. I enjoy learning new sports, and the club has a beginner group.\nLuis: Please ask. I can climb a little, but I cannot tie the safety rope yet.\nMaya: The coach teaches that first. I like practicing with someone who knows the rules.",
             "prompt": {
               "fr": "A beginner wants to try climbing. What is a good next step?",
-              "fa": "چه کاری برای مبتدی‌ای که از صخره‌نوردی لذت می‌برد امن است؟"
+              "fa": "کسی برای اولین بار می‌خواهد سنگ‌نوردی کند. بهتر است چه کار کند؟"
             },
             "options": {
               "a": "Join the beginner group and learn from the coach",
@@ -1085,13 +1085,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the club has a beginner group",
+            "evidence": "The coach teaches that first.",
             "feedback": {
               "fa": "گروه مبتدی برای شروع مناسب است و مربی گره طناب ایمنی را آموزش می‌دهد."
             },
             "distractorFeedback": {
               "b": "لوئیس هنوز بستن طناب را بلد نیست و نباید تنها صعود کند.",
-              "c": "گفت‌وگو دربارهٔ باشگاه سنگ‌نوردی است و بارانی در کار نیست."
+              "c": "گروه مبتدیان و آموزش مربی به شروع سنگ‌نوردی کمک می‌کند؛ دوچرخه‌سواری مهارت مورد نظر را آموزش نمی‌دهد."
             }
           }
         }
@@ -1151,7 +1151,7 @@
             "objective": {
               "fa": "کاربرد درخواست مؤدبانه در موقعیت هتل و سفر"
             },
-            "stimulus": "Maya: Could I have a room away from the elevator? I am a light sleeper.\nJordan: Of course. I can put you on the third floor, at the end of the hall.",
+            "stimulus": "Maya: Great. Could I have a room away from the elevator? I am a light sleeper.\nJordan: Of course. I can put you on the third floor, at the end of the hall.",
             "prompt": {
               "fr": "Which room does Maya request?",
               "fa": "مایا چه اتاقی درخواست می‌کند؟"
@@ -1187,7 +1187,7 @@
             "objective": {
               "fa": "کاربرد درخواست مؤدبانه در موقعیت هتل و سفر"
             },
-            "stimulus": "Noah: Could you keep my suitcase here while I go out?\nPriya: Certainly. I will put it in our luggage room and give you this claim ticket.",
+            "stimulus": "Noah: That is fine. Could you keep my suitcase here while I go out?\nPriya: Certainly. I will put it in our luggage room and give you this claim ticket.",
             "prompt": {
               "fr": "What does Priya give Noah?",
               "fa": "پریا چه چیزی به نوآ می‌دهد؟"
@@ -1232,7 +1232,7 @@
             "objective": {
               "fa": "درک و کاربرد عبارت‌های رستوران"
             },
-            "stimulus": "Jordan: I would like a bowl of soup, please. Is there any cream in it?\nRosa: There is a little cream, but I can bring the vegetable soup instead. It has no cream.",
+            "stimulus": "Jordan: I would like a bowl of soup, please. Is there any cream in it?\nRosa: There is a little cream, but I can bring the vegetable soup instead. It has no cream.\nJordan: That would be great. My coworker would like the turkey sandwich, with the dressing on the side.",
             "prompt": {
               "fr": "Which soup does Jordan choose?",
               "fa": "جردن کدام سوپ را انتخاب می‌کند؟"
@@ -1245,13 +1245,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I can bring the vegetable soup instead",
+            "evidence": "That would be great.",
             "feedback": {
-              "fa": "جردن سوپ سبزیجات را به‌جای سوپی که خامه دارد انتخاب می‌کند."
+              "fa": "جردن با That would be great پیشنهاد سوپ سبزیجات را می‌پذیرد."
             },
             "distractorFeedback": {
-              "b": "سوپ گوجه‌فرنگی اشتباهی آورده شده بود.",
-              "c": "ساندویچ بوقلمون غذاست، نه سوپ."
+              "b": "روزا سوپ سبزیجات بدون خامه را پیشنهاد می‌دهد و جردن همان را می‌پذیرد.",
+              "c": "بوقلمون در سفارش ساندویچ همکار جردن آمده است؛ جردن سوپ سبزیجات را می‌پذیرد."
             }
           },
           "skill": "comprehension"
@@ -1315,11 +1315,11 @@
             },
             "stimulus": "Sofia: I sent it, but it went to the neighbors chat by mistake.\nMarcus: Send a short note there, then open the right chat.",
             "prompt": {
-              "fr": "What should Sofia do next?",
-              "fa": "سوفیا باید بعد چه کار کند؟"
+              "fr": "What does Marcus tell Sofia to do after sending a short note?",
+              "fa": "مارکوس می‌گوید سوفیا بعد از فرستادن یک پیام کوتاه چه کار کند؟"
             },
             "options": {
-              "a": "Open the right chat and send the photo there.",
+              "a": "Open the right chat.",
               "b": "Wait for the neighbors to plan the picnic.",
               "c": "Take a new photo of the plan."
             },
@@ -1328,11 +1328,11 @@
             ],
             "evidence": "open the right chat",
             "feedback": {
-              "fa": "مارکوس می‌گوید گفت‌وگوی درست را باز کند و عکس را آنجا بفرستد."
+              "fa": "مارکوس می‌گوید بعد از پیام کوتاه، گروه درست را باز کند."
             },
             "distractorFeedback": {
-              "b": "عکس تازه‌ای لازم نیست؛ تصویر برنامه را دارد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "مارکوس می‌گوید بعد از فرستادن پیام کوتاه، گفت‌وگوی درست را باز کند؛ از همسایه‌ها نمی‌خواهد برنامه‌ریزی کنند.",
+              "c": "سوفیا تصویر برنامه را دارد؛ مارکوس می‌گوید گروه درست را باز کند."
             }
           },
           "skill": "comprehension"
@@ -1364,11 +1364,11 @@
             ],
             "evidence": "the signal is weak on the bus",
             "feedback": {
-              "fa": "ضعیف بودن آنتن اتوبوس دلیل صبر کردن است."
+              "fa": "نورا می‌گوید الی صبر کند چون سیگنال داخل اتوبوس ضعیف است."
             },
             "distractorFeedback": {
-              "b": "گفت‌وگوی خانوادگی در این موقعیت مطرح نیست.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده مطابقت ندارد."
+              "b": "عکس کلاس آماده است؛ برای فرستادنش اتصال قوی‌تری لازم است.",
+              "c": "گفت‌وگو دربارهٔ ضعف سیگنال داخل اتوبوس است؛ گروه خانواده در این موقعیت مطرح نیست."
             }
           },
           "skill": "comprehension"
@@ -1394,26 +1394,26 @@
             "objective": {
               "fa": "مقایسهٔ گزینه‌ها و انتخاب بر اساس شرایط"
             },
-            "stimulus": "Rosa: That changes things. I take calls on the bus every morning.\nMark: Then the blue pair is the better choice for your routine.",
+            "stimulus": "Rosa: Yes, but I thought both pairs had a microphone.\nMark: The label says the blue pair has one. The black pair does not.\nRosa: That changes things. I take calls on the bus every morning.\nMark: Then the blue pair is the better choice for your routine.",
             "prompt": {
-              "fr": "Which pair does Rosa decide to choose?",
-              "fa": "رزا تصمیم می‌گیرد کدام مدل را انتخاب کند؟"
+              "fr": "Which pair does Mark recommend for Rosa’s calls?",
+              "fa": "مارک برای تماس‌های رزا کدام مدل را پیشنهاد می‌کند؟"
             },
             "options": {
               "a": "The blue pair",
               "b": "The black pair",
-              "c": "She buys both pairs"
+              "c": "Both pairs"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the blue pair is the better choice",
+            "evidence": "Then the blue pair is the better choice for your routine.",
             "feedback": {
-              "fa": "مدل آبی میکروفون دارد و برای تماس‌های روزانهٔ رزا کاربردی‌تر است."
+              "fa": "مارک مدل آبی را پیشنهاد می‌کند چون برای تماس‌های رزا میکروفون دارد."
             },
             "distractorFeedback": {
-              "b": "مدل مشکی میکروفون ندارد.",
-              "c": "در گفت‌وگو گفته نمی‌شود که هر دو مدل را می‌خرد."
+              "b": "مدل مشکی میکروفون ندارد و برای تماس‌های رزا مناسب نیست.",
+              "c": "فقط مدل آبی میکروفون دارد؛ مارک همان را پیشنهاد می‌کند."
             }
           },
           "skill": "comprehension"
@@ -1430,7 +1430,7 @@
             "objective": {
               "fa": "مقایسهٔ گزینه‌ها و انتخاب بر اساس شرایط"
             },
-            "stimulus": "Lena: The science museum has the newer exhibits, though.\nOmar: The science museum stays open later, and the walk from here is easy.",
+            "stimulus": "Omar: Wait, the bus to the history museum stops running at three.\nLena: Then we would have to leave right after the tour.\nOmar: The science museum stays open later, and it is an easy walk from here.",
             "prompt": {
               "fr": "Which museum is open later?",
               "fa": "کدام موزه دیرتر باز می‌ماند؟"
@@ -1445,11 +1445,11 @@
             ],
             "evidence": "The science museum stays open later",
             "feedback": {
-              "fa": "عمر می‌گوید موزهٔ علوم دیرتر باز می‌ماند و برای بعدازظهر وقت بیشتری می‌دهد."
+              "fa": "عمر می‌گوید موزهٔ علوم دیرتر بسته می‌شود."
             },
             "distractorFeedback": {
-              "a": "گفت‌وگو فقط برای موزهٔ تاریخ از بازدید ساعت دو می‌گوید.",
-              "c": "عمر می‌گوید موزهٔ علوم دیرتر باز می‌ماند."
+              "a": "موزهٔ تاریخ موضوع صحبت دربارهٔ اتوبوس است؛ موزهٔ علوم دیرتر بسته می‌شود.",
+              "c": "stays open later نشان می‌دهد ساعت بسته شدن دو موزه یکسان نیست."
             }
           },
           "skill": "comprehension"
@@ -1475,7 +1475,7 @@
             "objective": {
               "fa": "مرور پیش‌بینی و قول دربارهٔ برنامهٔ آخر هفته"
             },
-            "stimulus": "Maya: The forecast says rain may start at three.\nNoah: I promise I will message everyone before we leave.",
+            "stimulus": "Maya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
             "prompt": {
               "fr": "What does Noah promise?",
               "fa": "نوآ چه قولی می‌دهد؟"
@@ -1488,9 +1488,9 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I promise I will message everyone",
+            "evidence": "I promise I will message everyone before we leave.",
             "feedback": {
-              "fa": "نوآ قول می‌دهد پیش از حرکت به همه پیام بدهد."
+              "fa": "نوآ با I promise و will message قول می‌دهد که پیش از حرکت به همه پیام بدهد."
             },
             "distractorFeedback": {
               "b": "لغو پیک‌نیک در متن گفته نشده است.",
@@ -1510,7 +1510,7 @@
             "objective": {
               "fa": "ارزیابی پیش‌بینی و برنامهٔ جایگزین"
             },
-            "stimulus": "Ethan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.",
+            "stimulus": "Ethan: If it rains again, the field will be too slippery to play on.\nPriya: We could use the school gym, but I do not know if it is free.\nEthan: The office says the gym is free after ten thirty.\nPriya: Perfect. The game will happen indoors, even if it rains.",
             "prompt": {
               "fr": "What will they do if rain makes the field unsafe?",
               "fa": "اگر باران زمین را برای بازی نامناسب کند، چه خواهند کرد؟"
@@ -1523,13 +1523,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the gym is free after ten thirty",
+            "evidence": "The game will happen indoors, even if it rains.",
             "feedback": {
-              "fa": "آن‌ها پس از ده‌ونیم می‌توانند از سالن ورزشی استفاده کنند."
+              "fa": "سالن بعد از ده‌ونیم آزاد است و قرار است بازی داخل سالن برگزار شود."
             },
             "distractorFeedback": {
-              "b": "پریا می‌گوید زمین ممکن است بیش از حد لغزنده باشد.",
-              "c": "لغو همهٔ بازی‌ها مطرح نشده است."
+              "b": "ایتن می‌گوید باران دوباره زمین را بیش از حد لغزنده می‌کند.",
+              "c": "برای همین بازی محل سرپوشیده پیدا می‌کنند؛ دربارهٔ لغو همهٔ بازی‌ها حرفی نمی‌زنند."
             }
           }
         }
@@ -1555,7 +1555,7 @@
             "objective": {
               "fa": "درک تغییر محل نانوایی در محله"
             },
-            "stimulus": "Nora: The bakery closed last year. My mother used to buy bread there after work.\nLuis: A small grocery store is there now.",
+            "stimulus": "Nora: The bakery closed last year. My mother used to buy bread there after work.\nLuis: A small grocery store is there now, and the library is around the corner, past that mural.",
             "prompt": {
               "fr": "What is in the old bakery now?",
               "fa": "حالا در محل نانوایی قدیمی چه چیزی هست؟"
@@ -1568,7 +1568,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "A small grocery store is there now.",
+            "evidence": "A small grocery store is there now",
             "feedback": {
               "fa": "حالا یک خواربارفروشی کوچک در محل نانوایی است."
             },
@@ -1593,8 +1593,8 @@
             },
             "stimulus": "Arman: We used to start beside the wooden bridge, but that entrance is closed now.\nMina: The sign says the bridge is open again, so why is the old entrance closed?\nArman: They repaired the bridge last month, and the entrance moved to the north side.",
             "prompt": {
-              "fr": "Which statement is true?",
-              "fa": "کدام جمله درست است؟"
+              "fr": "Which statement is true about the park entrance?",
+              "fa": "کدام جمله دربارهٔ ورودی پارک درست است؟"
             },
             "options": {
               "a": "They use the old entrance now.",
@@ -1606,7 +1606,7 @@
             ],
             "evidence": "the entrance moved to the north side",
             "feedback": {
-              "fa": "آن‌ها قبلاً کنار پل شروع می‌کردند و ورودی اکنون به سمت شمال منتقل شده است."
+              "fa": "آن‌ها قبلاً از کنار پل راه می‌افتادند و حالا ورودی به ضلع شمالی منتقل شده است."
             },
             "distractorFeedback": {
               "a": "ورودی قدیمی حالا بسته است.",

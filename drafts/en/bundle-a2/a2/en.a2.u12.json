@@ -123,8 +123,8 @@
             },
             "stimulus": "Maya: What do you do at the hotel, Luis?\nLuis: I usually prepare the breakfast room before six.",
             "prompt": {
-              "fr": "Answer the question.",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fr": "What does Luis usually do before six?",
+              "fa": "لوئیس معمولاً پیش از ساعت شش چه کار می‌کند؟"
             },
             "options": {
               "a": "He prepares the breakfast room.",
@@ -136,11 +136,11 @@
             ],
             "evidence": "I usually prepare the breakfast room before six.",
             "feedback": {
-              "fa": "لوئیس می‌گوید معمولاً سالن صبحانه را پیش از ساعت شش آماده می‌کند."
+              "fa": "لوئیس پیش از ساعت شش سالن صبحانه را آماده می‌کند."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "او دیرتر و هنگام ورود مهمان‌ها به آن‌ها خوشامد می‌گوید.",
+              "c": "بررسی دستگاه قهوه برای رفع مشکل امروز است؛ کار همیشگی پیش از شش آماده کردن سالن است."
             }
           }
         },
@@ -157,7 +157,7 @@
             "stimulus": "Maya: Do you always set the tables by yourself?\nLuis: No, a coworker often helps, but she is staying home sick today.",
             "prompt": {
               "fr": "Why is Luis doing more work today?",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fa": "چرا امروز کار لوئیس بیشتر است؟"
             },
             "options": {
               "a": "A coworker is sick.",
@@ -172,8 +172,8 @@
               "fa": "همکار لوئیس بیمار است و امروز سر کار نیامده است."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "هتل مهمان دارد؛ لوئیس امروز به‌خاطر غیبت همکارش کار بیشتری دارد.",
+              "c": "دستگاه صدای عجیبی می‌دهد، اما دلیل اینکه لوئیس تنها میزها را می‌چیند بیماری همکارش است."
             }
           }
         },
@@ -189,8 +189,8 @@
             },
             "stimulus": "Yes, and I ___ the chairs closer to the window too.",
             "prompt": {
-              "fr": "Complete Luis sentence.",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fr": "Complete Luis’s sentence about what he is doing now.",
+              "fa": "جملهٔ لوئیس را دربارهٔ کاری که همین حالا انجام می‌دهد کامل کنید."
             },
             "options": {
               "a": "am moving",
@@ -200,13 +200,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ the chairs closer to the window too.",
+            "evidence": "Yes, and I am moving the chairs closer to the window too.",
             "feedback": {
-              "fa": "برای کاری که اکنون در جریان است، am moving درست است."
+              "fa": "برای کاری که همین حالا در جریان است، با I از am moving استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "move در حال ساده می‌تواند عادت را بیان کند؛ لوئیس دربارهٔ کار همین لحظه حرف می‌زند.",
+              "c": "moves شکل سوم‌شخص مفرد است؛ با I برای کار در حال انجام am moving می‌آید."
             }
           }
         },
@@ -224,8 +224,8 @@
               "coming"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -241,8 +241,8 @@
             },
             "stimulus": "Maya: The plug is loose. I can hold it while you test the machine.\nLuis: Thanks. It is working now, and the coffee is ready.",
             "prompt": {
-              "fr": "What fixes the coffee machine problem?",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fr": "What makes the coffee machine work again?",
+              "fa": "چه کاری باعث می‌شود دستگاه قهوه دوباره کار کند؟"
             },
             "options": {
               "a": "Maya holds the loose plug.",
@@ -257,10 +257,115 @@
               "fa": "مایا دوشاخهٔ شل را نگه می‌دارد و دستگاه دوباره کار می‌کند."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "پیش از تماس با تعمیرکار، مشکل دوشاخه را پیدا می‌کنند.",
+              "c": "دستگاه را جابه‌جا نمی‌کنند؛ با نگه داشتن دوشاخه آن را آزمایش می‌کنند."
             }
           }
+        },
+        {
+          "id": "en.a2.u12.l1.g1",
+          "exercise": {
+            "id": "en.a2.u12.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساخت سؤال حال ساده با does"
+            },
+            "stimulus": "___ the coffee machine often make that sound?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "Is",
+              "b": "Does",
+              "c": "Do"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Does the coffee machine often make that sound?",
+            "feedback": {
+              "fa": "برای پرسش دربارهٔ صدای دستگاه، فاعل مفرد the coffee machine با does و شکل سادهٔ make می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "is نمی‌تواند پیش از فاعل بیاید و با make ساده این پرسش حال ساده را بسازد.",
+              "c": "do با این فاعل مفرد به کار نمی‌رود؛ برای دستگاه از does استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a2.u12.l1.g2",
+          "exercise": {
+            "id": "en.a2.u12.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای قید تکرار پیش از فعل"
+            },
+            "stimulus": "A coworker ___ with breakfast.",
+            "prompt": {
+              "fr": "Complete the sentence. Put the adverb before the main verb.",
+              "fa": "جمله را کامل کنید. قید را پیش از فعل اصلی قرار دهید."
+            },
+            "options": {
+              "a": "often helps",
+              "b": "helps often",
+              "c": "helps"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "A coworker often helps with breakfast.",
+            "feedback": {
+              "fa": "often پیش از helps آمده و نشان می‌دهد همکار لوئیس اغلب کمک می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "helps often هم ممکن است، ولی دستور اینجا جای قید را قبل از فعل تعیین کرده است.",
+              "c": "helps به‌تنهایی نمی‌گوید همکار چند وقت یک‌بار کمک می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
+        },
+        {
+          "id": "en.a2.u12.l1.g3",
+          "exercise": {
+            "id": "en.a2.u12.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل سوم‌شخص مفرد در حال ساده"
+            },
+            "stimulus": "The machine rarely ___ that sound.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "make",
+              "b": "making",
+              "c": "makes"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The machine rarely makes that sound.",
+            "feedback": {
+              "fa": "در جملهٔ خبریِ حال ساده با فاعل مفرد، فعل اصلی s می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "با فاعل مفرد در این جملهٔ خبری شکل پایه کافی نیست و فعل s می‌گیرد.",
+              "b": "برای بیان عادت در این جمله از فعل حال ساده با s استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
         }
       ],
       "generation": "llm",
@@ -269,17 +374,17 @@
       "cover": "images/en/a2/en.a2.u12.l1.webp",
       "grammarNoteIds": [
         "present-simple",
-        "adverbs-of-frequency"
+        "adverbs-of-frequency",
+        "present-simple-neg-questions"
       ],
       "unitId": "en.a2.u12",
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "حال ساده برای وظایف همیشگی است؛ در پرسش از do استفاده کنید و فعل اصلی را ساده نگه دارید.",
+          "tipFa": "حال ساده برای کارهای همیشگی است؛ با فاعل سوم‌شخص مفرد، فعل در جملهٔ مثبت معمولاً s می‌گیرد.",
           "examplesFr": [
             "I usually prepare the breakfast room before six.",
-            "Do you always set the tables by yourself?",
-            "Does it do that often?"
+            "It rarely makes that sound."
           ],
           "noteId": "present-simple"
         },
@@ -291,6 +396,14 @@
             "It rarely makes that sound."
           ],
           "noteId": "adverbs-of-frequency"
+        },
+        {
+          "tipFa": "برای پرسش حال ساده از do یا does و شکل سادهٔ فعل استفاده می‌کنیم؛ با it از does استفاده می‌کنیم.",
+          "examplesFr": [
+            "Do you always set the tables by yourself?",
+            "Does it do that often?"
+          ],
+          "noteId": "present-simple-neg-questions"
         }
       ],
       "resourceTags": [
@@ -458,8 +571,8 @@
             },
             "stimulus": "Nina: What do you do at the bike shop, Eric?\nEric: I check the bikes and answer customer questions.",
             "prompt": {
-              "fr": "What does Eric do at the shop?",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fr": "Which duties does Eric mention at the start?",
+              "fa": "اریک در آغاز گفت‌وگو به چه وظایفی اشاره می‌کند؟"
             },
             "options": {
               "a": "He checks bikes and answers questions.",
@@ -471,11 +584,11 @@
             ],
             "evidence": "I check the bikes and answer customer questions.",
             "feedback": {
-              "fa": "اریک دوچرخه‌ها را بررسی می‌کند و به پرسش مشتریان پاسخ می‌دهد."
+              "fa": "اریک دوچرخه‌ها را بررسی می‌کند و به سؤال‌های مشتریان جواب می‌دهد."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "صاحب دوچرخه با آن به محل کار می‌رود؛ اریک دربارهٔ وظایفش در مغازه حرف می‌زند.",
+              "c": "نوشتن نام روی برگه را نینا پیشنهاد می‌دهد؛ اریک از بررسی دوچرخه‌ها و جواب دادن به مشتریان می‌گوید."
             }
           }
         },
@@ -492,7 +605,7 @@
             "stimulus": "Nina: Is this bike ready for its owner?\nEric: Not yet. The owner often rides to work, so I am checking the brakes too.",
             "prompt": {
               "fr": "Why is Eric checking the brakes?",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fa": "چرا اریک ترمزها را بررسی می‌کند؟"
             },
             "options": {
               "a": "The owner rides the bike to work.",
@@ -504,11 +617,11 @@
             ],
             "evidence": "The owner often rides to work, so I am checking the brakes too.",
             "feedback": {
-              "fa": "چون صاحب دوچرخه اغلب با آن به محل کار می‌رود، اریک ترمزها را هم بررسی می‌کند."
+              "fa": "اریک ترمزها را بررسی می‌کند چون صاحب دوچرخه اغلب با آن سر کار می‌رود."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "در گفت‌وگو حرفی از گم شدن کلید نیست؛ اریک به استفادهٔ روزمرهٔ مشتری اشاره می‌کند.",
+              "c": "اریک در حال تعمیر پنچری است؛ دلیل بررسی ترمزها استفادهٔ مشتری از دوچرخه برای رفتن به محل کار است."
             }
           }
         },
@@ -524,8 +637,8 @@
             },
             "stimulus": "I ___ her now.",
             "prompt": {
-              "fr": "Complete Eric sentence.",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fr": "Complete Eric’s sentence about what he is doing now.",
+              "fa": "جملهٔ اریک را دربارهٔ کاری که همین حالا انجام می‌دهد کامل کنید."
             },
             "options": {
               "a": "am calling",
@@ -535,13 +648,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ her now.",
+            "evidence": "I am calling her now.",
             "feedback": {
-              "fa": "قید now نشان می‌دهد تماس همین حالا در جریان است؛ am calling درست است."
+              "fa": "اریک برای تماس در حال انجام از I am calling استفاده می‌کند."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "call در حال ساده می‌تواند عادت را بیان کند؛ این تماس همین حالا در جریان است.",
+              "c": "calls شکل سوم‌شخص مفرد است؛ با I برای کار در حال انجام am calling می‌آید."
             }
           }
         },
@@ -563,8 +676,8 @@
               "repair"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -581,25 +694,130 @@
             "stimulus": "Eric: That helps. I am tightening the brakes, then I can finish the repair.",
             "prompt": {
               "fr": "What is Eric doing before he finishes the repair?",
-              "fa": "به گفت‌وگو توجه کنید و پاسخ درست را انتخاب کنید."
+              "fa": "اریک پیش از تمام کردن تعمیر چه کاری انجام می‌دهد؟"
             },
             "options": {
               "a": "Tightening the brakes.",
               "b": "Calling the customer again.",
-              "c": "Replacing the front desk."
+              "c": "Cleaning the chain."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "I am tightening the brakes, then I can finish the repair.",
             "feedback": {
-              "fa": "اریک ابتدا ترمزها را سفت می‌کند و بعد تعمیر را تمام می‌کند."
+              "fa": "اریک می‌گوید اول ترمزها را سفت می‌کند و بعد تعمیر را تمام می‌کند."
             },
             "distractorFeedback": {
-              "b": "b",
-              "c": "c"
+              "b": "تماس با مشتری قبلاً انجام شده؛ حالا اریک مشغول سفت کردن ترمزهاست.",
+              "c": "اریک از سفت کردن ترمزها حرف می‌زند؛ چیزی دربارهٔ تمیز کردن زنجیر نمی‌گوید."
             }
           }
+        },
+        {
+          "id": "en.a2.u12.l2.g1",
+          "exercise": {
+            "id": "en.a2.u12.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساخت سؤال حال ساده با do"
+            },
+            "stimulus": "___ you usually work at the front desk?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "Do",
+              "b": "Does",
+              "c": "Are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do you usually work at the front desk?",
+            "feedback": {
+              "fa": "برای سؤال دربارهٔ عادت با فاعل you از do و فعل ساده استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "does برای سوم‌شخص مفرد است و با you از do استفاده می‌کنیم.",
+              "c": "برای پرسش دربارهٔ عادت با فعل work از do استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a2.u12.l2.g2",
+          "exercise": {
+            "id": "en.a2.u12.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساخت سؤال حال ساده با does"
+            },
+            "stimulus": "___ she know the bike needs more time?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "Do",
+              "b": "Is",
+              "c": "Does"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Does she know the bike needs more time?",
+            "feedback": {
+              "fa": "در پرسش حال ساده با she از does قبل از فاعل و know بعد از آن استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "با she در این پرسش از does استفاده می‌کنیم؛ do با این فاعل درست نیست.",
+              "b": "برای پرسش با know در حال ساده، does لازم است؛ is با know ساده نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a2.u12.l2.g3",
+          "exercise": {
+            "id": "en.a2.u12.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای قید تکرار پیش از فعل"
+            },
+            "stimulus": "The owner ___ to work.",
+            "prompt": {
+              "fr": "Complete the sentence. Put the adverb before the main verb.",
+              "fa": "جمله را کامل کنید. قید را پیش از فعل اصلی قرار دهید."
+            },
+            "options": {
+              "a": "rides",
+              "b": "often rides",
+              "c": "rides often"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The owner often rides to work.",
+            "feedback": {
+              "fa": "برای گفتن اینکه صاحب دوچرخه اغلب با آن سر کار می‌رود، often را طبق دستور پیش از rides می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "rides به‌تنهایی میزان تکرار را نشان نمی‌دهد.",
+              "c": "rides often هم ممکن است، ولی این تمرین جای قید را قبل از فعل می‌خواهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
         }
       ],
       "generation": "llm",
@@ -607,33 +825,33 @@
       "level": "A2",
       "cover": "images/en/a2/en.a2.u12.l2.webp",
       "grammarNoteIds": [
-        "present-simple",
-        "adverbs-of-frequency"
+        "adverbs-of-frequency",
+        "present-simple-neg-questions"
       ],
       "unitId": "en.a2.u12",
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای عادت از حال ساده استفاده کنید؛ پرسش با do/does می‌آید و فعل پس از آن ساده می‌ماند.",
+          "tipFa": "برای پرسش دربارهٔ عادت با you از do و با she از does استفاده می‌کنیم؛ فعل اصلی به شکل ساده می‌آید.",
           "examplesFr": [
-            "I check the bikes and answer customer questions.",
             "Do you usually work at the front desk?",
             "Does she know it needs more time?"
           ],
-          "noteId": "present-simple"
+          "noteId": "present-simple-neg-questions"
         },
         {
-          "tipFa": "قید تکرار را پیش از فعل اصلی بگذارید؛ با فعل be جای قید معمولاً پس از be است.",
+          "tipFa": "قید تکرار معمولاً پیش از فعل اصلی و پس از فعل be می‌آید.",
           "examplesFr": [
             "The owner often rides to work.",
-            "I always call if a repair takes longer than planned."
+            "I always call if a repair takes longer than planned.",
+            "I am usually at the front desk."
           ],
           "noteId": "adverbs-of-frequency"
         }
       ],
       "resourceTags": [
         "work",
-        "jobs",
+        "bike-repair",
         "daily-routines"
       ],
       "study": {

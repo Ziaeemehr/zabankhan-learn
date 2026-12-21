@@ -168,13 +168,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "been there.",
+            "evidence": "I have never been there.",
             "feedback": {
-              "fa": "لیلی می‌گوید تا حالا به آنجا نرفته است."
+              "fa": "never بین have و been می‌آید و نشان می‌دهد لیلی تا حالا به موزه نرفته است."
             },
             "distractorFeedback": {
-              "a": "لیلی دارد می‌گوید تا حالا به آنجا نرفته است.",
-              "b": "لیلی هنوز به آنجا نرفته است."
+              "a": "ever یعنی «تا حالا» و در پرسش دربارهٔ تجربه رایج است؛ به‌تنهایی معنی «هیچ‌وقت» ندارد.",
+              "b": "twice یعنی «دو بار»؛ لیلی تا حالا به موزه نرفته است."
             }
           }
         },
@@ -195,10 +195,115 @@
               "been"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.have-you-ever.g1",
+          "exercise": {
+            "id": "en.a2.have-you-ever.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سوم فعل در حال کامل"
+            },
+            "stimulus": "I have ___ to the train museum twice.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "went",
+              "b": "been",
+              "c": "be"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have been to the train museum twice.",
+            "feedback": {
+              "fa": "برای گفتن اینکه رز دو بار به موزه رفته، از have و شکل سوم be یعنی been استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "went گذشتهٔ سادهٔ go است؛ اینجا پس از have شکل سوم لازم است.",
+              "c": "be شکل پایه است؛ برای این تجربه پس از have از been استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-basics"
+        },
+        {
+          "id": "en.a2.have-you-ever.g2",
+          "exercise": {
+            "id": "en.a2.have-you-ever.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای ever در سؤال حال کامل"
+            },
+            "stimulus": "Have ___ been to the train museum?",
+            "prompt": {
+              "fr": "Complete the sentence. Ask about any time up to now.",
+              "fa": "جمله را کامل کنید. دربارهٔ تجربه تا امروز بپرسید."
+            },
+            "options": {
+              "a": "you ever",
+              "b": "ever you",
+              "c": "yet you"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Have you ever been to the train museum?",
+            "feedback": {
+              "fa": "در پرسش دربارهٔ تجربه، ترتیب Have + you + ever + been است."
+            },
+            "distractorFeedback": {
+              "b": "ever پس از فاعل you می‌آید؛ ever you ترتیب درست این پرسش نیست.",
+              "c": "فاعل you باید درست بعد از Have بیاید؛ برای پرسیدن دربارهٔ تجربه تا امروز از Have you ever been …? استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "ever-never-already-yet"
+        },
+        {
+          "id": "en.a2.have-you-ever.g3",
+          "exercise": {
+            "id": "en.a2.have-you-ever.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "I ___ a very old train last summer.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "see",
+              "b": "seed",
+              "c": "saw"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I saw a very old train last summer.",
+            "feedback": {
+              "fa": "رز دربارهٔ تابستان گذشته حرف می‌زند و saw گذشتهٔ بی‌قاعدهٔ see است."
+            },
+            "distractorFeedback": {
+              "a": "see شکل ساده است؛ last summer در این جمله به گذشتهٔ ساده نیاز دارد.",
+              "b": "گذشتهٔ see با ed ساخته نمی‌شود؛ برای دیدن قطار در گذشته از saw استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         }
       ],
       "generation": "llm",
@@ -214,9 +319,10 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای بیان تجربه تا زمان حال از have یا has و شکل سوم فعل (past participle) استفاده کنید. در I have been there twice، واژهٔ been شکل سوم فعل است. در I went last summer، گذشتهٔ ساده زمان مشخصِ یک سفر تمام‌شده را بیان می‌کند.",
+          "tipFa": "برای بیان تجربه تا زمان حال از have یا has و شکل سوم فعل استفاده می‌کنیم. been شکل سوم be است. برای گفتن زمان مشخص یک سفر تمام‌شده از گذشتهٔ ساده استفاده می‌کنیم.",
           "examplesFr": [
-            "Yes, I have been there twice."
+            "Yes, I have been there twice.",
+            "I went last summer."
           ],
           "noteId": "present-perfect-basics"
         },
@@ -435,8 +541,8 @@
             },
             "stimulus": "No, it has not arrived ___.",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Complete Ben’s line from the dialogue. Say the train still has not arrived.",
+              "fa": "جملهٔ بن را طبق گفت‌وگو کامل کنید و بگویید قطار هنوز نرسیده است."
             },
             "options": {
               "a": "already",
@@ -446,13 +552,13 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "it has not arrived",
+            "evidence": "No, it has not arrived yet.",
             "feedback": {
-              "fa": "بن می‌گوید قطار هنوز نرسیده است."
+              "fa": "در جملهٔ منفی، yet در پایان جمله می‌آید و نشان می‌دهد قطار هنوز نرسیده است."
             },
             "distractorFeedback": {
-              "a": "در این جملهٔ منفی، yet به معنی «هنوز» است و در پایان جمله می‌آید.",
-              "c": "بن دربارهٔ قطار امروز حرف می‌زند که هنوز نرسیده است."
+              "a": "already معمولاً یعنی کاری از قبل انجام شده؛ برای «هنوز نرسیده» از not … yet استفاده می‌کنیم.",
+              "c": "never یعنی «هیچ‌وقت» و در این جمله همراه not معنی «هنوز» را نمی‌دهد."
             }
           }
         },
@@ -470,10 +576,115 @@
               "you"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.travel-experiences.g1",
+          "exercise": {
+            "id": "en.a2.travel-experiences.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سوم فعل در حال کامل"
+            },
+            "stimulus": "I have ___ to York twice.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "been",
+              "b": "be",
+              "c": "went"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have been to York twice.",
+            "feedback": {
+              "fa": "have been to York یعنی بن به یورک رفته است؛ been شکل سوم be است."
+            },
+            "distractorFeedback": {
+              "b": "be شکل پایه است؛ حال کامل با have و شکل سوم فعل ساخته می‌شود.",
+              "c": "went گذشتهٔ سادهٔ go است و نمی‌تواند پس از have فعل حال کامل را بسازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-basics"
+        },
+        {
+          "id": "en.a2.travel-experiences.g2",
+          "exercise": {
+            "id": "en.a2.travel-experiences.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد already برای کاری که انجام شده است"
+            },
+            "stimulus": "I have ___ bought our tickets.",
+            "prompt": {
+              "fr": "Complete Ben’s reply. The tickets are ready.",
+              "fa": "پاسخ بن را کامل کنید. بلیت‌ها تهیه شده‌اند."
+            },
+            "options": {
+              "a": "yet",
+              "b": "ever",
+              "c": "already"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I have already bought our tickets.",
+            "feedback": {
+              "fa": "already میان have و bought می‌آید و نشان می‌دهد بن بلیت‌ها را تهیه کرده است."
+            },
+            "distractorFeedback": {
+              "a": "yet به معنای «تا حالا» معمولاً در پایان پرسش یا جملهٔ منفی می‌آید؛ پاسخ بن مثبت است.",
+              "b": "ever به معنای «تا حالا» بیشتر در سؤال دربارهٔ تجربه به کار می‌رود؛ بن با already از خرید انجام‌شده خبر می‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "ever-never-already-yet"
+        },
+        {
+          "id": "en.a2.travel-experiences.g3",
+          "exercise": {
+            "id": "en.a2.travel-experiences.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "I ___ the old city walls last year.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "seed",
+              "b": "saw",
+              "c": "see"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I saw the old city walls last year.",
+            "feedback": {
+              "fa": "در جملهٔ بن، last year زمان گذشته را مشخص می‌کند و saw گذشتهٔ بی‌قاعدهٔ see است."
+            },
+            "distractorFeedback": {
+              "a": "seed گذشتهٔ see نیست؛ گذشتهٔ بی‌قاعدهٔ آن saw است.",
+              "c": "see شکل ساده است؛ در این جمله last year زمان گذشته را مشخص می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         }
       ],
       "generation": "llm",
@@ -496,7 +707,7 @@
           "noteId": "present-perfect-basics"
         },
         {
-          "tipFa": "در I have already bought our tickets، واژهٔ already تأکید می‌کند که بن بلیت‌ها را خریده است. در Have you bought our tickets yet? با yet می‌پرسیم آیا خرید انجام شده و در فارسی لازم نیست واژه‌ای جداگانه بیاوریم. در No, it has not arrived yet، واژهٔ yet به معنی «هنوز» است.",
+          "tipFa": "already یعنی کاری تا این لحظه انجام شده است؛ yet در سؤال می‌پرسد آیا کاری تا حالا انجام شده و در جملهٔ منفی یعنی «هنوز».",
           "examplesFr": [
             "I have already bought our tickets.",
             "Have you bought our tickets yet?",

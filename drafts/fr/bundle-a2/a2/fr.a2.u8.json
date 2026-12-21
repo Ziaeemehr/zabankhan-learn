@@ -1,0 +1,740 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.messages.1",
+      "targetLanguage": "fr",
+      "titleFr": "Merci pour le week-end",
+      "objectiveFr": "Remercier un proche, s’excuser pour un oubli et proposer un moment pour le récupérer.",
+      "turns": [
+        {
+          "id": "messages1_1",
+          "speaker": "Lina",
+          "french": "Merci encore pour le week-end chez toi. J’ai passé un très bon moment.",
+          "persian": "باز هم بابت آخر هفته در خانه‌ات ممنونم. خیلی خوش گذشت."
+        },
+        {
+          "id": "messages1_2",
+          "speaker": "Nora",
+          "french": "Avec plaisir ! Tu as pu te reposer après le voyage ?",
+          "persian": "خواهش می‌کنم! بعد از سفر توانستی استراحت کنی؟"
+        },
+        {
+          "id": "messages1_3",
+          "speaker": "Lina",
+          "french": "Oui, merci. Je suis désolée, j’ai oublié mon livre sur la table.",
+          "persian": "بله، ممنون. ببخشید، کتابم را روی میز جا گذاشتم."
+        },
+        {
+          "id": "messages1_4",
+          "speaker": "Nora",
+          "french": "Ce n’est pas grave, je l’ai trouvé dans le salon.",
+          "persian": "اشکالی ندارد، آن را در اتاق نشیمن پیدا کردم."
+        },
+        {
+          "id": "messages1_5",
+          "speaker": "Lina",
+          "french": "Je peux passer le prendre mercredi après le travail.",
+          "persian": "می‌توانم چهارشنبه بعد از کار بیایم و آن را بگیرم."
+        },
+        {
+          "id": "messages1_6",
+          "speaker": "Nora",
+          "french": "Mercredi, je ne suis pas là. Tu peux venir jeudi vers dix-huit heures ?",
+          "persian": "چهارشنبه خانه نیستم. می‌توانی پنجشنبه حدود ساعت شش بیایی؟"
+        },
+        {
+          "id": "messages1_7",
+          "speaker": "Lina",
+          "french": "Oui, jeudi ça me va. Et merci pour le dîner, il était délicieux !",
+          "persian": "بله، پنجشنبه برایم مناسب است. بابت شام هم ممنون، خوشمزه بود!"
+        },
+        {
+          "id": "messages1_8",
+          "speaker": "Nora",
+          "french": "Avec plaisir. À jeudi !",
+          "persian": "خواهش می‌کنم. پنجشنبه می‌بینمت!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un accueil",
+          "persian": "مهمان‌نوازی"
+        },
+        {
+          "french": "oublier",
+          "persian": "فراموش کردن / جا گذاشتن"
+        },
+        {
+          "french": "passer prendre",
+          "persian": "آمدن و گرفتن"
+        },
+        {
+          "french": "vers dix-huit heures",
+          "persian": "حدود ساعت شش عصر"
+        },
+        {
+          "french": "délicieux / délicieuse",
+          "persian": "خوشمزه"
+        }
+      ],
+      "usageNoteFa": "در پیام دوستانه می‌توانید با «merci pour…» تشکر کنید، سپس با «je suis désolé(e)» بابت مشکل عذرخواهی کنید و راه‌حل یا زمان جایگزین پیشنهاد دهید.",
+      "questions": [
+        {
+          "id": "fr.a2.messages.1.q1",
+          "exercise": {
+            "id": "fr.a2.messages.1.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک پیام"
+            },
+            "stimulus": "Oui, merci. Je suis désolée, j’ai oublié mon livre sur la table.",
+            "prompt": {
+              "fa": "لینا چه چیزی را خانهٔ نورا جا گذاشته است؟",
+              "fr": "Qu’est-ce que Lina a oublié chez Nora ?"
+            },
+            "options": {
+              "o1": "Son livre.",
+              "o2": "Son sac.",
+              "o3": "Ses clés."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "oublié mon livre",
+            "feedback": {
+              "fa": "او می‌گوید کتابش را روی میز جا گذاشته است."
+            },
+            "distractorFeedback": {
+              "o2": "کیف در گفت‌وگو مطرح نشده است.",
+              "o3": "کلیدها در گفت‌وگو مطرح نشده‌اند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.messages.1.q2",
+          "exercise": {
+            "id": "fr.a2.messages.1.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک قرار"
+            },
+            "stimulus": "Oui, jeudi ça me va. Et merci pour le dîner, il était délicieux !",
+            "prompt": {
+              "fa": "لینا چه زمانی برای گرفتن کتاب می‌رود؟",
+              "fr": "Quand Lina va-t-elle passer prendre son livre ?"
+            },
+            "options": {
+              "o1": "Jeudi vers 18 heures.",
+              "o2": "Mercredi après le travail.",
+              "o3": "Samedi matin."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "jeudi ça me va",
+            "feedback": {
+              "fa": "او پیشنهاد پنجشنبه حدود ساعت شش را می‌پذیرد."
+            },
+            "distractorFeedback": {
+              "o2": "چهارشنبه برای نورا مناسب نیست.",
+              "o3": "شنبه زمان پیشنهادی نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.messages.1.q3",
+          "exercise": {
+            "id": "fr.a2.messages.1.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je ___ désolée, j’ai oublié mon livre sur la table.",
+            "prompt": {
+              "fa": "برای عذرخواهی مؤدبانه، کدام عبارت مناسب است؟",
+              "fr": "Complétez : « Je ___ désolée, j’ai oublié mon livre. »"
+            },
+            "options": {
+              "o1": "suis",
+              "o2": "ai",
+              "o3": "est"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ désolée",
+            "feedback": {
+              "fa": "«Désolée» با فعل «être» می‌آید: «je suis désolée»."
+            },
+            "distractorFeedback": {
+              "o2": "«Ai» به‌تنهایی پیش از صفت «désolée» نمی‌آید.",
+              "o3": "«Est» برای «il/elle» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.messages.1.q4",
+          "reorder": {
+            "id": "fr.a2.messages.1.q4",
+            "sentence": "Merci encore pour le week-end chez toi.",
+            "tokens": [
+              "week-end",
+              "Merci",
+              "toi.",
+              "encore",
+              "chez",
+              "pour",
+              "le"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ تشکر از آخر هفته ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour reprendre le message."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.messages.1.g1",
+          "exercise": {
+            "id": "fr.a2.messages.1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai ___ mon livre sur la table.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ مرکبِ فعل « oublier » کامل کنید.",
+              "fr": "Complétez la phrase (passé composé de « oublier »)."
+            },
+            "options": {
+              "a": "oublier",
+              "b": "oublié",
+              "c": "oublie"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’ai oublié mon livre sur la table.",
+            "feedback": {
+              "fa": "«oublié» اسم مفعول «oublier» است و پس از «ai» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«oublier» مصدر است و پس از «ai» اسم مفعول لازم است.",
+              "c": "«oublie» شکل زمان حال است و اسم مفعول با «é» نوشته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passe-compose"
+        },
+        {
+          "id": "fr.a2.messages.1.g2",
+          "exercise": {
+            "id": "fr.a2.messages.1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je peux ___ mercredi après le travail.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "passer",
+              "b": "passe",
+              "c": "passé"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Je peux passer mercredi après le travail.",
+            "feedback": {
+              "fa": "پس از «peux» فعل بعدی به صورت مصدر «passer» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«passe» صورت صرف‌شده است و بعد از «peux» مصدر می‌آید.",
+              "c": "«passé» اسم مفعول است و بعد از «peux» مصدر لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "verbes-modaux"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u8",
+      "order": 1,
+      "grammarNoteIds": [
+        "present",
+        "passe-compose",
+        "verbes-modaux"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "passe-compose",
+          "tipFa": "برای گفتن کاری که انجام شده، از passé composé استفاده کنید: «j’ai oublié».",
+          "examplesFr": [
+            "J’ai oublié mon livre sur la table."
+          ]
+        },
+        {
+          "noteId": "verbes-modaux",
+          "tipFa": "«Je peux passer» برای پیشنهاد یا پرسیدن امکان به کار می‌رود.",
+          "examplesFr": [
+            "Je peux passer le prendre mercredi."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "message",
+        "remerciement",
+        "excuses"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux écrire un court message personnel pour remercier quelqu’un.",
+          "Je peux m’excuser d’un oubli et proposer un moment concret pour le régler."
+        ],
+        "goals": [
+          "thank-host",
+          "apologize-for-small-problem",
+          "arrange-follow-up"
+        ],
+        "reviewOf": [
+          "fr.a2.rendezvous.1",
+          "fr.a2.rendezvous.2"
+        ],
+        "readingText": "Salut Nora, merci pour ton accueil samedi. J’ai passé un très bon week-end chez toi et j’ai beaucoup aimé le dîner. J’ai oublié mon livre dans le salon. Comme tu n’es pas là mercredi, je peux passer jeudi vers dix-huit heures après le travail. Si cette heure ne te va plus, dis-le-moi avant jeudi matin. Je prendrai le livre et je te rendrai ton sac en même temps. Lina",
+        "production": {
+          "promptFr": "Vous avez été invité(e) à déjeuner chez une amie et vous avez oublié votre parapluie. Écrivez-lui un message : remerciez-la pour le repas, excusez-vous et proposez un moment pour récupérer le parapluie.",
+          "promptFa": "دوستی شما را برای ناهار دعوت کرده و چترتان را جا گذاشته‌اید. برایش پیام بنویسید: بابت غذا تشکر کنید، عذرخواهی کنید و زمانی برای گرفتن چتر پیشنهاد دهید.",
+          "sampleAnswer": "Salut Maya, merci beaucoup pour le déjeuner dimanche, c’était très bon. Désolée, j’ai oublié mon parapluie chez toi. Je peux passer le chercher mardi vers 18 h, si tu es là. Merci encore !",
+          "checklistFr": [
+            "J’ai remercié la personne pour un élément précis.",
+            "J’ai nommé l’objet oublié et présenté des excuses.",
+            "J’ai proposé un jour et une heure faciles à confirmer."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "messages1_1",
+            "messages1_3",
+            "messages1_4",
+            "messages1_5",
+            "messages1_6",
+            "messages1_7"
+          ],
+          "promptFr": "Pourquoi Lina écrit-elle à Nora, et quand propose-t-elle de passer ?",
+          "options": {
+            "a": "Elle a oublié son livre et propose jeudi vers 18 h.",
+            "b": "Elle a oublié son sac et propose mercredi matin.",
+            "c": "Elle veut rendre un livre et propose samedi soir."
+          },
+          "correctOptionId": "a"
+        }
+      },
+      "cover": "images/a2/unit-8/lessonimg_messages_1.webp"
+    },
+    {
+      "id": "fr.a2.messages.2",
+      "targetLanguage": "fr",
+      "titleFr": "Un train annulé",
+      "objectiveFr": "Demander une solution après une annulation et envoyer un message pratique pour prévenir d’un retard.",
+      "turns": [
+        {
+          "id": "messages2_1",
+          "speaker": "Yanis",
+          "french": "Bonjour, mon train pour Marseille est annulé. Que dois-je faire ?",
+          "persian": "سلام، قطارم به مارسی لغو شده. چه کار باید بکنم؟"
+        },
+        {
+          "id": "messages2_2",
+          "speaker": "Agent",
+          "french": "Il y a un autre train à dix-sept heures vingt, avec un changement à Lyon.",
+          "persian": "قطار دیگری ساعت هفده و بیست هست که در لیون عوض می‌شود."
+        },
+        {
+          "id": "messages2_3",
+          "speaker": "Yanis",
+          "french": "Est-ce que mon billet fonctionne aussi pour ce train ?",
+          "persian": "آیا بلیتم برای این قطار هم معتبر است؟"
+        },
+        {
+          "id": "messages2_4",
+          "speaker": "Agent",
+          "french": "Oui, il est valable. Le train arrive à Marseille à vingt heures trente.",
+          "persian": "بله، معتبر است. قطار ساعت بیست و سی به مارسی می‌رسد."
+        },
+        {
+          "id": "messages2_5",
+          "speaker": "Yanis",
+          "french": "Merci. Je vais prévenir l’hôtel que j’arriverai plus tard.",
+          "persian": "ممنون. به هتل خبر می‌دهم که دیرتر می‌رسم."
+        },
+        {
+          "id": "messages2_6",
+          "speaker": "Mina",
+          "french": "Tu veux que je leur écrive ?",
+          "persian": "می‌خواهی من برایشان بنویسم؟"
+        },
+        {
+          "id": "messages2_7",
+          "speaker": "Yanis",
+          "french": "Oui, s’il te plaît. Dis-leur que j’arrive vers vingt et une heures.",
+          "persian": "بله لطفاً. به آن‌ها بگو حدود ساعت بیست‌ویک می‌رسم."
+        },
+        {
+          "id": "messages2_8",
+          "speaker": "Mina",
+          "french": "D’accord, je leur envoie un message tout de suite.",
+          "persian": "باشه، همین الان برایشان پیام می‌فرستم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un train annulé",
+          "persian": "قطار لغوشده"
+        },
+        {
+          "french": "un train de remplacement",
+          "persian": "قطار جایگزین"
+        },
+        {
+          "french": "un changement",
+          "persian": "تعویض / توقف برای عوض‌کردن"
+        },
+        {
+          "french": "être valable",
+          "persian": "معتبر بودن"
+        },
+        {
+          "french": "prévenir quelqu’un",
+          "persian": "به کسی اطلاع دادن"
+        }
+      ],
+      "usageNoteFa": "هنگام اختلال، مشکل را کوتاه توضیح دهید و دربارهٔ راه‌حل و اعتبار بلیت سؤال کنید. برای پیام عملی، زمان تازهٔ رسیدن و درخواست حفظ رزرو را روشن بنویسید.",
+      "questions": [
+        {
+          "id": "fr.a2.messages.2.q1",
+          "exercise": {
+            "id": "fr.a2.messages.2.q1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک مشکل سفر"
+            },
+            "stimulus": "Il y a un autre train à dix-sept heures vingt, avec un changement à Lyon.",
+            "prompt": {
+              "fa": "قطار جایگزین به چه شهری می‌رود و در کجا باید عوض شود؟",
+              "fr": "Quelle est la destination du train de remplacement et où faut-il changer ?"
+            },
+            "options": {
+              "o1": "Marseille, avec un changement à Lyon.",
+              "o2": "Lyon, avec un changement à Marseille.",
+              "o3": "Marseille, sans changement."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "à dix-sept heures vingt, avec un changement à Lyon",
+            "feedback": {
+              "fa": "قطار جایگزین به مارسی می‌رود و در لیون تغییر می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "لیون محل تعویض قطار است، نه مقصد نهایی.",
+              "o3": "طبق پیام باید در لیون قطار عوض کرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.messages.2.q2",
+          "exercise": {
+            "id": "fr.a2.messages.2.q2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک پیام عملی"
+            },
+            "stimulus": "Oui, s’il te plaît. Dis-leur que j’arrive vers vingt et une heures.",
+            "prompt": {
+              "fa": "از مینا خواسته شده به هتل چه بگوید؟",
+              "fr": "Que Mina doit-elle dire à l’hôtel ?"
+            },
+            "options": {
+              "o1": "Yanis arrivera vers 21 heures.",
+              "o2": "Yanis arrivera à 17 h 20.",
+              "o3": "Yanis annule sa réservation."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "j’arrive vers vingt et une heures",
+            "feedback": {
+              "fa": "او باید زمان تقریبی رسیدن را حدود ساعت ۲۱ اطلاع دهد."
+            },
+            "distractorFeedback": {
+              "o2": "۱۷:۲۰ زمان حرکت قطار جایگزین است.",
+              "o3": "رزرو لغو نمی‌شود؛ او فقط دیرتر می‌رسد."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.messages.2.q3",
+          "exercise": {
+            "id": "fr.a2.messages.2.q3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "mon train pour Marseille ___ annulé.",
+            "prompt": {
+              "fa": "پیام دربارهٔ قطاری است که پیش‌تر لغو شده. کدام شکل گذشته درست است؟",
+              "fr": "Complétez : « Mon train ___ annulé. »"
+            },
+            "options": {
+              "o1": "est",
+              "o2": "a",
+              "o3": "sont"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ annulé",
+            "feedback": {
+              "fa": "با «être» و صفت «annulé» وضعیت قطار را بیان می‌کنیم."
+            },
+            "distractorFeedback": {
+              "o2": "«A annulé» یعنی خودش چیزی را لغو کرده است.",
+              "o3": "«Sont» برای فاعل جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.messages.2.q4",
+          "reorder": {
+            "id": "fr.a2.messages.2.q4",
+            "sentence": "Le train arrive à Marseille à vingt heures trente.",
+            "tokens": [
+              "train",
+              "arrive",
+              "Le",
+              "Marseille",
+              "à",
+              "vingt",
+              "heures",
+              "trente.",
+              "à"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید: «یک قطار دیگر ساعت هفده و بیست وجود دارد.»",
+              "fr": "Remettez les mots dans l’ordre pour reprendre l’information de remplacement."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.messages.2.g1",
+          "exercise": {
+            "id": "fr.a2.messages.2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "___ mon billet fonctionne aussi pour ce train ?",
+            "prompt": {
+              "fa": "پرسشی بسازید که پاسخ آن بله یا نه است.",
+              "fr": "Complétez la phrase (question à réponse oui ou non)."
+            },
+            "options": {
+              "a": "Où est-ce que",
+              "b": "Quand est-ce que",
+              "c": "Est-ce que"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Est-ce que mon billet fonctionne aussi pour ce train ?",
+            "feedback": {
+              "fa": "«Est-ce que» پرسشی می‌سازد که می‌توان با بله یا نه به آن پاسخ داد."
+            },
+            "distractorFeedback": {
+              "a": "«Où est-ce que» پاسخِ مربوط به مکان می‌خواهد.",
+              "b": "«Quand est-ce que» پاسخِ مربوط به زمان می‌خواهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.messages.2.g2",
+          "exercise": {
+            "id": "fr.a2.messages.2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je vais ___ l’hôtel.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "préviens",
+              "b": "prévenir",
+              "c": "prévenu"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je vais prévenir l’hôtel.",
+            "feedback": {
+              "fa": "بعد از «vais» در آیندهٔ نزدیک مصدر «prévenir» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«préviens» صرف زمان حال است و پس از «vais» مصدر می‌آید.",
+              "c": "«prévenu» اسم مفعول است و آیندهٔ نزدیک با مصدر ساخته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.messages.2.g3",
+          "exercise": {
+            "id": "fr.a2.messages.2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Mon train est annulé. Je dois ___ quoi ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "faire",
+              "b": "fais",
+              "c": "fait"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Mon train est annulé. Je dois faire quoi ?",
+            "feedback": {
+              "fa": "بعد از «dois» مصدر «faire» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«fais» شکل صرف‌شده است و پس از «dois» باید مصدر بیاید.",
+              "c": "«fait» اسم مفعول است و بعد از «dois» مصدر لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "verbes-modaux"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u8",
+      "order": 2,
+      "grammarNoteIds": [
+        "interrogation",
+        "futur",
+        "verbes-modaux",
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن اینکه بلیت در شرایط تازه معتبر است، می‌توان پرسش بله/خیر را با «est-ce que» ساخت.",
+          "examplesFr": [
+            "Est-ce que mon billet fonctionne aussi pour ce train ?"
+          ]
+        },
+        {
+          "noteId": "futur",
+          "tipFa": "برای اعلام برنامهٔ بعدی از «aller + مصدر» یا آیندهٔ ساده استفاده می‌کنیم.",
+          "examplesFr": [
+            "Je vais prévenir l’hôtel.",
+            "J’arriverai plus tard."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "voyage",
+        "message",
+        "imprévu"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux demander une solution quand un service de transport est perturbé.",
+          "Je peux écrire un court message pour expliquer un retard, donner une heure d’arrivée et demander le maintien d’une réservation."
+        ],
+        "goals": [
+          "report-service-disruption",
+          "request-alternative",
+          "write-practical-delay-message"
+        ],
+        "reviewOf": [
+          "fr.a2.voyage.2",
+          "fr.a2.voyage.1",
+          "fr.a2.messages.1"
+        ],
+        "readingText": "Bonjour, je vous écris au sujet de ma réservation pour ce soir. Mon train pour Marseille est annulé. Je prendrai celui de dix-sept heures vingt avec un changement à Lyon. Il doit arriver à vingt heures trente. Je pense donc être à l’hôtel vers vingt et une heures. Merci de garder ma chambre et de me dire si la réception sera encore ouverte. Cordialement, Yanis.",
+        "production": {
+          "promptFr": "Votre bus est retardé et vous arriverez à l’hôtel deux heures plus tard. Écrivez à la réception : expliquez le problème, donnez une heure approximative d’arrivée et demandez si votre réservation sera gardée.",
+          "promptFa": "اتوبوستان تأخیر دارد و دو ساعت دیرتر به هتل می‌رسید. برای پذیرش پیام بنویسید: مشکل را توضیح دهید، ساعت تقریبی رسیدن را بگویید و بپرسید رزروتان حفظ می‌شود یا نه.",
+          "sampleAnswer": "Bonjour, mon bus a deux heures de retard. J’arriverai vers 21 h au lieu de 19 h. Pouvez-vous garder ma réservation, s’il vous plaît ? Merci de me confirmer.",
+          "checklistFr": [
+            "J’ai nommé le service perturbé et indiqué le retard.",
+            "J’ai donné une heure d’arrivée approximative.",
+            "J’ai demandé clairement si la réservation reste valable."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "messages2_1",
+            "messages2_2",
+            "messages2_3",
+            "messages2_4",
+            "messages2_5",
+            "messages2_7"
+          ],
+          "promptFr": "Que demande Yanis à l’agent avant de prévenir l’hôtel ?",
+          "options": {
+            "a": "Si l’hôtel peut changer la destination du train.",
+            "b": "Si son billet est valable pour le train de remplacement.",
+            "c": "Si le train part de Marseille à 20 h 30."
+          },
+          "correctOptionId": "b"
+        }
+      },
+      "cover": "images/a2/unit-8/lessonimg_messages_2.webp"
+    }
+  ]
+}

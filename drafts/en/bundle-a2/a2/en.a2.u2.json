@@ -131,11 +131,11 @@
             ],
             "evidence": "about our homework",
             "feedback": {
-              "fa": "میا می‌خواهد دربارهٔ تکلیفشان بپرسد."
+              "fa": "میا از لیلی دربارهٔ تکلیف مشترکشان سؤال دارد."
             },
             "distractorFeedback": {
-              "b": "میا دربارهٔ تکلیفشان سؤال دارد.",
-              "c": "موضوع پرسش میا تکلیفشان است."
+              "b": "میا از فیلم حرفی نمی‌زند؛ موضوع سؤالش تکلیفشان است.",
+              "c": "موضوع پیام تکلیفشان است؛ میا از جشن تولد حرفی نمی‌زند."
             }
           }
         },
@@ -151,8 +151,8 @@
             },
             "stimulus": "I ___ her.",
             "prompt": {
-              "fr": "Choose the words that complete the sentence.",
-              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Complete Ben’s promise from the dialogue.",
+              "fa": "قول بن را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "will tells",
@@ -162,13 +162,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "her.",
+            "evidence": "I will tell her.",
             "feedback": {
-              "fa": "بن قول می‌دهد پیغام را به لیلی برساند."
+              "fa": "بن با will tell قول می‌دهد پیغام را برساند؛ پس از will شکل سادهٔ tell می‌آید."
             },
             "distractorFeedback": {
-              "a": "در این قول، فعل به شکل ساده می‌آید.",
-              "b": "این قول دربارهٔ کاری است که هنوز انجام نشده است."
+              "a": "tells پسوند s دارد؛ پس از will شکل سادهٔ tell می‌آید.",
+              "b": "told شکل گذشته است؛ پس از will شکل سادهٔ tell می‌آید."
             }
           }
         },
@@ -185,10 +185,115 @@
               "I"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.phone-call.g1",
+          "exercise": {
+            "id": "en.a2.phone-call.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could you ___ her to call me back?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "ask",
+              "b": "to ask",
+              "c": "asking"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could you ask her to call me back?",
+            "feedback": {
+              "fa": "برای درخواست رساندن پیام، در ساختار «Could» شکل سادهٔ «ask» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to ask» با to آمده است؛ در این جمله «Could» با شکل سادهٔ «ask» می‌آید.",
+              "c": "«asking» شکل ing است؛ در این جمله «Could» به شکل سادهٔ «ask» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.a2.phone-call.g2",
+          "exercise": {
+            "id": "en.a2.phone-call.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ her when she gets home.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to tell",
+              "b": "telling",
+              "c": "tell"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I will tell her when she gets home.",
+            "feedback": {
+              "fa": "برای قولِ رساندن پیام، در ساختار «will» شکل سادهٔ «tell» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to tell» با to آمده است؛ در این جمله «will» با شکل سادهٔ «tell» می‌آید.",
+              "b": "«telling» شکل ing است؛ در این جمله «will» به شکل سادهٔ «tell» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
+        },
+        {
+          "id": "en.a2.phone-call.g3",
+          "exercise": {
+            "id": "en.a2.phone-call.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ her to call me back, please?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Could ask you",
+              "b": "Could you ask",
+              "c": "Do you could ask"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could you ask her to call me back, please?",
+            "feedback": {
+              "fa": "در درخواست مؤدبانه، ترتیب پرسش Could + you + ask است."
+            },
+            "distractorFeedback": {
+              "a": "در Could ask you، جای فاعل you و فعل ask عوض شده است.",
+              "c": "برای پرسش با could از do استفاده نمی‌کنیم؛ خود could پیش از you می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -258,8 +363,8 @@
     {
       "id": "en.a2.make-appointment",
       "targetLanguage": "en",
-      "titleFr": "A Dentist Appointment",
-      "objectiveFr": "Book a dentist appointment and check when to arrive.",
+      "titleFr": "Making a Dental Appointment",
+      "objectiveFr": "Make a dental appointment and check when to arrive.",
       "turns": [
         {
           "id": "t1",
@@ -423,13 +528,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "work on Tuesday.",
+            "evidence": "I have to work on Tuesday.",
             "feedback": {
-              "fa": "عمر می‌گوید سه‌شنبه باید سر کار برود."
+              "fa": "برای بیان الزام در حال ساده، با فاعل I از have to و شکل سادهٔ فعل، یعنی work، استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "با I از have to استفاده می‌کنیم. در زمان حال، با he، she و it از has to استفاده می‌کنیم.",
-              "c": "در این جمله برای بیان وظیفهٔ گوینده، شکل ساده لازم است."
+              "b": "has to با فاعل سوم‌شخص مفرد می‌آید؛ با I از have to استفاده می‌کنیم.",
+              "c": "having to فعل صرف‌شدهٔ جمله نیست؛ با I در این جمله have to می‌آید."
             }
           }
         },
@@ -447,10 +552,115 @@
               "come"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.make-appointment.g1",
+          "exercise": {
+            "id": "en.a2.make-appointment.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could I ___ an appointment with the dentist?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to make",
+              "b": "making",
+              "c": "make"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Could I make an appointment with the dentist?",
+            "feedback": {
+              "fa": "برای درخواست گرفتن وقت دندان‌پزشکی، در ساختار «Could» شکل سادهٔ «make» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to make» با to آمده است؛ در این جمله «Could» با شکل سادهٔ «make» می‌آید.",
+              "b": "«making» شکل ing است؛ در این جمله «Could» به شکل سادهٔ «make» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.a2.make-appointment.g2",
+          "exercise": {
+            "id": "en.a2.make-appointment.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ there at ten fifty.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "being",
+              "b": "be",
+              "c": "to be"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I will be there at ten fifty.",
+            "feedback": {
+              "fa": "برای تأیید ساعت رسیدن، در ساختار «will» شکل سادهٔ «be» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«being» شکل ing است؛ در این جمله «will» به شکل سادهٔ «be» نیاز دارد.",
+              "c": "«to be» با to آمده است؛ در این جمله «will» با شکل سادهٔ «be» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
+        },
+        {
+          "id": "en.a2.make-appointment.g3",
+          "exercise": {
+            "id": "en.a2.make-appointment.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان الزام با have to"
+            },
+            "stimulus": "I have ___ on Tuesday.",
+            "prompt": {
+              "fr": "Complete the sentence. Show what Omar has to do on Tuesday.",
+              "fa": "جمله را کامل کنید تا معلوم شود عمر سه‌شنبه چه کاری باید انجام دهد."
+            },
+            "options": {
+              "a": "to work",
+              "b": "works",
+              "c": "working"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have to work on Tuesday.",
+            "feedback": {
+              "fa": "عمر برای بیان الزام از have to work استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "works شکل سوم‌شخص مفرد است؛ ساختار الزام با I عبارت have to work است.",
+              "c": "working شکل ing دارد؛ در ساختار الزام پس از have از to work استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
         }
       ],
       "generation": "llm",

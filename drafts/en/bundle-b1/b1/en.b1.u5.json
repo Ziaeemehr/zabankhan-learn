@@ -150,7 +150,8 @@
               "b": "کسی نگفته رویداد به دوشنبه منتقل شده است.",
               "c": "فروشگاه بسته نشده و گروه با آن تماس می‌گیرد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-1.q2",
@@ -162,7 +163,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Mina: If I were you, I would measure the path from the shed to the beds.\nChris: It is about twenty meters, and the old hose has a split near the gate.",
+            "stimulus": "Chris: I called. They have a spare hose, but they want to know its length.\n\nMina: If I were you, I would measure the path from the shed to the beds.",
             "prompt": {
               "fr": "Why does Mina suggest measuring the path?",
               "fa": "چرا مینا پیشنهاد می‌کند مسیر را اندازه بگیرند؟"
@@ -175,7 +176,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "measure the path from the shed to the beds",
+            "evidence": "They have a spare hose, but they want to know its length.",
             "feedback": {
               "fa": "فروشگاه برای انتخاب شلنگ مناسب به طول موردنیاز نیاز دارد."
             },
@@ -183,7 +184,8 @@
               "b": "جابجایی باغچه‌ها مطرح نشده است.",
               "c": "تعمیرکار نقشه نخواسته است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-1.q3",
@@ -216,7 +218,8 @@
               "b": "شیر آب تازه‌ای پیدا نمی‌کند.",
               "c": "نهال‌ها را در انبار پیدا نکرده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-1.q4",
@@ -249,7 +252,8 @@
               "b": "تماس دوباره پیشنهاد نشده است.",
               "c": "یادداشت روی تابلوی اعلان باغ نصب می‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-1.q5",
@@ -274,15 +278,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "ask whether they can lend us a longer hose for the weekend",
+            "evidence": "You ought to ask whether they can lend us a longer hose for the weekend.",
             "feedback": {
               "fa": "پس از ought، عبارت to و سپس فعل ساده می‌آید."
             },
             "distractorFeedback": {
-              "b": "پس از had better فعل ساده می‌آید و to نمی‌گیرد.",
-              "c": "پس از should یا ought باید ساختار درست را کامل کنید."
+              "b": "بعد از had better شکل سادهٔ ask می‌آید و to اضافه نمی‌شود.",
+              "c": "should مستقیماً با ask می‌آید؛ should to نادرست است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "should-had-better"
         },
         {
           "id": "en.b1.helpful-advice-1.q6",
@@ -310,6 +316,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.helpful-advice-1.g1",
+          "exercise": {
+            "id": "en.b1.helpful-advice-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از had better برای توصیهٔ فوری، شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "You had better ___ the washer before you test the hose.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to replace",
+              "b": "replace",
+              "c": "replacing"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You had better replace the washer before you test the hose.",
+            "feedback": {
+              "fa": "در ساخت had better برای توصیهٔ جدی، شکل سادهٔ replace بلافاصله پس از better می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "had better با to نمی‌آید.",
+              "c": "replacing شکل ing است و بعد از had better شکل ساده لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-had-better"
+        },
+        {
+          "id": "en.b1.helpful-advice-1.g2",
+          "exercise": {
+            "id": "en.b1.helpful-advice-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پیشنهاد با Why don't you، بعد از فاعل شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "Why don't you ___ the shed for a connector?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to check",
+              "b": "checking",
+              "c": "check"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Why don't you check the shed for a connector?",
+            "feedback": {
+              "fa": "در پیشنهاد با Why don't you، بعد از فاعل شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "بعد از Why don't you، افزودن to پیش از check درست نیست.",
+              "b": "checking شکل ing است؛ فعل پس از Why don't you باید ساده باشد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.helpful-advice-1.g3",
+          "exercise": {
+            "id": "en.b1.helpful-advice-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در نتیجهٔ شرطی نوع دوم، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "If I were you, I would ___ the path from the shed to the beds.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "measure",
+              "b": "measured",
+              "c": "to measure"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "If I were you, I would measure the path from the shed to the beds.",
+            "feedback": {
+              "fa": "در نتیجهٔ شرطی نوع دوم، بعد از would شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "measured شکل گذشته است و بعد از would نمی‌آید.",
+              "c": "بعد از would مصدر بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "suggestions-invitations"
         }
       ],
       "generation": "llm",
@@ -326,30 +437,31 @@
       "grammarTips": [
         {
           "noteId": "should-had-better",
-          "tipFa": "should + فعل ساده، ought to + فعل ساده و had better + فعل ساده هستند. فقط ought to می‌گیرد؛ پس از should و had better، to نیاورید.",
+          "tipFa": "در توصیه، بعد از should و had better فعل ساده بدون to می‌آید. پس از ought باید to بیاورید.",
           "examplesFr": [
-            "You should call the office.",
-            "You had better confirm the time."
+            "You should call the hardware shop before we buy a new hose.",
+            "You ought to ask whether they can lend us a longer hose for the weekend.",
+            "You had better replace the washer and test the hose tonight."
           ]
         },
         {
           "noteId": "suggestions-invitations",
-          "tipFa": "برای پیشنهاد از Why don’t you + فعل ساده استفاده کنید؛ don’t پیش از فاعل you می‌آید.",
+          "tipFa": "برای پیشنهاد از Why don’t you و شکل سادهٔ فعل استفاده کنید.",
           "examplesFr": [
-            "Why don’t you check the train times?"
+            "Why don’t you check the shed?"
           ]
         },
         {
           "noteId": "first-second-conditional",
-          "tipFa": "در توصیهٔ فرضی بگویید If I were you, I would + شکل سادهٔ فعل.",
+          "tipFa": "در توصیهٔ فرضی، بعد از If I were you از would و شکل سادهٔ فعل استفاده کنید.",
           "examplesFr": [
-            "If I were you, I would call the office."
+            "If I were you, I would measure the path from the shed to the beds."
           ]
         }
       ],
       "resourceTags": [
         "advice",
-        "b1"
+        "gardening"
       ],
       "study": {
         "canDoFr": [
@@ -389,8 +501,8 @@
     {
       "id": "en.b1.helpful-advice-2",
       "targetLanguage": "en",
-      "titleFr": "A Missed Job Interview",
-      "objectiveFr": "Offer useful advice after a job applicant discovers a scheduling mistake.",
+      "titleFr": "Getting to a Job Interview on Time",
+      "objectiveFr": "Give practical advice when a bus schedule leaves too little time to get to a job interview.",
       "turns": [
         {
           "id": "t1",
@@ -536,7 +648,8 @@
               "b": "او از محل مصاحبه خبر دارد و مسئلهٔ اصلی زمان رسیدن است.",
               "c": "مصاحبه لغو نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-2.q2",
@@ -569,7 +682,8 @@
               "b": "او لغو مصاحبه را پیشنهاد نمی‌کند.",
               "c": "تاکسی فقط به‌عنوان گزینه‌ای پرهزینه مطرح می‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-2.q3",
@@ -602,7 +716,8 @@
               "b": "بسته بودن ایستگاه گفته نشده است.",
               "c": "دفتر روش سفر خاصی درخواست نکرده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-2.q4",
@@ -614,13 +729,13 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Evan: Why don’t you ask your neighbor Luis for a ride to that station?\nNia: He can drive me, and the office just texted that ten fifteen is fine.",
+            "stimulus": "Evan: Why don’t you ask your neighbor Luis for a ride to that station?\n\nNia: He can drive me, and the office just texted that ten fifteen is fine.",
             "prompt": {
               "fr": "How does Luis help Nia?",
               "fa": "لوئیس چگونه به نیا کمک می‌کند؟"
             },
             "options": {
-              "a": "He drives her to the train station.",
+              "a": "He can drive her to the train station.",
               "b": "He changes the interview questions.",
               "c": "He calls the office for her."
             },
@@ -629,13 +744,14 @@
             ],
             "evidence": "He can drive me",
             "feedback": {
-              "fa": "او نیا را تا ایستگاه قطار می‌رساند."
+              "fa": "لوئیس می‌تواند نیا را به ایستگاه قطار برساند."
             },
             "distractorFeedback": {
               "b": "سؤالات مصاحبه را تغییر نمی‌دهد.",
               "c": "نیا خودش با دفتر تماس گرفته است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.helpful-advice-2.q5",
@@ -660,15 +776,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "reply to confirm the new time",
+            "evidence": "You had better reply to confirm the new time, then check your interview notes.",
             "feedback": {
               "fa": "پس از had better فعل ساده می‌آید و to نمی‌گیرد."
             },
             "distractorFeedback": {
-              "b": "پس از had better فعل ساده می‌آید و to نمی‌گیرد.",
-              "c": "پس از should یا ought باید ساختار درست را کامل کنید."
+              "b": "بعد از had better شکل سادهٔ reply می‌آید و to اضافه نمی‌شود.",
+              "c": "بعد از ought باید to بیاید: ought to reply."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "should-had-better"
         },
         {
           "id": "en.b1.helpful-advice-2.q6",
@@ -698,6 +816,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.helpful-advice-2.g1",
+          "exercise": {
+            "id": "en.b1.helpful-advice-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای توصیه با ought، مصدر با to می‌آید."
+            },
+            "stimulus": "You ought ___ the train times before you leave.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "check",
+              "b": "to check",
+              "c": "checking"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You ought to check the train times before you leave.",
+            "feedback": {
+              "fa": "برای توصیه با ought، مصدر با to می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "ought برای توصیه به to پیش از check نیاز دارد.",
+              "c": "checking شکل ing است و با ought ساخت توصیه را کامل نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-had-better"
+        },
+        {
+          "id": "en.b1.helpful-advice-2.g2",
+          "exercise": {
+            "id": "en.b1.helpful-advice-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پیشنهاد با Why don't you، don't پیش از فاعل و فعل ساده بعد از فاعل می‌آید."
+            },
+            "stimulus": "___ ask Luis for a ride to the station?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "Why you don't",
+              "b": "Why don't you to",
+              "c": "Why don't you"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Why don't you ask Luis for a ride to the station?",
+            "feedback": {
+              "fa": "در پیشنهاد با Why don't you، don't پیش از فاعل و فعل ساده بعد از فاعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در این پرسش، don't پیش از you می‌آید.",
+              "b": "پس از Why don't you فعل ask بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.helpful-advice-2.g3",
+          "exercise": {
+            "id": "en.b1.helpful-advice-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در توصیهٔ فرضی با If I were you، نتیجه با would و فعل ساده می‌آید."
+            },
+            "stimulus": "If I were you, I ___ leave a short message.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "would",
+              "b": "am",
+              "c": "had"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "If I were you, I would leave a short message.",
+            "feedback": {
+              "fa": "در توصیهٔ فرضی با If I were you، نتیجه با would و فعل ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "am نمی‌تواند مستقیم پیش از leave بیاید و نتیجهٔ فرضی بسازد.",
+              "c": "had برای ساخت زمان کامل به قسمت سوم فعل نیاز دارد و نتیجهٔ فرضی نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "suggestions-invitations"
         }
       ],
       "generation": "llm",
@@ -714,30 +937,32 @@
       "grammarTips": [
         {
           "noteId": "should-had-better",
-          "tipFa": "should + فعل ساده، ought to + فعل ساده و had better + فعل ساده هستند. فقط ought to می‌گیرد؛ پس از should و had better، to نیاورید.",
+          "tipFa": "برای توصیه، پس از should یا had better شکل سادهٔ فعل می‌آید؛ در ساخت ought to، واژهٔ to لازم است.",
           "examplesFr": [
-            "You should call the office.",
-            "You had better confirm the time."
+            "You should call the office now and explain the bus schedule honestly.",
+            "You ought to check the train times too; there may be an earlier one.",
+            "You had better reply to confirm the new time, then check your interview notes."
           ]
         },
         {
           "noteId": "suggestions-invitations",
-          "tipFa": "برای پیشنهاد از Why don’t you + فعل ساده استفاده کنید؛ don’t پیش از فاعل you می‌آید.",
+          "tipFa": "در پیشنهاد با Why don’t you، واژهٔ don’t پیش از you و فعل ساده بعد از آن می‌آید.",
           "examplesFr": [
-            "Why don’t you check the train times?"
+            "Why don’t you ask your neighbor Luis for a ride to that station?"
           ]
         },
         {
           "noteId": "first-second-conditional",
-          "tipFa": "در توصیهٔ فرضی بگویید If I were you, I would + شکل سادهٔ فعل.",
+          "tipFa": "با If I were you می‌توان توصیه را در قالب یک موقعیت فرضی بیان کرد. در بخش نتیجه، would با شکل سادهٔ فعل می‌آید.",
           "examplesFr": [
-            "If I were you, I would call the office."
+            "If I were you, I would leave a short message and ask whether they can start ten minutes later."
           ]
         }
       ],
       "resourceTags": [
         "advice",
-        "b1"
+        "job-interview",
+        "transport"
       ],
       "study": {
         "canDoFr": [

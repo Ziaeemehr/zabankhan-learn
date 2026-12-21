@@ -157,24 +157,24 @@
             },
             "stimulus": "How ___ oil do we need?",
             "prompt": {
-              "fr": "Choose the word that completes the question.",
-              "fa": "واژه‌ای را انتخاب کنید که پرسش را کامل می‌کند."
+              "fr": "Complete Adam’s question from the dialogue.",
+              "fa": "پرسش آدم را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "many",
-              "b": "few",
+              "b": "little",
               "c": "much"
             },
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "oil do we need?",
+            "evidence": "How much oil do we need?",
             "feedback": {
-              "fa": "روغن را در این پرسش با مقدارش می‌سنجیم."
+              "fa": "برای پرسیدن مقدار روغن که غیرقابل‌شمارش است، از how much استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "a": "این شکل پرسش برای شمردن چیزهاست. برای روغن مقدار را می‌پرسیم.",
-              "b": "پرسش دربارهٔ مقدار روغن است. روغن را در اینجا دانه‌دانه نمی‌شماریم."
+              "a": "how many برای پرسیدن تعداد اسم‌های جمعِ قابل‌شمارش است.",
+              "b": "how little روی کم بودن مقدار تأکید دارد؛ در گفت‌وگو آدم فقط مقدار لازم را با how much می‌پرسد."
             }
           }
         },
@@ -192,10 +192,115 @@
               "do"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.recipe-shopping.g1",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "تعداد کم با a few"
+            },
+            "stimulus": "We need six tomatoes, but we have only ___.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "a few",
+              "b": "a little",
+              "c": "much"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We need six tomatoes, but we have only a few.",
+            "feedback": {
+              "fa": "برای تعداد کمِ اسم جمع قابل‌شمارش از a few استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "a little برای مقدار کمِ اسم غیرقابل‌شمارش است و گوجه‌ها قابل‌شمارش‌اند.",
+              "c": "much با اسم غیرقابل‌شمارش می‌آید و گوجه‌ها قابل‌شمارش‌اند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
+        },
+        {
+          "id": "en.a2.recipe-shopping.g2",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش دربارهٔ تعداد"
+            },
+            "stimulus": "How ___ tomatoes do we need?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "much",
+              "b": "any",
+              "c": "many"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "How many tomatoes do we need?",
+            "feedback": {
+              "fa": "برای پرسیدن تعداد گوجه‌های قابل‌شمارش از how many استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "how much برای مقدارِ اسم غیرقابل‌شمارش است.",
+              "b": "any با how سؤالِ تعداد نمی‌سازد و اینجا به many نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "much-many-a-lot-of"
+        },
+        {
+          "id": "en.a2.recipe-shopping.g3",
+          "exercise": {
+            "id": "en.a2.recipe-shopping.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش دربارهٔ مقدار"
+            },
+            "stimulus": "How ___ oil do we need?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "several",
+              "b": "much",
+              "c": "many"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "How much oil do we need?",
+            "feedback": {
+              "fa": "برای پرسیدن مقدار روغن که غیرقابل‌شمارش است از how much استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "several برای چند چیزِ قابل‌شمارش به کار می‌رود؛ برای پرسیدن مقدار روغن از how much استفاده می‌کنیم.",
+              "c": "how many برای تعداد اسم‌های جمعِ قابل‌شمارش است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "much-many-a-lot-of"
         }
       ],
       "generation": "llm",
@@ -435,13 +540,13 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "just",
+            "evidence": "Yes, just a little, please.",
             "feedback": {
-              "fa": "میا مقدار کمی سالاد می‌خواهد."
+              "fa": "در اینجا سالاد را به‌صورت مقدار بیان می‌کنیم و a little یعنی «کمی»."
             },
             "distractorFeedback": {
-              "a": "این عبارت برای تعداد کم است. میا کمی سالاد می‌خواهد.",
-              "c": "این واژه برای تعداد زیاد است. میا کمی سالاد می‌خواهد."
+              "a": "a few برای تعداد کمِ چیزهای قابل‌شمارش است؛ میا مقدار کمی سالاد می‌خواهد.",
+              "c": "many تعداد زیاد را نشان می‌دهد؛ میا مقدار کمی سالاد می‌خواهد."
             }
           }
         },
@@ -459,10 +564,115 @@
               "have"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.at-the-restaurant.g1",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "any در جملهٔ منفی"
+            },
+            "stimulus": "We do not have ___ apple juice.",
+            "prompt": {
+              "fr": "Complete the sentence. Say there is none.",
+              "fa": "جمله را کامل کنید. بگویید اصلاً آب سیب موجود نیست."
+            },
+            "options": {
+              "a": "many",
+              "b": "a",
+              "c": "any"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We do not have any apple juice.",
+            "feedback": {
+              "fa": "برای گفتن اینکه اصلاً آب سیب نداریم، در جملهٔ منفی any می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "many برای اسم جمعِ قابل‌شمارش است؛ apple juice در این جمله غیرقابل‌شمارش است و در جملهٔ منفی با any می‌آید.",
+              "b": "آب سیب در اینجا اسم غیرقابل‌شمارش است و a نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "some-any"
+        },
+        {
+          "id": "en.a2.at-the-restaurant.g2",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم غیرقابل‌شمارش بعد از واحد اندازه‌گیری"
+            },
+            "stimulus": "A glass of ___, please.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "a waters",
+              "b": "water",
+              "c": "a water"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "A glass of water, please.",
+            "feedback": {
+              "fa": "water در این سفارش غیرقابل‌شمارش است و glass واحد آن را نشان می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "پس از a glass of، نام نوشیدنی را به‌صورت غیرقابل‌شمارش می‌آوریم؛ عبارت a waters هم حرف تعریف مفرد و هم نشانهٔ جمع دارد.",
+              "c": "در عبارت a glass of water، خود water به a نیاز ندارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
+        },
+        {
+          "id": "en.a2.at-the-restaurant.g3",
+          "exercise": {
+            "id": "en.a2.at-the-restaurant.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم قابل‌شمارش پس از two"
+            },
+            "stimulus": "Two ___ of water, please.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "glasses",
+              "b": "glass",
+              "c": "a glass"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Two glasses of water, please.",
+            "feedback": {
+              "fa": "برای سفارش دو لیوان، بعد از two جمع glass یعنی glasses می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "glass مفرد است و two glasses یعنی «دو لیوان».",
+              "c": "a glass یک لیوان است؛ برای دو لیوان، a را حذف می‌کنیم و glasses می‌گوییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
         }
       ],
       "generation": "llm",

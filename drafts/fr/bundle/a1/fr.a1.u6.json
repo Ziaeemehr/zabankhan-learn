@@ -1,0 +1,1328 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a1.loisirs.1",
+      "targetLanguage": "fr",
+      "titleFr": "Qu’est-ce que tu aimes ?",
+      "objectiveFr": "Dire ce que l’on aime faire pendant son temps libre.",
+      "turns": [
+        {
+          "id": "loisirs1_1",
+          "speaker": "Maya",
+          "french": "Après les cours, tu fais quoi ?",
+          "persian": "بعد از کلاس چه کار می‌کنی؟"
+        },
+        {
+          "id": "loisirs1_2",
+          "speaker": "Éli",
+          "french": "J’aime dessiner dans mon carnet.",
+          "persian": "دوست دارم در دفترم نقاشی بکشم."
+        },
+        {
+          "id": "loisirs1_3",
+          "speaker": "Maya",
+          "french": "Tu dessines souvent ?",
+          "persian": "زیاد نقاشی می‌کشی؟"
+        },
+        {
+          "id": "loisirs1_4",
+          "speaker": "Éli",
+          "french": "Oui, et j’écoute aussi des chansons.",
+          "persian": "بله، آهنگ هم گوش می‌دهم."
+        },
+        {
+          "id": "loisirs1_5",
+          "speaker": "Maya",
+          "french": "Moi, je préfère cuisiner avec ma mère.",
+          "persian": "من ترجیح می‌دهم با مادرم آشپزی کنم."
+        },
+        {
+          "id": "loisirs1_6",
+          "speaker": "Éli",
+          "french": "C’est sympa ! Tu aimes faire des gâteaux ?",
+          "persian": "چه خوب! شیرینی‌پزی را دوست داری؟"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "dessiner",
+          "persian": "نقاشی کشیدن"
+        },
+        {
+          "french": "un carnet",
+          "persian": "دفتر"
+        },
+        {
+          "french": "écouter",
+          "persian": "گوش دادن"
+        },
+        {
+          "french": "une chanson",
+          "persian": "آهنگ"
+        },
+        {
+          "french": "préférer",
+          "persian": "ترجیح دادن"
+        }
+      ],
+      "usageNoteFa": "برای گفتن علاقه از «aimer + مصدر» و برای بیان ترجیح از «préférer + مصدر» استفاده می‌کنیم.",
+      "questions": [
+        {
+          "id": "fr.a1.loisirs.1.q1",
+          "exercise": {
+            "id": "fr.a1.loisirs.1.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’aime dessiner dans mon carnet.",
+            "prompt": {
+              "fa": "الی می‌گوید چه کاری را دوست دارد؟",
+              "fr": "Qu’est-ce qu’Éli dit aimer faire ?"
+            },
+            "options": {
+              "o1": "Dessiner",
+              "o2": "Écouter des chansons"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "dessiner dans mon carnet",
+            "feedback": {
+              "fa": "در گفت‌وگو، الی می‌گوید که دوست دارد در دفترش نقاشی بکشد."
+            },
+            "distractorFeedback": {
+              "o2": "الی می‌گوید آهنگ هم گوش می‌دهد؛ کاری که می‌گوید دوست دارد، نقاشی است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.1.q2",
+          "exercise": {
+            "id": "fr.a1.loisirs.1.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, et j’écoute aussi des chansons.",
+            "prompt": {
+              "fa": "الی در کنار نقاشی چه کار دیگری می‌کند؟",
+              "fr": "Qu’est-ce qu’Éli fait aussi ?"
+            },
+            "options": {
+              "o2": "Il écoute des chansons",
+              "o1": "Il cuisine"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "j’écoute aussi des chansons",
+            "feedback": {
+              "fa": "الی می‌گوید علاوه بر نقاشی، به آهنگ هم گوش می‌دهد."
+            },
+            "distractorFeedback": {
+              "o1": "آشپزی را مایا ترجیح می‌دهد؛ الی در این جمله از گوش‌دادن به آهنگ می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.1.q3",
+          "exercise": {
+            "id": "fr.a1.loisirs.1.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "C’est sympa ! Tu ___ faire des gâteaux ? (aimer)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "aimes",
+              "b": "aime",
+              "c": "aimez"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "C’est sympa ! Tu aimes faire des gâteaux ?",
+            "feedback": {
+              "fa": "«aimer» با «tu» در زمان حال به صورت «aimes» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«aime» شکل فعل با «je» یا «il/elle» است؛ «tu» به «aimes» نیاز دارد.",
+              "c": "«aimez» شکل فعل با «vous» است؛ اینجا فاعل «tu» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a1.loisirs.1.q4",
+          "reorder": {
+            "id": "fr.a1.loisirs.1.q4",
+            "sentence": "Moi, je préfère cuisiner avec ma mère.",
+            "tokens": [
+              "cuisiner",
+              "ma",
+              "préfère",
+              "Moi,",
+              "avec",
+              "mère.",
+              "je"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ درست ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.1.g1",
+          "exercise": {
+            "id": "fr.a1.loisirs.1.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "J’___ dessiner dans mon carnet. (aimer)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "aiment",
+              "b": "aime",
+              "c": "aimes"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’aime dessiner dans mon carnet.",
+            "feedback": {
+              "fa": "در زمان حال، «j’» با شکل «aime» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«aiment» شکل فعل با «ils/elles» است؛ اینجا فاعل «j’» است.",
+              "c": "«aimes» شکل فعل با «tu» است؛ با «j’» می‌گوییم «j’aime»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a1.loisirs.1.g2",
+          "exercise": {
+            "id": "fr.a1.loisirs.1.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "Je ___ cuisiner avec ma mère. (préférer)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "préfères",
+              "b": "préférez",
+              "c": "préfère"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Je préfère cuisiner avec ma mère.",
+            "feedback": {
+              "fa": "با «je» در زمان حال می‌گوییم «je préfère»."
+            },
+            "distractorFeedback": {
+              "a": "«préfères» شکل فعل با «tu» است؛ اینجا فاعل «je» است.",
+              "b": "«préférez» شکل فعل با «vous» است؛ با «je» می‌گوییم «je préfère»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u6",
+      "order": 1,
+      "grammarNoteIds": [
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "tipFa": "در زمان حال با «je» می‌گوییم «j’aime» و «je préfère»؛ با «tu» می‌گوییم «tu aimes».",
+          "examplesFr": [
+            "J’aime dessiner dans mon carnet.",
+            "Moi, je préfère cuisiner avec ma mère.",
+            "C’est sympa ! Tu aimes faire des gâteaux ?"
+          ],
+          "noteId": "present"
+        }
+      ],
+      "cover": "images/unit-6/lessonimg_loisirs_1.webp",
+      "resourceTags": [
+        "loisirs",
+        "ecole"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux dire quelles activités j’aime et demander les préférences d’une autre personne."
+        ],
+        "goals": [
+          "express_likes",
+          "name_free_time_activities",
+          "ask_about_preferences"
+        ],
+        "reviewOf": [
+          "fr.a1.weekend",
+          "fr.a1.semaine"
+        ],
+        "production": {
+          "promptFr": "Faites connaissance avec un camarade. Dites deux activités que vous aimez ou préférez et demandez-lui ce qu’il aime faire.",
+          "promptFa": "با همکلاسی تازه‌ای آشنا می‌شوید. دو فعالیت موردعلاقه‌تان را بگویید و بپرسید او چه کاری دوست دارد انجام دهد.",
+          "sampleAnswer": "J’aime lire et écouter de la musique. Je préfère cuisiner le week-end. Et toi, qu’est-ce que tu aimes faire ?",
+          "checklistFr": [
+            "Exprimez deux goûts avec « j’aime » ou « je préfère ».",
+            "Nommez des activités avec un infinitif.",
+            "Posez une question au camarade."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "loisirs1_1",
+            "loisirs1_2",
+            "loisirs1_3",
+            "loisirs1_4",
+            "loisirs1_5",
+            "loisirs1_6"
+          ],
+          "promptFr": "Quelle activité Éli aime-t-il faire avec son carnet ?",
+          "options": {
+            "a": "Cuisiner",
+            "b": "Nager",
+            "c": "Dessiner"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.loisirs.2",
+      "targetLanguage": "fr",
+      "titleFr": "Le week-end",
+      "objectiveFr": "Parler de ses activités du week-end.",
+      "turns": [
+        {
+          "id": "loisirs2_1",
+          "speaker": "Inès",
+          "french": "Samedi matin, tu as du temps ?",
+          "persian": "صبح شنبه وقت داری؟"
+        },
+        {
+          "id": "loisirs2_2",
+          "speaker": "Nabil",
+          "french": "Oui, je vais au marché avec mon cousin.",
+          "persian": "بله، با پسرعمویم به بازار می‌روم."
+        },
+        {
+          "id": "loisirs2_3",
+          "speaker": "Inès",
+          "french": "Et l’après-midi ?",
+          "persian": "بعدازظهر چطور؟"
+        },
+        {
+          "id": "loisirs2_4",
+          "speaker": "Nabil",
+          "french": "Je reste chez moi et je lis un magazine.",
+          "persian": "خانه می‌مانم و مجله می‌خوانم."
+        },
+        {
+          "id": "loisirs2_5",
+          "speaker": "Inès",
+          "french": "Dimanche, tu sors aussi ?",
+          "persian": "یکشنبه هم بیرون می‌روی؟"
+        },
+        {
+          "id": "loisirs2_6",
+          "speaker": "Nabil",
+          "french": "Non, je prépare le déjeuner avec ma sœur.",
+          "persian": "نه، با خواهرم ناهار آماده می‌کنم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "le week-end",
+          "persian": "آخر هفته"
+        },
+        {
+          "french": "un cousin",
+          "persian": "پسرعمو / پسرخاله"
+        },
+        {
+          "french": "rester",
+          "persian": "ماندن"
+        },
+        {
+          "french": "chez moi",
+          "persian": "خانهٔ من"
+        },
+        {
+          "french": "préparer",
+          "persian": "آماده کردن"
+        },
+        {
+          "french": "magazine",
+          "persian": "مجله"
+        },
+        {
+          "french": "matin",
+          "persian": "صبح"
+        },
+        {
+          "french": "déjeuner",
+          "persian": "ناهار"
+        }
+      ],
+      "usageNoteFa": "برای ترتیب زمانی می‌توان «samedi matin» و «l’après-midi» را به کار برد؛ «chez moi» یعنی در خانهٔ خودم.",
+      "questions": [
+        {
+          "id": "fr.a1.loisirs.2.q1",
+          "exercise": {
+            "id": "fr.a1.loisirs.2.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Je reste chez moi et je lis un magazine.",
+            "prompt": {
+              "fa": "نبیل بعدازظهر کجا می‌ماند؟",
+              "fr": "Où reste Nabil l’après-midi ?"
+            },
+            "options": {
+              "o2": "Chez lui",
+              "o1": "À la bibliothèque"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "chez moi",
+            "feedback": {
+              "fa": "نبیل می‌گوید بعدازظهر در خانه می‌ماند و مجله می‌خواند."
+            },
+            "distractorFeedback": {
+              "o1": "کتابخانه در گفت‌وگو نیامده؛ نبیل می‌گوید در خانه می‌ماند."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.2.q2",
+          "exercise": {
+            "id": "fr.a1.loisirs.2.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, je prépare le déjeuner avec ma sœur.",
+            "prompt": {
+              "fa": "نبیل یکشنبه چه کار می‌کند؟",
+              "fr": "Que fait Nabil dimanche ?"
+            },
+            "options": {
+              "o2": "Il prépare le déjeuner",
+              "o1": "Il lit un magazine"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "prépare le déjeuner",
+            "feedback": {
+              "fa": "نبیل می‌گوید یکشنبه با خواهرش ناهار آماده می‌کند."
+            },
+            "distractorFeedback": {
+              "o1": "مجله‌خواندن برنامهٔ بعدازظهر شنبه است؛ این جمله دربارهٔ آماده‌کردن ناهار در یکشنبه است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.2.q3",
+          "exercise": {
+            "id": "fr.a1.loisirs.2.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Oui, je vais ___ marché avec mon cousin.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "aux",
+              "b": "au",
+              "c": "à la"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Oui, je vais au marché avec mon cousin.",
+            "feedback": {
+              "fa": "برای بیان مقصد «le marché»، «à» و «le» به «au» تبدیل می‌شوند."
+            },
+            "distractorFeedback": {
+              "a": "«aux» از «à» و «les» ساخته می‌شود و «marché» مفرد است.",
+              "c": "«à la» برای اسم مؤنث است و «marché» مذکر است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a1.loisirs.2.q4",
+          "reorder": {
+            "id": "fr.a1.loisirs.2.q4",
+            "sentence": "Je reste chez moi et je lis un magazine.",
+            "tokens": [
+              "magazine.",
+              "chez",
+              "Je",
+              "lis",
+              "moi",
+              "et",
+              "un",
+              "je",
+              "reste"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ درست ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.2.g1",
+          "exercise": {
+            "id": "fr.a1.loisirs.2.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Nous allons ___ piscine samedi matin.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "à la",
+              "b": "au",
+              "c": "aux"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nous allons à la piscine samedi matin.",
+            "feedback": {
+              "fa": "چون «piscine» مؤنث مفرد است، برای بیان مقصد می‌گوییم «à la piscine»."
+            },
+            "distractorFeedback": {
+              "b": "«au» از «à + le» ساخته می‌شود؛ «piscine» مؤنث است و «la» می‌گیرد.",
+              "c": "«aux» از «à + les» ساخته می‌شود؛ «piscine» اینجا مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a1.loisirs.2.g2",
+          "exercise": {
+            "id": "fr.a1.loisirs.2.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Je reste ___ moi et je lis un magazine.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "dans",
+              "b": "chez",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je reste chez moi et je lis un magazine.",
+            "feedback": {
+              "fa": "برای گفتن «در خانهٔ خودم» از «chez moi» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«dans» درون یک مکان را نشان می‌دهد؛ برای گفتن «در خانه‌ام» می‌گوییم «chez moi».",
+              "c": "«au» پیش از اسم مکان مذکر می‌آید و «moi» ضمیر است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u6",
+      "order": 2,
+      "grammarNoteIds": [
+        "prepositions-de-lieu"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "prepositions-de-lieu",
+          "tipFa": "برای مقصد «le marché»، «à + le» به «au» تبدیل می‌شود. برای گفتن «در خانهٔ خودم» از «chez moi» استفاده می‌کنیم.",
+          "examplesFr": [
+            "Oui, je vais au marché avec mon cousin.",
+            "Je reste chez moi et je lis un magazine."
+          ]
+        }
+      ],
+      "cover": "images/unit-6/lessonimg_loisirs_2.webp",
+      "resourceTags": [
+        "loisirs",
+        "journee"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux raconter quelques activités du week-end et dire où elles se passent."
+        ],
+        "goals": [
+          "describe_weekend_activities",
+          "understand_sequence_time",
+          "describe_location"
+        ],
+        "reviewOf": [
+          "fr.a1.weekend",
+          "fr.a1.market"
+        ],
+        "production": {
+          "promptFr": "Racontez à un ami votre samedi : dites où vous allez le matin, ce que vous faites l’après-midi et ce que vous préparez le dimanche.",
+          "promptFa": "شنبه‌تان را برای دوستی تعریف کنید: صبح کجا می‌روید، بعدازظهر چه می‌کنید و یکشنبه چه چیزی آماده می‌کنید.",
+          "sampleAnswer": "Samedi matin, je vais au marché avec ma sœur. L’après-midi, je lis chez moi. Dimanche, je prépare le déjeuner.",
+          "checklistFr": [
+            "Situez au moins deux activités dans le temps.",
+            "Mentionnez un lieu.",
+            "Employez un verbe d’activité adapté."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "loisirs2_1",
+            "loisirs2_2",
+            "loisirs2_3",
+            "loisirs2_4"
+          ],
+          "promptFr": "Où Nabil reste-t-il le samedi après-midi ?",
+          "options": {
+            "a": "Chez lui",
+            "b": "Au marché",
+            "c": "À l’école"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.loisirs.3",
+      "targetLanguage": "fr",
+      "titleFr": "Une invitation",
+      "objectiveFr": "Inviter quelqu’un et répondre à une invitation.",
+      "turns": [
+        {
+          "id": "loisirs3_1",
+          "speaker": "Lina",
+          "french": "Tu es libre vendredi soir ?",
+          "persian": "جمعه‌شب آزادی؟"
+        },
+        {
+          "id": "loisirs3_2",
+          "speaker": "Tom",
+          "french": "Oui, pourquoi ?",
+          "persian": "بله، چطور؟"
+        },
+        {
+          "id": "loisirs3_3",
+          "speaker": "Lina",
+          "french": "Je fais une petite fête chez moi. Tu viens ?",
+          "persian": "یک مهمانی کوچک در خانه‌ام می‌گیرم. می‌آیی؟"
+        },
+        {
+          "id": "loisirs3_4",
+          "speaker": "Tom",
+          "french": "Avec plaisir ! À quelle heure ?",
+          "persian": "با کمال میل! ساعت چند؟"
+        },
+        {
+          "id": "loisirs3_5",
+          "speaker": "Lina",
+          "french": "Vers sept heures. Apporte un jeu si tu veux.",
+          "persian": "حدود ساعت هفت. اگر خواستی یک بازی بیاور."
+        },
+        {
+          "id": "loisirs3_6",
+          "speaker": "Tom",
+          "french": "D’accord, j’apporte mon jeu de cartes.",
+          "persian": "باشه، ورق‌بازی‌ام را می‌آورم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "être libre",
+          "persian": "آزاد بودن"
+        },
+        {
+          "french": "une fête",
+          "persian": "مهمانی"
+        },
+        {
+          "french": "avec plaisir",
+          "persian": "با کمال میل"
+        },
+        {
+          "french": "apporter",
+          "persian": "آوردن"
+        },
+        {
+          "french": "un jeu de cartes",
+          "persian": "ورق‌بازی"
+        },
+        {
+          "french": "vendredi",
+          "persian": "جمعه"
+        },
+        {
+          "french": "soir",
+          "persian": "عصر"
+        },
+        {
+          "french": "pourquoi",
+          "persian": "چرا"
+        }
+      ],
+      "usageNoteFa": "برای پذیرفتن دعوت می‌توان گفت «Avec plaisir !» و برای پیشنهاد، «si tu veux» یعنی اگر خواستی.",
+      "questions": [
+        {
+          "id": "fr.a1.loisirs.3.q1",
+          "exercise": {
+            "id": "fr.a1.loisirs.3.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Je fais une petite fête chez moi. Tu viens ?",
+            "prompt": {
+              "fa": "لینا کجا مهمانی می‌گیرد؟",
+              "fr": "Où Lina organise-t-elle sa fête ?"
+            },
+            "options": {
+              "o2": "Chez elle",
+              "o1": "Au restaurant"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "chez moi",
+            "feedback": {
+              "fa": "لینا می‌گوید مهمانی کوچک را در خانهٔ خودش برگزار می‌کند."
+            },
+            "distractorFeedback": {
+              "o1": "رستوران در گفت‌وگو نام برده نشده؛ لینا می‌گوید مهمانی را در خانهٔ خودش می‌گیرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.3.q2",
+          "exercise": {
+            "id": "fr.a1.loisirs.3.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "D’accord, j’apporte mon jeu de cartes.",
+            "prompt": {
+              "fa": "تام چه چیزی می‌آورد؟",
+              "fr": "Qu’est-ce que Tom apporte ?"
+            },
+            "options": {
+              "o1": "Un jeu de cartes",
+              "o2": "Un gâteau"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "mon jeu de cartes",
+            "feedback": {
+              "fa": "تام می‌گوید یک دست ورق می‌آورد."
+            },
+            "distractorFeedback": {
+              "o2": "تام می‌گوید ورق می‌آورد؛ از کیک حرفی نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.3.q3",
+          "exercise": {
+            "id": "fr.a1.loisirs.3.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "— À quelle heure ? — Vers sept ___.",
+            "prompt": {
+              "fr": "Complète la réponse.",
+              "fa": "پاسخ را کامل کنید."
+            },
+            "options": {
+              "a": "heure",
+              "b": "heureux",
+              "c": "heures"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "— À quelle heure ? — Vers sept heures.",
+            "feedback": {
+              "fa": "پس از عدد «sept»، اسم «heure» به صورت جمع «heures» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«heure» مفرد است و پس از «sept» باید جمع باشد.",
+              "b": "«heureux» صفت است و برای گفتن ساعت باید از اسم «heure» در شکل جمع استفاده کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a1.loisirs.3.q4",
+          "reorder": {
+            "id": "fr.a1.loisirs.3.q4",
+            "sentence": "D’accord, j’apporte mon jeu de cartes.",
+            "tokens": [
+              "mon",
+              "D’accord,",
+              "cartes.",
+              "jeu",
+              "j’apporte",
+              "de"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ درست ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.3.g1",
+          "exercise": {
+            "id": "fr.a1.loisirs.3.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "— Vers sept heures. — ___ ?",
+            "prompt": {
+              "fr": "Complète la question.",
+              "fa": "پرسش را کامل کنید."
+            },
+            "options": {
+              "a": "Quel jour",
+              "b": "Où",
+              "c": "À quelle heure"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "— Vers sept heures. — À quelle heure ?",
+            "feedback": {
+              "fa": "برای پرسیدن ساعت جشن از «À quelle heure» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Quel jour» برای پرسیدن روز است و جواب اینجا ساعت است.",
+              "b": "«Où» برای پرسیدن مکان است و جواب اینجا زمان است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a1.loisirs.3.g2",
+          "exercise": {
+            "id": "fr.a1.loisirs.3.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "À ___ heure est la fête ?",
+            "prompt": {
+              "fr": "Complète la question.",
+              "fa": "پرسش را کامل کنید."
+            },
+            "options": {
+              "a": "quelle",
+              "b": "quel",
+              "c": "quelles"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "À quelle heure est la fête ?",
+            "feedback": {
+              "fa": "«heure» مؤنث مفرد است و صفت پرسشی آن «quelle» است."
+            },
+            "distractorFeedback": {
+              "b": "«quel» شکل مذکر مفرد است.",
+              "c": "«quelles» شکل مؤنث جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u6",
+      "order": 3,
+      "grammarNoteIds": [
+        "interrogation",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن ساعت از عبارت «À quelle heure ?» استفاده می‌کنیم.",
+          "examplesFr": [
+            "Avec plaisir ! À quelle heure ?"
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "«vers» پیش از ساعت، زمان تقریبی را نشان می‌دهد؛ پس از «sept» هم «heures» جمع است.",
+          "examplesFr": [
+            "Vers sept heures."
+          ]
+        }
+      ],
+      "cover": "images/unit-6/lessonimg_loisirs_3.webp",
+      "resourceTags": [
+        "loisirs",
+        "rendez-vous"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux inviter quelqu’un et répondre à une invitation simple."
+        ],
+        "goals": [
+          "invite_someone",
+          "accept_invitation",
+          "understand_time_and_item_request"
+        ],
+        "reviewOf": [
+          "fr.a1.meeting",
+          "fr.a1.weekend"
+        ],
+        "production": {
+          "promptFr": "Invitez un ami à dîner vendredi chez vous. Précisez l’heure et répondez à sa question sur ce qu’il peut apporter.",
+          "promptFa": "دوستی را برای شام جمعه به خانه‌تان دعوت کنید. ساعت را مشخص کنید و به پرسش او دربارهٔ چیزی که می‌تواند بیاورد پاسخ دهید.",
+          "sampleAnswer": "Tu es libre vendredi soir ? Je fais un dîner chez moi vers huit heures. Tu peux apporter une boisson si tu veux.",
+          "checklistFr": [
+            "Posez une question pour inviter.",
+            "Indiquez un jour et une heure.",
+            "Répondez ou formulez une demande polie concernant un objet à apporter."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "loisirs3_1",
+            "loisirs3_2",
+            "loisirs3_3",
+            "loisirs3_4",
+            "loisirs3_5",
+            "loisirs3_6"
+          ],
+          "promptFr": "À quelle heure Lina propose-t-elle de commencer la fête ?",
+          "options": {
+            "a": "Vers huit heures",
+            "b": "Vers sept heures",
+            "c": "À midi"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.loisirs.4",
+      "targetLanguage": "fr",
+      "titleFr": "Le sport et la musique",
+      "objectiveFr": "Dire où l’on fait du sport et quelle musique on écoute.",
+      "turns": [
+        {
+          "id": "loisirs4_1",
+          "speaker": "Zoé",
+          "french": "Tu fais du sport cette année ?",
+          "persian": "امسال ورزش می‌کنی؟"
+        },
+        {
+          "id": "loisirs4_2",
+          "speaker": "Amir",
+          "french": "Je nage le jeudi à la piscine municipale.",
+          "persian": "پنجشنبه‌ها در استخر شهرداری شنا می‌کنم."
+        },
+        {
+          "id": "loisirs4_3",
+          "speaker": "Zoé",
+          "french": "Tu vas à la piscine avec quelqu’un ?",
+          "persian": "با کسی به آنجا می‌روی؟"
+        },
+        {
+          "id": "loisirs4_4",
+          "speaker": "Amir",
+          "french": "Oui, mon voisin Hugo vient avec moi.",
+          "persian": "بله، همسایه‌ام اوگو با من می‌آید."
+        },
+        {
+          "id": "loisirs4_5",
+          "speaker": "Zoé",
+          "french": "Après, tu écoutes de la musique ?",
+          "persian": "بعدش موسیقی گوش می‌دهی؟"
+        },
+        {
+          "id": "loisirs4_6",
+          "speaker": "Amir",
+          "french": "Oui, j’aime le jazz calme dans le bus.",
+          "persian": "بله، در اتوبوس موسیقی جاز آرام را دوست دارم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "nager",
+          "persian": "شنا کردن"
+        },
+        {
+          "french": "une piscine",
+          "persian": "استخر"
+        },
+        {
+          "french": "municipal / municipale",
+          "persian": "شهری"
+        },
+        {
+          "french": "un voisin",
+          "persian": "همسایه"
+        },
+        {
+          "french": "le jazz",
+          "persian": "جاز"
+        },
+        {
+          "french": "sport",
+          "persian": "ورزش"
+        },
+        {
+          "french": "musique",
+          "persian": "موسیقی"
+        },
+        {
+          "french": "jeudi",
+          "persian": "پنجشنبه"
+        }
+      ],
+      "usageNoteFa": "برای رشته‌های ورزشی معمولاً از «faire du / de la» استفاده می‌شود؛ برای شنا فعل «nager» نیز رایج است.",
+      "questions": [
+        {
+          "id": "fr.a1.loisirs.4.q1",
+          "exercise": {
+            "id": "fr.a1.loisirs.4.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Je nage le jeudi à la piscine municipale.",
+            "prompt": {
+              "fa": "امیر پنجشنبه کجا شنا می‌کند؟",
+              "fr": "Où Amir nage-t-il le jeudi ?"
+            },
+            "options": {
+              "o2": "À la piscine municipale",
+              "o1": "Dans la mer"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "à la piscine municipale",
+            "feedback": {
+              "fa": "امیر می‌گوید پنجشنبه در استخر شهرداری شنا می‌کند."
+            },
+            "distractorFeedback": {
+              "o1": "امیر می‌گوید پنجشنبه در استخر شهرداری شنا می‌کند؛ از شناکردن در دریا نامی نمی‌برد."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.4.q2",
+          "exercise": {
+            "id": "fr.a1.loisirs.4.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, j’aime le jazz calme dans le bus.",
+            "prompt": {
+              "fa": "امیر در اتوبوس چه موسیقی‌ای دوست دارد؟",
+              "fr": "Quelle musique Amir aime-t-il écouter dans le bus ?"
+            },
+            "options": {
+              "o1": "Du jazz calme",
+              "o2": "Du rock"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "le jazz calme",
+            "feedback": {
+              "fa": "امیر می‌گوید در اتوبوس جاز آرام را دوست دارد."
+            },
+            "distractorFeedback": {
+              "o2": "راک در گفت‌وگو نام برده نشده؛ امیر از جاز آرام می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.4.q3",
+          "exercise": {
+            "id": "fr.a1.loisirs.4.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "Tu fais ___ sport cette année ?",
+            "prompt": {
+              "fr": "Complète pour parler de sport en général.",
+              "fa": "جمله را برای صحبت دربارهٔ ورزش به‌طور کلی کامل کنید."
+            },
+            "options": {
+              "a": "du",
+              "b": "le",
+              "c": "de la"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu fais du sport cette année ?",
+            "feedback": {
+              "fa": "در «faire du sport»، «du» حرف تعریف جزئیِ اسم مذکر «sport» است."
+            },
+            "distractorFeedback": {
+              "b": "«le» به چیزی مشخص اشاره می‌کند؛ برای ورزش به‌طور کلی اینجا می‌گوییم «faire du sport».",
+              "c": "«de la» برای اسم مؤنث است و «sport» مذکر است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.loisirs.4.q4",
+          "reorder": {
+            "id": "fr.a1.loisirs.4.q4",
+            "sentence": "Oui, mon voisin Hugo vient avec moi.",
+            "tokens": [
+              "Oui,",
+              "voisin",
+              "avec",
+              "Hugo",
+              "vient",
+              "mon",
+              "moi."
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ درست ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.loisirs.4.g1",
+          "exercise": {
+            "id": "fr.a1.loisirs.4.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "Tu écoutes ___ musique ?",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "des",
+              "b": "de la",
+              "c": "du"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Tu écoutes de la musique ?",
+            "feedback": {
+              "fa": "برای مقدار نامعین، پیش از «musique» که مؤنث مفرد است «de la» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«des» پیش از اسم جمع می‌آید.",
+              "c": "«du» برای اسم مذکر مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.loisirs.4.g2",
+          "exercise": {
+            "id": "fr.a1.loisirs.4.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "J’aime ___ jazz calme.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "la",
+              "b": "les",
+              "c": "le"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’aime le jazz calme.",
+            "feedback": {
+              "fa": "برای گفتن اینکه سبکی را دوست داریم، با اسم مذکر مفرد «jazz» حرف تعریف معین «le» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«la» حرف تعریف معین مؤنث مفرد است.",
+              "b": "«les» حرف تعریف معین جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u6",
+      "order": 4,
+      "grammarNoteIds": [
+        "articles"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "articles",
+          "tipFa": "برای فعالیت یا مقدار نامعین، با اسم مذکر «sport» از «du» و با اسم مؤنث «musique» از «de la» استفاده می‌کنیم.",
+          "examplesFr": [
+            "Tu fais du sport cette année ?",
+            "Après, tu écoutes de la musique ?"
+          ]
+        }
+      ],
+      "cover": "images/unit-6/lessonimg_loisirs_4.webp",
+      "resourceTags": [
+        "loisirs",
+        "piscine",
+        "musique"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux parler d’un sport et d’une musique que j’aime."
+        ],
+        "goals": [
+          "describe_sport_and_music_preferences",
+          "state_schedule",
+          "describe_with_whom"
+        ],
+        "reviewOf": [
+          "fr.a1.loisirs.1",
+          "fr.a1.semaine"
+        ],
+        "production": {
+          "promptFr": "Parlez de vos loisirs à un nouveau voisin : dites quel sport vous faites, quand et où, puis quelle musique vous aimez.",
+          "promptFa": "دربارهٔ تفریحتان با همسایهٔ تازه صحبت کنید: چه ورزشی، چه زمانی و کجا انجام می‌دهید و چه موسیقی دوست دارید.",
+          "sampleAnswer": "Je nage le samedi à la piscine. J’aime aussi écouter la musique classique dans le bus.",
+          "checklistFr": [
+            "Nommez un sport et un moment.",
+            "Indiquez un lieu.",
+            "Dites un type de musique que vous aimez."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "loisirs4_1",
+            "loisirs4_2",
+            "loisirs4_3",
+            "loisirs4_4",
+            "loisirs4_5",
+            "loisirs4_6"
+          ],
+          "promptFr": "Avec qui Amir va-t-il à la piscine ?",
+          "options": {
+            "a": "Avec sa sœur",
+            "b": "Seul",
+            "c": "Avec son voisin Hugo"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

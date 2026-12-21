@@ -75,28 +75,28 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه سم چه مشکلی دارد"
+              "fa": "فهمیدن اینکه سَم چه مشکلی دارد"
             },
             "stimulus": "Sam: I am not very well. I have got a headache.",
             "prompt": {
               "fr": "What is wrong with Sam?",
-              "fa": "چه مشکلی برای سم پیش آمده است؟"
+              "fa": "چه مشکلی برای سَم پیش آمده است؟"
             },
             "options": {
-              "a": "He has got a book.",
+              "a": "He has got a sore throat.",
               "b": "He has got a headache.",
-              "c": "He is at home."
+              "c": "He has got a cough."
             },
             "acceptedOptionIds": [
               "b"
             ],
             "evidence": "I have got a headache.",
             "feedback": {
-              "fa": "سم می‌گوید سردرد دارد."
+              "fa": "سَم می‌گوید سردرد دارد."
             },
             "distractorFeedback": {
-              "c": "سم می‌گوید امروز مدرسه نیست، اما نمی‌گوید خانه است.",
-              "a": "سم دربارهٔ کتاب چیزی نمی‌گوید."
+              "c": "«A cough» یعنی سرفه؛ سَم در این جمله می‌گوید سردرد دارد.",
+              "a": "«A sore throat» یعنی گلودرد؛ سَم می‌گوید «a headache»."
             }
           }
         },
@@ -108,15 +108,15 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه سم چه احساسی دارد"
+              "fa": "فهمیدن حال سَم از پاسخ او"
             },
             "stimulus": "Maya: Oh, I am sorry. Are you tired too?\nSam: Yes, I am tired. I have got a cold.",
             "prompt": {
-              "fr": "How does Sam feel?",
-              "fa": "سم چه احساسی دارد؟"
+              "fr": "How does Sam say he feels?",
+              "fa": "سَم می‌گوید حالش چطور است؟"
             },
             "options": {
-              "a": "He is happy.",
+              "a": "He feels fine.",
               "b": "He is hungry.",
               "c": "He is tired."
             },
@@ -125,11 +125,11 @@
             ],
             "evidence": "Yes, I am tired.",
             "feedback": {
-              "fa": "سم می‌گوید خسته است."
+              "fa": "سَم می‌گوید خسته است."
             },
             "distractorFeedback": {
-              "b": "سم نمی‌گوید گرسنه است.",
-              "a": "سم نمی‌گوید خوشحال است."
+              "b": "«Hungry» یعنی گرسنه؛ سَم از خستگی‌اش می‌گوید.",
+              "a": "«Fine» یعنی حالش خوب است؛ سَم می‌گوید «I am tired»."
             }
           }
         },
@@ -156,15 +156,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ not very well.",
+            "evidence": "I am not very well.",
             "feedback": {
-              "fa": "با I از am استفاده می‌کنیم: «I am not very well»."
+              "fa": "در جملهٔ منفی با فاعل «I»، شکل فعل «be» برابر «am» است و «not» پس از آن می‌آید."
             },
             "distractorFeedback": {
-              "b": "برای I از is استفاده نمی‌کنیم.",
-              "c": "برای I از are استفاده نمی‌کنیم."
+              "b": "«is not» با فاعل سوم‌شخص مفرد می‌آید؛ با «I» از «am not» استفاده می‌کنیم.",
+              "c": "«are not» برای فاعلی مانند «you» است؛ سَم حال خودش را با «I am not» بیان می‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "be-negatives-questions"
         },
         {
           "id": "en.a1.feelings-check-in.q4",
@@ -182,6 +184,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.feelings-check-in.g1",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی، پرسشی و جواب کوتاه با فعل بودن"
+            },
+            "stimulus": "___ you all right?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Are",
+              "b": "Am",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Are you all right?",
+            "feedback": {
+              "fa": "برای پرسیدن حال مخاطب، «Are» را پیش از «you» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«Am» در پرسش با «I» می‌آید؛ اینجا از مخاطب با «you» دربارهٔ حالش می‌پرسیم.",
+              "c": "«Is» در پرسش با سوم‌شخص مفرد می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-negatives-questions"
+        },
+        {
+          "id": "en.a1.feelings-check-in.g2",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "داشتن با have got و has got"
+            },
+            "stimulus": "I ___ got a headache.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "has",
+              "b": "have",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I have got a headache.",
+            "feedback": {
+              "fa": "برای گفتن اینکه سردرد دارم، بعد از «I» از «have got» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«has got» با سوم‌شخص مفرد می‌آید.",
+              "c": "برای بیان داشتن سردرد از «have got» استفاده می‌کنیم؛ «am» شکل فعل «be» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-got"
+        },
+        {
+          "id": "en.a1.feelings-check-in.g3",
+          "exercise": {
+            "id": "en.a1.feelings-check-in.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی، پرسشی و جواب کوتاه با فعل بودن"
+            },
+            "stimulus": "I ___ at school today.",
+            "prompt": {
+              "fr": "Say you are not at school.",
+              "fa": "بگویید امروز در مدرسه نیستید."
+            },
+            "options": {
+              "a": "not am",
+              "b": "do not",
+              "c": "am not"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am not at school today.",
+            "feedback": {
+              "fa": "برای منفی کردن «I am»، «not» را بعد از «am» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«not» بعد از «am» می‌آید؛ ترتیب درست «I am not» است.",
+              "b": "«do not» برای منفی کردن فعل اصلی در حال ساده است؛ در این جمله «be» را با «am not» منفی می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-negatives-questions"
         }
       ],
       "generation": "llm",
@@ -196,7 +303,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای پرسیدن دربارهٔ حال کسی، am یا are را پیش از فاعل می‌آوریم؛ برای پرسش با you از «Are you ...?» استفاده کنید.",
+          "tipFa": "در پرسش بله یا خیر، شکل مناسب فعل «be» را پیش از فاعل می‌آوریم؛ با «you» می‌گوییم «Are you ...?»",
           "examplesFr": [
             "Are you all right?",
             "Are you tired too?"
@@ -333,7 +440,7 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه لئو کجا است"
+              "fa": "فهمیدن اینکه لئو کجاست"
             },
             "stimulus": "Ava: Hello, Leo. Are you at home today?\nLeo: Yes, I am. I am not at work.",
             "prompt": {
@@ -348,7 +455,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "Are you at home today?",
+            "evidence": "Are you at home today?\nLeo: Yes, I am.",
             "feedback": {
               "fa": "لئو می‌گوید امروز خانه است."
             },
@@ -368,15 +475,15 @@
             "objective": {
               "fa": "فهمیدن اینکه لئو چه مشکلی دارد"
             },
-            "stimulus": "Leo: No, I am not. I have got a sore throat.",
+            "stimulus": "Ava: Are you all right?\nLeo: No, I am not. I have got a sore throat.",
             "prompt": {
-              "fr": "What has Leo got?",
+              "fr": "What is wrong with Leo?",
               "fa": "لئو چه مشکلی دارد؟"
             },
             "options": {
               "a": "A sore throat",
-              "b": "A new phone",
-              "c": "A book"
+              "b": "A headache",
+              "c": "A cough"
             },
             "acceptedOptionIds": [
               "a"
@@ -386,8 +493,8 @@
               "fa": "لئو می‌گوید گلودرد دارد."
             },
             "distractorFeedback": {
-              "b": "لئو دربارهٔ تلفن چیزی نمی‌گوید.",
-              "c": "لئو دربارهٔ کتاب چیزی نمی‌گوید."
+              "b": "«A headache» یعنی سردرد؛ لئو می‌گوید «a sore throat»، یعنی گلودرد.",
+              "c": "«A cough» یعنی سرفه؛ لئو از گلودرد حرف می‌زند."
             }
           }
         },
@@ -414,15 +521,17 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Have you got some water?",
+            "evidence": "Yes, I have.",
             "feedback": {
               "fa": "برای پاسخ مثبت کوتاه به پرسش «Have you got ...?» می‌گوییم «Yes, I have»."
             },
             "distractorFeedback": {
-              "c": "این پاسخ با پرسش دربارهٔ آب سازگار نیست.",
-              "a": "این پاسخ برای پرسش با am یا are است، نه have got."
+              "c": "«Yes, it is» با فاعل «it» و فعل «is» به پرسشی با «be» جواب می‌دهد؛ لئو دربارهٔ خودش با «I have» پاسخ می‌دهد.",
+              "a": "«No, I am not» پاسخ منفی به پرسشی با «be» است؛ لئو به «Have you got» پاسخ مثبت می‌دهد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "have-got"
         },
         {
           "id": "en.a1.feelings-at-home.q4",
@@ -441,6 +550,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.feelings-at-home.g1",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی، پرسشی و جواب کوتاه با فعل بودن"
+            },
+            "stimulus": "I am ___ at work.",
+            "prompt": {
+              "fr": "Say you are not at work.",
+              "fa": "بگویید سر کار نیستید."
+            },
+            "options": {
+              "a": "not",
+              "b": "no",
+              "c": "don't"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am not at work.",
+            "feedback": {
+              "fa": "برای منفی کردن جمله، «not» را بعد از «am» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«no» جای «not» را بعد از «am» نمی‌گیرد.",
+              "c": "«don't» برای منفی کردن فعل‌های اصلی در حال ساده به کار می‌رود و بعد از «am» نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-negatives-questions"
+        },
+        {
+          "id": "en.a1.feelings-at-home.g2",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "داشتن با have got و has got"
+            },
+            "stimulus": "___ you got some water?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Has",
+              "b": "Have",
+              "c": "Are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Have you got some water?",
+            "feedback": {
+              "fa": "در پرسش با «you» و «got»، جمله را با «Have» شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Has» در این ساختار با سوم‌شخص مفرد می‌آید.",
+              "c": "برای پرسیدن دربارهٔ داشتن چیزی با «you» از «Have you got» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-got"
+        },
+        {
+          "id": "en.a1.feelings-at-home.g3",
+          "exercise": {
+            "id": "en.a1.feelings-at-home.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پاسخ مثبت کوتاه به پرسش با «be»"
+            },
+            "stimulus": "Are you at home today? — Yes, I ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "are",
+              "b": "do",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Yes, I am.",
+            "feedback": {
+              "fa": "برای جواب مثبت کوتاه به «Are you ...?» با فاعل «I» می‌گوییم «Yes, I am»."
+            },
+            "distractorFeedback": {
+              "a": "«are» با «you» می‌آید؛ لئو با «I» دربارهٔ خودش پاسخ می‌دهد.",
+              "b": "«do» پاسخ کوتاه پرسشی با «Do» است؛ این پرسش با «Are» شروع می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-negatives-questions"
         }
       ],
       "generation": "llm",
@@ -455,7 +669,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای منفی کردن جمله با be از «am not» یا «is not» و «are not» استفاده کنید؛ در پرسش، be پیش از فاعل می‌آید.",
+          "tipFa": "در جملهٔ منفی، «not» بعد از شکل مناسب «be» می‌آید؛ در پرسش بله یا خیر، شکل مناسب «be» را پیش از فاعل می‌آوریم.",
           "examplesFr": [
             "I am not at work.",
             "Are you at home today?"

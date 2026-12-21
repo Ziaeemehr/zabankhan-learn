@@ -1,0 +1,3403 @@
+[
+  {
+    "id": "be-verb",
+    "level": "A1",
+    "titleEn": "The verb be: am, is, are",
+    "titleFa": "فعل بودن: am، is، are",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "I",
+          "f": "am",
+          "r": "a"
+        },
+        {
+          "p": "he / she / it",
+          "f": "is",
+          "r": "b"
+        },
+        {
+          "p": "you / we / they",
+          "f": "are",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Subject + {a|am / is / are}",
+    "examples": [
+      {
+        "en": "I {a|am} ready.",
+        "fa": "من آماده‌ام."
+      },
+      {
+        "en": "They {c|are} at school.",
+        "fa": "آن‌ها در مدرسه‌اند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل فعل به فاعل بستگی دارد. برای یک اسم مفرد از `is` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "subject-pronouns",
+    "level": "A1",
+    "titleEn": "Subject pronouns",
+    "titleFa": "ضمیرهای فاعلی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "من",
+          "f": "I",
+          "r": "a"
+        },
+        {
+          "p": "تو / شما",
+          "f": "you",
+          "r": "b"
+        },
+        {
+          "p": "او (مرد)",
+          "f": "he",
+          "r": "c"
+        },
+        {
+          "p": "او (زن)",
+          "f": "she",
+          "r": "d"
+        },
+        {
+          "p": "آن / هوا",
+          "f": "it",
+          "r": "a"
+        },
+        {
+          "p": "ما",
+          "f": "we",
+          "r": "b"
+        },
+        {
+          "p": "آن‌ها",
+          "f": "they",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Subject pronoun} + verb",
+    "examples": [
+      {
+        "en": "{a|She} is a doctor.",
+        "fa": "او پزشک است."
+      },
+      {
+        "en": "{b|It} is cold today.",
+        "fa": "امروز هوا سرد است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در جمله‌های مربوط به هوا هم در انگلیسی فاعل می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "a-an",
+    "level": "A1",
+    "titleEn": "A and an",
+    "titleFa": "حرف تعریف a و an",
+    "diagram": {
+      "type": "tree",
+      "q": "First sound?",
+      "branches": [
+        {
+          "cond": "همخوان",
+          "ans": "a",
+          "r": "a"
+        },
+        {
+          "cond": "مصوت",
+          "ans": "an",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|a / an} + singular noun",
+    "examples": [
+      {
+        "en": "I have {a|a bike}.",
+        "fa": "من یک دوچرخه دارم."
+      },
+      {
+        "en": "We waited for {b|an hour}.",
+        "fa": "یک ساعت صبر کردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "به صدای اول گوش کنید. حرف اول همیشه همان صدا را ندارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plural-s",
+    "level": "A1",
+    "titleEn": "Plural nouns with -s",
+    "titleFa": "جمع بستن اسم با s",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "book",
+          "fa": "یک کتاب",
+          "r": "a"
+        },
+        {
+          "head": "books",
+          "fa": "چند کتاب",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Most nouns → noun + {b|-s}",
+    "examples": [
+      {
+        "en": "I have two {b|books}.",
+        "fa": "من دو کتاب دارم."
+      },
+      {
+        "en": "There are three {b|pens} here.",
+        "fa": "اینجا سه خودکار هست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعضی اسم‌ها با `-es` جمع می‌شوند، مثل `boxes`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "this-that",
+    "level": "A1",
+    "titleEn": "This and that",
+    "titleFa": "اشاره: this و that",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "this",
+          "fa": "نزدیک",
+          "r": "a"
+        },
+        {
+          "head": "that",
+          "fa": "دورتر",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|This} / {b|That} + is",
+    "examples": [
+      {
+        "en": "{a|This} is my bag.",
+        "fa": "این کیف من است."
+      },
+      {
+        "en": "{b|That} is our bus.",
+        "fa": "آن اتوبوس ماست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای اشاره به یک نفر یا یک چیز از این دو شکل استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "possessive-adjectives",
+    "level": "A1",
+    "titleEn": "My, your, her and whose",
+    "titleFa": "صفت ملکی و whose",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "I",
+          "f": "my",
+          "r": "a"
+        },
+        {
+          "p": "you",
+          "f": "your",
+          "r": "b"
+        },
+        {
+          "p": "he / she",
+          "f": "his / her",
+          "r": "c"
+        },
+        {
+          "p": "it",
+          "f": "its",
+          "r": "d"
+        },
+        {
+          "p": "we",
+          "f": "our",
+          "r": "a"
+        },
+        {
+          "p": "they",
+          "f": "their",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|my / your / her} + noun",
+    "examples": [
+      {
+        "en": "This is {a|her bag}.",
+        "fa": "این کیف اوست."
+      },
+      {
+        "en": "{b|Whose coat} is this?",
+        "fa": "این کت مال کیست؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "صفت ملکی پیش از اسم می‌آید. با `whose` دربارهٔ مالک می‌پرسیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "numbers-1-10",
+    "level": "A1",
+    "titleEn": "Numbers one to ten",
+    "titleFa": "عددها از یک تا ده",
+    "diagram": {
+      "type": "grid",
+      "cols": 5,
+      "cells": [
+        {
+          "p": "۱",
+          "f": "one",
+          "r": "a"
+        },
+        {
+          "p": "۲",
+          "f": "two",
+          "r": "b"
+        },
+        {
+          "p": "۳",
+          "f": "three",
+          "r": "c"
+        },
+        {
+          "p": "۴",
+          "f": "four",
+          "r": "d"
+        },
+        {
+          "p": "۵",
+          "f": "five",
+          "r": "a"
+        },
+        {
+          "p": "۶",
+          "f": "six",
+          "r": "b"
+        },
+        {
+          "p": "۷",
+          "f": "seven",
+          "r": "c"
+        },
+        {
+          "p": "۸",
+          "f": "eight",
+          "r": "d"
+        },
+        {
+          "p": "۹",
+          "f": "nine",
+          "r": "a"
+        },
+        {
+          "p": "۱۰",
+          "f": "ten",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "I am + {a|number} + years old",
+    "examples": [
+      {
+        "en": "I am {a|seven years old}.",
+        "fa": "من هفت‌ساله‌ام."
+      },
+      {
+        "en": "I see {b|three birds}.",
+        "fa": "سه پرنده می‌بینم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای یک سال از `one year old` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "yes-no-questions",
+    "level": "A1",
+    "titleEn": "Yes or no questions",
+    "titleFa": "پرسش بله یا خیر",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "جمله",
+          "parts": [
+            {
+              "t": "You",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "are",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "ready.",
+              "r": "c",
+              "w": 6
+            }
+          ]
+        },
+        {
+          "label": "پرسش",
+          "parts": [
+            {
+              "t": "Are",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "you",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "ready?",
+              "r": "c",
+              "w": 6
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Am / Is / Are} + subject + …?",
+    "examples": [
+      {
+        "en": "{a|Are you} ready?",
+        "fa": "آماده‌اید؟"
+      },
+      {
+        "en": "{b|Is she} at home?",
+        "fa": "او خانه است؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در پرسش بله‌یاخیر، شکل فعل بودن پیش از فاعل می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "wh-questions",
+    "level": "A1",
+    "titleEn": "Question words: what, where, how, whose",
+    "titleFa": "کلمه‌های پرسشی",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "چی / چه چیزی",
+          "f": "what",
+          "r": "a"
+        },
+        {
+          "p": "کجا",
+          "f": "where",
+          "r": "b"
+        },
+        {
+          "p": "چطور / چقدر",
+          "f": "how",
+          "r": "c"
+        },
+        {
+          "p": "مال چه کسی",
+          "f": "whose",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "{a|Question word} + be + subject?",
+    "examples": [
+      {
+        "en": "{a|Where} is your bag?",
+        "fa": "کیفت کجاست؟"
+      },
+      {
+        "en": "{b|How old} are you?",
+        "fa": "چند سال داری؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اگر کلمهٔ پرسشی خودش فاعل باشد، فعل مستقیم پس از آن می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "be-negatives-questions",
+    "level": "A1",
+    "titleEn": "Be: negatives, questions and short answers",
+    "titleFa": "منفی، پرسشی و جواب کوتاه با فعل بودن",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "منفی",
+          "parts": [
+            {
+              "t": "She",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "is not",
+              "r": "b",
+              "w": 6
+            },
+            {
+              "t": "here.",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "پرسشی",
+          "parts": [
+            {
+              "t": "Is",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "she",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "here?",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Be + {d|not} • {b|Be} + subject?",
+    "examples": [
+      {
+        "en": "She {d|isn't} here.",
+        "fa": "او اینجا نیست."
+      },
+      {
+        "en": "{b|Are you} ready? Yes, I {a|am}.",
+        "fa": "آماده‌ای؟ بله، آماده‌ام."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در جواب کوتاه، شکل فعل را با فاعل هماهنگ کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "articles-the-zero",
+    "level": "A1",
+    "titleEn": "Articles: a, an, the and no article",
+    "titleFa": "حرف تعریف: a، an، the و حالت بدون حرف تعریف",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "یک مورد نامشخص",
+          "f": "a / an",
+          "r": "a"
+        },
+        {
+          "p": "مورد مشخص",
+          "f": "the",
+          "r": "b"
+        },
+        {
+          "p": "جمع یا ماده به‌طور کلی",
+          "f": "—",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|a / an} • {b|the} • {c|no article}",
+    "examples": [
+      {
+        "en": "I saw {a|a cat}. {b|The cat} was small.",
+        "fa": "گربه‌ای دیدم. آن گربه کوچک بود."
+      },
+      {
+        "en": "{c|Cats} like warm places.",
+        "fa": "گربه‌ها جاهای گرم را دوست دارند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای صحبت کلی دربارهٔ آب یا شیر هم معمولاً حرف تعریف نمی‌آوریم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "irregular-plurals",
+    "level": "A1",
+    "titleEn": "Irregular plurals",
+    "titleFa": "جمع‌های بی‌قاعده",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "child",
+          "f": "children",
+          "r": "a"
+        },
+        {
+          "p": "man",
+          "f": "men",
+          "r": "b"
+        },
+        {
+          "p": "woman",
+          "f": "women",
+          "r": "c"
+        },
+        {
+          "p": "foot",
+          "f": "feet",
+          "r": "d"
+        },
+        {
+          "p": "tooth",
+          "f": "teeth",
+          "r": "a"
+        },
+        {
+          "p": "person",
+          "f": "people",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "One child → two {b|children}",
+    "examples": [
+      {
+        "en": "Two {b|children} are here.",
+        "fa": "دو کودک اینجا هستند."
+      },
+      {
+        "en": "My {c|feet} are cold.",
+        "fa": "پاهایم سردند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل مفرد و جمع این اسم‌ها را با هم یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "object-pronouns",
+    "level": "A1",
+    "titleEn": "Object pronouns",
+    "titleFa": "ضمیرهای مفعولی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "I",
+          "f": "me",
+          "r": "a"
+        },
+        {
+          "p": "you",
+          "f": "you",
+          "r": "b"
+        },
+        {
+          "p": "he / she",
+          "f": "him / her",
+          "r": "c"
+        },
+        {
+          "p": "it",
+          "f": "it",
+          "r": "d"
+        },
+        {
+          "p": "we",
+          "f": "us",
+          "r": "a"
+        },
+        {
+          "p": "they",
+          "f": "them",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Verb or preposition + {b|object pronoun}",
+    "examples": [
+      {
+        "en": "I know {b|her}.",
+        "fa": "او را می‌شناسم."
+      },
+      {
+        "en": "Come with {c|us}.",
+        "fa": "با ما بیا."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ضمیر مفعولی جای اسم مفعول را می‌گیرد و بعد از حرف اضافه هم می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "possessive-s",
+    "level": "A1",
+    "titleEn": "Possessive ’s: Tom’s book",
+    "titleFa": "مالکیت با ’s: کتاب تام",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "ترتیب در انگلیسی",
+          "parts": [
+            {
+              "t": "Tom",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "'s",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "book",
+              "r": "c",
+              "w": 4
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Owner} + {b|’s} + noun",
+    "examples": [
+      {
+        "en": "This is {a|Tom}{b|’s} book.",
+        "fa": "این کتاب تام است."
+      },
+      {
+        "en": "{a|Mina}{b|’s} sister is here.",
+        "fa": "خواهر مینا اینجاست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اول مالک را بیاورید، بعد نام چیز یا شخصی را که به او مربوط است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "there-is-are",
+    "level": "A1",
+    "titleEn": "There is and there are",
+    "titleFa": "بیان وجود با there is و there are",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "There is",
+          "fa": "مفرد یا غیرقابل‌شمارش",
+          "r": "a"
+        },
+        {
+          "head": "There are",
+          "fa": "جمع",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|There is} + milk • {b|There are} + eggs",
+    "examples": [
+      {
+        "en": "{a|There is} milk in the fridge.",
+        "fa": "در یخچال شیر هست."
+      },
+      {
+        "en": "{b|There are} two eggs in the fridge.",
+        "fa": "در یخچال دو تخم‌مرغ هست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "از این الگو برای گفتن اینکه چیزی در جایی هست استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "have-got",
+    "level": "A1",
+    "titleEn": "Have got and has got",
+    "titleFa": "داشتن با have got و has got",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "have got",
+          "fa": "با من، تو، ما و آن‌ها",
+          "r": "a"
+        },
+        {
+          "head": "has got",
+          "fa": "با او یا اسم مفرد",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Subject + {a|have got} / {b|has got}",
+    "examples": [
+      {
+        "en": "I {a|have got} a bike.",
+        "fa": "من یک دوچرخه دارم."
+      },
+      {
+        "en": "She {b|has got} a cat.",
+        "fa": "او یک گربه دارد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای پرسش، `Have` یا `Has` را پیش از فاعل بیاورید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "present-simple",
+    "level": "A1",
+    "titleEn": "Present simple: affirmative",
+    "titleFa": "حال ساده: جملهٔ مثبت",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "work",
+          "fa": "با من، تو، ما و آن‌ها",
+          "r": "a"
+        },
+        {
+          "head": "works",
+          "fa": "با او یا اسم مفرد",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "I {a|work} • She {b|works}",
+    "examples": [
+      {
+        "en": "I {a|walk} to school every day.",
+        "fa": "هر روز پیاده به مدرسه می‌روم."
+      },
+      {
+        "en": "He {b|walks} to work.",
+        "fa": "او پیاده به محل کار می‌رود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "حال ساده برای عادت‌ها و واقعیت‌هاست. با فاعل سوم‌شخص مفرد، فعل معمولاً `-s` می‌گیرد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "present-simple-neg-questions",
+    "level": "A1",
+    "titleEn": "Present simple negatives and questions",
+    "titleFa": "منفی و پرسشی در حال ساده",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "منفی",
+          "parts": [
+            {
+              "t": "She",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "doesn't",
+              "r": "b",
+              "w": 7
+            },
+            {
+              "t": "work.",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "پرسشی",
+          "parts": [
+            {
+              "t": "Does",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "she",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "work?",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Do / Does} + subject + base verb?",
+    "examples": [
+      {
+        "en": "He {d|doesn't} {a|play} tennis.",
+        "fa": "او تنیس بازی نمی‌کند."
+      },
+      {
+        "en": "{b|Do} you {a|play} tennis?",
+        "fa": "تنیس بازی می‌کنی؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعد از `do`، `does` و شکل‌های منفی آن‌ها، فعل اصلی ساده می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "adverbs-of-frequency",
+    "level": "A1",
+    "titleEn": "Adverbs of frequency",
+    "titleFa": "قیدهای تکرار",
+    "diagram": {
+      "type": "scale",
+      "steps": [
+        {
+          "t": "never",
+          "fa": "هرگز",
+          "r": "d"
+        },
+        {
+          "t": "sometimes",
+          "fa": "گاهی",
+          "r": "a"
+        },
+        {
+          "t": "often",
+          "fa": "اغلب",
+          "r": "c"
+        },
+        {
+          "t": "usually",
+          "fa": "معمولاً",
+          "r": "b"
+        },
+        {
+          "t": "always",
+          "fa": "همیشه",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "{a|Often} before verbs • after be",
+    "examples": [
+      {
+        "en": "I {a|often} walk to work.",
+        "fa": "اغلب پیاده به محل کار می‌روم."
+      },
+      {
+        "en": "She is {b|always} on time.",
+        "fa": "او همیشه سروقت است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "قید تکرار معمولاً قبل از فعل اصلی و بعد از شکل سادهٔ فعل بودن می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "can-cant",
+    "level": "A1",
+    "titleEn": "Can and can't",
+    "titleFa": "توانایی و اجازه با can و can't",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "can",
+          "fa": "توانایی یا اجازه",
+          "r": "a"
+        },
+        {
+          "head": "can't",
+          "fa": "ناتوانی یا نداشتن اجازه",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|can} / {d|can't} + base verb",
+    "examples": [
+      {
+        "en": "I {a|can swim}.",
+        "fa": "می‌توانم شنا کنم."
+      },
+      {
+        "en": "You {d|can't park} here.",
+        "fa": "اجازه نداری اینجا پارک کنی."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعد از `can` و `can't` فعل را بدون `to` بیاورید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "imperatives",
+    "level": "A1",
+    "titleEn": "Imperatives and let's",
+    "titleFa": "جمله‌های امری و پیشنهاد با let's",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "دستور",
+          "f": "Open the door.",
+          "r": "a"
+        },
+        {
+          "p": "دستور منفی",
+          "f": "Don't run.",
+          "r": "b"
+        },
+        {
+          "p": "پیشنهاد",
+          "f": "Let's go.",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Base verb} • {d|Don't} • {c|Let's}",
+    "examples": [
+      {
+        "en": "{d|Don't touch} that cup.",
+        "fa": "به آن فنجان دست نزن."
+      },
+      {
+        "en": "{c|Let's sit} here.",
+        "fa": "بیا اینجا بنشینیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در جملهٔ امری معمولاً فاعل را نمی‌گوییم. با `let's` پیشنهاد کار مشترک می‌دهیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "present-continuous",
+    "level": "A1",
+    "titleEn": "Present continuous",
+    "titleFa": "حال استمراری",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "کاری که در جریان است",
+          "parts": [
+            {
+              "t": "She",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "is",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "reading.",
+              "r": "c",
+              "w": 8
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Subject + {a|am / is / are} + {b|verb-ing}",
+    "examples": [
+      {
+        "en": "She {a|is} {b|reading} now.",
+        "fa": "او الآن مشغول خواندن است."
+      },
+      {
+        "en": "We {a|are} {b|learning} English.",
+        "fa": "داریم انگلیسی یاد می‌گیریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این ساخت برای کاری است که همین حالا یا در این دوره در جریان است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "prepositions-place",
+    "level": "A1",
+    "titleEn": "Prepositions of place",
+    "titleFa": "حرف‌های اضافهٔ مکان",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "داخل",
+          "f": "in the box",
+          "r": "a"
+        },
+        {
+          "p": "روی سطح",
+          "f": "on the table",
+          "r": "b"
+        },
+        {
+          "p": "در یک محل",
+          "f": "at the door",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|in} • {b|on} • {c|at} + place",
+    "examples": [
+      {
+        "en": "The keys are {a|in} the box.",
+        "fa": "کلیدها داخل جعبه‌اند."
+      },
+      {
+        "en": "Tom is {c|at} the door.",
+        "fa": "تام دم در است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`At` محل را مثل یک نقطه نشان می‌دهد. `On` معمولاً روی یک سطح را می‌رساند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "prepositions-time",
+    "level": "A1",
+    "titleEn": "Prepositions of time",
+    "titleFa": "حرف‌های اضافهٔ زمان",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "ساعت",
+          "f": "at six",
+          "r": "a"
+        },
+        {
+          "p": "روز یا تاریخ",
+          "f": "on Monday",
+          "r": "b"
+        },
+        {
+          "p": "ماه، فصل یا سال",
+          "f": "in July",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|at} + time • {b|on} + day • {c|in} + month",
+    "examples": [
+      {
+        "en": "We eat {a|at} six {b|on} Fridays.",
+        "fa": "جمعه‌ها ساعت شش غذا می‌خوریم."
+      },
+      {
+        "en": "School starts {c|in} September.",
+        "fa": "مدرسه در سپتامبر شروع می‌شود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعضی عبارت‌ها را یکجا یاد بگیرید، مثل `at night`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "some-any",
+    "level": "A1",
+    "titleEn": "Some and any",
+    "titleFa": "کاربرد some و any",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "some",
+          "fa": "معمولاً در جملهٔ مثبت",
+          "r": "a"
+        },
+        {
+          "head": "any",
+          "fa": "معمولاً در سؤال یا نفی",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|some} / {b|any} + plural noun or mass noun",
+    "examples": [
+      {
+        "en": "We have {a|some} apples.",
+        "fa": "چند سیب داریم."
+      },
+      {
+        "en": "We don't have {b|any} milk.",
+        "fa": "هیچ شیری نداریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در تعارف یا درخواست هم می‌توانیم `some` بیاوریم، مثل درخواست کمی آب."
+        }
+      ]
+    }
+  },
+  {
+    "id": "countable-uncountable",
+    "level": "A1",
+    "titleEn": "Countable and uncountable nouns",
+    "titleFa": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Countable",
+          "fa": "می‌شود دانه‌دانه شمرد",
+          "r": "a"
+        },
+        {
+          "head": "Uncountable",
+          "fa": "معمولاً به‌صورت مقدار بیان می‌شود",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|two apples} • {b|some water}",
+    "examples": [
+      {
+        "en": "I bought {a|two apples}.",
+        "fa": "دو سیب خریدم."
+      },
+      {
+        "en": "I need {b|some water}.",
+        "fa": "کمی آب لازم دارم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای شمردن مقدار آب می‌توانیم بگوییم `two bottles of water`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "much-many-a-lot-of",
+    "level": "A1",
+    "titleEn": "Much, many, and a lot of",
+    "titleFa": "گفتن مقدار و تعداد با much، many و a lot of",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "اسم غیرقابل‌شمارش",
+          "f": "much water",
+          "r": "a"
+        },
+        {
+          "p": "اسم جمع",
+          "f": "many books",
+          "r": "b"
+        },
+        {
+          "p": "هر دو نوع",
+          "f": "a lot of",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|much} + water • {b|many} + books",
+    "examples": [
+      {
+        "en": "How {a|much} water do you drink?",
+        "fa": "چقدر آب می‌نوشی؟"
+      },
+      {
+        "en": "We have {c|a lot of} books.",
+        "fa": "کتاب زیادی داریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در گفتار روزمره، `a lot of` در جمله‌های مثبت رایج است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "like-ing",
+    "level": "A1",
+    "titleEn": "Like, love, and hate + -ing",
+    "titleFa": "بیان علاقه با like، love و hate و فعل ing‌دار",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "علاقه",
+          "f": "like reading",
+          "r": "a"
+        },
+        {
+          "p": "علاقهٔ زیاد",
+          "f": "love dancing",
+          "r": "b"
+        },
+        {
+          "p": "بیزاری",
+          "f": "hate waiting",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|like / love / hate} + {b|verb-ing}",
+    "examples": [
+      {
+        "en": "I {a|like} {b|reading}.",
+        "fa": "کتاب خواندن را دوست دارم."
+      },
+      {
+        "en": "She {a|hates} {b|waiting}.",
+        "fa": "او از منتظر ماندن بدش می‌آید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای بیان احساس دربارهٔ یک کار می‌توانید از شکل `-ing` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "comparatives-superlatives-basic",
+    "level": "A1",
+    "titleEn": "Comparatives and superlatives",
+    "titleFa": "صفت‌های تفضیلی و عالی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "صفت",
+          "f": "tall",
+          "r": "a"
+        },
+        {
+          "p": "مقایسه",
+          "f": "taller",
+          "r": "b"
+        },
+        {
+          "p": "بالاترین درجه",
+          "f": "the tallest",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|-er / more} • {b|the -est / the most}",
+    "examples": [
+      {
+        "en": "Ali is {a|taller than} Reza.",
+        "fa": "علی از رضا قدبلندتر است."
+      },
+      {
+        "en": "Sara is {b|the tallest} in the class.",
+        "fa": "سارا قدبلندترین نفر کلاس است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با بسیاری از صفت‌های بلند از `more` و `the most` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-simple-be",
+    "level": "A1",
+    "titleEn": "Past simple of be: was and were",
+    "titleFa": "گذشتهٔ فعل بودن با was و were",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "was",
+          "fa": "با من، او یا اسم مفرد",
+          "r": "a"
+        },
+        {
+          "head": "were",
+          "fa": "با تو، ما، آن‌ها یا اسم جمع",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "I {a|was} • They {b|were}",
+    "examples": [
+      {
+        "en": "I {a|was} tired yesterday.",
+        "fa": "دیروز خسته بودم."
+      },
+      {
+        "en": "They {b|were} at home last night.",
+        "fa": "دیشب خانه بودند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای منفی کردن، `not` پس از `was` یا `were` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-simple-regular",
+    "level": "A1",
+    "titleEn": "Past simple: regular verbs",
+    "titleFa": "گذشتهٔ سادهٔ فعل‌های باقاعده",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "بیشتر فعل‌ها",
+          "f": "walk → walked",
+          "r": "a"
+        },
+        {
+          "p": "پایان با e",
+          "f": "live → lived",
+          "r": "b"
+        },
+        {
+          "p": "همخوان + y",
+          "f": "study → studied",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Base verb → past form with {b|-ed}",
+    "examples": [
+      {
+        "en": "We {b|walked} home yesterday.",
+        "fa": "دیروز پیاده به خانه رفتیم."
+      },
+      {
+        "en": "She {c|studied} last night.",
+        "fa": "او دیشب درس خواند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "تلفظ پسوند گذشته به صدای آخر فعل بستگی دارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-simple-irregular",
+    "level": "A1",
+    "titleEn": "Past simple: irregular verbs",
+    "titleFa": "گذشتهٔ سادهٔ فعل‌های بی‌قاعده",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "go",
+          "f": "went",
+          "r": "a"
+        },
+        {
+          "p": "eat",
+          "f": "ate",
+          "r": "b"
+        },
+        {
+          "p": "see",
+          "f": "saw",
+          "r": "c"
+        },
+        {
+          "p": "buy",
+          "f": "bought",
+          "r": "d"
+        },
+        {
+          "p": "come",
+          "f": "came",
+          "r": "a"
+        },
+        {
+          "p": "take",
+          "f": "took",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Base form → {b|irregular past form}",
+    "examples": [
+      {
+        "en": "I {b|went} home early.",
+        "fa": "زود به خانه رفتم."
+      },
+      {
+        "en": "We {c|ate} lunch at noon.",
+        "fa": "ظهر ناهار خوردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این شکل‌ها را با فعل پایه یاد بگیرید. در جملهٔ مثبت گذشته از آن‌ها استفاده می‌کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "would-like",
+    "level": "A1",
+    "titleEn": "Would like: polite requests and offers",
+    "titleFa": "درخواست و تعارف مؤدبانه با would like",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "I'd like…",
+          "fa": "درخواست مؤدبانه",
+          "r": "a"
+        },
+        {
+          "head": "Would you like…?",
+          "fa": "تعارف یا پیشنهاد",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|Would like} + noun / to + base verb",
+    "examples": [
+      {
+        "en": "I{a|’d like} some tea, please.",
+        "fa": "لطفاً کمی چای می‌خواهم."
+      },
+      {
+        "en": "{b|Would you like} to sit down?",
+        "fa": "مایلید بنشینید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`I'd like` شکل کوتاه `I would like` است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dates-time-numbers",
+    "level": "A1",
+    "titleEn": "Numbers 11–100, dates, and time",
+    "titleFa": "اعداد ۱۱ تا ۱۰۰، تاریخ و ساعت",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "تعداد",
+          "f": "twenty-one",
+          "r": "a"
+        },
+        {
+          "p": "روز ماه",
+          "f": "twenty-first",
+          "r": "b"
+        },
+        {
+          "p": "ساعت",
+          "f": "seven thirty",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Cardinal numbers} • {b|Ordinal dates}",
+    "examples": [
+      {
+        "en": "The class starts at {a|seven thirty}.",
+        "fa": "کلاس ساعت هفت و نیم شروع می‌شود."
+      },
+      {
+        "en": "My birthday is on {b|the twenty-first} of May.",
+        "fa": "تولدم بیست‌ویکم ماه مه است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای تعداد و ساعت عدد معمولی و برای روز ماه عدد ترتیبی می‌گوییم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-simple-neg-questions",
+    "level": "A2",
+    "titleEn": "Past simple negatives and questions",
+    "titleFa": "نفی و پرسش در گذشتهٔ ساده",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "منفی",
+          "parts": [
+            {
+              "t": "She",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "didn't",
+              "r": "b",
+              "w": 6
+            },
+            {
+              "t": "call.",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "پرسشی",
+          "parts": [
+            {
+              "t": "Did",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "she",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "call?",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{b|Did} + subject + {a|base verb}?",
+    "examples": [
+      {
+        "en": "We {d|didn't} {a|go} out.",
+        "fa": "بیرون نرفتیم."
+      },
+      {
+        "en": "{b|Did} you {a|call} Mina?",
+        "fa": "به مینا زنگ زدی؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعد از `did` و `didn't` شکل گذشته نمی‌آید. مثلاً از `go` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-continuous",
+    "level": "A2",
+    "titleEn": "Past continuous",
+    "titleFa": "گذشتهٔ استمراری",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "span",
+          "label": "was cooking",
+          "fa": "کار در جریان",
+          "r": "a",
+          "w": 2
+        },
+        {
+          "k": "point",
+          "label": "called",
+          "fa": "رویداد کوتاه",
+          "r": "b",
+          "w": 1
+        },
+        {
+          "k": "span",
+          "label": "",
+          "r": "a",
+          "w": 1
+        }
+      ],
+      "track": "a"
+    },
+    "formula": "Subject + {a|was / were} + {b|verb-ing}",
+    "examples": [
+      {
+        "en": "I {a|was cooking} when you {b|called}.",
+        "fa": "داشتم آشپزی می‌کردم که زنگ زدی."
+      },
+      {
+        "en": "At eight, we {a|were eating}.",
+        "fa": "ساعت هشت داشتیم غذا می‌خوردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "گذشتهٔ استمراری نشان می‌دهد در یک لحظهٔ گذشته چه کاری در جریان بود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "present-perfect-basics",
+    "level": "A2",
+    "titleEn": "Present perfect basics",
+    "titleFa": "حال کامل در انگلیسی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "حال کامل",
+          "parts": [
+            {
+              "t": "She",
+              "r": "a",
+              "w": 4
+            },
+            {
+              "t": "has",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "lost",
+              "r": "c",
+              "w": 4
+            },
+            {
+              "t": "her key.",
+              "r": "d",
+              "w": 8
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Subject + {a|have / has} + {b|past participle}",
+    "examples": [
+      {
+        "en": "I {a|have} {b|seen} that film.",
+        "fa": "آن فیلم را دیده‌ام."
+      },
+      {
+        "en": "She {a|has} {b|lost} her key.",
+        "fa": "او کلیدش را گم کرده است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "از حال کامل برای تجربه تا امروز یا نتیجه‌ای که حالا مهم است استفاده می‌کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ever-never-already-yet",
+    "level": "A2",
+    "titleEn": "Ever, never, already and yet",
+    "titleFa": "کاربرد ever، never، already و yet",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "تا حالا؟",
+          "f": "ever",
+          "r": "a"
+        },
+        {
+          "p": "هرگز",
+          "f": "never",
+          "r": "b"
+        },
+        {
+          "p": "تا الان انجام شده",
+          "f": "already",
+          "r": "c"
+        },
+        {
+          "p": "هنوز یا تا الان",
+          "f": "yet",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "{a|Ever / never}: experience • {b|Already / yet}: timing",
+    "examples": [
+      {
+        "en": "Have you {a|ever} seen snow?",
+        "fa": "تا حالا برف دیده‌ای؟"
+      },
+      {
+        "en": "I haven't finished {b|yet}.",
+        "fa": "هنوز کارم را تمام نکرده‌ام."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در حال کامل، `yet` معمولاً در پایان پرسش یا جملهٔ منفی می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "be-going-to",
+    "level": "A2",
+    "titleEn": "Future with be going to",
+    "titleFa": "آینده با be going to",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Plan",
+          "fa": "تصمیم از قبل",
+          "r": "a"
+        },
+        {
+          "head": "Prediction",
+          "fa": "پیش‌بینی با نشانهٔ فعلی",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|am / is / are} + {b|going to} + base verb",
+    "examples": [
+      {
+        "en": "We{a|’re} {b|going to visit} Ali tomorrow.",
+        "fa": "قرار است فردا به دیدن علی برویم."
+      },
+      {
+        "en": "Look! It{a|’s} {b|going to rain}.",
+        "fa": "نگاه کن! الآن باران می‌بارد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل فعل بودن را با فاعل هماهنگ کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "will",
+    "level": "A2",
+    "titleEn": "Future with will",
+    "titleFa": "آینده با will",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "پیش‌بینی",
+          "f": "It will rain.",
+          "r": "a"
+        },
+        {
+          "p": "تصمیم فوری",
+          "f": "I'll help.",
+          "r": "b"
+        },
+        {
+          "p": "قول",
+          "f": "I'll be there.",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Subject + {c|will} + base verb",
+    "examples": [
+      {
+        "en": "I think it {c|will rain} tomorrow.",
+        "fa": "فکر می‌کنم فردا باران ببارد."
+      },
+      {
+        "en": "The phone is ringing. I{c|’ll answer} it.",
+        "fa": "تلفن زنگ می‌زند. من جواب می‌دهم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل کوتاه `will` در جملهٔ مثبت `’ll` است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "comparatives-superlatives-full",
+    "level": "A2",
+    "titleEn": "Comparisons: as … as, less and least",
+    "titleFa": "مقایسه‌های تکمیلی: برابری، کمتر و کمترین",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "برابری",
+          "f": "as fast as",
+          "r": "a"
+        },
+        {
+          "p": "درجهٔ کمتر",
+          "f": "less expensive",
+          "r": "b"
+        },
+        {
+          "p": "کمترین درجه",
+          "f": "the least expensive",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|as … as} • {b|less … than} • {c|the least …}",
+    "examples": [
+      {
+        "en": "Ali is {a|as fast as} Reza.",
+        "fa": "علی به‌اندازهٔ رضا سریع است."
+      },
+      {
+        "en": "This bag is {b|less expensive than} that one.",
+        "fa": "این کیف از آن یکی ارزان‌تر است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعضی صفت‌ها شکل خاص دارند، مثل `good → better → best`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "have-to-must",
+    "level": "A2",
+    "titleEn": "Obligation and rules: have to and must",
+    "titleFa": "الزام و ممنوعیت با have to و must",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "الزام",
+          "f": "have to / must",
+          "r": "a"
+        },
+        {
+          "p": "نبود الزام",
+          "f": "don't have to",
+          "r": "b"
+        },
+        {
+          "p": "ممنوعیت",
+          "f": "mustn't",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|have to / must} + base verb",
+    "examples": [
+      {
+        "en": "You {d|mustn't} park here.",
+        "fa": "نباید اینجا پارک کنی."
+      },
+      {
+        "en": "You {b|don't have to} come early.",
+        "fa": "لازم نیست زود بیایی."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`Don't have to` یعنی انجام کار اختیاری است. `Mustn't` یعنی انجام کار ممنوع است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "should",
+    "level": "A2",
+    "titleEn": "Advice with should",
+    "titleFa": "توصیه با should",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "should",
+          "fa": "توصیه به انجام کار",
+          "r": "a"
+        },
+        {
+          "head": "shouldn't",
+          "fa": "توصیه به انجام ندادن کار",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|should} / {d|shouldn't} + base verb",
+    "examples": [
+      {
+        "en": "You {a|should rest}.",
+        "fa": "بهتر است استراحت کنی."
+      },
+      {
+        "en": "You {d|shouldn't drive} when you're tired.",
+        "fa": "وقتی خسته‌ای بهتر است رانندگی نکنی."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعد از `should` شکل سادهٔ فعل می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "first-conditional",
+    "level": "A2",
+    "titleEn": "First conditional",
+    "titleFa": "شرطی نوع اول",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "شرط و نتیجه",
+          "parts": [
+            {
+              "t": "If it rains,",
+              "r": "a",
+              "w": 12
+            },
+            {
+              "t": "we'll stay in.",
+              "r": "b",
+              "w": 14
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "If + {a|present simple}, {b|will} + base verb",
+    "examples": [
+      {
+        "en": "If you {a|call} me, I{b|’ll help}.",
+        "fa": "اگر به من زنگ بزنی، کمکت می‌کنم."
+      },
+      {
+        "en": "We{b|’ll walk} if the rain {a|stops}.",
+        "fa": "اگر باران بند بیاید، پیاده می‌رویم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این الگو یک شرط ممکن و نتیجهٔ آن را نشان می‌دهد. می‌توانیم جمله را با نتیجه هم شروع کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "adverbs-of-manner",
+    "level": "A2",
+    "titleEn": "Adverbs of manner",
+    "titleFa": "قیدهای حالت",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "آهسته",
+          "f": "slow → slowly",
+          "r": "a"
+        },
+        {
+          "p": "با دقت",
+          "f": "careful → carefully",
+          "r": "b"
+        },
+        {
+          "p": "خوب",
+          "f": "good → well",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Adjective + {b|-ly} → adverb (often)",
+    "examples": [
+      {
+        "en": "She speaks {b|slowly}.",
+        "fa": "او آهسته حرف می‌زند."
+      },
+      {
+        "en": "He plays the piano {c|well}.",
+        "fa": "او پیانو را خوب می‌نوازد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "قید حالت می‌گوید کاری چطور انجام می‌شود. بعضی قیدها شکل خاص دارند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "too-enough",
+    "level": "A2",
+    "titleEn": "Too and enough",
+    "titleFa": "بیش از حد و به‌اندازهٔ کافی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "بیش از حد",
+          "f": "too hot",
+          "r": "a"
+        },
+        {
+          "p": "به‌اندازهٔ کافی گرم",
+          "f": "warm enough",
+          "r": "b"
+        },
+        {
+          "p": "پول کافی",
+          "f": "enough money",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{d|too} + adjective • adjective + {a|enough}",
+    "examples": [
+      {
+        "en": "The soup is {d|too hot} to eat.",
+        "fa": "سوپ آن‌قدر داغ است که نمی‌شود آن را خورد."
+      },
+      {
+        "en": "We have {a|enough time} to walk.",
+        "fa": "برای پیاده رفتن وقت کافی داریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`Enough` بعد از صفت و پیش از اسم می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "relative-clauses",
+    "level": "A2",
+    "titleEn": "Relative clauses: who, which, that",
+    "titleFa": "جمله‌های موصولی با who، which و that",
+    "diagram": {
+      "type": "tree",
+      "q": "After the noun",
+      "branches": [
+        {
+          "cond": "شخص",
+          "ans": "who / that",
+          "r": "a"
+        },
+        {
+          "cond": "چیز",
+          "ans": "which / that",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Noun + {a|who / which / that} + clause",
+    "examples": [
+      {
+        "en": "I know a girl {a|who speaks French}.",
+        "fa": "دختری را می‌شناسم که فرانسوی صحبت می‌کند."
+      },
+      {
+        "en": "This is the book {b|that I bought}.",
+        "fa": "این همان کتابی است که خریدم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این جملهٔ کوتاه مشخص می‌کند دربارهٔ کدام شخص یا چیز حرف می‌زنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "gerund-infinitive",
+    "level": "A2",
+    "titleEn": "Verb + -ing or to + verb",
+    "titleFa": "بعد از فعل: ing یا to",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "enjoy reading",
+          "fa": "پس از فعل‌هایی مثل لذت بردن",
+          "r": "a"
+        },
+        {
+          "head": "want to read",
+          "fa": "پس از فعل‌هایی مثل خواستن",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "First verb + {a|verb-ing} / {b|to + base verb}",
+    "examples": [
+      {
+        "en": "I enjoy {a|reading}.",
+        "fa": "از کتاب خواندن لذت می‌برم."
+      },
+      {
+        "en": "I want {b|to read} this book.",
+        "fa": "می‌خواهم این کتاب را بخوانم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "فعل اول تعیین می‌کند شکل بعدی چیست. هر فعل را همراه الگویش یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "phrasal-verbs",
+    "level": "A2",
+    "titleEn": "Phrasal verbs",
+    "titleFa": "فعل‌های عبارتی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "خاموش کردن",
+          "f": "turn off",
+          "r": "a"
+        },
+        {
+          "p": "بلند شدن",
+          "f": "get up",
+          "r": "b"
+        },
+        {
+          "p": "دنبال چیزی گشتن",
+          "f": "look for",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Verb + {b|particle} → a meaning",
+    "examples": [
+      {
+        "en": "Please {a|turn} the light {b|off}.",
+        "fa": "لطفاً چراغ را خاموش کن."
+      },
+      {
+        "en": "I {a|get} {b|up} at seven.",
+        "fa": "ساعت هفت از خواب بلند می‌شوم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعضی فعل‌های عبارتی جداشدنی هستند. می‌گوییم `turn it off`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "reflexive-pronouns",
+    "level": "A2",
+    "titleEn": "Reflexive pronouns",
+    "titleFa": "ضمیرهای انعکاسی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "I",
+          "f": "myself",
+          "r": "a"
+        },
+        {
+          "p": "you",
+          "f": "yourself",
+          "r": "b"
+        },
+        {
+          "p": "he",
+          "f": "himself",
+          "r": "c"
+        },
+        {
+          "p": "she",
+          "f": "herself",
+          "r": "d"
+        },
+        {
+          "p": "it",
+          "f": "itself",
+          "r": "a"
+        },
+        {
+          "p": "we",
+          "f": "ourselves",
+          "r": "a"
+        },
+        {
+          "p": "you (plural)",
+          "f": "yourselves",
+          "r": "c"
+        },
+        {
+          "p": "they",
+          "f": "themselves",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Subject and object refer to {a|the same person}",
+    "examples": [
+      {
+        "en": "She saw {a|herself} in the mirror.",
+        "fa": "او خودش را در آینه دید."
+      },
+      {
+        "en": "We introduced {b|ourselves}.",
+        "fa": "خودمان را معرفی کردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای چند نفر که مخاطب ما هستند از `yourselves` استفاده می‌کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "possessive-pronouns",
+    "level": "A2",
+    "titleEn": "Possessive pronouns: mine, yours",
+    "titleFa": "ضمیرهای ملکی با mine و yours",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "my",
+          "f": "mine",
+          "r": "a"
+        },
+        {
+          "p": "your",
+          "f": "yours",
+          "r": "b"
+        },
+        {
+          "p": "his",
+          "f": "his",
+          "r": "c"
+        },
+        {
+          "p": "her",
+          "f": "hers",
+          "r": "d"
+        },
+        {
+          "p": "our",
+          "f": "ours",
+          "r": "a"
+        },
+        {
+          "p": "their",
+          "f": "theirs",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|my bag} → {b|mine}",
+    "examples": [
+      {
+        "en": "This bag is {b|mine}.",
+        "fa": "این کیف مال من است."
+      },
+      {
+        "en": "Is that coat {c|yours}?",
+        "fa": "آن کت مال توست؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ضمیر ملکی جای اسم و صفت ملکی را با هم می‌گیرد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "quantifiers",
+    "level": "A2",
+    "titleEn": "Quantifiers: a few, a little, and more",
+    "titleFa": "واژه‌های مقدار با a few، a little و چند شکل دیگر",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "a few / few",
+          "fa": "با اسم جمعِ قابل‌شمارش",
+          "r": "a"
+        },
+        {
+          "head": "a little / little",
+          "fa": "با اسم غیرقابل‌شمارش",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|a few} + friends • {b|a little} + milk",
+    "examples": [
+      {
+        "en": "I have {a|a few} friends here.",
+        "fa": "اینجا چند دوست دارم."
+      },
+      {
+        "en": "We have {b|a little} milk left.",
+        "fa": "کمی شیر برایمان مانده است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`Few` و `little` بدون `a` بر کم بودن تعداد یا مقدار تأکید دارند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "used-to",
+    "level": "A2",
+    "titleEn": "Used to: past habits and states",
+    "titleFa": "عادت‌ها و وضعیت‌های گذشته با used to",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Past",
+          "fa": "قبلاً دوچرخه‌سواری می‌کردم",
+          "r": "a"
+        },
+        {
+          "head": "Now",
+          "fa": "الآن دوچرخه‌سواری نمی‌کنم",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Subject + {a|used to} + base verb",
+    "examples": [
+      {
+        "en": "I {a|used to ride} to school.",
+        "fa": "قبلاً با دوچرخه به مدرسه می‌رفتم."
+      },
+      {
+        "en": "We {a|used to live} in Shiraz.",
+        "fa": "قبلاً در شیراز زندگی می‌کردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای عادت یا وضعیتی در گذشته به کار می‌رود که دیگر ادامه ندارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "passive-intro",
+    "level": "A2",
+    "titleEn": "The passive: present and past simple",
+    "titleFa": "مجهول در حال ساده و گذشتهٔ ساده",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Present",
+          "fa": "حال ساده",
+          "r": "a"
+        },
+        {
+          "head": "Past",
+          "fa": "گذشتهٔ ساده",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|am / is / are} or {b|was / were} + past participle",
+    "examples": [
+      {
+        "en": "These bags {a|are made} here.",
+        "fa": "این کیف‌ها اینجا ساخته می‌شوند."
+      },
+      {
+        "en": "The window {b|was fixed} yesterday.",
+        "fa": "پنجره دیروز تعمیر شد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در جملهٔ مجهول، فاعل کسی یا چیزی است که کار روی آن انجام می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "could-requests",
+    "level": "A2",
+    "titleEn": "Polite requests and permission",
+    "titleFa": "درخواست مؤدبانه و اجازه گرفتن",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Could you…?",
+          "fa": "درخواست انجام کاری",
+          "r": "a"
+        },
+        {
+          "head": "Could I…?",
+          "fa": "اجازه گرفتن یا درخواست خدمت",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|Could you} / {b|Could I} + base verb?",
+    "examples": [
+      {
+        "en": "{a|Could you open} the door, please?",
+        "fa": "ممکن است لطفاً در را باز کنید؟"
+      },
+      {
+        "en": "{b|Could I sit} here?",
+        "fa": "ممکن است اینجا بنشینم؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای اجازه گرفتن می‌توانیم از `Can I` یا `May I` هم استفاده کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "suggestions-invitations",
+    "level": "A2",
+    "titleEn": "Suggestions and invitations",
+    "titleFa": "پیشنهاد دادن و دعوت کردن",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Let's…",
+          "fa": "پیشنهاد کار مشترک",
+          "r": "a"
+        },
+        {
+          "head": "Would you like to…?",
+          "fa": "دعوت",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|Let's} / {b|Would you like to} + base verb",
+    "examples": [
+      {
+        "en": "{a|Let's go} for a walk.",
+        "fa": "بیا برویم قدم بزنیم."
+      },
+      {
+        "en": "{b|Would you like to come} to dinner?",
+        "fa": "دوست دارید برای شام بیایید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای پیشنهاد می‌توانیم از `How about` به همراه فعلِ `-ing`دار هم استفاده کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "connectors-basic",
+    "level": "A2",
+    "titleEn": "Connecting ideas with simple clauses",
+    "titleFa": "پیوند دادن جمله‌های ساده",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "افزودن",
+          "f": "and",
+          "r": "a"
+        },
+        {
+          "p": "تضاد",
+          "f": "but",
+          "r": "b"
+        },
+        {
+          "p": "دلیل",
+          "f": "because",
+          "r": "c"
+        },
+        {
+          "p": "نتیجه",
+          "f": "so",
+          "r": "d"
+        },
+        {
+          "p": "زمان",
+          "f": "when",
+          "r": "a"
+        },
+        {
+          "p": "ترتیب",
+          "f": "then",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Idea + {a|connector} + related idea",
+    "examples": [
+      {
+        "en": "I stayed home {a|because} I was sick.",
+        "fa": "خانه ماندم چون مریض بودم."
+      },
+      {
+        "en": "I was tired, {b|so} I went to bed.",
+        "fa": "خسته بودم، برای همین به رختخواب رفتم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`Because` دلیل را معرفی می‌کند و `so` نتیجه را."
+        }
+      ]
+    }
+  },
+  {
+    "id": "might",
+    "level": "A2",
+    "titleEn": "Possibility with might",
+    "titleFa": "احتمال با might",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "might",
+          "fa": "شاید اتفاق بیفتد",
+          "r": "a"
+        },
+        {
+          "head": "might not",
+          "fa": "شاید اتفاق نیفتد",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|might} / {d|might not} + base verb",
+    "examples": [
+      {
+        "en": "It {a|might rain} tonight.",
+        "fa": "شاید امشب باران ببارد."
+      },
+      {
+        "en": "She {d|might not come} today.",
+        "fa": "شاید او امروز نیاید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بعد از `might` فعل بدون `to` و بدون `-s` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "present-perfect-past-simple",
+    "level": "B1",
+    "titleEn": "Present perfect or past simple",
+    "titleFa": "حال کامل یا گذشتهٔ ساده",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Present perfect",
+          "fa": "تجربه تا حال یا نتیجهٔ فعلی",
+          "r": "a"
+        },
+        {
+          "head": "Past simple",
+          "fa": "زمان گذشتهٔ مشخص و تمام‌شده",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|have / has + past participle} • {b|past form}",
+    "examples": [
+      {
+        "en": "I {a|have seen} that film twice.",
+        "fa": "آن فیلم را دو بار دیده‌ام."
+      },
+      {
+        "en": "I {b|saw} it last night.",
+        "fa": "دیشب آن را دیدم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای رویدادی که زمان تمام‌شدهٔ آن را می‌گوییم، مثل دیروز، از گذشتهٔ ساده استفاده می‌کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "first-second-conditional",
+    "level": "B1",
+    "titleEn": "First and second conditionals",
+    "titleFa": "شرطی نوع اول و دوم",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "شرط ممکن",
+          "parts": [
+            {
+              "t": "If I have time,",
+              "r": "a",
+              "w": 15
+            },
+            {
+              "t": "I'll help.",
+              "r": "b",
+              "w": 10
+            }
+          ]
+        },
+        {
+          "label": "شرط فرضی",
+          "parts": [
+            {
+              "t": "If I had time,",
+              "r": "a",
+              "w": 14
+            },
+            {
+              "t": "I'd help.",
+              "r": "b",
+              "w": 9
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "If + {a|present}, {a|will} • If + {b|past}, {b|would}",
+    "examples": [
+      {
+        "en": "If it {a|rains}, we{a|’ll stay} home.",
+        "fa": "اگر باران ببارد، خانه می‌مانیم."
+      },
+      {
+        "en": "If I {b|had} a car, I{b|’d drive} to work.",
+        "fa": "اگر ماشین داشتم، با ماشین سر کار می‌رفتم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در نوع دوم شکل گذشته برای بیان فرض دربارهٔ حال یا آینده است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "should-had-better",
+    "level": "B1",
+    "titleEn": "Should and had better",
+    "titleFa": "should و had better",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "should",
+          "fa": "توصیهٔ معمولی",
+          "r": "a"
+        },
+        {
+          "head": "had better",
+          "fa": "توصیهٔ فوری یا هشدار",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|should} / {b|had better} + base verb",
+    "examples": [
+      {
+        "en": "You {a|should get} more sleep.",
+        "fa": "بهتر است بیشتر بخوابی."
+      },
+      {
+        "en": "We{b|’d better leave} now or we'll miss the bus.",
+        "fa": "بهتر است همین الآن برویم، وگرنه از اتوبوس جا می‌مانیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با `had better` معمولاً هشدار می‌دهیم که انجام ندادن کار پیامدی دارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "passive-basics",
+    "level": "B1",
+    "titleEn": "The passive: basic forms",
+    "titleFa": "ساخت مجهول: شکل‌های پایه",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "حال ساده",
+          "f": "is built",
+          "r": "a"
+        },
+        {
+          "p": "گذشتهٔ ساده",
+          "f": "was built",
+          "r": "b"
+        },
+        {
+          "p": "آینده",
+          "f": "will be built",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|be} in the right form + {b|past participle}",
+    "examples": [
+      {
+        "en": "The bridge {a|was} {b|built} in 1990.",
+        "fa": "پل در سال ۱۹۹۰ ساخته شد."
+      },
+      {
+        "en": "The road {a|will be} {b|repaired} next week.",
+        "fa": "جاده هفتهٔ آینده تعمیر خواهد شد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اگر لازم است بگوییم چه کسی کار را انجام داده، او را با `by` معرفی می‌کنیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "reported-speech",
+    "level": "B1",
+    "titleEn": "Reported speech: basics",
+    "titleFa": "نقل غیرمستقیم: مبانی",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "Direct",
+          "fa": "گفتهٔ مستقیم",
+          "r": "a"
+        },
+        {
+          "head": "Reported",
+          "fa": "بازگویی گفته",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|said} + clause • {b|told} + person + clause",
+    "examples": [
+      {
+        "en": "“I'm tired.” → She {a|said she was} tired.",
+        "fa": "«خسته‌ام.» ← او گفت خسته است."
+      },
+      {
+        "en": "“I know.” → He {b|told me he knew}.",
+        "fa": "«می‌دانم.» ← او به من گفت که می‌داند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ضمیرها را با گوینده و موقعیت هماهنگ کنید. پس از فعل گزارشیِ گذشته، زمان اغلب عقب می‌رود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "modals-deduction",
+    "level": "B1",
+    "titleEn": "Modals of deduction",
+    "titleFa": "افعال وجهی برای نتیجه‌گیری",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "به احتمال زیاد درست است",
+          "f": "must",
+          "r": "a"
+        },
+        {
+          "p": "شاید درست باشد",
+          "f": "might",
+          "r": "b"
+        },
+        {
+          "p": "ممکن نیست درست باشد",
+          "f": "can't",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|must} / {b|might} / {d|can't} + base verb",
+    "examples": [
+      {
+        "en": "The lights are on. She {a|must be} home.",
+        "fa": "چراغ‌ها روشن‌اند. حتماً خانه است."
+      },
+      {
+        "en": "He {d|can't be} here. He's in Paris.",
+        "fa": "امکان ندارد اینجا باشد. او در پاریس است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در این ساخت، فعل وجهی نشان می‌دهد بر اساس شواهد چقدر مطمئن هستیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "so-such",
+    "level": "B1",
+    "titleEn": "So and such",
+    "titleFa": "so و such",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "so",
+          "fa": "پیش از صفت یا قید",
+          "r": "a"
+        },
+        {
+          "head": "such",
+          "fa": "پیش از گروه اسمی",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|so} + adjective • {b|such} + noun phrase",
+    "examples": [
+      {
+        "en": "The train was {a|so slow}.",
+        "fa": "قطار خیلی کند بود."
+      },
+      {
+        "en": "It was {b|such a long trip}.",
+        "fa": "سفر خیلی طولانی بود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با اسم مفردِ قابل‌شمارش می‌گوییم `such a long trip`؛ حرف تعریف بعد از `such` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "used-to-get-used-to",
+    "level": "B1",
+    "titleEn": "Used to and get used to",
+    "titleFa": "used to و get used to",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "used to",
+          "fa": "عادت یا وضعیت گذشته",
+          "r": "a"
+        },
+        {
+          "head": "get used to",
+          "fa": "به چیزی عادت کردن",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|used to} + verb • {b|get used to} + noun / -ing",
+    "examples": [
+      {
+        "en": "I {a|used to walk} to work.",
+        "fa": "قبلاً پیاده به محل کار می‌رفتم."
+      },
+      {
+        "en": "I'm {b|getting used to waking up} early.",
+        "fa": "دارم به زود بیدار شدن عادت می‌کنم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پس از `get used to` از اسم یا فعلِ `-ing`دار استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "wish-hope",
+    "level": "B1",
+    "titleEn": "Wish and hope",
+    "titleFa": "بیان آرزو و امید با wish و hope",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "امید به نتیجهٔ ممکن",
+          "f": "hope + clause",
+          "r": "a"
+        },
+        {
+          "p": "آرزوی تغییر در حال",
+          "f": "wish + past",
+          "r": "b"
+        },
+        {
+          "p": "پشیمانی از گذشته",
+          "f": "wish + past perfect",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "I {a|hope} it works. • I {b|wish} it worked.",
+    "examples": [
+      {
+        "en": "I {a|hope} you feel better soon.",
+        "fa": "امیدوارم زودتر حالت بهتر شود."
+      },
+      {
+        "en": "I {b|wish I lived} near the sea.",
+        "fa": "کاش نزدیک دریا زندگی می‌کردم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای پشیمانی از گذشته، می‌توانیم بگوییم `I wish I had called`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "past-perfect-basics",
+    "level": "B1",
+    "titleEn": "Past perfect basics",
+    "titleFa": "گذشتهٔ کامل در انگلیسی",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "label": "had left",
+          "fa": "رویداد اول",
+          "r": "a",
+          "w": 1
+        },
+        {
+          "k": "point",
+          "label": "arrived",
+          "fa": "رویداد بعدی",
+          "r": "b",
+          "w": 1
+        }
+      ]
+    },
+    "formula": "Subject + {a|had} + {b|past participle}",
+    "examples": [
+      {
+        "en": "The bus {a|had} {b|left} before I {c|arrived}.",
+        "fa": "پیش از اینکه برسم اتوبوس رفته بود."
+      },
+      {
+        "en": "She {a|had} {b|finished} dinner when I {c|called}.",
+        "fa": "وقتی زنگ زدم، شامش را تمام کرده بود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "گذشتهٔ کامل رویدادی را نشان می‌دهد که پیش از زمان یا رویداد دیگری در گذشته رخ داده بود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "should-have-could-have",
+    "level": "B1",
+    "titleEn": "Should have and could have for past regrets",
+    "titleFa": "بیان پشیمانی و فرصت ازدست‌رفته با should have و could have",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "should have",
+          "fa": "بهتر بود انجام می‌دادم",
+          "r": "a"
+        },
+        {
+          "head": "could have",
+          "fa": "می‌توانستم انجام دهم",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|should have} / {b|could have} + past participle",
+    "examples": [
+      {
+        "en": "I {a|should have called} you.",
+        "fa": "باید به تو زنگ می‌زدم."
+      },
+      {
+        "en": "We {b|could have taken} the bus.",
+        "fa": "می‌توانستیم با اتوبوس برویم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در این کاربرد، `could have` از فرصتی می‌گوید که از آن استفاده نکردیم."
+        }
+      ]
+    }
+  }
+]

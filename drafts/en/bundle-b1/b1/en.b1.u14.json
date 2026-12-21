@@ -154,7 +154,8 @@
               "b": "مسئول پذیرش فقط دربارهٔ پوشه خبر داد.",
               "c": "مایا تعمیرکار معرفی نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u14.l1.q2",
@@ -187,7 +188,8 @@
               "b": "برنامهٔ کلاس در گفت‌وگو نیامده است.",
               "c": "نقشه‌ای در جیب ذکر نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u14.l1.q3",
@@ -212,7 +214,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "One visitor is Maya, the artist ___ taught the watercolor class this morning.",
+            "evidence": "One visitor is Maya, the artist who taught the watercolor class this morning.",
             "feedback": {
               "fa": "برای اشاره به شخص، who مناسب است."
             },
@@ -251,7 +253,9 @@
               "b": "who برای شخص است.",
               "c": "where برای مکان است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
         },
         {
           "id": "en.b1.u14.l1.q4",
@@ -304,13 +308,119 @@
             ],
             "evidence": "Maya also remembers the gallery room where the class met.",
             "feedback": {
-              "fa": "جملهٔ موصولی مکان را با where مشخص می‌کند."
+              "fa": "کلاس در یکی از اتاق‌های گالری برگزار شد."
             },
             "distractorFeedback": {
-              "b": "این محل در گفت‌وگو معرفی نشده است.",
-              "c": "این محل در گفت‌وگو معرفی نشده است."
+              "b": "کلاس در اتاق گالری بود، نه در کمد وسایل.",
+              "c": "محل کلاس اتاق گالری بود؛ اتاق مطالعه در این گفت‌وگو مطرح نیست."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u14.l1.g1",
+          "exercise": {
+            "id": "en.b1.u14.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اشاره به شخصی که فاعل بند موصولی است از who استفاده می‌کنیم."
+            },
+            "stimulus": "Maya is the artist ___ taught the watercolor class.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "where",
+              "b": "who",
+              "c": "whose"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Maya is the artist who taught the watercolor class.",
+            "feedback": {
+              "fa": "برای اشاره به شخصی که فاعل بند موصولی است از who استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "where مکانِ وقوع عمل را نشان می‌دهد، اما اینجا خود مایا تدریس کرده است.",
+              "c": "whose مالکیت را بیان می‌کند و پیش از اسم می‌آید، نه مستقیم پیش از taught."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.b1.u14.l1.g2",
+          "exercise": {
+            "id": "en.b1.u14.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای معرفی مکانی که رویداد در آن اتفاق افتاد از where استفاده می‌کنیم."
+            },
+            "stimulus": "Maya remembers the gallery room ___ the class met.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "who",
+              "b": "whose",
+              "c": "where"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Maya remembers the gallery room where the class met.",
+            "feedback": {
+              "fa": "برای معرفی مکانی که رویداد در آن اتفاق افتاد از where استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "who به شخص اشاره می‌کند، درحالی‌که room مکان برگزاری کلاس است.",
+              "b": "whose مالکیت را بیان می‌کند و اینجا رابطهٔ مکانی لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.b1.u14.l1.g3",
+          "exercise": {
+            "id": "en.b1.u14.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "وقتی that مفعول بند موصولی است، مفعول را با ضمیر تکرار نمی‌کنیم."
+            },
+            "stimulus": "This is the sketch that ___.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "she drew",
+              "b": "she drew it",
+              "c": "she drew them"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "This is the sketch that she drew.",
+            "feedback": {
+              "fa": "وقتی that مفعول بند موصولی است، مفعول را با ضمیر تکرار نمی‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "it همان مفعولی را تکرار می‌کند که با that معرفی شده است.",
+              "c": "them هم مفعول اضافی است و هم با sketch مفرد سازگار نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
         }
       ],
       "generation": "llm",
@@ -326,16 +436,17 @@
         {
           "tipFa": "جملهٔ موصولیِ مشخص‌کننده بعد از اسم می‌آید و معمولاً ویرگول ندارد. برای شخص از who، برای چیز از that یا which و برای مکان از where استفاده کنید. ضمیر مفعولی را تکرار نکنید: the sketch that she drew، نه the sketch that she drew it.",
           "examplesFr": [
-            "One visitor is Maya, the artist who taught the watercolor class this morning.",
-            "This one is dark green, and it has a label that is hidden under the strap.",
-            "Maya also remembers the gallery room where the class met."
+            "Maya is the artist who taught the watercolor class.",
+            "The portfolio has a label that is hidden under the strap.",
+            "Maya remembers the gallery room where the class met.",
+            "This is the sketch that she drew."
           ],
           "noteId": "relative-clauses"
         }
       ],
       "resourceTags": [
         "describing",
-        "b1"
+        "lost-property"
       ],
       "study": {
         "canDoFr": [
@@ -380,8 +491,8 @@
     {
       "id": "en.b1.u14.l2",
       "targetLanguage": "en",
-      "titleFr": "Choosing a Chair for the Library",
-      "objectiveFr": "Choose the safe chair for a library reading corner by comparing two similar donations.",
+      "titleFr": "Choosing a Lamp for the Reading Room",
+      "objectiveFr": "Compare two donated lamps, explain why neither is safe, and arrange a replacement for the reading room.",
       "turns": [
         {
           "id": "t1",
@@ -510,9 +621,9 @@
             "objective": {
               "fa": "درک جزئیات و جمله‌های موصولی در گفت‌وگو"
             },
-            "stimulus": "Dean: I checked the cord, which has a split near the plug. We should not send that one.",
+            "stimulus": "Rosa: The brass lamp has a shade that points down, so it would be comfortable for reading.\n\nDean: I checked the cord, which has a split near the plug. We should not send that one.",
             "prompt": {
-              "fr": "Why should they avoid the brass lamp?",
+              "fr": "Why should they avoid sending the brass lamp?",
               "fa": "چرا نباید چراغ برنجی را بفرستند؟"
             },
             "options": {
@@ -523,7 +634,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I checked the cord, which has a split near the plug. We should not send that one.",
+            "evidence": "the cord, which has a split near the plug",
             "feedback": {
               "fa": "سیم نزدیک دوشاخه شکاف دارد و استفاده از چراغ ایمن نیست."
             },
@@ -531,7 +642,8 @@
               "b": "کلاهک رو به پایین برای مطالعه مناسب است.",
               "c": "گم شدن کلید مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u14.l2.q2",
@@ -564,7 +676,8 @@
               "b": "گفت‌وگو می‌گوید چراغ مدتی کار کرد.",
               "c": "شکستن کلاهک ذکر نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u14.l2.q3",
@@ -589,7 +702,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The other lamp has a paper tag ___ says tested, but the tag is hard to read.",
+            "evidence": "The other lamp has a paper tag that says tested, but the tag is hard to read.",
             "feedback": {
               "fa": "that برای اشاره به شیء در جملهٔ موصولی به کار می‌رود."
             },
@@ -597,7 +710,9 @@
               "b": "who برای اشاره به شخص است، نه برچسب.",
               "c": "where برای مکان به کار می‌رود."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
         },
         {
           "id": "en.b1.u14.l2.q4",
@@ -644,7 +759,7 @@
               "fa": "ابزارها کجا نگهداری می‌شوند؟"
             },
             "options": {
-              "a": "In the volunteers room",
+              "a": "In the room with the supply cabinet",
               "b": "In the reading room",
               "c": "At the hardware store"
             },
@@ -653,13 +768,119 @@
             ],
             "evidence": "Let us check the note. The cabinet is in the room where the volunteers store tools.",
             "feedback": {
-              "fa": "ابزارها در اتاق داوطلب‌ها نگهداری می‌شوند."
+              "fa": "ابزارها در اتاقی هستند که کمد وسایل در آن قرار دارد."
             },
             "distractorFeedback": {
-              "b": "اتاق مطالعه مقصد چراغ است.",
-              "c": "فروشگاه ابزارفروشی تعمیرکار است."
+              "b": "چراغ برای اتاق مطالعه است؛ ابزارها کنار کمد وسایل‌اند.",
+              "c": "ابزارها در اتاقِ مرکز نگهداری می‌شوند؛ فروشگاه برای تهیهٔ چراغ تازه است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u14.l2.g1",
+          "exercise": {
+            "id": "en.b1.u14.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اشاره به یک شیء که فاعل بند موصولی است می‌توان از that استفاده کرد."
+            },
+            "stimulus": "The brass lamp has a shade ___ points down.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "where",
+              "b": "that",
+              "c": "who"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The brass lamp has a shade that points down.",
+            "feedback": {
+              "fa": "برای اشاره به یک شیء که فاعل بند موصولی است می‌توان از that استفاده کرد."
+            },
+            "distractorFeedback": {
+              "a": "where مکان وقوع کار را معرفی می‌کند، اما shade خودش فاعل points است.",
+              "c": "who برای شخص می‌آید، اما shade یک شیء است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.b1.u14.l2.g2",
+          "exercise": {
+            "id": "en.b1.u14.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "وقتی that مفعول بند موصولی است، ضمیر مفعولی دیگری اضافه نمی‌کنیم."
+            },
+            "stimulus": "This is the lamp that ___.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "we tested it",
+              "b": "we tested them",
+              "c": "we tested"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "This is the lamp that we tested.",
+            "feedback": {
+              "fa": "وقتی that مفعول بند موصولی است، ضمیر مفعولی دیگری اضافه نمی‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "it مفعول tested را بی‌دلیل تکرار می‌کند.",
+              "b": "them مفعول اضافه است و با lamp مفرد هم سازگار نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
+        },
+        {
+          "id": "en.b1.u14.l2.g3",
+          "exercise": {
+            "id": "en.b1.u14.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "that فروشگاه را به بند موصولی وصل می‌کند و فاعل repaired است."
+            },
+            "stimulus": "I can call the hardware store ___ repaired the fan.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "that",
+              "b": "where",
+              "c": "whose"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I can call the hardware store that repaired the fan.",
+            "feedback": {
+              "fa": "that فروشگاه را به بند موصولی وصل می‌کند و فاعل repaired است."
+            },
+            "distractorFeedback": {
+              "b": "where مکان انجام کار را نشان می‌دهد، اما اینجا بند به فاعل repaired نیاز دارد.",
+              "c": "whose مالکیت را بیان می‌کند و باید پیش از اسم بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "relative-clauses"
         }
       ],
       "generation": "llm",
@@ -673,18 +894,19 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "جملهٔ موصولیِ مشخص‌کننده بعد از اسم می‌آید و معمولاً ویرگول ندارد. برای شخص از who، برای چیز از that یا which و برای مکان از where استفاده کنید. ضمیر مفعولی را تکرار نکنید: the sketch that she drew، نه the sketch that she drew it.",
+          "tipFa": "برای مشخص کردن یک شیء یا یک کسب‌وکار، می‌توان از that استفاده کرد. برای توضیح اضافه دربارهٔ اسمِ مشخص، بند را با ویرگول جدا کنید و برای چیزها از which استفاده کنید.",
           "examplesFr": [
             "The brass lamp has a shade that points down, so it would be comfortable for reading.",
-            "The other lamp has a paper tag that says tested, but the tag is hard to read.",
+            "I checked the cord, which has a split near the plug.",
             "I can call the hardware store that repaired the center’s fan last month."
           ],
           "noteId": "relative-clauses"
         }
       ],
       "resourceTags": [
-        "describing",
-        "b1"
+        "relative-clauses",
+        "lighting",
+        "repairs"
       ],
       "study": {
         "canDoFr": [

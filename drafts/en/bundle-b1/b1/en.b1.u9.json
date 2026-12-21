@@ -129,7 +129,7 @@
             "options": {
               "a": "A stranger recognized the trail from the sign.",
               "b": "The photo showed her home address.",
-              "c": "Her cousin asked her to delete every picture."
+              "c": "A relative asked her to delete every picture."
             },
             "acceptedOptionIds": [
               "a"
@@ -140,9 +140,10 @@
             },
             "distractorFeedback": {
               "b": "در گفت‌وگو نشانی خانه مطرح نشده است.",
-              "c": "دخترخاله‌اش چنین درخواستی نکرد."
+              "c": "مایا از یکی از بستگانش خواست برچسب را بردارد؛ کسی از مایا نخواست همهٔ عکس‌ها را پاک کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.phone-habits-1.q2",
@@ -172,10 +173,11 @@
               "fa": "مایا دسترسی آلبوم را به دوستان محدود کرد."
             },
             "distractorFeedback": {
-              "b": "آلبوم پیش از تغییر عمومی بود، اما اکنون این‌طور نیست.",
-              "c": "محدودیت فقط به دخترخاله‌اش داده نشده است."
+              "b": "آلبوم قبلاً عمومی بود؛ مایا دسترسی را تغییر داد.",
+              "c": "دسترسی برای همهٔ دوستان مجاز است، نه فقط یکی از بستگان."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.phone-habits-1.q3",
@@ -200,15 +202,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I did. I do not mind sharing the view, but I avoid ___ places we visit in real time.",
+            "evidence": "I did. I do not mind sharing the view, but I avoid showing places we visit in real time.",
             "feedback": {
               "fa": "پس از avoid فعل ing می‌آید: avoid showing."
             },
             "distractorFeedback": {
-              "b": "پس از avoid در این کاربرد فعل ing می‌آید.",
-              "c": "پس از avoid نمی‌آید شکل سادهٔ فعل."
+              "b": "avoid برای بیان پرهیز از کاری مصدر to show نمی‌گیرد.",
+              "c": "show شکل ساده است؛ پس از avoid باید showing بیاید."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "gerund-infinitive"
         },
         {
           "id": "en.b1.phone-habits-1.q4",
@@ -246,7 +250,7 @@
             },
             "options": {
               "a": "It revealed the trail name.",
-              "b": "It blocked her cousin from commenting.",
+              "b": "It stopped a relative from commenting.",
               "c": "It made the photo too dark."
             },
             "acceptedOptionIds": [
@@ -257,10 +261,116 @@
               "fa": "برچسب نام مسیر را آشکار می‌کرد و می‌توانست محل را مشخص کند."
             },
             "distractorFeedback": {
-              "b": "مسدودکردن نظر دخترخاله مطرح نیست.",
+              "b": "برچسب نام مسیر را نشان می‌داد؛ مایا برای پنهان ماندن نام مسیر آن را برداشت.",
               "c": "روشنایی عکس ارتباطی به برچسب ندارد."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.phone-habits-1.g1",
+          "exercise": {
+            "id": "en.b1.phone-habits-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از avoid، فعل بعدی با ing می‌آید."
+            },
+            "stimulus": "I avoid ___ places in real time.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to show",
+              "b": "showing",
+              "c": "show"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I avoid showing places in real time.",
+            "feedback": {
+              "fa": "بعد از avoid، فعل بعدی با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "avoid مصدر با to نمی‌گیرد.",
+              "c": "show شکل ساده است و بعد از avoid به showing نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "gerund-infinitive"
+        },
+        {
+          "id": "en.b1.phone-habits-1.g2",
+          "exercise": {
+            "id": "en.b1.phone-habits-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای تأکید بر گروه اسمی a close call، پیش از آن such می‌آید."
+            },
+            "stimulus": "That was ___ a close call.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "so",
+              "b": "very",
+              "c": "such"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "That was such a close call.",
+            "feedback": {
+              "fa": "برای تأکید بر گروه اسمی a close call، پیش از آن such می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "so در این ساخت پیش از صفت می‌آید و قبل از a close call قرار نمی‌گیرد.",
+              "b": "very می‌تواند صفت را تقویت کند، اما پیش از گروه اسمی a close call نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "so-such"
+        },
+        {
+          "id": "en.b1.phone-habits-1.g3",
+          "exercise": {
+            "id": "en.b1.phone-habits-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "وقتی want با فعل دیگری می‌آید، آن فعل در این جمله مصدر با to است."
+            },
+            "stimulus": "I want ___ the tags before I post the photo.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to review",
+              "b": "reviewing",
+              "c": "review"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I want to review the tags before I post the photo.",
+            "feedback": {
+              "fa": "وقتی want با فعل دیگری می‌آید، آن فعل در این جمله مصدر با to است."
+            },
+            "distractorFeedback": {
+              "b": "در این کاربرد، want با مصدر to review می‌آید و reviewing نمی‌گیرد.",
+              "c": "review بدون to مکمل فعلیِ want نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "gerund-infinitive"
         }
       ],
       "generation": "llm",
@@ -293,7 +403,7 @@
       ],
       "resourceTags": [
         "technology",
-        "b1"
+        "privacy"
       ],
       "study": {
         "canDoFr": [
@@ -451,7 +561,7 @@
             "objective": {
               "fa": "چرا آوا نگران بی‌صداکردن گفت‌وگو بود؟"
             },
-            "stimulus": "Ava: I tried muting it, but I was afraid of missing the room change for our presentation.\nNoah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.",
+            "stimulus": "Ava: I tried muting it, but I was afraid of missing the room change for our presentation.",
             "prompt": {
               "fr": "Why was Ava worried about muting the chat?",
               "fa": "چرا آوا نگران بی‌صداکردن گفت‌وگو بود؟"
@@ -464,7 +574,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Ask your project partner to text you if the room changes",
+            "evidence": "I was afraid of missing the room change for our presentation.",
             "feedback": {
               "fa": "او نگران بود خبر تغییر اتاق ارائه را نبیند."
             },
@@ -472,7 +582,8 @@
               "b": "گم‌شدن گوشی در گفت‌وگو مطرح نشده است.",
               "c": "موضوع ارائه مسئلهٔ او نبود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.phone-habits-2.q2",
@@ -484,7 +595,7 @@
             "objective": {
               "fa": "چه برنامه‌ای برای دریافت خبر مهم پیشنهاد شد؟"
             },
-            "stimulus": "Noah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.\nAva: That is such a simple plan. I will tell Lina before our next study session.",
+            "stimulus": "Noah: Ask your project partner to text you if the room changes. Then you can leave the other alerts off.\n\nAva: Yes. She texted me directly, so I found the new room in time and turned in the outline too.",
             "prompt": {
               "fr": "How will Ava receive an important room update?",
               "fa": "آوا چگونه از تغییر مهم اتاق باخبر می‌شود؟"
@@ -497,7 +608,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "text you if the room changes",
+            "evidence": "She texted me directly",
             "feedback": {
               "fa": "قرار شد لینا در صورت تغییر اتاق مستقیماً به آوا پیامک بدهد."
             },
@@ -505,7 +616,8 @@
               "b": "تماس معلم با خانه مطرح نشده است.",
               "c": "قرار شد اعلان‌های دیگر خاموش بمانند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.phone-habits-2.q3",
@@ -530,15 +642,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "You might also try ___ your phone in your bag until your break.",
+            "evidence": "You might also try leaving your phone in your bag until your break.",
             "feedback": {
-              "fa": "try در این جمله به معنی امتحان‌کردن یک روش است و پس از آن فعل ing می‌آید."
+              "fa": "وقتی try به معنی امتحان‌کردن یک روش است، فعل بعدی به شکل leaving می‌آید."
             },
             "distractorFeedback": {
-              "b": "بعد از try در این معنی، to leaving نادرست است.",
-              "c": "پس از try در این کاربرد فعل ing می‌آید."
+              "b": "to leaving در این ساخت درست نیست؛ برای امتحان‌کردن یک روش از try leaving استفاده می‌کنیم.",
+              "c": "leave شکل ساده است؛ اینجا برای امتحان کردن روش از leaving استفاده می‌کنیم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "gerund-infinitive"
         },
         {
           "id": "en.b1.phone-habits-2.q4",
@@ -584,13 +698,119 @@
             ],
             "evidence": "finished the outline",
             "feedback": {
-              "fa": "آوا طرح کلی را تمام کرد؛ ارائهٔ نهایی هنوز مطرح نشده بود."
+              "fa": "آوا طرح کلی ارائه را تمام کرد."
             },
             "distractorFeedback": {
               "b": "گفت‌وگو نمی‌گوید ارائهٔ نهایی را تمام کرده است.",
               "c": "پیامی به معلم فرستادن ذکر نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.phone-habits-2.g1",
+          "exercise": {
+            "id": "en.b1.phone-habits-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از keep به معنی ادامه دادن، فعل با ing می‌آید."
+            },
+            "stimulus": "I keep ___ the group chat while I work.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to open",
+              "b": "opening",
+              "c": "open"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I keep opening the group chat while I work.",
+            "feedback": {
+              "fa": "بعد از keep به معنی ادامه دادن، فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "keep به معنی ادامه دادن مصدر با to نمی‌گیرد.",
+              "c": "open شکل ساده است و بعد از keep به opening نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "gerund-infinitive"
+        },
+        {
+          "id": "en.b1.phone-habits-2.g2",
+          "exercise": {
+            "id": "en.b1.phone-habits-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در ساخت so … that، پیش از صفت distracting از so استفاده می‌کنیم."
+            },
+            "stimulus": "The alerts were ___ distracting that I couldn't work.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "such",
+              "b": "such a",
+              "c": "so"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The alerts were so distracting that I couldn't work.",
+            "feedback": {
+              "fa": "در ساخت so … that، پیش از صفت distracting از so استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "such پیش از گروه اسمی می‌آید و distracting در اینجا فقط صفت است.",
+              "b": "such a به اسم مفرد نیاز دارد، اما اینجا بعد از آن فقط صفت آمده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "so-such"
+        },
+        {
+          "id": "en.b1.phone-habits-2.g3",
+          "exercise": {
+            "id": "en.b1.phone-habits-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای تأکید بر گروه اسمی مفرد و قابل‌شمارش، پیش از صفت و اسم از such a استفاده می‌کنیم."
+            },
+            "stimulus": "That is ___ simple plan.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "such a",
+              "b": "so a",
+              "c": "such"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "That is such a simple plan.",
+            "feedback": {
+              "fa": "برای تأکید بر گروه اسمی مفرد و قابل‌شمارش، پیش از صفت و اسم از such a استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "پیش از گروه اسمی a simple plan، so a به کار نمی‌رود.",
+              "c": "plan مفرد و قابل‌شمارش است و در این ساخت بعد از such به a نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "so-such"
         }
       ],
       "generation": "llm",
@@ -605,10 +825,11 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "keep و try (به معنی امتحان‌کردن) با فعل ing می‌آیند؛ اما want و be afraid معمولاً با مصدر با to می‌آیند. تفاوت را از روی فعل پیشین یاد بگیرید.",
+          "tipFa": "پس از keep به معنی ادامه دادن و try به معنی امتحان کردن یک روش، فعل ing می‌آید. در afraid of نیز پس از حرف اضافهٔ of می‌توان فعل ing آورد.",
           "examplesFr": [
-            "I keep opening the group chat.",
-            "I was afraid of missing the update."
+            "I keep opening the class group chat while I study.",
+            "You might also try leaving your phone in your bag until your break.",
+            "I was afraid of missing the room change for our presentation."
           ],
           "noteId": "gerund-infinitive"
         },
@@ -623,7 +844,7 @@
       ],
       "resourceTags": [
         "technology",
-        "b1"
+        "notifications"
       ],
       "study": {
         "canDoFr": [
@@ -654,7 +875,7 @@
           ],
           "promptFr": "What does Noah suggest Ava do about the room update?",
           "options": {
-            "a": "Ask Lina to text her if the room changes",
+            "a": "Ask her project partner to text her if the room changes.",
             "b": "Keep every notification on",
             "c": "Cancel the presentation"
           },

@@ -4,7 +4,7 @@
       "id": "en.b1.u16.l1",
       "targetLanguage": "en",
       "titleFr": "Complaints and Customer Service — Asking for a repair",
-      "objectiveFr": "Lena asks a phone shop to inspect her damaged phone; the technician finds a covered charging-port problem, so she agrees to wait for a screen estimate.",
+      "objectiveFr": "Ask for a phone repair and a screen replacement estimate using polite requests.",
       "turns": [
         {
           "id": "t1",
@@ -154,7 +154,8 @@
               "b": "آسیب صفحه‌نمایش صریحاً خارج از پوشش است.",
               "c": "گفت‌وگو نمی‌گوید باتری تعویض می‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u16.l1.q2",
@@ -187,7 +188,8 @@
               "b": "لنا گوشی را همراه آورده است.",
               "c": "ایمیل ضمانت‌نامه در دسترس لناست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u16.l1.q3",
@@ -201,8 +203,8 @@
             },
             "stimulus": "___ you give me an estimate for replacing the screen?",
             "prompt": {
-              "fr": "Complete the line from the conversation.",
-              "fa": "جمله را با واژهٔ درست کامل کنید."
+              "fr": "Complete the polite request from the conversation.",
+              "fa": "درخواست مؤدبانهٔ گفت‌وگو را کامل کنید."
             },
             "options": {
               "a": "Could",
@@ -212,15 +214,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "you give me an estimate for replacing the screen?",
+            "evidence": "Could you give me an estimate for replacing the screen?",
             "feedback": {
               "fa": "Could برای درخواست مؤدبانه می‌آید و پس از آن فعل سادهٔ give استفاده می‌شود."
             },
             "distractorFeedback": {
-              "b": "Did پرسش گذشته می‌سازد.",
-              "c": "Has در این ساختار درست نیست."
+              "b": "Did you give دربارهٔ کاری در گذشته می‌پرسد و در اینجا درخواست برآورد نمی‌کند.",
+              "c": "Has با you سازگار نیست و حال کامل هم به given نیاز دارد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         },
         {
           "id": "en.b1.u16.l1.q4",
@@ -285,7 +289,113 @@
               "b": "کارلوس نمی‌گوید صفحه‌نمایش را بی‌اجازه عوض می‌کند.",
               "c": "تحویل گوشی جدید مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u16.l1.g1",
+          "exercise": {
+            "id": "en.b1.u16.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در درخواست با Could you، بعد از فاعل شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "Could you ___ me an estimate for replacing the screen?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to give",
+              "b": "give",
+              "c": "giving"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could you give me an estimate for replacing the screen?",
+            "feedback": {
+              "fa": "در درخواست با Could you، بعد از فاعل شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "بعد از Could you، فعل give بدون to می‌آید.",
+              "c": "giving شکل ing است و بعد از could شکل ساده لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.b1.u16.l1.g2",
+          "exercise": {
+            "id": "en.b1.u16.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در درخواست با Would you mind، فعل بعدی با ing می‌آید."
+            },
+            "stimulus": "Would you mind ___ me the screen?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "show",
+              "b": "to show",
+              "c": "showing"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Would you mind showing me the screen?",
+            "feedback": {
+              "fa": "در درخواست با Would you mind، فعل بعدی با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "بعد از Would you mind، شکل ing می‌آید، نه فعل ساده.",
+              "b": "پس از mind در این درخواست، مصدر با to نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.b1.u16.l1.g3",
+          "exercise": {
+            "id": "en.b1.u16.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش غیرمستقیم بعد از if، فاعل پیش از فعل می‌آید."
+            },
+            "stimulus": "Could you tell me if ___ possible?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "a repair is",
+              "b": "is a repair",
+              "c": "does a repair be"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could you tell me if a repair is possible?",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم بعد از if، فاعل پیش از فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "is a repair ترتیب پرسش مستقیم دارد و بعد از if ترتیب خبری لازم است.",
+              "c": "در پرسش غیرمستقیم با be از does استفاده نمی‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -299,15 +409,19 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "در درخواست مودبانه، Could you را با فعل ساده می‌سازیم و بعد از Would you mind فعل ing می‌آید. در پرسش غیرمستقیم ترتیب خبری را حفظ کنید: Could you tell me if a repair is possible? نه if is a repair possible.",
+          "tipFa": "در درخواست مؤدبانه، Could you را با فعل ساده می‌سازیم و بعد از Would you mind فعل ing می‌آید. در پرسش غیرمستقیم ترتیب خبری را حفظ کنید: Could you tell me if a repair is possible? نه if is a repair possible.",
           "examplesFr": [
             "Would you mind showing me the screen?",
-            "Could you give me an estimate for replacing the screen?"
+            "Could you give me an estimate for replacing the screen?",
+            "Could you tell me if a repair is possible today?"
           ],
           "noteId": "could-requests"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "customer-service",
+        "repairs"
+      ],
       "study": {
         "canDoFr": [
           "I can explain a service problem and make a polite request for a repair or refund."
@@ -351,7 +465,7 @@
       "id": "en.b1.u16.l2",
       "targetLanguage": "en",
       "titleFr": "Complaints and Customer Service — Requesting a refund",
-      "objectiveFr": "Malik spots a duplicate gym payment; Jenna confirms both charges and sends the refund request to the billing team.",
+      "objectiveFr": "Explain a duplicate gym payment, request a refund, and ask about follow-up.",
       "turns": [
         {
           "id": "t1",
@@ -492,7 +606,7 @@
             "options": {
               "a": "He was charged twice for one membership plan.",
               "b": "His membership was canceled.",
-              "c": "He cannot open the gym."
+              "c": "He cannot get into the gym."
             },
             "acceptedOptionIds": [
               "a"
@@ -505,7 +619,8 @@
               "b": "گفت‌وگو دربارهٔ لغو عضویت نیست.",
               "c": "مشکلی دربارهٔ ورود به باشگاه مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u16.l2.q2",
@@ -519,8 +634,8 @@
             },
             "stimulus": "Malik: Hi, Jenna. I’m calling about my gym membership payment from this morning.\nJenna: I can help. What seems to be the problem?\nMalik: My bank app shows a duplicate charge for the same monthly plan.\nJenna: I’m sorry about that. Could you read me the confirmation number in your email?\nMalik: It is 58421. Would you mind checking whether both transactions went through?\nJenna: Thank you. I can see two completed payments on your account.\nMalik: I only signed up once. Could you refund the extra payment, please?\nJenna: Yes. I’ll send the details to our billing team so they can review the duplicate payment.\nMalik: I appreciate that. Could you tell me when I will hear back?\nJenna: I cannot give an exact date, but I’ll email you when the billing team approves the refund.\nMalik: That works. Would you mind emailing me as soon as the billing team approves it?\nJenna: Of course. I’ve added that request. You can check your statement later to confirm the refund.\nMalik: Thanks for sorting it out. I’ll watch for your email and check the statement later.\nJenna: You’re welcome, Malik. I’m sorry for the extra charge, and I’ll follow up as soon as I hear back.",
             "prompt": {
-              "fr": "Who will process the extra payment return?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Who will review the duplicate payment?",
+              "fa": "چه کسی پرداخت تکراری را بررسی می‌کند؟"
             },
             "options": {
               "a": "The billing team.",
@@ -532,13 +647,14 @@
             ],
             "evidence": "I’ll send the details to our billing team so they can review the duplicate payment.",
             "feedback": {
-              "fa": "جنا جزئیات را برای تیم مالی می‌فرستد تا مبلغ را برگردانند."
+              "fa": "جنا جزئیات پرداخت تکراری را برای بخش امور مالی می‌فرستد تا آن را بررسی کنند."
             },
             "distractorFeedback": {
               "b": "مدیر بانک در گفت‌وگو مطرح نیست.",
               "c": "نقش مربی در این پیگیری مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u16.l2.q3",
@@ -552,8 +668,8 @@
             },
             "stimulus": "___ you refund the extra payment, please?",
             "prompt": {
-              "fr": "Complete the line from the conversation.",
-              "fa": "جمله را با واژهٔ درست کامل کنید."
+              "fr": "Complete the polite request from the conversation.",
+              "fa": "درخواست مؤدبانهٔ گفت‌وگو را کامل کنید."
             },
             "options": {
               "a": "Could",
@@ -563,15 +679,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "you refund the extra payment, please?",
+            "evidence": "Could you refund the extra payment, please?",
             "feedback": {
               "fa": "Could برای درخواست مؤدبانه می‌آید و پس از آن فعل سادهٔ refund می‌آید."
             },
             "distractorFeedback": {
-              "b": "Was در این جمله درخواست نمی‌سازد.",
-              "c": "Have در این ساختار درست نیست."
+              "b": "Was با you سازگار نیست و نمی‌تواند مستقیم پیش از refund کمکیِ این درخواست باشد.",
+              "c": "Have you برای پرسش حال کامل به refunded نیاز دارد؛ مالک در اینجا درخواست بازپرداخت می‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         },
         {
           "id": "en.b1.u16.l2.q4",
@@ -629,7 +747,113 @@
               "b": "هیچ صحبتی از لغو عضویت نشده است.",
               "c": "در گفت‌وگو ارسال کلید تازه مطرح نمی‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u16.l2.g1",
+          "exercise": {
+            "id": "en.b1.u16.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در درخواست مؤدبانه با Could you از شکل سادهٔ فعل استفاده می‌کنیم."
+            },
+            "stimulus": "Could you ___ the extra payment, please?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to refund",
+              "b": "refund",
+              "c": "refunding"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could you refund the extra payment, please?",
+            "feedback": {
+              "fa": "در درخواست مؤدبانه با Could you از شکل سادهٔ فعل استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "پس از could، فعل refund بدون to می‌آید.",
+              "c": "refunding شکل ing است و پس از could شکل ساده لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.b1.u16.l2.g2",
+          "exercise": {
+            "id": "en.b1.u16.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش غیرمستقیم، فاعل پیش از فعل می‌آید و does پرسشی حذف می‌شود."
+            },
+            "stimulus": "Could you tell me how long ___?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "does the refund usually take",
+              "b": "takes the refund usually",
+              "c": "the refund usually takes"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Could you tell me how long the refund usually takes?",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم، فاعل پیش از فعل می‌آید و does پرسشی حذف می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "does the refund usually take ترتیب سؤال مستقیم دارد، اما اینجا سؤال درون جمله است.",
+              "b": "در سؤال غیرمستقیم، فاعل the refund پیش از takes می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.b1.u16.l2.g3",
+          "exercise": {
+            "id": "en.b1.u16.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش مؤدبانه، could پیش از فاعل و شکل سادهٔ فعل پس از فاعل می‌آید."
+            },
+            "stimulus": "___ send me a confirmation of the refund, please?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "Could you",
+              "b": "Could you to",
+              "c": "You could to"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could you send me a confirmation of the refund, please?",
+            "feedback": {
+              "fa": "در پرسش مؤدبانه، could پیش از فاعل و شکل سادهٔ فعل پس از فاعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "پس از Could you، فعل send بدون to می‌آید.",
+              "c": "در این درخواست، Could باید پیش از you بیاید و send هم to نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -643,7 +867,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "Could you refund the extra payment? را با فعل ساده پس از could بسازید. پس از Could you tell me ترتیب فاعل و فعل خبری می‌ماند: how long the refund takes، نه how long does the refund take. business day به روز کاری اشاره دارد.",
+          "tipFa": "در درخواست مؤدبانه با Could you، پس از فاعل شکل سادهٔ فعل می‌آید. در پرسش غیرمستقیم پس از Could you tell me، فاعل پیش از فعل می‌آید و do یا does پرسشی حذف می‌شود.",
           "examplesFr": [
             "Could you refund the extra payment, please?",
             "Could you tell me how long the refund usually takes?"
@@ -651,7 +875,11 @@
           "noteId": "could-requests"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "customer-service",
+        "refunds",
+        "billing"
+      ],
       "study": {
         "canDoFr": [
           "I can explain a service problem and make a polite request for a repair or refund."
@@ -681,11 +909,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What does Malik want the gym to do?",
+          "promptFr": "What problem does Malik report?",
           "options": {
-            "a": "Return the extra payment.",
-            "b": "Change his membership plan.",
-            "c": "Send him a new gym key."
+            "a": "He was charged twice for one monthly plan.",
+            "b": "He cannot find his gym key.",
+            "c": "His membership ended early."
           },
           "correctOptionId": "a"
         }

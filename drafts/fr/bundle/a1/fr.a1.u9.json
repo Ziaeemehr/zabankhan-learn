@@ -1,0 +1,698 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a1.demarches.1",
+      "targetLanguage": "fr",
+      "titleFr": "Remplir une fiche",
+      "objectiveFr": "Donner ses coordonnées et remplir une fiche simple.",
+      "turns": [
+        {
+          "id": "moi1",
+          "speaker": "Accueil",
+          "french": "Bonjour ! Vous voulez remplir la fiche d’inscription ?",
+          "persian": "سلام! می‌خواهید فرم ثبت‌نام را پر کنید؟"
+        },
+        {
+          "id": "moi2",
+          "speaker": "Sara",
+          "french": "Oui, s’il vous plaît. Je m’appelle Sara Rahimi.",
+          "persian": "بله لطفاً. من سارا رحیمی هستم."
+        },
+        {
+          "id": "moi3",
+          "speaker": "Accueil",
+          "french": "Merci, Sara. Quelle est votre adresse ?",
+          "persian": "ممنون سارا. نشانی شما چیست؟"
+        },
+        {
+          "id": "moi4",
+          "speaker": "Sara",
+          "french": "J’habite au 12, rue des Lilas.",
+          "persian": "در خیابان لیلاها، شمارهٔ ۱۲ زندگی می‌کنم."
+        },
+        {
+          "id": "moi5",
+          "speaker": "Accueil",
+          "french": "Votre numéro de téléphone, s’il vous plaît ?",
+          "persian": "شماره تلفنتان، لطفاً؟"
+        },
+        {
+          "id": "moi6",
+          "speaker": "Sara",
+          "french": "C’est le 06 24 18 53 70. Mon adresse e-mail est sara.rahimi@example.fr.",
+          "persian": "۰۶۲۴۱۸۵۳۷۰ است. نشانی ایمیلم sara.rahimi@example.fr است."
+        },
+        {
+          "id": "moi7",
+          "speaker": "Accueil",
+          "french": "Merci. Je note votre nom, votre adresse et votre téléphone.",
+          "persian": "ممنون. نام، نشانی و شماره تلفنتان را یادداشت می‌کنم."
+        },
+        {
+          "id": "moi8",
+          "speaker": "Sara",
+          "french": "Voilà. La fiche est complète ?",
+          "persian": "بفرمایید. فرم کامل است؟"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un nom de famille",
+          "persian": "نام خانوادگی"
+        },
+        {
+          "french": "un prénom",
+          "persian": "نام کوچک"
+        },
+        {
+          "french": "une adresse",
+          "persian": "نشانی"
+        },
+        {
+          "french": "un numéro de téléphone",
+          "persian": "شمارهٔ تلفن"
+        },
+        {
+          "french": "une adresse e-mail",
+          "persian": "نشانی ایمیل"
+        },
+        {
+          "french": "fiche",
+          "persian": "برگه"
+        },
+        {
+          "french": "inscription",
+          "persian": "ثبت‌نام"
+        },
+        {
+          "french": "remplir",
+          "persian": "پر کردن"
+        }
+      ],
+      "usageNoteFa": "در فرم، «nom» نام خانوادگی و «prénom» نام کوچک است.",
+      "questions": [
+        {
+          "id": "fr.a1.demarches.1.q1",
+          "exercise": {
+            "id": "fr.a1.demarches.1.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "شماره تلفن سارا چیست؟"
+            },
+            "stimulus": "C’est le 06 24 18 53 70.",
+            "prompt": {
+              "fa": "شماره تلفن سارا چیست؟",
+              "fr": "Quel est le numéro de téléphone de Sara ?"
+            },
+            "options": {
+              "tel": "06 24 18 53 70",
+              "address": "12, rue des Lilas"
+            },
+            "acceptedOptionIds": [
+              "tel"
+            ],
+            "evidence": "06 24 18 53 70",
+            "feedback": {
+              "fa": "درست است؛ سارا شماره تلفنش را می‌گوید."
+            },
+            "distractorFeedback": {
+              "address": "این نشانی اوست، نه شماره تلفن."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.1.q2",
+          "exercise": {
+            "id": "fr.a1.demarches.1.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "سارا کجا زندگی می‌کند؟"
+            },
+            "stimulus": "J’habite au 12, rue des Lilas.",
+            "prompt": {
+              "fa": "سارا کجا زندگی می‌کند؟",
+              "fr": "Quelle est l’adresse de Sara ?"
+            },
+            "options": {
+              "12": "12, rue des Lilas",
+              "12bis": "12 bis, rue des Lilas"
+            },
+            "acceptedOptionIds": [
+              "12"
+            ],
+            "evidence": "12, rue des Lilas",
+            "feedback": {
+              "fa": "سارا در پلاک ۱۲ خیابان لیلا زندگی می‌کند."
+            },
+            "distractorFeedback": {
+              "12bis": "سارا شمارهٔ ۱۲ را می‌گوید، نه ۱۲ مکرر."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.1.q3",
+          "skill": "grammar",
+          "exercise": {
+            "id": "fr.a1.demarches.1.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صفت ملکی متناسب با اسم"
+            },
+            "stimulus": "___ adresse e-mail est sara.rahimi@example.fr. (je)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "Ma",
+              "b": "Mes",
+              "c": "Mon"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Mon adresse e-mail est sara.rahimi@example.fr.",
+            "feedback": {
+              "fa": "پیش از «adresse» که مؤنث مفرد و آغازش واکه است، «mon» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«ma» برای مؤنث مفردی مثل «sœur» است که با صامت شروع می‌شود؛ «adresse» با واکه آغاز می‌شود.",
+              "b": "«mes» برای اسم جمع است و «adresse» مفرد است."
+            }
+          },
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a1.demarches.1.q4",
+          "reorder": {
+            "id": "fr.a1.demarches.1.q4",
+            "sentence": "J’habite au 12, rue des Lilas.",
+            "tokens": [
+              "Lilas.",
+              "des",
+              "rue",
+              "12,",
+              "au",
+              "J’habite"
+            ],
+            "prompt": {
+              "fr": "Remettez les mots dans l’ordre pour retrouver la phrase du dialogue.",
+              "fa": "واژه‌ها را مرتب کنید تا همان جملهٔ گفت‌وگو ساخته شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.1.g1",
+          "exercise": {
+            "id": "fr.a1.demarches.1.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صفت ملکی متناسب با اسم"
+            },
+            "stimulus": "Voici ___ numéro de téléphone. (je)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "ma",
+              "b": "mes",
+              "c": "mon"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Voici mon numéro de téléphone.",
+            "feedback": {
+              "fa": "برای «je» پیش از اسم مذکر مفرد «numéro» از «mon» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«ma» برای اسم مؤنث مفرد به کار می‌رود.",
+              "b": "«mes» پیش از اسم جمع می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a1.demarches.1.g2",
+          "exercise": {
+            "id": "fr.a1.demarches.1.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صفت ملکی متناسب با اسم"
+            },
+            "stimulus": "Quelle est ___ adresse ? (vous)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "votre",
+              "b": "vos",
+              "c": "notre"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Quelle est votre adresse ?",
+            "feedback": {
+              "fa": "برای «vous» پیش از اسم مفرد «adresse» از «votre» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«vos» به اسم جمع نیاز دارد.",
+              "c": "«notre» برای «nous» است و این پرسش با «vous» از مخاطب می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u9",
+      "order": 1,
+      "grammarNoteIds": [
+        "adjectifs-possessifs"
+      ],
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن «شماره‌ام» از «mon numéro» استفاده می‌کنیم؛ پیش از «adresse» هم با اینکه مؤنث است، به دلیل واکهٔ آغازین «mon» می‌آید.",
+          "examplesFr": [
+            "Mon numéro de téléphone est le 06 24 18 53 70.",
+            "Mon adresse e-mail est sara.rahimi@example.fr."
+          ],
+          "noteId": "adjectifs-possessifs"
+        }
+      ],
+      "resourceTags": [
+        "coordonnees",
+        "inscription"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux donner mon nom, mon prénom et mes coordonnées.",
+          "Je peux remplir les champs d’un formulaire simple."
+        ],
+        "goals": [
+          "give_personal_details",
+          "complete_contact_form",
+          "spell_or_read_contact_details"
+        ],
+        "reviewOf": [
+          "fr.a1.meeting",
+          "fr.a1.family"
+        ],
+        "readingText": "Fiche d’inscription\nNom : Rahimi\nPrénom : Sara\nAdresse : 12, rue des Lilas\nTéléphone : 06 24 18 53 70\nE-mail : sara.rahimi@example.fr",
+        "production": {
+          "promptFr": "Vous vous inscrivez à la bibliothèque. Écrivez les informations demandées : nom, prénom, adresse et téléphone.",
+          "promptFa": "برای کتابخانه ثبت‌نام می‌کنید. اطلاعات خواسته‌شده را بنویسید: نام خانوادگی، نام کوچک، نشانی و تلفن.",
+          "sampleAnswer": "Nom : Moradi\nPrénom : Mina\nAdresse : 8, rue Victor-Hugo\nTéléphone : 06 15 42 39 80",
+          "checklistFr": [
+            "Complétez les quatre champs demandés.",
+            "Écrivez les coordonnées dans le bon champ.",
+            "Vérifiez les chiffres du numéro."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "moi1",
+            "moi2",
+            "moi3",
+            "moi4",
+            "moi5",
+            "moi6",
+            "moi7",
+            "moi8"
+          ],
+          "promptFr": "Quel est le prénom de la personne ?",
+          "options": {
+            "a": "Sara",
+            "b": "Rahimi",
+            "c": "Lilas"
+          },
+          "correctOptionId": "a"
+        }
+      },
+      "cover": "images/unit-9/lessonimg_demarches_1.webp"
+    },
+    {
+      "id": "fr.a1.demarches.2",
+      "targetLanguage": "fr",
+      "titleFr": "Demander de répéter",
+      "objectiveFr": "Demander à quelqu’un de répéter ou de parler plus lentement et vérifier une information.",
+      "turns": [
+        {
+          "id": "rep1",
+          "speaker": "Nora",
+          "french": "Pardon, vous pouvez répéter le numéro de la salle ?",
+          "persian": "ببخشید، می‌توانید شمارهٔ کلاس را تکرار کنید؟"
+        },
+        {
+          "id": "rep2",
+          "speaker": "Agent",
+          "french": "Bien sûr. C’est la salle numéro quatre.",
+          "persian": "البته. کلاس شمارهٔ چهار است."
+        },
+        {
+          "id": "rep3",
+          "speaker": "Nora",
+          "french": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+          "persian": "می‌توانید لطفاً آهسته‌تر صحبت کنید؟"
+        },
+        {
+          "id": "rep4",
+          "speaker": "Agent",
+          "french": "Oui. La salle quatre est au premier étage.",
+          "persian": "بله. کلاس چهار در طبقهٔ اول است."
+        },
+        {
+          "id": "rep5",
+          "speaker": "Nora",
+          "french": "Au premier étage ? À gauche ou à droite ?",
+          "persian": "در طبقهٔ اول؟ سمت چپ یا راست؟"
+        },
+        {
+          "id": "rep6",
+          "speaker": "Agent",
+          "french": "La salle quatre est au premier étage, à droite.",
+          "persian": "کلاس چهار در طبقهٔ اول، سمت راست است."
+        },
+        {
+          "id": "rep7",
+          "speaker": "Nora",
+          "french": "Au premier étage, à droite. C’est bien ça ?",
+          "persian": "طبقهٔ اول، سمت راست. درست است؟"
+        },
+        {
+          "id": "rep8",
+          "speaker": "Agent",
+          "french": "Oui, c’est ça.",
+          "persian": "بله، همین است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "répéter",
+          "persian": "تکرار کردن"
+        },
+        {
+          "french": "lentement",
+          "persian": "آهسته"
+        },
+        {
+          "french": "chercher",
+          "persian": "دنبال چیزی گشتن"
+        },
+        {
+          "french": "un étage",
+          "persian": "طبقه"
+        },
+        {
+          "french": "à droite",
+          "persian": "سمت راست"
+        }
+      ],
+      "usageNoteFa": "برای رفع ابهام می‌توانیم درخواست تکرار یا صحبت آهسته‌تر کنیم و سپس اطلاعات را با پرسش تأییدی بررسی کنیم.",
+      "questions": [
+        {
+          "id": "fr.a1.demarches.2.q1",
+          "exercise": {
+            "id": "fr.a1.demarches.2.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "نورا نام چه کسی را می‌خواهد دوباره بشنود؟"
+            },
+            "stimulus": "C’est la salle numéro quatre.",
+            "prompt": {
+              "fr": "Quel numéro de salle est répété ?",
+              "fa": "کدام شمارهٔ کلاس تکرار می‌شود؟"
+            },
+            "options": {
+              "quatre": "Quatre",
+              "quatorze": "Quatorze"
+            },
+            "acceptedOptionIds": [
+              "quatre"
+            ],
+            "evidence": "numéro quatre",
+            "feedback": {
+              "fa": "شمارهٔ چهار تکرار شده است."
+            },
+            "distractorFeedback": {
+              "quatorze": "کارمند شمارهٔ چهار را می‌گوید، نه چهارده."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.2.q2",
+          "exercise": {
+            "id": "fr.a1.demarches.2.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "کلاس شمارهٔ چهار کجاست؟"
+            },
+            "stimulus": "La salle quatre est au premier étage, à droite.",
+            "prompt": {
+              "fa": "کلاس شمارهٔ چهار کجاست؟",
+              "fr": "Où se trouve la salle numéro quatre ?"
+            },
+            "options": {
+              "droite": "Au premier étage, à droite",
+              "gauche": "Au premier étage, à gauche"
+            },
+            "acceptedOptionIds": [
+              "droite"
+            ],
+            "evidence": "au premier étage, à droite",
+            "feedback": {
+              "fa": "درست است؛ کلاس در طبقهٔ اول و سمت راست است."
+            },
+            "distractorFeedback": {
+              "gauche": "جهت گفته‌شده سمت راست است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.2.q3",
+          "skill": "grammar",
+          "exercise": {
+            "id": "fr.a1.demarches.2.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "Pardon, vous pouvez ___ le numéro de la salle ? (répéter)",
+            "prompt": {
+              "fr": "Complète la question.",
+              "fa": "پرسش را کامل کنید."
+            },
+            "options": {
+              "a": "répéter",
+              "b": "parlez",
+              "c": "répétez"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Pardon, vous pouvez répéter le numéro de la salle ?",
+            "feedback": {
+              "fa": "بعد از «pouvez» در درخواست مؤدبانه، مصدر «répéter» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«parlez» شکل صرف‌شده است و بعد از «pouvez» مصدر لازم است.",
+              "c": "«répétez» برای «vous» صرف شده و در این ساختار باید مصدر بیاید."
+            }
+          },
+          "noteId": "verbes-modaux"
+        },
+        {
+          "id": "fr.a1.demarches.2.q4",
+          "reorder": {
+            "id": "fr.a1.demarches.2.q4",
+            "sentence": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+            "tokens": [
+              "?",
+              "plaît",
+              "vous",
+              "s’il",
+              "lentement,",
+              "plus",
+              "parler",
+              "pouvez",
+              "Vous"
+            ],
+            "prompt": {
+              "fr": "Remettez les mots dans l’ordre pour retrouver la phrase du dialogue.",
+              "fa": "واژه‌ها را مرتب کنید تا همان جملهٔ گفت‌وگو ساخته شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demarches.2.g1",
+          "exercise": {
+            "id": "fr.a1.demarches.2.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "Vous pouvez ___ plus lentement, s’il vous plaît ? (parler)",
+            "prompt": {
+              "fr": "Complète la question.",
+              "fa": "پرسش را کامل کنید."
+            },
+            "options": {
+              "a": "parle",
+              "b": "parler",
+              "c": "parlez"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+            "feedback": {
+              "fa": "در درخواست مؤدبانه، بعد از «vous pouvez» مصدر «parler» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«parle» شکل صرف‌شده است و در قالب «vous pouvez» مصدر می‌آید.",
+              "c": "«parlez» برای «vous» صرف شده و پس از «pouvez» مصدر لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "verbes-modaux"
+        },
+        {
+          "id": "fr.a1.demarches.2.g2",
+          "exercise": {
+            "id": "fr.a1.demarches.2.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "ساخت پرسش با واژه و ترتیب مناسب"
+            },
+            "stimulus": "Au premier étage, à droite. ___",
+            "prompt": {
+              "fr": "Quelle question sert à vérifier l’information ?",
+              "fa": "با کدام پرسش مطمئن می‌شوید که درست شنیده‌اید؟"
+            },
+            "options": {
+              "a": "Où est la salle ?",
+              "b": "À quelle heure ?",
+              "c": "C’est bien ça ?"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Au premier étage, à droite. C’est bien ça ?",
+            "feedback": {
+              "fa": "با «C’est bien ça ?» گوینده می‌پرسد آیا اطلاعاتی که تکرار کرده درست است."
+            },
+            "distractorFeedback": {
+              "a": "«Où est la salle ?» مکان اتاق را می‌پرسد؛ اینجا گوینده مکان را می‌داند و فقط تأیید می‌خواهد.",
+              "b": "«À quelle heure ?» ساعت را می‌پرسد؛ اینجا قرار است جای اتاق تأیید شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u9",
+      "order": 2,
+      "grammarNoteIds": [
+        "verbes-modaux",
+        "interrogation"
+      ],
+      "grammarTips": [
+        {
+          "tipFa": "برای درخواست مؤدبانه، بعد از «vous pouvez» مصدر می‌آوریم.",
+          "examplesFr": [
+            "Vous pouvez parler plus lentement, s’il vous plaît ?"
+          ],
+          "noteId": "verbes-modaux"
+        },
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای اطمینان از اینکه درست شنیده‌ایم، می‌توانیم اطلاعات را تکرار کنیم و با «C’est bien ça ?» تأیید بگیریم.",
+          "examplesFr": [
+            "Au premier étage, à droite. C’est bien ça ?"
+          ]
+        }
+      ],
+      "resourceTags": [
+        "clarification",
+        "répétition",
+        "accueil"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux demander à quelqu’un de répéter.",
+          "Je peux demander de parler plus lentement.",
+          "Je peux vérifier que j’ai bien compris une indication."
+        ],
+        "goals": [
+          "ask_for_repetition",
+          "ask_for_slow_speech",
+          "confirm_understanding"
+        ],
+        "reviewOf": [
+          "fr.a1.demarches.1",
+          "fr.a1.directions"
+        ],
+        "readingText": "À l’accueil : « La salle quatre est au premier étage, à droite. »",
+        "production": {
+          "promptFr": "Vous n’avez pas bien entendu les indications pour trouver une salle. Demandez de répéter ou de parler plus lentement, puis vérifiez votre compréhension.",
+          "promptFa": "راهنمایی پیدا کردن یک کلاس را خوب نشنیده‌اید. درخواست تکرار یا آهسته‌تر صحبت‌کردن کنید، سپس مطمئن شوید درست فهمیده‌اید.",
+          "sampleAnswer": "Pardon, vous pouvez répéter, s’il vous plaît ? Vous pouvez parler plus lentement ? La salle est au premier étage, à droite, c’est bien ça ?",
+          "checklistFr": [
+            "Demandez poliment de répéter ou de ralentir.",
+            "Reformulez l’information entendue.",
+            "Posez une question pour confirmer."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "rep1",
+            "rep2",
+            "rep3",
+            "rep4",
+            "rep5",
+            "rep6",
+            "rep7",
+            "rep8"
+          ],
+          "promptFr": "Où se trouve la salle quatre ?",
+          "options": {
+            "a": "Au rez-de-chaussée, à gauche",
+            "b": "Au premier étage, à droite",
+            "c": "Au deuxième étage, à droite"
+          },
+          "correctOptionId": "b"
+        }
+      },
+      "cover": "images/unit-9/lessonimg_demarches_2.webp"
+    }
+  ]
+}

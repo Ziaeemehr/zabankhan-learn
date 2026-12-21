@@ -87,12 +87,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه سم یکشنبه کجا بود"
+              "fa": "تشخیص محل گردش سَم و برادرش"
             },
-            "stimulus": "Maya: Hi, Sam. How was your Sunday?\nSam: It was good. I was at the park with my brother.",
+            "stimulus": "Maya: Hi, Sam. How was your Sunday?\nSam: It was good. I was at the park with my brother.\nSam: A little. I was home at six.",
             "prompt": {
-              "fr": "Where was Sam on Sunday?",
-              "fa": "سم یکشنبه کجا بود؟"
+              "fr": "Where did Sam say he was with his brother on Sunday?",
+              "fa": "سَم گفت یکشنبه کجا با برادرش بود؟"
             },
             "options": {
               "a": "At school",
@@ -104,11 +104,11 @@
             ],
             "evidence": "I was at the park with my brother.",
             "feedback": {
-              "fa": "سم می‌گوید با برادرش در پارک بود."
+              "fa": "سَم می‌گوید با برادرش در پارک بود."
             },
             "distractorFeedback": {
-              "b": "سم در پایان روز به خانه رفت، اما یکشنبه در پارک بود.",
-              "a": "سم نگفت در مدرسه بود؛ گفت در پارک بود."
+              "b": "سَم می‌گوید ساعت شش در خانه بود؛ با برادرش در پارک وقت گذراند.",
+              "a": "سَم نگفت در مدرسه بود؛ گفت در پارک بود."
             }
           }
         },
@@ -120,12 +120,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن کاری که سم و برادرش انجام دادند"
+              "fa": "فهمیدن کاری که سَم و برادرش انجام دادند"
             },
-            "stimulus": "Sam: No, it was quiet. We walked by the lake.",
+            "stimulus": "Sam: No, it was quiet. We walked by the lake.\nMaya: Did you play football?\nSam: No, we played a game on my phone. Then we watched the ducks.",
             "prompt": {
               "fr": "What did Sam and his brother do?",
-              "fa": "سم و برادرش چه کار کردند؟"
+              "fa": "سَم و برادرش چه کار کردند؟"
             },
             "options": {
               "a": "They walked by the lake.",
@@ -140,7 +140,7 @@
               "fa": "آن‌ها کنار دریاچه قدم زدند."
             },
             "distractorFeedback": {
-              "b": "سم گفت فوتبال بازی نکردند؛ کنار دریاچه قدم زدند.",
+              "b": "سَم گفت فوتبال بازی نکردند؛ کنار دریاچه قدم زدند.",
               "c": "در گفت‌وگو گفته نشد که آن‌ها شام پختند."
             }
           }
@@ -155,28 +155,30 @@
             "objective": {
               "fa": "انتخاب شکل گذشتهٔ فعل در یک جمله"
             },
-            "stimulus": "Sam: We walked by the lake.",
+            "stimulus": "Then we ___ the ducks.",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Complete Sam’s sentence about last Sunday.",
+              "fa": "جملهٔ سَم را دربارهٔ یکشنبهٔ گذشته کامل کنید."
             },
             "options": {
-              "a": "walk",
-              "b": "walked",
-              "c": "walking"
+              "a": "watch",
+              "b": "watched",
+              "c": "watching"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "We walked by the lake.",
+            "evidence": "Then we watched the ducks.",
             "feedback": {
-              "fa": "برای کاری که در گذشته انجام شده، از walked استفاده می‌کنیم."
+              "fa": "«watch» فعل باقاعده است و برای گذشتهٔ ساده «ed» می‌گیرد."
             },
             "distractorFeedback": {
-              "a": "walk شکل سادهٔ فعل است؛ در گفت‌وگو دربارهٔ گذشته از walked استفاده شده است.",
-              "c": "walking به‌تنهایی جمله را کامل نمی‌کند؛ شکل گذشتهٔ فعل walked است."
+              "a": "«watch» شکل پایه است؛ برای بیان کار یکشنبهٔ گذشته «watched» می‌آید.",
+              "c": "«watching» به‌تنهایی فعل گذشتهٔ ساده نیست؛ سَم از «watched» استفاده می‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-regular"
         },
         {
           "id": "en.a1.last-weekend-1.q4",
@@ -194,6 +196,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.last-weekend-1.g1",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بودن با was و were"
+            },
+            "stimulus": "I ___ at the park on Sunday.",
+            "prompt": {
+              "fr": "Talk about last Sunday.",
+              "fa": "دربارهٔ یکشنبهٔ گذشته صحبت کنید."
+            },
+            "options": {
+              "a": "were",
+              "b": "am",
+              "c": "was"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I was at the park on Sunday.",
+            "feedback": {
+              "fa": "برای گذشتهٔ «be» با فاعل «I» از «was» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در گذشتهٔ ساده «were» با «you»، «we» و «they» می‌آید؛ سَم از «I» استفاده می‌کند.",
+              "b": "«am» شکل زمان حال است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-be"
+        },
+        {
+          "id": "en.a1.last-weekend-1.g2",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل‌های باقاعده"
+            },
+            "stimulus": "We ___ by the lake.",
+            "prompt": {
+              "fr": "Talk about last Sunday.",
+              "fa": "دربارهٔ یکشنبهٔ گذشته صحبت کنید."
+            },
+            "options": {
+              "a": "walked",
+              "b": "walk",
+              "c": "walking"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We walked by the lake.",
+            "feedback": {
+              "fa": "برای گذشتهٔ سادهٔ «walk» به پایان فعل «ed» اضافه می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«walk» شکل پایه است و برای گذشتهٔ باقاعده «ed» می‌گیرد.",
+              "c": "«walking» شکل گذشتهٔ سادهٔ «walk» نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-regular"
+        },
+        {
+          "id": "en.a1.last-weekend-1.g3",
+          "exercise": {
+            "id": "en.a1.last-weekend-1.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل‌های بی‌قاعده"
+            },
+            "stimulus": "I ___ to the park on Sunday.",
+            "prompt": {
+              "fr": "Sam was at the park last Sunday. Complete a sentence about how he spent the day.",
+              "fa": "سَم یکشنبهٔ گذشته در پارک بود. جمله را دربارهٔ آن روز کامل کنید."
+            },
+            "options": {
+              "a": "go",
+              "b": "went",
+              "c": "goed"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I went to the park on Sunday.",
+            "feedback": {
+              "fa": "گذشتهٔ بی‌قاعدهٔ «go» برابر «went» است."
+            },
+            "distractorFeedback": {
+              "a": "«go» شکل پایهٔ فعل است و گذشتهٔ آن «went» است.",
+              "c": "گذشتهٔ «go» بی‌قاعده است و با افزودن «ed» ساخته نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         }
       ],
       "generation": "llm",
@@ -209,10 +316,10 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای گفتن «بودم» یا «بود»، از was و برای «بودیم» یا «بودند» از were استفاده کنید.",
+          "tipFa": "در جملهٔ خبری گذشتهٔ ساده، با «I»، «he»، «she» و «it» از «was» و با «you»، «we» و «they» از «were» استفاده می‌کنیم.",
           "examplesFr": [
-            "I was at the park.",
-            "We were tired."
+            "I was at the park with my brother.",
+            "We were at the park."
           ],
           "noteId": "past-simple-be"
         },
@@ -279,7 +386,7 @@
       "id": "en.a1.last-weekend-2",
       "targetLanguage": "en",
       "titleFr": "A Visit to Grandma",
-      "objectiveFr": "Talk about a past visit using was, went, and saw.",
+      "objectiveFr": "Talk about a past visit using was and regular and irregular past verbs.",
       "turns": [
         {
           "id": "t1",
@@ -362,12 +469,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه اوا به کجا رفت"
+              "fa": "فهمیدن اینکه آوا به کجا رفت"
             },
             "stimulus": "Ava: It was lovely. I went to my grandma's house on Saturday.",
             "prompt": {
               "fr": "Where did Ava go on Saturday?",
-              "fa": "اوا شنبه به کجا رفت؟"
+              "fa": "آوا شنبه به کجا رفت؟"
             },
             "options": {
               "a": "To her grandma's house",
@@ -379,11 +486,11 @@
             ],
             "evidence": "I went to my grandma's house on Saturday.",
             "feedback": {
-              "fa": "اوا شنبه به خانهٔ مادربزرگش رفت."
+              "fa": "آوا شنبه به خانهٔ مادربزرگش رفت."
             },
             "distractorFeedback": {
-              "b": "اوا نگفت به پارک رفت؛ به خانهٔ مادربزرگش رفت.",
-              "c": "اوا نگفت به مدرسه رفت؛ به خانهٔ مادربزرگش رفت."
+              "b": "آوا نگفت به پارک رفت؛ به خانهٔ مادربزرگش رفت.",
+              "c": "آوا نگفت به مدرسه رفت؛ به خانهٔ مادربزرگش رفت."
             }
           }
         },
@@ -395,12 +502,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن کاری که اوا بعد از ناهار انجام داد"
+              "fa": "فهمیدن کاری که آوا بعد از ناهار انجام داد"
             },
             "stimulus": "Ava: We looked at old photos and talked about my family.",
             "prompt": {
               "fr": "What did Ava look at?",
-              "fa": "اوا به چه چیزی نگاه کرد؟"
+              "fa": "آوا به چه چیزی نگاه کرد؟"
             },
             "options": {
               "a": "A film",
@@ -412,11 +519,11 @@
             ],
             "evidence": "We looked at old photos",
             "feedback": {
-              "fa": "اوا به عکس‌های قدیمی نگاه کرد."
+              "fa": "آوا به عکس‌های قدیمی نگاه کرد."
             },
             "distractorFeedback": {
-              "c": "در گفت‌وگو از نقشه حرفی نیست؛ اوا عکس‌ها را نگاه کرد.",
-              "a": "در گفت‌وگو از تماشای فیلم حرفی نیست؛ اوا عکس‌ها را نگاه کرد."
+              "c": "«Old photos» یعنی عکس‌های قدیمی؛ آوا از نقشه حرفی نمی‌زند.",
+              "a": "آوا می‌گوید به عکس‌های قدیمی نگاه کردند؛ از تماشای فیلم حرفی نمی‌زند."
             }
           }
         },
@@ -432,8 +539,8 @@
             },
             "stimulus": "I ___ to my grandma's house on Saturday.",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Complete Ava’s sentence about last Saturday.",
+              "fa": "جملهٔ آوا را دربارهٔ شنبهٔ گذشته کامل کنید."
             },
             "options": {
               "a": "go",
@@ -443,7 +550,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "to my grandma's house on Saturday.",
+            "evidence": "I went to my grandma's house on Saturday.",
             "feedback": {
               "fa": "شکل گذشتهٔ go، واژهٔ went است."
             },
@@ -451,7 +558,9 @@
               "a": "go شکل سادهٔ فعل است؛ جمله دربارهٔ شنبهٔ گذشته است.",
               "b": "goes برای he، she یا it در زمان حال به کار می‌رود؛ شکل گذشته went است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         },
         {
           "id": "en.a1.last-weekend-2.q4",
@@ -469,6 +578,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.last-weekend-2.g1",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بودن با was و were"
+            },
+            "stimulus": "___ she at home?",
+            "prompt": {
+              "fr": "Ask about last Saturday.",
+              "fa": "دربارهٔ شنبهٔ گذشته بپرسید."
+            },
+            "options": {
+              "a": "Was",
+              "b": "Were",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Was she at home?",
+            "feedback": {
+              "fa": "برای پرسش دربارهٔ گذشته، «Was» را پیش از «she» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "در گذشتهٔ «be» با «she» از «was» استفاده می‌کنیم.",
+              "c": "«Is» برای پرسش زمان حال است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-be"
+        },
+        {
+          "id": "en.a1.last-weekend-2.g2",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل‌های باقاعده"
+            },
+            "stimulus": "We ___ soup together.",
+            "prompt": {
+              "fr": "Talk about last Saturday.",
+              "fa": "دربارهٔ شنبهٔ گذشته صحبت کنید."
+            },
+            "options": {
+              "a": "cook",
+              "b": "cooked",
+              "c": "cooking"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We cooked soup together.",
+            "feedback": {
+              "fa": "برای ساختن گذشتهٔ سادهٔ «cook»، به پایان فعل «ed» اضافه می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«cook» شکل پایه است و در گذشتهٔ ساده «ed» می‌گیرد.",
+              "c": "«cooking» شکل گذشتهٔ سادهٔ «cook» نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-regular"
+        },
+        {
+          "id": "en.a1.last-weekend-2.g3",
+          "exercise": {
+            "id": "en.a1.last-weekend-2.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل‌های بی‌قاعده"
+            },
+            "stimulus": "We ___ tea before I went home.",
+            "prompt": {
+              "fr": "Complete Ava’s sentence about last Saturday.",
+              "fa": "جملهٔ آوا را دربارهٔ شنبهٔ گذشته کامل کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "haved",
+              "c": "had"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We had tea before I went home.",
+            "feedback": {
+              "fa": "گذشتهٔ بی‌قاعدهٔ «have» برابر «had» است."
+            },
+            "distractorFeedback": {
+              "a": "«have» شکل پایه است و در گذشته به «had» تبدیل می‌شود.",
+              "b": "گذشتهٔ «have» بی‌قاعده است و با افزودن «ed» ساخته نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         }
       ],
       "generation": "llm",
@@ -484,7 +698,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "در پرسش دربارهٔ گذشته، was یا were را پیش از فاعل می‌آوریم.",
+          "tipFa": "برای ساختن پرسش بله یا خیر در گذشته با فعل «be»، «was» یا «were» را پیش از فاعل می‌آوریم.",
           "examplesFr": [
             "Was she at home?",
             "Were they there?"
@@ -492,10 +706,10 @@
           "noteId": "past-simple-be"
         },
         {
-          "tipFa": "برای پرسیدن دربارهٔ کاری که در گذشته انجام شده، از did و شکل سادهٔ فعل استفاده کنید. پاسخ می‌تواند فعل را در شکل گذشته بیاورد.",
+          "tipFa": "در جملهٔ مثبت گذشتهٔ ساده، به فعل‌های باقاعده‌ای مثل «cook» و «look» پسوند «ed» اضافه می‌کنیم.",
           "examplesFr": [
-            "What did you do?",
-            "We cooked soup."
+            "We cooked soup together.",
+            "We looked at old photos."
           ],
           "noteId": "past-simple-regular"
         },

@@ -168,13 +168,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "by train.",
+            "evidence": "No, we did not go by train.",
             "feedback": {
-              "fa": "بن می‌گوید که در سفر هفتهٔ پیش با قطار نرفتند."
+              "fa": "برای ساختن جملهٔ منفی در گذشتهٔ ساده، بعد از did not شکل سادهٔ go را می‌آوریم."
             },
             "distractorFeedback": {
-              "b": "بعد از did not، فعل اصلی به شکل ساده می‌آید.",
-              "c": "این سفر هفتهٔ پیش بود و جمله دربارهٔ گذشته است."
+              "b": "بعد از did not، شکل سادهٔ go می‌آید؛ went شکل گذشته است.",
+              "c": "do not go حال ساده است و اینجا دربارهٔ سفر هفتهٔ پیش حرف می‌زنیم."
             }
           }
         },
@@ -192,10 +192,115 @@
               "in"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.last-week-trip.g1",
+          "exercise": {
+            "id": "en.a2.last-week-trip.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "Did you ___ in the sea?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "swam",
+              "b": "swimming",
+              "c": "swim"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Did you swim in the sea?",
+            "feedback": {
+              "fa": "برای پرسش دربارهٔ شنا، در ساختار «Did» شکل سادهٔ «swim» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«swam» شکل گذشته است؛ در این جمله «Did» با شکل سادهٔ «swim» می‌آید.",
+              "b": "«swimming» شکل ing است؛ در این جمله «Did» به شکل سادهٔ «swim» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-neg-questions"
+        },
+        {
+          "id": "en.a2.last-week-trip.g2",
+          "exercise": {
+            "id": "en.a2.last-week-trip.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "Last week, we ___ to the beach.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "goed",
+              "b": "went",
+              "c": "go"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Last week, we went to the beach.",
+            "feedback": {
+              "fa": "«went» شکل گذشتهٔ «go» است."
+            },
+            "distractorFeedback": {
+              "a": "«go» بی‌قاعده است و با افزودن ed به گذشته تبدیل نمی‌شود.",
+              "c": "«go» شکل پایه است و این جمله به شکل گذشته نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
+        },
+        {
+          "id": "en.a2.last-week-trip.g3",
+          "exercise": {
+            "id": "en.a2.last-week-trip.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "We ___ the bus to the beach last week.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "took",
+              "b": "take",
+              "c": "taked"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We took the bus to the beach last week.",
+            "feedback": {
+              "fa": "«took» شکل گذشتهٔ «take» است."
+            },
+            "distractorFeedback": {
+              "b": "«take» شکل پایه است و این جمله به شکل گذشته نیاز دارد.",
+              "c": "«take» بی‌قاعده است و با افزودن ed به گذشته تبدیل نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
         }
       ],
       "generation": "llm",
@@ -434,13 +539,13 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "after school?",
+            "evidence": "What did you do after school?",
             "feedback": {
-              "fa": "مینا می‌پرسد لئو دیروز بعد از مدرسه چه کار کرد."
+              "fa": "در پرسش دربارهٔ دیروز، did پیش از you و شکل سادهٔ do پس از آن می‌آید."
             },
             "distractorFeedback": {
-              "a": "این پرسش دربارهٔ کارهای دیروز است و زمان گذشته می‌خواهد.",
-              "c": "در پرسشِ گذشته با did، فعل اصلی به شکل ساده می‌آید."
+              "a": "do you do دربارهٔ عادت در زمان حال می‌پرسد.",
+              "c": "در did you did، فعل دوم باید به شکل سادهٔ do بیاید."
             }
           }
         },
@@ -460,10 +565,115 @@
               "Did"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.what-happened.g1",
+          "exercise": {
+            "id": "en.a2.what-happened.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "I did not ___ football yesterday.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "playing",
+              "b": "play",
+              "c": "played"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I did not play football yesterday.",
+            "feedback": {
+              "fa": "برای جملهٔ منفی دربارهٔ فوتبال، در ساختار «did not» شکل سادهٔ «play» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«playing» شکل ing است؛ در این جمله «did not» به شکل سادهٔ «play» نیاز دارد.",
+              "c": "«played» شکل گذشته است؛ در این جمله «did not» با شکل سادهٔ «play» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-neg-questions"
+        },
+        {
+          "id": "en.a2.what-happened.g2",
+          "exercise": {
+            "id": "en.a2.what-happened.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "I ___ a sandwich after school yesterday.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "made",
+              "b": "make",
+              "c": "maked"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I made a sandwich after school yesterday.",
+            "feedback": {
+              "fa": "«made» شکل گذشتهٔ «make» است."
+            },
+            "distractorFeedback": {
+              "b": "«make» شکل پایه است و این جمله به شکل گذشته نیاز دارد.",
+              "c": "«make» بی‌قاعده است و با افزودن ed به گذشته تبدیل نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
+        },
+        {
+          "id": "en.a2.what-happened.g3",
+          "exercise": {
+            "id": "en.a2.what-happened.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "Did you ___ the match on TV yesterday?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "watched",
+              "b": "watching",
+              "c": "watch"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Did you watch the match on TV yesterday?",
+            "feedback": {
+              "fa": "برای پرسش دربارهٔ تماشای مسابقه، در ساختار «Did» شکل سادهٔ «watch» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«watched» شکل گذشته است؛ در این جمله «Did» با شکل سادهٔ «watch» می‌آید.",
+              "b": "«watching» شکل ing است؛ در این جمله «Did» به شکل سادهٔ «watch» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-neg-questions"
         }
       ],
       "generation": "llm",

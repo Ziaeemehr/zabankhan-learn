@@ -1,0 +1,974 @@
+{
+  "units": [
+    {
+      "id": "fr.a2.u1",
+      "level": "A2",
+      "titleFr": "Fixer un rendez-vous",
+      "titleFa": "قرار گذاشتن",
+      "order": 1,
+      "file": "a2/fr.a2.u1.json",
+      "cover": "images/a2/unit-1/lessonimg_rendezvous.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u1.review.application",
+          "exercise": {
+            "id": "fr.a2.u1.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "La propriétaire propose une visite jeudi à 11 h devant le 8, rue Victor-Hugo. Vous êtes libre ce jour-là après 14 h seulement.",
+            "prompt": {
+              "fr": "Quel message propose une solution en gardant le bon lieu ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Bonjour, jeudi matin je ne suis pas libre. Peut-on se retrouver à 15 h devant le 8, rue Victor-Hugo ?",
+              "b": "Bonjour, jeudi à 11 h devant le 8, rue Victor-Hugo me convient.",
+              "c": "Bonjour, je viendrai jeudi à 15 h devant le 18, rue Victor-Hugo."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "La propriétaire propose une visite jeudi à 11 h devant le 8, rue Victor-Hugo. Vous êtes libre ce jour-là après 14 h seulement.",
+            "feedback": {
+              "fa": "پاسخ مناسب ساعت را به بعدازظهر تغییر می‌دهد و نشانی شمارهٔ ۸ را حفظ می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "پاسخ مناسب ساعت را به بعدازظهر تغییر می‌دهد و نشانی شمارهٔ ۸ را حفظ می‌کند.",
+              "c": "پاسخ مناسب ساعت را به بعدازظهر تغییر می‌دهد و نشانی شمارهٔ ۸ را حفظ می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u1.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u1.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Maya : « Le cours finit à midi. Je dois prendre le bus à 12 h 20. On peut se retrouver devant l’école à 12 h 05. »",
+            "prompt": {
+              "fr": "Quel rendez-vous respecte les contraintes de Maya ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "À 12 h 25 devant l’école, après le départ du bus.",
+              "b": "À 12 h 05 devant l’école, avant son bus.",
+              "c": "À 11 h 55 devant l’école, pendant le cours."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Maya : « Le cours finit à midi. Je dois prendre le bus à 12 h 20. On peut se retrouver devant l’école à 12 h 05. »",
+            "feedback": {
+              "fa": "۱۲:۰۵ بین پایان کلاس و حرکت اتوبوس است و محل هم جلوی مدرسه است."
+            },
+            "distractorFeedback": {
+              "a": "۱۲:۰۵ بین پایان کلاس و حرکت اتوبوس است و محل هم جلوی مدرسه است.",
+              "c": "۱۲:۰۵ بین پایان کلاس و حرکت اتوبوس است و محل هم جلوی مدرسه است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u2",
+      "level": "A2",
+      "titleFr": "Faire les courses",
+      "titleFa": "خرید روزمره",
+      "order": 2,
+      "file": "a2/fr.a2.u2.json",
+      "cover": "images/a2/unit-2/lessonimg_courses.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u2.review.application",
+          "exercise": {
+            "id": "fr.a2.u2.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Au marché, Nora a déjà acheté un kilo de pommes. Elle demande ensuite des poires. Le vendeur propose un sac de six poires ; Nora n’en veut que trois.",
+            "prompt": {
+              "fr": "Quelle réponse confirme la quantité de poires souhaitée ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Oui merci, j’en prends six.",
+              "b": "Non merci, j’en prends seulement trois.",
+              "c": "Non merci, je ne prends pas de poires."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Au marché, Nora a déjà acheté un kilo de pommes. Elle demande ensuite des poires. Le vendeur propose un sac de six poires ; Nora n’en veut que trois.",
+            "feedback": {
+              "fa": "نورا فقط سه گلابی می‌خواهد؛ «en» جای نام گلابی‌ها را می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "نورا فقط سه گلابی می‌خواهد؛ «en» جای نام گلابی‌ها را می‌گیرد.",
+              "c": "نورا فقط سه گلابی می‌خواهد؛ «en» جای نام گلابی‌ها را می‌گیرد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u2.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u2.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Épicerie\nConfiture de fraises : 5 € le pot\nConfiture d’abricots : 3 € le pot\nSara : « Je choisis la moins chère et j’en prends deux pots. »",
+            "prompt": {
+              "fr": "Quel achat correspond au choix de Sara ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Deux pots de confiture de fraises.",
+              "b": "Trois pots de confiture d’abricots.",
+              "c": "Deux pots de confiture d’abricots."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Épicerie\nConfiture de fraises : 5 € le pot\nConfiture d’abricots : 3 € le pot\nSara : « Je choisis la moins chère et j’en prends deux pots. »",
+            "feedback": {
+              "fa": "مربای زردآلو ارزان‌تر است و سارا دو شیشه می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "مربای زردآلو ارزان‌تر است و سارا دو شیشه می‌خواهد.",
+              "b": "مربای زردآلو ارزان‌تر است و سارا دو شیشه می‌خواهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u3",
+      "level": "A2",
+      "titleFr": "Raconter le week-end",
+      "titleFa": "تعریف کردن از آخر هفته",
+      "order": 3,
+      "file": "a2/fr.a2.u3.json",
+      "cover": "images/a2/unit-3/lessonimg_weekend.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u3.review.application",
+          "exercise": {
+            "id": "fr.a2.u3.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Hier, Léa est arrivée à 9 h chez Mina. Elles ont préparé le déjeuner, puis elles ont marché au parc. Léa est rentrée en bus à 17 h.",
+            "prompt": {
+              "fr": "Quel résumé respecte l’ordre des événements ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Elles se sont promenées avant de cuisiner ; Léa est rentrée en bus.",
+              "b": "Elles ont cuisiné avant de se promener ; Léa est rentrée à pied.",
+              "c": "Elles ont cuisiné avant de se promener ; Léa est rentrée en bus."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Hier, Léa est arrivée à 9 h chez Mina. Elles ont préparé le déjeuner, puis elles ont marché au parc. Léa est rentrée en bus à 17 h.",
+            "feedback": {
+              "fa": "آماده‌کردن ناهار پیش از گردش بوده و لئا با اتوبوس برگشته است."
+            },
+            "distractorFeedback": {
+              "a": "آماده‌کردن ناهار پیش از گردش بوده و لئا با اتوبوس برگشته است.",
+              "b": "آماده‌کردن ناهار پیش از گردش بوده و لئا با اتوبوس برگشته است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u3.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u3.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message de Paul : « Dimanche, je suis allé au marché à pied. Ensuite, j’ai déjeuné chez mon frère. Je suis rentré en métro parce qu’il pleuvait. »",
+            "prompt": {
+              "fr": "Comment Paul est-il rentré et pourquoi ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "En métro, à cause de la pluie.",
+              "b": "À pied, parce qu’il faisait beau.",
+              "c": "En métro, pour aller au marché."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Message de Paul : « Dimanche, je suis allé au marché à pied. Ensuite, j’ai déjeuné chez mon frère. Je suis rentré en métro parce qu’il pleuvait. »",
+            "feedback": {
+              "fa": "پل برای رفتن پیاده رفته، اما هنگام برگشت به‌علت باران مترو را انتخاب کرده است."
+            },
+            "distractorFeedback": {
+              "b": "پل برای رفتن پیاده رفته، اما هنگام برگشت به‌علت باران مترو را انتخاب کرده است.",
+              "c": "پل برای رفتن پیاده رفته، اما هنگام برگشت به‌علت باران مترو را انتخاب کرده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u4",
+      "level": "A2",
+      "titleFr": "Se souvenir de l'enfance",
+      "titleFa": "خاطرات کودکی",
+      "order": 4,
+      "file": "a2/fr.a2.u4.json",
+      "cover": "images/a2/unit-4/lessonimg_enfance.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u4.review.application",
+          "exercise": {
+            "id": "fr.a2.u4.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Chaque été, Nora passait ses vacances chez sa grand-mère. Un jour, elle est tombée à vélo et son père est venu la chercher en voiture.",
+            "prompt": {
+              "fr": "Quelle phrase décrit une habitude et un événement précis ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Elle passait l’été chez sa grand-mère ; un jour, elle est tombée à vélo.",
+              "b": "Elle tombait à vélo chaque été ; un jour, elle a passé toutes ses vacances chez sa grand-mère.",
+              "c": "Son père venait la chercher chaque jour ; elle est tombée en voiture."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Chaque été, Nora passait ses vacances chez sa grand-mère. Un jour, elle est tombée à vélo et son père est venu la chercher en voiture.",
+            "feedback": {
+              "fa": "«passait» عادت تابستانی و «est tombée» رویداد مشخص آن روز را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "«passait» عادت تابستانی و «est tombée» رویداد مشخص آن روز را بیان می‌کند.",
+              "c": "«passait» عادت تابستانی و «est tombée» رویداد مشخص آن روز را بیان می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u4.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u4.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Quand Inès était petite, elle partageait sa chambre avec sa sœur. Le dimanche, elles faisaient un gâteau. Pour les dix ans de sa sœur, Inès a préparé une tarte aux pommes.",
+            "prompt": {
+              "fr": "Quel dessert Inès a-t-elle préparé pour cet anniversaire précis ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Le gâteau qu’elles faisaient tous les dimanches.",
+              "b": "Une tarte aux pommes.",
+              "c": "Un gâteau pour ses propres dix ans."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Quand Inès était petite, elle partageait sa chambre avec sa sœur. Le dimanche, elles faisaient un gâteau. Pour les dix ans de sa sœur, Inès a préparé une tarte aux pommes.",
+            "feedback": {
+              "fa": "برای آن تولد مشخص، اینس تارت سیب درست کرده؛ کیک مربوط به عادت یکشنبه‌هاست."
+            },
+            "distractorFeedback": {
+              "a": "برای آن تولد مشخص، اینس تارت سیب درست کرده؛ کیک مربوط به عادت یکشنبه‌هاست.",
+              "c": "برای آن تولد مشخص، اینس تارت سیب درست کرده؛ کیک مربوط به عادت یکشنبه‌هاست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u5",
+      "level": "A2",
+      "titleFr": "Chez le médecin",
+      "titleFa": "پیش دکتر",
+      "order": 6,
+      "file": "a2/fr.a2.u5.json",
+      "cover": "images/a2/unit-5/lessonimg_sante.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u5.review.application",
+          "exercise": {
+            "id": "fr.a2.u5.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Note après la consultation : rester à la maison aujourd’hui ; boire de l’eau ; prendre le médicament après le repas ; rappeler demain si la fièvre continue.",
+            "prompt": {
+              "fr": "Quel message transmet fidèlement les consignes ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Je vais travailler aujourd’hui et je rappelle dans une semaine si j’ai encore de la fièvre.",
+              "b": "Je prends le médicament avant le repas et je rappelle aujourd’hui dans tous les cas.",
+              "c": "Je reste chez moi aujourd’hui, je bois de l’eau et je prends le médicament après le repas. Je rappelle demain si la fièvre continue."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Note après la consultation : rester à la maison aujourd’hui ; boire de l’eau ; prendre le médicament après le repas ; rappeler demain si la fièvre continue.",
+            "feedback": {
+              "fa": "یادداشت استراحت امروز و تماس فردا در صورت ادامهٔ تب را مشخص کرده است."
+            },
+            "distractorFeedback": {
+              "a": "یادداشت استراحت امروز و تماس فردا در صورت ادامهٔ تب را مشخص کرده است.",
+              "b": "یادداشت استراحت امروز و تماس فردا در صورت ادامهٔ تب را مشخص کرده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u5.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u5.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message du cabinet : « Votre rendez-vous est déplacé à vendredi, 15 h 30. Venez dix minutes avant avec votre carte d’identité. »",
+            "prompt": {
+              "fr": "Quel message confirme correctement le rendez-vous ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Je viendrai vendredi à 15 h 20 avec ma carte d’identité.",
+              "b": "Je viendrai vendredi à 15 h 40 avec ma carte d’identité.",
+              "c": "Je viendrai jeudi à 15 h 20 sans carte d’identité."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Message du cabinet : « Votre rendez-vous est déplacé à vendredi, 15 h 30. Venez dix minutes avant avec votre carte d’identité. »",
+            "feedback": {
+              "fa": "ده دقیقه پیش از ۱۵:۳۰ یعنی ۱۵:۲۰ جمعه و کارت شناسایی هم لازم است."
+            },
+            "distractorFeedback": {
+              "b": "ده دقیقه پیش از ۱۵:۳۰ یعنی ۱۵:۲۰ جمعه و کارت شناسایی هم لازم است.",
+              "c": "ده دقیقه پیش از ۱۵:۳۰ یعنی ۱۵:۲۰ جمعه و کارت شناسایی هم لازم است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u6",
+      "level": "A2",
+      "titleFr": "Voyager et réserver",
+      "titleFa": "سفر و رزرو",
+      "order": 7,
+      "file": "a2/fr.a2.u6.json",
+      "cover": "images/a2/unit-6/lessonimg_voyage.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u6.review.application",
+          "exercise": {
+            "id": "fr.a2.u6.review.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Train A : arrivée 11 h 30, 35 €.\nTrain B : arrivée 13 h, 25 €.\nVous devez être en ville avant midi.",
+            "prompt": {
+              "fr": "Quel choix respecte l’heure d’arrivée imposée ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Le train A, plus cher mais avant midi.",
+              "b": "Le train B, moins cher et après midi.",
+              "c": "Le train B, car il arrive avant le train A."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Train A : arrivée 11 h 30, 35 €.\nTrain B : arrivée 13 h, 25 €.\nVous devez être en ville avant midi.",
+            "feedback": {
+              "fa": "فقط قطار A پیش از ظهر می‌رسد؛ قطار B ارزان‌تر است اما دیر می‌رسد."
+            },
+            "distractorFeedback": {
+              "b": "فقط قطار A پیش از ظهر می‌رسد؛ قطار B ارزان‌تر است اما دیر می‌رسد.",
+              "c": "فقط قطار A پیش از ظهر می‌رسد؛ قطار B ارزان‌تر است اما دیر می‌رسد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u6.assessment.application",
+          "exercise": {
+            "id": "fr.a2.u6.assessment.application",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Hôtel du Lac : 80 € la nuit, calme, à 20 minutes à pied de la gare.\nHôtel du Centre : 80 € la nuit, animé, à 5 minutes de la gare.\nVous cherchez surtout le calme.",
+            "prompt": {
+              "fr": "Quelle comparaison explique votre choix ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Je choisis l’Hôtel du Lac : il coûte moins cher et il est plus près de la gare.",
+              "b": "Je choisis l’Hôtel du Lac : il coûte aussi cher, mais il est plus calme.",
+              "c": "Je choisis l’Hôtel du Centre : il est plus calme et plus loin de la gare."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Hôtel du Lac : 80 € la nuit, calme, à 20 minutes à pied de la gare.\nHôtel du Centre : 80 € la nuit, animé, à 5 minutes de la gare.\nVous cherchez surtout le calme.",
+            "feedback": {
+              "fa": "قیمت دو هتل برابر است؛ هتل کنار دریاچه آرام‌تر است اما از ایستگاه دورتر است."
+            },
+            "distractorFeedback": {
+              "a": "قیمت دو هتل برابر است؛ هتل کنار دریاچه آرام‌تر است اما از ایستگاه دورتر است.",
+              "c": "قیمت دو هتل برابر است؛ هتل کنار دریاچه آرام‌تر است اما از ایستگاه دورتر است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a2.u7",
+      "level": "A2",
+      "titleFr": "Au travail et en formation",
+      "titleFa": "در محل کار و دورهٔ آموزشی",
+      "order": 5,
+      "file": "remote-pack",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u7.review.1",
+          "exercise": {
+            "id": "fr.a2.u7.review.1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "« Je travaille dans un centre de langues depuis deux ans. Avant, j’ai enseigné dans une école pendant un an. La réunion est vendredi à 10 h, salle 2 ; apportez votre badge. »",
+            "prompt": {
+              "fr": "Vous lisez un message d’une collègue qui décrit son emploi et une réunion. Choisissez le résumé exact.",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Elle travaille depuis deux ans au centre et a enseigné dans une école pendant un an. La réunion est vendredi à 10 h, salle 3 ; apportez votre badge.",
+              "b": "Elle travaille depuis deux ans au centre, a enseigné un an auparavant et doit aller vendredi à 10 h en salle 2 avec son badge.",
+              "c": "Elle a travaillé deux ans dans une école et la réunion est vendredi à 14 h, salle 4."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "« Je travaille dans un centre de langues depuis deux ans. Avant, j’ai enseigné dans une école pendant un an. La réunion est vendredi à 10 h, salle 2 ; apportez votre badge. »",
+            "feedback": {
+              "fa": "این خلاصه مدت شغل فعلی و تجربهٔ قبلی را جدا می‌کند و زمان، مکان و وسیلهٔ لازم را دقیق بازگو می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این خلاصه مدت شغل فعلی و تجربهٔ قبلی را جدا می‌کند و زمان، مکان و وسیلهٔ لازم را دقیق بازگو می‌کند.",
+              "c": "این خلاصه مدت شغل فعلی و تجربهٔ قبلی را جدا می‌کند و زمان، مکان و وسیلهٔ لازم را دقیق بازگو می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u7.endlevel.1",
+          "exercise": {
+            "id": "fr.a2.u7.endlevel.1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Annonce : « Cours de secrétariat, lundi à 9 h, salle 3. Apportez un cahier. »",
+            "prompt": {
+              "fr": "Vous répondez à une annonce de formation : dites quelle expérience récente vous avez et vérifiez l’heure et la salle du premier cours. Quelle réponse est complète et adaptée ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Bonjour, j’ai travaillé six mois à l’accueil. Le cours commence bien mardi à 9 h en salle 3 ? J’apporterai un cahier.",
+              "b": "J’ai travaillé six mois à l’accueil. Le cours commence bien lundi à 9 h en salle 2 ?",
+              "c": "Bonjour, j’ai travaillé six mois à l’accueil. Le cours commence bien lundi à 9 h en salle 3 ? J’apporterai un cahier."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Annonce : « Cours de secrétariat, lundi à 9 h, salle 3. Apportez un cahier. »",
+            "feedback": {
+              "fa": "این پاسخ تجربهٔ قبلی را می‌گوید و ساعت، کلاس و وسیلهٔ لازم را برای تأیید بازگو می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این پاسخ تجربهٔ قبلی را می‌گوید و ساعت، کلاس و وسیلهٔ لازم را برای تأیید بازگو می‌کند.",
+              "b": "این پاسخ تجربهٔ قبلی را می‌گوید و ساعت، کلاس و وسیلهٔ لازم را برای تأیید بازگو می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "cover": "images/a2/unit-7/lessonimg_travail_1.webp",
+      "bundleFile": "a2/fr.a2.u7.json"
+    },
+    {
+      "id": "fr.a2.u8",
+      "level": "A2",
+      "titleFr": "Messages et petits problèmes",
+      "titleFa": "پیام‌ها و مشکلات کوچک",
+      "order": 8,
+      "file": "remote-pack",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.u8.review.1",
+          "exercise": {
+            "id": "fr.a2.u8.review.1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Le train devait arriver à 18 h ; l’arrivée estimée est maintenant 20 h 30.",
+            "prompt": {
+              "fr": "Un train est retardé et vous devez prévenir la réception de votre hôtel, tout en vous excusant du retard. Quel message transmet les informations utiles avec un ton approprié ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Bonsoir, merci pour le déjeuner. J’arrive à 18 h comme prévu.",
+              "b": "Bonsoir, je suis désolé(e), mon train a du retard. J’arriverai vers 20 h 30. Pourriez-vous garder la réservation ?",
+              "c": "Bonsoir, désolé(e), mon train a du retard. J’arriverai vers 18 h 30. Pourriez-vous garder la réservation ?"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Le train devait arriver à 18 h ; l’arrivée estimée est maintenant 20 h 30.",
+            "feedback": {
+              "fa": "این پیام عذرخواهی می‌کند، زمان تازهٔ رسیدن را می‌گوید و دربارهٔ حفظ رزرو درخواست می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این پیام عذرخواهی می‌کند، زمان تازهٔ رسیدن را می‌گوید و دربارهٔ حفظ رزرو درخواست می‌کند.",
+              "c": "این پیام عذرخواهی می‌کند، زمان تازهٔ رسیدن را می‌گوید و دربارهٔ حفظ رزرو درخواست می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.u8.endlevel.1",
+          "exercise": {
+            "id": "fr.a2.u8.endlevel.1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message reçu après un dîner ; l’ami propose de repasser demain vers 18 h pour son sac.",
+            "prompt": {
+              "fr": "Vous avez reçu un message : « Merci pour le dîner. Désolé, j’ai oublié mon sac chez toi. Est-ce que je peux passer demain vers 18 h ? » Choisissez la réponse qui remercie, accepte le plan et confirme l’heure.",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Avec plaisir ! Merci pour ton message. Demain vers 17 h, ça me va ; ton sac est ici.",
+              "b": "Merci pour ton message. Je ne suis pas là demain à 18 h, mais tu peux passer jeudi à la même heure.",
+              "c": "Avec plaisir ! Merci pour ton message. Demain vers 18 h, ça me va ; ton sac est ici."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Message reçu après un dîner ; l’ami propose de repasser demain vers 18 h pour son sac.",
+            "feedback": {
+              "fa": "این پاسخ به پیام شخصی واکنش مناسب دارد و زمان پیشنهادی را تأیید می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این پاسخ به پیام شخصی واکنش مناسب دارد و زمان پیشنهادی را تأیید می‌کند.",
+              "b": "این پاسخ به پیام شخصی واکنش مناسب دارد و زمان پیشنهادی را تأیید می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "cover": "images/a2/unit-8/lessonimg_messages_1.webp",
+      "bundleFile": "a2/fr.a2.u8.json"
+    },
+    {
+      "id": "fr.a2.pilot",
+      "level": "A2",
+      "titleFr": "Organiser un rendez-vous",
+      "titleFa": "هماهنگی قرار و برنامه",
+      "order": 9,
+      "file": "a2.json",
+      "reviewQuestions": [
+        {
+          "id": "fr.a2.pilot.transfer.1",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "زمان و محل جدید ملاقات را پیدا کنید."
+            },
+            "stimulus": "SMS — Visite reportée à samedi, 11 h. Retrouvez-nous à l’entrée du bâtiment B.",
+            "prompt": {
+              "fr": "Quand et où faut-il venir ?",
+              "fa": "زمان و محل جدید ملاقات را پیدا کنید."
+            },
+            "options": {
+              "a": "Samedi à 11 h, à l’entrée du bâtiment B.",
+              "b": "Samedi à 11 h, au bâtiment A.",
+              "c": "Vendredi à 11 h, au bâtiment B."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "SMS — Visite reportée à samedi, 11 h. Retrouvez-nous à l’entrée du bâtiment B.",
+            "feedback": {
+              "fa": "قرار شنبه ساعت ۱۱، ورودی ساختمان B است."
+            },
+            "distractorFeedback": {
+              "b": "ساختمان B ذکر شده است.",
+              "c": "بازدید به شنبه منتقل شده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.2",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "زمانی را انتخاب کنید که هنوز ظرفیت دارد."
+            },
+            "stimulus": "Atelier de dessin — Mercredi à 15 h : complet. Vendredi à 17 h : une place. Apportez un crayon.",
+            "prompt": {
+              "fr": "Quel créneau peut-on réserver ?",
+              "fa": "زمانی را انتخاب کنید که هنوز ظرفیت دارد."
+            },
+            "options": {
+              "a": "Vendredi à 17 h.",
+              "b": "Mercredi à 15 h.",
+              "c": "Vendredi à 15 h."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Atelier de dessin — Mercredi à 15 h : complet. Vendredi à 17 h : une place. Apportez un crayon.",
+            "feedback": {
+              "fa": "برای جمعه ساعت ۱۷ یک جا مانده است."
+            },
+            "distractorFeedback": {
+              "b": "چهارشنبه ظرفیت پر شده است.",
+              "c": "ساعت ۱۵ برای چهارشنبه است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.3",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "آخرین روز تحویل را پیدا کنید."
+            },
+            "stimulus": "Courriel — Retrait possible jusqu’à lundi inclus. Montrez ce message au comptoir.",
+            "prompt": {
+              "fr": "Quel est le dernier jour pour retirer la commande ?",
+              "fa": "آخرین روز تحویل را پیدا کنید."
+            },
+            "options": {
+              "a": "Lundi.",
+              "b": "Dimanche.",
+              "c": "Mardi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Courriel — Retrait possible jusqu’à lundi inclus. Montrez ce message au comptoir.",
+            "feedback": {
+              "fa": "عبارت «lundi inclus» خود دوشنبه را هم شامل می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "یکشنبه آخرین روز نیست، چون دوشنبه هم فرصت هست.",
+              "c": "سه‌شنبه بعد از مهلت تحویل است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.4",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.4",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "آخرین روزی را پیدا کنید که هنوز می‌توانید کتاب را بگیرید."
+            },
+            "stimulus": "Bibliothèque — Ouvrage disponible jusqu’au 12 juin inclus. Le 13 juin, la réservation expire.",
+            "prompt": {
+              "fr": "Quel jour pouvez-vous encore venir chercher le livre ?",
+              "fa": "آخرین روزی را پیدا کنید که هنوز می‌توانید کتاب را بگیرید."
+            },
+            "options": {
+              "a": "Le 11 juin au plus tard.",
+              "b": "Le 12 juin au plus tard.",
+              "c": "Le 13 juin au plus tard."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Bibliothèque — Ouvrage disponible jusqu’au 12 juin inclus. Le 13 juin, la réservation expire.",
+            "feedback": {
+              "fa": "خود ۱۲ ژوئن هم در مهلت حساب می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "روز یازدهم امکان تحویل هست، ولی آخرین روز نیست.",
+              "c": "رزرو سیزدهم منقضی می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.5",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "مشخص کنید در مرکز تحویل چه چیزی باید نشان دهید."
+            },
+            "stimulus": "Point relais — Colis disponible à partir de mardi. Présentez le code reçu par SMS.",
+            "prompt": {
+              "fr": "Que devez-vous présenter au point relais ?",
+              "fa": "مشخص کنید در مرکز تحویل چه چیزی باید نشان دهید."
+            },
+            "options": {
+              "a": "Le code reçu par SMS.",
+              "b": "Le numéro de la rue.",
+              "c": "Le courriel de réservation."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Point relais — Colis disponible à partir de mardi. Présentez le code reçu par SMS.",
+            "feedback": {
+              "fa": "باید کد پیامک‌شده را نشان دهید."
+            },
+            "distractorFeedback": {
+              "b": "شمارهٔ خیابان مدرک تحویل نیست.",
+              "c": "در پیام کد خواسته شده، نه ایمیل."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.6",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.6",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "مشخص کنید آیا هنوز می‌توانید بلیت را رایگان عوض کنید."
+            },
+            "stimulus": "Cinéma — Séance de 16 h. Échange sans frais jusqu’à 15 h. Il reste des places à 18 h. Il est 14 h 30.",
+            "prompt": {
+              "fr": "Pouvez-vous échanger le billet pour 18 h sans frais ?",
+              "fa": "مشخص کنید آیا هنوز می‌توانید بلیت را رایگان عوض کنید."
+            },
+            "options": {
+              "a": "Non, la séance de 18 h est complète.",
+              "b": "Non, il est trop tard.",
+              "c": "Oui, la séance de 18 h a des places et il est encore temps."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Cinéma — Séance de 16 h. Échange sans frais jusqu’à 15 h. Il reste des places à 18 h. Il est 14 h 30.",
+            "feedback": {
+              "fa": "ساعت ۱۴:۳۰ است و تا ۱۵ فرصت دارید. سانس ۱۸ هم ظرفیت دارد."
+            },
+            "distractorFeedback": {
+              "a": "سانس ساعت ۱۸ هنوز جا دارد.",
+              "b": "مهلت تا ساعت ۱۵ است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.transfer.objet",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.transfer.objet",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "محل تحویل شال را پیدا کنید."
+            },
+            "prompt": {
+              "fa": "محل تحویل شال را پیدا کنید.",
+              "fr": "Où peut-on récupérer l’écharpe ?"
+            },
+            "stimulus": "Message de l’accueil — Votre écharpe rouge a été retrouvée. Vous pouvez la récupérer demain après 14 h, au bureau des objets trouvés.",
+            "evidence": "Message de l’accueil — Votre écharpe rouge a été retrouvée. Vous pouvez la récupérer demain après 14 h, au bureau des objets trouvés.",
+            "options": {
+              "b": "À l’entrée de la piscine.",
+              "a": "Au bureau des objets trouvés.",
+              "c": "Au vestiaire."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "پیام بخش اشیای پیداشده را مشخص می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "در پیام از ورودی استخر نام برده نشده است.",
+              "c": "رختکن محل تحویل تعیین‌شده نیست."
+            }
+          }
+        }
+      ],
+      "cover": "images/practice-pilot/lesson_pilot_a2_visite.jpg",
+      "assessmentQuestions": [
+        {
+          "id": "fr.a2.pilot.assessment.horaire",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.assessment.horaire",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "روز و ساعت تازه را پیدا کنید."
+            },
+            "prompt": {
+              "fa": "روز و ساعت تازه را پیدا کنید.",
+              "fr": "Quel nouveau rendez-vous faut-il confirmer ?"
+            },
+            "stimulus": "SMS — L’atelier de mardi est reporté à jeudi, même salle. Début à 18 h au lieu de 17 h. Merci de confirmer avant mercredi midi.",
+            "evidence": "SMS — L’atelier de mardi est reporté à jeudi, même salle. Début à 18 h au lieu de 17 h. Merci de confirmer avant mercredi midi.",
+            "options": {
+              "b": "Mardi à 18 h.",
+              "c": "Jeudi à 17 h.",
+              "a": "Jeudi à 18 h."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "کارگاه به پنجشنبه ساعت ۱۸ منتقل شده."
+            },
+            "distractorFeedback": {
+              "b": "سه‌شنبه روز قبلی است.",
+              "c": "ساعت ۱۷ زمان قبلی است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.pilot.assessment.retrait",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a2.pilot.assessment.retrait",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "مشخص کنید چه چیزی را باید در پذیرش نشان دهید."
+            },
+            "prompt": {
+              "fa": "مشخص کنید چه چیزی را باید در پذیرش نشان دهید.",
+              "fr": "Que faut-il présenter à l’accueil ?"
+            },
+            "stimulus": "Courriel — Le magasin est fermé samedi. Votre commande sera disponible dès lundi à l’accueil. Présentez votre numéro de commande.",
+            "evidence": "Courriel — Le magasin est fermé samedi. Votre commande sera disponible dès lundi à l’accueil. Présentez votre numéro de commande.",
+            "options": {
+              "b": "Le code de la porte.",
+              "a": "Le numéro de commande.",
+              "c": "Un billet du cinéma."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "در پذیرش شمارهٔ سفارش می‌خواهند."
+            },
+            "distractorFeedback": {
+              "b": "کد در در پیام ذکر نشده است.",
+              "c": "بلیت سینما به این پیام ربطی ندارد."
+            }
+          }
+        }
+      ],
+      "bundleFile": "a2/fr.a2.pilot.json"
+    }
+  ]
+}

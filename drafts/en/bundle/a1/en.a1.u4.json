@@ -86,7 +86,7 @@
             "stimulus": "Sam: I get up at seven o'clock.",
             "prompt": {
               "fr": "What time does Sam get up?",
-              "fa": "سَم چه ساعتی بیدار می‌شود؟"
+              "fa": "سَم چه ساعتی از خواب بلند می‌شود؟"
             },
             "options": {
               "a": "At seven o'clock",
@@ -98,11 +98,11 @@
             ],
             "evidence": "at seven o'clock",
             "feedback": {
-              "fa": "سَم می‌گوید ساعت هفت بیدار می‌شود."
+              "fa": "«Get up» یعنی از خواب بلند شدن؛ سَم می‌گوید ساعت هفت بلند می‌شود."
             },
             "distractorFeedback": {
-              "b": "سَم ساعت هشت بیدار نمی‌شود؛ او ساعت هفت بیدار می‌شود.",
-              "c": "سَم ساعت شش بیدار نمی‌شود؛ او ساعت هفت بیدار می‌شود."
+              "b": "«Eight» یعنی هشت؛ سَم می‌گوید «seven o’clock»، یعنی ساعت هفت.",
+              "c": "«Six» یعنی شش؛ ساعتِ گفته‌شده «seven o’clock» است."
             }
           }
         },
@@ -134,8 +134,8 @@
               "fa": "سَم برای صبحانه نان و چای می‌خورد."
             },
             "distractorFeedback": {
-              "a": "سَم قهوه نمی‌خورد؛ می‌گوید نان و چای می‌خورد.",
-              "c": "سَم تخم‌مرغ نمی‌خورد؛ می‌گوید نان و چای می‌خورد."
+              "a": "سَم برای این صبحانه از چای در کنار نان نام می‌برد.",
+              "c": "سَم می‌گوید «bread and tea»؛ «bread» یعنی نان."
             }
           }
         },
@@ -162,15 +162,17 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "Then I ___ to work by bus.",
+            "evidence": "Then I go to work by bus.",
             "feedback": {
-              "fa": "با «I» از شکل سادهٔ فعل استفاده می‌کنیم: «I go»."
+              "fa": "در جملهٔ خبری حال ساده، با فاعل «I» شکل پایهٔ «go» می‌آید."
             },
             "distractorFeedback": {
-              "b": "با «I» نمی‌گوییم «I goes»؛ شکل درست «I go» است.",
-              "a": "در این جمله از شکل سادهٔ فعل «go» استفاده می‌شود، نه «going»."
+              "b": "«goes» شکل حال ساده برای فاعل سوم‌شخص مفرد است؛ سَم از «I» استفاده می‌کند.",
+              "a": "«going» به‌تنهایی فعل جملهٔ خبری حال ساده نیست؛ سَم عادتش را با «I go» بیان می‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
         },
         {
           "id": "en.a1.daily-routine-morning.q4",
@@ -187,10 +189,115 @@
               "usually"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in order. Put “usually” before the main verb.",
+              "fa": "واژه‌ها را مرتب کنید و «usually» را پیش از فعل اصلی بیاورید."
             }
           }
+        },
+        {
+          "id": "en.a1.daily-routine-morning.g1",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "I ___ up at seven o'clock.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "gets",
+              "b": "getting",
+              "c": "get"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I get up at seven o'clock.",
+            "feedback": {
+              "fa": "برای بیان عادت در حال ساده، بعد از «I» از «get» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در حال ساده «gets» با سوم‌شخص مفرد می‌آید.",
+              "b": "در جملهٔ خبری حال ساده با «I» شکل پایهٔ فعل می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.daily-routine-morning.g2",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختن پرسش حال ساده با «do»"
+            },
+            "stimulus": "___ you have breakfast at home?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Do",
+              "b": "Does",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do you have breakfast at home?",
+            "feedback": {
+              "fa": "برای پرسش بله یا خیر با «you have» از «Do» در ابتدای جمله استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«Does» در پرسش حال ساده با سوم‌شخص مفرد می‌آید.",
+              "c": "«Is» شکل فعل «be» است؛ برای پرسیدن دربارهٔ عادت با «you have» از «Do» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a1.daily-routine-morning.g3",
+          "exercise": {
+            "id": "en.a1.daily-routine-morning.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ زمان"
+            },
+            "stimulus": "I get up ___ seven o'clock.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "on",
+              "b": "at",
+              "c": "in"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I get up at seven o'clock.",
+            "feedback": {
+              "fa": "پیش از ساعت دقیق از «at» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "برای روزها از «on» استفاده می‌کنیم.",
+              "c": "برای بخش‌هایی از روز مانند «the morning» از «in» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
         }
       ],
       "generation": "llm",
@@ -199,7 +306,7 @@
       "cover": "images/en/a1/en.a1.daily-routine-morning.webp",
       "grammarNoteIds": [
         "present-simple",
-        "yes-no-questions",
+        "present-simple-neg-questions",
         "prepositions-time"
       ],
       "unitId": "en.a1.u4",
@@ -218,7 +325,7 @@
           "examplesFr": [
             "Do you have breakfast at home?"
           ],
-          "noteId": "yes-no-questions"
+          "noteId": "present-simple-neg-questions"
         }
       ],
       "resourceTags": [
@@ -357,10 +464,10 @@
             "objective": {
               "fa": "فهمیدن کار مایا بعد از کار"
             },
-            "stimulus": "Sam: What do you do after work, Maya?\nMaya: I go home and cook dinner.",
+            "stimulus": "Sam: What do you do after work, Maya?\nMaya: I go home and cook dinner.\nSam: Do you watch television in the evening?\nMaya: Sometimes. I usually read a book.\nSam: I sometimes play football with my friends.",
             "prompt": {
-              "fr": "What does Maya do after work?",
-              "fa": "مایا بعد از کار چه‌کار می‌کند؟"
+              "fr": "What does Maya say in her first reply?",
+              "fa": "مایا در اولین پاسخش می‌گوید چه‌کار می‌کند؟"
             },
             "options": {
               "a": "She plays football.",
@@ -376,7 +483,7 @@
             },
             "distractorFeedback": {
               "a": "سَم گاهی فوتبال بازی می‌کند؛ مایا بعد از کار شام می‌پزد.",
-              "c": "مایا معمولاً کتاب می‌خواند، اما بعد از کار به خانه می‌رود و شام می‌پزد."
+              "c": "مایا در پاسخ به پرسش دربارهٔ تلویزیون از کتاب‌خواندن می‌گوید؛ در پاسخ اول از پختن شام می‌گوید."
             }
           }
         },
@@ -390,7 +497,7 @@
             "objective": {
               "fa": "فهمیدن کاری که مایا معمولاً عصر انجام می‌دهد"
             },
-            "stimulus": "Sam: Do you watch television in the evening?\nMaya: Sometimes. I usually read a book.",
+            "stimulus": "Sam: What do you do after work, Maya?\nMaya: I go home and cook dinner.\nSam: Do you watch television in the evening?\nMaya: Sometimes. I usually read a book.\nSam: I sometimes play football with my friends.",
             "prompt": {
               "fr": "What does Maya usually do in the evening?",
               "fa": "مایا معمولاً عصرها چه‌کار می‌کند؟"
@@ -425,26 +532,28 @@
             },
             "stimulus": "I ___ read a book.",
             "prompt": {
-              "fr": "Choose the correct word to complete the sentence.",
-              "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
+              "fr": "Complete the sentence to mean “most of the time”.",
+              "fa": "جمله را طوری کامل کنید که معنی «بیشتر وقت‌ها» بدهد."
             },
             "options": {
               "a": "usually",
               "b": "usual",
-              "c": "usually read"
+              "c": "never"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ read a book.",
+            "evidence": "I usually read a book.",
             "feedback": {
-              "fa": "«Usually» قید تکرار است و پیش از فعل اصلی می‌آید: «I usually read»."
+              "fa": "در این جمله قید تکرار «usually» پیش از فعل «read» می‌آید."
             },
             "distractorFeedback": {
-              "c": "اگر «usually read» را در جای خالی بگذاریم، «read» دوبار می‌آید. فقط «usually» را بنویسید.",
+              "c": "«never» یعنی «هیچ‌وقت»؛ برای «بیشتر وقت‌ها» از «usually» استفاده می‌کنیم.",
               "b": "«Usual» صفت است؛ در این جمله به قید «usually» نیاز داریم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
         },
         {
           "id": "en.a1.daily-routine-after-work.q4",
@@ -463,6 +572,146 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.g1",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "I go home and ___ dinner.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "cooks",
+              "b": "cooking",
+              "c": "cook"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I go home and cook dinner.",
+            "feedback": {
+              "fa": "با «I» در حال ساده از شکل پایهٔ «cook» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "با «I» در حال ساده به «cook» حرف «s» اضافه نمی‌کنیم.",
+              "b": "برای بیان عادت با «I» در حال ساده شکل پایهٔ فعل می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.g2",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "قیدهای تکرار"
+            },
+            "stimulus": "I play football with my friends.",
+            "prompt": {
+              "fr": "Add “sometimes” before the main verb.",
+              "fa": "«sometimes» را پیش از فعل اصلی اضافه کنید."
+            },
+            "options": {
+              "a": "I sometimes play football with my friends.",
+              "b": "I play sometimes football with my friends.",
+              "c": "I play football with my friends sometimes."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I sometimes play football with my friends.",
+            "feedback": {
+              "fa": "در این جمله قید تکرار «sometimes» پیش از فعل «play» آمده است."
+            },
+            "distractorFeedback": {
+              "b": "«sometimes» بین فعل «play» و مفعول «football» آمده است؛ در این تمرین باید پیش از فعل بیاید.",
+              "c": "در این گزینه «sometimes» در پایان جمله و پس از فعل آمده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.g3",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختن پرسش حال ساده با «do»"
+            },
+            "stimulus": "___ you go to bed late?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Does",
+              "b": "Do",
+              "c": "Are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Do you go to bed late?",
+            "feedback": {
+              "fa": "برای ساختن پرسش بله یا خیر در حال ساده، «Do» پیش از «you» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«Does» با سوم‌شخص مفرد می‌آید؛ پرسش دربارهٔ عادت مخاطب با «Do you» شروع می‌شود.",
+              "c": "«Are» در پرسش حال استمراری با شکل «going» می‌آید؛ برای پرسیدن عادت با «you go» از «Do» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a1.daily-routine-after-work.g4",
+          "exercise": {
+            "id": "en.a1.daily-routine-after-work.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ زمان"
+            },
+            "stimulus": "Do you watch television ___ the evening?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "on",
+              "b": "at",
+              "c": "in"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Do you watch television in the evening?",
+            "feedback": {
+              "fa": "برای «عصرها» از عبارت «in the evening» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«on» برای روزها یا بخش مشخصی از یک روز می‌آید.",
+              "b": "«at» برای ساعت دقیق به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-time"
         }
       ],
       "generation": "llm",
@@ -472,7 +721,7 @@
       "grammarNoteIds": [
         "present-simple",
         "adverbs-of-frequency",
-        "yes-no-questions",
+        "present-simple-neg-questions",
         "prepositions-time"
       ],
       "unitId": "en.a1.u4",
@@ -486,10 +735,10 @@
           "noteId": "present-simple"
         },
         {
-          "tipFa": "«Usually» و «sometimes» پیش از فعل اصلی می‌آیند و میزان تکرار کار را نشان می‌دهند.",
+          "tipFa": "قیدهای تکرار مثل «usually» و «sometimes» معمولاً پیش از فعل اصلی می‌آیند.",
           "examplesFr": [
             "I usually read a book.",
-            "I sometimes play football."
+            "I sometimes play football with my friends."
           ],
           "noteId": "adverbs-of-frequency"
         }

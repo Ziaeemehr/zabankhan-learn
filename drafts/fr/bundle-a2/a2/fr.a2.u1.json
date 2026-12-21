@@ -1,0 +1,1481 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.rendezvous.1",
+      "targetLanguage": "fr",
+      "titleFr": "Un café samedi",
+      "objectiveFr": "Proposer un rendez-vous et préciser le jour, l’heure et le lieu.",
+      "turns": [
+        {
+          "id": "rendezvous1_1",
+          "speaker": "Lina",
+          "french": "Ça te dit de prendre un café cette semaine ?",
+          "persian": "دوست داری این هفته با هم قهوه بخوریم؟"
+        },
+        {
+          "id": "rendezvous1_2",
+          "speaker": "Hugo",
+          "french": "Avec plaisir ! Quand est-ce que tu es libre ?",
+          "persian": "با کمال میل! کی وقت داری؟"
+        },
+        {
+          "id": "rendezvous1_3",
+          "speaker": "Lina",
+          "french": "Samedi après-midi. Ça te va ?",
+          "persian": "شنبه بعدازظهر. برات خوبه؟"
+        },
+        {
+          "id": "rendezvous1_4",
+          "speaker": "Hugo",
+          "french": "Oui, samedi, c’est parfait. On se retrouve à quelle heure ?",
+          "persian": "آره، شنبه عالیه. ساعت چند همدیگه رو ببینیم؟",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_1_mid.webp"
+        },
+        {
+          "id": "rendezvous1_5",
+          "speaker": "Lina",
+          "french": "À quatre heures et demie, si tu veux. Je peux rester jusqu’à cinq heures et demie.",
+          "persian": "اگه بخوای، ساعت چهار و نیم. می‌توانم تا پنج‌ونیم بمانم."
+        },
+        {
+          "id": "rendezvous1_6",
+          "speaker": "Hugo",
+          "french": "Ça me va. On se retrouve où ?",
+          "persian": "برام خوبه. کجا همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous1_7",
+          "speaker": "Lina",
+          "french": "Au café en face de la gare.",
+          "persian": "توی کافهٔ روبه‌روی ایستگاه قطار."
+        },
+        {
+          "id": "rendezvous1_8",
+          "speaker": "Hugo",
+          "french": "Celui qui a des tables dehors ?",
+          "persian": "همونی که بیرون میز داره؟"
+        },
+        {
+          "id": "rendezvous1_9",
+          "speaker": "Lina",
+          "french": "Oui, c’est celui-là. À samedi !",
+          "persian": "آره، همونه. پس تا شنبه!"
+        },
+        {
+          "id": "rendezvous1_10",
+          "speaker": "Hugo",
+          "french": "À samedi !",
+          "persian": "تا شنبه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Ça te dit de… ?",
+          "persian": "دوست داری …؟"
+        },
+        {
+          "french": "être libre",
+          "persian": "وقت داشتن"
+        },
+        {
+          "french": "se retrouver",
+          "persian": "همدیگر را دیدن"
+        },
+        {
+          "french": "Ça me va.",
+          "persian": "برام مناسبه."
+        },
+        {
+          "french": "en face de",
+          "persian": "روبه‌روی"
+        },
+        {
+          "french": "et demie",
+          "persian": "و نیم، برای گفتن ساعت"
+        }
+      ],
+      "usageNoteFa": "برای پیشنهاد دوستانه می‌توانید از «Ça te dit de… ?» استفاده کنید. اگر زمان یا مکان پیشنهادی برایتان مناسب است، می‌توانید بگویید «Ça me va».",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.1.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À quatre heures et demie, si tu veux.",
+            "prompt": {
+              "fa": "لینا چه ساعتی را پیشنهاد می‌کند؟",
+              "fr": "Quelle heure Lina propose-t-elle ?"
+            },
+            "options": {
+              "o1": "Quatre heures",
+              "o2": "Quatre heures et demie",
+              "o3": "Cinq heures et demie"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "quatre heures et demie",
+            "feedback": {
+              "fa": "لینا ساعت چهار و نیم را پیشنهاد می‌کند."
+            },
+            "distractorFeedback": {
+              "o1": "عبارت «et demie» یعنی نیم ساعت هم به چهار اضافه می‌شود.",
+              "o3": "عدد «quatre» یعنی چهار."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Au café en face de la gare.",
+            "prompt": {
+              "fa": "لینا و اوگو کجا قرار می‌گذارند؟",
+              "fr": "Où Lina et Hugo se donnent-ils rendez-vous ?"
+            },
+            "options": {
+              "o1": "Dans la gare",
+              "o2": "Au café à côté de la gare",
+              "o3": "Au café en face de la gare"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en face de la gare",
+            "feedback": {
+              "fa": "قرارشان در کافه‌ای است که روبه‌روی ایستگاه قطار قرار دارد."
+            },
+            "distractorFeedback": {
+              "o1": "قرار در کافهٔ روبه‌روی ایستگاه قطار است.",
+              "o2": "عبارت «en face de» یعنی روبه‌روی."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "On se retrouve à ___ heure ?",
+            "prompt": {
+              "fa": "برای پرسیدن ساعت دقیق قرار، جای خالی را کامل کنید.",
+              "fr": "Complétez la question pour demander l’heure du rendez-vous."
+            },
+            "options": {
+              "o1": "quel",
+              "o2": "quelle",
+              "o3": "quelles"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "à ___ heure",
+            "feedback": {
+              "fa": "واژهٔ «heure» مؤنث و مفرد است، پس «quelle» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "صورت «quel» برای اسم مذکرِ مفرد است.",
+              "o3": "صورت «quelles» برای اسم مؤنثِ جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.rendezvous.1.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.1.q4",
+            "sentence": "Quand est-ce que tu es libre ?",
+            "tokens": [
+              "libre",
+              "?",
+              "tu",
+              "Quand",
+              "es",
+              "est-ce",
+              "que"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پرسش «کی وقت داری؟» ساخته شود. پرسش را با واژهٔ پرسشی آغاز کنید.",
+              "fr": "Remettez les mots dans l’ordre pour former la question du dialogue. Commencez par le mot interrogatif."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.1.g1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On se retrouve ___ quatre heures et demie.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "en",
+              "b": "à",
+              "c": "sur"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "On se retrouve à quatre heures et demie.",
+            "feedback": {
+              "fa": "«à» پیش از ساعت دقیقِ قرار می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«en» برای بیان ساعت دقیق به کار نمی‌رود.",
+              "c": "«sur» حرف اضافهٔ ساعت دقیق نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a2.rendezvous.1.g2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On se retrouve au café. ___ est-ce qu’on se retrouve ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Où",
+              "b": "Quand",
+              "c": "Pourquoi"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "On se retrouve au café. Où est-ce qu’on se retrouve ?",
+            "feedback": {
+              "fa": "«Où» مکانِ قرار را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "b": "«Quand» زمان قرار را می‌پرسد.",
+              "c": "«Pourquoi» دلیل قرار را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 1,
+      "grammarNoteIds": [
+        "interrogation",
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن زمان قرار از «quand»، برای پرسیدن مکان از «où» و برای پرسیدن ساعت دقیق از «à quelle heure» استفاده می‌کنیم. در گفت‌وگوی روزمره، «où» و «à quelle heure» می‌توانند آخر پرسش هم بیایند.",
+          "examplesFr": [
+            "Quand est-ce que tu es libre ?",
+            "On se retrouve où ?",
+            "On se retrouve à quelle heure ?"
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "برای گفتن ساعت دقیقِ قرار از «à» استفاده می‌کنیم. «quatre heures et demie» یعنی چهار و نیم.",
+          "examplesFr": [
+            "À quatre heures et demie, si tu veux."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_1.webp",
+      "resourceTags": [
+        "rendez-vous",
+        "cafe"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux répondre à une invitation en précisant mes disponibilités.",
+          "Je peux proposer une heure et un lieu de rendez-vous."
+        ],
+        "goals": [
+          "suggestion",
+          "availability",
+          "time-place-confirmation"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Un ami vous propose un café samedi. Répondez par message : dites si vous êtes libre, proposez une heure et un lieu près d’un repère connu.",
+          "promptFa": "به دوستتان دربارهٔ پیشنهاد قهوه پاسخ دهید: بگویید وقت دارید یا نه و یک ساعت و محل پیشنهادی نزدیک نشانه‌ای آشنا بدهید.",
+          "sampleAnswer": "Salut ! Samedi, je suis libre à partir de 16 h. On peut se retrouver devant la médiathèque, près de l’arrêt de tram. Ça te va ?",
+          "checklistFr": [
+            "Le message accepte ou refuse clairement la proposition.",
+            "Il donne une heure et un lieu précis.",
+            "La question finale invite à confirmer."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "rendezvous1_3",
+            "rendezvous1_5",
+            "rendezvous1_6",
+            "rendezvous1_7"
+          ],
+          "promptFr": "À quelle heure les amis se retrouvent-ils ?",
+          "options": {
+            "a": "à 16 h",
+            "b": "à 16 h 30",
+            "c": "à 17 h"
+          },
+          "correctOptionId": "b"
+        },
+        "readingText": "Salut ! On se voit samedi après-midi pour prendre un café. Je t’attends à quatre heures et demie au café en face de la gare. C’est celui qui a des tables dehors. S’il pleut, entre directement : je serai à une table près de la fenêtre. J’ai seulement une heure, car je dîne ensuite chez mes parents. Si ton train a du retard, envoie-moi un message."
+      }
+    },
+    {
+      "id": "fr.a2.rendezvous.2",
+      "targetLanguage": "fr",
+      "titleFr": "Une autre séance",
+      "objectiveFr": "Dire qu’une heure ne convient pas et proposer une autre séance de cinéma.",
+      "turns": [
+        {
+          "id": "rendezvous2_1",
+          "speaker": "Inès",
+          "french": "On va voir le nouveau film vendredi ?",
+          "persian": "جمعه بریم فیلم جدید رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous2_2",
+          "speaker": "Amir",
+          "french": "Oui, bonne idée ! Les séances sont à quelle heure ?",
+          "persian": "آره، فکر خوبیه! سانس‌ها ساعت چندن؟"
+        },
+        {
+          "id": "rendezvous2_3",
+          "speaker": "Inès",
+          "french": "Il y a une séance à dix-huit heures et une autre à vingt heures.",
+          "persian": "یه سانس ساعت شش عصره و یکی دیگه ساعت هشت شبه."
+        },
+        {
+          "id": "rendezvous2_4",
+          "speaker": "Amir",
+          "french": "À dix-huit heures, je ne peux pas. Je vais finir de travailler à dix-neuf heures.",
+          "persian": "ساعت شش نمی‌تونم. تا ساعت هفت سر کارم.",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_2_mid.webp"
+        },
+        {
+          "id": "rendezvous2_5",
+          "speaker": "Inès",
+          "french": "Alors, on prend la séance de vingt heures ?",
+          "persian": "پس بلیت سانس ساعت هشت رو بگیریم؟"
+        },
+        {
+          "id": "rendezvous2_6",
+          "speaker": "Amir",
+          "french": "Oui, vingt heures, ça me va. Tu vas acheter les billets ?",
+          "persian": "آره، ساعت هشت برام خوبه. بلیت‌ها رو می‌خری؟"
+        },
+        {
+          "id": "rendezvous2_7",
+          "speaker": "Inès",
+          "french": "Oui, je vais les acheter en ligne.",
+          "persian": "آره، اینترنتی می‌خرمشون."
+        },
+        {
+          "id": "rendezvous2_8",
+          "speaker": "Amir",
+          "french": "Merci ! On se retrouve devant le cinéma à dix-neuf heures quarante-cinq ?",
+          "persian": "مرسی! ساعت هفت و چهل‌وپنج دقیقه جلوی سینما همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous2_9",
+          "speaker": "Inès",
+          "french": "Parfait. Comme ça, on va avoir le temps d’acheter du pop-corn.",
+          "persian": "عالیه. این‌طوری وقت می‌کنیم پاپ‌کورن بخریم."
+        },
+        {
+          "id": "rendezvous2_10",
+          "speaker": "Amir",
+          "french": "D’accord. À vendredi !",
+          "persian": "باشه. تا جمعه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une séance",
+          "persian": "سانس نمایش فیلم"
+        },
+        {
+          "french": "finir de travailler",
+          "persian": "کار را تمام کردن"
+        },
+        {
+          "french": "un billet",
+          "persian": "بلیت"
+        },
+        {
+          "french": "acheter en ligne",
+          "persian": "اینترنتی خریدن"
+        },
+        {
+          "french": "comme ça",
+          "persian": "این‌طوری"
+        },
+        {
+          "french": "avoir le temps de…",
+          "persian": "وقتِ انجام کاری را داشتن"
+        }
+      ],
+      "usageNoteFa": "اگر ساعت پیشنهادی مناسب نیست، می‌توانید بگویید «À dix-huit heures, je ne peux pas». بعد می‌توانید ساعت دیگری پیشنهاد کنید یا مثل امیر بگویید تا چه ساعتی سر کار هستید.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.2.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "À dix-huit heures, je ne peux pas. Je vais finir de travailler à dix-neuf heures.",
+            "prompt": {
+              "fa": "چرا امیر نمی‌تواند به سانس ساعت شش برسد؟",
+              "fr": "Pourquoi Amir ne peut-il pas aller à la séance de dix-huit heures ?"
+            },
+            "options": {
+              "o1": "Parce qu’il travaille jusqu’à dix-neuf heures.",
+              "o2": "Parce qu’il commence à travailler à dix-neuf heures.",
+              "o3": "Parce qu’il travaille jusqu’à vingt heures."
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "finir de travailler à dix-neuf heures",
+            "feedback": {
+              "fa": "امیر تا ساعت هفت سر کار است و سانس اول ساعت شش شروع می‌شود."
+            },
+            "distractorFeedback": {
+              "o2": "عبارت «finir de travailler» یعنی کار را تمام کردن. ساعت هفت زمان پایان کار است.",
+              "o3": "امیر می‌گوید تا ساعت هفت سر کار است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "On se retrouve devant le cinéma à dix-neuf heures quarante-cinq ?",
+            "prompt": {
+              "fa": "امیر پیشنهاد می‌دهد چه ساعتی همدیگر را جلوی سینما ببینند؟",
+              "fr": "À quelle heure Amir propose-t-il de se retrouver devant le cinéma ?"
+            },
+            "options": {
+              "o1": "19 h 30",
+              "o2": "20 h 00",
+              "o3": "19 h 45"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "à dix-neuf heures quarante-cinq",
+            "feedback": {
+              "fa": "امیر پیشنهاد می‌کند ساعت هفت و چهل‌وپنج دقیقه جلوی سینما همدیگر را ببینند."
+            },
+            "distractorFeedback": {
+              "o1": "«quarante-cinq» یعنی چهل‌وپنج. در این جمله، دقیقه‌ها را نشان می‌دهد، پس ساعت قرار ۱۹:۴۵ است.",
+              "o2": "ساعت هشت زمان شروع سانس است. امیر پیشنهاد می‌کند یک ربع زودتر همدیگر را ببینند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Je ___ finir de travailler à dix-neuf heures.",
+            "prompt": {
+              "fa": "برای ساختن آیندهٔ نزدیک، شکل درست فعل «aller» را انتخاب کنید.",
+              "fr": "Choisissez la forme du verbe « aller » pour former le futur proche."
+            },
+            "options": {
+              "o1": "va",
+              "o2": "vais",
+              "o3": "vas"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Je ___ finir",
+            "feedback": {
+              "fa": "با فاعل «je»، شکل درست «aller» در زمان حال «vais» است."
+            },
+            "distractorFeedback": {
+              "o1": "شکل «va» با فاعل‌هایی مثل «il»، «elle» یا «on» می‌آید.",
+              "o3": "شکل «vas» برای فاعل «tu» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.rendezvous.2.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.2.q4",
+            "sentence": "Oui, je vais les acheter en ligne.",
+            "tokens": [
+              "Oui,",
+              "les",
+              "ligne.",
+              "je",
+              "acheter",
+              "vais",
+              "en"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پاسخ اینس ساخته شود: «آره، اینترنتی می‌خرمشون.»",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.2.g1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu vas acheter les billets ? — Oui, je vais ___ acheter.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "le",
+              "b": "la",
+              "c": "les"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Tu vas acheter les billets ? — Oui, je vais les acheter.",
+            "feedback": {
+              "fa": "«les» جای مفعول جمع «les billets» را می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "«le» برای مفعول مذکر مفرد است.",
+              "b": "«la» برای مفعول مؤنث مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        },
+        {
+          "id": "fr.a2.rendezvous.2.g2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Demain, on ___ voir le nouveau film.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "vais",
+              "b": "va",
+              "c": "vont"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Demain, on va voir le nouveau film.",
+            "feedback": {
+              "fa": "آیندهٔ نزدیک با «on» از «va» و مصدر ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«vais» صورت «aller» برای «je» است.",
+              "c": "«vont» صورت «aller» برای «ils» و «elles» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 2,
+      "grammarNoteIds": [
+        "futur",
+        "pronoms-cod-coi"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "futur",
+          "tipFa": "برای بیان برنامه با آیندهٔ نزدیک، «aller» را در زمان حال صرف می‌کنیم و فعل اصلی را به صورت مصدر می‌آوریم.",
+          "examplesFr": [
+            "Je vais finir de travailler à dix-neuf heures.",
+            "Tu vas acheter les billets ?"
+          ]
+        },
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "برای تکرار نکردن مفعول مستقیمِ جمع از «les» استفاده می‌کنیم. اینجا «les» به «les billets» اشاره دارد و پیش از مصدر «acheter» می‌آید.",
+          "examplesFr": [
+            "Oui, je vais les acheter en ligne."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_2.webp",
+      "resourceTags": [
+        "rendez-vous",
+        "cinema"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux expliquer brièvement pourquoi un horaire ne me convient pas.",
+          "Je peux proposer une autre séance et confirmer le point de rencontre."
+        ],
+        "goals": [
+          "reschedule",
+          "future-plan",
+          "meeting-logistics"
+        ],
+        "reviewOf": [
+          "fr.a2.rendezvous.1"
+        ],
+        "production": {
+          "promptFr": "Vous ne pouvez pas assister à une séance proposée à 18 h. Écrivez à votre ami pour expliquer brièvement pourquoi, proposer une autre séance et convenir d’un point de rencontre.",
+          "promptFa": "نمی‌توانید سانس ساعت ۱۸ را ببینید. کوتاه توضیح دهید، سانس دیگری پیشنهاد کنید و محل دیدار را هماهنگ کنید.",
+          "sampleAnswer": "Je ne peux pas à 18 h : je termine le travail à 19 h. On prend la séance de 20 h ? Je t’attends devant le cinéma à 19 h 45.",
+          "checklistFr": [
+            "L’explication rend l’indisponibilité compréhensible.",
+            "Une autre séance est proposée.",
+            "Le lieu ou l’heure de rendez-vous est précisé."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "rendezvous2_3",
+            "rendezvous2_4",
+            "rendezvous2_5"
+          ],
+          "promptFr": "Pourquoi Amir ne peut-il pas voir la séance de 18 h ?",
+          "options": {
+            "a": "Il a déjà acheté un billet.",
+            "b": "Le cinéma est fermé.",
+            "c": "Il travaille jusqu’à 19 h."
+          },
+          "correctOptionId": "c"
+        },
+        "readingText": "Vendredi, on va voir le nouveau film à vingt heures. La séance de dix-huit heures est trop tôt pour moi : je ferme le magasin à dix-neuf heures. Tu peux acheter les billets sur Internet. On se retrouve devant le cinéma à dix-neuf heures quarante-cinq. J’aimerais prendre du pop-corn avant d’entrer. Si je ne suis pas devant la porte, regarde du côté des affiches : je t’attendrai là."
+      }
+    },
+    {
+      "id": "fr.a2.rendezvous.3",
+      "targetLanguage": "fr",
+      "titleFr": "Un livre à rendre",
+      "objectiveFr": "Changer le lieu d’un rendez-vous et préciser ce que chacun apporte.",
+      "turns": [
+        {
+          "id": "rendezvous3_1",
+          "speaker": "Maya",
+          "french": "Tu as encore mon livre de français ?",
+          "persian": "کتاب درس فرانسه‌ام هنوز پیشته؟"
+        },
+        {
+          "id": "rendezvous3_2",
+          "speaker": "Yanis",
+          "french": "Oui, je peux le rendre demain. Tu es libre après le cours ?",
+          "persian": "آره، می‌تونم فردا بهت پسش بدم. بعد از کلاس وقت داری؟"
+        },
+        {
+          "id": "rendezvous3_3",
+          "speaker": "Maya",
+          "french": "Oui. On se retrouve à la bibliothèque, vers midi ?",
+          "persian": "آره. حدود ظهر توی کتابخونه همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous3_4",
+          "speaker": "Yanis",
+          "french": "La bibliothèque, ça ne m’arrange pas. C’est trop loin et je dois prendre le bus à midi et quart.",
+          "persian": "قرار توی کتابخونه برام مناسب نیست. خیلی دوره و باید ساعت دوازده و ربع سوار اتوبوس بشم.",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_3_mid.webp"
+        },
+        {
+          "id": "rendezvous3_5",
+          "speaker": "Maya",
+          "french": "D’accord. On se retrouve devant l’école à midi, alors ?",
+          "persian": "باشه. پس ساعت دوازده جلوی مدرسه همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous3_6",
+          "speaker": "Yanis",
+          "french": "Oui, c’est mieux. Et mon livre de cuisine, tu l’as encore ?",
+          "persian": "آره، این بهتره. راستی، کتاب آشپزی‌ام هنوز پیشته؟"
+        },
+        {
+          "id": "rendezvous3_7",
+          "speaker": "Maya",
+          "french": "Oui. Je le mets dans mon sac.",
+          "persian": "آره. می‌ذارمش توی کیفم."
+        },
+        {
+          "id": "rendezvous3_8",
+          "speaker": "Yanis",
+          "french": "Merci ! Tu as aussi ma clé USB ?",
+          "persian": "مرسی! فلش من هم پیشته؟"
+        },
+        {
+          "id": "rendezvous3_9",
+          "speaker": "Maya",
+          "french": "Oui, je la prends aussi.",
+          "persian": "آره، اون رو هم میارم."
+        },
+        {
+          "id": "rendezvous3_10",
+          "speaker": "Yanis",
+          "french": "Super, à demain devant l’école !",
+          "persian": "عالیه، پس تا فردا جلوی مدرسه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "rendre un livre",
+          "persian": "کتابی را پس دادن"
+        },
+        {
+          "french": "après le cours",
+          "persian": "بعد از کلاس"
+        },
+        {
+          "french": "vers midi",
+          "persian": "حدود ظهر"
+        },
+        {
+          "french": "Ça ne m’arrange pas.",
+          "persian": "برام مناسب نیست."
+        },
+        {
+          "french": "midi et quart",
+          "persian": "دوازده و ربع ظهر"
+        },
+        {
+          "french": "une clé USB",
+          "persian": "فلش مموری"
+        }
+      ],
+      "usageNoteFa": "اگر محل پیشنهادی برایتان مناسب نیست، می‌توانید مؤدبانه بگویید «La bibliothèque, ça ne m’arrange pas». بعد با «On se retrouve… ?» جای دیگری پیشنهاد کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.3.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "La bibliothèque, ça ne m’arrange pas. C’est trop loin et je dois prendre le bus à midi et quart.",
+            "prompt": {
+              "fa": "چرا قرار در کتابخانه برای یانیس مناسب نیست؟",
+              "fr": "Pourquoi le rendez-vous à la bibliothèque ne convient-il pas à Yanis ?"
+            },
+            "options": {
+              "o1": "Parce que la bibliothèque est trop loin et ferme à midi.",
+              "o2": "Parce que la bibliothèque est trop loin et qu’il doit prendre le bus à midi et quart.",
+              "o3": "Parce que la bibliothèque est trop loin et que son cours commence à midi et quart."
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "C’est trop loin et je dois prendre le bus à midi et quart.",
+            "feedback": {
+              "fa": "کتابخانه خیلی دور است و یانیس باید ساعت دوازده و ربع سوار اتوبوس شود."
+            },
+            "distractorFeedback": {
+              "o1": "یانیس از برنامهٔ اتوبوسش می‌گوید. ساعت تعطیلی کتابخانه مشخص نیست.",
+              "o3": "ساعت دوازده و ربع زمان سوار شدن به اتوبوس است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Super, à demain devant l’école !",
+            "prompt": {
+              "fa": "مایا و یانیس در نهایت کجا قرار می‌گذارند؟",
+              "fr": "Où Maya et Yanis se retrouvent-ils finalement ?"
+            },
+            "options": {
+              "o1": "Devant l’école",
+              "o2": "À la bibliothèque",
+              "o3": "À l’arrêt de bus"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "devant l’école",
+            "feedback": {
+              "fa": "یانیس قرار فردا را جلوی مدرسه تأیید می‌کند."
+            },
+            "distractorFeedback": {
+              "o2": "کتابخانه پیشنهاد اول بود و بعد محل قرار به جلوی مدرسه تغییر کرد.",
+              "o3": "یانیس باید سوار اتوبوس شود، ولی محل قرار جلوی مدرسه است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Oui, je ___ prends aussi.",
+            "prompt": {
+              "fa": "به سؤال دربارهٔ «ma clé USB» جواب بدهید. کدام ضمیر جای این عبارت را می‌گیرد؟",
+              "fr": "Quel pronom remplace « ma clé USB » dans la réponse ?"
+            },
+            "options": {
+              "o1": "le",
+              "o2": "les",
+              "o3": "la"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "je ___ prends",
+            "feedback": {
+              "fa": "واژهٔ «clé» مؤنث و مفرد است، پس ضمیر «la» پیش از «prends» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "ضمیر «le» جای اسم مذکرِ مفرد را می‌گیرد، مثل «le livre».",
+              "o2": "ضمیر «les» برای مفعول جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        },
+        {
+          "id": "fr.a2.rendezvous.3.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.3.q4",
+            "sentence": "Je le mets dans mon sac.",
+            "tokens": [
+              "mon",
+              "Je",
+              "sac.",
+              "le",
+              "dans",
+              "mets"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ «می‌ذارمش توی کیفم» ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.3.g1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On se retrouve ___ la bibliothèque.",
+            "prompt": {
+              "fa": "جای خالی را برای مشخص کردن محل قرار کامل کنید.",
+              "fr": "Complétez la phrase (lieu du rendez-vous)."
+            },
+            "options": {
+              "a": "à",
+              "b": "chez",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "On se retrouve à la bibliothèque.",
+            "feedback": {
+              "fa": "برای گفتن محل قرار می‌گوییم «à la bibliothèque»."
+            },
+            "distractorFeedback": {
+              "b": "«chez» برای خانه یا محل کارِ کسی به کار می‌رود.",
+              "c": "«au» خودش «à + le» است و پیش از «la» نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a2.rendezvous.3.g2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.3.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu as mon livre ? — Oui, je ___ mets dans mon sac.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "la",
+              "b": "les",
+              "c": "le"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Tu as mon livre ? — Oui, je le mets dans mon sac.",
+            "feedback": {
+              "fa": "«le» جای «mon livre» مذکر مفرد را می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "«la» برای مفعول مؤنث مفرد است.",
+              "b": "«les» برای مفعول جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 3,
+      "grammarNoteIds": [
+        "pronoms-cod-coi",
+        "prepositions-de-lieu"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "برای تکرار نکردن مفعول مستقیمِ مفرد، از «le» برای اسم مذکر و از «la» برای اسم مؤنث استفاده می‌کنیم. در نمونه‌های زیر، ضمیر پیش از فعل صرف‌شده می‌آید. پیش از مصوت یا «h muet»، «le» و «la» به «l’» تبدیل می‌شوند. «h aspiré» هم تلفظ نمی‌شود، اما جلوی این تغییر را می‌گیرد.",
+          "examplesFr": [
+            "Je le mets dans mon sac.",
+            "Oui, je la prends aussi.",
+            "Et mon livre de cuisine, tu l’as encore ?"
+          ]
+        },
+        {
+          "noteId": "prepositions-de-lieu",
+          "tipFa": "برای قرار در کتابخانه می‌توان گفت «à la bibliothèque». برای قرار جلوی مدرسه می‌گوییم «devant l’école».",
+          "examplesFr": [
+            "On se retrouve à la bibliothèque, vers midi ?",
+            "On se retrouve devant l’école à midi, alors ?"
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_3.webp",
+      "resourceTags": [
+        "rendez-vous",
+        "bibliotheque"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux négocier un changement de lieu et de moment.",
+          "Je peux préciser quels objets je vais apporter ou rendre."
+        ],
+        "goals": [
+          "change-arrangements",
+          "object-reference",
+          "polite-negotiation"
+        ],
+        "reviewOf": [
+          "fr.a2.rendezvous.1"
+        ],
+        "production": {
+          "promptFr": "Écrivez à un camarade pour rendre un livre demain. Le lieu proposé ne vous convient pas : expliquez pourquoi, proposez un autre lieu et indiquez deux objets que vous apporterez.",
+          "promptFa": "برای پس‌دادن کتاب پیام بنویسید. بگویید چرا محل پیشنهادی مناسب نیست، محل دیگری پیشنهاد دهید و دو وسیله‌ای را که می‌آورید نام ببرید.",
+          "sampleAnswer": "Salut ! Je peux te rendre ton roman demain. La bibliothèque est trop loin pour moi ; on se retrouve devant l’école à midi ? Je prendrai aussi ton chargeur et tes notes.",
+          "checklistFr": [
+            "Le refus du premier lieu est expliqué sans brusquerie.",
+            "Un lieu et un moment de remplacement sont proposés.",
+            "Deux objets à rendre/apporter sont nommés."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "rendezvous3_3",
+            "rendezvous3_4",
+            "rendezvous3_5"
+          ],
+          "promptFr": "Pourquoi le rendez-vous change-t-il de lieu ?",
+          "options": {
+            "a": "La bibliothèque est trop loin et Yanis doit prendre le bus.",
+            "b": "Maya a oublié son livre à la maison.",
+            "c": "L’école ferme à midi."
+          },
+          "correctOptionId": "a"
+        },
+        "readingText": "Demain, je te rends ton livre de français. Retrouvons-nous à midi devant l’école, en sortant du cours. La bibliothèque est trop loin et je dois prendre le bus à midi et quart. De mon côté, j’aimerais récupérer mon livre de cuisine et ma clé USB. Mets-les dans ton sac ce soir, si tu peux. Comme ça, demain, nous n’aurons rien à chercher avant de partir."
+      }
+    },
+    {
+      "id": "fr.a2.rendezvous.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une visite d’appartement",
+      "objectiveFr": "Fixer par téléphone l’heure et le lieu d’une visite et confirmer les détails.",
+      "turns": [
+        {
+          "id": "rendezvous4_1",
+          "speaker": "Camille",
+          "french": "Bonjour, je vous appelle pour visiter l’appartement. Quand est-ce que vous êtes libre ?",
+          "persian": "سلام، برای بازدید از آپارتمان تماس می‌گیرم. کی وقت دارید؟"
+        },
+        {
+          "id": "rendezvous4_2",
+          "speaker": "Thomas",
+          "french": "Bonjour, vous pouvez visiter l’appartement jeudi matin.",
+          "persian": "سلام، می‌تونید پنجشنبه صبح از آپارتمان بازدید کنید."
+        },
+        {
+          "id": "rendezvous4_3",
+          "speaker": "Camille",
+          "french": "Jeudi matin, je ne suis pas disponible. Vous avez un autre moment de libre ?",
+          "persian": "پنجشنبه صبح وقت ندارم. وقت دیگه‌ای دارید؟"
+        },
+        {
+          "id": "rendezvous4_4",
+          "speaker": "Thomas",
+          "french": "Vendredi, à onze heures. Ça vous convient ?",
+          "persian": "جمعه ساعت یازده. براتون مناسبه؟",
+          "image": "images/a2/unit-1/lessonimg_rendezvous_4_mid.webp"
+        },
+        {
+          "id": "rendezvous4_5",
+          "speaker": "Camille",
+          "french": "Oui, très bien. Où est-ce qu’on se retrouve ?",
+          "persian": "بله، خیلی خوبه. کجا همدیگه رو ببینیم؟"
+        },
+        {
+          "id": "rendezvous4_6",
+          "speaker": "Thomas",
+          "french": "Devant l’immeuble, au 12, rue des Lilas. Vous avez les photos de l’entrée ?",
+          "persian": "جلوی ساختمان، پلاک ۱۲ خیابان دِ لیلا. عکس‌های ورودی رو دارید؟"
+        },
+        {
+          "id": "rendezvous4_7",
+          "speaker": "Camille",
+          "french": "Non, vous pouvez m’envoyer les photos par mail ?",
+          "persian": "نه، می‌تونید عکس‌ها رو برام ایمیل کنید؟"
+        },
+        {
+          "id": "rendezvous4_8",
+          "speaker": "Thomas",
+          "french": "Bien sûr, je vais les mettre dans un mail après notre appel.",
+          "persian": "حتماً، بعد از تماسمون عکس‌ها رو ایمیل می‌کنم."
+        },
+        {
+          "id": "rendezvous4_9",
+          "speaker": "Camille",
+          "french": "Merci. Donc, vendredi à onze heures, devant le 12, rue des Lilas.",
+          "persian": "ممنون. پس جمعه ساعت یازده، جلوی پلاک ۱۲ خیابان دِ لیلا."
+        },
+        {
+          "id": "rendezvous4_10",
+          "speaker": "Thomas",
+          "french": "C’est bien ça. À vendredi !",
+          "persian": "بله، درسته. تا جمعه!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "visiter un appartement",
+          "persian": "از آپارتمان بازدید کردن"
+        },
+        {
+          "french": "être disponible",
+          "persian": "وقت داشتن"
+        },
+        {
+          "french": "un autre moment",
+          "persian": "وقت دیگری"
+        },
+        {
+          "french": "Ça vous convient ?",
+          "persian": "براتون مناسبه؟"
+        },
+        {
+          "french": "une entrée",
+          "persian": "ورودی"
+        },
+        {
+          "french": "par mail",
+          "persian": "از طریق ایمیل"
+        }
+      ],
+      "usageNoteFa": "در تماس با کسی که نمی‌شناسید، «Ça vous convient ?» راهی مؤدبانه برای پرسیدن نظر او دربارهٔ پیشنهاد است. پیش از خداحافظی، روز و ساعت و نشانی را یک بار تکرار کنید تا هر دو طرف جزئیات قرار را تأیید کنند.",
+      "questions": [
+        {
+          "id": "fr.a2.rendezvous.4.q1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Vendredi, à onze heures. Ça vous convient ?",
+            "prompt": {
+              "fa": "توما به‌جای پنجشنبه صبح چه وقتی را پیشنهاد می‌دهد؟",
+              "fr": "Quel moment Thomas propose-t-il à la place de jeudi matin ?"
+            },
+            "options": {
+              "o1": "Vendredi à onze heures",
+              "o2": "Jeudi à onze heures",
+              "o3": "Vendredi à midi"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "Vendredi, à onze heures",
+            "feedback": {
+              "fa": "توما برای بازدید جمعه ساعت یازده را پیشنهاد می‌دهد."
+            },
+            "distractorFeedback": {
+              "o2": "پنجشنبه صبح پیشنهاد اول بود. پیشنهاد دوم برای جمعه است.",
+              "o3": "عدد «onze» یعنی یازده."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Devant l’immeuble, au 12, rue des Lilas.",
+            "prompt": {
+              "fa": "کامیل و توما برای بازدید کجا قرار می‌گذارند؟",
+              "fr": "Où Camille et Thomas se retrouvent-ils pour la visite ?"
+            },
+            "options": {
+              "o1": "Dans l’immeuble au numéro 12",
+              "o2": "Devant l’immeuble au numéro 12",
+              "o3": "Devant l’immeuble au numéro 20"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "Devant l’immeuble, au 12",
+            "feedback": {
+              "fa": "محل قرار جلوی ساختمانِ پلاک ۱۲ در خیابان دِ لیلاست."
+            },
+            "distractorFeedback": {
+              "o1": "عبارت «devant l’immeuble» یعنی جلوی ساختمان.",
+              "o3": "شمارهٔ ساختمان ۱۲ است."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Bien sûr, je vais ___ mettre dans un mail après notre appel.",
+            "prompt": {
+              "fa": "توما می‌خواهد عکس‌های ورودی را ایمیل کند. کدام ضمیر جای «عکس‌های ورودی» را در جمله می‌گیرد؟",
+              "fr": "Thomas veut envoyer les photos de l’entrée par mail. Quel pronom remplace « les photos de l’entrée » ?"
+            },
+            "options": {
+              "o1": "le",
+              "o2": "la",
+              "o3": "les"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "vais ___ mettre",
+            "feedback": {
+              "fa": "چون «photos» جمع است، ضمیر «les» درست است و پیش از «mettre» می‌آید."
+            },
+            "distractorFeedback": {
+              "o1": "ضمیر «le» برای مفعول مذکرِ مفرد است. «photos» مؤنث و جمع است.",
+              "o2": "ضمیر «la» برای مفعول مؤنثِ مفرد است. اینجا صحبت از چند عکس است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        },
+        {
+          "id": "fr.a2.rendezvous.4.q4",
+          "reorder": {
+            "id": "fr.a2.rendezvous.4.q4",
+            "sentence": "Où est-ce qu’on se retrouve ?",
+            "tokens": [
+              "retrouve",
+              "?",
+              "qu’on",
+              "Où",
+              "se",
+              "est-ce"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا پرسش «کجا همدیگر را ببینیم؟» ساخته شود. پرسش را با واژهٔ پرسشی آغاز کنید.",
+              "fr": "Remettez les mots dans l’ordre pour former la question du dialogue. Commencez par le mot interrogatif."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.rendezvous.4.g1",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On se retrouve devant l’immeuble. ___ est-ce qu’on se retrouve ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Quand",
+              "b": "Où",
+              "c": "Comment"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "On se retrouve devant l’immeuble. Où est-ce qu’on se retrouve ?",
+            "feedback": {
+              "fa": "«Où» محل قرار را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "a": "«Quand» زمان قرار را می‌پرسد.",
+              "c": "«Comment» چگونگی را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.rendezvous.4.g2",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Après notre appel, je vais ___ les photos.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "envoyer",
+              "b": "envoie",
+              "c": "envoyé"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Après notre appel, je vais envoyer les photos.",
+            "feedback": {
+              "fa": "در آیندهٔ نزدیک بعد از «vais» مصدر «envoyer» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«envoie» شکل صرف‌شده است و پس از «vais» مصدر لازم است.",
+              "c": "«envoyé» اسم مفعول است و آیندهٔ نزدیک با مصدر ساخته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.rendezvous.4.g3",
+          "exercise": {
+            "id": "fr.a2.rendezvous.4.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Vous parlez à un agent que vous ne connaissez pas. Bonjour, est-ce que ___ êtes libre vendredi ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "tu",
+              "b": "il",
+              "c": "vous"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Vous parlez à un agent que vous ne connaissez pas. Bonjour, est-ce que vous êtes libre vendredi ?",
+            "feedback": {
+              "fa": "برای خطاب محترمانه به مخاطب ناآشنا «vous» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«tu» خطاب خودمانی است و با «êtes» صرف نمی‌شود.",
+              "b": "«il» برای صحبت دربارهٔ شخص سوم است و خطاب مستقیم نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "tu-vs-vous"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u1",
+      "order": 4,
+      "grammarNoteIds": [
+        "interrogation",
+        "pronoms-cod-coi",
+        "futur",
+        "tu-vs-vous"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "interrogation",
+          "tipFa": "برای پرسیدن مکان می‌توان «où» را پیش از «est-ce que» آورد. اگر واژهٔ بعدی «on» باشد، «est-ce que» به صورت «est-ce qu’on» درمی‌آید.",
+          "examplesFr": [
+            "Où est-ce qu’on se retrouve ?"
+          ]
+        },
+        {
+          "noteId": "pronoms-cod-coi",
+          "tipFa": "ضمیر «les» در این گفت‌وگو جای «les photos de l’entrée» را می‌گیرد. در آیندهٔ نزدیک، «les» پیش از مصدر می‌آید، مثل «je vais les mettre» یا «je vais les envoyer».",
+          "examplesFr": [
+            "Bien sûr, je vais les mettre dans un mail après notre appel."
+          ]
+        }
+      ],
+      "cover": "images/a2/unit-1/lessonimg_rendezvous_4.webp",
+      "resourceTags": [
+        "rendez-vous",
+        "maison"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux confirmer par écrit les détails d’une visite.",
+          "Je peux demander poliment une information pratique."
+        ],
+        "goals": [
+          "formal-phone-call",
+          "appointment-confirmation",
+          "request-information"
+        ],
+        "reviewOf": [
+          "fr.a2.rendezvous.1",
+          "fr.a2.rendezvous.2"
+        ],
+        "production": {
+          "promptFr": "Vous appelez pour visiter une chambre à louer. Rédigez le petit courriel de confirmation après l’appel : reprenez le jour, l’heure et l’adresse, puis demandez une information pratique.",
+          "promptFa": "پس از تماس برای بازدید اتاق، ایمیل تأیید بنویسید: روز، ساعت و نشانی را بازگو کنید و یک اطلاعات کاربردی دیگر بخواهید.",
+          "sampleAnswer": "Bonjour, je confirme la visite vendredi à 11 h devant l’immeuble, au 12, rue des Lilas. Pourriez-vous aussi m’envoyer les photos de l’entrée par courriel ? Merci et à vendredi.",
+          "checklistFr": [
+            "Le ton convient à une personne inconnue.",
+            "Jour, heure et adresse concordent dans une confirmation.",
+            "Une demande précise de renseignement est formulée."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "rendezvous4_4",
+            "rendezvous4_6",
+            "rendezvous4_8"
+          ],
+          "promptFr": "Que va faire Thomas après l’appel ?",
+          "options": {
+            "a": "Il va déplacer la visite à jeudi.",
+            "b": "Il va envoyer les photos par mail.",
+            "c": "Il va appeler la mairie."
+          },
+          "correctOptionId": "b"
+        },
+        "readingText": "Bonjour, je vous confirme la visite de l’appartement vendredi à onze heures. Je vous attendrai devant l’immeuble, au douze, rue des Lilas. Je joins deux photos de l’entrée pour vous aider à trouver la porte. La visite dure environ vingt minutes. Si vous arrivez en avance, attendez-moi dehors. Vous pouvez me répondre à ce courriel si vous devez changer l’heure. Cordialement, l’agence."
+      }
+    }
+  ]
+}

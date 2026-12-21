@@ -4,7 +4,7 @@
       "id": "en.b1.u20.l1",
       "targetLanguage": "en",
       "titleFr": "Getting the Booking Page Ready",
-      "objectiveFr": "Agree on owners and deadlines for a page launch while making deductions from project clues.",
+      "objectiveFr": "Assign tasks and deadlines for launching a booking page and infer what may be delaying the budget.",
       "turns": [
         {
           "id": "t1",
@@ -133,10 +133,10 @@
             "objective": {
               "fa": "درک گفت‌وگو و برنامه‌ریزی پروژه"
             },
-            "stimulus": "Maya: We need to launch the new booking page next Friday. Can we agree on the last tasks today?\nEli: Yes. The design is finished, but the price estimate has not arrived.",
+            "stimulus": "Eli: Yes. The design is finished, but the price estimate has not arrived.\n\nEli: Nina might be waiting for those prices before she finishes the budget.",
             "prompt": {
-              "fr": "Why has the team not finished the budget?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What does Eli think may be holding up the budget?",
+              "fa": "الی فکر می‌کند چه چیزی ممکن است نهایی شدن بودجه را عقب انداخته باشد؟"
             },
             "options": {
               "a": "They are waiting for the price estimate.",
@@ -146,15 +146,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The design is finished, but the price estimate has not arrived.",
+            "evidence": "Nina might be waiting for those prices before she finishes the budget.",
             "feedback": {
-              "fa": "بودجه هنوز نهایی نشده، چون برآورد قیمت نرسیده است."
+              "fa": "الی حدس می‌زند نینا منتظر برآورد قیمت است تا بودجه را نهایی کند."
             },
             "distractorFeedback": {
               "b": "مایا می‌گوید طراحی تمام شده است.",
               "c": "راه‌اندازی برای جمعهٔ آینده برنامه‌ریزی شده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l1.q2",
@@ -184,10 +185,11 @@
               "fa": "الی می‌گوید بودجه را تا ساعت چهار بررسی می‌کند."
             },
             "distractorFeedback": {
-              "b": "آزمایش تلفن را لوئیس انجام می‌دهد.",
-              "c": "نینا باید برآورد را بفرستد."
+              "b": "آزمایش مرحلهٔ پرداخت کار لوئیس است؛ الی بودجه را بررسی می‌کند.",
+              "c": "قرار است نینا برآورد را بفرستد و الی بودجه را بررسی کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l1.q3",
@@ -212,15 +214,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Luis is checking the payment step, so he ___ be free after lunch.",
+            "evidence": "Luis is checking the payment step, so he might be free after lunch.",
             "feedback": {
-              "fa": "مایا مطمئن نیست؛ شاید لوئیس بعد از ناهار وقت داشته باشد."
+              "fa": "might be نشان می‌دهد شاید لوئیس پس از ناهار وقت داشته باشد."
             },
             "distractorFeedback": {
-              "b": "پس از might فعل بدون to می‌آید.",
-              "c": "ساخت cannot to در انگلیسی درست نیست."
+              "b": "برای استنباط قوی‌تر، must مستقیماً با be می‌آید؛ must to be درست نیست.",
+              "c": "برای رد کردن احتمال، cannot مستقیماً با be می‌آید؛ cannot to be درست نیست."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
         },
         {
           "id": "en.b1.u20.l1.q4",
@@ -253,7 +257,8 @@
               "b": "نینا مسئول فرستادن برآورد است.",
               "c": "طراحی نهایی از قبل آماده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l1.q5",
@@ -281,6 +286,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u20.l1.g1",
+          "exercise": {
+            "id": "en.b1.u20.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای حدس دربارهٔ کاری در جریان، پس از must شکل سادهٔ be پیش از فعل با ing می‌آید."
+            },
+            "stimulus": "The finance team must ___ checking the supplier prices.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to be",
+              "b": "be",
+              "c": "being"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The finance team must be checking the supplier prices.",
+            "feedback": {
+              "fa": "برای حدس دربارهٔ کاری در جریان، پس از must شکل سادهٔ be پیش از فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از must، فعل be بدون to می‌آید.",
+              "c": "being نمی‌تواند جای شکل سادهٔ be پس از must بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
+        },
+        {
+          "id": "en.b1.u20.l1.g2",
+          "exercise": {
+            "id": "en.b1.u20.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حدس دربارهٔ کار در جریان، پس از might be فعل با ing می‌آید."
+            },
+            "stimulus": "Nina might be ___ for those prices.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "wait",
+              "b": "waited",
+              "c": "waiting"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Nina might be waiting for those prices.",
+            "feedback": {
+              "fa": "در حدس دربارهٔ کار در جریان، پس از might be فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از might be برای کار در جریان به waiting نیاز داریم، نه شکل سادهٔ wait.",
+              "b": "waited در این جمله عمل در حال انجامِ نینا را نشان نمی‌دهد و با این ساخت جور نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
+        },
+        {
+          "id": "en.b1.u20.l1.g3",
+          "exercise": {
+            "id": "en.b1.u20.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای نتیجه‌گیری دربارهٔ وضعیت، پس از cannot شکل سادهٔ be می‌آید."
+            },
+            "stimulus": "The prices are still missing, so the budget cannot ___ ready yet.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "be",
+              "b": "to be",
+              "c": "being"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The prices are still missing, so the budget cannot be ready yet.",
+            "feedback": {
+              "fa": "برای نتیجه‌گیری دربارهٔ وضعیت، پس از cannot شکل سادهٔ be می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "cannot با مصدر بدون to می‌آید.",
+              "c": "being شکل ing است؛ بعد از cannot شکل سادهٔ be لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
         }
       ],
       "generation": "llm",
@@ -294,7 +404,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "پس از must، might و cannot فعل بدون to می‌آید؛ برای کار در حال انجام بگویید be + فعل ing. برای نتیجه‌گیری دربارهٔ وضعیت نیز be را نگه دارید، مانند must be a good choice. در فارسی‌زبانان حذف be یا افزودن to پس از must خطای رایجی است.",
+          "tipFa": "پس از must، might و cannot فعل بدون to می‌آید؛ برای کار در حال انجام بگویید be + فعل ing. برای نتیجه‌گیری دربارهٔ وضعیت نیز be را نگه دارید، مانند must be a good choice.",
           "examplesFr": [
             "The finance team must be checking the supplier prices; they asked me for the latest list this morning.",
             "Nina might be waiting for those prices before she finishes the budget."
@@ -304,7 +414,7 @@
       ],
       "resourceTags": [
         "planning",
-        "b1"
+        "project-deadlines"
       ],
       "study": {
         "canDoFr": [
@@ -336,11 +446,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What is Eli going to do when Nina sends the budget?",
+          "promptFr": "Why does Maya think the finance team is checking prices?",
           "options": {
-            "a": "Review it by four.",
-            "b": "Test the page on a phone.",
-            "c": "Ask the supplier for a new design."
+            "a": "They asked her for the latest list.",
+            "b": "They told her the design was unfinished.",
+            "c": "They booked a meeting for next Friday."
           },
           "correctOptionId": "a"
         }
@@ -349,8 +459,8 @@
     {
       "id": "en.b1.u20.l2",
       "targetLanguage": "en",
-      "titleFr": "Finding a Room for the Team Workshop",
-      "objectiveFr": "Agree on workshop roles and deadlines after discovering that the planned room may be unavailable.",
+      "titleFr": "Finding a Room for a Customer Workshop",
+      "objectiveFr": "Use clues to discuss room availability and agree on workshop roles and deadlines.",
       "turns": [
         {
           "id": "t1",
@@ -479,7 +589,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و برنامه‌ریزی پروژه"
             },
-            "stimulus": "Ben: I booked the large room last week, but the calendar now shows a training session there.\nRosa: It must be in use all morning; the training team added four sessions yesterday.",
+            "stimulus": "Ben: I booked the large room last week, but the calendar now shows a training session there.\n\nRosa: It must be in use all morning; the training team added four sessions yesterday.",
             "prompt": {
               "fr": "Why does Rosa think the large room is in use?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -494,13 +604,14 @@
             ],
             "evidence": "the training team added four sessions yesterday",
             "feedback": {
-              "fa": "رازا بر اساس جلسه‌های آموزشی ثبت‌شده در تقویم نتیجه می‌گیرد."
+              "fa": "رزا از چهار جلسهٔ آموزشیِ اضافه‌شده به تقویم نتیجه می‌گیرد اتاق بزرگ تمام صبح در اختیار گروه آموزش است."
             },
             "distractorFeedback": {
               "b": "مسئول دفتر چنین درخواستی نکرده است.",
               "c": "تمام شدن کاغذ چاپگر ربطی به اتاق ندارد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l2.q2",
@@ -512,7 +623,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و برنامه‌ریزی پروژه"
             },
-            "stimulus": "Rosa: The manager says the room is free at eleven, so I will update the invitations now.\nBen: Great. I will print the cards by two, and we are ready for Thursday.",
+            "stimulus": "Ben: I have the activity list ready, but the name cards are not printed.\n\nBen: You are right. I will print the cards after I refill it, before two.\n\nBen: Great. I will print the cards by two, and we are ready for Thursday.",
             "prompt": {
               "fr": "What will Ben finish by two?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -533,7 +644,8 @@
               "b": "رازا خوشامدگویی را انجام می‌دهد.",
               "c": "رازا دعوت‌نامه‌ها را به‌روزرسانی می‌کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l2.q3",
@@ -558,15 +670,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The small room ___ be open after eleven. I saw it empty when I came in.",
+            "evidence": "The small room might be open after eleven. I saw it empty when I came in.",
             "feedback": {
-              "fa": "خالی دیدن اتاق نشانه‌ای است، اما رازا هنوز از آزاد بودن آن مطمئن نیست."
+              "fa": "might be تنها احتمالِ خالی بودن اتاق کوچک بعد از ساعت یازده را بیان می‌کند."
             },
             "distractorFeedback": {
-              "b": "پس از might فعل بدون to می‌آید.",
-              "c": "cannot to ساخت درست انگلیسی نیست."
+              "b": "must اطمینان بیشتری نشان می‌دهد و بدون to با be می‌آید.",
+              "c": "cannot be خالی بودن اتاق را ناممکن می‌داند و پس از cannot نباید to آورد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
         },
         {
           "id": "en.b1.u20.l2.q4",
@@ -593,13 +707,14 @@
             ],
             "evidence": "we might split the group into two rounds",
             "feedback": {
-              "fa": "اگر اتاق کوچک باشد، گروه را در دو نوبت برگزار می‌کنند."
+              "fa": "اگر اتاق کوچک باشد، گروه را به دو نوبت تقسیم می‌کنند."
             },
             "distractorFeedback": {
               "b": "لغو کارگاه مطرح نشده است.",
               "c": "تغییر به جمعه در گفت‌وگو نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u20.l2.q5",
@@ -625,6 +740,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u20.l2.g1",
+          "exercise": {
+            "id": "en.b1.u20.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان احتمال دربارهٔ وضعیت اتاق، بعد از might شکل سادهٔ be می‌آید."
+            },
+            "stimulus": "The small room might ___ open after eleven.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to be",
+              "b": "be",
+              "c": "being"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The small room might be open after eleven.",
+            "feedback": {
+              "fa": "برای بیان احتمال دربارهٔ وضعیت اتاق، بعد از might شکل سادهٔ be می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "بعد از might، فعل be بدون to می‌آید.",
+              "c": "being شکل سادهٔ فعل نیست و نمی‌تواند مستقیم پس از might بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
+        },
+        {
+          "id": "en.b1.u20.l2.g2",
+          "exercise": {
+            "id": "en.b1.u20.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "وقتی نتیجه‌ای با شواهد قطعی جور درنمی‌آید، از cannot استفاده می‌کنیم."
+            },
+            "stimulus": "The training team has booked every slot this morning. The room ___ be free this morning.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "must",
+              "b": "might",
+              "c": "cannot"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The training team has booked every slot this morning. The room cannot be free this morning.",
+            "feedback": {
+              "fa": "رزرو بودن همهٔ نوبت‌ها شاهدی است که بر اساس آن آزاد بودن اتاق را با cannot be رد می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "must be free نتیجه می‌دهد که اتاق حتماً آزاد است؛ برنامهٔ رزروها خلاف آن را نشان می‌دهد.",
+              "b": "might be احتمال آزاد بودن را می‌رساند، اما همهٔ نوبت‌ها رزرو شده‌اند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
+        },
+        {
+          "id": "en.b1.u20.l2.g3",
+          "exercise": {
+            "id": "en.b1.u20.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در نتیجه‌گیری با must، پیش از عبارت in use از شکل سادهٔ be استفاده می‌کنیم."
+            },
+            "stimulus": "The schedule shows four sessions in the room this morning. It must ___ in use.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "be",
+              "b": "is",
+              "c": "to be"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The schedule shows four sessions in the room this morning. It must be in use.",
+            "feedback": {
+              "fa": "در نتیجه‌گیری با must، پیش از عبارت in use از شکل سادهٔ be استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "is فعل صرف‌شده است و پس از must باید be بیاید.",
+              "c": "پس از must مصدر بدون to به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "modals-deduction"
         }
       ],
       "generation": "llm",
@@ -638,17 +858,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "must be و might be را برای نتیجه‌گیری با نشانه به کار ببرید؛ cannot be یعنی نتیجه با شواهد جور درنمی‌آید. پس از modal، be را حذف نکنید: room might be open. در فارسی‌زبانان، حذف فعل be یا استفاده از must برای احتمال ضعیف از خطاهای رایج است.",
+          "tipFa": "با must be استنباطی قوی می‌کنیم؛ might be احتمال را نشان می‌دهد و cannot be یعنی شواهد احتمال را رد می‌کنند. در هر سه ساخت، be به شکل ساده می‌آید.",
           "examplesFr": [
             "It must be in use all morning; the training team added four sessions yesterday.",
-            "The small room might be open after eleven. I saw it empty when I came in."
+            "The small room might be open after eleven.",
+            "The printer cannot be broken; it just printed a page for me."
           ],
           "noteId": "modals-deduction"
         }
       ],
       "resourceTags": [
         "planning",
-        "b1"
+        "workshops"
       ],
       "study": {
         "canDoFr": [
@@ -679,11 +900,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What is Rosa checking before she updates the invitations?",
+          "promptFr": "Why might the large room be unavailable?",
           "options": {
-            "a": "Whether the small room is available at eleven.",
-            "b": "Whether the printer has new ink.",
-            "c": "Whether the activity list is finished."
+            "a": "The training team added sessions to the calendar.",
+            "b": "The office manager is having it painted.",
+            "c": "Ben forgot to book it."
           },
           "correctOptionId": "a"
         }

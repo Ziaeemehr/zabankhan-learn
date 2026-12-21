@@ -4,7 +4,7 @@
       "id": "en.b1.bank-question-1",
       "targetLanguage": "en",
       "titleFr": "A budget after two bills arrive",
-      "objectiveFr": "Adjust a household budget after two bills arrive together",
+      "objectiveFr": "Adjust a household budget after two bills arrive together.",
       "turns": [
         {
           "id": "t1",
@@ -150,15 +150,16 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Maya: I checked our account after dinner, and the balance is lower than I expected.",
+            "evidence": "the balance is lower than I expected",
             "feedback": {
-              "fa": "این گزینه همان نکته‌ای را بیان می‌کند که گوینده در گفت‌وگو گفته است."
+              "fa": "موجودی حساب کمتر از چیزی است که مایا انتظار داشت."
             },
             "distractorFeedback": {
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "a": "گفت‌وگو این برداشت را تأیید نمی‌کند."
+              "a": "مایا می‌گوید موجودی کمتر از انتظارش است.",
+              "c": "حساب بسته نشده است؛ مسئله کم بودن موجودی است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-1.q2",
@@ -170,7 +171,7 @@
             "objective": {
               "fa": "درک گفت‌وگوی این درس"
             },
-            "stimulus": "Jordan: Let us list the costs first. The phone bill and the water bill are both due Friday.",
+            "stimulus": "Maya: The rent cleared yesterday. I wish I had checked the balance before I ordered takeout.\n\nJordan: Let us list the costs first. The phone bill and the water bill are both due Friday.",
             "prompt": {
               "fr": "What expense has already been paid?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -183,15 +184,16 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Jordan: Let us list the costs first. The phone bill and the water bill are both due Friday.",
+            "evidence": "The rent cleared yesterday.",
             "feedback": {
-              "fa": "اجاره دیروز از حساب کم شد."
+              "fa": "مبلغ اجاره دیروز از حساب کم شد."
             },
             "distractorFeedback": {
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "a": "این جزئیات درست است؛ اجاره دیروز از حساب کم شد."
+              "a": "مهلت قبض تلفن و آب جمعه است؛ اجاره دیروز از حساب کم شد.",
+              "c": "زمان واریز حقوق در این بخش مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-1.q3",
@@ -203,28 +205,29 @@
             "objective": {
               "fa": "درک گفت‌وگوی این درس"
             },
-            "stimulus": "Maya: I hope we do not need to use the emergency fund for a regular bill.",
+            "stimulus": "Jordan: We could pause our movie subscription for one month and keep the savings transfer small.\n\nMaya: That sounds fair. I wish the bank app showed upcoming bills on one screen.\n\nJordan: We can pay both bills today, then move ten dollars to savings on payday.",
             "prompt": {
               "fr": "What change do they agree to make?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
               "a": "They will use the emergency fund for a regular bill.",
-              "b": "Pause the movie subscription and make a smaller savings transfer.",
-              "c": "Stop paying both bills."
+              "b": "They will pause the movie subscription and make a smaller savings transfer.",
+              "c": "They will stop paying both bills."
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Maya: I hope we do not need to use the emergency fund for a regular bill.",
+            "evidence": "We could pause our movie subscription for one month and keep the savings transfer small.",
             "feedback": {
               "fa": "آن‌ها اشتراک فیلم را یک ماه متوقف می‌کنند و مبلغ انتقال به پس‌انداز را کمتر می‌کنند."
             },
             "distractorFeedback": {
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "a": "گفت‌وگو این برداشت را تأیید نمی‌کند."
+              "a": "برنامهٔ آن‌ها پرداخت قبض‌ها و کمتر کردن مبلغ پس‌انداز است، بدون برداشت از صندوق اضطراری.",
+              "c": "قرار است هر دو قبض را بپردازند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-1.q4",
@@ -242,22 +245,24 @@
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
-              "a": "If",
+              "a": "if",
               "b": "hope",
-              "c": "We"
+              "c": "am hope"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I ___ we can still put a little money into savings this month.",
+            "evidence": "I hope we can still put a little money into savings this month.",
             "feedback": {
-              "fa": "واژهٔ انتخاب‌شده جملهٔ گفت‌وگو را درست کامل می‌کند."
+              "fa": "hope فعل اصلی جمله است و امید به ادامهٔ پس‌انداز را بیان می‌کند."
             },
             "distractorFeedback": {
-              "a": "این واژه در جملهٔ گفت‌وگو به کار نمی‌رود.",
-              "c": "این واژه از نظر معنا یا دستور با جمله سازگار نیست."
+              "a": "if شرط را معرفی می‌کند و نمی‌تواند بعد از I جای فعل اصلی را بگیرد.",
+              "c": "hope خودش فعل است؛ برای حال ساده با I به am نیاز ندارد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
         },
         {
           "id": "en.b1.bank-question-1.q5",
@@ -284,6 +289,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.bank-question-1.g1",
+          "exercise": {
+            "id": "en.b1.bank-question-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای حسرت دربارهٔ گذشته، بعد از wish گذشتهٔ کامل می‌آید."
+            },
+            "stimulus": "I didn't check the balance before ordering takeout. I wish I ___ the balance first.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "have checked",
+              "b": "had checked",
+              "c": "will check"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I didn't check the balance before ordering takeout. I wish I had checked the balance first.",
+            "feedback": {
+              "fa": "برای حسرت دربارهٔ گذشته، بعد از wish گذشتهٔ کامل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "have checked حال کامل است و حسرت دربارهٔ گذشته را در ساخت wish بیان نمی‌کند.",
+              "c": "will check به آینده اشاره دارد، اما حسرت دربارهٔ کاری است که انجام نشده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
+        },
+        {
+          "id": "en.b1.bank-question-1.g2",
+          "exercise": {
+            "id": "en.b1.bank-question-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if شرطی نوع اول، فعل در حال ساده می‌آید."
+            },
+            "stimulus": "If we ___ the account every Sunday, we will see the bills before they are due.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "will check",
+              "b": "checking",
+              "c": "check"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "If we check the account every Sunday, we will see the bills before they are due.",
+            "feedback": {
+              "fa": "در بند if شرطی نوع اول، فعل در حال ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در این شرط، will در بند نتیجه می‌آید و در بند if از check استفاده می‌کنیم.",
+              "b": "checking به‌تنهایی فعل صرف‌شدهٔ بند if نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.bank-question-1.g3",
+          "exercise": {
+            "id": "en.b1.bank-question-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای امید به نتیجه‌ای که هنوز ممکن است، hope پیش از بند we can می‌آید."
+            },
+            "stimulus": "We may still be able to save a little this month. I ___ we can.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "hope",
+              "b": "wish to",
+              "c": "am hope"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We may still be able to save a little this month. I hope we can.",
+            "feedback": {
+              "fa": "برای امید به نتیجه‌ای که هنوز ممکن است، hope پیش از بند we can می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "بعد از wish to باید فعل ساده بیاید؛ we can یک بند با فاعل است.",
+              "c": "hope فعل اصلی است و در حال ساده به am نیاز ندارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
         }
       ],
       "generation": "llm",
@@ -298,16 +408,15 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای حسرت دربارهٔ کاری که انجام نشده، بعد از wish از گذشتهٔ کامل استفاده کنید؛ برای امید دربارهٔ آینده، hope + حال ساده یا will بیاورید. بعد از if برای شرط واقعی آینده حال ساده می‌آید، نه will. اسم bill قابل‌شمارش است: two bills.",
+          "tipFa": "برای حسرت دربارهٔ گذشته، بعد از wish از had و قسمت سوم فعل استفاده کنید. برای نتیجه‌ای که هنوز ممکن است رخ دهد، می‌توانید بعد از hope جمله‌ای با can بیاورید.",
           "examplesFr": [
             "I wish I had checked the balance before I ordered takeout.",
-            "I hope we can still put a little money into savings this month.",
-            "If we check the account every Sunday, we will see these costs before they are due."
+            "I hope we can still put a little money into savings this month."
           ],
           "noteId": "wish-hope"
         },
         {
-          "tipFa": "در شرطی نوع اول، در بند if از حال ساده استفاده می‌کنیم و نتیجه را با will بیان می‌کنیم؛ از ترجمهٔ واژه‌به‌واژهٔ فارسیِ آینده پرهیز کنید.",
+          "tipFa": "برای کار محتمل در آینده، در بند if از حال ساده استفاده می‌کنیم. در نتیجه می‌توان از will و شکل سادهٔ فعل استفاده کرد.",
           "examplesFr": [
             "If we check the account every Sunday, we will see these costs before they are due."
           ],
@@ -316,7 +425,7 @@
       ],
       "resourceTags": [
         "money",
-        "b1"
+        "budgeting"
       ],
       "study": {
         "canDoFr": [
@@ -358,7 +467,7 @@
       "id": "en.b1.bank-question-2",
       "targetLanguage": "en",
       "titleFr": "A card payment stays pending",
-      "objectiveFr": "Check a pending card payment and decide when to contact the bank",
+      "objectiveFr": "Check a pending card payment and decide when to contact the bank.",
       "turns": [
         {
           "id": "t1",
@@ -487,28 +596,29 @@
             "objective": {
               "fa": "درک گفت‌وگوی این درس"
             },
-            "stimulus": "Rosa: The card reader declined my payment at the pharmacy, even though I have money in my account.",
+            "stimulus": "Rosa: The card reader declined my payment at the pharmacy, even though I have money in my account.\n\nRosa: Yes, and the screen says the payment is pending, not declined.",
             "prompt": {
-              "fr": "What happened at the pharmacy?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What status did Rosa see on the screen?",
+              "fa": "رزا روی صفحه چه وضعیتی برای پرداخت دید؟"
             },
             "options": {
-              "a": "Her account had enough money, but the payment was still declined.",
-              "b": "The card payment did not appear as expected.",
-              "c": "Her account had no money in it."
+              "a": "The payment was pending.",
+              "b": "The payment was declined.",
+              "c": "The payment had been completed."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Rosa: The card reader declined my payment at the pharmacy, even though I have money in my account.",
+            "evidence": "the screen says the payment is pending, not declined",
             "feedback": {
-              "fa": "این گزینه همان نکته‌ای را بیان می‌کند که گوینده در گفت‌وگو گفته است."
+              "fa": "صفحه نشان می‌داد پرداخت در انتظار تأیید است."
             },
             "distractorFeedback": {
-              "b": "وضعیت پرداخت در انتظار بود، نه اینکه صرفاً ثبت نشده باشد.",
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است."
+              "b": "رزا ابتدا فکر کرد پرداخت رد شده، اما صفحه وضعیت pending را نشان می‌دهد.",
+              "c": "پرداخت هنوز در انتظار تأیید بود؛ صفحه آن را نهایی اعلام نکرد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-2.q2",
@@ -528,20 +638,21 @@
             "options": {
               "a": "The card had been canceled.",
               "b": "There was only one payment.",
-              "c": "The card was canceled."
+              "c": "There were two completed payments."
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Eli: The cashier checked the register. There is only one payment, and she gave you a receipt.",
+            "evidence": "There is only one payment",
             "feedback": {
-              "fa": "صندوق‌دار تأیید کرد که فقط یک پرداخت ثبت شده است."
+              "fa": "صندوق‌دار فقط یک پرداخت در صندوق دید."
             },
             "distractorFeedback": {
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "a": "این درست است؛ صندوق‌دار فقط یک پرداخت را تأیید کرد."
+              "a": "صندوق‌دار پرداخت را بررسی کرد؛ لغو کارت را اعلام نکرد.",
+              "c": "صندوق‌دار یک پرداخت ثبت‌شده دید، نه دو پرداخت."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-2.q3",
@@ -553,28 +664,29 @@
             "objective": {
               "fa": "درک گفت‌وگوی این درس"
             },
-            "stimulus": "Rosa: I hope it clears once overnight. I do not want to spend my savings on a bank mistake.",
+            "stimulus": "Eli: If the payment appears twice tomorrow, call the bank and give them the receipt details.\n\nRosa: I will check the balance tomorrow morning, and I hope it is clear. I will call if the extra charge is still there.",
             "prompt": {
               "fr": "What will Rosa do if the extra charge remains?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
-              "a": "She will pay the charge twice.",
-              "b": "Check the balance and call the bank if needed.",
-              "c": "Pay the charge twice."
+              "a": "Pay the same amount again.",
+              "b": "She will call the bank.",
+              "c": "Throw away the receipt."
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Rosa: I hope it clears once overnight. I do not want to spend my savings on a bank mistake.",
+            "evidence": "I will call if the extra charge is still there.",
             "feedback": {
-              "fa": "اگر مبلغ اضافه باقی بماند، موجودی را بررسی می‌کند و با بانک تماس می‌گیرد."
+              "fa": "رزا می‌گوید اگر برداشت اضافه هنوز در حساب باشد، با بانک تماس می‌گیرد."
             },
             "distractorFeedback": {
-              "c": "این جزئیات در گفت‌وگو مطرح نشده است.",
-              "a": "این اقدام اوست؛ موجودی را بررسی می‌کند و با بانک تماس می‌گیرد."
+              "a": "قرار است برداشت اضافه را به بانک اطلاع دهد، نه دوباره پرداخت کند.",
+              "c": "الی توصیه می‌کند رسید را تا روشن شدن وضعیت نگه دارد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.bank-question-2.q4",
@@ -586,28 +698,30 @@
             "objective": {
               "fa": "درک گفت‌وگوی این درس"
             },
-            "stimulus": "I ___ the first payment has not gone through twice.",
+            "stimulus": "I ___ the payment clears only once.",
             "prompt": {
-              "fr": "Complete the line from the conversation.",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Complete the sentence to express hope about an outcome that is still uncertain.",
+              "fa": "جمله را برای بیان امید به نتیجه‌ای که هنوز معلوم نیست کامل کنید."
             },
             "options": {
               "a": "wish",
               "b": "hope",
-              "c": "If"
+              "c": "am hope"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I ___ the first payment has not gone through twice.",
+            "evidence": "I hope the payment clears only once.",
             "feedback": {
-              "fa": "واژهٔ انتخاب‌شده جملهٔ گفت‌وگو را درست کامل می‌کند."
+              "fa": "در این جمله hope با clears امید رزا را به یک نتیجهٔ ممکن در آینده بیان می‌کند."
             },
             "distractorFeedback": {
-              "a": "این واژه در جملهٔ گفت‌وگو به کار نمی‌رود.",
-              "c": "این واژه از نظر معنا یا دستور با جمله سازگار نیست."
+              "a": "در آرزوی خلاف واقع با wish معمولاً زمان فعل عقب می‌رود؛ اینجا نتیجه هنوز معلوم نیست.",
+              "c": "hope خودش فعل است و در زمان حال ساده بعد از I به am نیاز ندارد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
         },
         {
           "id": "en.b1.bank-question-2.q5",
@@ -635,6 +749,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.bank-question-2.g1",
+          "exercise": {
+            "id": "en.b1.bank-question-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای آرزوی تغییر یک وضعیت فعلی، بعد از wish گذشتهٔ ساده می‌آید."
+            },
+            "stimulus": "My bank never alerts me about pending card payments. I wish it ___ me a message each time.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "will send",
+              "b": "sent",
+              "c": "has sent"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My bank never alerts me about pending card payments. I wish it sent me a message each time.",
+            "feedback": {
+              "fa": "برای آرزوی تغییر یک وضعیت فعلی، بعد از wish گذشتهٔ ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "will send آینده را بیان می‌کند، اما اینجا آرزوی تغییر عادت فعلی مطرح است.",
+              "c": "has sent حال کامل است و عادت فرضیِ دلخواه را در ساخت wish بیان نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
+        },
+        {
+          "id": "en.b1.bank-question-2.g2",
+          "exercise": {
+            "id": "en.b1.bank-question-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای شرط واقعی آینده، فعل بند if در حال ساده می‌آید."
+            },
+            "stimulus": "If the payment ___ twice tomorrow, call the bank.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "will appear",
+              "b": "appearing",
+              "c": "appears"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "If the payment appears twice tomorrow, call the bank.",
+            "feedback": {
+              "fa": "برای شرط واقعی آینده، فعل بند if در حال ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در این شرط مربوط به فردا، بعد از if زمان حال ساده می‌آید.",
+              "b": "appearing به‌تنهایی فعل صرف‌شدهٔ بند شرط نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-second-conditional"
+        },
+        {
+          "id": "en.b1.bank-question-2.g3",
+          "exercise": {
+            "id": "en.b1.bank-question-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای نتیجه‌ای که هنوز معلوم نیست، با فاعل she از hopes و یک بند استفاده می‌کنیم."
+            },
+            "stimulus": "Rosa doesn’t know whether she was charged twice. She ___ there is only one payment.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "hopes",
+              "b": "wishes to",
+              "c": "is hope"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Rosa doesn’t know whether she was charged twice. She hopes there is only one payment.",
+            "feedback": {
+              "fa": "برای نتیجه‌ای که هنوز معلوم نیست، با فاعل she از hopes و یک بند استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "wishes to باید با شکل سادهٔ فعل ادامه پیدا کند، نه با بند there is.",
+              "c": "hope در اینجا فعل است و با فاعل she به‌صورت hopes می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wish-hope"
         }
       ],
       "generation": "llm",
@@ -649,7 +868,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای آرزوی تغییری در وضعیت فعلی، بعد از wish از گذشتهٔ ساده استفاده کنید؛ برای امید دربارهٔ نتیجه‌ای که هنوز معلوم نیست، hope + حال ساده یا will بیاورید.",
+          "tipFa": "برای آرزوی تغییر عادت یا وضعیت فعلی، بعد از wish گذشتهٔ ساده می‌آید. با hope می‌توان دربارهٔ نتیجه‌ای حرف زد که هنوز معلوم نیست.",
           "examplesFr": [
             "I wish my bank sent a message as soon as a card payment was pending.",
             "I hope the first payment has not gone through twice."
@@ -657,17 +876,16 @@
           "noteId": "wish-hope"
         },
         {
-          "tipFa": "در شرطی نوع اول، بعد از if فعل را در حال ساده بگذارید؛ نتیجهٔ محتمل יכולد با will بیاید. در جملهٔ اسمی، صفت پیش از اسم می‌آید و اسم قابل‌شمارش مفرد معمولاً به a نیاز دارد.",
+          "tipFa": "در شرطی که ممکن است در آینده رخ دهد، پس از if حال ساده می‌آید. وقتی نتیجه دستور یا توصیه است، می‌توان از فعل امری استفاده کرد.",
           "examplesFr": [
-            "If the payment appears twice tomorrow, call the bank and give them the receipt details.",
-            "She gave you a receipt."
+            "If the payment appears twice tomorrow, call the bank and give them the receipt details."
           ],
           "noteId": "first-second-conditional"
         }
       ],
       "resourceTags": [
         "money",
-        "b1"
+        "card-payment"
       ],
       "study": {
         "canDoFr": [

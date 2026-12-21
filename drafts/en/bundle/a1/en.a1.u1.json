@@ -4,7 +4,7 @@
       "id": "en.a1.greeting",
       "targetLanguage": "en",
       "titleFr": "Hello! How Are You?",
-      "objectiveFr": "Say hello, ask how someone is, and give your name.",
+      "objectiveFr": "Say hello, ask how someone is, and ask for and give names.",
       "turns": [
         {
           "id": "t1",
@@ -146,20 +146,23 @@
             },
             "options": {
               "a": "is",
-              "b": "am"
+              "b": "am",
+              "c": "are"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "fine, thanks.",
+            "evidence": "I am fine, thanks.",
             "feedback": {
-              "fa": "برای گفتن «خوبم» از «I am fine» استفاده می‌کنیم."
+              "fa": "در زمان حال، شکل فعل «be» با فاعل «I» برابر «am» است."
             },
             "distractorFeedback": {
-              "a": "بعد از «I» در این جمله «am» می‌آید."
+              "a": "«is» با فاعل سوم‌شخص مفرد می‌آید؛ سَم دربارهٔ خودش با «I» حرف می‌زند.",
+              "c": "«are» با «you»، «we» و «they» می‌آید؛ سَم برای گفتن حال خودش از «I am» استفاده می‌کند."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "be-verb"
         },
         {
           "id": "en.a1.greeting.q4",
@@ -177,6 +180,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.greeting.g1",
+          "exercise": {
+            "id": "en.a1.greeting.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل بودن: am، is، are"
+            },
+            "stimulus": "My name ___ Maya.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "am",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "My name is Maya.",
+            "feedback": {
+              "fa": "با فاعل مفرد «My name» از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«am» با «I» می‌آید؛ فاعل در جملهٔ معرفی نام مایا «My name» است.",
+              "c": "«are» با «you»، «we» یا «they» می‌آید؛ برای «My name» در جملهٔ معرفی نام مایا از «is» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-verb"
+        },
+        {
+          "id": "en.a1.greeting.g2",
+          "exercise": {
+            "id": "en.a1.greeting.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "___ is your name?",
+            "prompt": {
+              "fr": "Ask for the person’s name. Fill in the blank.",
+              "fa": "نام مخاطب را بپرسید. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Where",
+              "b": "What",
+              "c": "How"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "What is your name?",
+            "feedback": {
+              "fa": "برای پرسیدن نام از «What» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Where» برای پرسیدن مکان است؛ مایا نام سَم را می‌پرسد.",
+              "c": "«How» برای پرسیدن چگونگی است؛ برای پرسیدن نام مخاطب از «What» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
         }
       ],
       "generation": "llm",
@@ -191,19 +264,19 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای گفتن اینکه حالتان چطور است، بعد از «I» از «am» استفاده کنید.",
+          "tipFa": "برای گفتن حال خود از «I am» استفاده کنید.",
           "examplesFr": [
-            "I am fine, thanks."
+            "I am fine, thanks.",
+            "I am tired."
           ],
           "noteId": "be-verb"
         },
         {
-          "tipFa": "در جملهٔ «My name is Sam.» بعد از «My name» فعل «is» می‌آید.",
+          "tipFa": "برای پرسیدن نام مخاطب، پرسش را با «What» شروع کنید.",
           "examplesFr": [
-            "My name is Sam.",
-            "My name is Maya."
+            "What is your name?"
           ],
-          "noteId": "be-verb"
+          "noteId": "wh-questions"
         }
       ],
       "resourceTags": [
@@ -238,7 +311,7 @@
             "t4",
             "t5"
           ],
-          "promptFr": "I am fine, thanks. What is my name?",
+          "promptFr": "Who says “I am fine, thanks”?",
           "options": {
             "a": "Maya",
             "b": "Sam"
@@ -402,29 +475,32 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "انتخاب حرف اضافه برای گفتن اینکه اهل کجا هستید"
+              "fa": "انتخاب شکل درست فعل بودن با «I»"
             },
-            "stimulus": "I am ___ Canada.",
+            "stimulus": "I ___ from Canada.",
             "prompt": {
               "fr": "Fill in the blank.",
               "fa": "جای خالی را پر کنید."
             },
             "options": {
-              "a": "old",
-              "b": "from"
+              "a": "is",
+              "b": "am",
+              "c": "are"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Canada.",
+            "evidence": "I am from Canada.",
             "feedback": {
-              "fa": "ترکیب «I am from» به معنی «من اهلِ ... هستم» است."
+              "fa": "در زمان حال، «am» شکل فعل «be» با فاعل «I» است."
             },
             "distractorFeedback": {
-              "a": "برای گفتن اینکه اهل کجا هستید، از «from» استفاده کنید؛ «old» برای بیان سن به کار می‌رود."
+              "a": "«is» با فاعل سوم‌شخص مفرد می‌آید؛ آوا از فاعل «I» استفاده کرده است.",
+              "c": "«are» با فاعلی مانند «you» می‌آید؛ برای «I» شکل درست «am» است."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "be-verb"
         },
         {
           "id": "en.a1.intro.q4",
@@ -443,6 +519,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.intro.g1",
+          "exercise": {
+            "id": "en.a1.intro.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن سن با عدد و شکل درست «year»"
+            },
+            "stimulus": "I am nine ___ old.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "years",
+              "b": "year",
+              "c": "year's"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am nine years old.",
+            "feedback": {
+              "fa": "برای بیان سن نه‌سالگی از شکل جمع «years» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "پس از «nine» اسم قابل شمارش باید جمع باشد.",
+              "c": "در «nine years old» واژهٔ «years» جمع ساده است و آپاستروف نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "numbers-1-10"
+        },
+        {
+          "id": "en.a1.intro.g2",
+          "exercise": {
+            "id": "en.a1.intro.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "___ are you from?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Who",
+              "b": "Where",
+              "c": "When"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Where are you from?",
+            "feedback": {
+              "fa": "با «Where» می‌پرسیم کسی اهل کجاست."
+            },
+            "distractorFeedback": {
+              "a": "«Who» دربارهٔ شخص می‌پرسد؛ اینجا پرسش دربارهٔ شهر یا کشور است.",
+              "c": "«When» زمان را می‌پرسد؛ برای پرسیدن اینکه کسی اهل کجاست به «Where» نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
         }
       ],
       "generation": "llm",
@@ -466,8 +612,9 @@
           "noteId": "be-verb"
         },
         {
-          "tipFa": "برای گفتن سن، بعد از «I am» عدد را بگویید. برای سن دو سال به بالا، در صورت نیاز «years old» را هم اضافه کنید.",
+          "tipFa": "برای گفتن سن، بعد از «I am» عدد را بیاورید؛ اگر «سال» را هم می‌گویید، برای یک‌سالگی «year old» و از دوسالگی به بالا «years old» به کار می‌رود.",
           "examplesFr": [
+            "I am one year old.",
             "I am nine years old.",
             "I am ten years old."
           ],

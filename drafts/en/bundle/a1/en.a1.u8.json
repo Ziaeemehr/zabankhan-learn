@@ -89,10 +89,10 @@
             "objective": {
               "fa": "شناختن اتاقی که راب دربارهٔ آن می‌پرسد"
             },
-            "stimulus": "Rob: Thank you. Is this the living room?",
+            "stimulus": "Rob: Thank you. Is this the living room?\nNina: Yes. There is a sofa.",
             "prompt": {
-              "fr": "What room does Rob ask about?",
-              "fa": "راب دربارهٔ کدام اتاق می‌پرسد؟"
+              "fr": "What room are Rob and Nina in?",
+              "fa": "راب و نینا در کدام اتاق هستند؟"
             },
             "options": {
               "a": "The kitchen",
@@ -102,13 +102,13 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Is this the living room?",
+            "evidence": "Is this the living room?\nNina: Yes.",
             "feedback": {
-              "fa": "راب می‌پرسد آیا این اتاق نشیمن است."
+              "fa": "نینا با «Yes» تأیید می‌کند که در اتاق نشیمن هستند."
             },
             "distractorFeedback": {
-              "c": "راب دربارهٔ اتاق نشیمن می‌پرسد.",
-              "a": "راب دربارهٔ اتاق نشیمن می‌پرسد."
+              "c": "«Bedroom» یعنی اتاق خواب؛ در پرسش راب «living room» یعنی اتاق نشیمن آمده است.",
+              "a": "«Kitchen» یعنی آشپزخانه؛ نینا تأیید می‌کند که در «living room» هستند."
             }
           },
           "skill": "comprehension"
@@ -123,7 +123,7 @@
             "objective": {
               "fa": "فهمیدن جای آشپزخانه"
             },
-            "stimulus": "Nina: It is next to the dining room.",
+            "stimulus": "Rob: Where is the kitchen?\nNina: It is next to the dining room.\nRob: Is there a bathroom upstairs?\nNina: Yes. It is near the bedroom.",
             "prompt": {
               "fr": "Where is the kitchen?",
               "fa": "آشپزخانه کجاست؟"
@@ -142,7 +142,7 @@
             },
             "distractorFeedback": {
               "a": "حمام نزدیک اتاق خواب است؛ آشپزخانه کنار اتاق غذاخوری است.",
-              "b": "نینا می‌گوید آشپزخانه کنار اتاق غذاخوری است."
+              "b": "راب دربارهٔ حمام می‌پرسد آیا در طبقهٔ بالاست؛ نینا می‌گوید آشپزخانه کنار اتاق غذاخوری است."
             }
           },
           "skill": "comprehension"
@@ -159,8 +159,8 @@
             },
             "stimulus": "There ___ a sofa.",
             "prompt": {
-              "fr": "Complete the sentence with the words from the dialogue.",
-              "fa": "جمله را با واژه‌های گفت‌وگو کامل کنید."
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
             },
             "options": {
               "a": "is",
@@ -170,16 +170,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "There ___ a sofa.",
+            "evidence": "There is a sofa.",
             "feedback": {
-              "fa": "در گفت‌وگو برای معرفی یک مبل از «There is» استفاده شده است."
+              "fa": "برای گفتن اینکه یک مبل هست، با اسم مفرد «a sofa» از «There is» استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "در این جمله از «There is» استفاده شده است.",
-              "c": "جملهٔ گفت‌وگو با «There is» شروع می‌شود."
+              "b": "«There are» با اسم جمع می‌آید؛ «a sofa» مفرد است.",
+              "c": "«has» داشتن را بیان می‌کند؛ برای گفتن اینکه یک مبل هست، از «There is» استفاده می‌کنیم."
             }
           },
-          "skill": "comprehension"
+          "skill": "grammar",
+          "noteId": "there-is-are"
         },
         {
           "id": "en.a1.my-home.q4",
@@ -197,6 +198,112 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.my-home.g1",
+          "exercise": {
+            "id": "en.a1.my-home.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان وجود با there is و there are"
+            },
+            "stimulus": "There ___ a bathroom upstairs.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "are",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There is a bathroom upstairs.",
+            "feedback": {
+              "fa": "در جملهٔ خبری، برای گفتن اینکه یک حمام در طبقهٔ بالا هست از «There is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«There are» برای اسم جمع است.",
+              "c": "«am» با «I» می‌آید؛ برای بیان وجود یک حمام از «There is» استفاده می‌کنیم.",
+              "a": "«There are» با اسم جمع می‌آید؛ «a bathroom» مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a1.my-home.g2",
+          "exercise": {
+            "id": "en.a1.my-home.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ مکان"
+            },
+            "stimulus": "The kitchen is ___ the dining room.",
+            "prompt": {
+              "fr": "Say the kitchen is beside the dining room.",
+              "fa": "بگویید آشپزخانه کنار اتاق غذاخوری است."
+            },
+            "options": {
+              "a": "in",
+              "b": "next to",
+              "c": "under"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The kitchen is next to the dining room.",
+            "feedback": {
+              "fa": "برای گفتن اینکه آشپزخانه کنار اتاق غذاخوری است، از «next to» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«in» یعنی داخل مکان.",
+              "c": "«under» به معنی زیر است؛ آشپزخانه کنار اتاق غذاخوری است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a1.my-home.g3",
+          "exercise": {
+            "id": "en.a1.my-home.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "___ is the kitchen?",
+            "prompt": {
+              "fr": "Ask about the place.",
+              "fa": "مکان را بپرسید."
+            },
+            "options": {
+              "a": "When",
+              "b": "Who",
+              "c": "Where"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Where is the kitchen?",
+            "feedback": {
+              "fa": "برای پرسیدن جای آشپزخانه از «Where» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«When» زمان را می‌پرسد؛ برای پرسیدن جای آشپزخانه از «Where» استفاده می‌کنیم.",
+              "b": "«Who» برای پرسیدن دربارهٔ شخص است؛ راب می‌خواهد بداند آشپزخانه کجاست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
         }
       ],
       "generation": "llm",
@@ -212,9 +319,10 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای گفتن اینکه چیزی در جایی وجود دارد، از «There is» استفاده کنید.",
+          "tipFa": "در جملهٔ خبری برای بیان وجود یک چیز یا مقداری از چیزی از «There is» استفاده کنید.",
           "examplesFr": [
-            "There is a sofa."
+            "There is a sofa.",
+            "There is some water in the kitchen."
           ],
           "noteId": "there-is-are"
         },
@@ -356,7 +464,7 @@
             "objective": {
               "fa": "فهمیدن جای تخت"
             },
-            "stimulus": "Zoe: Yes. The bed is next to the window.",
+            "stimulus": "Zoe: Yes. The bed is next to the window.\nBen: Where is your desk?\nZoe: It is in front of the chair.\nBen: Are your books on the desk?\nZoe: No. They are on the shelf.",
             "prompt": {
               "fr": "Where is the bed?",
               "fa": "تخت کجاست؟"
@@ -390,7 +498,7 @@
             "objective": {
               "fa": "فهمیدن جای کتاب‌ها"
             },
-            "stimulus": "Zoe: No. They are on the shelf.",
+            "stimulus": "Zoe: Yes. The bed is next to the window.\nBen: Are your books on the desk?\nZoe: No. They are on the shelf.",
             "prompt": {
               "fr": "Where are the books?",
               "fa": "کتاب‌ها کجا هستند؟"
@@ -408,7 +516,7 @@
               "fa": "کتاب‌ها روی قفسه هستند."
             },
             "distractorFeedback": {
-              "b": "زویی می‌گوید کتاب‌ها روی قفسه هستند.",
+              "b": "بن می‌پرسد کتاب‌ها روی میز هستند یا نه و زویی با «No» جواب می‌دهد.",
               "c": "تخت کنار پنجره است؛ کتاب‌ها روی قفسه هستند."
             }
           },
@@ -424,29 +532,30 @@
             "objective": {
               "fa": "انتخاب حرف اضافهٔ درست برای گفتن جای تخت"
             },
-            "stimulus": "Yes. The bed is ___ the window.",
+            "stimulus": "The desk is ___ the chair.",
             "prompt": {
-              "fr": "Complete the sentence with the words from the dialogue.",
-              "fa": "جمله را با واژه‌های گفت‌وگو کامل کنید."
+              "fr": "Say the chair is behind the desk. Fill in the blank.",
+              "fa": "صندلی پشت میز تحریر است. جای خالی را پر کنید."
             },
             "options": {
               "a": "under",
-              "b": "next to",
-              "c": "in front of"
+              "b": "in front of",
+              "c": "next to"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "Yes. The bed is",
+            "evidence": "The desk is in front of the chair.",
             "feedback": {
-              "fa": "در گفت‌وگو تخت کنار پنجره است؛ از «next to» استفاده کنید."
+              "fa": "اگر صندلی پشت میز باشد، میز جلوی صندلی است و از «in front of» استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "a": "تخت زیر پنجره نیست؛ در گفت‌وگو کنار پنجره است.",
-              "c": "تخت جلوی پنجره نیست؛ در گفت‌وگو کنار پنجره است."
+              "a": "«under» یعنی زیر؛ برای گفتن اینکه میز جلوی صندلی است از «in front of» استفاده می‌کنیم.",
+              "c": "«next to» یعنی کنار؛ برای مشخص کردن جای میز در جلوی صندلی از «in front of» استفاده می‌کنیم."
             }
           },
-          "skill": "comprehension"
+          "skill": "grammar",
+          "noteId": "prepositions-place"
         },
         {
           "id": "en.a1.in-my-room.q4",
@@ -467,6 +576,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.in-my-room.g1",
+          "exercise": {
+            "id": "en.a1.in-my-room.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ مکان"
+            },
+            "stimulus": "The bed is ___ the window.",
+            "prompt": {
+              "fr": "Say the bed is beside the window.",
+              "fa": "بگویید تخت کنار پنجره است."
+            },
+            "options": {
+              "a": "under",
+              "b": "next to",
+              "c": "behind"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The bed is next to the window.",
+            "feedback": {
+              "fa": "برای گفتن اینکه تخت کنار پنجره است، از «next to» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«under the window» یعنی زیر پنجره؛ برای «کنار پنجره» از «next to» استفاده می‌کنیم.",
+              "c": "«behind» یعنی پشت چیزی."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a1.in-my-room.g2",
+          "exercise": {
+            "id": "en.a1.in-my-room.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان وجود با there is و there are"
+            },
+            "stimulus": "___ there a bed?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Are",
+              "b": "Am",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Is there a bed?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ وجود یک تخت از «Is there» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Are there» با اسم جمع می‌آید.",
+              "b": "«Am» با «I» می‌آید؛ برای پرسیدن دربارهٔ وجود یک تخت باید گفت «Is there a bed?»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a1.in-my-room.g3",
+          "exercise": {
+            "id": "en.a1.in-my-room.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش بله یا خیر"
+            },
+            "stimulus": "___ your books on the desk?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Are",
+              "b": "Is",
+              "c": "Do"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Are your books on the desk?",
+            "feedback": {
+              "fa": "چون «your books» جمع است، پرسش را با «Are» شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«Is» با فاعل مفرد می‌آید؛ فاعل «your books» جمع است.",
+              "c": "«Do» برای پرسش با فعل اصلی مثل «read» است؛ برای پرسیدن جای کتاب‌ها «Are» پیش از «your books» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "yes-no-questions"
         }
       ],
       "generation": "llm",

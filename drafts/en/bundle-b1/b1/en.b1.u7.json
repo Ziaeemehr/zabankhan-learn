@@ -133,7 +133,7 @@
             "objective": {
               "fa": "چرا مینا مشورت می‌خواهد؟"
             },
-            "stimulus": "Mina: I have been waking up tired since I started the early shift at the bakery.\nMina: About six hours. I drink two cups of coffee late in the day, so I cannot fall asleep quickly.",
+            "stimulus": "Mina: I have been waking up tired since I started the early shift at the bakery.\n\nMina: About six hours. I drink two cups of coffee late in the day, so I cannot fall asleep quickly.",
             "prompt": {
               "fr": "Why does Mina want advice?",
               "fa": "چرا مینا مشورت می‌خواهد؟"
@@ -146,7 +146,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I have been waking up tired",
+            "evidence": "I cannot fall asleep quickly.",
             "feedback": {
               "fa": "مینا می‌گوید خسته از خواب بیدار می‌شود و دیر به خواب می‌رود."
             },
@@ -154,7 +154,8 @@
               "b": "او از شیفت زودهنگام می‌گوید، اما نمی‌گوید قصد ترک کارش را دارد.",
               "c": "کتاب را برای جایگزین کردن گوشی پیشنهاد می‌کند و نمی‌گوید کتابی ندارد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-1.q2",
@@ -187,7 +188,8 @@
               "b": "کار و وعده‌های غذایی در فهرست پزشک نیست.",
               "c": "ورزش و تماس تلفنی هم موضوع ثبت نیستند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-1.q3",
@@ -212,7 +214,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I ___ leave it on the desk.",
+            "evidence": "I should leave it on the desk.",
             "feedback": {
               "fa": "پس از should فعل ساده می‌آید و to نمی‌گیرد."
             },
@@ -220,7 +222,9 @@
               "a": "بعد از should، to نمی‌آید.",
               "c": "should برای سوم‌شخص هم s نمی‌گیرد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "should"
         },
         {
           "id": "en.b1.healthy-habits-1.q4",
@@ -232,7 +236,7 @@
             "objective": {
               "fa": "مینا چه تغییری را در برنامهٔ شبانه‌اش امتحان می‌کند؟"
             },
-            "stimulus": "Mina: I could read a few pages instead. I have a book by my bed already.\nMina: I do eat a pastry on my way home, but I can have it earlier.",
+            "stimulus": "Mina: I usually check my phone in bed, too. I should leave it on the desk.\n\nMina: I could read a few pages instead. I have a book by my bed already.\n\nMina: I do eat a pastry on my way home, but I can have it earlier.",
             "prompt": {
               "fr": "What change will Mina try with her evening routine?",
               "fa": "مینا چه تغییری را در برنامهٔ شبانه‌اش امتحان می‌کند؟"
@@ -245,15 +249,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I could read a few pages instead",
+            "evidence": "I can have it earlier.",
             "feedback": {
-              "fa": "او می‌خواهد به‌جای گوشی کتاب بخواند و شیرینی را زودتر بخورد."
+              "fa": "مینا می‌خواهد به‌جای کار با گوشی کتاب بخواند و شیرینی را زودتر بخورد."
             },
             "distractorFeedback": {
               "b": "پزشک پیشنهاد می‌کند قهوه را زودتر بنوشد، نه درست پیش از خواب.",
               "c": "او برای ویزیت پیگیری یادداشت‌هایش را می‌برد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-1.q5",
@@ -283,6 +288,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.healthy-habits-1.g1",
+          "exercise": {
+            "id": "en.b1.healthy-habits-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای توصیه، بعد از should شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "You should ___ your last coffee to lunchtime.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to move",
+              "b": "move",
+              "c": "moves"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You should move your last coffee to lunchtime.",
+            "feedback": {
+              "fa": "برای توصیه، بعد از should شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از should، فعل move بدون to می‌آید.",
+              "c": "moves با s آمده، اما بعد از should فعل s نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
+        },
+        {
+          "id": "en.b1.healthy-habits-1.g2",
+          "exercise": {
+            "id": "en.b1.healthy-habits-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای پرسیدن مقدار اسم غیرقابل‌شمارش sleep، از how much استفاده می‌کنیم."
+            },
+            "stimulus": "How ___ sleep do you get on a work night?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "many",
+              "b": "few",
+              "c": "much"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "How much sleep do you get on a work night?",
+            "feedback": {
+              "fa": "برای پرسیدن مقدار اسم غیرقابل‌شمارش sleep، از how much استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "many برای شمارش با اسم جمع می‌آید، اما sleep در اینجا غیرقابل‌شمارش است.",
+              "b": "few با اسم جمع قابل‌شمارش می‌آید و برای پرسیدن مقدار خواب مناسب نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
+        },
+        {
+          "id": "en.b1.healthy-habits-1.g3",
+          "exercise": {
+            "id": "en.b1.healthy-habits-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش با should، فعل کمکی پیش از فاعل و فعل ساده بعد از فاعل می‌آید."
+            },
+            "stimulus": "___ write down every time I wake up?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "Should I",
+              "b": "I should",
+              "c": "Should I to"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Should I write down every time I wake up?",
+            "feedback": {
+              "fa": "در پرسش با should، فعل کمکی پیش از فاعل و فعل ساده بعد از فاعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "I should ترتیب جملهٔ خبری است، اما اینجا سؤال مستقیم داریم.",
+              "c": "بعد از Should I، فعل write بدون to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
         }
       ],
       "generation": "llm",
@@ -315,7 +425,7 @@
       ],
       "resourceTags": [
         "health",
-        "b1"
+        "sleep"
       ],
       "study": {
         "canDoFr": [
@@ -511,7 +621,8 @@
               "b": "او می‌داند مسابقه سه هفتهٔ دیگر است.",
               "c": "مسیر کنار کتابخانه در گفت‌وگو بسته اعلام نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-2.q2",
@@ -544,7 +655,8 @@
               "b": "او نوشیدن آب در هوای گرم را منع نمی‌کند.",
               "c": "صحبتی از صبر کردن تا بعد از مسابقه نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-2.q3",
@@ -569,7 +681,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "You should pack ___ snacks",
+            "evidence": "You should pack a few snacks, like a banana or some nuts, so you have something between meals.",
             "feedback": {
               "fa": "a few با اسم جمع قابل‌شمارش snacks به کار می‌رود."
             },
@@ -577,7 +689,9 @@
               "b": "much برای اسم جمع قابل‌شمارش snacks مناسب نیست.",
               "c": "a little با اسم غیرقابل‌شمارش می‌آید، نه snacks."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
         },
         {
           "id": "en.b1.healthy-habits-2.q4",
@@ -589,7 +703,7 @@
             "objective": {
               "fa": "برنامهٔ عایشا چیست؟"
             },
-            "stimulus": "Aisha: I have some nuts at home. I will pack a small portion and eat lunch before my shift.\nAisha: I will try the walks first and skip the race if I am not ready.",
+            "stimulus": "Aisha: I have some nuts at home. I will pack a small portion and eat lunch before my shift.\n\nAisha: I will try the walks first and skip the race if I am not ready.",
             "prompt": {
               "fr": "What is Aisha’s plan?",
               "fa": "برنامهٔ عایشا چیست؟"
@@ -602,15 +716,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I will try the walks first and skip the race if I am not ready",
+            "evidence": "I will try the walks first and skip the race if I am not ready.",
             "feedback": {
               "fa": "او ابتدا پیاده‌روی می‌کند، میان‌وعده می‌برد و اگر آماده نباشد مسابقه را کنار می‌گذارد."
             },
             "distractorFeedback": {
-              "b": "او گفته تا برطرف شدن درد با احتیاط عمل می‌کند، نه اینکه هر روز بدود.",
-              "c": "او تصمیم گرفته پیش از شیفت ناهار بخورد."
+              "b": "عایشا می‌خواهد ابتدا پیاده‌روی را امتحان کند و برای دویدن عجله نکند.",
+              "c": "عایشا می‌خواهد قبل از شیفت ناهار بخورد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.healthy-habits-2.q5",
@@ -630,6 +745,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.healthy-habits-2.g1",
+          "exercise": {
+            "id": "en.b1.healthy-habits-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای توصیهٔ منفی، بعد از should not شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "You should not ___ through pain.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to push",
+              "b": "push",
+              "c": "pushing"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You should not push through pain.",
+            "feedback": {
+              "fa": "برای توصیهٔ منفی، بعد از should not شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از should not، فعل push بدون to می‌آید.",
+              "c": "pushing شکل ing است و پس از should not شکل ساده لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
+        },
+        {
+          "id": "en.b1.healthy-habits-2.g2",
+          "exercise": {
+            "id": "en.b1.healthy-habits-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از a few، اسم قابل‌شمارش به صورت جمع می‌آید."
+            },
+            "stimulus": "You should pack a few ___ for the run.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "snack",
+              "b": "water",
+              "c": "snacks"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "You should pack a few snacks for the run.",
+            "feedback": {
+              "fa": "بعد از a few، اسم قابل‌شمارش به صورت جمع می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "snack مفرد است، اما پس از a few اسم جمع می‌آید.",
+              "b": "water غیرقابل‌شمارش است و با a few نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
+        },
+        {
+          "id": "en.b1.healthy-habits-2.g3",
+          "exercise": {
+            "id": "en.b1.healthy-habits-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در توصیهٔ منفی، not بلافاصله بعد از should می‌آید."
+            },
+            "stimulus": "You ___ push through pain. Rest instead.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "should not",
+              "b": "not should",
+              "c": "should to not"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should not push through pain. Rest instead.",
+            "feedback": {
+              "fa": "در توصیهٔ منفی، not بلافاصله بعد از should می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در توصیهٔ منفی، not بعد از should قرار می‌گیرد.",
+              "c": "بین should و فعل اصلی، to نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
         }
       ],
       "generation": "llm",
@@ -652,17 +872,18 @@
           "noteId": "should"
         },
         {
-          "tipFa": "a few با اسم جمع قابل‌شمارش می‌آید، مانند a few snacks؛ some با اسم جمع یا غیرقابل‌شمارش به کار می‌رود. برای مقدار آب که غیرقابل‌شمارش است می‌گوییم too much water، نه many water.",
+          "tipFa": "a few با اسم جمعِ قابل‌شمارش می‌آید. some را می‌توان با اسم جمع یا غیرقابل‌شمارش به کار برد. برای اسم غیرقابل‌شمارش water از too much استفاده کنید، نه too many.",
           "examplesFr": [
-            "Take small sips along the way.",
-            "I have some nuts at home."
+            "You should pack a few snacks.",
+            "I have some nuts at home.",
+            "Don’t drink too much water at once."
           ],
           "noteId": "quantifiers"
         }
       ],
       "resourceTags": [
         "health",
-        "b1"
+        "running"
       ],
       "study": {
         "canDoFr": [
@@ -694,11 +915,11 @@
             "t6",
             "t7"
           ],
-          "promptFr": "What does Aisha plan to do before running in the race?",
+          "promptFr": "What activity does Aisha plan to do after work?",
           "options": {
-            "a": "Try walks first and decide if she is ready",
-            "b": "Run every day even if her ankle hurts",
-            "c": "Skip meals to train longer"
+            "a": "Walk on Monday and Wednesday.",
+            "b": "Run every evening.",
+            "c": "Swim at the library."
           },
           "correctOptionId": "a"
         }

@@ -151,10 +151,11 @@
               "fa": "او می‌گوید خانواده‌ها پیش از ناهار می‌توانند بیایند."
             },
             "distractorFeedback": {
-              "b": "او می‌گوید پارک یکشنبه بسته است.",
-              "c": "دربارهٔ ساعت کاری دفتر چیزی نمی‌گوید."
+              "b": "مایا فقط می‌گوید پارک یکشنبه بسته است.",
+              "c": "الی دلیلش را فرصت حضور خانواده‌ها پیش از ناهار می‌داند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-1.q2",
@@ -187,7 +188,8 @@
               "b": "بحثی دربارهٔ اندازهٔ چادر نیست.",
               "c": "در گفت‌وگو ورودی پارک بسته نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-1.q3",
@@ -199,28 +201,29 @@
             "objective": {
               "fa": "درک گفت‌وگو و بیان نظر مؤدبانه"
             },
-            "stimulus": "Maya: The office just replied. Saturday morning is open, and they can lend us a covered tent.\nEli: Then I agree. The tent solves the rain problem, and families can come after the games.",
+            "stimulus": "Maya: The office just replied. Saturday morning is open, and they can lend us a covered tent.\n\nEli: Then I agree. The tent solves the rain problem, and families can come after the games.",
             "prompt": {
-              "fr": "How do they solve the rain problem?",
-              "fa": "آن‌ها چطور مشکل باران را حل می‌کنند؟"
+              "fr": "What does the city office offer to help with the rain?",
+              "fa": "دفتر شهرداری برای مشکل باران چه کمکی پیشنهاد می‌دهد؟"
             },
             "options": {
-              "a": "They borrow a covered tent.",
-              "b": "They move the cleanup indoors.",
-              "c": "They cancel the cleanup."
+              "a": "To lend them a covered tent.",
+              "b": "To move the cleanup indoors.",
+              "c": "To cancel the cleanup."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "lend us a covered tent",
             "feedback": {
-              "fa": "دفتر یک چادر سرپوشیده به آن‌ها امانت می‌دهد."
+              "fa": "دفتر شهرداری پیشنهاد می‌کند چادری به گروه امانت بدهد تا از باران در امان بمانند."
             },
             "distractorFeedback": {
               "b": "قرار نیست برنامه به داخل منتقل شود.",
               "c": "آن‌ها برنامه را لغو نمی‌کنند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-1.q4",
@@ -230,30 +233,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و بیان نظر مؤدبانه"
+              "fa": "تشخیص عبارت معرفی نظر گوینده"
             },
-            "stimulus": "___, we should ask the city office whether Friday is available.",
+            "stimulus": "Maya: In my opinion, we should ask the city office whether Friday is available.",
             "prompt": {
-              "fr": "Complete Maya opinion phrase.",
-              "fa": "عبارت بیان نظر مایا را کامل کنید."
+              "fr": "Which phrase explicitly introduces Maya’s opinion?",
+              "fa": "کدام عبارت به‌روشنی نظر مایا را معرفی می‌کند؟"
             },
             "options": {
               "a": "In my opinion",
-              "b": "I am opinion",
-              "c": "On my think"
+              "b": "We should",
+              "c": "In the end"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "___, we should ask the city office whether Friday is available.",
+            "evidence": "In my opinion, we should ask the city office whether Friday is available.",
             "feedback": {
-              "fa": "ترکیب درست برای بیان نظر in my opinion است."
+              "fa": "مایا با In my opinion نشان می‌دهد که پیشنهاد بعدی نظر خودش است."
             },
             "distractorFeedback": {
-              "b": "این ساختار از نظر دستوری درست نیست.",
-              "c": "این ساختار در انگلیسی طبیعی نیست."
+              "b": "We should توصیه را بیان می‌کند؛ عبارت معرفی نظر پیش از آن آمده است.",
+              "c": "In the end نتیجه یا پایان ماجرا را نشان می‌دهد و عبارت معرفی نظر نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-1.q5",
@@ -288,7 +292,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و بیان نظر مؤدبانه"
             },
-            "stimulus": "Eli: I see your point, but many volunteers work on Fridays.\nMaya: In my opinion, we should ask the city office whether Friday is available.",
+            "stimulus": "Maya: In my opinion, we should ask the city office whether Friday is available.\n\nEli: I see your point, but many volunteers work on Fridays.",
             "prompt": {
               "fr": "Which phrase shows polite disagreement?",
               "fa": "کدام عبارت مخالفت مؤدبانه را نشان می‌دهد؟"
@@ -303,13 +307,119 @@
             ],
             "evidence": "I see your point, but many volunteers work on Fridays.",
             "feedback": {
-              "fa": "او ابتدا نظر طرف مقابل را می‌پذیرد و بعد نگرانی‌اش را می‌گوید."
+              "fa": "الی اول نشان می‌دهد منظور مایا را فهمیده و بعد مانعِ روز جمعه را توضیح می‌دهد."
             },
             "distractorFeedback": {
-              "b": "این عبارت در گفت‌وگو نیست و تند است.",
-              "c": "این عبارت در گفت‌وگو نیست و بی‌اعتناست."
+              "b": "You are wrong مستقیماً حرف طرف مقابل را رد می‌کند و نرمشِ I see your point را ندارد.",
+              "c": "That is not my problem نگرانی طرف مقابل را کنار می‌زند و نشانهٔ توجه به نظر او نیست."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.team-discussion-1.g1",
+          "exercise": {
+            "id": "en.b1.team-discussion-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای نقل گفته، said مستقیماً با بند that می‌آید و گیرندهٔ پیام مفعول مستقیم آن نیست."
+            },
+            "stimulus": "I asked the coach, and he ___ that the games usually end by noon.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "said me",
+              "b": "said",
+              "c": "told to me"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I asked the coach, and he said that the games usually end by noon.",
+            "feedback": {
+              "fa": "برای نقل گفته، said مستقیماً با بند that می‌آید و گیرندهٔ پیام مفعول مستقیم آن نیست."
+            },
+            "distractorFeedback": {
+              "a": "say گیرندهٔ پیام را به‌صورت مفعول مستقیم نمی‌گیرد؛ said me درست نیست.",
+              "c": "tell گیرنده را مستقیم می‌گیرد؛ شکل درست told me است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.team-discussion-1.g2",
+          "exercise": {
+            "id": "en.b1.team-discussion-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش غیرمستقیم بعد از whether، فاعل پیش از فعل می‌آید."
+            },
+            "stimulus": "We should ask the city office whether ___ available.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "is Friday",
+              "b": "does Friday be",
+              "c": "Friday is"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We should ask the city office whether Friday is available.",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم بعد از whether، فاعل پیش از فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "is Friday ترتیب پرسش مستقیم دارد، اما بعد از whether ترتیب خبری می‌آید.",
+              "b": "با فعل be در این پرسش غیرمستقیم از does استفاده نمی‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.team-discussion-1.g3",
+          "exercise": {
+            "id": "en.b1.team-discussion-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در نقل گفتهٔ مایا با فعل گذشته، would صورتِ گذشتهٔ will است."
+            },
+            "stimulus": "“We will meet at one,” Maya said. Maya said they ___ meet at one.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "would",
+              "b": "were",
+              "c": "had"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "“We will meet at one,” Maya said. Maya said they would meet at one.",
+            "feedback": {
+              "fa": "در نقل گفتهٔ مایا با فعل گذشته، would صورتِ گذشتهٔ will است."
+            },
+            "distractorFeedback": {
+              "b": "were نمی‌تواند بدون to پیش از meet بیاید و جای will را نمی‌گیرد.",
+              "c": "had در گذشتهٔ کامل با met می‌آید و آینده از دید گذشته را نشان نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         }
       ],
       "generation": "llm",
@@ -323,18 +433,18 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای بیان نظر می‌توانید از I think یا In my opinion استفاده کنید؛ در In my opinion حرف اضافهٔ in و ضمیر my را فراموش نکنید. برای مخالفت مؤدبانه ابتدا نظر طرف مقابل را با I see your point بپذیرید و سپس دلیل یا پیشنهاد خود را بیاورید. در انگلیسی جمله را با فاعل کامل بسازید؛ حذف فاعل مانند فارسی طبیعی نیست.",
+          "tipFa": "برای نقل گفته از said و یک جمله استفاده کنید؛ that اختیاری است. در پرسش غیرمستقیم با whether، فاعل پیش از فعل می‌آید. وقتی گفته‌ای را با فعل گذشته نقل می‌کنید، will می‌تواند به would تبدیل شود.",
           "examplesFr": [
-            "I think Saturday morning is our best choice because families can come before lunch.",
-            "I see your point, but some parents have soccer games with their kids then.",
-            "In my opinion, we should ask the city office whether Friday is available."
+            "I asked the coach, and he said the games usually end by noon.",
+            "We should ask the city office whether Friday is available.",
+            "Maya said they would meet at one."
           ],
           "noteId": "reported-speech"
         }
       ],
       "resourceTags": [
         "opinions",
-        "b1"
+        "community-cleanup"
       ],
       "study": {
         "canDoFr": [
@@ -361,9 +471,9 @@
             "t11",
             "t12"
           ],
-          "promptFr": "What makes Eli agree to the final plan?",
+          "promptFr": "What does the office offer to protect the volunteers from rain?",
           "options": {
-            "a": "The covered tent solves the rain problem.",
+            "a": "A covered tent.",
             "b": "The cleanup is moved to Friday.",
             "c": "The soccer games are canceled."
           },
@@ -506,8 +616,8 @@
             },
             "stimulus": "Nina: The book club wants to discuss the new novel, but we only have forty minutes in the community room.\nOmar: I think everyone should give a short review. That way, each person gets a chance to speak.",
             "prompt": {
-              "fr": "Why does Omar suggest short reviews?",
-              "fa": "عمر چرا نقدهای کوتاه پیشنهاد می‌کند؟"
+              "fr": "Why does Omar suggest that everyone give a short review?",
+              "fa": "عمر چرا پیشنهاد می‌کند هر نفر نقد کوتاهی ارائه دهد؟"
             },
             "options": {
               "a": "So each person gets a chance to speak.",
@@ -522,10 +632,11 @@
               "fa": "دلیل او این است که هر فرد فرصت صحبت داشته باشد."
             },
             "distractorFeedback": {
-              "b": "او می‌خواهد جلسه در چهل دقیقه بگنجد.",
-              "c": "پیشنهاد او برای مشارکت همه است."
+              "b": "هدف پیشنهاد این است که در همان زمان محدود همه فرصت حرف زدن داشته باشند.",
+              "c": "عمر می‌خواهد همه در بحث شرکت کنند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-2.q2",
@@ -558,7 +669,8 @@
               "b": "اتاق فقط چهل دقیقه در اختیارشان است.",
               "c": "انتخاب کتاب ماه بعد در پایان برنامه می‌آید."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-2.q3",
@@ -591,7 +703,8 @@
               "b": "هشت نقد کامل در برنامهٔ نهایی نیست.",
               "c": "قرار نیست جلسه را طولانی‌تر کنند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-2.q4",
@@ -601,30 +714,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و بیان نظر مؤدبانه"
+              "fa": "تشخیص عبارت معرفی نظر گوینده"
             },
-            "stimulus": "___, we can spend fifteen minutes on the question and twenty on the reviews.",
+            "stimulus": "Nina: In my opinion, we can spend fifteen minutes on the question and twenty on the reviews.",
             "prompt": {
-              "fr": "Complete Nina opinion phrase.",
-              "fa": "عبارت بیان نظر نینا را کامل کنید."
+              "fr": "Which phrase explicitly introduces Nina’s opinion?",
+              "fa": "کدام عبارت به‌روشنی نظر نینا را معرفی می‌کند؟"
             },
             "options": {
               "a": "In my opinion",
-              "b": "I am opinion",
-              "c": "On my think"
+              "b": "We can",
+              "c": "In the end"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "___, we can spend fifteen minutes on the question and twenty on the reviews.",
+            "evidence": "In my opinion, we can spend fifteen minutes on the question and twenty on the reviews.",
             "feedback": {
-              "fa": "پیش از جملهٔ نظر از in my opinion استفاده می‌کنیم."
+              "fa": "نینا با In my opinion نشان می‌دهد که پیشنهاد بعدی نظر خودش است."
             },
             "distractorFeedback": {
-              "b": "این ترکیب نادرست است.",
-              "c": "این عبارت در انگلیسی کاربرد ندارد."
+              "b": "We can نشان می‌دهد چه کاری شدنی است؛ عبارت معرفی نظر پیش از آن آمده است.",
+              "c": "In the end نتیجه یا پایان ماجرا را نشان می‌دهد و عبارت معرفی نظر نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.team-discussion-2.q5",
@@ -672,13 +786,119 @@
             ],
             "evidence": "Good catch. Let us use one question, three volunteer reviews",
             "feedback": {
-              "fa": "او نگرانی او را می‌پذیرد و برنامه را تنظیم می‌کند."
+              "fa": "نینا نگرانی عمر را می‌پذیرد و برنامه را تغییر می‌دهد."
             },
             "distractorFeedback": {
               "b": "هیچ‌کس برنامه را لغو نمی‌کند.",
               "c": "برنامه شامل سه نقد داوطلبانه است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.team-discussion-2.g1",
+          "exercise": {
+            "id": "en.b1.team-discussion-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "وقتی who فاعل پرسش غیرمستقیم است، فعل بلافاصله بعد از آن می‌آید."
+            },
+            "stimulus": "I will ask who ___ to review the book.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "do they want",
+              "b": "wants",
+              "c": "want they"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I will ask who wants to review the book.",
+            "feedback": {
+              "fa": "وقتی who فاعل پرسش غیرمستقیم است، فعل بلافاصله بعد از آن می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "who خودش فاعل است و به do they نیاز ندارد.",
+              "c": "در این پرسش they فاعل جداگانه نیست؛ who فاعل wants است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.team-discussion-2.g2",
+          "exercise": {
+            "id": "en.b1.team-discussion-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "با تغییر زمان در نقل غیرمستقیم، need به needed تبدیل می‌شود."
+            },
+            "stimulus": "“We need five minutes to choose the book for next month,” Omar said. Omar said they ___ five minutes.",
+            "prompt": {
+              "fr": "Complete the report using backshift.",
+              "fa": "نقل غیرمستقیم را با تبدیل زمان حال به گذشته کامل کنید."
+            },
+            "options": {
+              "a": "need",
+              "b": "will need",
+              "c": "needed"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "“We need five minutes to choose the book for next month,” Omar said. Omar said they needed five minutes.",
+            "feedback": {
+              "fa": "با عقب بردن زمان فعل در نقل غیرمستقیم، need به needed تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "need زمان حال را حفظ می‌کند، درحالی‌که این تمرین تبدیل آن به گذشته را می‌خواهد.",
+              "b": "will need به آینده اشاره دارد، اما جملهٔ اصلی در حال ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.team-discussion-2.g3",
+          "exercise": {
+            "id": "en.b1.team-discussion-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای نقل درخواست، پس از asked و مفعول از مصدر با to استفاده می‌کنیم."
+            },
+            "stimulus": "Omar suggested asking members to keep reviews under two minutes. To report the request: “We asked members ___ each review under two minutes.”",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to keep",
+              "b": "keep",
+              "c": "kept"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Omar suggested asking members to keep reviews under two minutes. To report the request: “We asked members to keep each review under two minutes.”",
+            "feedback": {
+              "fa": "برای نقل درخواست، پس از asked و مفعول از مصدر با to استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "keep در ساخت asked members به to نیاز دارد.",
+              "c": "kept گذشتهٔ فعل است و به‌جای مصدر در نقل درخواست نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         }
       ],
       "generation": "llm",
@@ -692,18 +912,17 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای بیان نظر از I think + جمله یا In my opinion, + جمله استفاده کنید؛ در انگلیسی برخلاف فارسی معمولاً فاعل را حذف نمی‌کنیم. برای مخالفت نرم می‌توانید بگویید I see your point, but و پس از but دلیل روشن بیاورید. حرف اضافهٔ in در in my opinion ضروری است و نباید آن را با on جایگزین کرد.",
+          "tipFa": "در پرسش غیرمستقیم، ترتیب خبری را حفظ کنید؛ اگر who خودش فاعل باشد، فعل پس از آن می‌آید. هنگام نقل درخواست از asked + مفعول + مصدر با to استفاده کنید.",
           "examplesFr": [
-            "I think everyone should give a short review. That way, each person gets a chance to speak.",
-            "I see your point, but eight reviews will take more than forty minutes.",
-            "In my opinion, we can spend fifteen minutes on the question and twenty on the reviews."
+            "I will ask who wants to review the book.",
+            "They asked members to keep each review under two minutes."
           ],
           "noteId": "reported-speech"
         }
       ],
       "resourceTags": [
         "opinions",
-        "b1"
+        "book-club"
       ],
       "study": {
         "canDoFr": [
@@ -732,11 +951,11 @@
             "t11",
             "t12"
           ],
-          "promptFr": "What does Omar offer to bring?",
+          "promptFr": "How many volunteer reviews are in the final plan?",
           "options": {
-            "a": "Three questions to start the discussion.",
-            "b": "A copy of every members book.",
-            "c": "A longer room reservation."
+            "a": "Three.",
+            "b": "Eight.",
+            "c": "None."
           },
           "correctOptionId": "a"
         }

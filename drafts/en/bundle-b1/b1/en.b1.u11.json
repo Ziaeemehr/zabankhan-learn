@@ -133,7 +133,7 @@
             "objective": {
               "fa": "درک هدف مایا از تغییر روش مطالعه"
             },
-            "stimulus": "Maya: I used to reread my biology notes all night before a test, and I was exhausted the next morning.\nMaya: I made a schedule with two short review sessions each day instead of one long session.",
+            "stimulus": "Maya: I used to reread my biology notes all night before a test, and I was exhausted the next morning.\n\nBen: Is that why you joined the evening study group for the course?\n\nMaya: Yes. Our exam is Friday, and the instructor also assigned a short lab summary for Thursday.\n\nMaya: I made a schedule with two short review sessions each day instead of one long session.",
             "prompt": {
               "fr": "Why did Maya change her study routine?",
               "fa": "چرا مایا روش مطالعه‌اش را تغییر داد؟"
@@ -146,7 +146,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I made a schedule with two short review sessions each day instead of one long session.",
+            "evidence": "I was exhausted the next morning.",
             "feedback": {
               "fa": "او می‌خواست منظم‌تر آماده شود و دیگر شب امتحان تمام شب بیدار نماند."
             },
@@ -154,7 +154,8 @@
               "b": "او قصد ترک دوره را ندارد.",
               "c": "او گفته است خلاصهٔ آزمایشگاه را امشب تمام می‌کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l1.q2",
@@ -174,20 +175,21 @@
             "options": {
               "a": "Thursday.",
               "b": "Friday.",
-              "c": "Tomorrow after class."
+              "c": "Monday morning."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "Our exam is Friday, and the instructor also assigned a short lab summary for Thursday.",
             "feedback": {
-              "fa": "مایا می‌گوید خلاصهٔ آزمایشگاه برای پنجشنبه تعیین شده است."
+              "fa": "خلاصهٔ آزمایشگاه را باید پنجشنبه تحویل دهد."
             },
             "distractorFeedback": {
-              "b": "جمعه روز امتحان است، نه مهلت خلاصه.",
-              "c": "فردا زمان دیدار در کتابخانه است."
+              "b": "جمعه روز امتحان است؛ خلاصه برای پنجشنبه است.",
+              "c": "استاد پنجشنبه را برای تحویل خلاصه مشخص کرده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l1.q3",
@@ -197,30 +199,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "تکمیل عبارت از روی گفت‌وگو"
+              "fa": "درک تغییر مدت نوبت‌های مطالعه"
             },
-            "stimulus": "I am getting used to studying in ___ blocks, but I still lose focus at home.",
+            "stimulus": "Maya: I am getting used to studying in shorter blocks, but I still lose focus at home.",
             "prompt": {
-              "fr": "Complete the sentence from the dialogue.",
-              "fa": "جمله را با واژهٔ مناسب کامل کنید."
+              "fr": "How is Maya changing the length of her study sessions?",
+              "fa": "مایا مدت هر نوبت مطالعه‌اش را چطور تغییر می‌دهد؟"
             },
             "options": {
-              "a": "shorter",
-              "b": "longer",
-              "c": "later"
+              "a": "She is making them shorter.",
+              "b": "She is making them longer.",
+              "c": "She is keeping them the same length."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I am getting used to studying in ___ blocks, but I still lose focus at home.",
+            "evidence": "I am getting used to studying in shorter blocks, but I still lose focus at home.",
             "feedback": {
-              "fa": "مایا می‌گوید دارد به درس خواندن در بازه‌های کوتاه‌تر عادت می‌کند."
+              "fa": "عبارت shorter blocks نشان می‌دهد مایا در نوبت‌های کوتاه‌تری مطالعه می‌کند."
             },
             "distractorFeedback": {
-              "b": "او بازه‌های کوتاه‌تر را انتخاب کرده است، نه طولانی‌تر.",
-              "c": "later دربارهٔ زمان است و در جملهٔ او نیامده است."
+              "b": "shorter یعنی کوتاه‌تر؛ مایا مدت مطالعه در هر نوبت را بیشتر نکرده است.",
+              "c": "shorter نشان‌دهندهٔ تغییر مدت مطالعه است؛ نوبت‌ها کوتاه‌تر شده‌اند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l1.q4",
@@ -251,7 +254,7 @@
             "objective": {
               "fa": "درک راه‌حل مشکل مایا"
             },
-            "stimulus": "Maya: That would help. I checked the course page, and one practice set is missing from my notes.\nBen: I downloaded it this morning. I can share my copy with you before we start.",
+            "stimulus": "Maya: That would help. I checked the course page, and one practice set is missing from my notes.\n\nBen: I downloaded it this morning. I can share my copy with you before we start.",
             "prompt": {
               "fr": "How does Ben help Maya?",
               "fa": "بن چگونه به مایا کمک می‌کند؟"
@@ -272,7 +275,113 @@
               "b": "بن دربارهٔ نوشتن خلاصه پیشنهادی نمی‌دهد.",
               "c": "هیچ‌کس پیشنهاد نمی‌کند مایا امتحان را کنار بگذارد."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u11.l1.g1",
+          "exercise": {
+            "id": "en.b1.u11.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای عادت گذشته بعد از used to شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "I used to ___ my biology notes all night.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "rereading",
+              "b": "reread",
+              "c": "to reread"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I used to reread my biology notes all night.",
+            "feedback": {
+              "fa": "برای عادت گذشته بعد از used to شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "برای بیان عادت گذشته، بعد از used to شکل ing نمی‌آید.",
+              "c": "used to خودش to دارد و به to دوم نیاز ندارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
+        },
+        {
+          "id": "en.b1.u11.l1.g2",
+          "exercise": {
+            "id": "en.b1.u11.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در get used to، بعد از حرف اضافهٔ to فعل با ing می‌آید."
+            },
+            "stimulus": "I am getting used to ___ in shorter blocks.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "study",
+              "b": "studied",
+              "c": "studying"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am getting used to studying in shorter blocks.",
+            "feedback": {
+              "fa": "در get used to، بعد از حرف اضافهٔ to فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در get used to واژهٔ to حرف اضافه است، پس فعل سادهٔ study بعد از آن نمی‌آید.",
+              "b": "studied شکل گذشته است و بعد از این حرف اضافه باید studying بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
+        },
+        {
+          "id": "en.b1.u11.l1.g3",
+          "exercise": {
+            "id": "en.b1.u11.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان عادت کردن به چیزی، بعد از getting ترکیب used to می‌آید."
+            },
+            "stimulus": "I am getting ___ two short review sessions a day.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "used to",
+              "b": "use to",
+              "c": "using to"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am getting used to two short review sessions a day.",
+            "feedback": {
+              "fa": "برای بیان عادت کردن به چیزی، بعد از getting ترکیب used to می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در ترکیب get used to، واژهٔ used شکل ثابت دارد.",
+              "c": "using to معنی عادت کردن به چیزی را نمی‌رساند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
         }
       ],
       "generation": "llm",
@@ -286,18 +395,17 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "used to + شکل سادهٔ فعل به عادت گذشته اشاره می‌کند؛ در get used to، واژهٔ to حرف اضافه است و بعد از آن اسم یا فعل ing می‌آید. در فارسی تفاوت این دو معمولاً از بافت فهمیده می‌شود، اما در انگلیسی شکل فعل هم مهم است.",
+          "tipFa": "برای عادت گذشته از used to و شکل سادهٔ فعل استفاده کنید. در get used to، واژهٔ to حرف اضافه است و بعد از آن اسم یا فعل ing می‌آید.",
           "examplesFr": [
             "I used to reread my biology notes all night before a test.",
-            "I am getting used to studying in shorter blocks.",
-            "I made a schedule with two short review sessions each day."
+            "I am getting used to studying in shorter blocks."
           ],
           "noteId": "used-to-get-used-to"
         }
       ],
       "resourceTags": [
         "studying",
-        "b1"
+        "study-habits"
       ],
       "study": {
         "canDoFr": [
@@ -489,7 +597,8 @@
               "b": "او از ترک دوره حرف نمی‌زند.",
               "c": "او می‌گوید برای سه دقیقه بیش از حد نوشته است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l2.q2",
@@ -509,7 +618,7 @@
             "options": {
               "a": "Nina cannot attend practice, so someone must present her slide.",
               "b": "The group has lost its topic.",
-              "c": "The presentation deadline has been canceled."
+              "c": "The presentation has been canceled."
             },
             "acceptedOptionIds": [
               "a"
@@ -520,9 +629,10 @@
             },
             "distractorFeedback": {
               "b": "موضوع گروه انتخاب شده و از دست نرفته است.",
-              "c": "مهلت ارائه لغو نشده است."
+              "c": "مهلت ارائه دوشنبه است و گروه دارد تقسیم کار می‌کند؛ ارائه لغو نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l2.q3",
@@ -532,30 +642,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "تکمیل عبارت از روی گفت‌وگو"
+              "fa": "درک تغییر شیوهٔ ارائه"
             },
-            "stimulus": "I am getting used to speaking without reading every ___.",
+            "stimulus": "Omar: We will meet in the library tomorrow. I am getting used to speaking without reading every line.",
             "prompt": {
-              "fr": "Complete the sentence from the dialogue.",
-              "fa": "جمله را با واژهٔ مناسب کامل کنید."
+              "fr": "What is Omar getting used to doing?",
+              "fa": "عمر دارد به چه کاری عادت می‌کند؟"
             },
             "options": {
-              "a": "line",
-              "b": "slide",
-              "c": "topic"
+              "a": "Speaking without reading every line.",
+              "b": "Reading his entire script aloud.",
+              "c": "Presenting without preparing anything."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I am getting used to speaking without reading every ___.",
+            "evidence": "We will meet in the library tomorrow. I am getting used to speaking without reading every line.",
             "feedback": {
-              "fa": "عمر می‌گوید دارد به صحبت کردن بدون خواندن تک‌تک جمله‌ها عادت می‌کند."
+              "fa": "عمر می‌گوید دارد به صحبت‌کردن بدون خواندن خط‌به‌خط متن عادت می‌کند."
             },
             "distractorFeedback": {
-              "b": "اسلاید در این عبارت نیامده است.",
-              "c": "موضوع هم با عبارت every جور نیست و در گفت‌وگو نیامده است."
+              "b": "without reading every line یعنی عمر متن را خط‌به‌خط نمی‌خواند.",
+              "c": "او از کنار گذاشتن خواندن خط‌به‌خط حرف می‌زند؛ قرار است فردا در کتابخانه تمرین کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u11.l2.q4",
@@ -608,7 +719,113 @@
               "b": "او نمی‌گوید اسلاید را حذف می‌کند.",
               "c": "نینا امشب نمی‌تواند در تمرین شرکت کند."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u11.l2.g1",
+          "exercise": {
+            "id": "en.b1.u11.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای عادت گذشته، بعد از used to شکل سادهٔ فعل می‌آید."
+            },
+            "stimulus": "I used to ___ down every sentence in class.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "writing",
+              "b": "write",
+              "c": "wrote"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I used to write down every sentence in class.",
+            "feedback": {
+              "fa": "برای عادت گذشته، بعد از used to شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در ساخت عادت گذشته، بعد از used to شکل ing نمی‌آید.",
+              "c": "wrote گذشتهٔ ساده است، اما used to با شکل سادهٔ write می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
+        },
+        {
+          "id": "en.b1.u11.l2.g2",
+          "exercise": {
+            "id": "en.b1.u11.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از get used to، فعل با ing می‌آید."
+            },
+            "stimulus": "I am getting used to ___ from notes.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "speak",
+              "b": "spoke",
+              "c": "speaking"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am getting used to speaking from notes.",
+            "feedback": {
+              "fa": "بعد از get used to، فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در get used to واژهٔ to حرف اضافه است و فعل سادهٔ speak بعد از آن نمی‌آید.",
+              "b": "spoke شکل گذشته است و بعد از این حرف اضافه باید speaking بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
+        },
+        {
+          "id": "en.b1.u11.l2.g3",
+          "exercise": {
+            "id": "en.b1.u11.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان عادت کردن در حال استمراری، با I از am getting used to استفاده می‌کنیم."
+            },
+            "stimulus": "I ___ getting used to speaking without reading every line.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "have",
+              "c": "do"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am getting used to speaking without reading every line.",
+            "feedback": {
+              "fa": "برای بیان عادت کردن در حال استمراری، با I از am getting used to استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "have به‌تنهایی پیش از getting حال استمراری نمی‌سازد.",
+              "c": "do با شکل ساده می‌آید و برای ساخت حال استمراری با getting به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to-get-used-to"
         }
       ],
       "generation": "llm",
@@ -633,7 +850,7 @@
       ],
       "resourceTags": [
         "studying",
-        "b1"
+        "presentations"
       ],
       "study": {
         "canDoFr": [

@@ -96,7 +96,7 @@
             },
             "distractorFeedback": {
               "a": "الکس قهوهٔ کوچک می‌خواهد، نه بزرگ.",
-              "c": "الکس کلوچه می‌خواهد، نه کیک."
+              "c": "در سفارش الکس «a cookie» یعنی یک کلوچه آمده است؛ «cake» یعنی کیک."
             }
           }
         },
@@ -108,7 +108,7 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درخواست مؤدبانه با Can I have را شناختن"
+              "fa": "فهمیدن اینکه الکس در درخواست اول چه می‌خواهد"
             },
             "stimulus": "Alex: Can I have a coffee, please?",
             "prompt": {
@@ -118,7 +118,7 @@
             "options": {
               "a": "A coffee",
               "b": "A cookie",
-              "c": "A large tea"
+              "c": "Tea"
             },
             "acceptedOptionIds": [
               "a"
@@ -129,7 +129,7 @@
             },
             "distractorFeedback": {
               "b": "در این جمله الکس قهوه می‌خواهد. کلوچه را در جملهٔ دیگری سفارش می‌دهد.",
-              "c": "الکس چای بزرگ نمی‌خواهد."
+              "c": "الکس در درخواستش «a coffee» می‌گوید و چای سفارش نمی‌دهد."
             }
           }
         },
@@ -145,8 +145,8 @@
             },
             "stimulus": "Can I have ___ coffee, please?",
             "prompt": {
-              "fr": "Choose the correct word.",
-              "fa": "جای خالی را با گزینهٔ درست پر کنید."
+              "fr": "Alex orders one cup of coffee. Fill in the blank.",
+              "fa": "الکس یک فنجان قهوه سفارش می‌دهد. جای خالی را پر کنید."
             },
             "options": {
               "a": "a",
@@ -156,16 +156,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "coffee, please?",
+            "evidence": "Can I have a coffee, please?",
             "feedback": {
-              "fa": "اینجا a coffee یعنی یک فنجان یا یک وعده قهوه. برای خودِ قهوه به‌طور کلی نیازی به a نیست."
+              "fa": "برای سفارش یک فنجان، «a» را پیش از «coffee» که با صدای همخوان آغاز می‌شود می‌آوریم."
             },
             "distractorFeedback": {
-              "b": "coffee با صدای همخوان آغاز می‌شود؛ اینجا a به کار می‌رود.",
-              "c": "are فعل است و پیش از coffee نمی‌آید."
+              "b": "«an» پیش از صدای واکه می‌آید و «coffee» با صدای همخوان آغاز می‌شود.",
+              "c": "«are» فعل است و حرف تعریف لازم در این سفارش «a» است."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "a-an"
         },
         {
           "id": "en.a1.u3.ordering.q4",
@@ -185,6 +186,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.u3.ordering.g1",
+          "exercise": {
+            "id": "en.a1.u3.ordering.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست مؤدبانه با «Can I have»"
+            },
+            "stimulus": "___ I have a coffee, please?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Can",
+              "b": "Am",
+              "c": "Does"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Can I have a coffee, please?",
+            "feedback": {
+              "fa": "برای درخواست مؤدبانه با «Can I have» شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«Am» در این پرسش نمی‌تواند پیش از فاعل و فعل سادهٔ «have» بیاید؛ الگوی درخواست «Can I have» است.",
+              "c": "«Does» با فاعل سوم‌شخص مفرد می‌آید؛ درخواست الکس با «I» و «Can» ساخته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
+        },
+        {
+          "id": "en.a1.u3.ordering.g2",
+          "exercise": {
+            "id": "en.a1.u3.ordering.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف تعریف a و an"
+            },
+            "stimulus": "And ___ cookie, please.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "an",
+              "b": "a",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "And a cookie.",
+            "feedback": {
+              "fa": "پیش از اسم مفرد «cookie» که با صدای همخوان آغاز می‌شود، «a» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«an» پیش از صدای واکه می‌آید؛ «cookie» با صدای /k/ شروع می‌شود.",
+              "c": "«are» شکل فعل «be» است؛ پیش از اسم مفرد «cookie» در این سفارش حرف تعریف «a» لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "a-an"
         }
       ],
       "generation": "llm",
@@ -355,8 +426,8 @@
               "fa": "مبلغ شش دلار است."
             },
             "distractorFeedback": {
-              "a": "گارسون چهار دلار نمی‌گوید.",
-              "c": "گارسون هفت دلار نمی‌گوید."
+              "a": "فروشنده برای مبلغ سفارش «six dollars» می‌گوید؛ «four» یعنی چهار.",
+              "c": "«Seven» یعنی هفت؛ فروشنده مبلغ را با «six» می‌گوید."
             }
           }
         },
@@ -368,9 +439,9 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "عبارت پرسیدن قیمت را شناختن"
+              "fa": "تشخیص پرسش دربارهٔ قیمت"
             },
-            "stimulus": "Mia: Excuse me. How much is it?",
+            "stimulus": "Mia: Excuse me. How much is it?\nServer: That is six dollars, please.",
             "prompt": {
               "fr": "What does Mia want to know?",
               "fa": "میا می‌خواهد چه چیزی را بداند؟"
@@ -388,8 +459,8 @@
               "fa": "میا با «How much is it?» قیمت را می‌پرسد."
             },
             "distractorFeedback": {
-              "b": "برای پرسیدن سن معمولاً از «How old» استفاده می‌کنیم.",
-              "c": "برای پرسیدن مکان از «Where» استفاده می‌کنیم."
+              "b": "«How old» سن را می‌پرسد؛ میا با «How much» مبلغ را می‌پرسد.",
+              "c": "«Where» برای پرسیدن مکان است؛ «How much» در این گفت‌وگو برای پرسیدن مبلغ آمده است."
             }
           }
         },
@@ -416,16 +487,17 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "six dollars, please.",
+            "evidence": "That is six dollars, please.",
             "feedback": {
-              "fa": "برای گفتن مبلغ از «That is» یا صورت کوتاه «That's» استفاده می‌کنیم."
+              "fa": "فاعل «That» مفرد است، پس برای گفتن مبلغ از «is» استفاده می‌کنیم."
             },
             "distractorFeedback": {
               "a": "در این جمله فاعل مفرد That است و are مناسب نیست.",
               "c": "am با I می‌آید، نه That."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "be-verb"
         },
         {
           "id": "en.a1.u3.price.q4",
@@ -443,6 +515,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.u3.price.g1",
+          "exercise": {
+            "id": "en.a1.u3.price.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "How ___ is it?",
+            "prompt": {
+              "fr": "Ask the price.",
+              "fa": "قیمت را بپرسید."
+            },
+            "options": {
+              "a": "much",
+              "b": "many",
+              "c": "old"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "How much is it?",
+            "feedback": {
+              "fa": "برای پرسیدن قیمت از «How much» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«How many» تعداد را می‌پرسد؛ میا می‌خواهد مبلغ سفارش را بداند.",
+              "c": "«How old» سن را می‌پرسد؛ در کافه میا دنبال قیمت سفارش است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.u3.price.g2",
+          "exercise": {
+            "id": "en.a1.u3.price.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل بودن: am، is، are"
+            },
+            "stimulus": "How much ___ it?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "How much is it?",
+            "feedback": {
+              "fa": "در پرسش قیمت با فاعل «it» از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» با «I» می‌آید؛ فاعل در جملهٔ پرسیدن قیمت «it» است.",
+              "c": "«are» با «you»، «we» یا «they» می‌آید؛ برای «it» در جملهٔ پرسیدن قیمت از «is» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-verb"
         }
       ],
       "generation": "llm",
@@ -457,8 +599,9 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای پرسیدن قیمت از «How much is ...?» استفاده کنید.",
+          "tipFa": "برای پرسیدن قیمت یک چیز می‌توانید بگویید «How much is ...?»",
           "examplesFr": [
+            "How much is it?",
             "How much is the coffee?"
           ],
           "noteId": "wh-questions"

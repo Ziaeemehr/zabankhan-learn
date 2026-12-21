@@ -158,7 +158,7 @@
             "stimulus": "I ___ ride my bike on Saturday morning.",
             "prompt": {
               "fr": "Choose the words from the conversation.",
-              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+              "fa": "عبارتی را که در گفت‌وگو آمده انتخاب کنید."
             },
             "options": {
               "a": "am going",
@@ -168,13 +168,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "ride my bike on Saturday morning.",
+            "evidence": "I am going to ride my bike on Saturday morning.",
             "feedback": {
-              "fa": "بن می‌گوید می‌خواهد شنبه صبح دوچرخه‌سواری کند."
+              "fa": "برای بیان برنامهٔ بن با I از am going to و شکل سادهٔ ride استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "a": "این عبارت همراه با ادامهٔ جمله، برنامهٔ بن را کامل بیان نمی‌کند.",
-              "b": "بن دربارهٔ برنامهٔ خودش حرف می‌زند. این گزینه با فاعل جمله سازگار نیست."
+              "a": "در am going، واژهٔ to پیش از ride جا افتاده است.",
+              "b": "is با سوم‌شخص مفرد می‌آید؛ بن برای I از am استفاده می‌کند."
             }
           }
         },
@@ -192,10 +192,115 @@
               "like"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.weekend-plans.g1",
+          "exercise": {
+            "id": "en.a2.weekend-plans.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد am با I"
+            },
+            "stimulus": "I ___ going to ride my bike on Saturday morning.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "are",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I am going to ride my bike on Saturday morning.",
+            "feedback": {
+              "fa": "بن با I am going to برنامهٔ دوچرخه‌سواری‌اش را می‌گوید."
+            },
+            "distractorFeedback": {
+              "a": "is با he، she و it می‌آید؛ گوینده دربارهٔ خودش با I am حرف می‌زند.",
+              "b": "are با you، we و they می‌آید؛ فاعل این جمله I است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.weekend-plans.g2",
+          "exercise": {
+            "id": "en.a2.weekend-plans.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "to بعد از would like"
+            },
+            "stimulus": "Would you like ___ there?",
+            "prompt": {
+              "fr": "Complete the invitation to meet at the park.",
+              "fa": "دعوت به دیدار در پارک را کامل کنید."
+            },
+            "options": {
+              "a": "meeting",
+              "b": "to meet",
+              "c": "meet"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Would you like to meet there?",
+            "feedback": {
+              "fa": "در دعوت به دیدار، پس از Would you like عبارت to meet می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در قالب دعوت Would you like to …? پس از like، واژهٔ to و شکل سادهٔ meet می‌آید؛ meeting در اینجا دعوت به دیدار را نمی‌رساند.",
+              "c": "meet به‌تنهایی کافی نیست؛ در این دعوت پیش از آن to می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "suggestions-invitations"
+        },
+        {
+          "id": "en.a2.weekend-plans.g3",
+          "exercise": {
+            "id": "en.a2.weekend-plans.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ some sandwiches.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "bring",
+              "b": "to bring",
+              "c": "bringing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I will bring some sandwiches.",
+            "feedback": {
+              "fa": "برای پیشنهاد آوردن ساندویچ، در ساختار «will» شکل سادهٔ «bring» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to bring» با to آمده است؛ در این جمله «will» با شکل سادهٔ «bring» می‌آید.",
+              "c": "«bringing» شکل ing است؛ در این جمله «will» به شکل سادهٔ «bring» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
         }
       ],
       "generation": "llm",
@@ -421,7 +526,7 @@
             "stimulus": "Would you ___ basketball after school on Friday, Alex?",
             "prompt": {
               "fr": "Choose the words from the conversation.",
-              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+              "fa": "عبارتی را که در گفت‌وگو آمده انتخاب کنید."
             },
             "options": {
               "a": "like to play",
@@ -431,13 +536,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "basketball after school on Friday, Alex?",
+            "evidence": "Would you like to play basketball after school on Friday, Alex?",
             "feedback": {
-              "fa": "میا از الکس می‌پرسد دوست دارد جمعه بعد از مدرسه بسکتبال بازی کند یا نه."
+              "fa": "برای دعوت به بسکتبال، پس از Would you like از to و شکل سادهٔ play استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "در این گزینه بخشی از عبارت دعوت جا افتاده است.",
-              "c": "در این گزینه شکل فعلِ بازی کردن با عبارت دعوت هماهنگ نیست."
+              "b": "در like play، واژهٔ to پیش از play جا افتاده است.",
+              "c": "پس از to در این دعوت باید play بیاید؛ playing شکل ing دارد."
             }
           }
         },
@@ -456,10 +561,115 @@
               "play"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.invitation.g1",
+          "exercise": {
+            "id": "en.a2.invitation.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "I am going to ___ my grandma on Friday.",
+            "prompt": {
+              "fr": "Complete Alex’s sentence about his plan.",
+              "fa": "جملهٔ الکس را دربارهٔ برنامه‌اش کامل کنید."
+            },
+            "options": {
+              "a": "visiting",
+              "b": "visit",
+              "c": "visited"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I am going to visit my grandma on Friday.",
+            "feedback": {
+              "fa": "برای برنامهٔ دیدن مادربزرگ، در ساختار «am going to» شکل سادهٔ «visit» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«visiting» شکل ing است؛ در این جمله «am going to» به شکل سادهٔ «visit» نیاز دارد.",
+              "c": "«visited» شکل گذشته است؛ در این جمله «am going to» با شکل سادهٔ «visit» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.invitation.g2",
+          "exercise": {
+            "id": "en.a2.invitation.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Why don't we ___ at the park?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "play",
+              "b": "to play",
+              "c": "playing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Why don't we play at the park?",
+            "feedback": {
+              "fa": "برای پیشنهاد با این الگو پس از Why don’t we شکل سادهٔ فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در پیشنهاد با Why don’t we پیش از فعل to نمی‌آید.",
+              "c": "پس از Why don’t we به جای شکل ing از شکل سادهٔ فعل استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "suggestions-invitations"
+        },
+        {
+          "id": "en.a2.invitation.g3",
+          "exercise": {
+            "id": "en.a2.invitation.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ my ball.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to bring",
+              "b": "bringing",
+              "c": "bring"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I will bring my ball.",
+            "feedback": {
+              "fa": "الکس با will bring قول می‌دهد توپش را بیاورد؛ bring شکل سادهٔ فعل است."
+            },
+            "distractorFeedback": {
+              "a": "برای قول آوردن توپ، بعد از will نباید to بیاوریم.",
+              "b": "bringing شکل ing است؛ در قول الکس پس از will شکل سادهٔ bring می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
         }
       ],
       "generation": "llm",

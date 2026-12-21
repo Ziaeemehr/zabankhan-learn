@@ -162,13 +162,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The blue one is",
+            "evidence": "The blue one is big enough.",
             "feedback": {
-              "fa": "نینا می‌گوید کاپشن آبی به اندازهٔ کافی بزرگ است."
+              "fa": "big enough یعنی «به اندازهٔ کافی بزرگ» و enough پس از صفت big می‌آید."
             },
             "distractorFeedback": {
-              "b": "در عبارت «به اندازهٔ کافی بزرگ»، در انگلیسی صفت اول می‌آید.",
-              "c": "نینا می‌گوید اندازهٔ کاپشن آبی مناسب است."
+              "b": "در enough big قید پیش از صفت آمده است؛ ترتیب درست big enough است.",
+              "c": "too small یعنی «بیش از حد کوچک»، اما اندازهٔ کاپشن آبی برای نینا مناسب است."
             }
           }
         },
@@ -188,10 +188,115 @@
               "Can"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.clothes-sizes.g1",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "The blue jacket is ___ than the green one.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "cheap",
+              "b": "more cheaper",
+              "c": "cheaper"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The blue jacket is cheaper than the green one.",
+            "feedback": {
+              "fa": "چون کاپشن آبی قیمت کمتری دارد، برای مقایسه از cheaper than استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "cheap شکل سادهٔ صفت است و برای مقایسهٔ قیمت دو کاپشن به cheaper تبدیل می‌شود.",
+              "b": "cheaper خودش پسوند مقایسه‌ای er دارد و نباید more هم بگیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.clothes-sizes.g2",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای too پیش از صفت"
+            },
+            "stimulus": "This jacket is ___ for me. Do you have a smaller one?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "too big enough",
+              "b": "too big",
+              "c": "too bigger"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "This jacket is too big for me. Do you have a smaller one?",
+            "feedback": {
+              "fa": "برای گفتن اینکه اندازه از حد مناسب بیشتر است، too پیش از big می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "برای نشان دادن اندازهٔ بیش از حد، too با صفت کافی است و enough نمی‌آید.",
+              "c": "برای بیان اندازهٔ بیش از حد، too پیش از شکل سادهٔ صفت می‌آید: too big. شکل مقایسه‌ای bigger در این ساختار درست نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "too-enough"
+        },
+        {
+          "id": "en.a2.clothes-sizes.g3",
+          "exercise": {
+            "id": "en.a2.clothes-sizes.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای enough پس از صفت"
+            },
+            "stimulus": "The blue one is ___ for me. I will take it.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "big enough",
+              "b": "enough big",
+              "c": "big enough of"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The blue one is big enough for me. I will take it.",
+            "feedback": {
+              "fa": "big enough یعنی مدل آبی به اندازهٔ لازم بزرگ است؛ enough پس از big می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "enough پیش از اسم می‌آید، اما وقتی صفت big را توصیف می‌کند پس از آن قرار می‌گیرد.",
+              "c": "برای گفتن «برای من به‌اندازهٔ کافی بزرگ»، big enough مستقیماً با for me می‌آید و of اضافه است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "too-enough"
         }
       ],
       "generation": "llm",
@@ -199,21 +304,21 @@
       "level": "A2",
       "cover": "images/en/a2/en.a2.clothes-sizes.webp",
       "grammarNoteIds": [
-        "comparatives-superlatives-full",
+        "comparatives-superlatives-basic",
         "too-enough"
       ],
       "unitId": "en.a2.u4",
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای مقایسهٔ قیمت دو چیز می‌توانید بگویید یکی از دیگری ارزان‌تر است. اگر معلوم باشد دربارهٔ کدام دو چیز حرف می‌زنید، لازم نیست نام هر دو را تکرار کنید.",
+          "tipFa": "برای مقایسهٔ قیمت دو چیز، به cheap پسوند er اضافه می‌کنیم؛ اگر چیز دوم از گفت‌وگو معلوم باشد، می‌توانیم than و نام آن را حذف کنیم.",
           "examplesFr": [
             "The blue one is cheaper."
           ],
-          "noteId": "comparatives-superlatives-full"
+          "noteId": "comparatives-superlatives-basic"
         },
         {
-          "tipFa": "وقتی اندازه از حد مناسب بیشتر باشد، می‌گویید لباس برایتان خیلی بزرگ است. وقتی اندازه کافی باشد، در انگلیسی واژه‌ای که معنی «به اندازهٔ کافی» می‌دهد بعد از صفت می‌آید.",
+          "tipFa": "برای اندازهٔ بیش از حد، too پیش از صفت می‌آید؛ برای اندازهٔ کافی، enough پس از صفت می‌آید.",
           "examplesFr": [
             "This jacket is too big.",
             "The blue one is big enough."
@@ -361,11 +466,11 @@
             ],
             "evidence": "That blue bag is yours.",
             "feedback": {
-              "fa": "دن می‌گوید کیف آبی مال الی است."
+              "fa": "دن با yours می‌گوید کیف آبی مال الی است."
             },
             "distractorFeedback": {
-              "a": "مایا قرار است هدیه بگیرد، اما کیف آبی مال الی است.",
-              "b": "دن می‌گوید کیف آبی مال الی است."
+              "a": "مایا قرار است هدیه بگیرد، ولی صاحب کیف آبی الی است.",
+              "b": "دن با yours به مخاطبش، الی، اشاره می‌کند."
             }
           }
         },
@@ -415,7 +520,7 @@
             "stimulus": "The bag is ___ than the book.",
             "prompt": {
               "fr": "Choose the words from the conversation.",
-              "fa": "عبارتی را انتخاب کنید که جمله را کامل می‌کند."
+              "fa": "عبارتی را که در گفت‌وگو آمده انتخاب کنید."
             },
             "options": {
               "a": "expensive",
@@ -425,13 +530,13 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "than the book.",
+            "evidence": "The bag is more expensive than the book.",
             "feedback": {
-              "fa": "الی می‌گوید کیف از کتاب گران‌تر است."
+              "fa": "برای گفتن اینکه کیف از کتاب گران‌تر است، می‌گوییم more expensive than."
             },
             "distractorFeedback": {
-              "a": "برای مقایسهٔ قیمت دو چیز به صورت مقایسه‌ای صفت نیاز دارید.",
-              "c": "اینجا قیمت دو چیز با هم مقایسه می‌شود و صحبت از گران‌ترین گزینه نیست."
+              "a": "expensive شکل سادهٔ صفت است؛ برای این مقایسه باید more را اضافه کنیم.",
+              "c": "most expensive برای بالاترین درجه است؛ اینجا با than دو قیمت را مقایسه می‌کنیم."
             }
           }
         },
@@ -449,10 +554,115 @@
               "How"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.choosing-a-gift.g1",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مقایسه با more"
+            },
+            "stimulus": "The book is ___ than the red bag.",
+            "prompt": {
+              "fr": "The book costs ten dollars. The red bag costs fifteen. Complete the comparison.",
+              "fa": "کتاب ده دلار و کیف قرمز پانزده دلار قیمت دارد. مقایسه را کامل کنید."
+            },
+            "options": {
+              "a": "least expensive",
+              "b": "less expensive",
+              "c": "expensiver"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The book is less expensive than the red bag.",
+            "feedback": {
+              "fa": "برای گفتن اینکه کتاب قیمت کمتری دارد، از less expensive than استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "least expensive کمترین قیمت را در یک گروه نشان می‌دهد؛ اینجا با less expensive than دو قیمت را مقایسه می‌کنیم.",
+              "c": "expensive پسوند er نمی‌گیرد؛ برای بیان قیمت کمتر از less expensive استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.choosing-a-gift.g2",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ضمیر ملکی مستقل"
+            },
+            "stimulus": "That blue bag is ___.",
+            "prompt": {
+              "fr": "Complete the sentence. It belongs to you.",
+              "fa": "جمله را کامل کنید. مال شماست."
+            },
+            "options": {
+              "a": "yours",
+              "b": "your",
+              "c": "you"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "That blue bag is yours.",
+            "feedback": {
+              "fa": "«yours» مالکیت را به‌تنهایی نشان می‌دهد و پس از آن اسم لازم نیست."
+            },
+            "distractorFeedback": {
+              "b": "«your» پیش از اسم می‌آید و در اینجا به ضمیر ملکی مستقل نیاز داریم.",
+              "c": "«you» ضمیر ملکی نیست و این جمله باید مالکیت را نشان دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "possessive-pronouns"
+        },
+        {
+          "id": "en.a2.choosing-a-gift.g3",
+          "exercise": {
+            "id": "en.a2.choosing-a-gift.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ضمیر ملکی مستقل"
+            },
+            "stimulus": "This book is ___.",
+            "prompt": {
+              "fr": "Complete the sentence. It belongs to me.",
+              "fa": "جمله را کامل کنید. مال من است."
+            },
+            "options": {
+              "a": "my",
+              "b": "me",
+              "c": "mine"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "This book is mine.",
+            "feedback": {
+              "fa": "«mine» مالکیت را به‌تنهایی نشان می‌دهد و پس از آن اسم لازم نیست."
+            },
+            "distractorFeedback": {
+              "a": "«my» پیش از اسم می‌آید و در اینجا به ضمیر ملکی مستقل نیاز داریم.",
+              "b": "«me» ضمیر ملکی نیست و این جمله باید مالکیت را نشان دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "possessive-pronouns"
         }
       ],
       "generation": "llm",
@@ -460,23 +670,25 @@
       "level": "A2",
       "cover": "images/en/a2/en.a2.choosing-a-gift.webp",
       "grammarNoteIds": [
-        "comparatives-superlatives-full",
+        "comparatives-superlatives-basic",
         "possessive-pronouns"
       ],
       "unitId": "en.a2.u4",
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "در انگلیسی برای گفتن اینکه چیزی از چیز دیگری گران‌تر است، قبل از صفت واژه‌ای می‌آید که معنی «بیشتر» می‌دهد.",
+          "tipFa": "برای گفتن اینکه چیزی گران‌تر است، از more expensive than استفاده می‌کنیم؛ برای گفتن اینکه ارزان‌تر است، از less expensive than استفاده می‌کنیم.",
           "examplesFr": [
-            "The bag is more expensive than the book."
+            "The bag is more expensive than the book.",
+            "The book is less expensive than the red bag."
           ],
-          "noteId": "comparatives-superlatives-full"
+          "noteId": "comparatives-superlatives-basic"
         },
         {
-          "tipFa": "وقتی معلوم است دربارهٔ چه چیزی حرف می‌زنید، می‌توانید بگویید آن چیز مال چه کسی است، بدون اینکه نام آن را بعد از واژهٔ مالکیت دوباره بیاورید.",
+          "tipFa": "yours و mine ضمیر ملکی‌اند و بدون اسم می‌آیند؛ yours یعنی «مال تو» یا «مال شما» و mine یعنی «مال من».",
           "examplesFr": [
-            "That blue bag is yours."
+            "That blue bag is yours.",
+            "This book is mine."
           ],
           "noteId": "possessive-pronouns"
         }

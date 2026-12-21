@@ -117,7 +117,7 @@
             "objective": {
               "fa": "درک گفت‌وگو"
             },
-            "stimulus": "Maya: Did you talk to Jordan after the family dinner?\nElena: Yes. I felt hurt when he joked about my new job in front of everyone.",
+            "stimulus": "Maya: Did you talk to Jordan after the family dinner?\n\nElena: Yes. I felt hurt when he joked about my new job in front of everyone.",
             "prompt": {
               "fr": "Why did Elena feel hurt?",
               "fa": "چرا النا ناراحت شد؟"
@@ -130,15 +130,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I felt hurt when he joked about my new job in front of everyone.",
+            "evidence": "he joked about my new job in front of everyone",
             "feedback": {
               "fa": "شوخی جردن دربارهٔ کار جدید النا جلوی همه باعث ناراحتی او شد."
             },
             "distractorFeedback": {
-              "b": "جردن ناهار را لغو نکرد.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "در گفت‌وگو حرفی از فراموش شدن تولد نیست؛ النا از شوخی جردن دلخور شد.",
+              "c": "ناهار بعداً هماهنگ شد؛ دلخوری النا از شوخی سر شام بود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l1.q2",
@@ -165,13 +166,14 @@
             ],
             "evidence": "I asked him to listen first and not turn serious news into a joke.",
             "feedback": {
-              "fa": "النا خواست اول به حرفش گوش کند و خبر جدی را به شوخی نگیرد."
+              "fa": "النا خواست جردن اول گوش کند و خبرهای جدی را دستمایهٔ شوخی نکند."
             },
             "distractorFeedback": {
-              "b": "درخواست او ترک زودهنگام شام بعدی نبود.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "النا دربارهٔ نحوهٔ گوش دادن و واکنش جردن صحبت کرد، نه انتخاب شغل.",
+              "c": "النا خواست جردن خبر جدی را به شوخی نگیرد؛ از او نخواست شام را ترک کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l1.q3",
@@ -201,10 +203,11 @@
               "fa": "آن‌ها شنبه برای ناهار همدیگر را می‌بینند."
             },
             "distractorFeedback": {
-              "b": "آن‌ها دنبال کار تازه نمی‌گردند.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "قرار شنبه برای ناهار است؛ جلسهٔ کتاب‌خوانی مطرح نیست.",
+              "c": "کار تازه موضوع شوخی بود؛ برنامهٔ شنبه پیدا کردن شغل نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l1.q4",
@@ -223,21 +226,23 @@
             },
             "options": {
               "a": "asked",
-              "b": "tell",
-              "c": "telling"
+              "b": "ask",
+              "c": "asking"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "He should have ___ if you were comfortable with that joke.",
+            "evidence": "He should have asked if you were comfortable with that joke.",
             "feedback": {
-              "fa": "بعد از should have شکل سوم فعل می‌آید؛ این شکل در جملهٔ گفت‌وگو به کار رفته است."
+              "fa": "برای بیان کاری که بهتر بود انجام شود، بعد از should have قسمت سوم asked می‌آید."
             },
             "distractorFeedback": {
-              "b": "پس از have باید شکل سوم فعل بیاید.",
-              "c": "پس از have از فعل ing استفاده نمی‌شود."
+              "b": "ask شکل ساده است؛ بعد از should have به asked نیاز داریم.",
+              "c": "asking شکل ing است و پس از should have به‌تنهایی این ساخت را کامل نمی‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
         },
         {
           "id": "en.b1.u19.l1.q5",
@@ -258,6 +263,111 @@
               "fa": "واژه‌ها را به ترتیب جملهٔ پایانی گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u19.l1.g1",
+          "exercise": {
+            "id": "en.b1.u19.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان پشیمانی از گذشته، بعد از should have قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "He should have ___ if you were comfortable.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "ask",
+              "b": "asked",
+              "c": "asking"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "He should have asked if you were comfortable.",
+            "feedback": {
+              "fa": "برای بیان پشیمانی از گذشته، بعد از should have قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "ask شکل ساده است و بعد از should have به asked نیاز داریم.",
+              "c": "asking پس از have به‌تنهایی ساخت کامل نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
+        },
+        {
+          "id": "en.b1.u19.l1.g2",
+          "exercise": {
+            "id": "en.b1.u19.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان امکان انجام کاری در گذشته، بعد از could از have و قسمت سوم فعل استفاده می‌کنیم."
+            },
+            "stimulus": "I could ___ answered calmly.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "has",
+              "b": "had",
+              "c": "have"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I could have answered calmly.",
+            "feedback": {
+              "fa": "برای بیان امکان انجام کاری در گذشته، بعد از could از have و قسمت سوم فعل استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "پس از could، have برای همهٔ فاعل‌ها یکسان است و has نمی‌شود.",
+              "b": "بعد از could شکل سادهٔ have می‌آید، نه شکل گذشتهٔ had."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
+        },
+        {
+          "id": "en.b1.u19.l1.g3",
+          "exercise": {
+            "id": "en.b1.u19.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان کاری که بهتر بود در گذشته انجام شود از should have استفاده می‌کنیم."
+            },
+            "stimulus": "You want to say that asking first was the right thing to do. He ___ asked first.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "should have",
+              "b": "might have",
+              "c": "must have"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You want to say that asking first was the right thing to do. He should have asked first.",
+            "feedback": {
+              "fa": "برای بیان کاری که بهتر بود در گذشته انجام شود از should have استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "might have احتمال را بیان می‌کند، نه اینکه کار درست چه بوده است.",
+              "c": "must have در اینجا استنباطی قوی دربارهٔ گذشته است؛ برای بیان کاری که بهتر بود انجام می‌شد از should have استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
         }
       ],
       "generation": "llm",
@@ -271,15 +381,18 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای پشیمانی از کاری که در گذشته انجام نشده، should have + شکل سوم فعل را به کار ببرید: should have asked. برای کاری که امکان انجامش بود اما انجام نشد، could have + شکل سوم فعل می‌آید. در فارسی این تفاوت همیشه با ساختی جداگانه بیان نمی‌شود؛ بعد از have شکل سادهٔ فعل نیاورید.",
+          "tipFa": "برای کاری که بهتر بود در گذشته انجام شود، از should have و قسمت سوم فعل استفاده کنید. could have و قسمت سوم فعل می‌تواند به کاری اشاره کند که امکانش بود، ولی انجام نشد.",
           "examplesFr": [
-            "He should have asked if you were comfortable.",
-            "I could have answered calmly."
+            "He should have asked if you were comfortable with that joke.",
+            "I could have answered calmly instead of leaving the table."
           ],
           "noteId": "should-have-could-have"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "relationships",
+        "apologies"
+      ],
       "study": {
         "canDoFr": [
           "I can explain how a disagreement made someone feel, apologize, and discuss what could have gone better."
@@ -459,10 +572,11 @@
               "fa": "رزا نمایشگاه هنری خواهرش را فراموش کرده بود و به همین دلیل بحث کردند."
             },
             "distractorFeedback": {
-              "b": "لغو شام خانوادگی مطرح نیست.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "اختلافشان به فراموش شدن نمایشگاه مربوط بود؛ تابلویی گم نشده بود.",
+              "c": "رزا نمایشگاه خواهرش را از یاد برده بود؛ شام خانوادگی مطرح نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l2.q2",
@@ -489,13 +603,14 @@
             ],
             "evidence": "She said she was disappointed, but she appreciated that I called.",
             "feedback": {
-              "fa": "خواهرش هنوز ناامید بود، اما از تماس رزا قدردانی کرد."
+              "fa": "خواهرش دلخور بود، اما از اینکه رزا تماس گرفته بود قدردانی کرد."
             },
             "distractorFeedback": {
-              "b": "خواهرش گفته بود برای رزا جا نگه داشته است.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "خواهرش از تماس استقبال کرد؛ از رزا نخواست گالری را ترک کند.",
+              "c": "خواهرش برای رزا جا نگه داشته بود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l2.q3",
@@ -507,7 +622,7 @@
             "objective": {
               "fa": "درک گفت‌وگو"
             },
-            "stimulus": "Ben: Could you ask if she wants help taking the paintings down?\nRosa: I did. The gallery closes tomorrow, so I will meet her there after work.",
+            "stimulus": "Ben: Could you ask if she wants help taking the paintings down?\n\nRosa: I did. The gallery closes tomorrow, so I will meet her there after work.",
             "prompt": {
               "fr": "Where will Rosa meet her sister?",
               "fa": "رزا خواهرش را کجا خواهد دید؟"
@@ -520,15 +635,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I will meet her there after work.",
+            "evidence": "The gallery closes tomorrow, so I will meet her there after work.",
             "feedback": {
               "fa": "رزا بعد از کار خواهرش را در گالری می‌بیند."
             },
             "distractorFeedback": {
-              "b": "قرارشان در محل کار رزا نیست.",
-              "c": "این گزینه با اطلاعاتی که در گفت‌وگو آمده سازگار نیست."
+              "b": "قرارشان در گالری است؛ از ایستگاه قطار حرفی نمی‌زنند.",
+              "c": "رزا بعد از کار به گالری می‌رود؛ قرار در محل کارش نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u19.l2.q4",
@@ -547,21 +663,23 @@
             },
             "options": {
               "a": "made",
-              "b": "tell",
-              "c": "telling"
+              "b": "make",
+              "c": "making"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I should have ___ her event a priority.",
+            "evidence": "I should have made her event a priority.",
             "feedback": {
-              "fa": "بعد از should have شکل سوم فعل می‌آید؛ این شکل در جملهٔ گفت‌وگو به کار رفته است."
+              "fa": "برای بیان کاری که بهتر بود انجام شود، بعد از should have قسمت سوم made می‌آید."
             },
             "distractorFeedback": {
-              "b": "پس از have باید شکل سوم فعل بیاید.",
-              "c": "پس از have از فعل ing استفاده نمی‌شود."
+              "b": "make شکل ساده است؛ بعد از should have به made نیاز داریم.",
+              "c": "making شکل ing است و پس از should have به‌تنهایی این ساخت را کامل نمی‌کند."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
         },
         {
           "id": "en.b1.u19.l2.q5",
@@ -583,6 +701,111 @@
               "fa": "واژه‌ها را به ترتیب جملهٔ پایانی گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u19.l2.g1",
+          "exercise": {
+            "id": "en.b1.u19.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان پشیمانی، بعد از should have قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "I should have ___ her event a priority.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "make",
+              "b": "made",
+              "c": "making"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I should have made her event a priority.",
+            "feedback": {
+              "fa": "برای بیان پشیمانی، بعد از should have قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "make شکل ساده است و بعد از should have باید made بیاید.",
+              "c": "making شکل ing است و در این ساخت جای قسمت سوم فعل را نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
+        },
+        {
+          "id": "en.b1.u19.l2.g2",
+          "exercise": {
+            "id": "en.b1.u19.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اشاره به امکان انجام کاری در گذشته، بعد از could شکل سادهٔ have می‌آید."
+            },
+            "stimulus": "I could ___ asked her to text me the time.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "has",
+              "b": "had",
+              "c": "have"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I could have asked her to text me the time.",
+            "feedback": {
+              "fa": "برای اشاره به امکان انجام کاری در گذشته، بعد از could شکل سادهٔ have می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "بعد از could نمی‌توان have را به has تبدیل کرد.",
+              "b": "had شکل گذشته است؛ پس از could شکل سادهٔ have می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
+        },
+        {
+          "id": "en.b1.u19.l2.g3",
+          "exercise": {
+            "id": "en.b1.u19.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان کاری که بهتر بود در گذشته انجام شود از should have استفاده می‌کنیم."
+            },
+            "stimulus": "Say what the speaker thinks the right thing to do was: I ___ made her event a priority.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "should have",
+              "b": "might have",
+              "c": "must have"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Say what the speaker thinks the right thing to do was: I should have made her event a priority.",
+            "feedback": {
+              "fa": "برای بیان کاری که بهتر بود در گذشته انجام شود از should have استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "might have احتمال رخ دادن کار را مطرح می‌کند، نه اولویت درست را.",
+              "c": "must have نشان‌دهندهٔ نتیجه‌گیری دربارهٔ گذشته است، نه پشیمانی از یک انتخاب."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should-have-could-have"
         }
       ],
       "generation": "llm",
@@ -604,7 +827,10 @@
           "noteId": "should-have-could-have"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "relationships",
+        "apologies"
+      ],
       "study": {
         "canDoFr": [
           "I can apologize for a mistake, describe someone’s feelings, and suggest how to reconnect."

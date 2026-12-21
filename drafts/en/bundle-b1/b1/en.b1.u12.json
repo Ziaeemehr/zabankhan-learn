@@ -132,13 +132,14 @@
             ],
             "evidence": "The east side has been repaired, but the west sidewalk is still closed.",
             "feedback": {
-              "fa": "سمت غربی پیاده‌رو هنوز بسته است."
+              "fa": "پیاده‌روی سمت غرب پل هنوز بسته است."
             },
             "distractorFeedback": {
               "b": "مسیر شرقی تعمیر شده است.",
               "c": "گفت‌وگو نمی‌گوید کل شهر بسته است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l1.q2",
@@ -150,7 +151,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Nina: Is work being done there today?\nMarcus: Yes, new lights are being installed along the sidewalk.",
+            "stimulus": "Nina: That is a useful change. When will the bridge fully reopen?\n\nMarcus: The opening date has been announced: Saturday at noon.",
             "prompt": {
               "fr": "When will the bridge reopen?",
               "fa": "پل چه زمانی بازگشایی می‌شود؟"
@@ -163,7 +164,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Yes, new lights are being installed along the sidewalk.",
+            "evidence": "The opening date has been announced: Saturday at noon.",
             "feedback": {
               "fa": "تاریخ اعلام‌شده شنبه ظهر است."
             },
@@ -171,7 +172,8 @@
               "b": "جمعه زمان پایان کار است، نه بازگشایی.",
               "c": "یکشنبه در گفت‌وگو مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l1.q3",
@@ -181,30 +183,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "درک کار در حال انجام در خبر"
             },
-            "stimulus": "new lights are being ___ along the sidewalk.",
+            "stimulus": "Marcus: Yes, new lights are being installed along the sidewalk.",
             "prompt": {
-              "fr": "Complete the sentence from the dialogue.",
-              "fa": "جمله را بر اساس گفت‌وگو کامل کنید."
+              "fr": "What are workers doing along the sidewalk?",
+              "fa": "کارگران در امتداد پیاده‌رو چه کاری انجام می‌دهند؟"
             },
             "options": {
-              "a": "installed",
-              "b": "repaired",
-              "c": "announced"
+              "a": "Installing new lights.",
+              "b": "Removing the old signs.",
+              "c": "Painting the railings."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "new lights are being",
+            "evidence": "Yes, new lights are being installed along the sidewalk.",
             "feedback": {
-              "fa": "چراغ‌های تازه در امتداد پیاده‌رو نصب می‌شوند."
+              "fa": "عبارت new lights are being installed یعنی کارگران در حال نصب چراغ‌های تازه‌اند."
             },
             "distractorFeedback": {
-              "b": "چراغ‌ها نصب می‌شوند، نه تعمیر یا اعلام.",
-              "c": "چراغ‌ها نصب می‌شوند، نه اینکه اعلام شوند."
+              "b": "نشانه‌های کنار مسیر موضوع این خبر نیستند؛ کارگران چراغ‌های تازه نصب می‌کنند.",
+              "c": "خبر از نصب چراغ‌های تازه است؛ رنگ‌کردن نرده‌ها اعلام نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l1.q4",
@@ -263,7 +266,113 @@
               "b": "یکشنبه در گفت‌وگو مطرح نشده است.",
               "c": "کار لغو نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u12.l1.g1",
+          "exercise": {
+            "id": "en.b1.u12.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در مجهول حال کامل، بعد از has been قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "The east side has been ___, but the west sidewalk is still closed.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "repair",
+              "b": "repaired",
+              "c": "repairing"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The east side has been repaired, but the west sidewalk is still closed.",
+            "feedback": {
+              "fa": "در مجهول حال کامل، بعد از has been قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "repair شکل ساده است و بعد از has been در مجهول به repaired نیاز داریم.",
+              "c": "repairing در اینجا کارِ فاعل را نشان می‌دهد، اما ضلع شرقی تعمیر شده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.u12.l1.g2",
+          "exercise": {
+            "id": "en.b1.u12.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در مجهول استمراری با فاعل جمع از are being و قسمت سوم فعل استفاده می‌کنیم."
+            },
+            "stimulus": "Workers are installing new lights right now. New lights ___ along the sidewalk.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "are being install",
+              "b": "are installing",
+              "c": "are being installed"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Workers are installing new lights right now. New lights are being installed along the sidewalk.",
+            "feedback": {
+              "fa": "در مجهول استمراری با فاعل جمع از are being و قسمت سوم فعل استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "پس از are being، قسمت سوم installed لازم است.",
+              "b": "are installing معلوم است و چراغ‌ها خودشان چیزی را نصب نمی‌کنند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.u12.l1.g3",
+          "exercise": {
+            "id": "en.b1.u12.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اعلامی که دیروز انجام شد، مجهول گذشتهٔ ساده با was announced می‌آید."
+            },
+            "stimulus": "The opening date ___ announced yesterday.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "was",
+              "b": "has been",
+              "c": "is being"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The opening date was announced yesterday.",
+            "feedback": {
+              "fa": "برای اعلامی که دیروز انجام شد، مجهول گذشتهٔ ساده با was announced می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "has been حال کامل است و با زمان تمام‌شدهٔ yesterday سازگار نیست.",
+              "c": "is being اعلامی را در حال انجام نشان می‌دهد، اما اعلام دیروز انجام شد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
         }
       ],
       "generation": "llm",
@@ -277,18 +386,18 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "در مجهول، be را حذف نکنید: نگویید The sidewalk still repaired؛ بگویید is still being repaired. برای نتیجه‌ای که تا حالا اهمیت دارد، has been + قسمت سوم می‌آید؛ برای رویداد تمام‌شده در زمان مشخص، was + قسمت سوم. عامل با by اختیاری است.",
+          "tipFa": "مجهول با شکلی از be و قسمت سوم فعل ساخته می‌شود. در خبرِ نتیجه‌ای که تا حالا اهمیت دارد، از has been استفاده می‌کنیم. برای کاری که اکنون در جریان است، از is being یا are being استفاده می‌کنیم. برای رخدادی که دیروز یا در زمان مشخصی در گذشته اتفاق افتاده، was یا were می‌آید. عامل را در صورت نیاز با by معرفی می‌کنیم.",
           "examplesFr": [
-            "The east side has been repaired, but the west sidewalk is still closed.",
-            "Yes, new lights are being installed along the sidewalk.",
-            "The opening date has been announced: Saturday at noon."
+            "The east side has been repaired.",
+            "New lights are being installed along the sidewalk.",
+            "The opening date was announced yesterday."
           ],
           "noteId": "passive-basics"
         }
       ],
       "resourceTags": [
         "news",
-        "b1"
+        "bridge-repair"
       ],
       "study": {
         "canDoFr": [
@@ -333,7 +442,7 @@
     {
       "id": "en.b1.u12.l2",
       "targetLanguage": "en",
-      "titleFr": "News and Events — A festival moves indoors",
+      "titleFr": "Moving a Festival Program Indoors",
       "objectiveFr": "Follow a weather-related event update and explain the changes.",
       "turns": [
         {
@@ -468,7 +577,8 @@
               "b": "صحنهٔ روباز آسیب دیده است.",
               "c": "در کناری ورودی تازه است، نه محل برنامه."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l2.q2",
@@ -501,7 +611,8 @@
               "b": "فروش کتاب آزمایش نمی‌شود.",
               "c": "پیش‌بینی هوا آزمایش نمی‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l2.q3",
@@ -511,38 +622,39 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "درک آماده‌سازی سالن"
             },
-            "stimulus": "Chairs are being ___ up,",
+            "stimulus": "Luis: Yes. Chairs are being set up, and the sound system is being tested.",
             "prompt": {
-              "fr": "Complete the sentence from the dialogue.",
-              "fa": "جمله را بر اساس گفت‌وگو کامل کنید."
+              "fr": "What is happening to the chairs in the gym?",
+              "fa": "در سالن ورزشی با صندلی‌ها چه می‌کنند؟"
             },
             "options": {
-              "a": "set",
-              "b": "moved",
-              "c": "canceled"
+              "a": "They are being set up.",
+              "b": "They are being taken outside.",
+              "c": "They are being repaired."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Chairs are being",
+            "evidence": "Yes. Chairs are being set up, and the sound system is being tested.",
             "feedback": {
-              "fa": "صندلی‌ها در سالن چیده می‌شوند."
+              "fa": "set up در مورد صندلی‌ها یعنی آن‌ها را می‌چینند و برای استفاده آماده می‌کنند."
             },
             "distractorFeedback": {
-              "b": "در عبارت set up، منظور آماده و چیده شدن است.",
-              "c": "صندلی‌ها لغو نمی‌شوند."
+              "b": "آماده‌سازی در سالن انجام می‌شود؛ صندلی‌ها را برای برنامه می‌چینند.",
+              "c": "set up به آماده‌کردن صندلی‌ها اشاره دارد؛ در این خبر تعمیر صندلی‌ها مطرح نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u12.l2.q4",
           "reorder": {
             "id": "en.b1.u12.l2.q4",
-            "sentence": "the entrance has been changed to the side door.",
+            "sentence": "The entrance has been changed to the side door.",
             "tokens": [
-              "the",
+              "The",
               "been",
               "to",
               "the",
@@ -575,8 +687,8 @@
             },
             "options": {
               "a": "A new map.",
-              "b": "It will continue until Sunday",
-              "c": "It has already been canceled"
+              "b": "A vendor application form.",
+              "c": "A cancellation notice."
             },
             "acceptedOptionIds": [
               "a"
@@ -586,10 +698,116 @@
               "fa": "نقشهٔ تازه‌ای در صفحهٔ جشنواره منتشر می‌شود."
             },
             "distractorFeedback": {
-              "b": "یکشنبه در گفت‌وگو مطرح نشده است.",
-              "c": "کار لغو نشده است."
+              "b": "از فروشنده‌ها خواسته‌اند حضورشان را تأیید کنند؛ در صفحه نقشه منتشر می‌شود.",
+              "c": "برنامه لغو نشده و به سالن مدرسه منتقل شده است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u12.l2.g1",
+          "exercise": {
+            "id": "en.b1.u12.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در مجهول حال کامل پس از has been قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "The music program has been ___ to the school gym.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "move",
+              "b": "moved",
+              "c": "moving"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The music program has been moved to the school gym.",
+            "feedback": {
+              "fa": "در مجهول حال کامل پس از has been قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "move شکل ساده است و بعد از has been در مجهول به moved نیاز داریم.",
+              "c": "moving در ساخت معلومِ استمراری می‌آید، اما برنامه را جابه‌جا کرده‌اند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.u12.l2.g2",
+          "exercise": {
+            "id": "en.b1.u12.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کار در جریان، مجهول استمراری با is being و قسمت سوم فعل ساخته می‌شود."
+            },
+            "stimulus": "The sound team is testing the equipment now. The sound system ___ tested.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "has being",
+              "b": "is be",
+              "c": "is being"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The sound team is testing the equipment now. The sound system is being tested.",
+            "feedback": {
+              "fa": "برای کار در جریان، مجهول استمراری با is being و قسمت سوم فعل ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "has being ساخت مجهول استمراری نیست؛ فعل کمکی اینجا is است.",
+              "b": "در مجهول استمراری پس از is از being استفاده می‌کنیم، نه be."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.u12.l2.g3",
+          "exercise": {
+            "id": "en.b1.u12.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش مجهول حال کامل، has پیش از فاعل و been بعد از فاعل می‌آید."
+            },
+            "stimulus": "___ the program been canceled?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "Has",
+              "b": "Does",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Has the program been canceled?",
+            "feedback": {
+              "fa": "در پرسش مجهول حال کامل، has پیش از فاعل و been بعد از فاعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "Does باید با شکل سادهٔ فعل بیاید و نمی‌تواند با been این پرسش را بسازد.",
+              "c": "Is با been مجهول حال کامل نمی‌سازد؛ فعل کمکی آن Has است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
         }
       ],
       "generation": "llm",
@@ -603,18 +821,17 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "ترتیب واژه‌ها در پرسش مجهول مهم است: Has the program been canceled؟ نه Has been canceled the program؟ در مجهولِ استمراری، هر دو بخش be لازم‌اند: is being prepared. قسمت سوم فعل را بعد از be بیاورید، نه شکل گذشتهٔ ساده را.",
+          "tipFa": "در پرسشِ مجهولِ حال کامل، has پیش از فاعل و been پیش از قسمت سوم فعل می‌آید. مجهول استمراری با is/are being و قسمت سوم فعل ساخته می‌شود.",
           "examplesFr": [
-            "No, it has been moved to the school gym.",
-            "Yes. Chairs are being set up, and the sound system is being tested.",
-            "Yes, but the entrance has been changed to the side door."
+            "Has the music program been canceled?",
+            "Chairs are being set up, and the sound system is being tested."
           ],
           "noteId": "passive-basics"
         }
       ],
       "resourceTags": [
         "news",
-        "b1"
+        "festival"
       ],
       "study": {
         "canDoFr": [

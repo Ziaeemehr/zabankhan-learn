@@ -153,28 +153,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "کامل کردن جمله‌ای که دلیل یک قانون را می‌گوید"
+              "fa": "فهمیدن اینکه بن می‌خواهد بداند گوشی را کجا بگذارد"
             },
-            "stimulus": "Do I have to leave it in ___?",
+            "stimulus": "Ben: Do I have to leave it in my bag?\nKate: Yes. You must not use it in class because it can make noise.",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "Where does Ben ask if he has to keep his phone during class?",
+              "fa": "بن برای نگه داشتن گوشی سر کلاس به کدام جا اشاره می‌کند؟"
             },
             "options": {
-              "a": "my bag",
-              "b": "after work",
-              "c": "in the evening"
+              "a": "In his bag",
+              "b": "In his room",
+              "c": "On his desk"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Do I have to leave it in",
+            "evidence": "Do I have to leave it in my bag?",
             "feedback": {
-              "fa": "صدای گوشی دلیل ممنوع بودن استفاده از آن سر کلاس است."
+              "fa": "بن می‌پرسد آیا باید گوشی را در کیفش بگذارد."
             },
             "distractorFeedback": {
-              "b": "این عبارت در جملهٔ گفت‌وگو نیامده است.",
-              "c": "این عبارت در جملهٔ گفت‌وگو نیامده است."
+              "b": "اتاق بن برای قانون موقع شام مطرح می‌شود؛ پرسش دربارهٔ کلاس و کیف اوست.",
+              "c": "بن دربارهٔ گذاشتن گوشی در کیفش می‌پرسد؛ میز در این پرسش مطرح نیست."
             }
           }
         },
@@ -195,10 +195,115 @@
               "it"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.school-rules.g1",
+          "exercise": {
+            "id": "en.a2.school-rules.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده بعد از فعل کمکی"
+            },
+            "stimulus": "You must not ___ your phone in class.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to use",
+              "b": "using",
+              "c": "use"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "You must not use your phone in class.",
+            "feedback": {
+              "fa": "برای ممنوعیت استفاده از گوشی سر کلاس، در ساختار «must not» شکل سادهٔ «use» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to use» با to آمده است؛ در این جمله «must not» با شکل سادهٔ «use» می‌آید.",
+              "b": "«using» شکل ing است؛ در این جمله «must not» به شکل سادهٔ «use» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
+        },
+        {
+          "id": "en.a2.school-rules.g2",
+          "exercise": {
+            "id": "en.a2.school-rules.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "آوردن دلیل با because"
+            },
+            "stimulus": "You must turn off your phone in class ___ it can make noise.",
+            "prompt": {
+              "fr": "Complete the sentence. Give the reason for the rule.",
+              "fa": "جمله را کامل کنید و دلیل قانون را بگویید."
+            },
+            "options": {
+              "a": "or",
+              "b": "because",
+              "c": "so"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You must turn off your phone in class because it can make noise.",
+            "feedback": {
+              "fa": "because توضیح می‌دهد چرا بن باید گوشی را خاموش کند: گوشی ممکن است صدا بدهد."
+            },
+            "distractorFeedback": {
+              "a": "or گزینهٔ دیگری را معرفی می‌کند؛ صدای گوشی دلیل قانون است.",
+              "c": "so نتیجه را معرفی می‌کند؛ ایجاد صدا در اینجا دلیل خاموش کردن گوشی است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "connectors-basic"
+        },
+        {
+          "id": "en.a2.school-rules.g3",
+          "exercise": {
+            "id": "en.a2.school-rules.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان الزام با have to"
+            },
+            "stimulus": "Do I have ___ my phone in my bag?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to leave",
+              "b": "leave",
+              "c": "left"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do I have to leave my phone in my bag?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ الزام گذاشتن گوشی در کیف، از Do I have to leave استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "در have leave، واژهٔ to از ساختار have to جا افتاده است.",
+              "c": "left شکل گذشته و شکل سوم leave است؛ برای پرسیدن دربارهٔ الزام از have to leave استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
         }
       ],
       "generation": "llm",
@@ -422,28 +527,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "کامل کردن جمله دربارهٔ کاری که در گذشته در جریان بود"
+              "fa": "فهمیدن پرسش عمر دربارهٔ تماس‌گیرنده"
             },
-            "stimulus": "___?",
+            "stimulus": "Lina: I was cooking when the phone rang.\nOmar: Who called?",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را از گفت‌وگو انتخاب کنید که جمله را کامل می‌کند."
+              "fr": "What does Omar ask when Lina says the phone rang?",
+              "fa": "وقتی لینا می‌گوید تلفن زنگ زد، عمر چه می‌پرسد؟"
             },
             "options": {
-              "a": "Who called",
-              "b": "after work",
-              "c": "in the evening"
+              "a": "Who called?",
+              "b": "Where were you?",
+              "c": "When did you leave?"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "?",
+            "evidence": "Who called?",
             "feedback": {
-              "fa": "لینا دربارهٔ کاری حرف می‌زند که خودش در گذشته مشغول انجامش بود."
+              "fa": "عمر با Who called? می‌پرسد چه کسی تماس گرفت."
             },
             "distractorFeedback": {
-              "b": "این عبارت در جملهٔ گفت‌وگو نیامده است.",
-              "c": "این عبارت در جملهٔ گفت‌وگو نیامده است."
+              "b": "عمر دربارهٔ هویت تماس‌گیرنده می‌پرسد؛ مکان لینا موضوع پرسش نیست.",
+              "c": "عمر می‌پرسد چه کسی تماس گرفت؛ زمان بیرون رفتن لینا را نمی‌پرسد."
             }
           }
         },
@@ -462,10 +567,115 @@
               "phone"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.a-busy-morning.g1",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "was با I در گذشتهٔ استمراری"
+            },
+            "stimulus": "I ___ cooking when the phone rang.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "was",
+              "c": "were"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I was cooking when the phone rang.",
+            "feedback": {
+              "fa": "در گذشتهٔ استمراری با I از was و شکل ing استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "am زمان حال است و برای کار در حال انجام در گذشته از was استفاده می‌کنیم.",
+              "c": "در این جملهٔ خبریِ گذشته، با I از was استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.a2.a-busy-morning.g2",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل ing در گذشتهٔ استمراری"
+            },
+            "stimulus": "I was ___ to my sister when I saw her keys.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "talking",
+              "b": "talk",
+              "c": "talked"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I was talking to my sister when I saw her keys.",
+            "feedback": {
+              "fa": "در گذشتهٔ استمراری بعد از was شکل ing فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در گذشتهٔ استمراری بعد از was شکل سادهٔ talk نمی‌آید.",
+              "c": "talked شکل گذشتهٔ ساده است و بعد از was در این ساختار شکل ing می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.a2.a-busy-morning.g3",
+          "exercise": {
+            "id": "en.a2.a-busy-morning.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ cooking when the phone rang?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Did you were",
+              "b": "Were cook",
+              "c": "Were you"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Were you cooking when the phone rang?",
+            "feedback": {
+              "fa": "در پرسش گذشتهٔ استمراری، Were پیش از you و cooking پس از آن می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در پرسش با were از did استفاده نمی‌کنیم؛ خود were پیش از فاعل می‌آید.",
+              "b": "پس از Were باید فاعل you و سپس شکل ing فعل بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
         }
       ],
       "generation": "llm",
@@ -479,7 +689,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای کاری که در گذشته در جریان بود، از was و فعل با پسوند -ing استفاده کنید، مثل was cooking یا was talking. اتفاقی را که در همان زمان افتاد با گذشتهٔ ساده بیان کنید، مثل rang یا saw.",
+          "tipFa": "برای کاری که در گذشته در جریان بود، از was یا were و شکل ing فعل استفاده می‌کنیم؛ رویدادی که در همان زمان اتفاق افتاد می‌تواند به گذشتهٔ ساده بیاید.",
           "examplesFr": [
             "I was cooking when the phone rang.",
             "I was talking to her when I saw her keys on the kitchen table."

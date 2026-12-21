@@ -154,7 +154,8 @@
               "b": "مدیر سطل‌ها را جابه‌جا نکرده است.",
               "c": "گفت‌وگو نمی‌گوید کامیون هر روز آمده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l1.q2",
@@ -187,7 +188,8 @@
               "b": "سطل شیشه در جمله کندتر پر می‌شود.",
               "c": "گفت‌وگو از سطل غذا نام نمی‌برد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l1.q3",
@@ -220,7 +222,8 @@
               "b": "او نگفته که شیشه‌ها را جمع می‌کند.",
               "c": "تماس با همهٔ مستأجرها در گفت‌وگو مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l1.q4",
@@ -245,7 +248,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If we ___ the boxes, we will make room for more paper.",
+            "evidence": "If we flatten the boxes, we will make room for more paper.",
             "feedback": {
               "fa": "پس از if از حال ساده استفاده شده است."
             },
@@ -253,7 +256,9 @@
               "b": "فاعل جمله we است؛ بنابراین فعل سادهٔ flatten می‌آید، نه flattens.",
               "c": "در شرط محتمل، بعد از if از will استفاده نمی‌کنیم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "first-conditional"
         },
         {
           "id": "en.b1.u17.l1.q5",
@@ -277,6 +282,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u17.l1.g1",
+          "exercise": {
+            "id": "en.b1.u17.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای مقایسهٔ سرعت دو ظرف، شکل تفضیلی faster را پیش از than می‌آوریم."
+            },
+            "stimulus": "The paper bin fills up ___ than the glass bin.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "fastest",
+              "b": "faster",
+              "c": "more faster"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The paper bin fills up faster than the glass bin.",
+            "feedback": {
+              "fa": "برای مقایسهٔ سرعت دو ظرف، شکل تفضیلی faster را پیش از than می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "fastest شکل عالی است؛ برای مقایسهٔ سرعت پر شدن دو سطل از faster than استفاده می‌کنیم.",
+              "c": "faster خودش تفضیلی است و پیش از آن more نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-full"
+        },
+        {
+          "id": "en.b1.u17.l1.g2",
+          "exercise": {
+            "id": "en.b1.u17.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "با اسم جمعِ قابل‌شمارش boxes از too many استفاده می‌کنیم."
+            },
+            "stimulus": "There are ___ boxes in the paper bin.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "too much",
+              "b": "so much",
+              "c": "too many"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There are too many boxes in the paper bin.",
+            "feedback": {
+              "fa": "با اسم جمعِ قابل‌شمارش boxes از too many استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "too much با اسم غیرقابل‌شمارش می‌آید، اما boxes جمعِ قابل‌شمارش است.",
+              "b": "so much برای اسم غیرقابل‌شمارش است؛ برای boxes از many استفاده می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
+        },
+        {
+          "id": "en.b1.u17.l1.g3",
+          "exercise": {
+            "id": "en.b1.u17.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if شرط واقعی آینده، فعل در حال ساده می‌آید."
+            },
+            "stimulus": "If the manager ___, we will have more space.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "agrees",
+              "b": "will agree",
+              "c": "agreeing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "If the manager agrees, we will have more space.",
+            "feedback": {
+              "fa": "در بند if شرط واقعی آینده، فعل در حال ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در این شرط، will در بند نتیجه می‌آید و بند if با حال ساده ساخته می‌شود.",
+              "c": "agreeing به‌تنهایی فعل صرف‌شدهٔ بند if نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-conditional"
         }
       ],
       "generation": "llm",
@@ -293,10 +403,10 @@
       "grammarTips": [
         {
           "noteId": "comparatives-superlatives-full",
-          "tipFa": "برای مقایسهٔ دو مورد از صفت تفضیلی و than استفاده کنید. برای صفت‌های کوتاه معمولاً er می‌آید، اما شکل‌هایی مثل more useful هم داریم.",
+          "tipFa": "برای مقایسه از شکل تفضیلی و than استفاده کنید. faster در مثال اول قید است و سرعت پر شدن سطل را مقایسه می‌کند؛ larger صفت تفضیلی است.",
           "examplesFr": [
             "The paper bin fills up faster than the glass bin.",
-            "The problem is worse than last month."
+            "We need a larger bin than the one we have."
           ]
         },
         {
@@ -318,7 +428,7 @@
       ],
       "resourceTags": [
         "environment",
-        "b1"
+        "recycling"
       ],
       "study": {
         "canDoFr": [
@@ -358,7 +468,7 @@
           "correctOptionId": "a"
         }
       },
-      "usageNoteFa": "برای مقایسه، صفت تفضیلی را با than به معیار مقایسه وصل کنید: faster than the glass bin. برای اسم جمعِ قابل‌شمارش از too many و برای اسم غیرقابل‌شمارش از too much استفاده کنید. در شرط محتمل، بعد از if زمان حال ساده می‌آید، حتی اگر نتیجه با will باشد؛ فارسی‌زبان‌ها گاهی به‌اشتباه will را هم بعد از if می‌آورند.",
+      "usageNoteFa": "برای مقایسه، صفت یا قید تفضیلی را با than به معیار مقایسه وصل کنید: faster than the glass bin. برای اسم جمعِ قابل‌شمارش از too many و برای اسم غیرقابل‌شمارش از too much استفاده کنید. در شرط محتمل، بعد از if زمان حال ساده می‌آید، حتی اگر نتیجه با will باشد؛ فارسی‌زبان‌ها گاهی به‌اشتباه will را هم بعد از if می‌آورند.",
       "objectiveFr": "Explain why an apartment recycling area is difficult to use and agree on practical changes.",
       "titleFr": "A Better Recycling Setup",
       "targetLanguage": "en"
@@ -517,7 +627,8 @@
               "b": "تعطیل بودن موزه در گفت‌وگو مطرح نشده است.",
               "c": "گفت‌وگو نمی‌گوید قطار برای تمام روز متوقف شده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l2.q2",
@@ -531,8 +642,8 @@
             },
             "stimulus": "Jordan: The weather forecast says light rain after three, so we have time.",
             "prompt": {
-              "fr": "What makes Priya think they can ride before the rain?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What makes Jordan think they have time to ride before the rain?",
+              "fa": "چرا جردن فکر می‌کند تا پیش از باران برای دوچرخه‌سواری وقت دارند؟"
             },
             "options": {
               "a": "The forecast says rain will come after three.",
@@ -550,7 +661,8 @@
               "b": "رانندهٔ اتوبوس چنین پیشنهادی نداده است.",
               "c": "موزه کنار ایستگاه نیست؛ مسیرش را بررسی می‌کنند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l2.q3",
@@ -562,7 +674,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Priya: The map shows a quieter street with a bike lane for most of the trip.",
+            "stimulus": "Priya: The map shows a quieter street with a bike lane for most of the trip.\n\nJordan: Let us rent the bikes. We will take the quiet route and return them near the museum.",
             "prompt": {
               "fr": "Which route do they choose?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -575,7 +687,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The map shows a quieter street with a bike lane for most of the trip.",
+            "evidence": "We will take the quiet route and return them near the museum.",
             "feedback": {
               "fa": "نقشه خیابان خلوت‌تری را با مسیر دوچرخه در بیشتر راه نشان می‌دهد."
             },
@@ -583,7 +695,8 @@
               "b": "آن‌ها نمی‌خواهند کنار ترافیک تند دوچرخه‌سواری کنند.",
               "c": "در پایان تصمیم می‌گیرند دوچرخه کرایه کنند، نه قطار."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u17.l2.q4",
@@ -608,7 +721,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If we ___ now, we will reach the museum before the rain.",
+            "evidence": "If we leave now, we will reach the museum before the rain.",
             "feedback": {
               "fa": "پس از if فعل حال سادهٔ leave می‌آید."
             },
@@ -616,7 +729,9 @@
               "b": "در شرط محتمل، بعد از if از will استفاده نمی‌کنیم.",
               "c": "فاعل جمله we است؛ بنابراین فعل سادهٔ leave می‌آید، نه leaves."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "first-conditional"
         },
         {
           "id": "en.b1.u17.l2.q5",
@@ -640,6 +755,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u17.l2.g1",
+          "exercise": {
+            "id": "en.b1.u17.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پس از صفت تفضیلی، مورد دوم مقایسه با than معرفی می‌شود."
+            },
+            "stimulus": "The rental station is closer ___ the train station.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "that",
+              "b": "than",
+              "c": "as"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The rental station is closer than the train station.",
+            "feedback": {
+              "fa": "پس از صفت تفضیلی، مورد دوم مقایسه با than معرفی می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "that معیار مقایسه را پس از closer معرفی نمی‌کند.",
+              "c": "as در مقایسهٔ برابری به کار می‌رود؛ بعد از closer به than نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-full"
+        },
+        {
+          "id": "en.b1.u17.l2.g2",
+          "exercise": {
+            "id": "en.b1.u17.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "با اسم غیرقابل‌شمارش traffic برای بیان مقدار بیش از حد از too much استفاده می‌کنیم."
+            },
+            "stimulus": "There is ___ traffic on this road today.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "too many",
+              "b": "many",
+              "c": "too much"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There is too much traffic on this road today.",
+            "feedback": {
+              "fa": "با اسم غیرقابل‌شمارش traffic برای بیان مقدار بیش از حد از too much استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "too many با اسم جمعِ قابل‌شمارش می‌آید، اما traffic غیرقابل‌شمارش است.",
+              "b": "many برای تعداد است، ولی مقدار traffic را با much بیان می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantifiers"
+        },
+        {
+          "id": "en.b1.u17.l2.g3",
+          "exercise": {
+            "id": "en.b1.u17.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در بند if برای شرط محتمل، فعل را در حال ساده می‌آوریم."
+            },
+            "stimulus": "If the rain ___ off, we can ride to the museum.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "holds",
+              "b": "will hold",
+              "c": "holding"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "If the rain holds off, we can ride to the museum.",
+            "feedback": {
+              "fa": "در بند if برای شرط محتمل، فعل را در حال ساده می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "در این شرط مربوط به باران، پس از if شکل حال سادهٔ holds می‌آید.",
+              "c": "holding به‌تنهایی فعل صرف‌شدهٔ بند if نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "first-conditional"
         }
       ],
       "generation": "llm",
@@ -681,7 +901,7 @@
       ],
       "resourceTags": [
         "environment",
-        "b1"
+        "cycling"
       ],
       "study": {
         "canDoFr": [
@@ -721,7 +941,7 @@
         }
       },
       "usageNoteFa": "در مقایسه، از صفت تفضیلی همراه than استفاده کنید: faster than the bus. برای مقدار زیادِ اسم جمعِ قابل‌شمارش بگویید too many cars؛ برای اسم غیرقابل‌شمارش too much traffic. در شرط محتمل، پس از if حال ساده می‌آید و نتیجه با will یا can بیان می‌شود. پس از if، will نگذارید.",
-      "objectiveFr": "Compare public transport and cycling after a traffic delay and choose a reliable commute plan.",
+      "objectiveFr": "Compare travel options after a traffic delay and choose a bike route to the museum.",
       "titleFr": "A Faster Trip Across Town",
       "targetLanguage": "en"
     }

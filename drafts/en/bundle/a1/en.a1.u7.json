@@ -89,7 +89,7 @@
             "objective": {
               "fa": "فهمیدن قیمت سیب"
             },
-            "stimulus": "Maya: How much is this apple?\nSam: It is one dollar.",
+            "stimulus": "Maya: How much is this apple?\nSam: It is one dollar. We have lots of apples.\nSam: There are lots of bananas. These bananas are two dollars.\nSam: That is three dollars, please.",
             "prompt": {
               "fr": "How much is the apple?",
               "fa": "سیب چند است؟"
@@ -120,12 +120,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه در جملهٔ فروشنده از چه چیزی به مقدار زیاد گفته می‌شود"
+              "fa": "فهمیدن اینکه سَم در این پاسخ چه کالایی را زیاد دارد"
             },
             "stimulus": "Sam: It is one dollar. We have lots of apples.",
             "prompt": {
-              "fr": "What does Sam have lots of?",
-              "fa": "فروشنده در جمله‌ای که می‌گوید از چیزی زیاد دارند، به چه کالایی اشاره می‌کند؟"
+              "fr": "What does Sam say they have lots of in this reply?",
+              "fa": "سَم در این پاسخ می‌گوید چه چیزی زیاد دارند؟"
             },
             "options": {
               "a": "Bags",
@@ -140,8 +140,8 @@
               "fa": "فروشنده می‌گوید سیب زیاد دارند."
             },
             "distractorFeedback": {
-              "a": "در این جمله از کیسه‌ها نامی برده نشده است.",
-              "c": "در این جمله از موزها نامی برده نشده است."
+              "a": "در این پاسخ «apples» یعنی سیب، نه «bags» به معنی کیسه.",
+              "c": "سَم در این پاسخ «lots of apples» می‌گوید؛ «bananas» یعنی موز."
             }
           }
         },
@@ -168,7 +168,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "How ___ bananas are there?",
+            "evidence": "How many bananas are there?",
             "feedback": {
               "fa": "برای پرسیدن تعداد موزهای قابل‌شمارش از «How many» استفاده می‌کنیم."
             },
@@ -176,7 +176,9 @@
               "a": "«Much» برای اسم‌های غیرقابل‌شمارش به‌کار می‌رود؛ موزها قابل‌شمارش‌اند.",
               "b": "«A lot» به‌تنهایی در این پرسش نمی‌آید؛ عبارت پرسشی درست «How many» است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "much-many-a-lot-of"
         },
         {
           "id": "en.a1.shopping-basics.q4",
@@ -195,6 +197,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.shopping-basics.g1",
+          "exercise": {
+            "id": "en.a1.shopping-basics.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اشاره: this و that"
+            },
+            "stimulus": "___ bananas are two dollars.",
+            "prompt": {
+              "fr": "Point to several bananas near you. Fill in the blank.",
+              "fa": "به چند موز نزدیک خود اشاره کنید. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "These",
+              "b": "This",
+              "c": "That"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "These bananas are two dollars.",
+            "feedback": {
+              "fa": "برای اشاره به چند موز نزدیک از «These» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«This» برای یک چیز نزدیک است.",
+              "c": "«That» برای یک چیز دور است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "this-that"
+        },
+        {
+          "id": "en.a1.shopping-basics.g2",
+          "exercise": {
+            "id": "en.a1.shopping-basics.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جمع بستن اسم با s"
+            },
+            "stimulus": "We have two ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "apple",
+              "b": "apples",
+              "c": "apple's"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We have two apples.",
+            "feedback": {
+              "fa": "برای جمع بستن «apple» بعد از عدد دو، «s» اضافه می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "بعد از «two» باید اسم جمع به کار ببریم.",
+              "c": "برای جمع «apple» فقط «s» می‌افزاییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "plural-s"
+        },
+        {
+          "id": "en.a1.shopping-basics.g3",
+          "exercise": {
+            "id": "en.a1.shopping-basics.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن مقدار و تعداد با much، many و a lot of"
+            },
+            "stimulus": "We have ___ apples.",
+            "prompt": {
+              "fr": "Say you have a large number of apples.",
+              "fa": "بگویید سیب زیادی دارید."
+            },
+            "options": {
+              "a": "much",
+              "b": "a lot",
+              "c": "lots of"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We have lots of apples.",
+            "feedback": {
+              "fa": "برای گفتن اینکه سیب زیادی داریم از «lots of» پیش از «apples» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«much» با اسم غیرقابل‌شمارش می‌آید.",
+              "b": "قبل از اسم بعد از «a lot» به «of» نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "much-many-a-lot-of"
         }
       ],
       "generation": "llm",
@@ -218,7 +325,7 @@
           "noteId": "this-that"
         },
         {
-          "tipFa": "برای پرسیدن تعداد اسم‌های قابل‌شمارشِ جمع از «How many» استفاده کنید. برای بیان مقدار زیاد می‌توان گفت «lots of».",
+          "tipFa": "برای پرسیدن تعداد از «How many» و اسم قابل‌شمارش جمع استفاده کنید؛ «lots of» پیش از اسم یعنی «تعداد یا مقدار زیاد».",
           "examplesFr": [
             "How many bananas are there?",
             "We have lots of apples."
@@ -356,7 +463,7 @@
             "objective": {
               "fa": "فهمیدن قیمت پیراهن"
             },
-            "stimulus": "Ava: How much is this shirt?\nLeo: It is twenty dollars.",
+            "stimulus": "Ava: Excuse me. How much is this shirt?\nLeo: It is twenty dollars.\nLeo: There are three hats. This hat is five dollars.\nLeo: That is thirty-five dollars, please.",
             "prompt": {
               "fr": "How much is the shirt?",
               "fa": "پیراهن چند است؟"
@@ -389,7 +496,7 @@
             "objective": {
               "fa": "فهمیدن تعداد کلاه‌ها"
             },
-            "stimulus": "Ava: I like it. How many hats are there?\nLeo: There are three hats.",
+            "stimulus": "Ava: I like it. How many hats are there?\nLeo: There are three hats. This hat is five dollars.",
             "prompt": {
               "fr": "How many hats are there?",
               "fa": "چند تا کلاه هست؟"
@@ -422,10 +529,10 @@
             "objective": {
               "fa": "انتخاب شکل درست برای اشاره به چند کلاه"
             },
-            "stimulus": "this shirt and ___ hats, please.",
+            "stimulus": "I would like this shirt and ___ hats, please.",
             "prompt": {
-              "fr": "Choose the correct word.",
-              "fa": "واژهٔ درست را انتخاب کنید."
+              "fr": "Point to several hats near you. Fill in the blank.",
+              "fa": "به چند کلاه نزدیک خود اشاره کنید. جای خالی را پر کنید."
             },
             "options": {
               "a": "these",
@@ -435,7 +542,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "this shirt and",
+            "evidence": "I would like this shirt and these hats, please.",
             "feedback": {
               "fa": "برای اشاره به چند چیز نزدیک از «these» استفاده می‌کنیم."
             },
@@ -443,7 +550,9 @@
               "c": "«That» برای یک چیزِ دور و مفرد است؛ «hats» جمع است.",
               "b": "«This» برای یک چیز مفرد است؛ «hats» جمع است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "this-that"
         },
         {
           "id": "en.a1.shopping-choices.q4",
@@ -462,6 +571,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.shopping-choices.g1",
+          "exercise": {
+            "id": "en.a1.shopping-choices.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اشاره: this و that"
+            },
+            "stimulus": "___ shirt is small.",
+            "prompt": {
+              "fr": "Point to one shirt near you. Fill in the blank.",
+              "fa": "به یک پیراهن نزدیک خود اشاره کنید. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "This",
+              "b": "These",
+              "c": "Those"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "This shirt is small.",
+            "feedback": {
+              "fa": "برای اشاره به یک پیراهن نزدیک از «This» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«These» برای چند چیز نزدیک است.",
+              "c": "«Those» برای چند چیز دور است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "this-that"
+        },
+        {
+          "id": "en.a1.shopping-choices.g2",
+          "exercise": {
+            "id": "en.a1.shopping-choices.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جمع بستن اسم با s"
+            },
+            "stimulus": "There are three ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "hat",
+              "b": "hats",
+              "c": "hat's"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "There are three hats.",
+            "feedback": {
+              "fa": "شکل جمع «hat» با اضافه کردن «s» ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "بعد از «three» اسم قابل‌شمارش باید جمع باشد.",
+              "c": "برای جمع «hat» فقط «s» اضافه می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "plural-s"
+        },
+        {
+          "id": "en.a1.shopping-choices.g3",
+          "exercise": {
+            "id": "en.a1.shopping-choices.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن مقدار و تعداد با much، many و a lot of"
+            },
+            "stimulus": "How ___ hats are there?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "much",
+              "b": "lots of",
+              "c": "many"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "How many hats are there?",
+            "feedback": {
+              "fa": "برای پرسیدن تعداد کلاه‌ها از «How many» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«much» برای مقدار اسم غیرقابل‌شمارش است.",
+              "b": "برای پرسیدن تعداد بعد از «How» از «many» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "much-many-a-lot-of"
         }
       ],
       "generation": "llm",
@@ -477,15 +691,15 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای اشاره به یک کالای نزدیک می‌گوییم «this shirt» و برای چند کالا «these hats».",
+          "tipFa": "برای اشاره به یک کالای نزدیک می‌گوییم «this shirt» و برای چند کالای نزدیک می‌گوییم «these hats».",
           "examplesFr": [
             "This shirt is small.",
-            "These hats are nice."
+            "I would like these hats, please."
           ],
           "noteId": "this-that"
         },
         {
-          "tipFa": "«How many» برای پرسیدن تعداد اسم‌های قابل‌شمارش به‌کار می‌رود و «lots of» یعنی مقدار زیادی.",
+          "tipFa": "برای پرسیدن تعداد از «How many» و اسم قابل‌شمارش جمع استفاده کنید؛ «lots of shirts» یعنی تعداد زیادی پیراهن.",
           "examplesFr": [
             "How many hats are there?",
             "We have lots of shirts."

@@ -127,8 +127,8 @@
             },
             "stimulus": "Luis: Sure. We used to wait by the bakery. That stop moved last spring.\nNora: Did people use to catch the bus on this side of the square?",
             "prompt": {
-              "fr": "Where did Nora and Luis use to wait for the bus?",
-              "fa": "نورا و لوئیس قبلاً کجا منتظر اتوبوس می‌ماندند؟"
+              "fr": "Where does Luis say they used to wait for the bus?",
+              "fa": "لوئیس می‌گوید قبلاً کجا منتظر اتوبوس می‌ماندند؟"
             },
             "options": {
               "a": "By the bakery",
@@ -140,11 +140,11 @@
             ],
             "evidence": "We used to wait by the bakery",
             "feedback": {
-              "fa": "آن‌ها قبلاً کنار نانوایی منتظر اتوبوس می‌ماندند."
+              "fa": "لوئیس با used to wait می‌گوید که قبلاً کنار نانوایی منتظر اتوبوس می‌ماندند."
             },
             "distractorFeedback": {
-              "b": "ایستگاه اتوبوس در این بخش مطرح نشده است.",
-              "c": "بازار در این بخش مطرح نشده است."
+              "b": "کتابخانه مقصد نوراست؛ لوئیس نانوایی را محل انتظار قبلی معرفی می‌کند.",
+              "c": "ایستگاه قدیمی کنار فواره بود؛ لوئیس می‌گوید کنار نانوایی منتظر می‌ماندند."
             }
           }
         },
@@ -204,13 +204,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "We ___ wait by the bakery.",
+            "evidence": "We used to wait by the bakery.",
             "feedback": {
-              "fa": "عبارت درست برای عادت گذشته used to است و بعد از آن فعل ساده می‌آید."
+              "fa": "used to و شکل سادهٔ wait عادت گذشته را بیان می‌کند."
             },
             "distractorFeedback": {
-              "b": "در جملهٔ مثبت دربارهٔ عادت گذشته، use to درست نیست؛ شکل درست used to است.",
-              "c": "این ساختار معنی عادت داشتن به چیزی را می‌دهد و با جملهٔ گذشتهٔ این گفت‌وگو جور نیست."
+              "b": "در جملهٔ خبریِ مثبت، شکل کامل used to به کار می‌رود.",
+              "c": "are used to یعنی «عادت دارند» و برای فعالیت پس از آن waiting می‌آید."
             }
           }
         },
@@ -230,8 +230,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -267,6 +267,111 @@
               "c": "فواره محل توقف اتوبوس قدیمی بود، نه محل کتابخانه."
             }
           }
+        },
+        {
+          "id": "en.a2.u20.l1.g1",
+          "exercise": {
+            "id": "en.a2.u20.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "We used to ___ by the bakery.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "wait",
+              "b": "waited",
+              "c": "waiting"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We used to wait by the bakery.",
+            "feedback": {
+              "fa": "برای عادتِ منتظر ماندن کنار نانوایی، در ساختار «used to» شکل سادهٔ «wait» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«waited» شکل گذشته است؛ در این جمله «used to» با شکل سادهٔ «wait» می‌آید.",
+              "c": "«waiting» شکل ing است؛ در این جمله «used to» به شکل سادهٔ «wait» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to"
+        },
+        {
+          "id": "en.a2.u20.l1.g2",
+          "exercise": {
+            "id": "en.a2.u20.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل باقاعده"
+            },
+            "stimulus": "The bakery ___ last year.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "closes",
+              "b": "close",
+              "c": "closed"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The bakery closed last year.",
+            "feedback": {
+              "fa": "last year زمان گذشته را مشخص می‌کند و close با افزودن d به closed تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "closes حال ساده است؛ نانوایی پارسال تعطیل شد.",
+              "b": "close شکل ساده است؛ چون به e ختم می‌شود برای ساختن گذشته فقط d می‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-regular"
+        },
+        {
+          "id": "en.a2.u20.l1.g3",
+          "exercise": {
+            "id": "en.a2.u20.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختار did … use to"
+            },
+            "stimulus": "Did people ___ catch the bus here?",
+            "prompt": {
+              "fr": "Complete the question using the standard written form after did.",
+              "fa": "پرسش را با شکل نوشتاری معیار بعد از did کامل کنید."
+            },
+            "options": {
+              "a": "use",
+              "b": "use to",
+              "c": "used to"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Did people use to catch the bus here?",
+            "feedback": {
+              "fa": "در پرسش دربارهٔ محل قبلی سوار شدن، بعد از did از use to catch استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "use به‌تنهایی ناقص است؛ پیش از catch باید to بیاید.",
+              "c": "did زمان گذشته را نشان می‌دهد؛ در این الگوی پرسشی از use بدون d استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to"
         }
       ],
       "generation": "llm",
@@ -290,17 +395,18 @@
           "noteId": "used-to"
         },
         {
-          "tipFa": "برای رویداد تمام‌شده در زمان گذشته از گذشتهٔ ساده استفاده کنید؛ در فعل‌های باقاعده معمولاً ed می‌آید. برای واقعیت کنونی، حال ساده را به کار ببرید.",
+          "tipFa": "برای رویداد تمام‌شده از گذشتهٔ ساده استفاده می‌کنیم؛ به close فقط d و به change هم فقط d اضافه می‌شود چون به e ختم می‌شوند.",
           "examplesFr": [
             "The bakery closed last year.",
-            "Now it comes every twenty minutes."
+            "The street is one-way, so the route changed."
           ],
           "noteId": "past-simple-regular"
         }
       ],
       "resourceTags": [
-        "then",
-        "a2"
+        "transport",
+        "directions",
+        "past-habits"
       ],
       "study": {
         "canDoFr": [
@@ -483,7 +589,7 @@
               "fa": "آن‌ها قبلاً کنار پل چوبی مسیر را شروع می‌کردند."
             },
             "distractorFeedback": {
-              "b": "ورودی به سمت شمال منتقل شده است و محل شروع قبلی نبوده است.",
+              "b": "ضلع شمالی محل ورودی جدید است؛ آرمان می‌گوید قبلاً از کنار پل چوبی راه می‌افتادند.",
               "c": "پدر کنار نقشه است؛ گفت‌وگو نمی‌گوید آن‌ها قبلاً از آنجا شروع می‌کردند."
             }
           }
@@ -496,7 +602,7 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن دلیل بسته بودن ورودی قدیمی"
+              "fa": "تشخیص محل ورودی جدید"
             },
             "stimulus": "Mina: The sign says the bridge is open again, so why is the old entrance closed?\nArman: They repaired the bridge last month, and the entrance moved to the north side.",
             "prompt": {
@@ -513,10 +619,10 @@
             ],
             "evidence": "the entrance moved to the north side",
             "feedback": {
-              "fa": "ورودی جدید به سمت شمال منتقل شده است."
+              "fa": "ورودی جدید در ضلع شمالی پارک است."
             },
             "distractorFeedback": {
-              "b": "مسیر کنار رودخانه راه قدیمی آن‌ها بود، نه محل ورودی جدید.",
+              "b": "مسیر کنار رودخانه راه قدیمی آن‌ها بود؛ آرمان می‌گوید ورودی تازه در ضلع شمالی قرار دارد.",
               "c": "ورودی قدیمی اکنون بسته است."
             }
           }
@@ -544,13 +650,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "We ___ take that path every spring.",
+            "evidence": "We used to take that path every spring.",
             "feedback": {
-              "fa": "used to عادت تکراری گذشته را نشان می‌دهد و پس از آن فعل ساده می‌آید."
+              "fa": "used to و شکل سادهٔ take نشان می‌دهد آن‌ها قبلاً هر بهار از آن مسیر می‌رفتند."
             },
             "distractorFeedback": {
-              "b": "در جملهٔ مثبت گذشته باید used to بیاید.",
-              "c": "این گزینه دربارهٔ عادت داشتن است و معنی عادت گذشته‌ای را که اکنون تغییر کرده نمی‌دهد."
+              "b": "در جملهٔ خبریِ مثبت برای عادت گذشته از used to استفاده می‌کنیم.",
+              "c": "are used to یعنی «عادت دارند» و پس از آن برای این فعالیت taking می‌آید."
             }
           }
         },
@@ -567,8 +673,8 @@
               "uses"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -580,30 +686,135 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن راه‌حل برای رسیدن به پدر"
+              "fa": "فهمیدن توضیح پدر دربارهٔ مسیر بعد از پیچ اول"
             },
             "stimulus": "Mina: I brought the picnic basket, but the new path looks steep.\nArman: Dad uses this entrance now. He says the path is easier after the first turn.\nMina: I see him by the map. He used to bring a paper map, but now he checks the park map online.",
             "prompt": {
-              "fr": "What helps Mina feel sure about the new path?",
-              "fa": "چه چیزی به مینا اطمینان می‌دهد که از مسیر جدید برود؟"
+              "fr": "What does Dad say about the new path after the first turn?",
+              "fa": "پدر دربارهٔ مسیر جدید بعد از اولین پیچ چه می‌گوید؟"
             },
             "options": {
-              "a": "Dad says it is easier after the first turn.",
-              "b": "The old entrance is open again.",
-              "c": "The new path is flat from the start."
+              "a": "It gets easier.",
+              "b": "It goes back to the old entrance.",
+              "c": "It gets steeper."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "He says the path is easier after the first turn.",
             "feedback": {
-              "fa": "پدر می‌گوید مسیر بعد از اولین پیچ آسان‌تر می‌شود."
+              "fa": "پدر می‌گوید مسیر پس از اولین پیچ آسان‌تر می‌شود."
             },
             "distractorFeedback": {
-              "b": "ورودی قدیمی همچنان بسته است و ورودی جدید استفاده می‌شود.",
-              "c": "در گفت‌وگو گفته می‌شود مسیر در ابتدا شیب‌دار به نظر می‌رسد."
+              "b": "ورودی قدیمی بسته است و پدر می‌گوید مسیر جدید بعد از پیچ آسان‌تر می‌شود.",
+              "c": "پدر می‌گوید راه پس از پیچ اول آسان‌تر می‌شود؛ بعدتر هم می‌گوید شیب بعد از تپهٔ اول زیاد نیست."
             }
           }
+        },
+        {
+          "id": "en.a2.u20.l2.g1",
+          "exercise": {
+            "id": "en.a2.u20.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "We used to ___ the path by the river.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "took",
+              "b": "taking",
+              "c": "take"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We used to take the path by the river.",
+            "feedback": {
+              "fa": "برای عادتِ رفتن از مسیر کنار رودخانه، در ساختار «used to» شکل سادهٔ «take» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«took» شکل گذشته است؛ در این جمله «used to» با شکل سادهٔ «take» می‌آید.",
+              "b": "«taking» شکل ing است؛ در این جمله «used to» به شکل سادهٔ «take» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to"
+        },
+        {
+          "id": "en.a2.u20.l2.g2",
+          "exercise": {
+            "id": "en.a2.u20.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ سادهٔ فعل باقاعده"
+            },
+            "stimulus": "They ___ the bridge last month.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "repair",
+              "b": "repaired",
+              "c": "repairs"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "They repaired the bridge last month.",
+            "feedback": {
+              "fa": "last month زمان تمام‌شده است و repair در گذشتهٔ ساده به repaired تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "repair شکل ساده است؛ برای این رویداد گذشته باید ed اضافه کنیم.",
+              "c": "repairs حال سادهٔ سوم‌شخص مفرد است؛ برای رویداد ماه پیش از repaired استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-regular"
+        },
+        {
+          "id": "en.a2.u20.l2.g3",
+          "exercise": {
+            "id": "en.a2.u20.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختار did … use to"
+            },
+            "stimulus": "Did we ___ follow the path by the river?",
+            "prompt": {
+              "fr": "Complete the question using the standard written form after did.",
+              "fa": "پرسش را با شکل نوشتاری معیار بعد از did کامل کنید."
+            },
+            "options": {
+              "a": "use to",
+              "b": "used to",
+              "c": "use"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Did we use to follow the path by the river?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ مسیر همیشگی در گذشته، از Did we use to follow استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "بعد از did شکل معیار use to است؛ گذشته را خود did نشان می‌دهد.",
+              "c": "use به‌تنهایی کافی نیست؛ پیش از follow واژهٔ to لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "used-to"
         }
       ],
       "generation": "llm",
@@ -627,18 +838,18 @@
           "noteId": "used-to"
         },
         {
-          "tipFa": "برای اتفاق تمام‌شده در گذشته از گذشتهٔ ساده استفاده کنید؛ فعل باقاعده repair با ed می‌آید. برای واقعیت فعلی از حال ساده استفاده کنید.",
+          "tipFa": "برای رویداد تمام‌شده از گذشتهٔ ساده استفاده می‌کنیم؛ repair با ed به repaired تبدیل می‌شود و به move که به e ختم می‌شود فقط d اضافه می‌کنیم.",
           "examplesFr": [
             "They repaired the bridge last month.",
-            "The entrance moved to the north side.",
-            "The bridge is open again."
+            "The entrance moved to the north side."
           ],
           "noteId": "past-simple-regular"
         }
       ],
       "resourceTags": [
-        "then",
-        "a2"
+        "parks",
+        "directions",
+        "past-habits"
       ],
       "study": {
         "canDoFr": [
@@ -667,11 +878,11 @@
             "t5",
             "t6"
           ],
-          "promptFr": "Why is the old entrance closed?",
+          "promptFr": "Where is the new entrance?",
           "options": {
-            "a": "The entrance moved after the bridge was repaired.",
-            "b": "The park closes every spring.",
-            "c": "The picnic basket is too heavy."
+            "a": "On the north side.",
+            "b": "Beside the old trail entrance.",
+            "c": "By the picnic tables."
           },
           "correctOptionId": "a"
         }

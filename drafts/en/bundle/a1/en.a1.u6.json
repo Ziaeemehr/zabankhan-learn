@@ -104,11 +104,11 @@
             ],
             "evidence": "I like rice and chicken.",
             "feedback": {
-              "fa": "بن می‌گوید برنج و مرغ دوست دارد."
+              "fa": "بن برنج و مرغ دوست دارد."
             },
             "distractorFeedback": {
               "a": "سیب و نان در این بخش به‌عنوان غذاهای مورد علاقهٔ بن نیامده‌اند.",
-              "b": "بن شیر را دوست ندارد و دربارهٔ دوست داشتن آب‌میوه هم در این بخش چیزی نمی‌گوید."
+              "b": "بن در این بخش برنج و مرغ را نام می‌برد؛ شیر و آب‌میوه در این بخش نیامده‌اند."
             }
           }
         },
@@ -137,7 +137,7 @@
             ],
             "evidence": "I do not like milk",
             "feedback": {
-              "fa": "بن می‌گوید شیر دوست ندارد."
+              "fa": "بن می‌گوید شیر را دوست ندارد."
             },
             "distractorFeedback": {
               "b": "بن می‌گوید آب‌میوه را دوست دارد.",
@@ -170,7 +170,7 @@
             ],
             "evidence": "We have some tomatoes in the kitchen.",
             "feedback": {
-              "fa": "بن می‌گوید در آشپزخانه کمی گوجه‌فرنگی دارند."
+              "fa": "بن می‌گوید چند گوجه‌فرنگی در آشپزخانه دارند."
             },
             "distractorFeedback": {
               "c": "مرغ در گفت‌وگو به‌عنوان غذایی که بن دوست دارد آمده، اما گفته نشده در آشپزخانه هست.",
@@ -196,6 +196,216 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g1",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "I ___ rice at home.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "eats",
+              "b": "eating",
+              "c": "eat"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I eat rice at home.",
+            "feedback": {
+              "fa": "برای گفتن یک عادت، بعد از «I» در حال ساده «eat» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پسوند «s» در «eats» برای سوم‌شخص مفرد است.",
+              "b": "برای بیان عادت با «I» از شکل پایهٔ فعل در حال ساده استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g2",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی و پرسشی در حال ساده"
+            },
+            "stimulus": "I ___ like milk.",
+            "prompt": {
+              "fr": "Say you do not like milk.",
+              "fa": "بگویید شیر دوست ندارید."
+            },
+            "options": {
+              "a": "do not",
+              "b": "does not",
+              "c": "am not"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I do not like milk.",
+            "feedback": {
+              "fa": "برای منفی کردن «I like»، «do not» را قبل از «like» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«does not» با سوم‌شخص مفرد می‌آید.",
+              "c": "برای منفی کردن «like» در حال ساده با «I» از «do not» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g3",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف تعریف a و an"
+            },
+            "stimulus": "I eat ___ apple every day.",
+            "prompt": {
+              "fr": "Say you eat one whole apple every day.",
+              "fa": "بگویید هر روز یک سیب کامل می‌خورید."
+            },
+            "options": {
+              "a": "a",
+              "b": "an",
+              "c": "some"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I eat an apple every day.",
+            "feedback": {
+              "fa": "پیش از اسم مفرد «apple» که با صدای واکه آغاز می‌شود، «an» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«a» قبل از صدای همخوان می‌آید.",
+              "c": "«some» قبل از «apple» برای اشاره به یک سیب کامل به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "a-an"
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g4",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش"
+            },
+            "stimulus": "There are two ___ on the table.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "apple",
+              "b": "rice",
+              "c": "apples"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There are two apples on the table.",
+            "feedback": {
+              "fa": "«apple» قابل‌شمارش است و بعد از «two» به شکل جمع «apples» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از «two» اسم قابل‌شمارش باید جمع باشد.",
+              "b": "«rice» برای خود برنج اسم غیرقابل‌شمارش است؛ برای شمردن باید واحدی مثل «bowls» بیاوریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g5",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد some و any"
+            },
+            "stimulus": "There is ___ juice in the fridge.",
+            "prompt": {
+              "fr": "Complete the sentence about the juice in the fridge.",
+              "fa": "جمله را دربارهٔ آب‌میوهٔ داخل یخچال کامل کنید."
+            },
+            "options": {
+              "a": "some",
+              "b": "many",
+              "c": "several"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There is some juice in the fridge.",
+            "feedback": {
+              "fa": "برای گفتن اینکه مقداری آب‌میوه هست، در جملهٔ خبری از «some juice» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«many» با اسم قابل‌شمارش جمع می‌آید؛ «juice» در اینجا به خود آب‌میوه اشاره دارد.",
+              "c": "«several» با اسم قابل‌شمارش جمع می‌آید؛ اینجا «juice» به خودِ آب‌میوه اشاره دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "some-any"
+        },
+        {
+          "id": "en.a1.food-and-cafe-favourites.g6",
+          "exercise": {
+            "id": "en.a1.food-and-cafe-favourites.g6",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان وجود با there is و there are"
+            },
+            "stimulus": "There ___ some juice in the fridge.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "are",
+              "b": "is",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "There is some juice in the fridge.",
+            "feedback": {
+              "fa": "برای بیان وجود اسم غیرقابل‌شمارش «juice» از «There is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«are» در این ساختار با اسم جمع می‌آید.",
+              "c": "«am» با «I» می‌آید؛ پیش از «some juice» ساختار بیان وجود «There is» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
         }
       ],
       "generation": "llm",
@@ -221,14 +431,14 @@
           "noteId": "present-simple"
         },
         {
-          "tipFa": "برای منفی کردن جمله با «I»، از «do not» پیش از فعل استفاده کنید.",
+          "tipFa": "برای منفی کردن «I like» در حال ساده، «do not» را پیش از «like» بیاورید.",
           "examplesFr": [
             "I do not like milk."
           ],
           "noteId": "present-simple-neg-questions"
         },
         {
-          "tipFa": "برای پرسیدن دربارهٔ وجود چیزی، در پرسش‌های ساده از «any» استفاده کنید.",
+          "tipFa": "در پرسش خنثی دربارهٔ اینکه چیزی هست یا نه، معمولاً از «any» استفاده می‌کنیم.",
           "examplesFr": [
             "Is there any juice at home?"
           ],
@@ -361,7 +571,7 @@
             "objective": {
               "fa": "فهمیدن اینکه تخم‌مرغ‌ها کجا هستند"
             },
-            "stimulus": "Leo: Yes, we have some eggs in the fridge.",
+            "stimulus": "Leo: Yes, we have some eggs in the fridge.\nLeo: Here are the tomatoes. The pan is on the table.",
             "prompt": {
               "fr": "Where are the eggs?",
               "fa": "تخم‌مرغ‌ها کجا هستند؟"
@@ -392,24 +602,24 @@
             "objective": {
               "fa": "فهمیدن غذایی که مایا امروز دوست ندارد"
             },
-            "stimulus": "Maya: Yes, please. I do not like salad today.",
+            "stimulus": "Maya: Great. I like eggs with rice.\nMaya: Yes, please. I do not like salad today.",
             "prompt": {
-              "fr": "What does Maya not like today?",
-              "fa": "مایا امروز چه چیزی را دوست ندارد؟"
+              "fr": "What does Maya say about salad today?",
+              "fa": "مایا امروز دربارهٔ سالاد چه می‌گوید؟"
             },
             "options": {
-              "a": "Rice",
-              "b": "Salad"
+              "a": "She likes it.",
+              "b": "She does not like it."
             },
             "acceptedOptionIds": [
               "b"
             ],
             "evidence": "I do not like salad today.",
             "feedback": {
-              "fa": "مایا می‌گوید امروز سالاد دوست ندارد."
+              "fa": "مایا می‌گوید امروز سالاد را دوست ندارد."
             },
             "distractorFeedback": {
-              "a": "مایا می‌گوید تخم‌مرغ با برنج دوست دارد؛ سالاد را امروز دوست ندارد."
+              "a": "«Do not like» در حرف مایا منفی است و یعنی «دوست ندارم»."
             }
           }
         },
@@ -425,24 +635,28 @@
             },
             "stimulus": "Do we have ___ eggs?",
             "prompt": {
-              "fr": "Choose the word to complete the question.",
-              "fa": "واژهٔ مناسب را برای کامل کردن پرسش انتخاب کنید."
+              "fr": "Ask if there are eggs. Fill in the blank.",
+              "fa": "بپرسید تخم‌مرغ هست یا نه. جای خالی را پر کنید."
             },
             "options": {
               "a": "any",
-              "b": "some"
+              "b": "much",
+              "c": "an"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Do we have",
+            "evidence": "Do we have any eggs?",
             "feedback": {
-              "fa": "در این پرسش از «any» استفاده شده است."
+              "fa": "در پرسش خنثی دربارهٔ وجود تخم‌مرغ، «any» پیش از اسم جمع «eggs» می‌آید."
             },
             "distractorFeedback": {
-              "b": "برای پرسش دربارهٔ داشتن تخم‌مرغ از «any» استفاده می‌شود."
+              "b": "«much» پیش از اسم غیرقابل‌شمارش می‌آید؛ «eggs» اسم قابل‌شمارش جمع است.",
+              "c": "«an» برای یک تخم‌مرغ است و با شکل مفرد «egg» می‌آید."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "some-any"
         },
         {
           "id": "en.a1.food-prep-at-home.q4",
@@ -462,6 +676,181 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.food-prep-at-home.g1",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "منفی و پرسشی در حال ساده"
+            },
+            "stimulus": "___ we have any eggs?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Do",
+              "b": "Does",
+              "c": "Are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do we have any eggs?",
+            "feedback": {
+              "fa": "در پرسش حال ساده، «Do» را پیش از «we» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«Does» برای سوم‌شخص مفرد است.",
+              "c": "برای پرسیدن دربارهٔ داشتن تخم‌مرغ، «do» را پیش از «we» می‌آوریم؛ «are» با شکل پایهٔ «have» به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
+        },
+        {
+          "id": "en.a1.food-prep-at-home.g2",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم‌های قابل‌شمارش و غیرقابل‌شمارش"
+            },
+            "stimulus": "We have two ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "egg",
+              "b": "eggs",
+              "c": "rice"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We have two eggs.",
+            "feedback": {
+              "fa": "«egg» قابل‌شمارش است و بعد از «two» به شکل جمع «eggs» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "اسم قابل‌شمارش بعد از «two» باید جمع باشد.",
+              "c": "برای شمردن برنج با «two» باید واحدی مثل «bags» بیاوریم؛ نمی‌گوییم «two rice»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
+        },
+        {
+          "id": "en.a1.food-prep-at-home.g3",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد some و any"
+            },
+            "stimulus": "We don't have ___ eggs.",
+            "prompt": {
+              "fr": "Imagine there are no eggs. Complete the sentence.",
+              "fa": "فرض کنید تخم‌مرغ ندارید. جمله را کامل کنید."
+            },
+            "options": {
+              "a": "an",
+              "b": "much",
+              "c": "any"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We don't have any eggs.",
+            "feedback": {
+              "fa": "برای گفتن اینکه هیچ تخم‌مرغی نداریم، در جملهٔ منفی از «any» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«an» با اسم مفرد می‌آید و «eggs» جمع است.",
+              "b": "«much» با اسم غیرقابل‌شمارش می‌آید و «eggs» قابل‌شمارش است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "some-any"
+        },
+        {
+          "id": "en.a1.food-prep-at-home.g4",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان وجود با there is و there are"
+            },
+            "stimulus": "There ___ some eggs in the fridge.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "are",
+              "b": "is",
+              "c": "am"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "There are some eggs in the fridge.",
+            "feedback": {
+              "fa": "برای بیان وجود چند تخم‌مرغ از «There are» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "با «eggs» که جمع است، «There are» می‌آید.",
+              "c": "«am» با «I» می‌آید؛ برای بیان وجود چند تخم‌مرغ از «There are» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a1.food-prep-at-home.g5",
+          "exercise": {
+            "id": "en.a1.food-prep-at-home.g5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ مکان"
+            },
+            "stimulus": "The pan is ___ the table.",
+            "prompt": {
+              "fr": "The pan is on top of the table. Fill in the blank.",
+              "fa": "ماهیتابه روی سطح میز است؛ جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "under",
+              "b": "on",
+              "c": "next to"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The pan is on the table.",
+            "feedback": {
+              "fa": "برای گفتن اینکه ماهیتابه روی سطح میز است از «on» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«under the table» یعنی زیر میز؛ ماهیتابه روی سطح میز است.",
+              "c": "«next to the table» یعنی کنار میز؛ برای روی میز از «on» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
         }
       ],
       "generation": "llm",
@@ -479,14 +868,15 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای پرسیدن دربارهٔ چیزی که دارید، از «Do we have...?» استفاده کنید و در پرسش از «any» کمک بگیرید.",
+          "tipFa": "برای پرسیدن اینکه چیزی داریم یا نه، معمولاً از «any» استفاده می‌کنیم؛ در پیشنهاد دادن می‌توان از «some» استفاده کرد.",
           "examplesFr": [
-            "Do we have any eggs?"
+            "Do we have any eggs?",
+            "Do you want some tomatoes?"
           ],
           "noteId": "some-any"
         },
         {
-          "tipFa": "برای گفتن جای چیزی، از «on» برای روی سطح استفاده کنید.",
+          "tipFa": "«on» یعنی چیزی روی یک سطح قرار دارد.",
           "examplesFr": [
             "The pan is on the table."
           ],

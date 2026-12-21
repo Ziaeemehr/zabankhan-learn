@@ -91,7 +91,7 @@
             },
             "stimulus": "Dr Patel: Hi, Ben. How do you feel today?\nBen: My throat hurts, and I have a cough.",
             "prompt": {
-              "fr": "What hurts?",
+              "fr": "Which part of Ben’s body hurts?",
               "fa": "کجای بدن بن درد می‌کند؟"
             },
             "options": {
@@ -108,7 +108,7 @@
             },
             "distractorFeedback": {
               "a": "بن از گلودرد می‌گوید و حرفی از سردرد نمی‌زند.",
-              "c": "بن می‌گوید گلویش درد می‌کند و حرفی از پا درد نمی‌زند."
+              "c": "بن از گلودرد می‌گوید و حرفی از درد پا نمی‌زند."
             }
           }
         },
@@ -157,8 +157,8 @@
             },
             "stimulus": "You ___ drink plenty of water.",
             "prompt": {
-              "fr": "Complete the advice with the word from the conversation.",
-              "fa": "توصیه را با واژه‌ای از گفت‌وگو کامل کنید."
+              "fr": "Complete the doctor’s advice from the dialogue.",
+              "fa": "توصیهٔ پزشک را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "should not",
@@ -168,13 +168,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "drink plenty of water.",
+            "evidence": "You should drink plenty of water.",
             "feedback": {
-              "fa": "پزشک توصیه می‌کند که بن آب زیاد بخورد."
+              "fa": "پزشک با should و فعل سادهٔ drink توصیه می‌کند بن آب فراوان بنوشد."
             },
             "distractorFeedback": {
-              "a": "پزشک به بن توصیه می‌کند آب زیاد بخورد، نه اینکه از آن پرهیز کند.",
-              "b": "در این جمله do برای تأکید است. پزشک توصیه می‌کند و برای توصیه از should و شکل سادهٔ فعل استفاده می‌کنیم."
+              "a": "should not توصیه به انجام ندادن کار است؛ پزشک به بن می‌گوید آب بنوشد.",
+              "b": "do پیش از drink تأکید می‌سازد؛ در گفت‌وگو پزشک با should توصیه می‌کند."
             }
           }
         },
@@ -192,10 +192,115 @@
               "not"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.at-the-doctor.g1",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "You should ___ plenty of water.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "drinking",
+              "b": "drink",
+              "c": "to drink"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You should drink plenty of water.",
+            "feedback": {
+              "fa": "برای توصیهٔ پزشک دربارهٔ نوشیدن آب، در ساختار «should» شکل سادهٔ «drink» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«drinking» شکل ing است؛ در این جمله «should» به شکل سادهٔ «drink» نیاز دارد.",
+              "c": "«to drink» با to آمده است؛ در این جمله «should» با شکل سادهٔ «drink» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
+        },
+        {
+          "id": "en.a2.at-the-doctor.g2",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جای not در توصیهٔ منفی"
+            },
+            "stimulus": "You ___ football today.",
+            "prompt": {
+              "fr": "Complete the doctor’s advice against playing football.",
+              "fa": "توصیهٔ پزشک را کامل کنید: بن بهتر است فوتبال بازی نکند."
+            },
+            "options": {
+              "a": "should not play",
+              "b": "not should play",
+              "c": "do not should play"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should not play football today.",
+            "feedback": {
+              "fa": "برای توصیه به بازی نکردن، not را میان should و play می‌گذاریم."
+            },
+            "distractorFeedback": {
+              "b": "در not should play، جای not قبل از should اشتباه است.",
+              "c": "برای منفی کردن should به do نیاز نداریم؛ می‌گوییم should not play."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
+        },
+        {
+          "id": "en.a2.at-the-doctor.g3",
+          "exercise": {
+            "id": "en.a2.at-the-doctor.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ at home?",
+            "prompt": {
+              "fr": "Complete the sentence. Ask for advice.",
+              "fa": "جمله را کامل کنید. توصیه بخواهید."
+            },
+            "options": {
+              "a": "Do I should rest",
+              "b": "Should rest I",
+              "c": "Should I rest"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Should I rest at home?",
+            "feedback": {
+              "fa": "برای پرسیدن نظر دربارهٔ استراحت، Should را پیش از I و rest می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "خود should پرسش را می‌سازد و به do نیازی ندارد.",
+              "b": "در Should rest I، جای فعل rest و فاعل I عوض شده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
         }
       ],
       "generation": "llm",
@@ -209,7 +314,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای توصیه، should را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است» است. برای توصیهٔ منفی، should not را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است … نـ» است.",
+          "tipFa": "برای توصیه از should و شکل سادهٔ فعل استفاده می‌کنیم؛ should not play یعنی «بهتر است بازی نکنی».",
           "examplesFr": [
             "You should drink plenty of water.",
             "You should not play football today."
@@ -357,8 +462,8 @@
               "fa": "نینا اسپری مخصوص کودکان را پیشنهاد می‌کند."
             },
             "distractorFeedback": {
-              "a": "نینا اسپری مخصوص کودکان را پیشنهاد می‌کند.",
-              "b": "نینا اسپری پیشنهاد می‌کند و حرفی از چای نمی‌زند."
+              "a": "نینا برای گرفتگی بینی لیلی اسپری مخصوص کودکان پیشنهاد می‌کند؛ توصیه‌ای به مصرف داروی بزرگسالان نمی‌کند.",
+              "b": "پیشنهاد داروساز اسپری است؛ از چای حرفی نمی‌زند."
             }
           }
         },
@@ -403,28 +508,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "انتخاب واژه‌ای که شیوهٔ خواندن برچسب را نشان می‌دهد"
+              "fa": "فهمیدن توصیهٔ داروساز دربارهٔ برچسب"
             },
-            "stimulus": "You should read the label ___.",
+            "stimulus": "Nina: Yes. This spray is for children. You should read the label carefully.",
             "prompt": {
-              "fr": "Complete the advice with the word from the conversation.",
-              "fa": "توصیه را با واژه‌ای از گفت‌وگو کامل کنید."
+              "fr": "What does Nina say Sara should do with the label?",
+              "fa": "نینا می‌گوید سارا بهتر است با برچسب چه کار کند؟"
             },
             "options": {
-              "a": "careful",
-              "b": "carefully",
-              "c": "care"
+              "a": "Read it quickly.",
+              "b": "Read it carefully.",
+              "c": "Take it off."
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "read the label",
+            "evidence": "You should read the label carefully.",
             "feedback": {
-              "fa": "نینا می‌گوید بهتر است سارا برچسب را با دقت بخواند."
+              "fa": "قید carefully یعنی «با دقت»؛ نینا توصیه می‌کند سارا برچسب را با دقت بخواند."
             },
             "distractorFeedback": {
-              "a": "در این جمله باید بگوییم سارا چطور برچسب را بخواند: با دقت.",
-              "c": "اینجا واژه‌ای لازم است که شیوهٔ خواندن را نشان بدهد: با دقت."
+              "a": "quickly یعنی «سریع»؛ نینا از دقت در خواندن حرف می‌زند.",
+              "c": "take it off یعنی «آن را جدا کند»؛ نینا می‌گوید برچسب را بخواند."
             }
           }
         },
@@ -442,10 +547,115 @@
               "for"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.pharmacy-advice.g1",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "You should not ___ her medicine for adults.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "give",
+              "b": "to give",
+              "c": "giving"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You should not give her medicine for adults.",
+            "feedback": {
+              "fa": "برای توصیه دربارهٔ داروی بزرگسالان، در ساختار «should not» شکل سادهٔ «give» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to give» با to آمده است؛ در این جمله «should not» با شکل سادهٔ «give» می‌آید.",
+              "c": "«giving» شکل ing است؛ در این جمله «should not» به شکل سادهٔ «give» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
+        },
+        {
+          "id": "en.a2.pharmacy-advice.g2",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "قید حالت"
+            },
+            "stimulus": "You should read the label ___.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "careful",
+              "b": "care",
+              "c": "carefully"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "You should read the label carefully.",
+            "feedback": {
+              "fa": "«carefully» قید حالت است و می‌گوید برچسب را چطور بخوانیم."
+            },
+            "distractorFeedback": {
+              "a": "«careful» صفت است و اینجا برای توصیف شیوهٔ خواندن به قید نیاز داریم.",
+              "b": "«care» قید حالت نیست و برای توصیف شیوهٔ خواندن از carefully استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-manner"
+        },
+        {
+          "id": "en.a2.pharmacy-advice.g3",
+          "exercise": {
+            "id": "en.a2.pharmacy-advice.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "You should ___ the label carefully.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "reading",
+              "b": "read",
+              "c": "to read"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You should read the label carefully.",
+            "feedback": {
+              "fa": "برای توصیه دربارهٔ خواندن برچسب، در ساختار «should» شکل سادهٔ «read» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«reading» شکل ing است؛ در این جمله «should» به شکل سادهٔ «read» نیاز دارد.",
+              "c": "«to read» با to آمده است؛ در این جمله «should» با شکل سادهٔ «read» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "should"
         }
       ],
       "generation": "llm",
@@ -460,14 +670,14 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای توصیه، should را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است» است. برای توصیهٔ منفی، should not را پیش از شکل سادهٔ فعل بیاورید. معنی آن «بهتر است … نـ» است.",
+          "tipFa": "داروساز با should not و شکل سادهٔ give توصیه می‌کند که سارا به لیلی داروی بزرگسالان ندهد.",
           "examplesFr": [
             "You should not give her medicine for adults."
           ],
           "noteId": "should"
         },
         {
-          "tipFa": "قید حالت نشان می‌دهد کاری چطور انجام می‌شود. در این جمله، «با دقت» شیوهٔ خواندن برچسب را نشان می‌دهد.",
+          "tipFa": "قید حالت carefully یعنی «با دقت» و در این جمله شیوهٔ خواندن برچسب را نشان می‌دهد.",
           "examplesFr": [
             "You should read the label carefully."
           ],

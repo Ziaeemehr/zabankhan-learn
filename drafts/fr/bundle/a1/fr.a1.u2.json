@@ -1,0 +1,742 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a1.cafe",
+      "targetLanguage": "fr",
+      "titleFr": "Au café",
+      "objectiveFr": "Commander une boisson et comprendre le prix.",
+      "turns": [
+        {
+          "id": "c1",
+          "speaker": "Serveuse",
+          "french": "Bonjour, vous désirez ?",
+          "persian": "سلام، چه میل دارید؟"
+        },
+        {
+          "id": "c2",
+          "speaker": "Amir",
+          "french": "Un café, s’il vous plaît.",
+          "persian": "یک قهوه لطفاً."
+        },
+        {
+          "id": "c3",
+          "speaker": "Serveuse",
+          "french": "Un café. Et avec ça ?",
+          "persian": "یک قهوه. چیز دیگری هم میل دارید؟"
+        },
+        {
+          "id": "c4",
+          "speaker": "Amir",
+          "french": "Une eau, merci.",
+          "persian": "یک آب، ممنون."
+        },
+        {
+          "id": "c5",
+          "speaker": "Serveuse",
+          "french": "Voilà. Ça fait quatre euros.",
+          "persian": "بفرمایید. می‌شود چهار یورو."
+        },
+        {
+          "id": "c6",
+          "speaker": "Amir",
+          "french": "Je paie par carte.",
+          "persian": "با کارت پرداخت می‌کنم."
+        },
+        {
+          "id": "c7",
+          "speaker": "Serveuse",
+          "french": "Bien sûr. Merci et bonne journée !",
+          "persian": "حتماً. ممنون و روز خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "désirer",
+          "persian": "خواستن (مودبانه)"
+        },
+        {
+          "french": "s’il vous plaît",
+          "persian": "لطفاً"
+        },
+        {
+          "french": "avec ça",
+          "persian": "همراه آن"
+        },
+        {
+          "french": "ça fait",
+          "persian": "می‌شود / قیمتش است"
+        },
+        {
+          "french": "payer par carte",
+          "persian": "با کارت پرداخت کردن"
+        },
+        {
+          "french": "café",
+          "persian": "قهوه"
+        },
+        {
+          "french": "euros",
+          "persian": "یورو"
+        },
+        {
+          "french": "journée",
+          "persian": "روز"
+        }
+      ],
+      "usageNoteFa": "در سفارش مودبانه، «Un café, s’il vous plaît» کافی است؛ فروشنده ممکن است «Et avec ça ?» بپرسد.",
+      "questions": [
+        {
+          "id": "fr.a1.cafe.q1",
+          "exercise": {
+            "id": "fr.a1.cafe.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک سفارش امیر"
+            },
+            "stimulus": "Un café, s’il vous plaît.",
+            "prompt": {
+              "fa": "امیر چه چیزی سفارش می‌دهد؟",
+              "fr": "Que commande Amir ?"
+            },
+            "options": {
+              "coffee": "Un café",
+              "tea": "Un thé"
+            },
+            "acceptedOptionIds": [
+              "coffee"
+            ],
+            "evidence": "Un café",
+            "feedback": {
+              "fa": "درست است؛ امیر یک قهوه سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "tea": "امیر چای نمی‌خواهد؛ او یک قهوه سفارش می‌دهد."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.cafe.q2",
+          "exercise": {
+            "id": "fr.a1.cafe.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک مبلغ سفارش"
+            },
+            "stimulus": "Ça fait quatre euros.",
+            "prompt": {
+              "fa": "مبلغ سفارش چقدر است؟",
+              "fr": "Combien coûte la commande ?"
+            },
+            "options": {
+              "four": "Quatre euros",
+              "five": "Cinq euros"
+            },
+            "acceptedOptionIds": [
+              "four"
+            ],
+            "evidence": "quatre euros",
+            "feedback": {
+              "fa": "درست است؛ مبلغ چهار یورو است."
+            },
+            "distractorFeedback": {
+              "five": "فروشنده می‌گوید چهار یورو، نه پنج یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.cafe.q3",
+          "exercise": {
+            "id": "fr.a1.cafe.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ درست"
+            },
+            "stimulus": "Un café, s’il vous ___.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "plaît": "plaît",
+              "merci": "merci"
+            },
+            "acceptedOptionIds": [
+              "plaît"
+            ],
+            "evidence": "Un café, s’il vous plaît.",
+            "feedback": {
+              "fa": "درست است؛ عبارت مؤدبانه «s’il vous plaît» است."
+            },
+            "distractorFeedback": {
+              "merci": "در اینجا «merci» جای عبارت درخواست را نمی‌گیرد."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.cafe.q4",
+          "reorder": {
+            "id": "fr.a1.cafe.q4",
+            "sentence": "Je paie par carte.",
+            "tokens": [
+              "carte.",
+              "Je",
+              "par",
+              "paie"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.cafe.g1",
+          "exercise": {
+            "id": "fr.a1.cafe.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "___ café, s’il vous plaît.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "Des",
+              "b": "Un",
+              "c": "Une"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Un café, s’il vous plaît.",
+            "feedback": {
+              "fa": "برای سفارش یک قهوه از «un» استفاده می‌کنیم چون «café» مذکر مفرد است."
+            },
+            "distractorFeedback": {
+              "a": "«des» پیش از اسم جمع می‌آید.",
+              "c": "«une» برای اسم مؤنث مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.cafe.g2",
+          "exercise": {
+            "id": "fr.a1.cafe.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "___ eau, merci. (une bouteille)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "Un",
+              "b": "Des",
+              "c": "Une"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Une eau, merci.",
+            "feedback": {
+              "fa": "برای سفارش یک بطری آب می‌توان گفت «une eau» چون «eau» مؤنث است."
+            },
+            "distractorFeedback": {
+              "a": "«un» برای اسم مذکر مفرد است.",
+              "b": "«des» برای چند مورد و همراه اسم جمع به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.cafe.g3",
+          "exercise": {
+            "id": "fr.a1.cafe.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "___ cafés, s’il vous plaît. (plusieurs cafés)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "Des",
+              "b": "Un",
+              "c": "Une"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Des cafés, s’il vous plaît.",
+            "feedback": {
+              "fa": "برای سفارش چند قهوه، حرف تعریف نامعین «des» پیش از «cafés» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«un» برای یک اسم مذکر مفرد است.",
+              "c": "«une» هم مفرد است و هم برای اسم مؤنث به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "cafe",
+      "grammarNoteIds": [
+        "articles"
+      ],
+      "unitId": "fr.a1.u2",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "وقتی یک فنجان قهوه سفارش می‌دهی، می‌توانی بگویی «un café»، چون «café» مذکر است. «eau» مؤنث است و در کافه می‌توانی برای سفارش یک بطری یا یک لیوان آب بگویی «une eau».",
+          "examplesFr": [
+            "Un café, s’il vous plaît.",
+            "Une eau, merci."
+          ],
+          "noteId": "articles"
+        }
+      ],
+      "resourceTags": [
+        "restaurant",
+        "cafe",
+        "commande"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux commander une boisson poliment et comprendre le prix."
+        ],
+        "goals": [
+          "order_drink_politely",
+          "understand_total",
+          "state_payment_method"
+        ],
+        "reviewOf": [
+          "fr.a1.meeting",
+          "fr.a1.family"
+        ],
+        "production": {
+          "promptFr": "Vous commandez au comptoir. Demandez une boisson et de l’eau, puis dites comment vous payez.",
+          "promptFa": "پشت پیشخوان سفارش می‌دهید. یک نوشیدنی و آب بخواهید و سپس بگویید چطور پرداخت می‌کنید.",
+          "sampleAnswer": "Bonjour, un thé et une eau, s’il vous plaît. Je paie par carte.",
+          "checklistFr": [
+            "Demandez deux boissons avec une formule polie.",
+            "Dites « s’il vous plaît ».",
+            "Indiquez un moyen de paiement."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "c1",
+            "c2",
+            "c3",
+            "c4",
+            "c5",
+            "c6"
+          ],
+          "promptFr": "Quel moyen de paiement Amir choisit-il ?",
+          "options": {
+            "a": "En espèces",
+            "b": "Par chèque",
+            "c": "Par carte"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.market",
+      "targetLanguage": "fr",
+      "titleFr": "Au marché",
+      "objectiveFr": "Acheter des fruits et demander le prix au marché.",
+      "turns": [
+        {
+          "id": "ma1",
+          "speaker": "Nora",
+          "french": "Bonjour, je voudrais des pommes, s’il vous plaît.",
+          "persian": "سلام، لطفاً چند سیب می‌خواهم."
+        },
+        {
+          "id": "ma2",
+          "speaker": "Marchand",
+          "french": "Bien sûr. Combien de pommes ?",
+          "persian": "حتماً. چند تا سیب؟"
+        },
+        {
+          "id": "ma3",
+          "speaker": "Nora",
+          "french": "Un kilo, s’il vous plaît.",
+          "persian": "لطفاً یک کیلو."
+        },
+        {
+          "id": "ma4",
+          "speaker": "Marchand",
+          "french": "Vous voulez aussi des poires ?",
+          "persian": "گلابی هم می‌خواهید؟",
+          "image": "images/unit-2/lessonimg_market_mid.webp"
+        },
+        {
+          "id": "ma5",
+          "speaker": "Nora",
+          "french": "Oui, deux poires. Combien ça coûte ?",
+          "persian": "بله، دو تا گلابی. قیمتش چقدر می‌شود؟"
+        },
+        {
+          "id": "ma6",
+          "speaker": "Marchand",
+          "french": "Ça fait cinq euros en tout.",
+          "persian": "روی هم پنج یورو می‌شود."
+        },
+        {
+          "id": "ma7",
+          "speaker": "Nora",
+          "french": "Voilà cinq euros. Merci !",
+          "persian": "بفرمایید، پنج یورو. ممنون!"
+        },
+        {
+          "id": "ma8",
+          "speaker": "Marchand",
+          "french": "Merci, bonne journée !",
+          "persian": "ممنون، روز خوبی داشته باشید!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "je voudrais",
+          "persian": "می‌خواهم (مودبانه)"
+        },
+        {
+          "french": "un kilo",
+          "persian": "یک کیلو"
+        },
+        {
+          "french": "une poire",
+          "persian": "یک گلابی"
+        },
+        {
+          "french": "combien ça coûte ?",
+          "persian": "قیمتش چقدر است؟"
+        },
+        {
+          "french": "en tout",
+          "persian": "روی هم"
+        },
+        {
+          "french": "pommes",
+          "persian": "سیب‌ها"
+        },
+        {
+          "french": "poires",
+          "persian": "گلابی‌ها"
+        },
+        {
+          "french": "euros",
+          "persian": "یورو"
+        }
+      ],
+      "usageNoteFa": "برای درخواست مودبانه در بازار می‌توان گفت «Je voudrais…». عبارت «en tout» مبلغ کل را بیان می‌کند.",
+      "questions": [
+        {
+          "id": "fr.a1.market.q1",
+          "exercise": {
+            "id": "fr.a1.market.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک مقدار سیب درخواستی"
+            },
+            "stimulus": "Un kilo, s’il vous plaît.",
+            "prompt": {
+              "fa": "نورا چه مقدار سیب می‌خواهد؟",
+              "fr": "Quelle quantité de pommes Nora veut-elle ?"
+            },
+            "options": {
+              "one_kilo": "Un kilo",
+              "two_kilos": "Deux kilos"
+            },
+            "acceptedOptionIds": [
+              "one_kilo"
+            ],
+            "evidence": "Un kilo",
+            "feedback": {
+              "fa": "درست است؛ نورا یک کیلو سیب می‌خواهد."
+            },
+            "distractorFeedback": {
+              "two_kilos": "در گفت‌وگو نورا یک کیلو می‌خواهد، نه دو کیلو."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.market.q2",
+          "exercise": {
+            "id": "fr.a1.market.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک مبلغ کل خرید"
+            },
+            "stimulus": "Ça fait cinq euros en tout.",
+            "prompt": {
+              "fa": "مبلغ کل خرید چقدر است؟",
+              "fr": "Combien coûtent les achats en tout ?"
+            },
+            "options": {
+              "five": "Cinq euros",
+              "six": "Six euros"
+            },
+            "acceptedOptionIds": [
+              "five"
+            ],
+            "evidence": "cinq euros en tout",
+            "feedback": {
+              "fa": "درست است؛ مبلغ کل پنج یورو است."
+            },
+            "distractorFeedback": {
+              "six": "فروشنده می‌گوید پنج یورو روی هم، نه شش یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.market.q3",
+          "exercise": {
+            "id": "fr.a1.market.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ درست"
+            },
+            "stimulus": "Un ___, s’il vous plaît.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "kilo": "kilo",
+              "euro": "euro"
+            },
+            "acceptedOptionIds": [
+              "kilo"
+            ],
+            "evidence": "Un kilo, s’il vous plaît.",
+            "feedback": {
+              "fa": "درست است؛ نورا یک کیلو می‌خواهد."
+            },
+            "distractorFeedback": {
+              "euro": "در گفت‌وگو مقدار سیب یک کیلو است، نه یک یورو."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.market.q4",
+          "reorder": {
+            "id": "fr.a1.market.q4",
+            "sentence": "Un kilo, s’il vous plaît.",
+            "tokens": [
+              "plaît.",
+              "vous",
+              "Un",
+              "s’il",
+              "kilo,"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.market.g1",
+          "exercise": {
+            "id": "fr.a1.market.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "استفاده از ساختار بیان مقدار"
+            },
+            "stimulus": "Un kilo ___ pommes, s’il vous plaît.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "d’",
+              "b": "de",
+              "c": "des"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Un kilo de pommes, s’il vous plaît.",
+            "feedback": {
+              "fa": "پس از «un kilo» و پیش از «pommes» از «de» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«d’» پیش از واکه یا «h» بی‌صدا می‌آید و «pommes» با صامت شروع می‌شود.",
+              "c": "پس از واحد اندازه‌گیری «un kilo»، مستقیم «de» و اسم می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantite"
+        },
+        {
+          "id": "fr.a1.market.g2",
+          "exercise": {
+            "id": "fr.a1.market.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "استفاده از ساختار بیان مقدار"
+            },
+            "stimulus": "Un kilo ___ oranges, s’il vous plaît.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "du",
+              "b": "d’",
+              "c": "de"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Un kilo d’oranges, s’il vous plaît.",
+            "feedback": {
+              "fa": "بعد از «un kilo»، «de» پیش از واکهٔ آغاز «oranges» به «d’» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«du» از «de + le» ساخته می‌شود؛ پیش از «oranges» در این عبارت، «d’» می‌آید.",
+              "c": "چون «oranges» با واکه شروع می‌شود، «de» به «d’» تبدیل می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantite"
+        },
+        {
+          "id": "fr.a1.market.g3",
+          "exercise": {
+            "id": "fr.a1.market.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "استفاده از ساختار بیان مقدار"
+            },
+            "stimulus": "Combien ___ pommes ?",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "de",
+              "b": "des",
+              "c": "d’"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Combien de pommes ?",
+            "feedback": {
+              "fa": "برای پرسیدن تعداد سیب‌ها، بعد از «combien» و پیش از «pommes» از «de» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "برای پرسش مستقیم دربارهٔ تعداد، ساختار «combien de» با اسم کامل می‌شود.",
+              "c": "«d’» پیش از واکه یا «h» بی‌صدا می‌آید و «pommes» با صامت شروع می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "quantite"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "market",
+      "grammarNoteIds": [
+        "quantite"
+      ],
+      "unitId": "fr.a1.u2",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای نام بردن از چیزی که وزنش را می‌گویی، بعد از «un kilo» از «de» استفاده کن؛ پیش از واکه یا h بی‌صدا، «de» به «d’» تبدیل می‌شود.",
+          "examplesFr": [
+            "Un kilo de pommes, s’il vous plaît.",
+            "Un kilo d’oranges, s’il vous plaît."
+          ],
+          "noteId": "quantite"
+        }
+      ],
+      "resourceTags": [
+        "courses",
+        "marche",
+        "prix"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux demander une quantité de fruits et comprendre le prix total."
+        ],
+        "goals": [
+          "buy_food_quantity",
+          "ask_price",
+          "understand_total"
+        ],
+        "reviewOf": [
+          "fr.a1.cafe"
+        ],
+        "production": {
+          "promptFr": "Au marché, demandez un kilo de poires et demandez le prix. Répondez au marchand qui annonce six euros.",
+          "promptFa": "در بازار یک کیلو گلابی بخواهید و قیمت را بپرسید. به فروشنده‌ای که می‌گوید شش یورو پاسخ دهید.",
+          "sampleAnswer": "Bonjour, je voudrais un kilo de poires, s’il vous plaît. Combien ça coûte ? — Ça fait six euros. — Voilà, merci.",
+          "checklistFr": [
+            "Demandez une quantité et un produit.",
+            "Posez une question sur le prix.",
+            "Répondez de façon adaptée au prix annoncé."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "ma4",
+            "ma5",
+            "ma6"
+          ],
+          "promptFr": "Quel est le prix total annoncé par le marchand ?",
+          "options": {
+            "a": "Cinq euros",
+            "b": "Quatre euros",
+            "c": "Six euros"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

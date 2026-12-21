@@ -119,28 +119,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "چرا لوئیس پیش از این در باشگاه سنگ‌نوردی نرفته است؟"
+              "fa": "فهمیدن اینکه لوئیس چه مهارتی را هنوز بلد نیست"
             },
             "stimulus": "Luis: I love climbing, but I do not know how to climb indoors yet.",
             "prompt": {
-              "fr": "Why has Luis not tried this club before?",
-              "fa": "چرا لوئیس پیش از این در باشگاه سنگ‌نوردی نرفته است؟"
+              "fr": "What does Luis say he does not know how to do yet?",
+              "fa": "لوئیس می‌گوید هنوز چه کاری را بلد نیست؟"
             },
             "options": {
-              "a": "He does not know how to climb indoors yet.",
-              "b": "He does not like sports.",
-              "c": "He cannot take the bus."
+              "a": "Climb indoors",
+              "b": "Ride a bike",
+              "c": "Take the bus"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "do not know how to climb indoors yet",
             "feedback": {
-              "fa": "لوئیس می‌گوید که تا حالا در فضای سرپوشیده سنگ‌نوردی نکرده است."
+              "fa": "لوئیس می‌گوید هنوز سنگ‌نوردی در فضای سرپوشیده را بلد نیست."
             },
             "distractorFeedback": {
-              "b": "او می‌گوید عاشق سنگ‌نوردی است.",
-              "c": "او در پایان تصمیم می‌گیرد با اتوبوس برود."
+              "b": "لوئیس از سنگ‌نوردی حرف می‌زند و نمی‌گوید دوچرخه‌سواری بلد نیست.",
+              "c": "لوئیس بعداً می‌گوید می‌تواند با اتوبوس برود؛ چیزی که هنوز بلد نیست سنگ‌نوردی در سالن است."
             }
           }
         },
@@ -154,7 +154,7 @@
             "objective": {
               "fa": "مربی چه چیزی را اول به لوئیس یاد می‌دهد؟"
             },
-            "stimulus": "Maya: The coach teaches that first. I like practicing with someone who knows the rules.",
+            "stimulus": "Luis: Please ask. I can climb a little, but I cannot tie the safety rope yet.\nMaya: The coach teaches that first. I like practicing with someone who knows the rules.",
             "prompt": {
               "fr": "What does the coach teach first?",
               "fa": "مربی چه چیزی را اول به لوئیس یاد می‌دهد؟"
@@ -167,7 +167,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The coach teaches that first",
+            "evidence": "The coach teaches that first.",
             "feedback": {
               "fa": "مایا می‌گوید مربی اول گره زدن طناب ایمنی را آموزش می‌دهد."
             },
@@ -189,8 +189,8 @@
             },
             "stimulus": "I ___ climb a little, but I cannot tie the safety rope yet.",
             "prompt": {
-              "fr": "I ___ climb a little, but I cannot tie the safety rope yet.",
-              "fa": "جمله دربارهٔ توانایی لوئیس را کامل کنید."
+              "fr": "Complete the sentence about what Luis can do.",
+              "fa": "جمله را دربارهٔ توانایی لوئیس کامل کنید."
             },
             "options": {
               "a": "can",
@@ -200,7 +200,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "climb a little",
+            "evidence": "I can climb a little, but I cannot tie the safety rope yet.",
             "feedback": {
               "fa": "can توانایی را می‌رساند و بعد از آن فعل سادهٔ climb می‌آید."
             },
@@ -227,8 +227,8 @@
               "Can"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -240,30 +240,135 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "آن‌ها چه زمانی همدیگر را جلوی مرکز می‌بینند؟"
+              "fa": "تشخیص محل قرار با مایا"
             },
             "stimulus": "Maya: No, the center lends climbing shoes. Bring water, and I will meet you at the entrance.",
             "prompt": {
-              "fr": "What will Maya do?",
-              "fa": "آن‌ها چه زمانی همدیگر را جلوی مرکز می‌بینند؟"
+              "fr": "Where will Maya meet Luis?",
+              "fa": "مایا لوئیس را کجا می‌بیند؟"
             },
             "options": {
-              "a": "Meet Luis at the entrance",
-              "b": "Buy him special shoes",
-              "c": "Wait at the bus stop"
+              "a": "At the entrance",
+              "b": "By the climbing wall",
+              "c": "At the bus stop"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "I will meet you at the entrance",
             "feedback": {
-              "fa": "مایا می‌گوید جلوی ورودی منتظر لوئیس می‌ماند."
+              "fa": "مایا می‌گوید لوئیس را جلوی ورودی می‌بیند."
             },
             "distractorFeedback": {
-              "b": "مرکز کفش‌ها را امانت می‌دهد؛ مایا نمی‌گوید آن‌ها را می‌خرد.",
-              "c": "قرارشان جلوی ورودی مرکز است، نه ایستگاه اتوبوس."
+              "b": "آن‌ها برای سنگ‌نوردی می‌روند، اما محل قرارشان جلوی ورودی است.",
+              "c": "مایا در پایان جلوی ورودی را برای دیدار تعیین می‌کند."
             }
           }
+        },
+        {
+          "id": "en.a2.u14.l1.g1",
+          "exercise": {
+            "id": "en.a2.u14.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل ing پس از enjoy"
+            },
+            "stimulus": "I enjoy ___ new sports.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "learning",
+              "b": "learn",
+              "c": "to learn"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I enjoy learning new sports.",
+            "feedback": {
+              "fa": "برای گفتن اینکه مایا از یاد گرفتن ورزش‌های تازه لذت می‌برد، پس از enjoy از learning استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "learn شکل ساده است؛ enjoy برای نام بردن از فعالیت شکل ing می‌گیرد.",
+              "c": "to learn مصدر با to است؛ پس از enjoy برای این فعالیت learning می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "like-ing"
+        },
+        {
+          "id": "en.a2.u14.l1.g2",
+          "exercise": {
+            "id": "en.a2.u14.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده بعد از فعل کمکی"
+            },
+            "stimulus": "I cannot ___ the safety rope yet.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to tie",
+              "b": "tying",
+              "c": "tie"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I cannot tie the safety rope yet.",
+            "feedback": {
+              "fa": "برای بیان ناتوانی در گره زدن طناب، در ساختار «cannot» شکل سادهٔ «tie» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to tie» با to آمده است؛ در این جمله «cannot» با شکل سادهٔ «tie» می‌آید.",
+              "b": "«tying» شکل ing است؛ در این جمله «cannot» به شکل سادهٔ «tie» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
+        },
+        {
+          "id": "en.a2.u14.l1.g3",
+          "exercise": {
+            "id": "en.a2.u14.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ the climbing wall?",
+            "prompt": {
+              "fr": "Complete the sentence. Ask about beginners.",
+              "fa": "جمله را کامل کنید. دربارهٔ مبتدی‌ها بپرسید."
+            },
+            "options": {
+              "a": "Can use beginners",
+              "b": "Can beginners use",
+              "c": "Do beginners can use"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Can beginners use the climbing wall?",
+            "feedback": {
+              "fa": "برای سؤال دربارهٔ امکان استفاده از دیوار، Can را پیش از beginners و use را پس از آن می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "در Can use beginners، فعل use باید پس از فاعل beginners بیاید.",
+              "c": "خود can پرسش را می‌سازد و نباید do را به آن اضافه کرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
         }
       ],
       "generation": "llm",
@@ -279,16 +384,18 @@
       "grammarTips": [
         {
           "noteId": "like-ing",
-          "tipFa": "بعد از like، love و enjoy برای فعالیت از فعل ing استفاده کنید؛ این فعل نقش نامِ فعالیت را دارد. نگویید I enjoy learn.",
+          "tipFa": "برای نام بردن از فعالیت بعد از enjoy شکل ing می‌آید؛ با like و love هم می‌توان از شکل ing استفاده کرد.",
           "examplesFr": [
-            "That is okay. I enjoy learning new sports, and the club has a beginner group."
+            "I love climbing.",
+            "I enjoy learning new sports."
           ]
         },
         {
           "noteId": "can-cant",
-          "tipFa": "پس از can و cannot فعل ساده می‌آید، بدون to و بدون s؛ can بیان توانایی یا امکان است. برای پرسش، can پیش از فاعل می‌آید.",
+          "tipFa": "پس از can و cannot شکل سادهٔ فعل می‌آید. can توانایی یا امکان را نشان می‌دهد و در پرسش پیش از فاعل می‌آید.",
           "examplesFr": [
-            "Please ask. I can climb a little, but I cannot tie the safety rope yet."
+            "I can climb a little, but I cannot tie the safety rope yet.",
+            "Can beginners use the climbing wall without a partner?"
           ]
         }
       ],
@@ -474,7 +581,7 @@
             },
             "distractorFeedback": {
               "b": "او می‌گوید خوب دوچرخه‌سواری می‌کند.",
-              "c": "او می‌تواند کلاه ایمنی‌اش را بیاورد."
+              "c": "جردن می‌گوید می‌تواند کلاه ایمنی‌اش را بیاورد؛ ناتوانی‌ای که بیان می‌کند مربوط به پنچرگیری است."
             }
           }
         },
@@ -496,18 +603,18 @@
             "options": {
               "a": "In the indoor bike room",
               "b": "At the picnic area",
-              "c": "At the river gate"
+              "c": "At the park gate"
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "practice there if the path is wet",
             "feedback": {
-              "fa": "نینا می‌گوید در صورت خیس بودن مسیر از اتاق دوچرخهٔ سرپوشیده استفاده می‌کنند."
+              "fa": "اگر مسیر خیس باشد، در فضای سرپوشیدهٔ دوچرخه‌سواری تمرین می‌کنند."
             },
             "distractorFeedback": {
-              "b": "محل پیک‌نیک فقط ایستگاه توقف در مسیر است.",
-              "c": "دروازهٔ پارک محل قرار است، نه محل تمرین."
+              "b": "محوطهٔ پیک‌نیک جای توقف در مسیر پیشنهادی است؛ برای تمرین در هوای بارانی به فضای سرپوشیده می‌روند.",
+              "c": "ورودی پارک محل قرارشان است؛ اگر مسیر خیس باشد، در فضای سرپوشیده تمرین می‌کنند."
             }
           }
         },
@@ -523,8 +630,8 @@
             },
             "stimulus": "I ___ riding my bike on the river path.",
             "prompt": {
-              "fr": "Complete Nina sentence about a hobby.",
-              "fa": "جمله را با ساختار درست برای بیان علاقه کامل کنید."
+              "fr": "Complete Nina’s sentence about a hobby.",
+              "fa": "جملهٔ نینا را دربارهٔ سرگرمی‌اش کامل کنید."
             },
             "options": {
               "a": "enjoy",
@@ -534,13 +641,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ riding my bike on the river path.",
+            "evidence": "I enjoy riding my bike on the river path.",
             "feedback": {
-              "fa": "بعد از enjoy فعل ing می‌آید؛ enjoy to riding و am enjoy نادرست‌اند."
+              "fa": "برای گفتن اینکه از دوچرخه‌سواری لذت می‌برد، نینا از I enjoy riding استفاده می‌کند."
             },
             "distractorFeedback": {
-              "b": "بعد از enjoy نباید to بیاورید.",
-              "c": "enjoy فعل اصلی است و با am به این شکل ترکیب نمی‌شود."
+              "b": "بعد از enjoy شکل ing مستقیم می‌آید؛ to لازم نیست.",
+              "c": "enjoy خودش فعل اصلی در حال ساده است؛ پیش از آن am نمی‌آید."
             }
           }
         },
@@ -563,8 +670,8 @@
               "The"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -600,6 +707,111 @@
               "c": "او نمی‌گوید در مسیر خیس دوچرخه‌سواری کنند."
             }
           }
+        },
+        {
+          "id": "en.a2.u14.l2.g1",
+          "exercise": {
+            "id": "en.a2.u14.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل ing پس از enjoy"
+            },
+            "stimulus": "I enjoy ___ my bike on the river path.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "ride",
+              "b": "to ride",
+              "c": "riding"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I enjoy riding my bike on the river path.",
+            "feedback": {
+              "fa": "نینا با enjoy riding می‌گوید از دوچرخه‌سواری لذت می‌برد؛ پس از enjoy شکل ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "ride شکل ساده است و enjoy برای این فعالیت به riding نیاز دارد.",
+              "b": "در enjoy to ride، مصدر با to آمده است؛ الگوی درست enjoy riding است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "like-ing"
+        },
+        {
+          "id": "en.a2.u14.l2.g2",
+          "exercise": {
+            "id": "en.a2.u14.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده بعد از فعل کمکی"
+            },
+            "stimulus": "I cannot ___ a flat tire.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "fixing",
+              "b": "fix",
+              "c": "to fix"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I cannot fix a flat tire.",
+            "feedback": {
+              "fa": "برای بیان ناتوانی در پنچرگیری، در ساختار «cannot» شکل سادهٔ «fix» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«fixing» شکل ing است؛ در این جمله «cannot» به شکل سادهٔ «fix» نیاز دارد.",
+              "c": "«to fix» با to آمده است؛ در این جمله «cannot» با شکل سادهٔ «fix» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
+        },
+        {
+          "id": "en.a2.u14.l2.g3",
+          "exercise": {
+            "id": "en.a2.u14.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ in the indoor bike room?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Can we practice",
+              "b": "Do we can practice",
+              "c": "Can practice we"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Can we practice in the indoor bike room?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ امکان تمرین، ترتیب Can + we + practice است."
+            },
+            "distractorFeedback": {
+              "b": "در پرسش با can از do استفاده نمی‌کنیم؛ Can پیش از we می‌آید.",
+              "c": "در Can practice we، جای practice و we عوض شده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
         }
       ],
       "generation": "llm",
@@ -615,16 +827,18 @@
       "grammarTips": [
         {
           "noteId": "like-ing",
-          "tipFa": "بعد از enjoy و like فعل ing بیاورید: enjoy riding و like exploring. فارسی معمولاً مصدر دارد؛ این تفاوت را در انگلیسی حفظ کنید.",
+          "tipFa": "بعد از enjoy برای بیان فعالیت از شکل ing استفاده می‌کنیم؛ بعد از like هم می‌توان همین الگو را به کار برد.",
           "examplesFr": [
-            "Jordan, I enjoy riding my bike on the river path. Do you want to come Saturday?"
+            "I enjoy riding my bike on the river path.",
+            "I like exploring new paths."
           ]
         },
         {
           "noteId": "can-cant",
-          "tipFa": "بعد از can یا cannot فعل ساده می‌آید: can ride، cannot fix. برای پرسش بگویید Can we go? و برای توانایی منفی cannot را پیش از فعل بیاورید.",
+          "tipFa": "بعد از can یا cannot شکل سادهٔ فعل می‌آید. در پرسش، can پیش از فاعل قرار می‌گیرد.",
           "examplesFr": [
-            "I would love to. I can ride well, but I cannot fix a flat tire."
+            "I can ride well, but I cannot fix a flat tire.",
+            "Can we still go?"
           ]
         }
       ],

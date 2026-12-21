@@ -91,7 +91,7 @@
             "options": {
               "a": "Rainy",
               "b": "Sunny",
-              "c": "Cold"
+              "c": "Snowy"
             },
             "acceptedOptionIds": [
               "b"
@@ -101,8 +101,8 @@
               "fa": "مایا می‌گوید امروز هوا آفتابی است."
             },
             "distractorFeedback": {
-              "c": "در متن گفته نشده هوا سرد است؛ امروز آفتابی است.",
-              "a": "در متن گفته نشده هوا بارانی است؛ امروز آفتابی است."
+              "c": "«Snowy» به هوای برفی اشاره دارد؛ مایا از آفتابی بودن هوا می‌گوید.",
+              "a": "«Rainy» یعنی بارانی؛ مایا از هوای «sunny» می‌گوید."
             }
           }
         },
@@ -114,12 +114,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن لباس سم"
+              "fa": "فهمیدن لباس سَم"
             },
-            "stimulus": "Sam: I am wearing a white shirt and blue jeans.",
+            "stimulus": "Sam: I am wearing a white shirt and blue jeans.\nMaya: I am wearing a dress. Are you wearing a hat?\nMaya: Look! Ben is wearing a green jacket.",
             "prompt": {
               "fr": "What is Sam wearing?",
-              "fa": "سم چه لباسی پوشیده است؟"
+              "fa": "سَم چه لباسی پوشیده است؟"
             },
             "options": {
               "a": "A dress",
@@ -131,11 +131,11 @@
             ],
             "evidence": "I am wearing a white shirt and blue jeans.",
             "feedback": {
-              "fa": "سم پیراهن سفید و شلوار جین آبی پوشیده است."
+              "fa": "سَم پیراهن سفید و شلوار جین آبی پوشیده است."
             },
             "distractorFeedback": {
-              "b": "کت سبز را بن پوشیده است، نه سم.",
-              "a": "مایا پیراهن زنانه پوشیده است، نه سم."
+              "b": "بن کاپشن سبز پوشیده است؛ سَم پیراهن سفید و شلوار جین آبی پوشیده است.",
+              "a": "مایا می‌گوید پیراهن زنانه پوشیده است؛ سَم لباس خودش را جداگانه توصیف می‌کند."
             }
           }
         },
@@ -162,15 +162,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I ___ wearing a white shirt and blue jeans.",
+            "evidence": "I am wearing a white shirt and blue jeans.",
             "feedback": {
-              "fa": "با I از am استفاده می‌کنیم: I am wearing."
+              "fa": "در حال استمراری با «I»، فعل کمکی «am» پیش از «wearing» می‌آید."
             },
             "distractorFeedback": {
               "b": "is با he، she یا it می‌آید؛ این جمله با I شروع شده است.",
               "c": "are با you، we یا they می‌آید؛ این جمله با I شروع شده است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
         },
         {
           "id": "en.a1.weather.today.q4",
@@ -193,6 +195,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.weather.today.g1",
+          "exercise": {
+            "id": "en.a1.weather.today.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال استمراری"
+            },
+            "stimulus": "The sun is ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "shine",
+              "b": "shining",
+              "c": "shines"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The sun is shining.",
+            "feedback": {
+              "fa": "برای توصیف کاری که اکنون در جریان است از «is shining» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«shine» شکل پایه است؛ بعد از «is» در حال استمراری «shining» می‌آید.",
+              "c": "«shines» شکل حال ساده است؛ برای گفتن اینکه خورشید اکنون می‌تابد، «is shining» می‌گوییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
+        },
+        {
+          "id": "en.a1.weather.today.g2",
+          "exercise": {
+            "id": "en.a1.weather.today.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل بودن: am، is، are"
+            },
+            "stimulus": "It ___ sunny today.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "are",
+              "c": "is"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is sunny today.",
+            "feedback": {
+              "fa": "با «It» برای توصیف هوا از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» با «I» می‌آید؛ فاعل در جملهٔ توصیف هوای آفتابی «It» است.",
+              "b": "«are» با «you»، «we» یا «they» می‌آید؛ برای «It» در جملهٔ توصیف هوای آفتابی از «is» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-verb"
+        },
+        {
+          "id": "en.a1.weather.today.g3",
+          "exercise": {
+            "id": "en.a1.weather.today.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال استمراری"
+            },
+            "stimulus": "Ben ___ wearing a green jacket.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "am",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Ben is wearing a green jacket.",
+            "feedback": {
+              "fa": "در حال استمراری، پیش از «wearing» برای «Ben» از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«am wearing» با «I» می‌آید؛ چون فاعل «Ben» است، «is wearing» می‌گوییم.",
+              "c": "«are» در حال استمراری با «you» یا فاعل جمع می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
         }
       ],
       "generation": "llm",
@@ -207,7 +314,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای گفتن کاری که همین حالا در جریان است، شکل مناسب فعل be را پیش از فعلِ ingدار بیاورید: I am wearing.",
+          "tipFa": "برای توصیف کاری که اکنون در جریان است، شکل مناسب «be» را پیش از شکل «-ing» فعل بیاورید.",
           "examplesFr": [
             "I am wearing a white shirt.",
             "Ben is wearing a green jacket."
@@ -358,10 +465,10 @@
             ],
             "evidence": "It is raining.\nLeo: Yes, and it is windy too.",
             "feedback": {
-              "fa": "باران می‌بارد و هوا بادخیز است."
+              "fa": "باران می‌بارد و باد هم می‌وزد."
             },
             "distractorFeedback": {
-              "b": "متن می‌گوید باران می‌بارد و هوا بادخیز است.",
+              "b": "«Sunny and warm» یعنی آفتابی و گرم؛ در گفت‌وگو از باران و وزش باد می‌شنویم.",
               "a": "در متن اشاره‌ای به برف یا سردی هوا نشده است."
             }
           }
@@ -376,7 +483,7 @@
             "objective": {
               "fa": "فهمیدن اینکه نینا چه چیزی همراه دارد"
             },
-            "stimulus": "Leo: Yes. She is carrying a red umbrella and wearing a hat.",
+            "stimulus": "Ava: I am wearing my boots and a raincoat.\nLeo: Good idea. I am wearing a warm sweater.\nAva: Is Nina carrying an umbrella?\nLeo: Yes. She is carrying a red umbrella and wearing a hat.",
             "prompt": {
               "fr": "What is Nina carrying?",
               "fa": "نینا چه چیزی همراه دارد؟"
@@ -394,7 +501,7 @@
               "fa": "نینا یک چتر قرمز همراه دارد."
             },
             "distractorFeedback": {
-              "b": "بارانی آواست؛ نینا چتر قرمز همراه دارد.",
+              "b": "آوا بارانی پوشیده است؛ نینا یک چتر قرمز همراه دارد.",
               "c": "لئو پلیور گرم پوشیده است؛ نینا چتر قرمز همراه دارد."
             }
           }
@@ -409,7 +516,7 @@
             "objective": {
               "fa": "به‌کاربردن شکل درست فعل be در جملهٔ زمان حال استمراری"
             },
-            "stimulus": "She ___ carrying a red umbrella",
+            "stimulus": "She ___ carrying a red umbrella.",
             "prompt": {
               "fr": "Choose the word to complete the sentence.",
               "fa": "واژهٔ درست را برای کامل کردن جمله انتخاب کنید."
@@ -422,15 +529,17 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "carrying a red umbrella",
+            "evidence": "She is carrying a red umbrella",
             "feedback": {
-              "fa": "برای she از is استفاده می‌کنیم: She is carrying."
+              "fa": "در حال استمراری با فاعل «she» از «is» پیش از «carrying» استفاده می‌کنیم."
             },
             "distractorFeedback": {
               "c": "are با you، we یا they می‌آید، نه Nina یا she.",
               "a": "am با I می‌آید، نه Nina یا she."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
         },
         {
           "id": "en.a1.weather.rainy.q4",
@@ -452,6 +561,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.weather.rainy.g1",
+          "exercise": {
+            "id": "en.a1.weather.rainy.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال استمراری"
+            },
+            "stimulus": "She is ___ a red umbrella and wearing a hat.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "carrying",
+              "b": "carry",
+              "c": "carries"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She is carrying a red umbrella and wearing a hat.",
+            "feedback": {
+              "fa": "برای کاری که اکنون انجام می‌شود، از «is carrying» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«carry» شکل پایه است؛ در حال استمراری بعد از «is» شکل «carrying» می‌آید.",
+              "c": "«carries» شکل حال ساده است؛ برای کاری که اکنون در جریان است از «is carrying» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
+        },
+        {
+          "id": "en.a1.weather.rainy.g2",
+          "exercise": {
+            "id": "en.a1.weather.rainy.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل بودن: am، is، are"
+            },
+            "stimulus": "It ___ windy too.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It is windy too.",
+            "feedback": {
+              "fa": "برای توصیف هوا با فاعل «It» از «is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» با «I» می‌آید؛ فاعل در جملهٔ توصیف هوای بادی «It» است.",
+              "c": "«are» با «you»، «we» یا «they» و فاعل جمع می‌آید؛ در «It is windy» فاعل «It» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-verb"
+        },
+        {
+          "id": "en.a1.weather.rainy.g3",
+          "exercise": {
+            "id": "en.a1.weather.rainy.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال استمراری"
+            },
+            "stimulus": "We ___ staying inside after class.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We are staying inside after class.",
+            "feedback": {
+              "fa": "در حال استمراری، پیش از «staying» برای «We» از «are» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» با «I» می‌آید؛ با «We» برای بیان برنامهٔ ماندن از «are staying» استفاده می‌کنیم.",
+              "b": "«is» در حال استمراری با سوم‌شخص مفرد می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-continuous"
         }
       ],
       "generation": "llm",
@@ -466,10 +680,10 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "با he، she یا it از is و با we یا they از are استفاده کنید؛ سپس فعل را با ing بیاورید.",
+          "tipFa": "در حال استمراری، با «she» از «is» و با «we» از «are» استفاده می‌کنیم و سپس شکل «-ing» فعل را می‌آوریم.",
           "examplesFr": [
             "She is carrying a red umbrella.",
-            "We are staying inside."
+            "We are staying inside after class."
           ],
           "noteId": "present-continuous"
         }

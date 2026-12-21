@@ -151,8 +151,8 @@
               "fa": "کافهٔ قبلی برای تعمیرات بسته شده است."
             },
             "distractorFeedback": {
-              "b": "کتابخانه بسته نشده است؛ کافهٔ قبلی تعطیل است.",
-              "c": "فقط دنیل مدتی در سیاتل زندگی کرده و گروه به آنجا نقل مکان نکرده است."
+              "b": "اتاق کتابخانه برای جمعهٔ آینده خالی است؛ کافه برای تعمیرات بسته شده است.",
+              "c": "دنیل از سیاتل برگشته است؛ مشکل دیدار بسته بودن کافه است."
             }
           },
           "skill": "comprehension"
@@ -169,24 +169,24 @@
             },
             "stimulus": "Daniel: Not yet. I have talked to two companies, but neither has made an offer.",
             "prompt": {
-              "fr": "What is Daniel still waiting for?",
-              "fa": "دنیل هنوز منتظر چیست؟"
+              "fr": "What kind of offer is Daniel still waiting for?",
+              "fa": "دنیل هنوز منتظر چه پیشنهادی است؟"
             },
             "options": {
               "a": "A job offer.",
-              "b": "A room at the library.",
-              "c": "A message from Maya."
+              "b": "An offer to book a meeting room.",
+              "c": "An offer to work on the reunion."
             },
             "acceptedOptionIds": [
               "a"
             ],
             "evidence": "neither has made an offer",
             "feedback": {
-              "fa": "او هنوز پیشنهاد کاری دریافت نکرده است."
+              "fa": "هیچ‌کدام از دو شرکت به دنیل پیشنهاد کار نداده‌اند."
             },
             "distractorFeedback": {
-              "b": "او دربارهٔ پیشنهاد کاری صحبت می‌کند، نه رزرو اتاق.",
-              "c": "مایا همین‌جا با او صحبت می‌کند."
+              "b": "دنیل پس از پرسش دربارهٔ پیدا کردن کار از دو شرکت نام می‌برد؛ رزرو اتاق بعداً مطرح می‌شود.",
+              "c": "گفت‌وگو با شرکت‌ها دربارهٔ کار است؛ برنامهٔ دیدار دوباره موضوع جداگانه‌ای است."
             }
           },
           "skill": "comprehension"
@@ -214,16 +214,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "___ you ever booked a library room?",
+            "evidence": "Have you ever booked a library room?",
             "feedback": {
-              "fa": "در پرسش دربارهٔ تجربه تا اکنون از have و قسمت سوم فعل استفاده می‌کنیم."
+              "fa": "در پرسش حال کامل با you از Have و قسمت سوم booked استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "گذشتهٔ ساده معمولاً به زمان مشخصی در گذشته اشاره می‌کند.",
-              "c": "بعد از are در اینجا نمی‌توان booked را به کار برد."
+              "b": "بعد از Did و فاعل باید book بیاید، نه booked.",
+              "c": "Are در این جایگاه با booked پرسش حال کامل نمی‌سازد؛ فاعل you برای این ساخت با Have می‌آید."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         },
         {
           "id": "en.b1.catching-up-1.q4",
@@ -243,8 +244,7 @@
               "fr": "Put the words in order.",
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
-          },
-          "skill": "grammar"
+          }
         },
         {
           "id": "en.b1.catching-up-1.q5",
@@ -254,7 +254,7 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "یافتن اقدام لازم در گفت‌وگو"
+              "fa": "تشخیص کار لازم برای رزرو"
             },
             "stimulus": "Maya: I have just checked the calendar. It is free next Friday, but we have to book it today.",
             "prompt": {
@@ -274,11 +274,81 @@
               "fa": "باید اتاق کتابخانه را امروز رزرو کنند."
             },
             "distractorFeedback": {
-              "b": "دعوت از گروه برنامهٔ دنیل برای امشب است، اما الزام امروز رزرو اتاق است.",
-              "c": "کافه برای تعمیرات بسته است."
+              "b": "قرار است دنیل امشب به گروه پیام بدهد؛ کاری که باید امروز انجام شود رزرو اتاق است.",
+              "c": "کافه برای تعمیرات بسته است؛ باید اتاق کتابخانه را رزرو کنند."
             }
           },
           "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.catching-up-1.g1",
+          "exercise": {
+            "id": "en.b1.catching-up-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای بیان نقطهٔ شروع در حال کامل از since استفاده می‌کنیم."
+            },
+            "stimulus": "I have not seen you ___ the office moved downtown.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "since",
+              "b": "for",
+              "c": "during"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have not seen you since the office moved downtown.",
+            "feedback": {
+              "fa": "برای بیان نقطهٔ شروع در حال کامل از since استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "for پیش از مدت می‌آید، مثل for three years.",
+              "c": "during پیش از گروه اسمی می‌آید، نه جملهٔ the office moved downtown."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.catching-up-1.g2",
+          "exercise": {
+            "id": "en.b1.catching-up-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از has در حال کامل، قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "Neither company has ___ an offer.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "make",
+              "b": "made",
+              "c": "making"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Neither company has made an offer.",
+            "feedback": {
+              "fa": "بعد از has در حال کامل، قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "make شکل ساده است و حال کامل با آن ساخته نمی‌شود.",
+              "c": "making شکل ing است و جای قسمت سوم فعل نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         }
       ],
       "generation": "llm",
@@ -293,15 +363,20 @@
       "grammarTips": [
         {
           "noteId": "present-perfect-past-simple",
-          "tipFa": "در ساخت have/has + قسمت سوم فعل، just معمولاً پیش از قسمت سوم می‌آید و yet در پایان جملهٔ منفی یا پرسش قرار می‌گیرد. since + زمان شروع و for + مدت است. برای پرسش تجربه بگویید Have you ever…? نه Did you ever… وقتی زمان مشخصی مطرح نیست.",
+          "tipFa": "در حال کامل، just معمولاً پیش از قسمت سوم فعل و yet معمولاً در پایان پرسش یا جملهٔ منفی می‌آید. برای زمان شروع since و برای مدت for به کار می‌رود. برای پرسش دربارهٔ تجربه تا امروز می‌توان گفت Have you ever…؟",
           "examplesFr": [
-            "I have just moved back.",
+            "I have just moved back after three years in Seattle.",
             "We have wanted to meet for months.",
-            "Have you ever booked a room?"
+            "I have not seen you since the office moved downtown.",
+            "Have you found a job here yet?",
+            "Have you ever booked a library room?"
           ]
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "reunion",
+        "present-perfect"
+      ],
       "study": {
         "canDoFr": [
           "I can share recent life news, ask about experiences, and arrange a reunion."
@@ -329,11 +404,11 @@
             "t11",
             "t14"
           ],
-          "promptFr": "Why do they choose the library, and what must they do today?",
+          "promptFr": "Why do they need a new meeting place, and when do they need to book it?",
           "options": {
-            "a": "The cafe is closed, and they need to book the room today.",
-            "b": "The library is closed, and Maya will book the cafe tomorrow.",
-            "c": "The team has already booked a room for tonight."
+            "a": "The cafe is closed for repairs, and they need to book a room today.",
+            "b": "Their usual meeting place is full, and they need to book a table tomorrow.",
+            "c": "The cafe has reopened, and the team is going there tonight."
           },
           "correctOptionId": "a"
         }
@@ -460,7 +535,7 @@
           "persian": "حل‌شده؛ حل کرد"
         }
       ],
-      "usageNoteFa": "حال کامل برای تجربه تا اکنون، خبر تازه و وضعیتی که هنوز ادامه دارد به کار می‌رود: Have you ever tried…? و I have been back for a week. برای زمان آغاز از since و برای مدت از for استفاده کنید. در جملهٔ منفی yet معمولاً آخر می‌آید؛ برای رویدادی با زمان مشخص مثل on Saturday از گذشتهٔ ساده استفاده نکنید مگر دربارهٔ خود برنامهٔ آینده حرف می‌زنید.",
+      "usageNoteFa": "حال کامل برای تجربه تا امروز، خبر تازه یا وضعیتی که هنوز ادامه دارد به کار می‌رود. since زمان شروع و for مدت را نشان می‌دهد. yet معمولاً در پایان پرسش یا جملهٔ منفی می‌آید. برای رویدادی که در زمانی پایان‌یافته مثل last Saturday رخ داده، از گذشتهٔ ساده استفاده کنید.",
       "questions": [
         {
           "id": "en.b1.catching-up-2.q1",
@@ -472,7 +547,7 @@
             "objective": {
               "fa": "درک مشکل پیش‌آمده"
             },
-            "stimulus": "Tessa: Yes, but I have just heard that it is fully booked on Saturday.",
+            "stimulus": "Tessa: We have planned a welcome dinner for Saturday. Have you ever tried the new place on Oak Street?\n\nTessa: Yes, but I have just heard that it is fully booked on Saturday.",
             "prompt": {
               "fr": "Why do they need to change the plan?",
               "fa": "چرا باید برنامه را تغییر دهند؟"
@@ -487,7 +562,7 @@
             ],
             "evidence": "fully booked on Saturday",
             "feedback": {
-              "fa": "رستوران شنبه کاملاً رزرو شده است."
+              "fa": "برای شنبه هیچ میز خالی در رستوران نمانده است."
             },
             "distractorFeedback": {
               "b": "لوئیس برگشته و با تسا صحبت می‌کند.",
@@ -524,8 +599,8 @@
               "fa": "او نان و سالاد می‌آورد."
             },
             "distractorFeedback": {
-              "b": "لوئیس از کیک یا نوشیدنی نام نمی‌برد.",
-              "c": "آن‌ها به جای رستوران در مرکز محله دیدار می‌کنند."
+              "b": "لوئیس می‌گوید نان و سالاد خریده است.",
+              "c": "او نان و سالادی را می‌آورد که از قبل خریده است."
             }
           },
           "skill": "comprehension"
@@ -540,7 +615,7 @@
             "objective": {
               "fa": "کاربرد for برای مدت"
             },
-            "stimulus": "I have been back ___ only a week",
+            "stimulus": "I have been back ___ only a week.",
             "prompt": {
               "fr": "Complete the sentence with the word used in the dialogue.",
               "fa": "جمله را با واژهٔ گفت‌وگو کامل کنید."
@@ -553,16 +628,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I have been back ___ only a week",
+            "evidence": "I have been back for only a week.",
             "feedback": {
-              "fa": "for برای بیان مدت یک هفته به کار رفته است."
+              "fa": "for مدتِ یک هفته را نشان می‌دهد."
             },
             "distractorFeedback": {
-              "b": "since پیش از زمان شروع می‌آید، نه مدت یک هفته.",
-              "c": "yet در این جملهٔ مثبت و پیش از مدت درست نیست."
+              "b": "since زمان شروع را معرفی می‌کند، نه مدت یک هفته.",
+              "c": "yet جای حرف اضافهٔ بیان مدت را نمی‌گیرد."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         },
         {
           "id": "en.b1.catching-up-2.q4",
@@ -583,8 +659,7 @@
               "fr": "Put the words in order.",
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
-          },
-          "skill": "grammar"
+          }
         },
         {
           "id": "en.b1.catching-up-2.q5",
@@ -594,9 +669,9 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک پایان برنامه‌ریزی"
+              "fa": "درک واکنش گروه به تغییر محل دیدار"
             },
-            "stimulus": "Tessa: Perfect. I have texted the group, and everyone is happy to meet there.",
+            "stimulus": "Tessa: We could meet at the community center instead. I have helped there since last spring.\n\nTessa: Perfect. I have texted the group, and everyone is happy to meet there.",
             "prompt": {
               "fr": "How does the group respond to the new plan?",
               "fa": "گروه چه واکنشی به برنامهٔ تازه نشان می‌دهد؟"
@@ -619,6 +694,76 @@
             }
           },
           "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.catching-up-2.g1",
+          "exercise": {
+            "id": "en.b1.catching-up-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش حال کامل، بعد از فاعل قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "Have you ever ___ the new place on Oak Street?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "try",
+              "b": "trying",
+              "c": "tried"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Have you ever tried the new place on Oak Street?",
+            "feedback": {
+              "fa": "در پرسش حال کامل، بعد از فاعل قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "try شکل ساده است و در حال کامل به tried نیاز داریم.",
+              "b": "trying شکل ing است و برای این پرسش حال کامل مناسب نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.catching-up-2.g2",
+          "exercise": {
+            "id": "en.b1.catching-up-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "با فاعل I در حال کامل از فعل کمکی have استفاده می‌کنیم."
+            },
+            "stimulus": "I ___ just heard that the restaurant is fully booked.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "am",
+              "c": "do"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have just heard that the restaurant is fully booked.",
+            "feedback": {
+              "fa": "با فاعل I در حال کامل از فعل کمکی have استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "am برای ساخت حال کامل با heard به کار نمی‌رود.",
+              "c": "پس از do شکل سادهٔ hear می‌آید، نه heard."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         }
       ],
       "generation": "llm",
@@ -633,15 +778,19 @@
       "grammarTips": [
         {
           "noteId": "present-perfect-past-simple",
-          "tipFa": "در جملهٔ مثبت، فاعل پیش از have/has می‌آید؛ در پرسش جای آن‌ها عوض می‌شود: Have you settled in? just پیش از قسمت سوم فعل می‌آید و already نیز می‌تواند پیش از آن بیاید. برای بازهٔ ادامه‌دار تا اکنون از for + مدت یا since + نقطهٔ شروع استفاده کنید.",
+          "tipFa": "در جملهٔ مثبت فاعل پیش از have/has می‌آید و در پرسش جای آن‌ها عوض می‌شود. در حال کامل، for مدت را نشان می‌دهد و just یا already معمولاً پیش از قسمت سوم فعل می‌آید.",
           "examplesFr": [
-            "I have been back for a week.",
-            "Have you ever tried the new place?",
-            "I have just heard the news."
+            "Have you settled in at the new apartment yet?",
+            "I have been back for only a week.",
+            "I have just heard that it is fully booked on Saturday.",
+            "I have already bought bread and salad."
           ]
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "reunion",
+        "present-perfect"
+      ],
       "study": {
         "canDoFr": [
           "I can catch up with a friend, describe a recent change, and adjust a plan."
@@ -671,10 +820,10 @@
             "t12",
             "t13"
           ],
-          "promptFr": "Why do they change the dinner plan, and what will Luis bring?",
+          "promptFr": "Why do they need to change the dinner plan, and what will Luis bring?",
           "options": {
-            "a": "The restaurant is fully booked, so Luis will bring bread and salad to the center.",
-            "b": "The center is closed, so Luis will bring food to the restaurant.",
+            "a": "The restaurant is fully booked, and Luis will bring bread and salad.",
+            "b": "The group is unavailable, and Luis will bring a cake.",
             "c": "Luis has not returned, so Tessa will cancel dinner."
           },
           "correctOptionId": "a"

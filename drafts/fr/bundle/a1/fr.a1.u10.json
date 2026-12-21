@@ -1,0 +1,700 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a1.messages.1",
+      "targetLanguage": "fr",
+      "titleFr": "Lire des horaires",
+      "objectiveFr": "Lire des horaires simples et comprendre les jours d’ouverture d’un lieu.",
+      "turns": [
+        {
+          "id": "hor1",
+          "speaker": "Affiche",
+          "french": "Bibliothèque du quartier",
+          "persian": "کتابخانهٔ محله"
+        },
+        {
+          "id": "hor2",
+          "speaker": "Affiche",
+          "french": "Du mardi au samedi : 9 h – 18 h.",
+          "persian": "سه‌شنبه تا شنبه: ۹ تا ۱۸."
+        },
+        {
+          "id": "hor3",
+          "speaker": "Affiche",
+          "french": "Le lundi : fermé. Le dimanche : fermé.",
+          "persian": "دوشنبه: تعطیل. یکشنبه: تعطیل."
+        },
+        {
+          "id": "hor4",
+          "speaker": "Mina",
+          "french": "La bibliothèque est ouverte le jeudi ?",
+          "persian": "آیا کتابخانه پنجشنبه بعدازظهر باز است؟"
+        },
+        {
+          "id": "hor5",
+          "speaker": "Samir",
+          "french": "Oui, elle ferme à dix-huit heures.",
+          "persian": "بله، ساعت شش عصر می‌بندد."
+        },
+        {
+          "id": "hor6",
+          "speaker": "Mina",
+          "french": "Et le lundi matin ?",
+          "persian": "و دوشنبه صبح؟"
+        },
+        {
+          "id": "hor7",
+          "speaker": "Samir",
+          "french": "Non, elle est fermée le lundi.",
+          "persian": "نه، دوشنبه تعطیل است."
+        },
+        {
+          "id": "hor8",
+          "speaker": "Mina",
+          "french": "D’accord, j’y vais jeudi à seize heures.",
+          "persian": "باشه، پنجشنبه ساعت چهار می‌روم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une bibliothèque",
+          "persian": "کتابخانه"
+        },
+        {
+          "french": "ouvert / ouverte",
+          "persian": "باز"
+        },
+        {
+          "french": "fermé / fermée",
+          "persian": "بسته / تعطیل"
+        },
+        {
+          "french": "un horaire",
+          "persian": "ساعت کاری"
+        },
+        {
+          "french": "du mardi au samedi",
+          "persian": "از سه‌شنبه تا شنبه"
+        },
+        {
+          "french": "quartier",
+          "persian": "محله"
+        },
+        {
+          "french": "lundi",
+          "persian": "دوشنبه"
+        },
+        {
+          "french": "dimanche",
+          "persian": "یکشنبه"
+        }
+      ],
+      "usageNoteFa": "در اعلان‌ها ساعت 9 h یعنی ساعت ۹ صبح و 18 h یعنی ساعت ۱۸ است. «Fermé» یعنی آن مکان تعطیل است.",
+      "questions": [
+        {
+          "id": "fr.a1.messages.1.q1",
+          "exercise": {
+            "id": "fr.a1.messages.1.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "کتابخانه روز پنجشنبه چه ساعتی می‌بندد؟"
+            },
+            "stimulus": "Du mardi au samedi : 9 h – 18 h.",
+            "prompt": {
+              "fa": "کتابخانه روز پنجشنبه چه ساعتی می‌بندد؟",
+              "fr": "À quelle heure la bibliothèque ferme-t-elle le jeudi ?"
+            },
+            "options": {
+              "18": "À 18 heures",
+              "17": "À 17 heures"
+            },
+            "acceptedOptionIds": [
+              "18"
+            ],
+            "evidence": "Du mardi au samedi : 9 h – 18 h.",
+            "feedback": {
+              "fa": "درست است؛ ساعت بسته‌شدن در روز پنجشنبه ۱۸ است."
+            },
+            "distractorFeedback": {
+              "17": "ساعت پایان اعلام‌شده ۱۸ است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.1.q2",
+          "exercise": {
+            "id": "fr.a1.messages.1.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "کتابخانه دوشنبه باز است؟"
+            },
+            "stimulus": "Le lundi : fermé. Le dimanche : fermé.",
+            "prompt": {
+              "fa": "کتابخانه دوشنبه باز است؟",
+              "fr": "La bibliothèque est-elle ouverte le lundi ?"
+            },
+            "options": {
+              "non": "Non, elle est fermée",
+              "oui": "Oui, elle ouvre à 9 heures"
+            },
+            "acceptedOptionIds": [
+              "non"
+            ],
+            "evidence": "Le lundi : fermé.",
+            "feedback": {
+              "fa": "درست است؛ کتابخانه دوشنبه تعطیل است."
+            },
+            "distractorFeedback": {
+              "oui": "در اعلان نوشته شده دوشنبه تعطیل است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.1.q3",
+          "skill": "grammar",
+          "exercise": {
+            "id": "fr.a1.messages.1.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "بیان روز یا ساعت با ساختار مناسب"
+            },
+            "stimulus": "La bibliothèque est ouverte ___ jeudi ?",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "du",
+              "b": "le",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "La bibliothèque est ouverte le jeudi ?",
+            "feedback": {
+              "fa": "برای گفتن روز باز بودن کتابخانه از حرف تعریف «le» پیش از «jeudi» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«du» می‌تواند آغاز بازه را نشان دهد و روز باز بودن با «le» بیان می‌شود.",
+              "c": "«au» در این ساختار پیش از روز هفته نمی‌آید."
+            }
+          },
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a1.messages.1.q4",
+          "reorder": {
+            "id": "fr.a1.messages.1.q4",
+            "sentence": "Oui, elle ferme à dix-huit heures.",
+            "tokens": [
+              "heures.",
+              "dix-huit",
+              "à",
+              "ferme",
+              "elle",
+              "Oui,"
+            ],
+            "prompt": {
+              "fr": "Remettez les mots dans l’ordre pour retrouver la phrase du dialogue.",
+              "fa": "واژه‌ها را مرتب کنید تا همان جملهٔ گفت‌وگو ساخته شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.1.g1",
+          "exercise": {
+            "id": "fr.a1.messages.1.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "بیان روز یا ساعت با ساختار مناسب"
+            },
+            "stimulus": "La bibliothèque ferme ___ dix-huit heures.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "à",
+              "b": "de",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "La bibliothèque ferme à dix-huit heures.",
+            "feedback": {
+              "fa": "پیش از ساعت انجام یک کار، مانند ساعت بسته شدن، «à» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«de» آغاز یک بازهٔ زمانی را معرفی می‌کند.",
+              "c": "پیش از «dix-huit heures» حرف تعریف «le» نداریم که با «à» به «au» تبدیل شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a1.messages.1.g2",
+          "exercise": {
+            "id": "fr.a1.messages.1.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "بیان روز یا ساعت با ساختار مناسب"
+            },
+            "stimulus": "La bibliothèque est ouverte de 9 h ___ 18 h.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "au",
+              "b": "à",
+              "c": "de"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "La bibliothèque est ouverte de 9 h à 18 h.",
+            "feedback": {
+              "fa": "در ساختار «de … à …»، پایان بازه با «à» معرفی می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "برای پایان بازه پیش از «18 h» از «à» استفاده می‌کنیم چون این ساعت حرف تعریف ندارد.",
+              "c": "«de» در این ساختار آغاز بازه را معرفی می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u10",
+      "order": 1,
+      "grammarNoteIds": [
+        "date-et-heure"
+      ],
+      "grammarTips": [
+        {
+          "tipFa": "در برنامهٔ هفتگی، «le jeudi» یعنی «پنجشنبه‌ها»؛ برای بیان بازهٔ ساعت از «de … à …» استفاده می‌کنیم.",
+          "examplesFr": [
+            "La bibliothèque est ouverte le jeudi de 9 h à 18 h."
+          ],
+          "noteId": "date-et-heure"
+        }
+      ],
+      "resourceTags": [
+        "notice",
+        "bibliotheque",
+        "horaires"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux comprendre des horaires simples sur une affiche.",
+          "Je peux repérer les jours où un lieu est ouvert ou fermé."
+        ],
+        "goals": [
+          "read_opening_hours",
+          "understand_simple_notice",
+          "plan_visit_from_notice"
+        ],
+        "reviewOf": [
+          "fr.a1.demarches.1",
+          "fr.a1.semaine"
+        ],
+        "readingText": "BIBLIOTHÈQUE\nMardi–samedi : 9 h–18 h\nLundi et dimanche : fermé",
+        "production": {
+          "promptFr": "Lisez les horaires d’un lieu que vous voulez visiter. Répondez à la question d’un ami : quel jour peut-on y aller et à quelle heure ferme-t-il ?",
+          "promptFa": "ساعت‌های مکانی را که می‌خواهید به آن بروید بخوانید. به دوستتان بگویید چه روزی می‌توان رفت و چه ساعتی بسته می‌شود.",
+          "sampleAnswer": "On peut y aller jeudi. La bibliothèque ferme à dix-huit heures.",
+          "checklistFr": [
+            "Nommez un jour d’ouverture indiqué.",
+            "Donnez l’heure de fermeture exacte.",
+            "Utilisez « ouvert » ou « fermé » correctement."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "hor1",
+            "hor2",
+            "hor3",
+            "hor4",
+            "hor5",
+            "hor6",
+            "hor7",
+            "hor8"
+          ],
+          "promptFr": "Quel jour la bibliothèque est-elle fermée ?",
+          "options": {
+            "a": "Le samedi et le dimanche",
+            "b": "Le lundi et le mardi",
+            "c": "Le lundi et le dimanche"
+          },
+          "correctOptionId": "c"
+        }
+      },
+      "cover": "images/unit-10/lessonimg_messages_1.webp"
+    },
+    {
+      "id": "fr.a1.messages.2",
+      "targetLanguage": "fr",
+      "titleFr": "Écrire une carte",
+      "objectiveFr": "Écrire un message personnel court pour raconter un séjour et donner des nouvelles.",
+      "turns": [
+        {
+          "id": "msg1",
+          "speaker": "Mina",
+          "french": "Salut Lila ! Je suis à Nice avec ma sœur.",
+          "persian": "سلام لیلا! من با خواهرم در نیس هستم."
+        },
+        {
+          "id": "msg2",
+          "speaker": "Mina",
+          "french": "Il fait beau et nous visitons la vieille ville.",
+          "persian": "هوا خوب است و از شهر قدیمی دیدن می‌کنیم."
+        },
+        {
+          "id": "msg3",
+          "speaker": "Mina",
+          "french": "Hier, nous avons mangé une glace près du port.",
+          "persian": "دیروز نزدیک بندر بستنی خوردیم."
+        },
+        {
+          "id": "msg4",
+          "speaker": "Mina",
+          "french": "Demain, nous allons à la plage.",
+          "persian": "فردا به ساحل می‌رویم."
+        },
+        {
+          "id": "msg5",
+          "speaker": "Mina",
+          "french": "Je rentre dimanche soir.",
+          "persian": "یکشنبه‌شب برمی‌گردم."
+        },
+        {
+          "id": "msg6",
+          "speaker": "Mina",
+          "french": "À bientôt ! Bises, Mina.",
+          "persian": "به‌زودی می‌بینمت! بوس، مینا."
+        },
+        {
+          "id": "msg7",
+          "speaker": "Lila",
+          "french": "Merci pour ta carte ! La vieille ville est jolie ?",
+          "persian": "ممنون برای کارتت! شهر قدیمی زیباست؟"
+        },
+        {
+          "id": "msg8",
+          "speaker": "Mina",
+          "french": "Oui, et la plage est près de notre hôtel.",
+          "persian": "بله، و ساحل نزدیک هتل ماست."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une carte postale",
+          "persian": "کارت پستال"
+        },
+        {
+          "french": "visiter",
+          "persian": "بازدید کردن"
+        },
+        {
+          "french": "la vieille ville",
+          "persian": "شهر قدیمی"
+        },
+        {
+          "french": "rentrer",
+          "persian": "برگشتن"
+        },
+        {
+          "french": "à bientôt",
+          "persian": "به‌زودی می‌بینمت"
+        },
+        {
+          "french": "hôtel",
+          "persian": "هتل"
+        },
+        {
+          "french": "glace",
+          "persian": "بستنی"
+        },
+        {
+          "french": "plage",
+          "persian": "ساحل"
+        }
+      ],
+      "usageNoteFa": "در کارت یا پیام دوستانه، می‌توان با سلام شروع کرد، چند خبر کوتاه نوشت و با عبارتی مانند «À bientôt !» پایان داد.",
+      "questions": [
+        {
+          "id": "fr.a1.messages.2.q1",
+          "exercise": {
+            "id": "fr.a1.messages.2.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "مینا با چه کسی به نیس رفته است؟"
+            },
+            "stimulus": "Je suis à Nice avec ma sœur.",
+            "prompt": {
+              "fa": "چه کسی در نیس همراه میناست؟",
+              "fr": "Avec qui Mina est-elle à Nice ?"
+            },
+            "options": {
+              "soeur": "Avec sa sœur",
+              "amie": "Avec son amie"
+            },
+            "acceptedOptionIds": [
+              "soeur"
+            ],
+            "evidence": "avec ma sœur",
+            "feedback": {
+              "fa": "مینا در کارت می‌گوید که در نیس با خواهرش است."
+            },
+            "distractorFeedback": {
+              "amie": "مینا می‌گوید با خواهرش است، نه دوستش."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.2.q2",
+          "exercise": {
+            "id": "fr.a1.messages.2.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "مینا چه زمانی به خانه برمی‌گردد؟"
+            },
+            "stimulus": "Je rentre dimanche soir.",
+            "prompt": {
+              "fa": "مینا چه زمانی به خانه برمی‌گردد؟",
+              "fr": "Quand Mina rentre-t-elle ?"
+            },
+            "options": {
+              "dimanche": "Dimanche soir",
+              "samedi": "Samedi soir"
+            },
+            "acceptedOptionIds": [
+              "dimanche"
+            ],
+            "evidence": "dimanche soir",
+            "feedback": {
+              "fa": "درست است؛ او یکشنبه‌شب برمی‌گردد."
+            },
+            "distractorFeedback": {
+              "samedi": "زمان بازگشت یکشنبه‌شب است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.2.q3",
+          "skill": "grammar",
+          "exercise": {
+            "id": "fr.a1.messages.2.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "Demain, nous ___ à la plage. (aller)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "allez",
+              "b": "vont",
+              "c": "allons"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Demain, nous allons à la plage.",
+            "feedback": {
+              "fa": "وقتی «nous» فاعل است، برای گفتن «فردا به ساحل می‌رویم» از «allons» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«allez» شکل این فعل برای «vous» است.",
+              "b": "«vont» شکل این فعل برای «ils» یا «elles» است."
+            }
+          },
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a1.messages.2.q4",
+          "reorder": {
+            "id": "fr.a1.messages.2.q4",
+            "sentence": "Demain, nous allons à la plage.",
+            "tokens": [
+              "plage.",
+              "la",
+              "à",
+              "allons",
+              "nous",
+              "Demain,"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جمله‌ای از کارت پستال ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase de la carte."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.messages.2.g1",
+          "exercise": {
+            "id": "fr.a1.messages.2.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "Je ___ à Nice avec ma sœur. (être)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "es",
+              "b": "est",
+              "c": "suis"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Je suis à Nice avec ma sœur.",
+            "feedback": {
+              "fa": "در زمان حال، شکل فعل «être» برای «je» برابر «suis» است."
+            },
+            "distractorFeedback": {
+              "a": "«es» شکل فعل «être» برای «tu» است.",
+              "b": "«est» شکل فعل «être» برای «il» یا «elle» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a1.messages.2.g2",
+          "exercise": {
+            "id": "fr.a1.messages.2.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب شکل درست فعل در جمله"
+            },
+            "stimulus": "Nous ___ la vieille ville. (visiter)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "visitons",
+              "b": "visitez",
+              "c": "visitent"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nous visitons la vieille ville.",
+            "feedback": {
+              "fa": "در زمان حال، فعل «visiter» با «nous» به «-ons» ختم می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "«visitez» با فاعل «vous» می‌آید.",
+              "c": "«visitent» با فاعل «ils» یا «elles» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u10",
+      "order": 2,
+      "grammarNoteIds": [
+        "present"
+      ],
+      "grammarTips": [
+        {
+          "tipFa": "زمان حال همراه با واژه‌ای مانند «demain» می‌تواند برنامه‌ای برای آینده را بیان کند.",
+          "examplesFr": [
+            "Demain, nous allons à la plage."
+          ],
+          "noteId": "present"
+        }
+      ],
+      "resourceTags": [
+        "message",
+        "voyage",
+        "correspondance"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux écrire un court message personnel.",
+          "Je peux donner des nouvelles, dire où je suis et parler d’un projet proche.",
+          "Je peux commencer et terminer un message amical."
+        ],
+        "goals": [
+          "write_short_postcard",
+          "write_personal_message",
+          "use_greeting_and_closing"
+        ],
+        "reviewOf": [
+          "fr.a1.messages.1",
+          "fr.a1.loisirs.3",
+          "fr.a1.weekend"
+        ],
+        "readingText": "Salut Lila ! Je suis à Nice avec ma sœur. Il fait beau et nous visitons la vieille ville. Hier, nous avons mangé une glace près du port. Demain, nous allons à la plage. Je rentre dimanche soir. À bientôt ! Bises, Mina.",
+        "production": {
+          "promptFr": "Écrivez une courte carte à un ami depuis une ville que vous visitez. Donnez de vos nouvelles, racontez une activité et dites ce que vous allez faire demain.",
+          "promptFa": "از شهری که در آن گردش می‌کنید کارت کوتاهی برای دوستتان بنویسید. خبر بدهید، از فعالیتی بگویید و توضیح دهید فردا چه می‌کنید.",
+          "sampleAnswer": "Salut Amir ! Je suis à Lyon avec mon frère. Nous visitons le centre-ville et nous mangeons dans un petit café. Demain, nous allons au musée. Je rentre lundi. À bientôt ! Mina.",
+          "checklistFr": [
+            "Commencez et terminez par une formule amicale.",
+            "Donnez au moins deux informations concrètes sur le séjour.",
+            "Mentionnez une activité passée ou prévue."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "msg1",
+            "msg2",
+            "msg3",
+            "msg4",
+            "msg5",
+            "msg6",
+            "msg7",
+            "msg8"
+          ],
+          "promptFr": "Que fait Mina demain ?",
+          "options": {
+            "a": "Elle visite un musée",
+            "b": "Elle va à la plage",
+            "c": "Elle rentre chez elle"
+          },
+          "correctOptionId": "b"
+        }
+      },
+      "cover": "images/unit-10/lessonimg_messages_2.webp"
+    }
+  ]
+}

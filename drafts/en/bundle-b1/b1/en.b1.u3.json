@@ -133,10 +133,10 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Dana: Welcome, Luis. What interested you in our clinic scheduler position?\nLuis: I have worked with customers for four years, and I enjoy helping people find clear answers.\nDana: What have you learned from that work?\nLuis: I have learned to stay calm when several people need help at once.\nDana: Can you tell me about a time you had to fix a mistake?\nLuis: Last spring, I booked two customers for the same time by mistake.\nDana: How did you handle it?\nLuis: I called both people, apologized, and found a new time that worked for each of them.\nDana: Have you used scheduling software before?\nLuis: Yes, I have used two systems, and I have trained three new coworkers on one of them.\nDana: Our computer has just frozen, so I cannot show you the calendar.\nLuis: No problem. If you describe the steps, I can explain how I would organize the appointments.\nDana: That works. You have given clear examples, and I would like you to meet the team next week.\nLuis: Thank you. I have enjoyed speaking with you, and I am available Tuesday or Thursday.",
+            "stimulus": "Dana: Welcome, Luis. What interested you in our clinic scheduler position?",
             "prompt": {
-              "fr": "What position is Luis interviewing for?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What job is Luis interviewing for?",
+              "fa": "لوئیس برای چه شغلی مصاحبه می‌کند؟"
             },
             "options": {
               "a": "A clinic scheduler",
@@ -146,15 +146,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "our clinic scheduler position",
+            "evidence": "Welcome, Luis. What interested you in our clinic scheduler position?",
             "feedback": {
               "fa": "لوئیس برای هماهنگی نوبت‌های درمانگاه درخواست داده است."
             },
             "distractorFeedback": {
-              "b": "لوئیس دربارهٔ کار در درمانگاه صحبت می‌کند، اما پزشک نیست.",
-              "c": "رایانه در مصاحبه هنگ کرد، ولی این شغل موردنظر او نیست."
+              "b": "مصاحبه برای هماهنگی نوبت‌های درمانگاه است.",
+              "c": "هنگ کردن رایانه بخشی از ماجراست؛ شغل دربارهٔ هماهنگی نوبت‌هاست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-1.q2",
@@ -166,28 +167,29 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Dana: Welcome, Luis. What interested you in our clinic scheduler position?\nLuis: I have worked with customers for four years, and I enjoy helping people find clear answers.\nDana: What have you learned from that work?\nLuis: I have learned to stay calm when several people need help at once.\nDana: Can you tell me about a time you had to fix a mistake?\nLuis: Last spring, I booked two customers for the same time by mistake.\nDana: How did you handle it?\nLuis: I called both people, apologized, and found a new time that worked for each of them.\nDana: Have you used scheduling software before?\nLuis: Yes, I have used two systems, and I have trained three new coworkers on one of them.\nDana: Our computer has just frozen, so I cannot show you the calendar.\nLuis: No problem. If you describe the steps, I can explain how I would organize the appointments.\nDana: That works. You have given clear examples, and I would like you to meet the team next week.\nLuis: Thank you. I have enjoyed speaking with you, and I am available Tuesday or Thursday.",
+            "stimulus": "Dana: Can you tell me about a time you had to fix a mistake?\n\nLuis: Last spring, I booked two customers for the same time by mistake.",
             "prompt": {
               "fr": "What mistake did Luis describe?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
               "a": "He called the wrong clinic.",
-              "b": "He booked two customers at the same time.",
+              "b": "He booked two customers for the same time slot.",
               "c": "He forgot to train a coworker."
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I booked two customers for the same time by mistake.",
+            "evidence": "Last spring, I booked two customers for the same time by mistake.",
             "feedback": {
-              "fa": "لوئیس گفت برای دو مشتری به‌اشتباه یک زمان مشترک ثبت کرده بود."
+              "fa": "لوئیس به‌اشتباه برای دو مشتری در یک زمان نوبت ثبت کرد."
             },
             "distractorFeedback": {
-              "a": "در گفت‌وگو اشاره‌ای به تماس با درمانگاه اشتباه نشده است.",
+              "a": "اشتباه به ثبت دو نوبت در یک زمان مربوط بود؛ لوئیس پس از آن با هر دو مشتری تماس گرفت.",
               "c": "او از آموزش همکارانش گفت، نه فراموش کردن آموزش."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-1.q3",
@@ -199,28 +201,29 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Dana: Welcome, Luis. What interested you in our clinic scheduler position?\nLuis: I have worked with customers for four years, and I enjoy helping people find clear answers.\nDana: What have you learned from that work?\nLuis: I have learned to stay calm when several people need help at once.\nDana: Can you tell me about a time you had to fix a mistake?\nLuis: Last spring, I booked two customers for the same time by mistake.\nDana: How did you handle it?\nLuis: I called both people, apologized, and found a new time that worked for each of them.\nDana: Have you used scheduling software before?\nLuis: Yes, I have used two systems, and I have trained three new coworkers on one of them.\nDana: Our computer has just frozen, so I cannot show you the calendar.\nLuis: No problem. If you describe the steps, I can explain how I would organize the appointments.\nDana: That works. You have given clear examples, and I would like you to meet the team next week.\nLuis: Thank you. I have enjoyed speaking with you, and I am available Tuesday or Thursday.",
+            "stimulus": "Dana: Our computer has just frozen, so I cannot show you the calendar.\n\nLuis: No problem. If you describe the steps, I can explain how I would organize the appointments.",
             "prompt": {
-              "fr": "How did Luis respond when the computer froze?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What did Luis offer to explain when the computer froze?",
+              "fa": "وقتی رایانه هنگ کرد، لوئیس پیشنهاد داد چه چیزی را توضیح دهد؟"
             },
             "options": {
-              "a": "He offered to describe his process.",
-              "b": "He ended the interview.",
-              "c": "He asked Dana to call both customers."
+              "a": "How he would organize the appointments.",
+              "b": "How he would fix the computer.",
+              "c": "How he would train Dana to use the software."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If you describe the steps, I can explain how I would organize the appointments.",
+            "evidence": "No problem. If you describe the steps, I can explain how I would organize the appointments.",
             "feedback": {
-              "fa": "لوئیس پیشنهاد کرد روند کارش را توضیح دهد."
+              "fa": "لوئیس پیشنهاد کرد توضیح بدهد که نوبت‌ها را چطور مرتب می‌کند."
             },
             "distractorFeedback": {
-              "b": "مصاحبه ادامه پیدا کرد و برای هفتهٔ بعد قرار گذاشتند.",
-              "c": "تماس با مشتریان مربوط به اشتباه قبلی او بود."
+              "b": "لوئیس به‌جای نمایش تقویم پیشنهاد کرد روش تنظیم نوبت‌ها را توضیح دهد؛ پیشنهاد تعمیر رایانه نداد.",
+              "c": "آموزش همکاران به تجربهٔ قبلی لوئیس مربوط بود؛ پیشنهاد فعلی او توضیح روش تنظیم نوبت‌ها بود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-1.q4",
@@ -232,28 +235,30 @@
             "objective": {
               "fa": "کامل کردن جمله از روی گفت‌وگو"
             },
-            "stimulus": "___ have used two systems, and I have trained three new coworkers on one of them.",
+            "stimulus": "I have ___ two scheduling systems.",
             "prompt": {
-              "fr": "Complete Luis’s sentence: ___ have used two systems.",
-              "fa": "جمله را از روی گفت‌وگو کامل کنید."
+              "fr": "Complete Luis’s sentence about his experience.",
+              "fa": "جملهٔ لوئیس دربارهٔ تجربه‌اش را کامل کنید."
             },
             "options": {
-              "a": "I",
-              "b": "Dana",
-              "c": "They"
+              "a": "used",
+              "b": "use",
+              "c": "using"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "have used two systems",
+            "evidence": "I have used two scheduling systems.",
             "feedback": {
-              "fa": "فاعل جملهٔ لوئیس I است و جمله در گفت‌وگو آمده است."
+              "fa": "برای بیان تجربه با حال کامل، بعد از have قسمت سوم used می‌آید."
             },
             "distractorFeedback": {
-              "b": "دانا دربارهٔ تجربهٔ خودش صحبت نمی‌کند.",
-              "c": "در این جمله فاعل، خود لوئیس است."
+              "b": "use شکل ساده است و بعد از have کمکی به used نیاز داریم.",
+              "c": "using شکل ing است و بعد از have به‌تنهایی حال کامل نمی‌سازد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         },
         {
           "id": "en.b1.interview-practice-1.q5",
@@ -283,6 +288,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.interview-practice-1.g1",
+          "exercise": {
+            "id": "en.b1.interview-practice-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کاری که در گذشته شروع شده و تا حالا ادامه دارد، با for از حال کامل استفاده می‌کنیم."
+            },
+            "stimulus": "I still work with customers. I ___ with them for four years so far.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "work",
+              "b": "have worked",
+              "c": "am working"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I still work with customers. I have worked with them for four years so far.",
+            "feedback": {
+              "fa": "برای کاری که در گذشته شروع شده و تا حالا ادامه دارد، با for از حال کامل استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "work فقط وضع فعلی را می‌گوید و بازهٔ چهار ساله تا امروز را نشان نمی‌دهد.",
+              "c": "am working کاری در جریان را نشان می‌دهد، اما اینجا برای بازهٔ منتهی به اکنون به حال کامل نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.interview-practice-1.g2",
+          "exercise": {
+            "id": "en.b1.interview-practice-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای رویداد تمام‌شده در زمان مشخصی مثل last spring، گذشتهٔ ساده می‌آید."
+            },
+            "stimulus": "Last spring, I ___ two customers for the same time by mistake.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "have booked",
+              "b": "book",
+              "c": "booked"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Last spring, I booked two customers for the same time by mistake.",
+            "feedback": {
+              "fa": "برای رویداد تمام‌شده در زمان مشخصی مثل last spring، گذشتهٔ ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "have booked با زمان تمام‌شدهٔ last spring سازگار نیست.",
+              "b": "book حال ساده است، اما این اشتباه بهار گذشته رخ داد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.interview-practice-1.g3",
+          "exercise": {
+            "id": "en.b1.interview-practice-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پس از have در حال کامل، قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "I have ___ three new coworkers so far.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "trained",
+              "b": "train",
+              "c": "training"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have trained three new coworkers so far.",
+            "feedback": {
+              "fa": "پس از have در حال کامل، قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "train شکل ساده است و بعد از have کمکی به trained نیاز داریم.",
+              "c": "training شکل ing است و بعد از have به‌تنهایی حال کامل نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         }
       ],
       "generation": "llm",
@@ -296,16 +406,18 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای تجربه‌ای که زمان دقیق آن مهم نیست، از حال کامل استفاده کنید: have/has + شکل سوم فعل. وقتی زمان گذشته مشخص است یا داستان یک رویداد تمام‌شده را می‌گویید، گذشتهٔ ساده به کار ببرید. در انگلیسی فاعل را حذف نکنید و بعد از have/has شکل سوم فعل بیاورید.",
+          "tipFa": "برای تجربه یا کاری که تا امروز ادامه دارد از حال کامل، یعنی have/has و قسمت سوم فعل، استفاده کنید. برای اتفاقی که در زمان پایان‌یافته‌ای مثل last spring رخ داده، گذشتهٔ ساده به کار می‌رود.",
           "examplesFr": [
-            "I have worked with customers for four years.",
-            "Last spring, I booked two customers for the same time by mistake.",
-            "I have used two systems, and I have trained three new coworkers."
+            "I have worked with customers for four years, and I enjoy helping people find clear answers.",
+            "Last spring, I booked two customers for the same time by mistake."
           ],
           "noteId": "present-perfect-past-simple"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "work",
+        "job-interview"
+      ],
       "study": {
         "canDoFr": [
           "I can describe my work experience and explain how I solved a problem in an interview."
@@ -479,7 +591,7 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Priya: Thanks for joining the video interview, Elena. How did you hear about this support role?\nElena: A former coworker told me about it. I have helped customers by phone for six years.\nPriya: What kinds of questions have you answered most often?\nElena: I have explained bills, changed account details, and helped people reset passwords.\nPriya: What strength would you bring to our team?\nElena: I listen carefully, and I have learned to explain difficult steps in simple words.\nPriya: Tell me about a customer who was upset.\nElena: Last month, a customer could not sign in before a payment was due. I checked the account and found an old email address.\nPriya: What happened after that?\nElena: I updated the address with the customer, and she signed in right away. She thanked me before we ended the call.\nPriya: Our training starts on Monday, but the calendar invite has the wrong time zone.\nElena: I have noticed the same issue before. If you send the correct time, I will confirm it today.\nPriya: I will send an updated invite now. Your examples show the patience we need.\nElena: Great, thank you. I have enjoyed our conversation, and I look forward to hearing from you.",
+            "stimulus": "Elena: A former coworker told me about it. I have helped customers by phone for six years.",
             "prompt": {
               "fr": "What kind of work has Elena done for six years?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -492,7 +604,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I have helped customers by phone for six years.",
+            "evidence": "A former coworker told me about it. I have helped customers by phone for six years.",
             "feedback": {
               "fa": "النا می‌گوید شش سال تلفنی به مشتریان کمک کرده است."
             },
@@ -500,7 +612,8 @@
               "b": "در گفت‌وگو از آموزش کلاس‌های رایانه‌ای حرفی نیست.",
               "c": "او برای سمت پشتیبانی مصاحبه می‌کند، نه مدیریت درمانگاه."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-2.q2",
@@ -512,7 +625,7 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Priya: Thanks for joining the video interview, Elena. How did you hear about this support role?\nElena: A former coworker told me about it. I have helped customers by phone for six years.\nPriya: What kinds of questions have you answered most often?\nElena: I have explained bills, changed account details, and helped people reset passwords.\nPriya: What strength would you bring to our team?\nElena: I listen carefully, and I have learned to explain difficult steps in simple words.\nPriya: Tell me about a customer who was upset.\nElena: Last month, a customer could not sign in before a payment was due. I checked the account and found an old email address.\nPriya: What happened after that?\nElena: I updated the address with the customer, and she signed in right away. She thanked me before we ended the call.\nPriya: Our training starts on Monday, but the calendar invite has the wrong time zone.\nElena: I have noticed the same issue before. If you send the correct time, I will confirm it today.\nPriya: I will send an updated invite now. Your examples show the patience we need.\nElena: Great, thank you. I have enjoyed our conversation, and I look forward to hearing from you.",
+            "stimulus": "Elena: Last month, a customer could not sign in before a payment was due. I checked the account and found an old email address.\n\nElena: I updated the address with the customer, and she signed in right away. She thanked me before we ended the call.",
             "prompt": {
               "fr": "What stopped the customer from signing in?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -525,15 +638,16 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I checked the account and found an old email address.",
+            "evidence": "I updated the address with the customer, and she signed in right away. She thanked me before we ended the call.",
             "feedback": {
-              "fa": "النا نشانی ایمیل قدیمی را علت مشکل ورود پیدا کرد."
+              "fa": "ثبت بودن ایمیل قدیمی مانع ورود شده بود؛ پس از اصلاح نشانی، مشتری وارد شد."
             },
             "distractorFeedback": {
-              "a": "پرداخت موعدش رسیده بود، اما این مانع ورود نبود.",
-              "c": "گفت‌وگو هیچ تلفن خرابی را ذکر نمی‌کند."
+              "a": "موعد پرداخت نزدیک بود، اما مشکل ورود با اصلاح نشانی ایمیل حل شد.",
+              "c": "مشکل در اطلاعات حساب بود؛ خرابی تلفن مطرح نشد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-2.q3",
@@ -545,7 +659,7 @@
             "objective": {
               "fa": "درک نکته‌ای از گفت‌وگو"
             },
-            "stimulus": "Priya: Thanks for joining the video interview, Elena. How did you hear about this support role?\nElena: A former coworker told me about it. I have helped customers by phone for six years.\nPriya: What kinds of questions have you answered most often?\nElena: I have explained bills, changed account details, and helped people reset passwords.\nPriya: What strength would you bring to our team?\nElena: I listen carefully, and I have learned to explain difficult steps in simple words.\nPriya: Tell me about a customer who was upset.\nElena: Last month, a customer could not sign in before a payment was due. I checked the account and found an old email address.\nPriya: What happened after that?\nElena: I updated the address with the customer, and she signed in right away. She thanked me before we ended the call.\nPriya: Our training starts on Monday, but the calendar invite has the wrong time zone.\nElena: I have noticed the same issue before. If you send the correct time, I will confirm it today.\nPriya: I will send an updated invite now. Your examples show the patience we need.\nElena: Great, thank you. I have enjoyed our conversation, and I look forward to hearing from you.",
+            "stimulus": "Priya: Our training starts on Monday, but the calendar invite has the wrong time zone.\n\nElena: I have noticed the same issue before. If you send the correct time, I will confirm it today.",
             "prompt": {
               "fr": "What problem did Priya notice in the calendar invite?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -558,15 +672,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the calendar invite has the wrong time zone",
+            "evidence": "I have noticed the same issue before. If you send the correct time, I will confirm it today.",
             "feedback": {
               "fa": "مشکل دعوت‌نامه، منطقهٔ زمانی نادرست بود."
             },
             "distractorFeedback": {
-              "b": "دعوت‌نامه برای النا بود؛ زمان آن اشتباه بود.",
-              "c": "آموزش دوشنبه است و روز آن اشتباه نبود."
+              "b": "پریا از منطقهٔ زمانیِ اشتباه گفت، نه گیرندهٔ اشتباه.",
+              "c": "پریا گفت دوره دوشنبه شروع می‌شود؛ ایراد در منطقهٔ زمانی دعوت‌نامه بود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.interview-practice-2.q4",
@@ -591,15 +706,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "helped customers by phone for six years",
+            "evidence": "I have helped customers by phone for six years.",
             "feedback": {
-              "fa": "برای بیان تجربه‌ای که تا اکنون ادامه داشته، النا از حال کامل استفاده می‌کند."
+              "fa": "برای بیان شش سال کار تا زمان مصاحبه، با I از have و قسمت سوم helped استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "b": "گذشتهٔ ساده بدون زمان مشخص یا ساخت مناسب این جمله نیست.",
-              "c": "بعد از am در اینجا شکل فعلی helped نمی‌آید."
+              "b": "بعد از did شکل سادهٔ help لازم است، نه helped.",
+              "c": "am با helped حال کامل نمی‌سازد؛ در این جمله فاعل خودش به مشتریان کمک کرده است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         },
         {
           "id": "en.b1.interview-practice-2.q5",
@@ -626,6 +743,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.interview-practice-2.g1",
+          "exercise": {
+            "id": "en.b1.interview-practice-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کاری که از گذشته تا اکنون ادامه دارد، با for از حال کامل استفاده می‌کنیم."
+            },
+            "stimulus": "I still help customers by phone. I ___ them by phone for six years so far.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "help",
+              "b": "have helped",
+              "c": "am helping"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I still help customers by phone. I have helped them by phone for six years so far.",
+            "feedback": {
+              "fa": "برای کاری که از گذشته تا اکنون ادامه دارد، با for از حال کامل استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "help در حال ساده بازهٔ شش‌سالهٔ منتهی به اکنون را بیان نمی‌کند.",
+              "c": "am helping آغاز کار در شش سال پیش را به زمان حال پیوند نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.interview-practice-2.g2",
+          "exercise": {
+            "id": "en.b1.interview-practice-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اتفاقی که ماه گذشته رخ داد با گذشتهٔ ساده بیان می‌شود؛ گذشتهٔ find می‌شود found."
+            },
+            "stimulus": "Last month, I ___ an old email address on a customer’s account.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "find",
+              "b": "have found",
+              "c": "found"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Last month, I found an old email address on a customer’s account.",
+            "feedback": {
+              "fa": "اتفاقی که ماه گذشته رخ داد با گذشتهٔ ساده بیان می‌شود؛ گذشتهٔ find می‌شود found."
+            },
+            "distractorFeedback": {
+              "a": "find شکل حال ساده است و این رویداد در گذشته پایان یافته است.",
+              "b": "have found حال کامل است و برای این رویداد با last month به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
+        },
+        {
+          "id": "en.b1.interview-practice-2.g3",
+          "exercise": {
+            "id": "en.b1.interview-practice-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حال کامل، پس از have قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "I have ___ the same sign-in issue before.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "noticed",
+              "b": "notice",
+              "c": "noticing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I have noticed the same sign-in issue before.",
+            "feedback": {
+              "fa": "در حال کامل، پس از have قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "notice شکل ساده است و در حال کامل به noticed نیاز داریم.",
+              "c": "noticing شکل ing است و بعد از have به‌تنهایی حال کامل نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-perfect-past-simple"
         }
       ],
       "generation": "llm",
@@ -639,16 +861,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای تجربه‌ای که زمان دقیق آن مهم نیست، از حال کامل استفاده کنید: have/has + شکل سوم فعل. وقتی زمان گذشته مشخص است یا داستان یک رویداد تمام‌شده را می‌گویید، گذشتهٔ ساده به کار ببرید. در انگلیسی فاعل را حذف نکنید و بعد از have/has شکل سوم فعل بیاورید.",
+          "tipFa": "برای تجربه تا امروز از have/has و قسمت سوم فعل استفاده کنید. برای تعریف رویدادی در زمان پایان‌یافته‌ای مثل last month، از گذشتهٔ ساده استفاده کنید.",
           "examplesFr": [
             "I have helped customers by phone for six years.",
-            "Last month, a customer could not sign in before a payment was due.",
-            "I have noticed the same issue before."
+            "Last month, a customer could not sign in before a payment was due."
           ],
           "noteId": "present-perfect-past-simple"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "work",
+        "customer-support"
+      ],
       "study": {
         "canDoFr": [
           "I can connect my past experience to a customer problem and suggest a clear next step."
@@ -680,10 +904,10 @@
             "t11",
             "t12"
           ],
-          "promptFr": "What was wrong with the training invitation, and what did Elena offer to do?",
+          "promptFr": "What was wrong with the invitation, and what did Elena offer to do?",
           "options": {
             "a": "The date was wrong, and Elena offered to change it.",
-            "b": "The time zone was wrong, and Elena asked Priya to send the correct time.",
+            "b": "The time zone was wrong, and Elena offered to confirm the corrected time.",
             "c": "The link was broken, and Elena ended the call."
           },
           "correctOptionId": "b"

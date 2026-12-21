@@ -1,0 +1,1484 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a1.maison",
+      "targetLanguage": "fr",
+      "titleFr": "Ma maison",
+      "objectiveFr": "Décrire sa maison et dire où l’on habite.",
+      "turns": [
+        {
+          "id": "maison1",
+          "speaker": "Nina",
+          "french": "Tu habites où, Sami ?",
+          "persian": "کجا زندگی می‌کنی، سامی؟"
+        },
+        {
+          "id": "maison2",
+          "speaker": "Sami",
+          "french": "J’habite dans une petite maison.",
+          "persian": "در یک خانهٔ کوچک زندگی می‌کنم."
+        },
+        {
+          "id": "maison3",
+          "speaker": "Nina",
+          "french": "Elle est près du centre ?",
+          "persian": "نزدیک مرکز شهر است؟"
+        },
+        {
+          "id": "maison4",
+          "speaker": "Sami",
+          "french": "Oui, elle est près du centre-ville.",
+          "persian": "بله، نزدیک مرکز شهر است."
+        },
+        {
+          "id": "maison5",
+          "speaker": "Nina",
+          "french": "Le jardin est derrière la maison.",
+          "persian": "باغچه پشت خانه است."
+        },
+        {
+          "id": "maison6",
+          "speaker": "Sami",
+          "french": "Oui, le jardin est derrière la maison.",
+          "persian": "بله، باغچه پشت خانه است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une maison",
+          "persian": "خانه"
+        },
+        {
+          "french": "petit / petite",
+          "persian": "کوچک"
+        },
+        {
+          "french": "près de",
+          "persian": "نزدیکِ"
+        },
+        {
+          "french": "un jardin",
+          "persian": "باغچه"
+        },
+        {
+          "french": "derrière",
+          "persian": "پشتِ"
+        },
+        {
+          "french": "habites",
+          "persian": "زندگی می‌کنی"
+        },
+        {
+          "french": "centre",
+          "persian": "مرکز"
+        }
+      ],
+      "usageNoteFa": "برای گفتن محل زندگی از «habiter à» برای شهر و «habiter dans» برای نوع خانه استفاده می‌شود.",
+      "questions": [
+        {
+          "id": "fr.a1.maison.q1",
+          "exercise": {
+            "id": "fr.a1.maison.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعات اصلی گفت‌وگو"
+            },
+            "stimulus": "J’habite dans une petite maison.",
+            "prompt": {
+              "fa": "سامی در چه نوع خانه‌ای زندگی می‌کند؟",
+              "fr": "Dans quel type de logement Sami habite-t-il ?"
+            },
+            "options": {
+              "small": "Dans une petite maison",
+              "flat": "Dans un appartement"
+            },
+            "acceptedOptionIds": [
+              "small"
+            ],
+            "evidence": "petite maison",
+            "feedback": {
+              "fa": "درست است؛ سامی در خانه‌ای کوچک زندگی می‌کند."
+            },
+            "distractorFeedback": {
+              "flat": "سامی می‌گوید در خانهٔ کوچک زندگی می‌کند."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.maison.q2",
+          "exercise": {
+            "id": "fr.a1.maison.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Oui, elle est près du centre-ville.",
+            "prompt": {
+              "fa": "خانه نزدیک کجاست؟",
+              "fr": "La maison est près de quoi ?"
+            },
+            "options": {
+              "center": "Près du centre-ville",
+              "gare": "Près de la gare"
+            },
+            "acceptedOptionIds": [
+              "center"
+            ],
+            "evidence": "près du centre-ville",
+            "feedback": {
+              "fa": "خانه نزدیک مرکز شهر است."
+            },
+            "distractorFeedback": {
+              "gare": "ایستگاه در گفت‌وگو ذکر نشده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.maison.q3",
+          "exercise": {
+            "id": "fr.a1.maison.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ مناسب"
+            },
+            "stimulus": "J’habite dans une petite ___.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "maison": "maison",
+              "appartement": "appartement"
+            },
+            "acceptedOptionIds": [
+              "maison"
+            ],
+            "evidence": "J’habite dans une petite maison.",
+            "feedback": {
+              "fa": "درست است؛ سامی در یک خانهٔ کوچک زندگی می‌کند."
+            },
+            "distractorFeedback": {
+              "appartement": "او از خانه می‌گوید، نه آپارتمان."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.maison.q4",
+          "reorder": {
+            "id": "fr.a1.maison.q4",
+            "sentence": "Le jardin est derrière la maison.",
+            "tokens": [
+              "maison.",
+              "derrière",
+              "Le",
+              "jardin",
+              "la",
+              "est"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.maison.g1",
+          "exercise": {
+            "id": "fr.a1.maison.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "La maison est près ___ centre-ville.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "de la",
+              "b": "du",
+              "c": "de le"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "La maison est près du centre-ville.",
+            "feedback": {
+              "fa": "پیش از اسم مذکر «centre-ville»، «de» و «le» با هم «du» می‌سازند."
+            },
+            "distractorFeedback": {
+              "a": "«de la» پیش از اسم مؤنث می‌آید و «centre-ville» مذکر است.",
+              "c": "در این ساختار «de le» باید به «du» تبدیل شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.maison.g2",
+          "exercise": {
+            "id": "fr.a1.maison.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Le jardin est ___ la maison. (à l’arrière)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "devant",
+              "b": "dans",
+              "c": "derrière"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Le jardin est derrière la maison.",
+            "feedback": {
+              "fa": "برای بیان اینکه باغ پشت خانه است، «derrière» به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "«devant» موقعیت جلوی خانه را نشان می‌دهد.",
+              "b": "«dans» موقعیت داخل خانه را نشان می‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a1.maison.g3",
+          "exercise": {
+            "id": "fr.a1.maison.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "هماهنگ کردن صفت با جنس و شمار اسم"
+            },
+            "stimulus": "J’habite dans une ___ maison. (petit)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "petite",
+              "b": "petit",
+              "c": "petites"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "J’habite dans une petite maison.",
+            "feedback": {
+              "fa": "«maison» مؤنث مفرد است، پس صفت به شکل «petite» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«petit» شکل مذکر مفرد است.",
+              "c": "«petites» شکل مؤنث جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "accord-adjectif"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u5",
+      "order": 1,
+      "grammarNoteIds": [
+        "articles",
+        "prepositions-de-lieu",
+        "accord-adjectif"
+      ],
+      "cover": "images/unit-5/lessonimg_maison_1.webp",
+      "grammarTips": [
+        {
+          "tipFa": "«près de» یعنی «نزدیکِ». در «près du centre-ville»، «de» و «le» به هم می‌پیوندند و «du» می‌سازند.",
+          "examplesFr": [
+            "Oui, elle est près du centre-ville."
+          ],
+          "noteId": "articles"
+        },
+        {
+          "tipFa": "«derrière» یعنی «پشتِ». «Le jardin est derrière la maison» یعنی «باغ پشت خانه است».",
+          "examplesFr": [
+            "Le jardin est derrière la maison."
+          ],
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "tipFa": "«maison» مؤنث است، پس برای گفتن «خانهٔ کوچک» از شکل مؤنث صفت، یعنی «petite»، استفاده می‌کنیم.",
+          "examplesFr": [
+            "J’habite dans une petite maison."
+          ],
+          "noteId": "accord-adjectif"
+        }
+      ],
+      "resourceTags": [
+        "maison",
+        "logement",
+        "ville"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux décrire mon logement et le situer dans le quartier."
+        ],
+        "goals": [
+          "describe_home",
+          "locate_home_neighborhood",
+          "use_basic_spatial_relation"
+        ],
+        "reviewOf": [
+          "fr.a1.meeting",
+          "fr.a1.directions"
+        ],
+        "production": {
+          "promptFr": "Décrivez votre logement à une personne qui va vous rendre visite : dites si c’est une maison ou un appartement et situez-le près d’un endroit connu.",
+          "promptFa": "خانه‌تان را برای کسی که قرار است به دیدنتان بیاید توصیف کنید: بگویید خانه یا آپارتمان است و آن را نزدیک مکانی آشنا مشخص کنید.",
+          "sampleAnswer": "J’habite dans un appartement calme. Il est près de la gare et du centre-ville.",
+          "checklistFr": [
+            "Nommez le type de logement.",
+            "Ajoutez un adjectif simple.",
+            "Situez-le avec « près de »."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "maison1",
+            "maison2",
+            "maison3",
+            "maison4"
+          ],
+          "promptFr": "Quel logement Sami décrit-il ?",
+          "options": {
+            "a": "Un appartement calme",
+            "b": "Une petite maison",
+            "c": "Une grande maison"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.pieces",
+      "targetLanguage": "fr",
+      "titleFr": "Les pièces",
+      "objectiveFr": "Nommer les pièces d’un logement et indiquer leur emplacement.",
+      "turns": [
+        {
+          "id": "pieces1",
+          "speaker": "Léo",
+          "french": "Où est la cuisine ?",
+          "persian": "آشپزخانه کجاست؟"
+        },
+        {
+          "id": "pieces2",
+          "speaker": "Mina",
+          "french": "La cuisine est à côté du salon.",
+          "persian": "آشپزخانه کنار اتاق نشیمن است."
+        },
+        {
+          "id": "pieces3",
+          "speaker": "Léo",
+          "french": "Et la chambre ?",
+          "persian": "اتاق خواب چطور؟"
+        },
+        {
+          "id": "pieces4",
+          "speaker": "Mina",
+          "french": "Elle est au premier étage.",
+          "persian": "در طبقهٔ اول قرار دارد."
+        },
+        {
+          "id": "pieces5",
+          "speaker": "Léo",
+          "french": "Il y a une salle de bains en haut ?",
+          "persian": "بالا حمام هست؟"
+        },
+        {
+          "id": "pieces6",
+          "speaker": "Mina",
+          "french": "Oui, elle est près de la chambre.",
+          "persian": "بله، نزدیک اتاق خواب است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une cuisine",
+          "persian": "آشپزخانه"
+        },
+        {
+          "french": "un salon",
+          "persian": "اتاق نشیمن"
+        },
+        {
+          "french": "une chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "une salle de bains",
+          "persian": "حمام"
+        },
+        {
+          "french": "à côté de",
+          "persian": "کنارِ"
+        },
+        {
+          "french": "étage",
+          "persian": "طبقه"
+        },
+        {
+          "french": "premier",
+          "persian": "اول"
+        },
+        {
+          "french": "haut",
+          "persian": "بالا"
+        }
+      ],
+      "usageNoteFa": "برای مکان یک اتاق، از «dans» برای داخل فضا و «à côté de» برای همسایگی استفاده می‌کنیم.",
+      "questions": [
+        {
+          "id": "fr.a1.pieces.q1",
+          "exercise": {
+            "id": "fr.a1.pieces.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعات اصلی گفت‌وگو"
+            },
+            "stimulus": "La cuisine est à côté du salon.",
+            "prompt": {
+              "fa": "آشپزخانه کنار کجاست؟",
+              "fr": "À côté de quelle pièce est la cuisine ?"
+            },
+            "options": {
+              "salon": "À côté du salon",
+              "chambre": "À côté de la chambre"
+            },
+            "acceptedOptionIds": [
+              "salon"
+            ],
+            "evidence": "à côté du salon",
+            "feedback": {
+              "fa": "درست است؛ آشپزخانه کنار اتاق نشیمن است."
+            },
+            "distractorFeedback": {
+              "chambre": "حمام نزدیک اتاق خواب است؛ آشپزخانه کنار اتاق نشیمن است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.pieces.q2",
+          "exercise": {
+            "id": "fr.a1.pieces.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Elle est au premier étage.",
+            "prompt": {
+              "fa": "اتاق خواب در کدام طبقه است؟",
+              "fr": "À quel étage est la chambre ?"
+            },
+            "options": {
+              "first": "Au premier étage",
+              "ground": "Au rez-de-chaussée"
+            },
+            "acceptedOptionIds": [
+              "first"
+            ],
+            "evidence": "premier étage",
+            "feedback": {
+              "fa": "اتاق خواب در طبقهٔ اول است."
+            },
+            "distractorFeedback": {
+              "ground": "پاسخ طبقهٔ اول را می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.pieces.q3",
+          "exercise": {
+            "id": "fr.a1.pieces.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ مناسب"
+            },
+            "stimulus": "La cuisine est à côté du ___.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "salon": "salon",
+              "jardin": "jardin"
+            },
+            "acceptedOptionIds": [
+              "salon"
+            ],
+            "evidence": "La cuisine est à côté du salon.",
+            "feedback": {
+              "fa": "«à côté du salon» یعنی کنار اتاق نشیمن و جای آشپزخانه را نشان می‌دهد."
+            },
+            "distractorFeedback": {
+              "jardin": "باغچه در این جمله مکان آشپزخانه نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.pieces.q4",
+          "reorder": {
+            "id": "fr.a1.pieces.q4",
+            "sentence": "Elle est au premier étage.",
+            "tokens": [
+              "étage.",
+              "premier",
+              "Elle",
+              "au",
+              "est"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.pieces.g1",
+          "exercise": {
+            "id": "fr.a1.pieces.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "La cuisine est à côté ___ salon.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "dans le",
+              "b": "du",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "La cuisine est à côté du salon.",
+            "feedback": {
+              "fa": "در «à côté de»، پیش از «le salon» ترکیب «de» و «le» به «du» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«dans le» داخل یک مکان را نشان می‌دهد و عبارت «à côté de» را کامل نمی‌کند.",
+              "c": "«au» از «à» و «le» ساخته شده و «à côté» به «de» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a1.pieces.g2",
+          "exercise": {
+            "id": "fr.a1.pieces.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "La chambre est ___ premier étage.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "à le",
+              "b": "à la",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "La chambre est au premier étage.",
+            "feedback": {
+              "fa": "پیش از «le premier étage»، ترکیب «à» و «le» به «au» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "در این ساختار «à le» باید به «au» تبدیل شود.",
+              "b": "«à la» برای اسم مؤنث است و «étage» مذکر است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.pieces.g3",
+          "exercise": {
+            "id": "fr.a1.pieces.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "Il y a ___ salle de bains en haut. (une seule)",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "une",
+              "b": "un",
+              "c": "des"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Il y a une salle de bains en haut.",
+            "feedback": {
+              "fa": "حرف تعریف نامعینِ «salle» که مؤنث مفرد است، «une» است."
+            },
+            "distractorFeedback": {
+              "b": "«un» پیش از اسم مذکر مفرد می‌آید.",
+              "c": "«des» پیش از اسم جمع می‌آید و «salle» مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u5",
+      "order": 2,
+      "grammarNoteIds": [
+        "prepositions-de-lieu",
+        "articles"
+      ],
+      "cover": "images/unit-5/lessonimg_maison_2.webp",
+      "grammarTips": [
+        {
+          "tipFa": "«à côté de» یعنی «کنارِ». «La cuisine est à côté du salon» یعنی «آشپزخانه کنار اتاق نشیمن است».",
+          "examplesFr": [
+            "La cuisine est à côté du salon."
+          ],
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "tipFa": "در «à côté du salon»، «de» و «le» به هم می‌پیوندند و «du» می‌سازند. در «au premier étage»، «à» و «le» به هم می‌پیوندند و «au» می‌سازند.",
+          "examplesFr": [
+            "La cuisine est à côté du salon.",
+            "Elle est au premier étage."
+          ],
+          "noteId": "articles"
+        }
+      ],
+      "resourceTags": [
+        "maison",
+        "logement"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux nommer des pièces et indiquer où elles se trouvent."
+        ],
+        "goals": [
+          "name_rooms",
+          "locate_rooms_in_home",
+          "understand_floor_location"
+        ],
+        "reviewOf": [
+          "fr.a1.maison"
+        ],
+        "production": {
+          "promptFr": "Un ami cherche la cuisine et la salle de bains chez vous. Indiquez où se trouve chacune par rapport à une autre pièce ou à un étage.",
+          "promptFa": "دوستی آشپزخانه و حمام را در خانهٔ شما پیدا نمی‌کند. جای هرکدام را نسبت به اتاق دیگر یا طبقه توضیح دهید.",
+          "sampleAnswer": "La cuisine est à côté du salon. La salle de bains est au premier étage, près de la chambre.",
+          "checklistFr": [
+            "Nommez deux pièces.",
+            "Utilisez une relation de lieu comme « à côté de » ou « près de ».",
+            "Indiquez un étage si possible."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "pieces1",
+            "pieces2",
+            "pieces3",
+            "pieces4"
+          ],
+          "promptFr": "Où se trouve la chambre ?",
+          "options": {
+            "a": "À côté du salon",
+            "b": "Au rez-de-chaussée",
+            "c": "Au premier étage"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.meubles",
+      "targetLanguage": "fr",
+      "titleFr": "Les meubles",
+      "objectiveFr": "Nommer quelques meubles et indiquer leur place dans une pièce.",
+      "turns": [
+        {
+          "id": "meubles1",
+          "speaker": "Sara",
+          "french": "Qu’est-ce qu’il y a dans ta chambre ?",
+          "persian": "در اتاقت چه چیزهایی هست؟"
+        },
+        {
+          "id": "meubles2",
+          "speaker": "Yanis",
+          "french": "Il y a un lit et une armoire.",
+          "persian": "یک تخت و یک کمد هست."
+        },
+        {
+          "id": "meubles3",
+          "speaker": "Sara",
+          "french": "Où est la lampe ?",
+          "persian": "چراغ کجاست؟"
+        },
+        {
+          "id": "meubles4",
+          "speaker": "Yanis",
+          "french": "La lampe est sur la table.",
+          "persian": "چراغ روی میز است."
+        },
+        {
+          "id": "meubles5",
+          "speaker": "Sara",
+          "french": "Et le fauteuil ?",
+          "persian": "صندلی راحتی چطور؟"
+        },
+        {
+          "id": "meubles6",
+          "speaker": "Yanis",
+          "french": "Il est à côté de la fenêtre.",
+          "persian": "کنار پنجره است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un lit",
+          "persian": "تخت"
+        },
+        {
+          "french": "une armoire",
+          "persian": "کمد"
+        },
+        {
+          "french": "une lampe",
+          "persian": "چراغ"
+        },
+        {
+          "french": "une table",
+          "persian": "میز"
+        },
+        {
+          "french": "un fauteuil",
+          "persian": "صندلی راحتی"
+        },
+        {
+          "french": "une fenêtre",
+          "persian": "پنجره"
+        },
+        {
+          "french": "chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "dans",
+          "persian": "در"
+        },
+        {
+          "french": "sur",
+          "persian": "روی"
+        }
+      ],
+      "usageNoteFa": "برای جای اشیا می‌توان از «sur» به معنی روی و «à côté de» به معنی کنار استفاده کرد.",
+      "questions": [
+        {
+          "id": "fr.a1.meubles.q1",
+          "exercise": {
+            "id": "fr.a1.meubles.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعات اصلی گفت‌وگو"
+            },
+            "stimulus": "La lampe est sur la table.",
+            "prompt": {
+              "fa": "چراغ کجاست؟",
+              "fr": "Où est la lampe ?"
+            },
+            "options": {
+              "table": "Sur la table",
+              "fenetre": "À côté de la fenêtre"
+            },
+            "acceptedOptionIds": [
+              "table"
+            ],
+            "evidence": "sur la table",
+            "feedback": {
+              "fa": "درست است؛ چراغ روی میز است."
+            },
+            "distractorFeedback": {
+              "fenetre": "کنار پنجره جای صندلی راحتی است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.meubles.q2",
+          "exercise": {
+            "id": "fr.a1.meubles.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Il y a un lit et une armoire.",
+            "prompt": {
+              "fa": "در اتاق خواب چه چیزهایی هست؟",
+              "fr": "Qu’est-ce qu’il y a dans la chambre ?"
+            },
+            "options": {
+              "table": "Un lit et une armoire",
+              "lit": "Un lit et un bureau"
+            },
+            "acceptedOptionIds": [
+              "table"
+            ],
+            "evidence": "un lit et une armoire",
+            "feedback": {
+              "fa": "در جواب از یک تخت و یک کمد نام برده می‌شود."
+            },
+            "distractorFeedback": {
+              "lit": "در کنار تخت، کمد ذکر می‌شود، نه میز تحریر."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.meubles.q3",
+          "exercise": {
+            "id": "fr.a1.meubles.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ مناسب"
+            },
+            "stimulus": "La lampe est sur la ___.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "table": "table",
+              "chaise": "chaise"
+            },
+            "acceptedOptionIds": [
+              "table"
+            ],
+            "evidence": "La lampe est sur la table.",
+            "feedback": {
+              "fa": "«sur la table» یعنی روی میز و جای چراغ را نشان می‌دهد."
+            },
+            "distractorFeedback": {
+              "chaise": "چراغ روی میز قرار دارد، نه صندلی."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.meubles.q4",
+          "reorder": {
+            "id": "fr.a1.meubles.q4",
+            "sentence": "Il est à côté de la fenêtre.",
+            "tokens": [
+              "fenêtre.",
+              "la",
+              "à",
+              "Il",
+              "de",
+              "côté",
+              "est"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.meubles.g1",
+          "exercise": {
+            "id": "fr.a1.meubles.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "Il y a ___ lit dans ma chambre.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "des",
+              "b": "un",
+              "c": "une"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Il y a un lit dans ma chambre.",
+            "feedback": {
+              "fa": "«lit» مذکر مفرد است و با حرف تعریف نامعین «un» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«des» برای اسم جمع است.",
+              "c": "«une» نشانهٔ مؤنث مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.meubles.g2",
+          "exercise": {
+            "id": "fr.a1.meubles.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "Il y a ___ armoire dans ma chambre.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "un",
+              "b": "des",
+              "c": "une"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Il y a une armoire dans ma chambre.",
+            "feedback": {
+              "fa": "«armoire» مؤنث مفرد است و با «une» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«un» برای اسم مذکر مفرد است.",
+              "b": "«des» برای اسم جمع است و «armoire» مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.meubles.g3",
+          "exercise": {
+            "id": "fr.a1.meubles.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Le fauteuil est à côté ___ fenêtre.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "de la",
+              "b": "du",
+              "c": "à la"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Le fauteuil est à côté de la fenêtre.",
+            "feedback": {
+              "fa": "در «à côté de»، پیش از «la fenêtre» از «de la» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«du» ترکیب «de» و «le» است و «fenêtre» مؤنث است.",
+              "c": "«à côté» با «de» کامل می‌شود، پس «à la» مناسب نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u5",
+      "order": 3,
+      "grammarNoteIds": [
+        "articles",
+        "prepositions-de-lieu"
+      ],
+      "cover": "images/unit-5/lessonimg_maison_3.webp",
+      "grammarTips": [
+        {
+          "tipFa": "برای اشاره به یک تخت و یک کمدِ نامشخص، می‌گوییم «un lit» و «une armoire». «lit» مذکر است، پس حرف تعریف نامعینِ آن «un» است. «armoire» مؤنث است، پس حرف تعریف نامعینِ آن «une» است.",
+          "examplesFr": [
+            "Il y a un lit et une armoire."
+          ],
+          "noteId": "articles"
+        },
+        {
+          "tipFa": "برای گفتن جای وسایل، «sur» یعنی «رویِ» و «à côté de» یعنی «کنارِ».",
+          "examplesFr": [
+            "La lampe est sur la table.",
+            "Il est à côté de la fenêtre."
+          ],
+          "noteId": "prepositions-de-lieu"
+        }
+      ],
+      "resourceTags": [
+        "maison",
+        "logement"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux nommer des meubles et situer un objet dans une pièce."
+        ],
+        "goals": [
+          "name_furniture",
+          "locate_objects_in_room",
+          "use_prepositions_of_place"
+        ],
+        "reviewOf": [
+          "fr.a1.pieces",
+          "fr.a1.maison"
+        ],
+        "production": {
+          "promptFr": "Votre ami ne trouve pas ses affaires dans la chambre. Dites où sont une lampe et un fauteuil, en les situant par rapport aux meubles ou à la fenêtre.",
+          "promptFa": "دوستتان وسایلش را در اتاق پیدا نمی‌کند. جای چراغ و صندلی راحتی را نسبت به وسایل یا پنجره توضیح دهید.",
+          "sampleAnswer": "La lampe est sur la table. Le fauteuil est à côté de la fenêtre.",
+          "checklistFr": [
+            "Nommez deux objets de la pièce.",
+            "Utilisez deux expressions de lieu.",
+            "Faites une phrase complète pour chaque objet."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "meubles1",
+            "meubles2",
+            "meubles3",
+            "meubles4"
+          ],
+          "promptFr": "Où Yanis pose-t-il la lampe ?",
+          "options": {
+            "a": "Sur la table",
+            "b": "À côté de la fenêtre",
+            "c": "Dans l’armoire"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "fr.a1.demenager",
+      "targetLanguage": "fr",
+      "titleFr": "Mon nouveau logement",
+      "objectiveFr": "Dire où l’on habite et décrire simplement son nouveau logement.",
+      "turns": [
+        {
+          "id": "demenager1",
+          "speaker": "Emma",
+          "french": "Tu as déménagé ?",
+          "persian": "اسباب‌کشی کردی؟"
+        },
+        {
+          "id": "demenager2",
+          "speaker": "Paul",
+          "french": "J’habite dans un appartement.",
+          "persian": "بله، در یک آپارتمان زندگی می‌کنم."
+        },
+        {
+          "id": "demenager3",
+          "speaker": "Emma",
+          "french": "Il est grand ?",
+          "persian": "بزرگ است؟"
+        },
+        {
+          "id": "demenager4",
+          "speaker": "Paul",
+          "french": "Non, mais il est très lumineux.",
+          "persian": "نه، اما خیلی پرنور است."
+        },
+        {
+          "id": "demenager5",
+          "speaker": "Emma",
+          "french": "Tu habites près de ton travail ?",
+          "persian": "نزدیک محل کارت زندگی می‌کنی؟"
+        },
+        {
+          "id": "demenager6",
+          "speaker": "Paul",
+          "french": "Oui, je vais au travail à pied.",
+          "persian": "بله، پیاده به محل کار می‌روم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "déménager",
+          "persian": "اسباب‌کشی کردن"
+        },
+        {
+          "french": "un appartement",
+          "persian": "آپارتمان"
+        },
+        {
+          "french": "grand / grande",
+          "persian": "بزرگ"
+        },
+        {
+          "french": "lumineux / lumineuse",
+          "persian": "پرنور"
+        },
+        {
+          "french": "à pied",
+          "persian": "پیاده"
+        },
+        {
+          "french": "très",
+          "persian": "خیلی"
+        },
+        {
+          "french": "travail",
+          "persian": "کار"
+        },
+        {
+          "french": "habites",
+          "persian": "زندگی می‌کنی"
+        }
+      ],
+      "usageNoteFa": "پس از «dans» برای معرفی نوع خانه از حرف تعریف نامعین «un» یا «une» استفاده می‌شود.",
+      "questions": [
+        {
+          "id": "fr.a1.demenager.q1",
+          "exercise": {
+            "id": "fr.a1.demenager.q1",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک اطلاعات اصلی گفت‌وگو"
+            },
+            "stimulus": "Oui, je vais au travail à pied.",
+            "prompt": {
+              "fa": "پل چگونه به محل کار می‌رود؟",
+              "fr": "Comment Paul va-t-il au travail ?"
+            },
+            "options": {
+              "walk": "À pied",
+              "bus": "En bus"
+            },
+            "acceptedOptionIds": [
+              "walk"
+            ],
+            "evidence": "à pied",
+            "feedback": {
+              "fa": "درست است؛ پل پیاده به محل کار می‌رود."
+            },
+            "distractorFeedback": {
+              "bus": "در گفت‌وگو از اتوبوس نامی برده نشده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demenager.q2",
+          "exercise": {
+            "id": "fr.a1.demenager.q2",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک جزئیات گفت‌وگو"
+            },
+            "stimulus": "Il est grand ?\nNon, mais il est très lumineux.",
+            "prompt": {
+              "fa": "آپارتمان چه ویژگی‌ای دارد؟",
+              "fr": "Comment est l’appartement ?"
+            },
+            "options": {
+              "bright": "Très lumineux",
+              "big": "Grand"
+            },
+            "acceptedOptionIds": [
+              "bright"
+            ],
+            "evidence": "très lumineux",
+            "feedback": {
+              "fa": "آپارتمان خیلی پرنور است."
+            },
+            "distractorFeedback": {
+              "big": "پل می‌گوید آپارتمان بزرگ نیست."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demenager.q3",
+          "exercise": {
+            "id": "fr.a1.demenager.q3",
+            "revision": 2,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله با واژهٔ مناسب"
+            },
+            "stimulus": "J’habite dans un ___.",
+            "prompt": {
+              "fr": "Complétez la phrase du dialogue.",
+              "fa": "جملهٔ گفت‌وگو را کامل کنید."
+            },
+            "options": {
+              "appartement": "appartement",
+              "maison": "chalet"
+            },
+            "acceptedOptionIds": [
+              "appartement"
+            ],
+            "evidence": "J’habite dans un appartement.",
+            "feedback": {
+              "fa": "درست است؛ پل در یک آپارتمان زندگی می‌کند."
+            },
+            "distractorFeedback": {
+              "maison": "پل می‌گوید در آپارتمان زندگی می‌کند؛ «chalet» در گفت‌وگو نیامده است."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demenager.q4",
+          "reorder": {
+            "id": "fr.a1.demenager.q4",
+            "sentence": "Non, mais il est très lumineux.",
+            "tokens": [
+              "lumineux.",
+              "très",
+              "Non,",
+              "est",
+              "il",
+              "mais"
+            ],
+            "prompt": {
+              "fa": "واژه‌ها را مرتب کنید تا جملهٔ گفت‌وگو ساخته شود.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          }
+        },
+        {
+          "id": "fr.a1.demenager.g1",
+          "exercise": {
+            "id": "fr.a1.demenager.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف تعریف متناسب با اسم"
+            },
+            "stimulus": "J’habite dans ___ appartement.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "des",
+              "b": "un",
+              "c": "une"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’habite dans un appartement.",
+            "feedback": {
+              "fa": "«appartement» مذکر مفرد است و با حرف تعریف نامعین «un» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«des» حرف تعریف نامعین جمع است.",
+              "c": "«une» برای اسم مؤنث مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a1.demenager.g2",
+          "exercise": {
+            "id": "fr.a1.demenager.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Je vais ___ travail à pied.",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "à le",
+              "b": "à la",
+              "c": "au"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Je vais au travail à pied.",
+            "feedback": {
+              "fa": "برای بیان مقصد «le travail»، «à» و «le» به «au» تبدیل می‌شوند."
+            },
+            "distractorFeedback": {
+              "a": "در این ساختار «à le» باید به «au» تبدیل شود.",
+              "b": "«à la» برای مقصدی با اسم مؤنث است و «travail» مذکر است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a1.demenager.g3",
+          "exercise": {
+            "id": "fr.a1.demenager.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب حرف اضافه برای بیان مکان"
+            },
+            "stimulus": "Tu habites près ___ ton travail ?",
+            "prompt": {
+              "fr": "Complète.",
+              "fa": "جای خالی را کامل کنید."
+            },
+            "options": {
+              "a": "de",
+              "b": "du",
+              "c": "à"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu habites près de ton travail ?",
+            "feedback": {
+              "fa": "بعد از «près» و قبل از «ton travail» حرف اضافهٔ «de» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«du» حاوی «le» است و اینجا «ton» پیش از اسم آمده است.",
+              "c": "برای بیان نزدیکی، عبارت ثابت «près de» به کار می‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "unitId": "fr.a1.u5",
+      "order": 4,
+      "grammarNoteIds": [
+        "articles",
+        "prepositions-de-lieu"
+      ],
+      "cover": "images/unit-5/lessonimg_maison_4.webp",
+      "grammarTips": [
+        {
+          "tipFa": "وقتی برای نخستین بار از آپارتمانت حرف می‌زنی، می‌توانی بگویی «un appartement». «un» پیش از اسم مذکر مفرد می‌آید.",
+          "examplesFr": [
+            "J’habite dans un appartement."
+          ],
+          "noteId": "articles"
+        },
+        {
+          "tipFa": "در «je vais au travail»، «au» از پیوستن «à» و «le» ساخته شده است. «Je vais au travail» یعنی «به محل کار می‌روم».",
+          "examplesFr": [
+            "Oui, je vais au travail à pied."
+          ],
+          "noteId": "prepositions-de-lieu"
+        }
+      ],
+      "resourceTags": [
+        "maison",
+        "logement"
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux décrire simplement mon nouveau logement et mon trajet au travail."
+        ],
+        "goals": [
+          "describe_new_home",
+          "give_home_quality",
+          "describe_commute"
+        ],
+        "reviewOf": [
+          "fr.a1.maison",
+          "fr.a1.routine"
+        ],
+        "production": {
+          "promptFr": "Vous venez de déménager. Écrivez à un ami : décrivez votre nouveau logement et expliquez comment vous allez au travail.",
+          "promptFa": "تازه اسباب‌کشی کرده‌اید. برای دوستتان بنویسید: خانهٔ جدیدتان را توصیف کنید و بگویید چطور به محل کار می‌روید.",
+          "sampleAnswer": "J’habite dans un appartement lumineux. Il est près du centre. Je vais au travail à pied.",
+          "checklistFr": [
+            "Dites quel logement vous avez.",
+            "Ajoutez une caractéristique du logement.",
+            "Expliquez votre trajet au travail."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "demenager1",
+            "demenager2",
+            "demenager3",
+            "demenager4",
+            "demenager5",
+            "demenager6"
+          ],
+          "promptFr": "Comment Paul se rend-il au travail ?",
+          "options": {
+            "a": "En bus",
+            "b": "À pied",
+            "c": "En voiture"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    }
+  ]
+}

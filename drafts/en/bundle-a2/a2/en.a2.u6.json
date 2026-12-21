@@ -104,11 +104,11 @@
             ],
             "evidence": "turn left at the next corner",
             "feedback": {
-              "fa": "بن باید سرِ تقاطع بعدی به چپ بپیچد."
+              "fa": "بن باید سرِ گوشهٔ بعدی به چپ بپیچد."
             },
             "distractorFeedback": {
-              "a": "نورا می‌گوید سرِ تقاطع بعدی به چپ بپیچد.",
-              "c": "بن کنار چراغ راهنمایی از خیابان رد می‌شود."
+              "a": "نورا می‌گوید از نانوایی رد شود و سرِ گوشهٔ بعدی بپیچد.",
+              "c": "چراغ راهنمایی محل عبور از خیابان است؛ بن باید پیش از آن بپیچد."
             }
           }
         },
@@ -163,18 +163,18 @@
             "options": {
               "a": "past",
               "b": "inside",
-              "c": "back"
+              "c": "into"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the bakery.",
+            "evidence": "Go straight and go past the bakery.",
             "feedback": {
-              "fa": "نورا می‌گوید مستقیم برو و از جلوی نانوایی رد شو."
+              "fa": "go past یعنی «از کنار چیزی رد شدن» و مسیر بن از کنار نانوایی می‌گذرد."
             },
             "distractorFeedback": {
-              "b": "بن باید از جلوی نانوایی رد شود.",
-              "c": "بن باید مستقیم به راهش ادامه دهد و از جلوی نانوایی رد شود."
+              "b": "go inside یعنی «داخل شدن»؛ نورا می‌گوید بن از کنار نانوایی رد شود.",
+              "c": "go into یعنی «وارد شدن»؛ نورا می‌گوید از کنار نانوایی رد شود."
             }
           }
         },
@@ -192,10 +192,115 @@
               "takes"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.asking-directions.g1",
+          "exercise": {
+            "id": "en.a2.asking-directions.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "عبارت next to برای مکان"
+            },
+            "stimulus": "The library is ___ the park.",
+            "prompt": {
+              "fr": "Complete the sentence. They are side by side.",
+              "fa": "جمله را کامل کنید. این دو کنار هم هستند."
+            },
+            "options": {
+              "a": "to next",
+              "b": "next to",
+              "c": "next of"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The library is next to the park.",
+            "feedback": {
+              "fa": "چون کتابخانه در کنار پارک است، از next to the park استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در to next ترتیب واژه‌ها برعکس است؛ عبارت مکان next to است.",
+              "c": "برای «کنار پارک» حرف اضافهٔ درست to در عبارت next to است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a2.asking-directions.g2",
+          "exercise": {
+            "id": "en.a2.asking-directions.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "You will ___ the library on your right.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "see",
+              "b": "to see",
+              "c": "seeing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "You will see the library on your right.",
+            "feedback": {
+              "fa": "برای پیش‌بینی چیزی که در مسیر دیده می‌شود، در ساختار «will» شکل سادهٔ «see» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to see» با to آمده است؛ در این جمله «will» با شکل سادهٔ «see» می‌آید.",
+              "c": "«seeing» شکل ing است؛ در این جمله «will» به شکل سادهٔ «see» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
+        },
+        {
+          "id": "en.a2.asking-directions.g3",
+          "exercise": {
+            "id": "en.a2.asking-directions.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان موقعیت با on your right"
+            },
+            "stimulus": "You will see the library ___ your right.",
+            "prompt": {
+              "fr": "Complete the directions.",
+              "fa": "راهنمای مسیر را کامل کنید."
+            },
+            "options": {
+              "a": "between",
+              "b": "into",
+              "c": "on"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "You will see the library on your right.",
+            "feedback": {
+              "fa": "برای گفتن «سمت راستت» از عبارت on your right استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "between یعنی «بین» و برای گفتن «سمت راستت» به کار نمی‌رود.",
+              "b": "into حرکت به داخل چیزی را نشان می‌دهد؛ برای سمت راست از on استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
         }
       ],
       "generation": "llm",
@@ -210,14 +315,15 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای مشخص کردن جای یک ساختمان، می‌توانید بگویید کنار چه جایی است.",
+          "tipFa": "next to یعنی «کنارِ» و on your right یعنی «سمت راستتان».",
           "examplesFr": [
-            "It is next to the park."
+            "It is next to the park.",
+            "You will see it on your right."
           ],
           "noteId": "prepositions-place"
         },
         {
-          "tipFa": "در راهنمایی مسیر می‌توانید بگویید کسی در ادامهٔ راه چه چیزی خواهد دید.",
+          "tipFa": "برای گفتن چیزی که در ادامهٔ مسیر خواهید دید، از will و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
             "You will see it on your right."
           ],
@@ -421,7 +527,7 @@
             "stimulus": "The train leaves at ten fifteen ___ platform two.",
             "prompt": {
               "fr": "Choose the word from the conversation.",
-              "fa": "واژه‌ای را انتخاب کنید که جمله را کامل می‌کند."
+              "fa": "واژه‌ای را که در گفت‌وگو آمده انتخاب کنید."
             },
             "options": {
               "a": "to",
@@ -431,13 +537,13 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "platform two.",
+            "evidence": "The train leaves at ten fifteen from platform two.",
             "feedback": {
-              "fa": "سکوی شمارهٔ دو جایی است که قطار از آن حرکت می‌کند."
+              "fa": "from محل شروع حرکت قطار را نشان می‌دهد: سکوی شمارهٔ دو."
             },
             "distractorFeedback": {
-              "a": "سکوی شمارهٔ دو محل حرکت قطار است.",
-              "b": "دیوید یک سکو را مشخص می‌کند: سکوی شمارهٔ دو."
+              "a": "to مقصد را نشان می‌دهد؛ سکوی دو محل حرکت قطار است.",
+              "b": "between یعنی «بین» و محل حرکت از یک سکو را نشان نمی‌دهد."
             }
           }
         },
@@ -455,10 +561,115 @@
               "to"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
+        },
+        {
+          "id": "en.a2.bus-and-train-times.g1",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان الزام با have to"
+            },
+            "stimulus": "Do I have ___ trains?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to change",
+              "b": "change",
+              "c": "changing"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Do I have to change trains?",
+            "feedback": {
+              "fa": "سارا برای پرسیدن دربارهٔ الزام عوض کردن قطار از Do I have to change استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "در have change، واژهٔ to از ساختار الزام جا افتاده است.",
+              "c": "changing شکل ing است؛ پس از have در این ساختار باید to change بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
+        },
+        {
+          "id": "en.a2.bus-and-train-times.g2",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "has to با فاعل مفرد"
+            },
+            "stimulus": "Sara ___ to buy a ticket before she gets on.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "having",
+              "c": "has"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Sara has to buy a ticket before she gets on.",
+            "feedback": {
+              "fa": "با فاعل سوم‌شخص مفرد Sara برای بیان الزام از has to استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در جملهٔ خبریِ حال ساده، Sara با has می‌آید؛ have با I، you، we و they می‌آید.",
+              "b": "having به‌تنهایی فعل صرف‌شده نیست؛ اینجا Sara has to buy لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
+        },
+        {
+          "id": "en.a2.bus-and-train-times.g3",
+          "exercise": {
+            "id": "en.a2.bus-and-train-times.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده بعد از فعل کمکی"
+            },
+            "stimulus": "You must ___ a ticket before you get on.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "buying",
+              "b": "buy",
+              "c": "to buy"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "You must buy a ticket before you get on.",
+            "feedback": {
+              "fa": "برای قانون خرید بلیت، در ساختار «must» شکل سادهٔ «buy» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«buying» شکل ing است؛ در این جمله «must» به شکل سادهٔ «buy» نیاز دارد.",
+              "c": "«to buy» با to آمده است؛ در این جمله «must» با شکل سادهٔ «buy» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "have-to-must"
         }
       ],
       "generation": "llm",
@@ -472,9 +683,12 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "وقتی می‌خواهید بدانید انجام کاری لازم است یا نه، بپرسید آیا باید آن کار را انجام دهید.",
+          "tipFa": "برای پرسیدن دربارهٔ الزام از Do I have to و شکل سادهٔ فعل استفاده می‌کنیم. در جملهٔ مثبت، با I و you از have to، با she از has to و با هر فاعلی از must و شکل سادهٔ فعل می‌توان استفاده کرد.",
           "examplesFr": [
-            "Do I have to change trains?"
+            "Do I have to change trains?",
+            "You have to buy a ticket before you get on.",
+            "Sara has to buy a ticket before she gets on.",
+            "You must buy a ticket before you get on."
           ],
           "noteId": "have-to-must"
         }

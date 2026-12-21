@@ -3,7 +3,7 @@
     {
       "id": "en.a2.u13.l1",
       "targetLanguage": "en",
-      "titleFr": "Weather and Seasons: Moving a Picnic Indoors",
+      "titleFr": "Moving a Picnic Indoors",
       "objectiveFr": "Change a picnic plan because rain is expected.",
       "turns": [
         {
@@ -136,11 +136,11 @@
             ],
             "evidence": "rain will start at noon tomorrow",
             "feedback": {
-              "fa": "چون باران برای زمانی پیش‌بینی شده که پیک‌نیک برنامه‌ریزی شده است."
+              "fa": "باران از ظهر پیش‌بینی شده و قرار بوده پیک‌نیک ساعت یک شروع شود."
             },
             "distractorFeedback": {
-              "b": "گفت‌وگو نمی‌گوید پارک تمام روز تعطیل است.",
-              "c": "آماده نبودن غذا در گفت‌وگو مطرح نشده است."
+              "b": "پارک تعطیل اعلام نشده؛ باران با زمان پیک‌نیک تداخل دارد.",
+              "c": "مشکل زمان بارندگی است و در گفت‌وگو حرفی از آماده نبودن غذا نیست."
             }
           }
         },
@@ -189,8 +189,8 @@
             },
             "stimulus": "Good idea. I am going to bring a ___ and some food.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "جمله را کامل کنید."
+              "fr": "Complete the sentence from the dialogue.",
+              "fa": "جمله را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "blanket",
@@ -200,7 +200,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "some food",
+            "evidence": "Good idea. I am going to bring a blanket and some food.",
             "feedback": {
               "fa": "عمر می‌گوید که قرار است پتو و غذا بیاورد."
             },
@@ -228,8 +228,8 @@
               "we"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -265,6 +265,111 @@
               "c": "خانهٔ عمر به‌عنوان محل برنامه مطرح نشده است."
             }
           }
+        },
+        {
+          "id": "en.a2.u13.l1.g1",
+          "exercise": {
+            "id": "en.a2.u13.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد are با we در ساختار going to"
+            },
+            "stimulus": "We ___ going to meet at the park at ten.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "is",
+              "b": "am",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We are going to meet at the park at ten.",
+            "feedback": {
+              "fa": "برای بیان برنامه با فاعل we از are going to استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "is با سوم‌شخص مفرد می‌آید؛ با we باید are بیاوریم.",
+              "b": "am مخصوص I است؛ با we باید are بیاوریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.u13.l1.g2",
+          "exercise": {
+            "id": "en.a2.u13.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "I am going to ___ a blanket.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "bringing",
+              "b": "bring",
+              "c": "brought"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I am going to bring a blanket.",
+            "feedback": {
+              "fa": "برای برنامهٔ آوردن پتو، در ساختار «am going to» شکل سادهٔ «bring» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«bringing» شکل ing است؛ در این جمله «am going to» به شکل سادهٔ «bring» نیاز دارد.",
+              "c": "«brought» شکل گذشته است؛ در این جمله «am going to» با شکل سادهٔ «bring» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.u13.l1.g3",
+          "exercise": {
+            "id": "en.a2.u13.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ use the community room?",
+            "prompt": {
+              "fr": "Complete the sentence. Ask about the plan.",
+              "fa": "جمله را کامل کنید. دربارهٔ برنامه بپرسید."
+            },
+            "options": {
+              "a": "Are we going to",
+              "b": "Do we are going to",
+              "c": "Are going to we"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Are we going to use the community room?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ برنامه، Are را پیش از we و going to را پس از آن می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "پرسش با خود are ساخته می‌شود و به do نیاز ندارد.",
+              "c": "در Are going to we، جای we اشتباه است؛ فاعل بلافاصله پس از Are می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
         }
       ],
       "generation": "llm",
@@ -278,7 +383,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای بیان تصمیم یا برنامهٔ قبلی از am/is/are going to + شکل سادهٔ فعل استفاده کنید. فارسی‌زبانان گاهی فعل را پس از to صرف می‌کنند؛ پس از to شکل پایه می‌آید: going to bring، نه going to brings. برای اسم مفرد قابل‌شمارش نیز حرف تعریف یا مالکیت را فراموش نکنید.",
+          "tipFa": "برای بیان برنامه از am، is یا are و سپس going to و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
             "We are going to meet at the park at ten instead.",
             "I am going to bring a blanket and some food."
@@ -288,8 +393,8 @@
       ],
       "resourceTags": [
         "weather",
-        "seasons",
-        "clothes"
+        "picnic",
+        "plans"
       ],
       "study": {
         "canDoFr": [
@@ -328,7 +433,7 @@
     {
       "id": "en.a2.u13.l2",
       "targetLanguage": "en",
-      "titleFr": "Weather and Seasons: Dressing for a Cold Day Out",
+      "titleFr": "Dressing for a Cold Day Out",
       "objectiveFr": "Adjust a day trip and choose clothes for cold, wet weather.",
       "turns": [
         {
@@ -461,11 +566,11 @@
             ],
             "evidence": "The temperature will be low on Saturday, and rain is expected near the coast",
             "feedback": {
-              "fa": "دما پایین و باران نزدیک ساحل پیش‌بینی شده است."
+              "fa": "شنبه هوا سرد است و نزدیک ساحل باران پیش‌بینی شده است."
             },
             "distractorFeedback": {
-              "a": "هوا گرم و آفتابی پیش‌بینی نشده است.",
-              "c": "گرما و باد در گفت‌وگو مطرح نیست."
+              "a": "طبق پیش‌بینی دما پایین است و نزدیک ساحل باران می‌بارد.",
+              "c": "پیش‌بینی دربارهٔ سرما و باران است؛ حرفی از گرما یا باد نیست."
             }
           }
         },
@@ -494,11 +599,11 @@
             ],
             "evidence": "bring your thick sweater and a scarf",
             "feedback": {
-              "fa": "مایا مشخصاً پلیور ضخیم و شال را پیشنهاد می‌کند."
+              "fa": "مایا می‌گوید لئو پلیور ضخیم و شال بیاورد."
             },
             "distractorFeedback": {
-              "b": "لئو دربارهٔ پلیور نازک و چکمه‌های خیس می‌گوید، نه اینکه آن‌ها را بیاورد.",
-              "c": "کلاه و عینک آفتابی در گفت‌وگو نیست."
+              "b": "مایا می‌گوید پلیور نازک کافی نیست و لئو می‌گوید چکمه‌هایش خیس‌اند.",
+              "c": "مایا پلیور ضخیم و شال پیشنهاد می‌کند؛ از کلاه یا عینک آفتابی حرفی نمی‌زند."
             }
           }
         },
@@ -514,8 +619,8 @@
             },
             "stimulus": "I can wear my raincoat, but my old ___ are wet.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "جمله را کامل کنید."
+              "fr": "Complete the sentence from the dialogue.",
+              "fa": "جمله را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "gloves",
@@ -525,7 +630,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "my old",
+            "evidence": "I can wear my raincoat, but my old boots are wet.",
             "feedback": {
               "fa": "لئو می‌گوید چکمه‌های قدیمی‌اش خیس هستند."
             },
@@ -560,8 +665,8 @@
               "to"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -573,12 +678,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "تشخیص برنامهٔ جایگزین در هوای بارانی"
             },
             "stimulus": "Maya: Great. We are going to walk only the first part of the trail if the rain stops.\nLeo: And if it stays wet, we are going to visit the town market.",
             "prompt": {
-              "fr": "What will they do if the rain continues?",
-              "fa": "اگر باران ادامه پیدا کند، چه کار می‌کنند؟"
+              "fr": "What will they do if the weather stays wet?",
+              "fa": "اگر هوا همچنان بارانی بماند، چه کار می‌کنند؟"
             },
             "options": {
               "a": "Walk the whole trail.",
@@ -590,13 +695,118 @@
             ],
             "evidence": "if it stays wet, we are going to visit the town market",
             "feedback": {
-              "fa": "اگر باران بند نیاید، بازار شهر را می‌بینند."
+              "fa": "اگر هوا بارانی بماند، قرار است به بازار شهر بروند."
             },
             "distractorFeedback": {
               "a": "پیاده‌روی فقط در صورت بند آمدن باران مطرح است.",
               "b": "منتظر ماندن تمام روز در گفت‌وگو نیست."
             }
           }
+        },
+        {
+          "id": "en.a2.u13.l2.g1",
+          "exercise": {
+            "id": "en.a2.u13.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل سادهٔ فعل"
+            },
+            "stimulus": "We are going to ___ the bus to the town center.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "taking",
+              "b": "take",
+              "c": "took"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We are going to take the bus to the town center.",
+            "feedback": {
+              "fa": "برای برنامهٔ سوار شدن به اتوبوس، در ساختار «are going to» شکل سادهٔ «take» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«taking» شکل ing است؛ در این جمله «are going to» به شکل سادهٔ «take» نیاز دارد.",
+              "c": "«took» شکل گذشته است؛ در این جمله «are going to» با شکل سادهٔ «take» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.u13.l2.g2",
+          "exercise": {
+            "id": "en.a2.u13.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کاربرد am با I"
+            },
+            "stimulus": "I ___ going to check the bus time now.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "is",
+              "c": "are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I am going to check the bus time now.",
+            "feedback": {
+              "fa": "مایا برای بیان برنامهٔ خودش از I am going to check استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "برای برنامهٔ I از am going to استفاده می‌کنیم؛ is برای سوم‌شخص مفرد است.",
+              "c": "فاعل I با am می‌آید؛ are برای I درست نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
+        },
+        {
+          "id": "en.a2.u13.l2.g3",
+          "exercise": {
+            "id": "en.a2.u13.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ leave early?",
+            "prompt": {
+              "fr": "Complete the sentence. Ask about the plan.",
+              "fa": "جمله را کامل کنید. دربارهٔ برنامه بپرسید."
+            },
+            "options": {
+              "a": "Do we are going to",
+              "b": "Are going to we",
+              "c": "Are we going to"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Are we going to leave early?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ زود راه افتادن، ترتیب Are + we + going to + leave است."
+            },
+            "distractorFeedback": {
+              "a": "برای پرسش با are از do استفاده نمی‌کنیم؛ خود Are در آغاز می‌آید.",
+              "b": "در Are going to we، فاعل باید پیش از going to بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "be-going-to"
         }
       ],
       "generation": "llm",
@@ -610,10 +820,10 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای برنامهٔ از پیش تعیین‌شده بگویید We are going to take the bus. فعل پس از to ساده می‌ماند. برای حدس یا پیش‌بینی هوا می‌توان گفت The temperature will be low. فارسی‌زبانان گاهی will را با to یا فعل صرف‌شده ترکیب می‌کنند؛ در انگلیسی پس از will شکل پایهٔ فعل می‌آید.",
+          "tipFa": "برای بیان برنامه با we از are going to و با I از am going to استفاده می‌کنیم. بعد از to شکل سادهٔ فعل می‌آید.",
           "examplesFr": [
             "We are going to take the bus to the town center instead of walking the whole trail.",
-            "We are going to walk only the first part of the trail if the rain stops."
+            "I am going to check the bus time now."
           ],
           "noteId": "be-going-to"
         }

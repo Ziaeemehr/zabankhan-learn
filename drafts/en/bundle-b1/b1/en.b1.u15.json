@@ -4,7 +4,7 @@
       "id": "en.b1.u15.l1",
       "targetLanguage": "en",
       "titleFr": "Phrasal Verbs in Daily Life: A Weekend Repair Café",
-      "objectiveFr": "Nina and Omar set up a repair table; a missing tool threatens a scheduled repair, but they find a workable solution.",
+      "objectiveFr": "Use phrasal verbs to describe setting up a repair table and finding a missing tool.",
       "turns": [
         {
           "id": "t1",
@@ -137,7 +137,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Omar: I can pick one up from the hardware store before it closes.",
+            "stimulus": "Nina: We are setting up the repair table at the community center, but the power strip is missing.\n\nOmar: I can pick one up from the hardware store before it closes.",
             "prompt": {
               "fr": "What will Omar pick up?",
               "fa": "عمر چه چیزی می‌گیرد؟"
@@ -150,7 +150,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "pick one up",
+            "evidence": "I can pick one up from the hardware store before it closes.",
             "feedback": {
               "fa": "او می‌گوید یک سه‌راهی برق می‌گیرد."
             },
@@ -158,7 +158,8 @@
               "b": "چراغ را تعمیر می‌کنند، نه اینکه عمر آن را بخرد.",
               "c": "جعبهٔ ابزار در مرکز است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l1.q2",
@@ -188,10 +189,11 @@
               "fa": "پیچ‌گوشتی‌های کوچک موجود نیستند."
             },
             "distractorFeedback": {
-              "b": "سه‌راهی پیدا شده است.",
-              "c": "لامپ هنوز کار می‌کند."
+              "b": "عمر سه‌راهی برق را در فروشگاه پیدا کرد.",
+              "c": "در فروشگاه پیچ‌گوشتی کوچک نمانده بود؛ لامپ چراغ هنوز کار می‌کرد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l1.q3",
@@ -203,7 +205,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Omar: You are right. I found it, so we can set up the lamp safely.",
+            "stimulus": "Nina: That is a problem. The repair kit should have one in the side pocket.\n\nOmar: You are right. I found it, so we can set up the lamp safely.\n\nNina: Great. We did not have to give up on the repair after all.",
             "prompt": {
               "fr": "Why do they not give up?",
               "fa": "چرا آن‌ها منصرف نمی‌شوند؟"
@@ -221,10 +223,11 @@
               "fa": "عمر پیچ‌گوشتی را در جیب کناری پیدا می‌کند."
             },
             "distractorFeedback": {
-              "b": "دانش‌آموز چراغ را آورده است.",
-              "c": "فروشگاه در این بخش دوباره باز نمی‌شود."
+              "b": "آوردن چراغ دلیل ادامهٔ کار نیست؛ آن‌ها پیچ‌گوشتی را پیدا کردند.",
+              "c": "مشکل با پیدا شدن پیچ‌گوشتی در جعبه‌ابزار حل شد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l1.q4",
@@ -249,15 +252,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Great. We did not have to ___ on the repair after all.",
+            "evidence": "Great. We did not have to give up on the repair after all.",
             "feedback": {
-              "fa": "ترکیب درست در این جمله give up است و با معنی جمله سازگار است."
+              "fa": "give up on the repair یعنی از ادامهٔ تعمیر منصرف شدن."
             },
             "distractorFeedback": {
-              "b": "pick up یعنی برداشتن یا تحویل گرفتن و با جمله جور نیست.",
-              "c": "run out of برای تمام شدن چیزی به کار می‌رود."
+              "b": "pick up به معنی برداشتن یا تحویل گرفتن است و با on the repair این معنی را نمی‌دهد.",
+              "c": "run out of با چیزی که تمام شده می‌آید؛ اینجا صحبت از رها کردن تعمیر است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
         },
         {
           "id": "en.b1.u15.l1.q5",
@@ -283,6 +288,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u15.l1.g1",
+          "exercise": {
+            "id": "en.b1.u15.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در فعل جداشدنی pick up، ضمیر مفعولی میان فعل و up می‌آید."
+            },
+            "stimulus": "We need a power strip. I can ___ from the hardware store.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "pick up it",
+              "b": "pick it up",
+              "c": "it pick up"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We need a power strip. I can pick it up from the hardware store.",
+            "feedback": {
+              "fa": "در فعل جداشدنی pick up، ضمیر مفعولی میان فعل و up می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "ضمیر it باید پیش از up بیاید، نه پس از آن.",
+              "c": "ضمیر مفعولی it بعد از فعل pick می‌آید، نه پیش از آن."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
+        },
+        {
+          "id": "en.b1.u15.l1.g2",
+          "exercise": {
+            "id": "en.b1.u15.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در run out of، مفعول بعد از کل ترکیب می‌آید."
+            },
+            "stimulus": "The small screwdrivers are gone. The store has ___.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "run them out of",
+              "b": "run out them of",
+              "c": "run out of them"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The small screwdrivers are gone. The store has run out of them.",
+            "feedback": {
+              "fa": "در run out of، مفعول بعد از کل ترکیب می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "run out of جداشدنی نیست و them را نمی‌توان بین run و out گذاشت.",
+              "b": "them باید بعد از of بیاید، نه بین out و of."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
+        },
+        {
+          "id": "en.b1.u15.l1.g3",
+          "exercise": {
+            "id": "en.b1.u15.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در ترکیب give up on، مفعولِ on بعد از کل ترکیب می‌آید."
+            },
+            "stimulus": "We won't stop trying to fix it. We won't ___.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "give up on it",
+              "b": "give it up on",
+              "c": "give on it up"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We won't stop trying to fix it. We won't give up on it.",
+            "feedback": {
+              "fa": "در ترکیب give up on، مفعولِ on بعد از کل ترکیب می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "it مفعول on است و نباید بین give و up قرار بگیرد.",
+              "c": "در give up on، ترتیب up و on ثابت است و ضمیر پس از on می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
         }
       ],
       "generation": "llm",
@@ -296,18 +406,19 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "pick up، set up، give up و turn down جداشدنی‌اند؛ اگر مفعول ضمیر باشد، آن را میان دو بخش می‌آوریم، مانند turn it down. look after و run out of جداشدنی نیستند و مفعول پس از ترکیب می‌آید. برای مفعول جمع‌پذیر مفرد، حرف تعریف a را فراموش نکنید و در پرسش‌ها پس از can از شکل سادهٔ فعل استفاده کنید.",
+          "tipFa": "در pick up و set up، ضمیر مفعولی میان فعل و up می‌آید. در run out of و give up on، مفعولِ حرف اضافه بعد از کل ترکیب می‌آید.",
           "examplesFr": [
-            "I can pick one up from the hardware store before it closes.",
-            "I found a power strip, but the store has run out of the small screwdrivers.",
-            "Great. We did not have to give up on the repair after all."
+            "I can pick it up from the hardware store.",
+            "We can set it up before we open.",
+            "The store has run out of small screwdrivers.",
+            "We did not have to give up on the repair."
           ],
           "noteId": "phrasal-verbs"
         }
       ],
       "resourceTags": [
         "phrasal",
-        "b1"
+        "repairs"
       ],
       "study": {
         "canDoFr": [
@@ -338,11 +449,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What are the speakers preparing for?",
+          "promptFr": "What are the speakers setting up?",
           "options": {
-            "a": "A neighborhood book swap",
-            "b": "A school concert",
-            "c": "A family dinner"
+            "a": "A repair table at the community center.",
+            "b": "A school concert stage.",
+            "c": "A table for a family dinner."
           },
           "correctOptionId": "a"
         }
@@ -352,7 +463,7 @@
       "id": "en.b1.u15.l2",
       "targetLanguage": "en",
       "titleFr": "Phrasal Verbs in Daily Life: A Last-Minute Pet-Sitting Change",
-      "objectiveFr": "Tessa asks Ben to look after her cat while she travels; the sitter has a schedule problem, but a neighbor helps.",
+      "objectiveFr": "Use phrasal verbs to arrange cat care when a return train is canceled.",
       "turns": [
         {
           "id": "t1",
@@ -506,7 +617,8 @@
               "b": "بلیت مطرح نیست.",
               "c": "یادآوری را بن برای خودش تنظیم می‌کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l2.q2",
@@ -539,7 +651,8 @@
               "b": "هم‌سفر بودنش گفته نشده.",
               "c": "او معمولاً به تسا کمک می‌کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l2.q3",
@@ -551,7 +664,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Tessa: Could you ask Sam next door to check on her if I am delayed?",
+            "stimulus": "Tessa: One small change: my return train was canceled, so I may arrive late Sunday.\n\nTessa: Could you ask Sam next door to check on her if I am delayed?\n\nBen: I will ask him. He has looked after Juniper before and knows where the food is.",
             "prompt": {
               "fr": "Who can check on Juniper if Tessa is late?",
               "fa": "اگر تسا دیر برسد چه کسی می‌تواند به جونیپر سر بزند؟"
@@ -559,20 +672,21 @@
             "options": {
               "a": "Sam next door",
               "b": "The train conductor",
-              "c": "Tessa’s neighbor who is away"
+              "c": "The neighbor who usually helps Tessa."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "ask Sam next door",
+            "evidence": "Could you ask Sam next door to check on her if I am delayed?",
             "feedback": {
-              "fa": "بن از سم همسایهٔ نزدیکشان کمک می‌خواهد."
+              "fa": "اگر تسا دیر برسد، سم، همسایهٔ بغلی، می‌تواند به جونیپر سر بزند."
             },
             "distractorFeedback": {
               "b": "مأمور قطار نقشی ندارد.",
-              "c": "همسایهٔ معمولی در دسترس نیست."
+              "c": "همسایه‌ای که معمولاً کمک می‌کند مرخصی ندارد؛ تسا این بار از بن می‌خواهد با سم هماهنگ کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u15.l2.q4",
@@ -597,15 +711,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "You do not need to. I will ___ my dinner invitation and stay until nine.",
+            "evidence": "You do not need to. I will turn down my dinner invitation and stay until nine.",
             "feedback": {
-              "fa": "ترکیب درست در این جمله turn down است و با معنی جمله سازگار است."
+              "fa": "turn down an invitation یعنی دعوتی را رد کردن."
             },
             "distractorFeedback": {
-              "b": "pick up یعنی برداشتن یا تحویل گرفتن و با جمله جور نیست.",
-              "c": "run out of برای تمام شدن چیزی به کار می‌رود."
+              "b": "pick up برای برداشتن چیزی مثل کلید است؛ بن می‌خواهد دعوت را رد کند.",
+              "c": "run out of به معنی تمام شدن چیزی است؛ بن تصمیم می‌گیرد دعوت را نپذیرد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
         },
         {
           "id": "en.b1.u15.l2.q5",
@@ -635,6 +751,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u15.l2.g1",
+          "exercise": {
+            "id": "en.b1.u15.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در فعل جداشدنی set up، ضمیر مفعولی میان فعل و up می‌آید."
+            },
+            "stimulus": "I will set up a reminder. I will ___ now.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "set up it",
+              "b": "set it up",
+              "c": "it set up"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I will set up a reminder. I will set it up now.",
+            "feedback": {
+              "fa": "در فعل جداشدنی set up، ضمیر مفعولی میان فعل و up می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "ضمیر it باید میان set و up بیاید.",
+              "c": "it ضمیر مفعولی است و پیش از فعل set قرار نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
+        },
+        {
+          "id": "en.b1.u15.l2.g2",
+          "exercise": {
+            "id": "en.b1.u15.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در فعل جداشدنی turn down، ضمیر مفعولی میان فعل و down می‌آید."
+            },
+            "stimulus": "I can't accept the dinner invitation. I will ___.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "turn down it",
+              "b": "it turn down",
+              "c": "turn it down"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I can't accept the dinner invitation. I will turn it down.",
+            "feedback": {
+              "fa": "در فعل جداشدنی turn down، ضمیر مفعولی میان فعل و down می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "در turn down، ضمیر it بین turn و down می‌آید.",
+              "b": "ضمیر مفعولی it نباید پیش از فعل turn بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
+        },
+        {
+          "id": "en.b1.u15.l2.g3",
+          "exercise": {
+            "id": "en.b1.u15.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل look after جداشدنی نیست و ضمیر مفعولی بعد از after می‌آید."
+            },
+            "stimulus": "Can you ___ while I am away?",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "look after her",
+              "b": "look her after",
+              "c": "her look after"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Can you look after her while I am away?",
+            "feedback": {
+              "fa": "فعل look after جداشدنی نیست و ضمیر مفعولی بعد از after می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "look after جداشدنی نیست و her بعد از after می‌آید.",
+              "c": "ضمیر her مفعول after است و نباید پیش از look بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "phrasal-verbs"
         }
       ],
       "generation": "llm",
@@ -648,18 +869,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "pick up، set up، give up و turn down جداشدنی‌اند؛ اگر مفعول ضمیر باشد، آن را میان دو بخش می‌آوریم، مانند turn it down. look after و run out of جداشدنی نیستند و مفعول پس از ترکیب می‌آید. برای مفعول جمع‌پذیر مفرد، حرف تعریف a را فراموش نکنید و در پرسش‌ها پس از can از شکل سادهٔ فعل استفاده کنید.",
+          "tipFa": "در set up و turn down اگر مفعول ضمیر باشد، میان دو بخش می‌آید. در look after، مفعول بعد از after می‌آید.",
           "examplesFr": [
-            "Yes. I can come over before you leave. When will you be back?",
-            "No problem. I will set up a reminder so I do not miss her medicine.",
-            "You do not need to. I will turn down my dinner invitation and stay until nine."
+            "I’ll set it up now.",
+            "I’ll turn it down and stay until nine.",
+            "He has looked after Juniper before and knows where the food is."
           ],
           "noteId": "phrasal-verbs"
         }
       ],
       "resourceTags": [
         "phrasal",
-        "b1"
+        "pet-care"
       ],
       "study": {
         "canDoFr": [
@@ -690,11 +911,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What are the speakers arranging?",
+          "promptFr": "What does Tessa ask Ben to do?",
           "options": {
-            "a": "Help with a dog",
-            "b": "A visit to a doctor",
-            "c": "A neighborhood meeting"
+            "a": "Look after her cat.",
+            "b": "Take her to the train station.",
+            "c": "Help her find a new apartment."
           },
           "correctOptionId": "a"
         }

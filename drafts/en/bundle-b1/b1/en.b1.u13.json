@@ -150,7 +150,8 @@
               "b": "گفت‌وگو از فراموش شدن وقت تعمیر حرف نمی‌زند.",
               "c": "خاموش کردن گرمایش علت اعلام‌شده نبود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u13.l1.q2",
@@ -183,7 +184,8 @@
               "b": "قرار نیست النا قطعه بخرد.",
               "c": "قرار است مارکوس همسایه‌ها را در جریان بگذارد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u13.l1.q3",
@@ -202,19 +204,19 @@
             },
             "options": {
               "a": "said",
-              "b": "asked",
+              "b": "said me",
               "c": "told"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "that the team would call when they were on the way.",
+            "evidence": "Done. She said that the team would call when they were on the way.",
             "feedback": {
-              "fa": "پس از said نیازی به آوردن شنونده نیست؛ جمله مستقیم با that ادامه پیدا می‌کند."
+              "fa": "برای نقل گفته، said می‌تواند مستقیم با بند that ادامه پیدا کند."
             },
             "distractorFeedback": {
-              "b": "asked برای گزارش پرسش به کار می‌رود.",
-              "c": "پس از told معمولاً شنونده می‌آید، مانند told me."
+              "b": "said نمی‌تواند me را به‌عنوان گیرندهٔ مستقیم پیام بگیرد.",
+              "c": "پس از told در این ساخت باید گیرندهٔ پیام بیاید، مثل told me."
             }
           },
           "kind": "fill",
@@ -247,7 +249,9 @@
               "b": "asked برای گزارش پرسش به کار می‌رود.",
               "c": "پس از told معمولاً شنونده می‌آید، مانند told me."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         },
         {
           "id": "en.b1.u13.l1.q4",
@@ -288,7 +292,7 @@
               "fa": "مدیر از مارکوس خواست چه چیزی بفرستد؟"
             },
             "options": {
-              "a": "Elena phone number",
+              "a": "Elena’s phone number",
               "b": "A photo of the boiler",
               "c": "The delivery address"
             },
@@ -303,7 +307,113 @@
               "b": "عکسی از دیگ گرمایش درخواست نشده است.",
               "c": "نشانی محل تحویل مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u13.l1.g1",
+          "exercise": {
+            "id": "en.b1.u13.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش غیرمستقیم بعد از whether، فاعل پیش از فعل کمکی می‌آید."
+            },
+            "stimulus": "The manager asked whether ___ at home.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "could I wait",
+              "b": "I could wait",
+              "c": "did I wait"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The manager asked whether I could wait at home.",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم بعد از whether، فاعل پیش از فعل کمکی می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "could I wait ترتیب سؤال مستقیم دارد؛ پس از whether ترتیب خبری می‌آید.",
+              "c": "did I wait هم ترتیب مستقیم دارد و هم معنای توانستنِ could را حذف می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.u13.l1.g2",
+          "exercise": {
+            "id": "en.b1.u13.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بعد از told گیرندهٔ پیام به صورت مفعول مستقیم می‌آید."
+            },
+            "stimulus": "She told ___ that the team had checked the boiler.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "to me",
+              "b": "I",
+              "c": "me"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "She told me that the team had checked the boiler.",
+            "feedback": {
+              "fa": "بعد از told گیرندهٔ پیام به صورت مفعول مستقیم می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از told گیرنده مستقیم می‌آید و به to نیاز ندارد.",
+              "b": "I ضمیر فاعلی است؛ گیرندهٔ پیام با ضمیر مفعولی me بیان می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.u13.l1.g3",
+          "exercise": {
+            "id": "en.b1.u13.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای گزارش کاری که پیش‌تر انجام شده بود، بعد از had قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "The team checked the boiler before she called. She said the team had ___ it before the call.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "checked",
+              "b": "check",
+              "c": "checking"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The team checked the boiler before she called. She said the team had checked it before the call.",
+            "feedback": {
+              "fa": "برای گزارش کاری که پیش‌تر انجام شده بود، بعد از had قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "check شکل ساده است و پس از had قسمت سوم checked لازم است.",
+              "c": "checking بعد از had به‌تنهایی گذشتهٔ کامل نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         }
       ],
       "generation": "llm",
@@ -327,7 +437,7 @@
       ],
       "resourceTags": [
         "reported",
-        "b1"
+        "building-repairs"
       ],
       "study": {
         "canDoFr": [
@@ -343,9 +453,9 @@
           "en.b1.u12.l2"
         ],
         "production": {
-          "promptFr": "به همسایه‌ای توضیح دهید مدیر ساختمان چه گفته و چه کمکی از شما خواسته است.",
+          "promptFr": "Tell a neighbor what the building manager said and what help she asked for.",
           "promptFa": "به همسایه‌ای توضیح دهید مدیر ساختمان چه گفته و چه کمکی از شما خواسته است.",
-          "sampleAnswer": "همسایه‌ام گفت که قطعهٔ گرمایش هنوز نرسیده بود. او از من خواست صبح در خانه بمانم تا تعمیرکار را راه بدهم.",
+          "sampleAnswer": "The manager said that the replacement part had not arrived. She asked whether I could wait at home for the repair team.",
           "checklistFr": [
             "Report the original message accurately.",
             "Use a suitable tense after said or told me.",
@@ -358,11 +468,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What will Elena do while the team is coming?",
+          "promptFr": "What did the manager say the repair team had checked?",
           "options": {
-            "a": "The repair team will call",
-            "b": "The event will be canceled",
-            "c": "The room is unavailable"
+            "a": "The boiler.",
+            "b": "The elevator.",
+            "c": "The lights in the hall."
           },
           "correctOptionId": "a"
         }
@@ -518,7 +628,8 @@
               "b": "زمان صفحهٔ برنامه دلیل تأخیر نبود.",
               "c": "صندلی‌ها از صبح چیده شده بودند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u13.l2.q2",
@@ -551,7 +662,8 @@
               "b": "قرار نیست تسا به ایستگاه برود.",
               "c": "استقبال بیرون ساختمان مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u13.l2.q3",
@@ -563,28 +675,30 @@
             "objective": {
               "fa": "درک و کاربرد نقل غیرمستقیم در این گفت‌وگو"
             },
-            "stimulus": "He told me that the staff ___ them up this morning.",
+            "stimulus": "He told me that the staff had ___ them up this morning.",
             "prompt": {
-              "fr": "Complete the line from the conversation.",
-              "fa": "جمله را از روی گفت‌وگو کامل کنید."
+              "fr": "Complete the report about what the staff had already done.",
+              "fa": "گزارش کاری را که کارکنان پیش‌تر انجام داده بودند کامل کنید."
             },
             "options": {
-              "a": "had set",
-              "b": "will set",
-              "c": "are setting"
+              "a": "set",
+              "b": "setting",
+              "c": "sets"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "He told me that the staff ___ them up this morning.",
+            "evidence": "He told me that the staff had set them up this morning.",
             "feedback": {
-              "fa": "در گزارش گذشته، کاری که پیش‌تر انجام شده با گذشتهٔ کامل آمده است."
+              "fa": "بعد از had در گذشتهٔ کامل، قسمت سوم می‌آید؛ قسمت سوم set نیز set است."
             },
             "distractorFeedback": {
-              "b": "will set up با زمان گذشتهٔ said هماهنگ نیست.",
-              "c": "در گزارش، عمل تمام‌شده پیش از گفته شدن با حال استمراری بیان نشده است."
+              "b": "setting شکل ing است و بعد از had به‌تنهایی گذشتهٔ کامل نمی‌سازد.",
+              "c": "sets حال سادهٔ سوم‌شخص است؛ بعد از had به قسمت سوم set نیاز داریم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         },
         {
           "id": "en.b1.u13.l2.q4",
@@ -627,8 +741,8 @@
             },
             "options": {
               "a": "Seven fifteen",
-              "b": "Seven o clock",
-              "c": "Eight o clock"
+              "b": "Seven o’clock",
+              "c": "Eight o’clock"
             },
             "acceptedOptionIds": [
               "a"
@@ -641,7 +755,113 @@
               "b": "هفت زمان رسیدن سخنران است، نه آغاز سخنرانی.",
               "c": "اتاق تا هشت رزرو است؛ سخنرانی آن زمان شروع نمی‌شود."
             }
-          }
+          },
+          "skill": "comprehension"
+        },
+        {
+          "id": "en.b1.u13.l2.g1",
+          "exercise": {
+            "id": "en.b1.u13.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در پرسش غیرمستقیم بعد از if فاعل پیش از فعل کمکی می‌آید."
+            },
+            "stimulus": "The coordinator asked if ___ the welcome to the lobby.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "could we move",
+              "b": "we could move",
+              "c": "did we move"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The coordinator asked if we could move the welcome to the lobby.",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم بعد از if فاعل پیش از فعل کمکی می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "could we move ترتیب سؤال مستقیم دارد و بعد از if به ترتیب خبری نیاز داریم.",
+              "c": "did we move هم ترتیب مستقیم دارد و هم پرسش دربارهٔ امکان را به پرسش دربارهٔ عمل انجام‌شده تبدیل می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.u13.l2.g2",
+          "exercise": {
+            "id": "en.b1.u13.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای نقل درخواست، بعد از asked و مفعول از مصدر با to استفاده می‌کنیم."
+            },
+            "stimulus": "The coordinator asked me ___ the welcome to the lobby.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "move",
+              "b": "moved",
+              "c": "to move"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The coordinator asked me to move the welcome to the lobby.",
+            "feedback": {
+              "fa": "برای نقل درخواست، بعد از asked و مفعول از مصدر با to استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "move پس از asked me برای نقل درخواست به to نیاز دارد.",
+              "b": "moved شکل گذشته است و جای مصدر to move نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
+        },
+        {
+          "id": "en.b1.u13.l2.g3",
+          "exercise": {
+            "id": "en.b1.u13.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پس از said برای نقل گفته می‌توان بند that آورد و گیرندهٔ پیام مفعول مستقیم آن نیست."
+            },
+            "stimulus": "He ___ that the speaker had changed her train.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "said",
+              "b": "told me to",
+              "c": "said me"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "He said that the speaker had changed her train.",
+            "feedback": {
+              "fa": "پس از said برای نقل گفته می‌توان بند that آورد و گیرندهٔ پیام مفعول مستقیم آن نیست."
+            },
+            "distractorFeedback": {
+              "b": "told me to باید با شکل سادهٔ فعل ادامه پیدا کند، نه با بند that.",
+              "c": "said گیرندهٔ پیام را به صورت مفعول مستقیم نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "reported-speech"
         }
       ],
       "generation": "llm",
@@ -655,17 +875,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "پس از asked می‌توان پرسش غیرمستقیم را با if یا واژهٔ پرسشی آورد و ترتیب فاعل و فعل را حفظ کرد: asked whether the chairs were ready. برای نقل درخواست، asked me to یا told me to به کار ببرید. پس از said مفعول مستقیم نگذارید؛ تفاوت گفتن مطلب با گفتن آن به شخص را رعایت کنید.",
+          "tipFa": "پرسش بله‌یاخیر را با if یا whether و ترتیب خبری نقل می‌کنیم. برای نقل درخواست، پس از asked و مفعول از مصدر با to استفاده می‌کنیم. در نقل گفته، said می‌تواند با بند that بیاید.",
           "examplesFr": [
-            "Yes. He said that the speaker had changed her train yesterday.",
-            "The coordinator asked if we could move the welcome to the lobby."
+            "The coordinator asked if we could move the welcome to the lobby.",
+            "He asked me to tell guests that the talk would begin at seven fifteen.",
+            "He said that the speaker had changed her train yesterday."
           ],
           "noteId": "reported-speech"
         }
       ],
       "resourceTags": [
         "reported",
-        "b1"
+        "event-planning"
       ],
       "study": {
         "canDoFr": [
@@ -681,9 +902,9 @@
           "en.b1.u13.l1"
         ],
         "production": {
-          "promptFr": "زمان تازهٔ یک برنامه را به دوستی بگویید و پرسشی را که هماهنگ‌کننده مطرح کرده گزارش کنید.",
+          "promptFr": "Tell a friend the new time for an event and report a question the coordinator asked.",
           "promptFa": "زمان تازهٔ یک برنامه را به دوستی بگویید و پرسشی را که هماهنگ‌کننده مطرح کرده گزارش کنید.",
-          "sampleAnswer": "هماهنگ‌کننده گفت که سخنران دیرتر می‌رسید. او پرسید آیا می‌توانیم بخش خوشامدگویی را به لابی منتقل کنیم.",
+          "sampleAnswer": "The coordinator said the talk would start at seven fifteen. He asked whether we could welcome the guests in the lobby.",
           "checklistFr": [
             "Report the original message accurately.",
             "Use a suitable tense after said or told me.",
@@ -696,11 +917,11 @@
             "t2",
             "t3"
           ],
-          "promptFr": "What time will the talk begin?",
+          "promptFr": "What did the coordinator say about the speaker’s travel plans?",
           "options": {
-            "a": "The speaker will arrive at seven",
-            "b": "The speaker canceled the talk",
-            "c": "The event will move to another day"
+            "a": "She changed her train.",
+            "b": "Her car broke down.",
+            "c": "She decided to cancel the talk."
           },
           "correctOptionId": "a"
         }

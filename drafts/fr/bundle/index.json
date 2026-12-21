@@ -1,0 +1,898 @@
+{
+  "units": [
+    {
+      "id": "fr.a1.u1",
+      "level": "A1",
+      "titleFr": "Se présenter",
+      "titleFa": "معرفی خود",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/fr.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u1.review.application",
+          "exercise": {
+            "id": "fr.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Fiche du club\nPrénom : Sami\nVille : Lille\nFamille : une sœur, Nora",
+            "prompt": {
+              "fr": "Comment Sami peut-il se présenter ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Je m’appelle Sami. J’habite à Lille et j’ai une sœur.",
+              "b": "Je m’appelle Nora. J’habite à Lille et j’ai un frère.",
+              "c": "Je m’appelle Sami. J’habite à Lyon et j’ai deux sœurs."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Fiche du club\nPrénom : Sami\nVille : Lille\nFamille : une sœur, Nora",
+            "feedback": {
+              "fa": "در فرم، نام سامی، شهر لیل و یک خواهر آمده است."
+            },
+            "distractorFeedback": {
+              "b": "نورا خواهر سامی است؛ نام گوینده سامی است و او یک خواهر دارد.",
+              "c": "در فرم شهر لیل و یک خواهر آمده است؛ این گزینه لیون و دو خواهر می‌گوید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u1.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message de Lina : « Bonjour ! Je suis nouvelle ici. J’habite à Tours avec mes parents. Mon frère habite à Nice. »",
+            "prompt": {
+              "fr": "Avec qui Lina habite-t-elle ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Avec son frère, à Tours.",
+              "b": "Avec ses parents, à Tours.",
+              "c": "Avec ses parents, à Nice."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Message de Lina : « Bonjour ! Je suis nouvelle ici. J’habite à Tours avec mes parents. Mon frère habite à Nice. »",
+            "feedback": {
+              "fa": "لینا با پدر و مادرش در تور زندگی می‌کند؛ برادرش در نیس است."
+            },
+            "distractorFeedback": {
+              "a": "لینا با پدر و مادرش در تور زندگی می‌کند؛ برادرش در نیس است.",
+              "c": "لینا با پدر و مادرش در تور زندگی می‌کند؛ برادرش در نیس است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u2",
+      "level": "A1",
+      "titleFr": "Au café et au marché",
+      "titleFa": "در کافه و بازار",
+      "order": 2,
+      "cover": "cafe",
+      "file": "a1/fr.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u2.review.application",
+          "exercise": {
+            "id": "fr.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Au café : « Un thé et un jus de pomme. Ça fait cinq euros. Vous payez comment ? »",
+            "prompt": {
+              "fr": "Vous voulez payer par carte. Que répondez-vous ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Un café et un jus, s’il vous plaît.",
+              "b": "Par carte, s’il vous plaît.",
+              "c": "Deux euros, s’il vous plaît."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Au café : « Un thé et un jus de pomme. Ça fait cinq euros. Vous payez comment ? »",
+            "feedback": {
+              "fa": "پرسش دربارهٔ روش پرداخت است؛ پاسخ مناسب پرداخت با کارت را بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "این جمله سفارش تازه‌ای می‌دهد؛ فروشنده روش پرداخت را پرسیده است.",
+              "c": "این گزینه مبلغی را بیان می‌کند؛ باید بگویید که با کارت پرداخت می‌کنید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u2.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Liste pour le marché\nPommes : un kilo\nPoires : deux kilos\nPuis, au café : un chocolat chaud",
+            "prompt": {
+              "fr": "Quelle commande correspond à la liste du marché ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Deux kilos de pommes et un kilo de poires.",
+              "b": "Un kilo de pommes et deux chocolats chauds.",
+              "c": "Un kilo de pommes et deux kilos de poires."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Liste pour le marché\nPommes : un kilo\nPoires : deux kilos\nPuis, au café : un chocolat chaud",
+            "feedback": {
+              "fa": "فهرست بازار یک کیلو سیب و دو کیلو گلابی می‌خواهد؛ شکلات داغ مربوط به کافه است."
+            },
+            "distractorFeedback": {
+              "a": "فهرست بازار یک کیلو سیب و دو کیلو گلابی می‌خواهد؛ شکلات داغ مربوط به کافه است.",
+              "b": "فهرست بازار یک کیلو سیب و دو کیلو گلابی می‌خواهد؛ شکلات داغ مربوط به کافه است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u3",
+      "level": "A1",
+      "titleFr": "Se déplacer",
+      "titleFa": "جابه‌جایی و رفت‌وآمد",
+      "order": 3,
+      "cover": "directions",
+      "file": "a1/fr.a1.u3.json",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u3.review.application",
+          "exercise": {
+            "id": "fr.a1.u3.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Départs\nNantes : 10 h 15, voie 4\nLille : 10 h 30, voie 2\nLa gare est à côté de la poste.",
+            "prompt": {
+              "fr": "Pour le train de Nantes, à quelle voie et avant quelle heure faut-il arriver ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Voie 2, avant 10 h 30.",
+              "b": "Voie 4, avant 10 h 30.",
+              "c": "Voie 4, avant 10 h 15."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Départs\nNantes : 10 h 15, voie 4\nLille : 10 h 30, voie 2\nLa gare est à côté de la poste.",
+            "feedback": {
+              "fa": "قطار نانت ساعت ۱۰:۱۵ از سکوی ۴ حرکت می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "سکوی ۲ و ساعت ۱۰:۳۰ مربوط به قطار لیل است.",
+              "b": "سکوی ۴ درست است، اما برای قطار نانت باید پیش از ۱۰:۱۵ برسید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u3.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u3.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message : « La gare est près de la mairie, à dix minutes à pied. Le train pour Rouen part à onze heures, voie trois. »",
+            "prompt": {
+              "fr": "Quelle information est correcte ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Le train pour Rouen part de la voie trois à onze heures.",
+              "b": "La gare est à trois minutes à pied de la mairie.",
+              "c": "Le train pour Rouen part de la voie dix à trois heures."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Message : « La gare est près de la mairie, à dix minutes à pied. Le train pour Rouen part à onze heures, voie trois. »",
+            "feedback": {
+              "fa": "پیام ساعت یازده و سکوی سه را برای قطار روآن مشخص می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "پیام ساعت یازده و سکوی سه را برای قطار روآن مشخص می‌کند.",
+              "c": "پیام ساعت یازده و سکوی سه را برای قطار روآن مشخص می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u4",
+      "level": "A1",
+      "titleFr": "Ma journée",
+      "titleFa": "روز من",
+      "order": 5,
+      "file": "a1/fr.a1.u4.json",
+      "cover": "images/unit-4/lessonimg_routine.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u4.review.application",
+          "exercise": {
+            "id": "fr.a1.u4.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Agenda de Paul\nLundi : travail de 9 h à 17 h\nMercredi : tennis à 18 h\nDimanche : visite chez sa grand-mère",
+            "prompt": {
+              "fr": "Que fait Paul mercredi à 18 h ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Il finit le travail à six heures.",
+              "b": "Il joue au tennis à 18 h.",
+              "c": "Il va voir sa grand-mère à cinq heures."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Agenda de Paul\nLundi : travail de 9 h à 17 h\nMercredi : tennis à 18 h\nDimanche : visite chez sa grand-mère",
+            "feedback": {
+              "fa": "برنامهٔ چهارشنبه تنیس در ساعت ۱۸ است؛ کار مربوط به دوشنبه است."
+            },
+            "distractorFeedback": {
+              "a": "کار مربوط به دوشنبه است و ساعت ۱۷ تمام می‌شود؛ چهارشنبه ساعت ۱۸ تنیس دارد.",
+              "c": "دیدن مادربزرگ برای یکشنبه است و ساعتش در برنامه نیامده است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u4.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u4.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Prévisions : samedi, soleil ; dimanche, pluie.\nAmir : « Samedi, je vais au parc. Dimanche, je vais rester chez moi. »",
+            "prompt": {
+              "fr": "Quel projet correspond au message ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Amir va au parc dimanche sous la pluie.",
+              "b": "Amir reste chez lui samedi et va au parc dimanche.",
+              "c": "Amir va au parc quand il fait beau."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Prévisions : samedi, soleil ; dimanche, pluie.\nAmir : « Samedi, je vais au parc. Dimanche, je vais rester chez moi. »",
+            "feedback": {
+              "fa": "امیر شنبه که آفتابی است به پارک می‌رود و یکشنبه در خانه می‌ماند."
+            },
+            "distractorFeedback": {
+              "a": "امیر شنبه که آفتابی است به پارک می‌رود و یکشنبه در خانه می‌ماند.",
+              "b": "امیر شنبه که آفتابی است به پارک می‌رود و یکشنبه در خانه می‌ماند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u5",
+      "level": "A1",
+      "titleFr": "Chez moi",
+      "titleFa": "خانهٔ من",
+      "order": 6,
+      "file": "a1/fr.a1.u5.json",
+      "cover": "images/unit-5/lessonimg_maison.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u5.review.application",
+          "exercise": {
+            "id": "fr.a1.u5.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Bienvenue chez nous ! La cuisine est à droite du salon. La chambre est au premier étage. La lampe est sur la table du salon.",
+            "prompt": {
+              "fr": "Où trouvez-vous la lampe ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Sur la table, dans la chambre.",
+              "b": "À droite du salon, dans la cuisine.",
+              "c": "Sur la table, dans le salon."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Bienvenue chez nous ! La cuisine est à droite du salon. La chambre est au premier étage. La lampe est sur la table du salon.",
+            "feedback": {
+              "fa": "جای چراغ روی میز در اتاق نشیمن است؛ جمله‌های دیگر اتاق‌ها را توصیف می‌کنند."
+            },
+            "distractorFeedback": {
+              "a": "اتاق خواب در طبقهٔ اول است؛ میزِ چراغ در اتاق نشیمن قرار دارد.",
+              "b": "آشپزخانه سمت راست اتاق نشیمن است؛ چراغ در خود اتاق نشیمن است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u5.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u5.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Annonce : « Petit appartement lumineux, près du parc. Une chambre et une cuisine. Bureau à côté de la fenêtre. »",
+            "prompt": {
+              "fr": "Quelle description correspond à l’annonce ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Un appartement avec un bureau près de la fenêtre.",
+              "b": "Une grande maison avec deux chambres.",
+              "c": "Un appartement avec un bureau au milieu du parc."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Annonce : « Petit appartement lumineux, près du parc. Une chambre et une cuisine. Bureau à côté de la fenêtre. »",
+            "feedback": {
+              "fa": "اعلان آپارتمانی با میز کار کنار پنجره را توصیف می‌کند، نه خانه‌ای بزرگ."
+            },
+            "distractorFeedback": {
+              "b": "اعلان آپارتمانی با میز کار کنار پنجره را توصیف می‌کند، نه خانه‌ای بزرگ.",
+              "c": "اعلان آپارتمانی با میز کار کنار پنجره را توصیف می‌کند، نه خانه‌ای بزرگ."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u6",
+      "level": "A1",
+      "titleFr": "Loisirs",
+      "titleFa": "تفریح و سرگرمی",
+      "order": 7,
+      "file": "a1/fr.a1.u6.json",
+      "cover": "images/unit-6/lessonimg_loisirs.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u6.review.application",
+          "exercise": {
+            "id": "fr.a1.u6.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Lina : « Petite fête chez moi samedi à 19 h ! Tu apportes ton jeu de cartes ? »",
+            "prompt": {
+              "fr": "Vous acceptez l’invitation. Quel message convient ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "D’accord ! Samedi à 19 h, chez toi. J’apporte mon jeu de cartes.",
+              "b": "D’accord ! Dimanche à sept heures, au restaurant. J’apporte mon jeu.",
+              "c": "D’accord ! Samedi à neuf heures, chez toi. Je vais à la piscine."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Lina : « Petite fête chez moi samedi à 19 h ! Tu apportes ton jeu de cartes ? »",
+            "feedback": {
+              "fa": "این پیام شنبه ساعت ۱۹ و خانهٔ لینا را تأیید می‌کند و می‌گوید که ورق می‌آورید."
+            },
+            "distractorFeedback": {
+              "b": "جشن شنبه در خانهٔ لیناست؛ این گزینه یکشنبه و رستوران را می‌گوید.",
+              "c": "جشن ساعت ۱۹ است و لینا خواسته ورق بیاورید؛ این گزینه ساعت ۹ و استخر را می‌گوید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u6.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u6.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Message d’Amir : « Je nage le mardi. Le jeudi, je joue au basket. Après le sport, j’écoute du jazz dans le bus. »",
+            "prompt": {
+              "fr": "Que fait Amir après le sport ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Il nage dans la piscine.",
+              "b": "Il écoute du jazz dans le bus.",
+              "c": "Il joue au basket le mardi."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Message d’Amir : « Je nage le mardi. Le jeudi, je joue au basket. Après le sport, j’écoute du jazz dans le bus. »",
+            "feedback": {
+              "fa": "پس از ورزش، امیر در اتوبوس جاز گوش می‌دهد؛ شنا و بسکتبال فعالیت‌های هفتگی او هستند."
+            },
+            "distractorFeedback": {
+              "a": "پس از ورزش، امیر در اتوبوس جاز گوش می‌دهد؛ شنا و بسکتبال فعالیت‌های هفتگی او هستند.",
+              "c": "پس از ورزش، امیر در اتوبوس جاز گوش می‌دهد؛ شنا و بسکتبال فعالیت‌های هفتگی او هستند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u7",
+      "level": "A1",
+      "titleFr": "Travail et école",
+      "titleFa": "کار و مدرسه",
+      "order": 8,
+      "file": "a1/fr.a1.u7.json",
+      "cover": "images/unit-7/lessonimg_travail.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u7.review.application",
+          "exercise": {
+            "id": "fr.a1.u7.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "École de langues\nCours de français : mardi, 18 h, salle 2\nÀ apporter : un cahier\nRéunion des professeurs : jeudi, 10 h",
+            "prompt": {
+              "fr": "Vous allez au cours de français. Que faites-vous ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Je viens jeudi à 10 h avec mon cahier.",
+              "b": "Je viens mardi à 18 h avec mon cahier.",
+              "c": "Je viens mardi à 10 h en salle 18."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "École de langues\nCours de français : mardi, 18 h, salle 2\nÀ apporter : un cahier\nRéunion des professeurs : jeudi, 10 h",
+            "feedback": {
+              "fa": "کلاس فرانسه سه‌شنبه ساعت ۱۸ است و باید دفتر همراه داشت؛ جلسهٔ پنجشنبه برای معلم‌هاست."
+            },
+            "distractorFeedback": {
+              "a": "پنجشنبه ساعت ۱۰ زمان جلسهٔ معلم‌هاست؛ کلاس فرانسه سه‌شنبه است.",
+              "c": "روز سه‌شنبه درست است، اما کلاس ساعت ۱۸ در اتاق ۲ برگزار می‌شود و باید دفتر ببرید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u7.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u7.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Malik : « Je suis serveur au café du centre. Je commence à huit heures. À midi, je déjeune avec Nora. »",
+            "prompt": {
+              "fr": "Quelle phrase présente correctement Malik ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Il est professeur et il commence à midi.",
+              "b": "Il est serveur et il déjeune seul à huit heures.",
+              "c": "Il est serveur et il déjeune avec Nora."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Malik : « Je suis serveur au café du centre. Je commence à huit heures. À midi, je déjeune avec Nora. »",
+            "feedback": {
+              "fa": "شغل ملیک پیشخدمت است و همراه نورا ناهار می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "شغل ملیک پیشخدمت است و همراه نورا ناهار می‌خورد.",
+              "b": "شغل ملیک پیشخدمت است و همراه نورا ناهار می‌خورد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u8",
+      "level": "A1",
+      "titleFr": "Au restaurant",
+      "titleFa": "در رستوران",
+      "order": 9,
+      "file": "a1/fr.a1.u8.json",
+      "cover": "images/unit-8/lessonimg_restaurant.webp",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u8.review.application",
+          "exercise": {
+            "id": "fr.a1.u8.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Menu du jour\nEntrée : soupe de légumes\nPlat : sandwich au fromage\nDessert : gâteau au chocolat\nBoissons : eau, jus d’orange",
+            "prompt": {
+              "fr": "Vous voulez un plat et une boisson. Quelle commande convient ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Une soupe et un gâteau au chocolat, s’il vous plaît.",
+              "b": "Un gâteau au chocolat et de l’eau, s’il vous plaît.",
+              "c": "Un sandwich au fromage et un jus d’orange, s’il vous plaît."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Menu du jour\nEntrée : soupe de légumes\nPlat : sandwich au fromage\nDessert : gâteau au chocolat\nBoissons : eau, jus d’orange",
+            "feedback": {
+              "fa": "ساندویچ غذای اصلی و آب‌پرتقال نوشیدنی است؛ گزینه‌های دیگر غذای اصلی ندارند."
+            },
+            "distractorFeedback": {
+              "a": "سوپ پیش‌غذا و کیک دسر است؛ این سفارش غذای اصلی و نوشیدنی ندارد.",
+              "b": "آب نوشیدنی است، اما کیک دسر است و جای غذای اصلی را نمی‌گیرد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u8.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u8.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Réservation : vendredi à 20 h, trois personnes.\nZoé : « Nous venons pour l’anniversaire de ma sœur. Une table près de la fenêtre, si possible. »",
+            "prompt": {
+              "fr": "Quelle table demande Zoé ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Une table pour trois près de la fenêtre, vendredi soir.",
+              "b": "Une table pour deux près de la porte, vendredi soir.",
+              "c": "Une table pour trois près de la fenêtre, samedi midi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Réservation : vendredi à 20 h, trois personnes.\nZoé : « Nous venons pour l’anniversaire de ma sœur. Une table près de la fenêtre, si possible. »",
+            "feedback": {
+              "fa": "رزرو برای سه نفر، جمعه‌شب و ترجیحاً کنار پنجره است."
+            },
+            "distractorFeedback": {
+              "b": "رزرو برای سه نفر، جمعه‌شب و ترجیحاً کنار پنجره است.",
+              "c": "رزرو برای سه نفر، جمعه‌شب و ترجیحاً کنار پنجره است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "fr.a1.u9",
+      "level": "A1",
+      "titleFr": "Se faire comprendre",
+      "titleFa": "خود را به دیگران فهماندن",
+      "order": 4,
+      "file": "remote-pack",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u9.review.application",
+          "exercise": {
+            "id": "fr.a1.u9.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Fiche du club : nom Durand, prénom Nina, adresse 4 rue du Parc. L’accueil demande : « Votre prénom et votre adresse, s’il vous plaît ? »",
+            "prompt": {
+              "fr": "Quelle réponse donne les deux informations demandées ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Mon prénom est Nina. J’habite au 4, rue du Parc.",
+              "b": "Mon prénom est Durand. J’habite au 4, rue du Parc.",
+              "c": "Mon prénom est Nina. J’habite au 14, rue du Parc."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Fiche du club : nom Durand, prénom Nina, adresse 4 rue du Parc. L’accueil demande : « Votre prénom et votre adresse, s’il vous plaît ? »",
+            "feedback": {
+              "fa": "نام کوچک نینا و نشانی شمارهٔ ۴ خیابان پارک است؛ Durand نام خانوادگی است."
+            },
+            "distractorFeedback": {
+              "b": "«Durand» نام خانوادگی است؛ مسئول پذیرش نام کوچک، یعنی نینا، را خواسته است.",
+              "c": "نام کوچک درست است، اما شمارهٔ نشانی ۴ است، نه ۱۴."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u9.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u9.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Au téléphone, la ligne est mauvaise. Vous entendez « salle… », mais pas le numéro.",
+            "prompt": {
+              "fr": "Quelle demande permet de vérifier le numéro ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Pardon, vous pouvez répéter le jour du cours, s’il vous plaît ?",
+              "b": "Pardon, vous pouvez répéter le numéro de la salle, s’il vous plaît ?",
+              "c": "Pardon, vous pouvez épeler votre nom, s’il vous plaît ?"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Au téléphone, la ligne est mauvaise. Vous entendez « salle… », mais pas le numéro.",
+            "feedback": {
+              "fa": "مشکل شنیدن شمارهٔ کلاس است؛ پس باید تکرار شماره را بخواهیم، نه روز یا نام."
+            },
+            "distractorFeedback": {
+              "a": "مشکل شنیدن شمارهٔ کلاس است؛ پس باید تکرار شماره را بخواهیم، نه روز یا نام.",
+              "c": "مشکل شنیدن شمارهٔ کلاس است؛ پس باید تکرار شماره را بخواهیم، نه روز یا نام."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "cover": "images/unit-9/lessonimg_demarches_1.webp",
+      "bundleFile": "a1/fr.a1.u9.json"
+    },
+    {
+      "id": "fr.a1.u10",
+      "level": "A1",
+      "titleFr": "Lire et écrire au quotidien",
+      "titleFa": "خواندن و نوشتن در زندگی روزمره",
+      "order": 10,
+      "file": "remote-pack",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.u10.review.application",
+          "exercise": {
+            "id": "fr.a1.u10.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Médiathèque\nMardi–vendredi : 10 h–18 h\nSamedi : 10 h–16 h\nDimanche et lundi : fermé",
+            "prompt": {
+              "fr": "Quand pouvez-vous entrer à la médiathèque ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Vendredi à 17 h.",
+              "b": "Samedi à 17 h.",
+              "c": "Lundi à 11 h."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Médiathèque\nMardi–vendredi : 10 h–18 h\nSamedi : 10 h–16 h\nDimanche et lundi : fermé",
+            "feedback": {
+              "fa": "جمعه ساعت ۱۷ هنوز باز است؛ شنبه ساعت ۱۶ بسته می‌شود و دوشنبه تعطیل است."
+            },
+            "distractorFeedback": {
+              "b": "شنبه ساعت ۱۶ تعطیل می‌شود، پس ساعت ۱۷ نمی‌توانید وارد شوید.",
+              "c": "مرکز دوشنبه تعطیل است و ساعت ۱۱ هم باز نیست."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.u10.assessment.application",
+          "exercise": {
+            "id": "fr.a1.u10.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "به‌کارگیری آموخته‌ها در موقعیتی تازه"
+            },
+            "stimulus": "Carte de Nora : « Salut Mina ! Je suis à Nantes avec mon frère. Il fait beau. Demain, nous allons au musée. À bientôt ! Nora »",
+            "prompt": {
+              "fr": "Que raconte Nora à Mina ?",
+              "fa": "متن موقعیت را بخوانید و گزینهٔ مناسب را انتخاب کنید."
+            },
+            "options": {
+              "a": "Elle est avec sa sœur et elle va au musée aujourd’hui.",
+              "b": "Elle est à Nantes et elle va au musée demain.",
+              "c": "Elle est à Nice et il pleut aujourd’hui."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Carte de Nora : « Salut Mina ! Je suis à Nantes avec mon frère. Il fait beau. Demain, nous allons au musée. À bientôt ! Nora »",
+            "feedback": {
+              "fa": "نورا در نانت همراه برادرش است و فردا به موزه می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "نورا در نانت همراه برادرش است و فردا به موزه می‌رود.",
+              "c": "نورا در نانت همراه برادرش است و فردا به موزه می‌رود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "cover": "images/unit-10/lessonimg_messages_1.webp",
+      "bundleFile": "a1/fr.a1.u10.json"
+    },
+    {
+      "id": "fr.a1.pilot",
+      "level": "A1",
+      "titleFr": "Acheter du pain",
+      "titleFa": "خرید نان",
+      "order": 109,
+      "file": "a1.json",
+      "cover": "images/practice-pilot/lesson_pilot_a1_boulangerie.jpg",
+      "reviewQuestions": [
+        {
+          "id": "fr.a1.pilot.review.price",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a1.pilot.review.price",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "قیمت نان بریوش را پیدا کنید."
+            },
+            "prompt": {
+              "fa": "قیمت نان بریوش را پیدا کنید.",
+              "fr": "Combien coûte la brioche ?"
+            },
+            "stimulus": "Boulangerie\nPain : 2 €\nBrioche : 3 €",
+            "evidence": "Boulangerie\nPain : 2 €\nBrioche : 3 €",
+            "options": {
+              "b": "2 €",
+              "a": "3 €",
+              "c": "5 €"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "بریوش سه یورو است."
+            },
+            "distractorFeedback": {
+              "b": "دو یورو قیمت نان است.",
+              "c": "پنج یورو جمع دو قیمت است."
+            }
+          }
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "fr.a1.pilot.assessment.commande",
+          "skill": "comprehension",
+          "exercise": {
+            "id": "fr.a1.pilot.assessment.commande",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "سفارش مشتری را پیدا کنید."
+            },
+            "prompt": {
+              "fa": "سفارش مشتری را پیدا کنید.",
+              "fr": "Que commande le client ?"
+            },
+            "stimulus": "Client : Bonjour, je voudrais deux pains et un croissant. Je paie par carte.",
+            "evidence": "Client : Bonjour, je voudrais deux pains et un croissant. Je paie par carte.",
+            "options": {
+              "b": "Un pain et deux croissants.",
+              "a": "Deux pains et un croissant.",
+              "c": "Deux croissants seulement."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "مشتری دو نان و یک کروسان سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "تعداد نان و کروسان جابه‌جا شده است.",
+              "c": "مشتری نان هم خواسته است."
+            }
+          }
+        }
+      ],
+      "bundleFile": "a1/fr.a1.pilot.json"
+    }
+  ]
+}

@@ -136,11 +136,11 @@
             ],
             "evidence": "we have a meeting at one",
             "feedback": {
-              "fa": "جلسهٔ آن‌ها ساعت یک است."
+              "fa": "جلسه‌شان ساعت یک است و برای همین می‌خواهند زود سفارش دهند."
             },
             "distractorFeedback": {
-              "b": "They have a meeting at one.",
-              "c": "Rosa آماده بودن سوپ را می‌گوید، نه بسته شدن رستوران را."
+              "b": "دلیل عجله جلسه است؛ در گفت‌وگو حرفی از تعطیل شدن رستوران نیست.",
+              "c": "جردن می‌گوید برای جلسهٔ ساعت یک عجله دارند؛ از آماده نبودن میز حرفی نمی‌زند."
             }
           }
         },
@@ -167,13 +167,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "There is a little cream",
+            "evidence": "There is a little cream, but I can bring the vegetable soup instead. It has no cream.",
             "feedback": {
               "fa": "سوپ اول کمی خامه دارد و سوپ سبزیجات خامه ندارد."
             },
             "distractorFeedback": {
-              "b": "سوپ سرد بودنش مطرح نشده است.",
-              "c": "آماده نبودن ساندویچ دلیل پیشنهاد سوپ دیگر نیست."
+              "b": "روزا می‌گوید سوپ اول کمی خامه دارد و سوپ سبزیجات بدون خامه است؛ دمای سوپ دلیل این پیشنهاد نیست.",
+              "c": "پرسش جردن دربارهٔ خامهٔ سوپ است و سوپ سبزیجات خامه ندارد."
             }
           }
         },
@@ -189,8 +189,8 @@
             },
             "stimulus": "We would like two ___ of water, please. No ice for me.",
             "prompt": {
-              "fr": "Complete Jordan’s order.",
-              "fa": "سفارش جردن را کامل کنید."
+              "fr": "Complete Jordan’s drink order from the dialogue.",
+              "fa": "سفارش نوشیدنی جردن را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "glasses",
@@ -200,13 +200,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "two ___ of water",
+            "evidence": "We would like two glasses of water, please. No ice for me.",
             "feedback": {
-              "fa": "برای آب از glasses استفاده شده است، چون لیوان‌ها شمردنی‌اند."
+              "fa": "جردن دو لیوان آب می‌خواهد و از two glasses of water استفاده می‌کند."
             },
             "distractorFeedback": {
-              "b": "bowls برای کاسه است و اینجا دربارهٔ آب نوشیدنی صحبت می‌شود.",
-              "c": "slices یعنی برش‌ها و برای لیوان آب مناسب نیست."
+              "b": "bowls یعنی «کاسه‌ها»؛ جردن آب را در لیوان سفارش می‌دهد.",
+              "c": "slices یعنی «برش‌ها» و واحد مناسبی برای آب نیست."
             }
           }
         },
@@ -224,8 +224,8 @@
               "you"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -261,6 +261,111 @@
               "c": "خامه بخشی از سفارش او نیست."
             }
           }
+        },
+        {
+          "id": "en.a2.u16.l1.g1",
+          "exercise": {
+            "id": "en.a2.u16.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "to بعد از would like"
+            },
+            "stimulus": "We would like ___ quickly.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "order",
+              "b": "ordering",
+              "c": "to order"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "We would like to order quickly.",
+            "feedback": {
+              "fa": "جردن برای درخواست سفارش سریع از would like to order استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "در would like order، واژهٔ to پیش از فعل جا افتاده است.",
+              "b": "ordering شکل ing است؛ برای این درخواست would like to order می‌گوییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a2.u16.l1.g2",
+          "exercise": {
+            "id": "en.a2.u16.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم قابل‌شمارش پس از two"
+            },
+            "stimulus": "We would like two ___ of water.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "a glass",
+              "b": "glasses",
+              "c": "glass"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We would like two glasses of water.",
+            "feedback": {
+              "fa": "glass اسم قابل‌شمارش است؛ پس از two شکل جمع glasses می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "a glass به یک لیوان اشاره می‌کند؛ این سفارش برای دو لیوان است.",
+              "c": "glass مفرد است؛ بعد از two باید glasses بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
+        },
+        {
+          "id": "en.a2.u16.l1.g3",
+          "exercise": {
+            "id": "en.a2.u16.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could we ___ the check, please?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "to have",
+              "c": "having"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could we have the check, please?",
+            "feedback": {
+              "fa": "برای درخواست صورت‌حساب برای گروه، در ساختار «Could» شکل سادهٔ «have» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to have» با to آمده است؛ در این جمله «Could» با شکل سادهٔ «have» می‌آید.",
+              "c": "«having» شکل ing است؛ در این جمله «Could» به شکل سادهٔ «have» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -276,10 +381,10 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "در سفارش، would like + اسم به کار می‌رود. فعل بعد از would همیشه ساده است؛ فاعل سوم‌شخص هم s نمی‌گیرد. فارسی‌زبان‌ها گاهی به فعل بعد از would شناسه می‌افزایند.",
+          "tipFa": "برای سفارش مؤدبانه بعد از would like نام خوراکی یا نوشیدنی می‌آید. برای گفتن کاری که می‌خواهیم انجام دهیم، بعد از would like از to و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
             "I would like a bowl of soup, please.",
-            "My coworker would like the turkey sandwich."
+            "We would like to order quickly."
           ],
           "noteId": "would-like"
         },
@@ -292,10 +397,9 @@
           "noteId": "countable-uncountable"
         },
         {
-          "tipFa": "برای درخواست مؤدبانه از Could we have ...? استفاده کنید. در پرسش با any، ترتیب انگلیسی فعل کمکی و فاعل را حفظ کنید: Is there any cream? نه Is any cream there?",
+          "tipFa": "برای درخواست مؤدبانه از Could we و شکل سادهٔ فعل استفاده می‌کنیم؛ در پرسش Could پیش از we می‌آید.",
           "examplesFr": [
-            "Could we have the check?",
-            "Is there any cream in it?"
+            "Could we have the check when you bring the sandwich?"
           ],
           "noteId": "could-requests"
         }
@@ -303,8 +407,7 @@
       "resourceTags": [
         "food",
         "restaurant",
-        "ordering",
-        "a2"
+        "ordering"
       ],
       "study": {
         "canDoFr": [
@@ -482,7 +585,7 @@
               "fa": "در سفارش یک قهوه بوده، اما دو قهوه ثبت شده است."
             },
             "distractorFeedback": {
-              "b": "گفت‌وگو نمی‌گوید دو دسر سفارش داده‌اند.",
+              "b": "اشتباهی که پریا پیدا می‌کند مربوط به تعداد قهوه‌هاست؛ برای یک قهوهٔ اضافه پول حساب شده است.",
               "c": "دو غذا در صورت‌حساب نوشته شده‌اند."
             }
           }
@@ -495,12 +598,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک و کاربرد عبارت‌های سفارش غذا"
+              "fa": "فهمیدن درخواست پرداخت جداگانه"
             },
             "stimulus": "Priya: Yes, thank you. We would like to pay separately if that is possible.\nEvan: That is fine. Here is the check. I have put the two meals on separate lines.",
             "prompt": {
-              "fr": "How does Priya want to pay?",
-              "fa": "پریا چگونه می‌خواهد پرداخت کند؟"
+              "fr": "How does Priya ask to pay for the two meals?",
+              "fa": "پریا می‌خواهد هزینهٔ دو غذا را چطور بپردازند؟"
             },
             "options": {
               "a": "Separately.",
@@ -512,11 +615,11 @@
             ],
             "evidence": "pay separately",
             "feedback": {
-              "fa": "پریا می‌خواهد هزینه‌ها را جداگانه پرداخت کند."
+              "fa": "پریا می‌پرسد آیا می‌توانند هزینهٔ غذاها را جداگانه پرداخت کنند."
             },
             "distractorFeedback": {
-              "b": "در گفت‌وگو دربارهٔ پرداخت نقدی صحبت نشده است.",
-              "c": "دسر سفارش نداده‌اند و زمان پرداخت موضوع دیگری است."
+              "b": "پریا درخواست پرداخت جداگانه دارد و بعداً کارت را برای پرداخت انتخاب می‌کند.",
+              "c": "درخواست پریا مربوط به جدا بودن پرداخت‌هاست؛ منتظر سفارش دسر نیست."
             }
           }
         },
@@ -532,8 +635,8 @@
             },
             "stimulus": "We would like to pay by ___.",
             "prompt": {
-              "fr": "Complete Priya’s sentence.",
-              "fa": "جملهٔ پریا را کامل کنید."
+              "fr": "Complete Priya’s sentence from the dialogue.",
+              "fa": "جملهٔ پریا را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "card",
@@ -543,13 +646,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "pay by ___",
+            "evidence": "We would like to pay by card.",
             "feedback": {
-              "fa": "پریا پرداخت با کارت را انتخاب می‌کند."
+              "fa": "پریا از pay by card برای پرداخت با کارت استفاده می‌کند."
             },
             "distractorFeedback": {
-              "b": "او پول نقد را انتخاب نمی‌کند.",
-              "c": "check صورت‌حساب است، نه روش پرداخت در این جمله."
+              "b": "pay cash یعنی «نقدی پرداخت کردن»؛ پریا پرداخت با کارت را انتخاب می‌کند.",
+              "c": "pay by check یعنی «با چک پرداخت کردن»؛ پریا می‌خواهد با کارت بپردازد."
             }
           }
         },
@@ -571,8 +674,8 @@
               "I"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -592,7 +695,7 @@
               "fa": "پریا پس از بررسی صورت‌حساب تازه چه می‌کند؟"
             },
             "options": {
-              "a": "She says it is correct and pays by card.",
+              "a": "She says it is correct and asks to pay by card.",
               "b": "She orders two more coffees.",
               "c": "She asks to remove both meals."
             },
@@ -605,9 +708,114 @@
             },
             "distractorFeedback": {
               "b": "او قهوهٔ بیشتری سفارش نمی‌دهد.",
-              "c": "او هزینهٔ غذاها را حذف نمی‌خواهد؛ مبلغ اشتباه قهوه اصلاح شده است."
+              "c": "پریا صورت‌حساب اصلاح‌شده را تأیید می‌کند؛ ایراد صورت‌حساب تعداد قهوه‌ها بود."
             }
           }
+        },
+        {
+          "id": "en.a2.u16.l2.g1",
+          "exercise": {
+            "id": "en.a2.u16.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "to بعد از would like"
+            },
+            "stimulus": "We would like ___ separately.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "paying",
+              "b": "to pay",
+              "c": "pay"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We would like to pay separately.",
+            "feedback": {
+              "fa": "پریا برای درخواست پرداخت جداگانه از would like to pay استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "paying شکل ing است؛ در این درخواست پس از would like از to pay استفاده می‌کنیم.",
+              "c": "در would like pay، واژهٔ to پیش از pay جا افتاده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a2.u16.l2.g2",
+          "exercise": {
+            "id": "en.a2.u16.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could I ___ a copy of the check?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "have",
+              "b": "to have",
+              "c": "having"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could I have a copy of the check?",
+            "feedback": {
+              "fa": "در درخواست یک نسخه از صورت‌حساب، بعد از Could I شکل سادهٔ have می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "در این درخواست پس از Could I از have بدون to استفاده می‌کنیم.",
+              "c": "having شکل ing است؛ عبارت درست برای درخواست نسخه Could I have است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.a2.u16.l2.g3",
+          "exercise": {
+            "id": "en.a2.u16.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اسم قابل‌شمارش پس از two"
+            },
+            "stimulus": "The check shows two ___.",
+            "prompt": {
+              "fr": "Complete the sentence. Choose the word for two cups of coffee.",
+              "fa": "جمله را کامل کنید. واژه‌ای را انتخاب کنید که به دو فنجان قهوه اشاره کند."
+            },
+            "options": {
+              "a": "coffee",
+              "b": "a coffee",
+              "c": "coffees"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The check shows two coffees.",
+            "feedback": {
+              "fa": "در صورت‌حساب، coffees به فنجان‌های قهوه اشاره می‌کند و two شکل جمع می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "coffee به‌تنهایی نام نوشیدنی است؛ برای دو فنجان در سفارش از coffees استفاده می‌کنیم.",
+              "b": "a coffee یعنی یک فنجان قهوه؛ پس از two شکل جمع coffees می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "countable-uncountable"
         }
       ],
       "generation": "llm",
@@ -623,25 +831,24 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای درخواست یا بیان خواسته از would like + اسم استفاده کنید؛ پس از would شکل سادهٔ فعل می‌آید. در پرسش، would پیش از فاعل می‌آید: Would you like ...?",
+          "tipFa": "برای گفتن کاری که می‌خواهیم انجام دهیم، بعد از would like عبارت to و شکل سادهٔ فعل را می‌آوریم.",
           "examplesFr": [
-            "We would like to pay separately.",
+            "We would like to pay separately if that is possible.",
             "We would like to pay by card."
           ],
           "noteId": "would-like"
         },
         {
-          "tipFa": "در درخواست مؤدبانه، Could I have ...? ترتیب فعل کمکی و فاعل دارد. اسم مفرد قابل‌شمارش معمولاً حرف تعریف می‌خواهد: a copy، the check. فارسی‌زبان‌ها اغلب a/an را جا می‌اندازند.",
+          "tipFa": "در درخواست مؤدبانه ترتیب پرسش Could + I + فعل ساده است.",
           "examplesFr": [
-            "Could I have a copy of the corrected check?"
+            "Could I have a copy of the corrected check, please?"
           ],
           "noteId": "could-requests"
         },
         {
-          "tipFa": "coffee معمولاً غیرقابل‌شمارش است، اما در کافه می‌توان گفت one coffee یا two coffees و منظور یک یا دو فنجان است. برای مبلغ کلی از the total استفاده کنید.",
+          "tipFa": "coffee برای خود نوشیدنی معمولاً غیرقابل‌شمارش است؛ در سفارش، one coffee و two coffees تعداد فنجان‌ها را نشان می‌دهند.",
           "examplesFr": [
-            "We ordered one coffee.",
-            "The check shows two coffees."
+            "We ordered one coffee, but the check shows two coffees."
           ],
           "noteId": "countable-uncountable"
         }
@@ -649,8 +856,7 @@
       "resourceTags": [
         "food",
         "restaurant",
-        "ordering",
-        "a2"
+        "payment"
       ],
       "study": {
         "canDoFr": [

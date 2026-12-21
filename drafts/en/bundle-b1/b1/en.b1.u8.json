@@ -155,10 +155,11 @@
               "fa": "قطار اول مایا تأخیر داشت."
             },
             "distractorFeedback": {
-              "b": "او به ایستگاه اشتباهی رفت.",
-              "c": "او خرید بلیت را فراموش کرد."
+              "b": "مایا به ایستگاه اشتباه نرفت؛ قطار اولش تأخیر داشت.",
+              "c": "مایا بلیت قطار بعدی را خریده بود، اما قطار اول دیر رسید."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-1.q2",
@@ -185,13 +186,14 @@
             ],
             "evidence": "gave me a voucher for the cafe",
             "feedback": {
-              "fa": "کارمند به مایا بن کافه داد."
+              "fa": "کارمند یک بن خرید از کافه به مایا داد."
             },
             "distractorFeedback": {
-              "a": "او اتاق هتل نگرفت.",
-              "c": "بلیت تاکسی دریافت نکرد."
+              "a": "کارمند برای خوردن چیزی در کافه به او بن داد.",
+              "c": "مایا بن کافه گرفت و با قطار بعدی سفرش را ادامه می‌دهد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-1.q3",
@@ -201,30 +203,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو"
+              "fa": "درک واژگان رزرو دوبارهٔ بلیت"
             },
-            "stimulus": "Could you ask them to ___ you without an extra fee?",
+            "stimulus": "Jordan: Could you ask them to rebook you without an extra fee?",
             "prompt": {
-              "fr": "Choose the word from the conversation.",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What does rebook mean here?",
+              "fa": "در اینجا rebook چه معنی‌ای دارد؟"
             },
             "options": {
-              "a": "rebook",
-              "b": "delay",
-              "c": "arrive"
+              "a": "Reserve a seat on another train.",
+              "b": "Delay the train.",
+              "c": "Arrive at the station."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Could you ask them to ___ you without an extra fee?",
+            "evidence": "Could you ask them to rebook you without an extra fee?",
             "feedback": {
-              "fa": "مایا از کارمند خواست بلیت او را بدون هزینهٔ اضافه تغییر دهد."
+              "fa": "منظور از rebook در اینجا رزرو دوبارهٔ جا برای مایا در قطاری دیگر است."
             },
             "distractorFeedback": {
-              "b": "این واژه در جملهٔ گفت‌وگو نیست.",
-              "c": "این واژه در جملهٔ گفت‌وگو نیست."
+              "b": "به‌تأخیر انداختن قطار delay است؛ rebook دربارهٔ رزرو جای تازه است.",
+              "c": "arrive به معنی رسیدن است؛ rebook یعنی دوباره جا رزرو کردن."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-1.q4",
@@ -257,7 +260,8 @@
               "b": "بسته شدن باجه گفته نشده است.",
               "c": "لغو همهٔ قطارها در گفت‌وگو نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-1.q5",
@@ -285,6 +289,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.travel-delay-1.g1",
+          "exercise": {
+            "id": "en.b1.travel-delay-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در مجهول گذشتهٔ کامل، بعد از had been قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "My seat had been ___ to another passenger.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "gave",
+              "b": "given",
+              "c": "give"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My seat had been given to another passenger.",
+            "feedback": {
+              "fa": "در مجهول گذشتهٔ کامل، بعد از had been قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "gave شکل گذشتهٔ ساده است؛ قسمت سوم give می‌شود given.",
+              "c": "give شکل ساده است و بعد از had been در مجهول به given نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.travel-delay-1.g2",
+          "exercise": {
+            "id": "en.b1.travel-delay-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کاری که پیش از رسیدن انجام شده بود، بعد از had قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "They had ___ the schedule before I arrived.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "check",
+              "b": "checking",
+              "c": "checked"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "They had checked the schedule before I arrived.",
+            "feedback": {
+              "fa": "برای کاری که پیش از رسیدن انجام شده بود، بعد از had قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "check شکل ساده است و بعد از had در گذشتهٔ کامل به checked نیاز داریم.",
+              "b": "checking شکل ing است و بعد از had به‌تنهایی گذشتهٔ کامل نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-perfect-basics"
+        },
+        {
+          "id": "en.b1.travel-delay-1.g3",
+          "exercise": {
+            "id": "en.b1.travel-delay-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ کامل برای رویداد قبلی با had و قسمت سوم فعل ساخته می‌شود."
+            },
+            "stimulus": "Use the past perfect for the earlier event: The delay ___ me miss the connection before I reached the desk.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "had made",
+              "b": "has made",
+              "c": "had make"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Use the past perfect for the earlier event: The delay had made me miss the connection before I reached the desk.",
+            "feedback": {
+              "fa": "گذشتهٔ کامل برای رویداد قبلی با had و قسمت سوم فعل ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "has made حال کامل است و رویداد را به اکنون پیوند می‌دهد.",
+              "c": "بعد از had باید made بیاید، نه شکل سادهٔ make."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-perfect-basics"
         }
       ],
       "generation": "llm",
@@ -299,10 +408,10 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "مجهول با be و شکل سوم فعل ساخته می‌شود؛ در این درس، وقتی نمی‌دانیم یا لازم نیست بگوییم چه کسی بلیت را داده یا بار را فرستاده، روی نتیجه تمرکز می‌کنیم. پس از was/were یا has/have been، شکل سوم فعل را بیاورید.",
+          "tipFa": "مجهول با شکلی از be و قسمت سوم فعل ساخته می‌شود. در گذشتهٔ کاملِ مجهول، از had been و قسمت سوم فعل استفاده می‌کنیم.",
           "examplesFr": [
-            "Yes, but the ticket desk said my seat had been given to another passenger.",
-            "They had checked the schedule before I arrived, and one train still had seats."
+            "The train from Albany was delayed.",
+            "My seat had been given to another passenger."
           ],
           "noteId": "passive-basics"
         },
@@ -317,7 +426,7 @@
       ],
       "resourceTags": [
         "travel",
-        "b1"
+        "train-travel"
       ],
       "study": {
         "canDoFr": [
@@ -346,11 +455,11 @@
             "t7",
             "t8"
           ],
-          "promptFr": "What does Maya ask the agent for?",
+          "promptFr": "What changed after the agent rebooked Maya?",
           "options": {
-            "a": "A new ticket without an extra fee.",
-            "b": "A hotel room near the station.",
-            "c": "A refund for her cafe voucher."
+            "a": "Her new train leaves two hours later.",
+            "b": "Her new train leaves from another city.",
+            "c": "She has to spend the night at a hotel."
           },
           "correctOptionId": "a"
         }
@@ -514,7 +623,8 @@
               "b": "گفت‌وگو نمی‌گوید هتل بسته بود.",
               "c": "گذرنامه مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-2.q2",
@@ -526,10 +636,10 @@
             "objective": {
               "fa": "درک گفت‌وگو"
             },
-            "stimulus": "Ethan: I did, and the agent confirmed it will arrive by eleven.\nRosa: Great. Keep the claim number in case the driver is late.",
+            "stimulus": "Ethan: I did, and the agent confirmed it will arrive by eleven.",
             "prompt": {
-              "fr": "When will the suitcase arrive?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What delivery time does the agent give?",
+              "fa": "کارمند چه زمانی را برای تحویل چمدان اعلام می‌کند؟"
             },
             "options": {
               "a": "By eleven",
@@ -544,10 +654,11 @@
               "fa": "چمدان تا ساعت یازده می‌رسد."
             },
             "distractorFeedback": {
-              "b": "ظهر زمانی است که جلسهٔ ایتن شروع می‌شود.",
+              "b": "جلسهٔ ایتن ظهر است؛ زمان تأییدشده برای تحویل چمدان حداکثر ساعت یازده است.",
               "c": "تحویل فردا نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-2.q3",
@@ -572,15 +683,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "it was ___ to the wrong airport",
+            "evidence": "The airline has found the bag, but it was sent to the wrong airport.",
             "feedback": {
-              "fa": "چمدان به فرودگاه اشتباهی فرستاده شده بود."
+              "fa": "در مجهول گذشتهٔ ساده، بعد از was قسمت سوم sent می‌آید."
             },
             "distractorFeedback": {
-              "b": "پس از was شکل سوم فعل می‌آید.",
-              "c": "پس از was شکل سوم فعل می‌آید."
+              "b": "was sending معلوم است و چمدان خودش چیزی را نفرستاد.",
+              "c": "send شکل ساده است؛ قسمت سوم آن sent است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
         },
         {
           "id": "en.b1.travel-delay-2.q4",
@@ -613,7 +726,8 @@
               "b": "پرواز تازه‌ای هماهنگ نشده بود.",
               "c": "جلسهٔ هتل مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.travel-delay-2.q5",
@@ -640,6 +754,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.travel-delay-2.g1",
+          "exercise": {
+            "id": "en.b1.travel-delay-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در مجهول گذشتهٔ ساده بعد از was قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "The bag was ___ to the wrong airport.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "send",
+              "b": "sent",
+              "c": "sending"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The bag was sent to the wrong airport.",
+            "feedback": {
+              "fa": "در مجهول گذشتهٔ ساده بعد از was قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "send شکل ساده است؛ بعد از was در مجهول به sent نیاز داریم.",
+              "c": "sending با was استمراریِ معلوم می‌سازد، اما کسی چمدان را فرستاده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passive-basics"
+        },
+        {
+          "id": "en.b1.travel-delay-2.g2",
+          "exercise": {
+            "id": "en.b1.travel-delay-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در گذشتهٔ کامل بعد از had قسمت سوم فعل می‌آید."
+            },
+            "stimulus": "I had ___ the number on the form, but it was hard to read.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "wrote",
+              "b": "write",
+              "c": "written"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I had written the number on the form, but it was hard to read.",
+            "feedback": {
+              "fa": "در گذشتهٔ کامل بعد از had قسمت سوم فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "wrote شکل گذشتهٔ ساده است و قسمت سوم write می‌شود written.",
+              "b": "write شکل ساده است و بعد از had در گذشتهٔ کامل نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-perfect-basics"
+        },
+        {
+          "id": "en.b1.travel-delay-2.g3",
+          "exercise": {
+            "id": "en.b1.travel-delay-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ کامل برای کاری که پیش از تماس انجام شده بود با had و قسمت سوم فعل ساخته می‌شود."
+            },
+            "stimulus": "Use the past perfect: When I called, they ___ delivery for that morning.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "had arranged",
+              "b": "have arranged",
+              "c": "had arrange"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Use the past perfect: When I called, they had arranged delivery for that morning.",
+            "feedback": {
+              "fa": "گذشتهٔ کامل برای کاری که پیش از تماس انجام شده بود با had و قسمت سوم فعل ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "have arranged حال کامل است و به اکنون مربوط می‌شود، اما مرجع زمانی اینجا تماسِ گذشته است.",
+              "c": "arrange شکل ساده است و بعد از had باید arranged بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-perfect-basics"
         }
       ],
       "generation": "llm",
@@ -654,10 +873,9 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "مجهول با be و شکل سوم فعل ساخته می‌شود؛ در این درس، وقتی نمی‌دانیم یا لازم نیست بگوییم چه کسی بلیت را داده یا بار را فرستاده، روی نتیجه تمرکز می‌کنیم. پس از was/were یا has/have been، شکل سوم فعل را بیاورید.",
+          "tipFa": "در مجهولِ گذشتهٔ ساده از was یا were و قسمت سوم فعل استفاده می‌کنیم. این ساخت توجه را به چمدان و اتفاقی که برای آن افتاده جلب می‌کند.",
           "examplesFr": [
-            "Yes. The airline has found the bag, but it was sent to the wrong airport.",
-            "I had written it on the form, but the number was hard to read."
+            "The bag was sent to the wrong airport."
           ],
           "noteId": "passive-basics"
         },
@@ -672,7 +890,7 @@
       ],
       "resourceTags": [
         "travel",
-        "b1"
+        "lost-luggage"
       ],
       "study": {
         "canDoFr": [
@@ -701,11 +919,11 @@
             "t9",
             "t10"
           ],
-          "promptFr": "When does Ethan need the suitcase delivered?",
+          "promptFr": "What does the other speaker suggest Ethan do before going out?",
           "options": {
-            "a": "Before his noon meeting.",
-            "b": "After his flight next week.",
-            "c": "At the airport tonight."
+            "a": "Ask the desk to confirm the delivery time.",
+            "b": "Pick up the suitcase at the airport.",
+            "c": "Tell the hotel to cancel the delivery."
           },
           "correctOptionId": "a"
         }

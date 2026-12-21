@@ -142,7 +142,8 @@
               "b": "نورا روز جمعه را نمی‌گوید.",
               "c": "زمان جشنواره ماه آینده نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l1.q2",
@@ -169,13 +170,14 @@
             ],
             "evidence": "Nora: People usually bring a dish to share, and it is common to label the ingredients.",
             "feedback": {
-              "fa": "در گفت‌وگو گفته می‌شود مردم معمولاً غذایی برای تقسیم کردن می‌آورند."
+              "fa": "رسم این است که هرکس غذایی بیاورد تا دیگران هم از آن بخورند."
             },
             "distractorFeedback": {
               "b": "قاشق سرو را لوئیس می‌آورد، نه همهٔ مهمان‌ها.",
               "c": "تابلو دربارهٔ نام غذا و مواد آن است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l1.q3",
@@ -208,7 +210,8 @@
               "b": "دربارهٔ اندازهٔ آشپزخانه چیزی گفته نشده است.",
               "c": "زمان شروع جشنواره تغییر نمی‌کند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l1.q4",
@@ -218,30 +221,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "درک محل قرار دادن غذاها در جشنواره"
             },
-            "stimulus": "___ usually set the dishes beside the drinks.",
+            "stimulus": "Nora: That would help. Volunteers usually set the dishes beside the drinks.",
             "prompt": {
-              "fr": "Complete the sentence from the conversation.",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Where do the volunteers usually put the dishes?",
+              "fa": "داوطلب‌ها معمولاً غذاها را کجا می‌چینند؟"
             },
             "options": {
-              "a": "Volunteers",
-              "b": "Guests",
-              "c": "Musicians"
+              "a": "Put them beside the drinks.",
+              "b": "Keep them in the kitchen.",
+              "c": "Serve them at the entrance."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "usually set the dishes beside the drinks.",
+            "evidence": "That would help. Volunteers usually set the dishes beside the drinks.",
             "feedback": {
-              "fa": "داوطلب‌ها غذاها را کنار نوشیدنی‌ها می‌چینند."
+              "fa": "نورا می‌گوید داوطلب‌ها معمولاً غذاها را کنار نوشیدنی‌ها می‌چینند."
             },
             "distractorFeedback": {
-              "b": "در گفت‌وگو مهمان‌ها تابلو را نصب نمی‌کنند.",
-              "c": "نوازنده‌ها چیدن غذاها را بر عهده ندارند."
+              "b": "نورا محل چیدن غذاها را کنار نوشیدنی‌ها می‌داند؛ آشپزخانه را محل نگهداری معرفی نمی‌کند.",
+              "c": "beside the drinks یعنی کنار نوشیدنی‌ها؛ نورا از پذیرایی در ورودی حرفی نمی‌زند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l1.q5",
@@ -264,6 +268,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u18.l1.g1",
+          "exercise": {
+            "id": "en.b1.u18.l1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "usually پیش از فعل اصلی می‌آید و با فاعل جمع People از bring استفاده می‌کنیم."
+            },
+            "stimulus": "People ___ a dish to the community festival.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "usually brings",
+              "b": "usually bring",
+              "c": "usually bringing"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "People usually bring a dish to the community festival.",
+            "feedback": {
+              "fa": "usually پیش از فعل اصلی می‌آید و با فاعل جمع People از bring استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "People جمع است و در حال ساده brings نمی‌گیرد.",
+              "c": "bringing به‌تنهایی فعل صرف‌شدهٔ حال ساده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
+        },
+        {
+          "id": "en.b1.u18.l1.g2",
+          "exercise": {
+            "id": "en.b1.u18.l1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حال سادهٔ مثبت، فعل برای فاعل مفرد سوم‌شخص s می‌گیرد."
+            },
+            "stimulus": "The dish label ___ the ingredients.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "list",
+              "b": "listing",
+              "c": "lists"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The dish label lists the ingredients.",
+            "feedback": {
+              "fa": "در حال سادهٔ مثبت، فعل برای فاعل مفرد سوم‌شخص s می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "با فاعل مفرد the dish label، فعل list در حال ساده s می‌گیرد.",
+              "b": "listing به‌تنهایی فعل صرف‌شدهٔ حال ساده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.b1.u18.l1.g3",
+          "exercise": {
+            "id": "en.b1.u18.l1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حال ساده، شکل فعل با فاعل جمع s نمی‌گیرد."
+            },
+            "stimulus": "Volunteers usually ___ the dishes on the table.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "set",
+              "b": "sets",
+              "c": "setting"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Volunteers usually set the dishes on the table.",
+            "feedback": {
+              "fa": "در حال ساده، شکل فعل با فاعل جمع s نمی‌گیرد."
+            },
+            "distractorFeedback": {
+              "b": "sets با فاعل مفرد می‌آید، اما Volunteers جمع است.",
+              "c": "setting به‌تنهایی فعل صرف‌شدهٔ حال ساده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
         }
       ],
       "generation": "llm",
@@ -286,15 +395,18 @@
           "noteId": "adverbs-of-frequency"
         },
         {
-          "tipFa": "در ساختار it is common to، پس از to شکل سادهٔ فعل بیاید. در جملهٔ مثبت حال ساده، فاعل مفرد مانند Luis فعل s می‌گیرد.",
+          "tipFa": "در جملهٔ مثبتِ حال ساده، فعل با فاعل مفرد سوم‌شخص معمولاً s می‌گیرد. پس از فاعل جمع، شکل سادهٔ فعل می‌آید.",
           "examplesFr": [
-            "It is common to label the ingredients.",
-            "Luis brings a bowl."
+            "The park gets windy in the afternoon.",
+            "Volunteers usually set the dishes beside the drinks."
           ],
           "noteId": "present-simple"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "traditions",
+        "festival"
+      ],
       "study": {
         "canDoFr": [
           "I can describe a custom and explain what people usually do."
@@ -455,7 +567,7 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Maya: She said people usually wait for her grandfather before they start eating.",
+            "stimulus": "Maya: Priya invited me to dinner with her family on Friday, and I want to be respectful.\n\nMaya: She said people usually wait for her grandfather before they start eating.",
             "prompt": {
               "fr": "Who do they wait for before eating?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
@@ -468,7 +580,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Maya: She said people usually wait for her grandfather before they start eating.",
+            "evidence": "people usually wait for her grandfather",
             "feedback": {
               "fa": "مایا می‌گوید معمولاً منتظر پدربزرگ پریا می‌مانند."
             },
@@ -476,7 +588,8 @@
               "b": "در گفت‌وگو از مهمان مسن‌تر نامی نیست.",
               "c": "منتظر آشپز نمی‌مانند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l2.q2",
@@ -490,8 +603,8 @@
             },
             "stimulus": "Maya: They have already made two desserts, so she suggested bringing tea instead.",
             "prompt": {
-              "fr": "What does Maya suggest bringing?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What does Priya suggest bringing?",
+              "fa": "پریا پیشنهاد می‌کند چه چیزی بیاورند؟"
             },
             "options": {
               "a": "Tea",
@@ -503,13 +616,14 @@
             ],
             "evidence": "Maya: They have already made two desserts, so she suggested bringing tea instead.",
             "feedback": {
-              "fa": "چون دو دسر آماده کرده‌اند، مایا آوردن چای را پیشنهاد می‌دهد."
+              "fa": "پریا پیشنهاد می‌کند چای بیاورند، چون دو دسر آماده کرده‌اند."
             },
             "distractorFeedback": {
               "b": "پریا خواسته این بار دسر نیاورد.",
               "c": "فنجان تازه‌ای مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l2.q3",
@@ -521,10 +635,10 @@
             "objective": {
               "fa": "درک جزئیات گفت‌وگو"
             },
-            "stimulus": "Maya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "stimulus": "Ethan: And if I need to leave early, should I explain before dinner?\n\nMaya: Yes, tell Priya privately. It is common to thank the host before you leave.",
             "prompt": {
-              "fr": "What should Maya do if she must leave early?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What does Maya advise Ethan to do if he needs to leave early?",
+              "fa": "اگر ایتن لازم باشد زود برود، مایا چه توصیه‌ای به او می‌کند؟"
             },
             "options": {
               "a": "Tell Priya privately",
@@ -534,15 +648,16 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Maya: Yes, tell Priya privately. It is common to thank the host before you leave.",
+            "evidence": "Yes, tell Priya privately.",
             "feedback": {
-              "fa": "مایا باید خصوصی به پریا خبر بدهد."
+              "fa": "مایا می‌گوید ایتن خصوصی به پریا خبر بدهد."
             },
             "distractorFeedback": {
               "b": "مایا توصیه می‌کند از پیش به پریا بگوید.",
               "c": "در گفت‌وگو چنین درخواستی مطرح نیست."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l2.q4",
@@ -552,30 +667,31 @@
             "level": "B1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "درک رسم پذیرایی با چای"
             },
-            "stimulus": "___ usually let the host serve the tea first.",
+            "stimulus": "Maya: People usually let the host serve the tea first. You can follow what the others do.",
             "prompt": {
-              "fr": "Complete the sentence from the conversation.",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "Who usually serves the tea first?",
+              "fa": "معمولاً چه کسی اول چای را می‌ریزد؟"
             },
             "options": {
-              "a": "People",
-              "b": "Guests",
-              "c": "Hosts"
+              "a": "The host.",
+              "b": "The youngest guest.",
+              "c": "Each guest serves themselves."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "usually let the host serve the tea first.",
+            "evidence": "People usually let the host serve the tea first. You can follow what the others do.",
             "feedback": {
-              "fa": "در گفت‌وگو گفته می‌شود مردم معمولاً اجازه می‌دهند میزبان اول چای را سرو کند."
+              "fa": "مایا می‌گوید معمولاً می‌گذارند اول میزبان چای بریزد."
             },
             "distractorFeedback": {
-              "b": "در جملهٔ اصلی فاعل People است.",
-              "c": "میزبان کسی است که چای را سرو می‌کند، نه کسی که این کار را می‌گذارد."
+              "b": "مایا میزبان را نام می‌برد؛ سن مهمان‌ها در این رسم نقشی ندارد.",
+              "c": "طبق حرف مایا، مهمان‌ها صبر می‌کنند تا میزبان اول چای بریزد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.u18.l2.q5",
@@ -599,6 +715,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.u18.l2.g1",
+          "exercise": {
+            "id": "en.b1.u18.l2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در این جمله usually پیش از welcomes می‌آید و family به‌صورت یک واحد مفرد در نظر گرفته شده است."
+            },
+            "stimulus": "Priya’s family ___ for her grandfather before eating.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "usually waits to",
+              "b": "usually waits",
+              "c": "usually waiting"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Priya’s family usually waits for her grandfather before eating.",
+            "feedback": {
+              "fa": "usually پیش از فعل اصلی waits می‌آید و در این جمله family به‌صورت یک واحد مفرد در نظر گرفته شده است."
+            },
+            "distractorFeedback": {
+              "a": "در عبارت wait for someone، حرف اضافهٔ for مستقیم بعد از wait می‌آید.",
+              "c": "شکل waiting بدون فعل کمکی جملهٔ کامل نمی‌سازد؛ برای بیان این رسم از usually waits استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbs-of-frequency"
+        },
+        {
+          "id": "en.b1.u18.l2.g2",
+          "exercise": {
+            "id": "en.b1.u18.l2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حال سادهٔ مثبت، فعل با فاعل مفرد سوم‌شخص s می‌گیرد."
+            },
+            "stimulus": "The host usually ___ the tea after dinner.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "serve",
+              "b": "serving",
+              "c": "serves"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The host usually serves the tea after dinner.",
+            "feedback": {
+              "fa": "در حال سادهٔ مثبت، فعل با فاعل مفرد سوم‌شخص s می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "با فاعل مفرد the host در حال ساده به serves نیاز داریم.",
+              "b": "serving به‌تنهایی فعل صرف‌شدهٔ حال ساده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.b1.u18.l2.g3",
+          "exercise": {
+            "id": "en.b1.u18.l2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در حال ساده با فاعل جمع، شکل سادهٔ فعل بدون s می‌آید."
+            },
+            "stimulus": "The guests usually ___ for the host.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "wait",
+              "b": "waits",
+              "c": "waiting"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The guests usually wait for the host.",
+            "feedback": {
+              "fa": "در حال ساده با فاعل جمع، شکل سادهٔ فعل بدون s می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "waits برای فاعل مفرد است، اما the guests جمع است.",
+              "c": "waiting به‌تنهایی فعل صرف‌شدهٔ حال ساده نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
         }
       ],
       "generation": "llm",
@@ -613,23 +834,26 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای تعمیم بیش از حد، نگویید همهٔ مردم یک رسم دارند؛ بگویید this family usually... . قید usually پیش از فعل اصلی قرار می‌گیرد.",
+          "tipFa": "برای توصیف رسم همین خانواده، از حال ساده و قید تکرار استفاده کنید. usually معمولاً پیش از فعل اصلی می‌آید.",
           "examplesFr": [
-            "Her family usually welcomes a small dessert.",
-            "People usually wait for the host."
+            "Priya’s family usually waits for her grandfather before eating.",
+            "People usually let the host serve the tea first."
           ],
           "noteId": "adverbs-of-frequency"
         },
         {
-          "tipFa": "در جملهٔ مثبت حال ساده، فاعل مفرد سوم‌شخص مانند the host فعل s می‌گیرد؛ اما پس از to در it is common to از شکل سادهٔ فعل استفاده کنید.",
+          "tipFa": "در جملهٔ مثبت حال ساده، فعل با فاعل مفرد سوم‌شخص مانند the host معمولاً s می‌گیرد. با فاعل جمع مانند the guests شکل سادهٔ فعل می‌آید.",
           "examplesFr": [
             "The host serves the tea.",
-            "It is common to thank the host."
+            "The guests usually wait for the host."
           ],
           "noteId": "present-simple"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "traditions",
+        "dinner-customs"
+      ],
       "study": {
         "canDoFr": [
           "I can describe a custom and explain what people usually do."
@@ -658,11 +882,11 @@
             "t5",
             "t6"
           ],
-          "promptFr": "Why does Priya ask Maya not to bring dessert?",
+          "promptFr": "What does Priya ask Maya not to bring this time?",
           "options": {
-            "a": "The family has already made two",
-            "b": "The family does not eat dinner",
-            "c": "The family has no cups"
+            "a": "A dessert.",
+            "b": "A cup.",
+            "c": "Some tea."
           },
           "correctOptionId": "a"
         }

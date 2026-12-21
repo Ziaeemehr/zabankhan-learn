@@ -75,12 +75,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "تشخیص محل کار سم"
+              "fa": "تشخیص محل کار سَم"
             },
             "stimulus": "Sam: Yes. I am a doctor. I work at the city hospital.",
             "prompt": {
               "fr": "Where does Sam work?",
-              "fa": "سم کجا کار می‌کند؟"
+              "fa": "سَم کجا کار می‌کند؟"
             },
             "options": {
               "a": "At a school",
@@ -92,11 +92,11 @@
             ],
             "evidence": "I work at the city hospital.",
             "feedback": {
-              "fa": "سم می‌گوید در بیمارستان شهر کار می‌کند."
+              "fa": "سَم می‌گوید در بیمارستان شهر کار می‌کند."
             },
             "distractorFeedback": {
-              "a": "سم در بیمارستان کار می‌کند، نه مدرسه.",
-              "b": "سم محل کارش را بیمارستان شهر معرفی می‌کند."
+              "a": "سَم در بیمارستان کار می‌کند، نه مدرسه.",
+              "b": "سَم محل کارش را بیمارستان شهر معرفی می‌کند."
             }
           }
         },
@@ -108,12 +108,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن شغل خواهر سم"
+              "fa": "فهمیدن شغل خواهر سَم"
             },
-            "stimulus": "Sam: No. She is a nurse. She works with me.",
+            "stimulus": "Sam: Yes. I am a doctor. I work at the city hospital.\nMaya: Is your sister a doctor too?\nSam: No. She is a nurse. She works with me. I see her at work every day.",
             "prompt": {
               "fr": "What is Sam’s sister’s job?",
-              "fa": "شغل خواهر سم چیست؟"
+              "fa": "شغل خواهر سَم چیست؟"
             },
             "options": {
               "a": "A nurse",
@@ -125,11 +125,11 @@
             ],
             "evidence": "She is a nurse.",
             "feedback": {
-              "fa": "خواهر سم پرستار است."
+              "fa": "خواهر سَم پرستار است."
             },
             "distractorFeedback": {
-              "b": "خواهر سم با سم در بیمارستان کار می‌کند؛ او پرستار است.",
-              "c": "سم پزشک است، اما خواهرش پرستار است."
+              "b": "خواهر سَم با سَم در بیمارستان کار می‌کند؛ او پرستار است.",
+              "c": "سَم پزشک است، اما خواهرش پرستار است."
             }
           }
         },
@@ -146,7 +146,7 @@
             "stimulus": "I see ___ at work every day.",
             "prompt": {
               "fr": "Sam sees his sister at work. Fill in the blank.",
-              "fa": "سم خواهرش را هر روز در محل کار می‌بیند. جای خالی را پر کنید."
+              "fa": "سَم خواهرش را هر روز در محل کار می‌بیند. جای خالی را پر کنید."
             },
             "options": {
               "a": "she",
@@ -156,15 +156,17 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I see ___ at work every day.",
+            "evidence": "I see her at work every day.",
             "feedback": {
-              "fa": "در این جمله her ضمیر مفعولی است و به خواهر سم اشاره می‌کند."
+              "fa": "در این جمله her ضمیر مفعولی است و به خواهر سَم اشاره می‌کند."
             },
             "distractorFeedback": {
-              "c": "him برای اشاره به یک مرد به کار می‌رود، اما سم دربارهٔ خواهرش حرف می‌زند.",
+              "c": "him برای اشاره به یک مرد به کار می‌رود، اما سَم دربارهٔ خواهرش حرف می‌زند.",
               "a": "she ضمیر فاعلی است؛ اینجا خواهر مفعولِ see است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "object-pronouns"
         },
         {
           "id": "en.a1.work-study-jobs.q4",
@@ -182,6 +184,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.work-study-jobs.g1",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "She ___ with me.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "works",
+              "b": "work",
+              "c": "working"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "She works with me.",
+            "feedback": {
+              "fa": "در جملهٔ خبری حال ساده، شکل فعل با «She» برابر «works» است."
+            },
+            "distractorFeedback": {
+              "b": "در حال ساده با «She»، به «work» حرف «s» اضافه می‌کنیم.",
+              "c": "«working» به‌تنهایی فعل جملهٔ خبری حال ساده نیست؛ برای بیان این عادت «works» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.work-study-jobs.g2",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "نشان دادن تعلق با «sister’s»"
+            },
+            "stimulus": "My ___ name is on the next desk.",
+            "prompt": {
+              "fr": "Sam talks about his sister’s name. Fill in the blank.",
+              "fa": "سَم دربارهٔ نام خواهرش حرف می‌زند. جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "sister",
+              "b": "sister’s",
+              "c": "sisters"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "My sister’s name is on the next desk.",
+            "feedback": {
+              "fa": "«sister’s» نشان می‌دهد نام متعلق به یک خواهر است."
+            },
+            "distractorFeedback": {
+              "a": "برای نشان دادن مالکیت، به اسم مفرد «sister» آپاستروف و «s» اضافه می‌کنیم.",
+              "c": "«sisters» فقط شکل جمع است و مالکیت یک نفر را نشان نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "possessive-s"
+        },
+        {
+          "id": "en.a1.work-study-jobs.g3",
+          "exercise": {
+            "id": "en.a1.work-study-jobs.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "استفاده از ضمیر مفعولی پس از «with»"
+            },
+            "stimulus": "My sister is a nurse. She works with ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "I",
+              "b": "my",
+              "c": "me"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "She works with me.",
+            "feedback": {
+              "fa": "پس از حرف اضافهٔ «with»، سَم برای اشاره به خودش ضمیر مفعولی «me» را به کار می‌برد."
+            },
+            "distractorFeedback": {
+              "a": "«I» ضمیر فاعلی است؛ پس از «with» به ضمیر مفعولی «me» نیاز داریم.",
+              "b": "«my» پیش از اسم می‌آید؛ سَم اینجا با «me» به خودش اشاره می‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "object-pronouns"
         }
       ],
       "generation": "llm",
@@ -197,7 +304,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "برای بیان کاری که به‌طور معمول انجام می‌شود، از شکل سادهٔ فعل استفاده کنید. برای he، she و it معمولاً به فعل s اضافه می‌شود.",
+          "tipFa": "برای بیان عادت در حال ساده، با «I» شکل پایهٔ فعل می‌آید و با «he»، «she» و «it» معمولاً به فعل «s» اضافه می‌شود.",
           "examplesFr": [
             "I work at the city hospital.",
             "She works with me."
@@ -205,7 +312,7 @@
           "noteId": "present-simple"
         },
         {
-          "tipFa": "برای نشان دادن اینکه چیزی متعلق به یک نفر است، به نام او آپاستروف و s اضافه کنید.",
+          "tipFa": "برای نشان دادن تعلق، به اسم مفردی مثل «sister» نشانهٔ «’s» اضافه می‌کنیم؛ مانند «sister’s name».",
           "examplesFr": [
             "My sister’s name is on the next desk."
           ],
@@ -432,7 +539,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "in class.",
+            "evidence": "I see him in class.",
             "feedback": {
               "fa": "him ضمیر مفعولی است و به آقای ری اشاره می‌کند."
             },
@@ -440,7 +547,9 @@
               "a": "he ضمیر فاعلی است؛ اینجا آقای ری مفعولِ see است.",
               "b": "her برای اشاره به یک زن به کار می‌رود، اما جمله دربارهٔ آقای ری است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "object-pronouns"
         },
         {
           "id": "en.a1.work-study-classroom.q4",
@@ -461,6 +570,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.work-study-classroom.g1",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "He ___ English.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "teaches",
+              "b": "teach",
+              "c": "teaching"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "He teaches English.",
+            "feedback": {
+              "fa": "در حال ساده، بعد از «He» به «teach» پسوند «es» می‌افزاییم."
+            },
+            "distractorFeedback": {
+              "b": "با «He» در حال ساده، «teach» به «teaches» تبدیل می‌شود.",
+              "c": "«teaching» به‌تنهایی فعل جملهٔ خبری حال ساده نیست؛ برای بیان این عادت «teaches» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.work-study-classroom.g2",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "نشان دادن تعلق با «teacher’s»"
+            },
+            "stimulus": "The ___ book is on the chair.",
+            "prompt": {
+              "fr": "The book belongs to one teacher. Fill in the blank.",
+              "fa": "کتاب مال یک معلم است؛ جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "teacher",
+              "b": "teacher’s",
+              "c": "teachers"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The teacher’s book is on the chair.",
+            "feedback": {
+              "fa": "«teacher’s» نشان می‌دهد کتاب متعلق به یک معلم است."
+            },
+            "distractorFeedback": {
+              "a": "برای نشان دادن مالکیت معلم، به «teacher» آپاستروف و «s» اضافه می‌کنیم.",
+              "c": "«teachers» فقط شکل جمع است و مالکیت یک معلم را نشان نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "possessive-s"
+        },
+        {
+          "id": "en.a1.work-study-classroom.g3",
+          "exercise": {
+            "id": "en.a1.work-study-classroom.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اشاره به درس انگلیسی با ضمیر مفعولی «it»"
+            },
+            "stimulus": "I study English on Mondays and Wednesdays. I like ___.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "he",
+              "b": "its",
+              "c": "it"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I like it.",
+            "feedback": {
+              "fa": "«it» مفعول «like» است و در این جمله به درس انگلیسی اشاره می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "«he» ضمیر فاعلی برای شخص است؛ اینجا برای اشاره به درس انگلیسی در جای مفعول از «it» استفاده می‌کنیم.",
+              "b": "«its» پیش از اسم می‌آید و تعلق را نشان می‌دهد؛ بعد از «like» ضمیر مفعولی «it» لازم است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "object-pronouns"
         }
       ],
       "generation": "llm",
@@ -476,7 +690,7 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای بیان کارهای معمول، از زمان حال ساده استفاده می‌کنیم. برای he و she در جملهٔ خبری معمولاً به فعل s اضافه می‌شود.",
+          "tipFa": "برای کارهای معمول از حال ساده استفاده می‌کنیم؛ با «he» فعل «teach» به «teaches» تبدیل می‌شود.",
           "examplesFr": [
             "He teaches English.",
             "I study English on Mondays and Wednesdays."
@@ -484,7 +698,7 @@
           "noteId": "present-simple"
         },
         {
-          "tipFa": "برای نشان دادن مالکیت، به نام شخص آپاستروف و s اضافه کنید؛ مانند teacher’s book.",
+          "tipFa": "برای نشان دادن تعلق، به اسم مفردی مثل «teacher» نشانهٔ «’s» اضافه می‌کنیم؛ مانند «teacher’s book».",
           "examplesFr": [
             "The teacher’s book is on the chair."
           ],

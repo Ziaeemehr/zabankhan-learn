@@ -122,7 +122,7 @@
             "objective": {
               "fa": "فهمیدن قیمت بلیت"
             },
-            "stimulus": "Sam: It is twenty dollars.",
+            "stimulus": "Maya: Round trip, please. How much is it?\nSam: It is twenty dollars.",
             "prompt": {
               "fr": "How much is the ticket?",
               "fa": "قیمت بلیت چقدر است؟"
@@ -155,10 +155,10 @@
             "objective": {
               "fa": "پرسیدن زمان حرکت قطار"
             },
-            "stimulus": "Maya: What time does the train leave?",
+            "stimulus": "Maya is buying a train ticket.",
             "prompt": {
-              "fr": "Maya wants to know the train time. Choose her question.",
-              "fa": "مایا می‌خواهد زمان حرکت قطار را بداند. پرسش او را انتخاب کنید."
+              "fr": "Which question asks for the train’s departure time?",
+              "fa": "کدام پرسش دربارهٔ ساعت حرکت قطار است؟"
             },
             "options": {
               "a": "How much is the ticket?",
@@ -196,6 +196,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.travel.ticket.g1",
+          "exercise": {
+            "id": "en.a1.travel.ticket.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست و تعارف مؤدبانه با would like"
+            },
+            "stimulus": "I ___ like a ticket to Boston, please.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "am",
+              "b": "does",
+              "c": "would"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I would like a ticket to Boston, please.",
+            "feedback": {
+              "fa": "برای درخواست مؤدبانهٔ بلیت، از عبارت «I would like» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«am» در این ساختار پیش از شکل پایهٔ «like» نمی‌آید؛ عبارت درخواست «I would like» است.",
+              "b": "«does» با «I» نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a1.travel.ticket.g2",
+          "exercise": {
+            "id": "en.a1.travel.ticket.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "What ___ does the train leave?",
+            "prompt": {
+              "fr": "Ask for the departure time.",
+              "fa": "ساعت حرکت قطار را بپرسید."
+            },
+            "options": {
+              "a": "time",
+              "b": "day",
+              "c": "place"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "What time does the train leave?",
+            "feedback": {
+              "fa": "برای پرسیدن ساعت حرکت قطار از «What time» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«What day» روز حرکت قطار را می‌پرسد؛ «What time» ساعت حرکت را می‌پرسد.",
+              "c": "«Place» به مکان اشاره دارد؛ سؤال دربارهٔ ساعت حرکت قطار است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.travel.ticket.g3",
+          "exercise": {
+            "id": "en.a1.travel.ticket.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "How ___ is the ticket?",
+            "prompt": {
+              "fr": "Ask the price of the ticket.",
+              "fa": "قیمت بلیت را بپرسید."
+            },
+            "options": {
+              "a": "many",
+              "b": "much",
+              "c": "old"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "How much is the ticket?",
+            "feedback": {
+              "fa": "برای پرسیدن قیمت بلیت از «How much» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«How many» تعداد را می‌پرسد؛ برای قیمت یک بلیت از «How much» استفاده می‌کنیم.",
+              "c": "«How old» سن را می‌پرسد؛ سؤال مایا دربارهٔ مبلغ بلیت است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
         }
       ],
       "generation": "llm",
@@ -217,7 +322,7 @@
           "noteId": "would-like"
         },
         {
-          "tipFa": "برای پرسیدن زمان از «What time» استفاده کنید و بعد بگویید چه چیزی را می‌پرسید.",
+          "tipFa": "برای پرسیدن ساعت حرکت قطار، پرسش را با «What time» شروع کنید و بعد «does the train leave» را بیاورید.",
           "examplesFr": [
             "What time does the train leave?"
           ],
@@ -358,10 +463,10 @@
             "objective": {
               "fa": "تشخیص مقصد اتوبوس"
             },
-            "stimulus": "Ava: Excuse me. I would like a bus ticket to the airport, please.",
+            "stimulus": "Ava: Excuse me. I would like a bus ticket to the airport, please.\nAva: Yes, please. Where is the bus stop?\nLeo: It is outside, next to the hotel.",
             "prompt": {
               "fr": "Where does Ava want to go?",
-              "fa": "اوا می‌خواهد به کجا برود؟"
+              "fa": "آوا می‌خواهد به کجا برود؟"
             },
             "options": {
               "a": "The hotel",
@@ -373,11 +478,11 @@
             ],
             "evidence": "a bus ticket to the airport",
             "feedback": {
-              "fa": "اوا بلیت اتوبوس به مقصد فرودگاه می‌خواهد."
+              "fa": "آوا بلیت اتوبوس به مقصد فرودگاه می‌خواهد."
             },
             "distractorFeedback": {
-              "c": "اوا بلیت قطار نمی‌خواهد؛ مقصدش فرودگاه است.",
-              "a": "هتل محل ایستگاه اتوبوس است؛ مقصد اوا فرودگاه است."
+              "c": "«to the airport» یعنی به مقصد فرودگاه؛ در درخواست آوا نامی از ایستگاه قطار نیست.",
+              "a": "هتل محل ایستگاه اتوبوس است؛ مقصد آوا فرودگاه است."
             }
           }
         },
@@ -391,7 +496,7 @@
             "objective": {
               "fa": "فهمیدن محل ایستگاه اتوبوس"
             },
-            "stimulus": "Leo: It is outside, next to the hotel.",
+            "stimulus": "Ava: Yes, please. Where is the bus stop?\nLeo: It is outside, next to the hotel.\nAva: Does the bus go to the airport?\nLeo: Yes. It leaves in five minutes.",
             "prompt": {
               "fr": "Where is the bus stop?",
               "fa": "ایستگاه اتوبوس کجاست؟"
@@ -409,8 +514,8 @@
               "fa": "ایستگاه بیرون و کنار هتل است."
             },
             "distractorFeedback": {
-              "a": "ایستگاه داخل هتل نیست؛ بیرون و کنار آن است.",
-              "b": "فرودگاه مقصد اتوبوس است، نه محل ایستگاه."
+              "a": "لئو می‌گوید ایستگاه بیرون و کنار هتل است؛ «inside» یعنی داخل.",
+              "b": "فرودگاه مقصد اتوبوس است؛ در پاسخ به پرسش دربارهٔ جای ایستگاه، لئو می‌گوید «next to the hotel»."
             }
           }
         },
@@ -424,10 +529,10 @@
             "objective": {
               "fa": "تمرین پرسیدن مقصد اتوبوس"
             },
-            "stimulus": "Ava: Does the bus go to the airport?",
+            "stimulus": "Ava is buying a bus ticket to the airport.",
             "prompt": {
-              "fr": "Ava wants to know the bus destination. Choose her question.",
-              "fa": "اوا می‌خواهد مقصد اتوبوس را بداند. پرسش او را انتخاب کنید."
+              "fr": "Which question asks if the bus goes to the airport?",
+              "fa": "کدام پرسش می‌پرسد که آیا اتوبوس به فرودگاه می‌رود؟"
             },
             "options": {
               "a": "Does the bus go to the airport?",
@@ -439,7 +544,7 @@
             ],
             "evidence": "Does the bus go to the airport?",
             "feedback": {
-              "fa": "اوا می‌پرسد آیا اتوبوس به فرودگاه می‌رود."
+              "fa": "آوا می‌پرسد آیا اتوبوس به فرودگاه می‌رود."
             },
             "distractorFeedback": {
               "b": "این پرسش قیمت بلیت را می‌پرسد، نه مقصد اتوبوس.",
@@ -464,6 +569,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.travel.bus.g1",
+          "exercise": {
+            "id": "en.a1.travel.bus.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "درخواست و تعارف مؤدبانه با would like"
+            },
+            "stimulus": "I would ___ a bus ticket to the airport, please.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "like",
+              "b": "likes",
+              "c": "liking"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I would like a bus ticket to the airport, please.",
+            "feedback": {
+              "fa": "«would like» برای درخواست مؤدبانهٔ بلیت به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "b": "پس از «would» شکل سادهٔ فعل می‌آید.",
+              "c": "در عبارت درخواست مؤدبانه، «would» با شکل سادهٔ «like» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "would-like"
+        },
+        {
+          "id": "en.a1.travel.bus.g2",
+          "exercise": {
+            "id": "en.a1.travel.bus.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "___ is the bus stop?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "When",
+              "b": "Where",
+              "c": "Who"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Where is the bus stop?",
+            "feedback": {
+              "fa": "برای پرسیدن جای ایستگاه اتوبوس از «Where» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«When» دربارهٔ زمان است؛ پرسش دربارهٔ جای ایستگاه اتوبوس با «Where» آغاز می‌شود.",
+              "c": "«Who» هویت یک شخص را می‌پرسد؛ اینجا دنبال جای ایستگاه اتوبوس هستیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.travel.bus.g3",
+          "exercise": {
+            "id": "en.a1.travel.bus.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "How ___ is the ticket?",
+            "prompt": {
+              "fr": "Ask the price of the ticket.",
+              "fa": "قیمت بلیت را بپرسید."
+            },
+            "options": {
+              "a": "many",
+              "b": "old",
+              "c": "much"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "How much is the ticket?",
+            "feedback": {
+              "fa": "برای پرسیدن بهای بلیت از «How much» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«How many» برای تعداد بلیت‌هاست؛ آوا می‌خواهد قیمت بلیت را بداند.",
+              "b": "«How old» دربارهٔ سن است؛ برای پرسیدن قیمت بلیت اتوبوس از «How much» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
         }
       ],
       "generation": "llm",
@@ -478,9 +688,9 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای درخواست بلیت مؤدبانه، «I would like» را پیش از چیزی که می‌خواهید بیاورید.",
+          "tipFa": "برای درخواست مؤدبانهٔ بلیت، «I would like» را پیش از چیزی که می‌خواهید بیاورید.",
           "examplesFr": [
-            "I would like a bus ticket, please."
+            "I would like a bus ticket to the airport, please."
           ],
           "noteId": "would-like"
         },

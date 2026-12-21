@@ -121,7 +121,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Maya: The forecast says rain may start at three, but our picnic begins at two.\nNoah: It might stay dry long enough for lunch.\nMaya: I hope so. I already invited Lena and Rob, and they are bringing fruit.\nNoah: The park shelter is near the lake. We can move there if the rain starts.\nMaya: Good idea. I will pack the sandwiches in a cooler.\nNoah: I will bring a blanket, and I can carry the drinks too.\nMaya: Thanks. The path may get muddy after the rain.\nNoah: Then I will bring an extra pair of shoes for the walk.\nMaya: If the storm gets worse, we will have lunch at my apartment.\nNoah: That works. I will check the forecast again at noon.\nMaya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
+            "stimulus": "Maya: The forecast says rain may start at three, but our picnic begins at two.",
             "prompt": {
               "fr": "What may happen at three?",
               "fa": "در ساعت سه چه اتفاقی ممکن است بیفتد؟"
@@ -134,7 +134,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "rain may start at three",
+            "evidence": "The forecast says rain may start at three, but our picnic begins at two.",
             "feedback": {
               "fa": "طبق پیش‌بینی، شاید باران از ساعت سه شروع شود."
             },
@@ -154,10 +154,10 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Maya: The forecast says rain may start at three, but our picnic begins at two.\nNoah: It might stay dry long enough for lunch.\nMaya: I hope so. I already invited Lena and Rob, and they are bringing fruit.\nNoah: The park shelter is near the lake. We can move there if the rain starts.\nMaya: Good idea. I will pack the sandwiches in a cooler.\nNoah: I will bring a blanket, and I can carry the drinks too.\nMaya: Thanks. The path may get muddy after the rain.\nNoah: Then I will bring an extra pair of shoes for the walk.\nMaya: If the storm gets worse, we will have lunch at my apartment.\nNoah: That works. I will check the forecast again at noon.\nMaya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
+            "stimulus": "Noah: The park shelter is near the lake. We can move there if the rain starts.\nMaya: If the storm gets worse, we will have lunch at my apartment.",
             "prompt": {
-              "fr": "Where can they move if it rains?",
-              "fa": "اگر باران ببارد، کجا می‌توانند بروند؟"
+              "fr": "Where can they move at the park if it starts to rain?",
+              "fa": "اگر باران شروع شود، در پارک به کجا می‌توانند بروند؟"
             },
             "options": {
               "a": "To the park shelter",
@@ -185,12 +185,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
+              "fa": "فهمیدن اینکه مایا برای پیک‌نیک چه چیزی در یخدان می‌گذارد"
             },
-            "stimulus": "Maya: The forecast says rain may start at three, but our picnic begins at two.\nNoah: It might stay dry long enough for lunch.\nMaya: I hope so. I already invited Lena and Rob, and they are bringing fruit.\nNoah: The park shelter is near the lake. We can move there if the rain starts.\nMaya: Good idea. I will pack the sandwiches in a cooler.\nNoah: I will bring a blanket, and I can carry the drinks too.\nMaya: Thanks. The path may get muddy after the rain.\nNoah: Then I will bring an extra pair of shoes for the walk.\nMaya: If the storm gets worse, we will have lunch at my apartment.\nNoah: That works. I will check the forecast again at noon.\nMaya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
+            "stimulus": "Maya: I hope so. I already invited Lena and Rob, and they are bringing fruit.\nMaya: Good idea. I will pack the sandwiches in a cooler.\nNoah: I will bring a blanket, and I can carry the drinks too.",
             "prompt": {
               "fr": "What will Maya pack?",
-              "fa": "مایا چه چیزی بسته‌بندی می‌کند؟"
+              "fa": "مایا چه چیزی را آماده می‌کند و در چه چیزی می‌گذارد؟"
             },
             "options": {
               "a": "Sandwiches in a cooler",
@@ -202,11 +202,11 @@
             ],
             "evidence": "I will pack the sandwiches in a cooler.",
             "feedback": {
-              "fa": "مایا می‌گوید ساندویچ‌ها را در کیف خنک‌کننده می‌گذارد."
+              "fa": "مایا تصمیم می‌گیرد ساندویچ‌ها را در یخدان بگذارد."
             },
             "distractorFeedback": {
-              "b": "میوه را لنا و راب می‌آورند.",
-              "c": "نوآ نوشیدنی‌ها را حمل می‌کند."
+              "b": "لنا و راب میوه می‌آورند؛ مایا ساندویچ‌ها را آماده می‌کند.",
+              "c": "نوآ پیشنهاد می‌کند نوشیدنی‌ها را بیاورد؛ مایا ساندویچ‌ها را در یخدان می‌گذارد."
             }
           }
         },
@@ -222,24 +222,24 @@
             },
             "stimulus": "If the storm gets worse, we ___ lunch at my apartment.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "اگر طوفان شدیدتر شود، آن‌ها در آپارتمان مایا ناهار ___."
+              "fr": "Complete the prediction from the dialogue.",
+              "fa": "پیش‌بینی را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "will have",
               "b": "had",
-              "c": "are having"
+              "c": "will having"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If the storm gets worse",
+            "evidence": "If the storm gets worse, we will have lunch at my apartment.",
             "feedback": {
-              "fa": "در نتیجهٔ شرط آینده از will و شکل سادهٔ فعل استفاده می‌شود."
+              "fa": "will have نتیجهٔ احتمالی بدتر شدن طوفان را در آینده بیان می‌کند."
             },
             "distractorFeedback": {
-              "b": "این ساختار گذشته است.",
-              "c": "ساختار جمله با شرط if هماهنگ نیست."
+              "b": "had گذشته است؛ این جمله دربارهٔ برنامهٔ احتمالی آینده است.",
+              "c": "پس از will شکل سادهٔ have می‌آید؛ having شکل ing دارد."
             }
           }
         },
@@ -259,8 +259,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -274,7 +274,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Maya: The forecast says rain may start at three, but our picnic begins at two.\nNoah: It might stay dry long enough for lunch.\nMaya: I hope so. I already invited Lena and Rob, and they are bringing fruit.\nNoah: The park shelter is near the lake. We can move there if the rain starts.\nMaya: Good idea. I will pack the sandwiches in a cooler.\nNoah: I will bring a blanket, and I can carry the drinks too.\nMaya: Thanks. The path may get muddy after the rain.\nNoah: Then I will bring an extra pair of shoes for the walk.\nMaya: If the storm gets worse, we will have lunch at my apartment.\nNoah: That works. I will check the forecast again at noon.\nMaya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
+            "stimulus": "Maya: Please text the others when you know more.\nNoah: I promise I will message everyone before we leave.",
             "prompt": {
               "fr": "What does Noah promise to do?",
               "fa": "نوآ قول می‌دهد چه کاری انجام دهد؟"
@@ -293,9 +293,114 @@
             },
             "distractorFeedback": {
               "b": "لغو پیک‌نیک مطرح نشده است.",
-              "c": "او کفش اضافه می‌آورد، اما قول خریدن کفش نداده است."
+              "c": "نوآ می‌گوید یک جفت کفش اضافه می‌آورد؛ قولش در پایان گفت‌وگو دربارهٔ پیام دادن است."
             }
           }
+        },
+        {
+          "id": "en.a2.u19.l1.g1",
+          "exercise": {
+            "id": "en.a2.u19.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ the sandwiches in a cooler.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to pack",
+              "b": "packing",
+              "c": "pack"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I will pack the sandwiches in a cooler.",
+            "feedback": {
+              "fa": "برای تصمیم دربارهٔ بسته‌بندی ساندویچ‌ها، در ساختار «will» شکل سادهٔ «pack» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to pack» با to آمده است؛ در این جمله «will» با شکل سادهٔ «pack» می‌آید.",
+              "b": "«packing» شکل ing است؛ در این جمله «will» به شکل سادهٔ «pack» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
+        },
+        {
+          "id": "en.a2.u19.l1.g2",
+          "exercise": {
+            "id": "en.a2.u19.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "It might ___ dry long enough for lunch.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "staying",
+              "b": "stay",
+              "c": "to stay"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "It might stay dry long enough for lunch.",
+            "feedback": {
+              "fa": "برای احتمال خشک ماندن هوا تا ناهار، در ساختار «might» شکل سادهٔ «stay» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«staying» شکل ing است؛ در این جمله «might» به شکل سادهٔ «stay» نیاز دارد.",
+              "c": "«to stay» با to آمده است؛ در این جمله «might» با شکل سادهٔ «stay» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "might"
+        },
+        {
+          "id": "en.a2.u19.l1.g3",
+          "exercise": {
+            "id": "en.a2.u19.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I promise I will ___ everyone before we leave.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "message",
+              "b": "to message",
+              "c": "messaging"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I promise I will message everyone before we leave.",
+            "feedback": {
+              "fa": "برای قولِ پیام دادن به همه، در ساختار «will» شکل سادهٔ «message» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to message» با to آمده است؛ در این جمله «will» با شکل سادهٔ «message» می‌آید.",
+              "c": "«messaging» شکل ing است؛ در این جمله «will» به شکل سادهٔ «message» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
         }
       ],
       "generation": "llm",
@@ -310,27 +415,25 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "بعد از will و might فعل ساده می‌آید؛ بعد از if در شرط آینده از حال ساده استفاده کنید. در فارسی ممکن است زمان آینده در هر دو بخش بیاید، اما در انگلیسی نمی‌گوییم If it will rain.",
+          "tipFa": "برای قول دادن یا گفتن نتیجهٔ یک شرط در آینده، از will و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
-            "If the storm gets worse, we will have lunch at my apartment.",
-            "It might stay dry long enough for lunch."
+            "I promise I will message everyone before we leave.",
+            "If the storm gets worse, we will have lunch at my apartment."
           ],
           "noteId": "will"
         },
         {
-          "tipFa": "might احتمال را نشان می‌دهد و برای همهٔ فاعل‌ها ثابت است؛ پس از آن نه s می‌آید و نه to.",
+          "tipFa": "might احتمال را نشان می‌دهد؛ بعد از آن شکل سادهٔ فعل بدون to می‌آید.",
           "examplesFr": [
-            "The path may get muddy after the rain.",
             "It might stay dry long enough for lunch."
           ],
           "noteId": "might"
         }
       ],
       "resourceTags": [
-        "predictions",
         "weather",
         "weekend",
-        "a2"
+        "picnic"
       ],
       "study": {
         "canDoFr": [
@@ -375,7 +478,7 @@
       "id": "en.a2.u19.l2",
       "targetLanguage": "en",
       "titleFr": "The Weekend Game",
-      "objectiveFr": "Predict attendance and make promises when a weekend game faces a problem.",
+      "objectiveFr": "Talk about possible weather problems and make arrangements for a weekend game.",
       "turns": [
         {
           "id": "t1",
@@ -492,7 +595,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Ethan: The community field is wet, and our soccer game starts at ten tomorrow.\nPriya: It might dry overnight, but the forecast says more rain is possible.\nEthan: If it rains again, the field will be too slippery to play on.\nPriya: We could use the school gym, but I do not know if it is free.\nEthan: I will call the school office now and ask.\nPriya: Thanks. I will bring the team list so we can contact everyone.\nEthan: The gym might be busy because there is a class at nine.\nPriya: Then we can start at eleven if the coach agrees.\nEthan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.\nEthan: I will send a message to the players before dinner.\nPriya: Perfect. The game will happen indoors, even if it rains.",
+            "stimulus": "Ethan: The community field is wet, and our soccer game starts at ten tomorrow.\nPriya: It might dry overnight, but the forecast says more rain is possible.\nEthan: If it rains again, the field will be too slippery to play on.",
             "prompt": {
               "fr": "What is the problem with the field?",
               "fa": "مشکل زمین ورزشی چیست؟"
@@ -523,12 +626,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
+              "fa": "تشخیص اینکه ایتن برای پرسیدن دربارهٔ سالن با چه کسی تماس می‌گیرد"
             },
-            "stimulus": "Ethan: The community field is wet, and our soccer game starts at ten tomorrow.\nPriya: It might dry overnight, but the forecast says more rain is possible.\nEthan: If it rains again, the field will be too slippery to play on.\nPriya: We could use the school gym, but I do not know if it is free.\nEthan: I will call the school office now and ask.\nPriya: Thanks. I will bring the team list so we can contact everyone.\nEthan: The gym might be busy because there is a class at nine.\nPriya: Then we can start at eleven if the coach agrees.\nEthan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.\nEthan: I will send a message to the players before dinner.\nPriya: Perfect. The game will happen indoors, even if it rains.",
+            "stimulus": "Priya: We could use the school gym, but I do not know if it is free.\nEthan: I will call the school office now and ask.\nPriya: Great. I will tell the coach about the new time.\nEthan: I will send a message to the players before dinner.",
             "prompt": {
-              "fr": "Who will Ethan call?",
-              "fa": "ایتن به چه کسی زنگ می‌زند؟"
+              "fr": "Who will Ethan call to ask if the gym is free?",
+              "fa": "ایتن برای پرسیدن اینکه سالن خالی است به کجا زنگ می‌زند؟"
             },
             "options": {
               "a": "The school office",
@@ -538,13 +641,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I will call the school office now",
+            "evidence": "I will call the school office now and ask.",
             "feedback": {
               "fa": "ایتن می‌گوید همین حالا به دفتر مدرسه زنگ می‌زند."
             },
             "distractorFeedback": {
-              "b": "ایتن بعداً دربارهٔ زمان با مربی صحبت می‌کند.",
-              "c": "او برای بازیکنان پیام می‌فرستد."
+              "b": "پریا می‌گوید خودش زمان جدید را به مربی خبر می‌دهد.",
+              "c": "ایتن برای بازیکنان پیام می‌فرستد؛ تماس تلفنی‌اش با دفتر مدرسه است."
             }
           }
         },
@@ -558,10 +661,10 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Ethan: The community field is wet, and our soccer game starts at ten tomorrow.\nPriya: It might dry overnight, but the forecast says more rain is possible.\nEthan: If it rains again, the field will be too slippery to play on.\nPriya: We could use the school gym, but I do not know if it is free.\nEthan: I will call the school office now and ask.\nPriya: Thanks. I will bring the team list so we can contact everyone.\nEthan: The gym might be busy because there is a class at nine.\nPriya: Then we can start at eleven if the coach agrees.\nEthan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.\nEthan: I will send a message to the players before dinner.\nPriya: Perfect. The game will happen indoors, even if it rains.",
+            "stimulus": "Ethan: The gym might be busy because there is a class at nine.\nPriya: Then we can start at eleven if the coach agrees.\nEthan: The office says the gym is free after ten thirty.",
             "prompt": {
-              "fr": "When is the gym free?",
-              "fa": "سالن ورزشی چه زمانی خالی است؟"
+              "fr": "When does the school office say the gym is free?",
+              "fa": "دفتر مدرسه می‌گوید سالن چه زمانی خالی است؟"
             },
             "options": {
               "a": "After ten thirty",
@@ -571,13 +674,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the gym is free after ten thirty",
+            "evidence": "The office says the gym is free after ten thirty.",
             "feedback": {
-              "fa": "دفتر مدرسه می‌گوید سالن بعد از ده‌ونیم خالی است."
+              "fa": "دفتر مدرسه می‌گوید سالن بعد از ساعت ده‌ونیم در دسترس است."
             },
             "distractorFeedback": {
-              "b": "ساعت نه کلاس برگزار می‌شود.",
-              "c": "فقط خالی بودن پس از ده‌ونیم مطرح شده است."
+              "b": "کلاس ساعت نه برگزار می‌شود؛ دفتر مدرسه می‌گوید سالن بعد از ده‌ونیم آزاد است.",
+              "c": "after ten thirty یعنی پس از ده‌ونیم؛ دسترسی به سالن به ساعت دوازده محدود نیست."
             }
           }
         },
@@ -593,24 +696,24 @@
             },
             "stimulus": "If it rains again, the field ___ too slippery to play on.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "اگر دوباره باران ببارد، زمین خیلی لغزنده ___."
+              "fr": "Complete the prediction from the dialogue.",
+              "fa": "پیش‌بینی را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "will be",
               "b": "was",
-              "c": "is being"
+              "c": "will being"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "If it rains again",
+            "evidence": "If it rains again, the field will be too slippery to play on.",
             "feedback": {
-              "fa": "در نتیجهٔ شرط آینده، will be به کار می‌رود."
+              "fa": "will be پیش‌بینی می‌کند که اگر دوباره باران ببارد، زمین لغزنده خواهد شد."
             },
             "distractorFeedback": {
-              "b": "این شکل گذشته است.",
-              "c": "این ساختار طبیعی این پیش‌بینی نیست."
+              "b": "was دربارهٔ گذشته است؛ گوینده لغزندگی زمین را برای آینده پیش‌بینی می‌کند.",
+              "c": "پس از will شکل سادهٔ be لازم است؛ being شکل ing دارد."
             }
           }
         },
@@ -631,8 +734,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -646,7 +749,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و کاربرد ساختارهای آینده"
             },
-            "stimulus": "Ethan: The community field is wet, and our soccer game starts at ten tomorrow.\nPriya: It might dry overnight, but the forecast says more rain is possible.\nEthan: If it rains again, the field will be too slippery to play on.\nPriya: We could use the school gym, but I do not know if it is free.\nEthan: I will call the school office now and ask.\nPriya: Thanks. I will bring the team list so we can contact everyone.\nEthan: The gym might be busy because there is a class at nine.\nPriya: Then we can start at eleven if the coach agrees.\nEthan: The office says the gym is free after ten thirty.\nPriya: Great. I will tell the coach about the new time.\nEthan: I will send a message to the players before dinner.\nPriya: Perfect. The game will happen indoors, even if it rains.",
+            "stimulus": "Priya: We could use the school gym, but I do not know if it is free.\nEthan: The office says the gym is free after ten thirty.\nPriya: Perfect. The game will happen indoors, even if it rains.",
             "prompt": {
               "fr": "Where will the game happen if it rains?",
               "fa": "اگر باران ببارد، بازی کجا برگزار می‌شود؟"
@@ -659,7 +762,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The game will happen indoors, even if it rains.",
+            "evidence": "Perfect. The game will happen indoors, even if it rains.",
             "feedback": {
               "fa": "ایتن و پریا برنامه‌ریزی می‌کنند بازی داخل سالن برگزار شود."
             },
@@ -668,6 +771,111 @@
               "c": "کتابخانه در گفت‌وگو مطرح نشده است."
             }
           }
+        },
+        {
+          "id": "en.a2.u19.l2.g1",
+          "exercise": {
+            "id": "en.a2.u19.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "I will ___ the school office now.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "calling",
+              "b": "call",
+              "c": "to call"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I will call the school office now.",
+            "feedback": {
+              "fa": "برای تصمیمِ تماس با دفتر مدرسه، در ساختار «will» شکل سادهٔ «call» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«calling» شکل ing است؛ در این جمله «will» به شکل سادهٔ «call» نیاز دارد.",
+              "c": "«to call» با to آمده است؛ در این جمله «will» با شکل سادهٔ «call» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "will"
+        },
+        {
+          "id": "en.a2.u19.l2.g2",
+          "exercise": {
+            "id": "en.a2.u19.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "The field might ___ overnight.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "dry",
+              "b": "to dry",
+              "c": "drying"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The field might dry overnight.",
+            "feedback": {
+              "fa": "برای احتمال خشک شدن زمین در طول شب، در ساختار «might» شکل سادهٔ «dry» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to dry» با to آمده است؛ در این جمله «might» با شکل سادهٔ «dry» می‌آید.",
+              "c": "«drying» شکل ing است؛ در این جمله «might» به شکل سادهٔ «dry» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "might"
+        },
+        {
+          "id": "en.a2.u19.l2.g3",
+          "exercise": {
+            "id": "en.a2.u19.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "The gym might ___ busy at nine.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "to be",
+              "b": "being",
+              "c": "be"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The gym might be busy at nine.",
+            "feedback": {
+              "fa": "برای احتمال اشغال بودن سالن، در ساختار «might» شکل سادهٔ «be» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«to be» با to آمده است؛ در این جمله «might» با شکل سادهٔ «be» می‌آید.",
+              "b": "«being» شکل ing است؛ در این جمله «might» به شکل سادهٔ «be» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "might"
         }
       ],
       "generation": "llm",
@@ -682,26 +890,26 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "بعد از might و will فعل ساده می‌آید. در جملهٔ شرطی آینده، فعل بخش if حال ساده است: If it rains, the field will be slippery.",
+          "tipFa": "برای تصمیم همان لحظه و برای پیش‌بینی نتیجهٔ یک شرط از will و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
-            "If it rains again, the field will be too slippery to play on.",
-            "The gym might be busy."
+            "I will call the school office now and ask.",
+            "If it rains again, the field will be too slippery to play on."
           ],
           "noteId": "will"
         },
         {
-          "tipFa": "برای احتمال، probably معمولاً قبل از فعل اصلی می‌آید؛ با فعل be بعد از آن قرار می‌گیرد. این واژه احتمال را زیاد می‌کند، اما قطعیت نمی‌دهد.",
+          "tipFa": "might نشان می‌دهد چیزی ممکن است رخ دهد یا درست باشد؛ پس از آن شکل سادهٔ فعل می‌آید.",
           "examplesFr": [
-            "The game will probably start at eleven."
+            "It might dry overnight, but the forecast says more rain is possible.",
+            "The gym might be busy because there is a class at nine."
           ],
           "noteId": "might"
         }
       ],
       "resourceTags": [
-        "predictions",
         "weather",
         "weekend",
-        "a2"
+        "sports"
       ],
       "study": {
         "canDoFr": [

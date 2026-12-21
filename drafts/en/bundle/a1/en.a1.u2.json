@@ -104,7 +104,7 @@
             ],
             "evidence": "Her name is Ella.",
             "feedback": {
-              "fa": "اسم خواهر نینا الا است."
+              "fa": "اسم خواهر نینا اِلاست."
             },
             "distractorFeedback": {
               "b": "تام پدر نینا است. اسم خواهر نینا الا است."
@@ -121,7 +121,7 @@
             "objective": {
               "fa": "فهمیدن اینکه برادر نینا کجاست"
             },
-            "stimulus": "Nina: Yes. That is my father. His name is Tom. We are at the park in this photo.\nNina: No, my brother is at home.",
+            "stimulus": "Nina: Yes. That is my father. His name is Tom. We are at the park in this photo.\nBen: Is your brother in the photo too?\nNina: No, my brother is at home.",
             "prompt": {
               "fr": "Where is Nina's brother?",
               "fa": "برادر نینا کجاست؟"
@@ -159,20 +159,23 @@
             },
             "options": {
               "a": "your",
-              "b": "my"
+              "b": "my",
+              "c": "me"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "mother.",
+            "evidence": "This is my mother.",
             "feedback": {
-              "fa": "«my mother» یعنی «مادرم»."
+              "fa": "«my» پیش از «mother» نشان می‌دهد نینا دربارهٔ مادر خودش حرف می‌زند."
             },
             "distractorFeedback": {
-              "a": "«your mother» یعنی «مادر شما». نینا دارد مادر خودش را نشان می‌دهد."
+              "a": "«your mother» یعنی مادر مخاطب؛ نینا مادر خودش را معرفی می‌کند.",
+              "c": "«me» ضمیر مفعولی است و پیش از اسم برای بیان مالکیت نمی‌آید."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "possessive-adjectives"
         },
         {
           "id": "en.a1.family.q4",
@@ -190,6 +193,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.family.g1",
+          "exercise": {
+            "id": "en.a1.family.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اشاره: this و that"
+            },
+            "stimulus": "___ is my father.",
+            "prompt": {
+              "fr": "Complete the sentence about one person farther away.",
+              "fa": "جمله را دربارهٔ یک نفر که دورتر است کامل کنید."
+            },
+            "options": {
+              "a": "This",
+              "b": "Those",
+              "c": "That"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "That is my father.",
+            "feedback": {
+              "fa": "برای اشاره به یک نفر دورتر از «That» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«This» برای اشاره به یک نفر نزدیک است.",
+              "b": "«Those» برای اشاره به چند نفر دور است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "this-that"
+        },
+        {
+          "id": "en.a1.family.g2",
+          "exercise": {
+            "id": "en.a1.family.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش بله یا خیر"
+            },
+            "stimulus": "___ this your sister?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Is",
+              "b": "Am",
+              "c": "Are"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Is this your sister?",
+            "feedback": {
+              "fa": "در پرسش بله یا خیر، «Is» را پیش از فاعل مفرد «this» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«Am» با «I» می‌آید؛ در این پرسش فاعل «this» است و «Is» می‌گیرد.",
+              "c": "«Are» با «you» یا فاعل جمع می‌آید؛ اشاره به یک نفر با «this» به «Is» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "yes-no-questions"
         }
       ],
       "generation": "llm",
@@ -213,8 +286,9 @@
           "noteId": "possessive-adjectives"
         },
         {
-          "tipFa": "برای پرسیدن اینکه کسی خواهر مخاطب است، جمله را با «Is this» شروع کنید و بعد «your sister» را بیاورید.",
+          "tipFa": "برای ساختن پرسش بله یا خیر از «This is your sister»، جای «is» و «this» را عوض کنید.",
           "examplesFr": [
+            "This is your sister.",
             "Is this your sister?"
           ],
           "noteId": "yes-no-questions"
@@ -426,20 +500,23 @@
             },
             "options": {
               "a": "Where",
-              "b": "Whose"
+              "b": "Whose",
+              "c": "When"
             },
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "bag is this?",
+            "evidence": "Whose bag is this?",
             "feedback": {
               "fa": "«Whose» می‌پرسد چیزی مال چه کسی است."
             },
             "distractorFeedback": {
-              "a": "«Where» برای پرسیدن مکان است، نه مالکیت."
+              "a": "«Where» برای پرسیدن مکان است، نه مالکیت.",
+              "c": "«When» برای پرسیدن زمان به کار می‌رود."
             }
           },
-          "skill": "grammar"
+          "skill": "grammar",
+          "noteId": "wh-questions"
         },
         {
           "id": "en.a1.objects.q4",
@@ -457,6 +534,76 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.objects.g1",
+          "exercise": {
+            "id": "en.a1.objects.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "اشاره: this و that"
+            },
+            "stimulus": "Is ___ your phone?",
+            "prompt": {
+              "fr": "Complete the question about one phone farther away.",
+              "fa": "پرسش را دربارهٔ یک گوشی که دورتر است کامل کنید."
+            },
+            "options": {
+              "a": "this",
+              "b": "that",
+              "c": "those"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Is that your phone?",
+            "feedback": {
+              "fa": "برای اشاره به یک گوشی دورتر از «that» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«this» برای اشاره به چیزی نزدیک است.",
+              "c": "«those» برای اشاره به چند چیز دور است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "this-that"
+        },
+        {
+          "id": "en.a1.objects.g2",
+          "exercise": {
+            "id": "en.a1.objects.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گفتن «کیف من» با «my»"
+            },
+            "stimulus": "It is ___ bag.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "I",
+              "b": "me",
+              "c": "my"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "It is my bag.",
+            "feedback": {
+              "fa": "برای گفتن «کیف من»، «my» را پیش از «bag» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«I» ضمیر فاعلی به معنی «من» است؛ پیش از «bag» به «my» نیاز داریم.",
+              "b": "«me» ضمیر مفعولی است؛ «کیف من» را با «my bag» می‌گوییم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "possessive-adjectives"
         }
       ],
       "generation": "llm",
@@ -480,12 +627,12 @@
           "noteId": "this-that"
         },
         {
-          "tipFa": "برای پرسیدن اینکه چیزی مال چه کسی است، پرسش را با «Whose» شروع کنید.",
+          "tipFa": "برای پرسیدن اینکه چیزی مال چه کسی است، «Whose» را پیش از نام آن بیاورید.",
           "examplesFr": [
             "Whose bag is this?",
             "Whose pen is that?"
           ],
-          "noteId": "possessive-adjectives"
+          "noteId": "wh-questions"
         }
       ],
       "resourceTags": [

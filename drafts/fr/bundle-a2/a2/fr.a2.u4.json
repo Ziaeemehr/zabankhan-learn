@@ -1,0 +1,2983 @@
+{
+  "lessons": [
+    {
+      "id": "fr.a2.enfance.1",
+      "targetLanguage": "fr",
+      "titleFr": "Après l’école",
+      "objectiveFr": "Parler de ses habitudes après l’école.",
+      "turns": [
+        {
+          "id": "enfance1_1",
+          "speaker": "Lina",
+          "french": "Qu’est-ce que tu faisais après l’école quand tu étais petit ?",
+          "persian": "وقتی بچه بودی، بعد از مدرسه چه‌کار می‌کردی؟"
+        },
+        {
+          "id": "enfance1_2",
+          "speaker": "Hugo",
+          "french": "Le lundi, je jouais au foot avec mon frère.",
+          "persian": "دوشنبه‌ها با برادرم فوتبال بازی می‌کردم."
+        },
+        {
+          "id": "enfance1_3",
+          "speaker": "Lina",
+          "french": "Vous jouiez dans la cour de l’école ?",
+          "persian": "توی حیاط مدرسه بازی می‌کردید؟"
+        },
+        {
+          "id": "enfance1_4",
+          "speaker": "Hugo",
+          "french": "Non, on jouait au parc, près de chez nous.",
+          "persian": "نه، توی پارک نزدیک خانه‌مان بازی می‌کردیم."
+        },
+        {
+          "id": "enfance1_5",
+          "speaker": "Lina",
+          "french": "Moi, le lundi, j’allais à la piscine avec ma sœur.",
+          "persian": "من دوشنبه‌ها با خواهرم به استخر می‌رفتم."
+        },
+        {
+          "id": "enfance1_6",
+          "speaker": "Hugo",
+          "french": "Et après la piscine, vous rentriez à la maison ?",
+          "persian": "بعد از استخر به خانه برمی‌گشتید؟"
+        },
+        {
+          "id": "enfance1_7",
+          "speaker": "Lina",
+          "french": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+          "persian": "نه، در خانهٔ مادربزرگم عصرانه می‌خوردیم. او شکلات داغ درست می‌کرد.",
+          "image": "images/a2/unit-4/lessonimg_enfance_1_mid.webp"
+        },
+        {
+          "id": "enfance1_8",
+          "speaker": "Hugo",
+          "french": "Chez nous, c’était souvent du pain et de la confiture.",
+          "persian": "ما در خانه اغلب برای عصرانه نان و مربا می‌خوردیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "après l’école",
+          "persian": "بعد از مدرسه"
+        },
+        {
+          "french": "la cour de l’école",
+          "persian": "حیاط مدرسه"
+        },
+        {
+          "french": "près de chez nous",
+          "persian": "نزدیک خانه‌مان"
+        },
+        {
+          "french": "rentrer à la maison",
+          "persian": "به خانه برگشتن"
+        },
+        {
+          "french": "prendre le goûter",
+          "persian": "عصرانه خوردن"
+        },
+        {
+          "french": "du chocolat chaud",
+          "persian": "شکلات داغ"
+        }
+      ],
+      "usageNoteFa": "برای شروع یک خاطره می‌توانید بگویید «Quand j’étais petit» یا «Quand j’étais petite»، یعنی «وقتی بچه بودم». بعد بگویید چه کاری را معمولاً انجام می‌دادید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.1.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on jouait au parc, près de chez nous.",
+            "prompt": {
+              "fa": "اوگو و برادرش کجا فوتبال بازی می‌کردند؟",
+              "fr": "Où Hugo et son frère jouaient-ils au football ?"
+            },
+            "options": {
+              "o1": "Au parc près de chez eux",
+              "o2": "Dans la cour de l’école",
+              "o3": "Sur le terrain à côté de la piscine"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "au parc",
+            "feedback": {
+              "fa": "اوگو می‌گوید که در پارک نزدیک خانه‌شان بازی می‌کردند."
+            },
+            "distractorFeedback": {
+              "o2": "لینا حیاط مدرسه را حدس می‌زند و اوگو جوابش را با «Non» شروع می‌کند.",
+              "o3": "لینا و خواهرش به استخر می‌رفتند. اوگو و برادرش در پارک بازی می‌کردند."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, on prenait le goûter chez ma grand-mère. Elle préparait du chocolat chaud.",
+            "prompt": {
+              "fa": "مادربزرگ لینا برای عصرانه چه آماده می‌کرد؟",
+              "fr": "Que préparait la grand-mère de Lina pour le goûter ?"
+            },
+            "options": {
+              "o1": "Du lait chaud",
+              "o2": "Du thé sucré",
+              "o3": "Du chocolat chaud"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "du chocolat chaud",
+            "feedback": {
+              "fa": "مادربزرگ لینا شکلات داغ درست می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Chocolat chaud» یعنی شکلات داغ.",
+              "o2": "در جمله از شکلات داغ صحبت می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.1.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.1.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Le lundi, je ___ au foot avec mon frère.",
+            "prompt": {
+              "fa": "برای بیان عادت گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید.",
+              "fr": "Choisissez le verbe à l’imparfait pour parler d’une habitude passée."
+            },
+            "options": {
+              "o1": "jouerai",
+              "o2": "jouais",
+              "o3": "joue"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "je ___ au foot",
+            "feedback": {
+              "fa": "«Jouais» صورت گذشتهٔ استمراریِ «jouer» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Jouerai» زمان آینده است.",
+              "o3": "«Joue» با «je» زمان حال است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imparfait"
+        },
+        {
+          "id": "fr.a2.enfance.1.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.1.q4",
+            "sentence": "Elle préparait du chocolat chaud.",
+            "tokens": [
+              "du",
+              "préparait",
+              "chaud.",
+              "Elle",
+              "chocolat"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «او شکلات داغ درست می‌کرد» را بسازید.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.1.g1",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tous les lundis, je jouais au foot. → ___ lundi, je jouais au foot.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "En",
+              "b": "Le",
+              "c": "Au"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Le lundi, je jouais au foot.",
+            "feedback": {
+              "fa": "«le» پیش از نام روز نشان می‌دهد کاری هر هفته تکرار می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«en» با ماه و سال می‌آید و برای عادت هفتگی پیش از روز نمی‌آید.",
+              "c": "برای تکرار هفتگی پیش از نام روز «le» می‌آید، نه «au»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a2.enfance.1.g2",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On ___ au parc.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ استمراریِ فعل « jouer » کامل کنید.",
+              "fr": "Complétez la phrase (imparfait de « jouer »)."
+            },
+            "options": {
+              "a": "jouait",
+              "b": "jouaient",
+              "c": "jouions"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "On jouait au parc.",
+            "feedback": {
+              "fa": "فعل با «on» به شکل سوم‌شخص مفرد می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«jouaient» سوم‌شخص جمع است و با «on» نمی‌آید.",
+              "c": "«jouions» برای «nous» است، ولی فعل با «on» مفرد می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronom-on"
+        },
+        {
+          "id": "fr.a2.enfance.1.g3",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Elle préparait ___ chocolat chaud.",
+            "prompt": {
+              "fa": "مقدار نامشخصی از این ماده را بیان کنید.",
+              "fr": "Complétez la phrase (une quantité, sans préciser laquelle)."
+            },
+            "options": {
+              "a": "de la",
+              "b": "de l’",
+              "c": "du"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Elle préparait du chocolat chaud.",
+            "feedback": {
+              "fa": "پیش از «chocolat» مذکر با آغاز صامت «du» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«de la» برای اسم مؤنث با آغاز صامت است.",
+              "b": "«de l’» پیش از مصوت یا «h» بی‌صدا می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a2.enfance.1.g4",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g4",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On prenait le goûter ___ ma grand-mère.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "au",
+              "b": "chez",
+              "c": "en"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "On prenait le goûter chez ma grand-mère.",
+            "feedback": {
+              "fa": "برای گفتن «در خانهٔ کسی» پیش از نام یا عنوان او «chez» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«au» ترکیب «à» و «le» است و پیش از «ma grand-mère» نمی‌آید.",
+              "c": "«en» برای بیان حضور در خانهٔ یک شخص به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a2.enfance.1.g5",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je jouais au foot avec ___ frère.",
+            "prompt": {
+              "fa": "جای خالی را با صفت ملکیِ «مال من» کامل کنید.",
+              "fr": "Complétez la phrase (le mien)."
+            },
+            "options": {
+              "a": "mon",
+              "b": "ma",
+              "c": "mes"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Je jouais au foot avec mon frère.",
+            "feedback": {
+              "fa": "«mon» برای مالک «je» و اسم مذکر مفرد «frère» است."
+            },
+            "distractorFeedback": {
+              "b": "«ma» برای اسم مؤنث مفردی است که با صامت شروع می‌شود.",
+              "c": "«mes» پیش از اسم جمع می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a2.enfance.1.g6",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g6",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On jouait au parc. Vous jouiez ___ ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "quand",
+              "b": "comment",
+              "c": "où"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "On jouait au parc. Vous jouiez où ?",
+            "feedback": {
+              "fa": "«où» مکانِ بازی را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "a": "«quand» زمانِ بازی را می‌پرسد.",
+              "b": "«comment» چگونگیِ بازی را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.enfance.1.g7",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g7",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Vous parlez à une fille. Tu jouais au foot quand tu étais ___ ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "petit",
+              "b": "petite",
+              "c": "petites"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Vous parlez à une fille. Tu jouais au foot quand tu étais petite ?",
+            "feedback": {
+              "fa": "برای یک دختر صفت به صورت مؤنث مفرد «petite» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«petit» صورت مذکر مفرد است.",
+              "c": "«petites» صورت مؤنث جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "accord-adjectif"
+        },
+        {
+          "id": "fr.a2.enfance.1.g8",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g8",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu parles à ton frère, comme d’habitude. ___ jouais dans la cour ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Tu",
+              "b": "Vous",
+              "c": "Ils"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu parles à ton frère, comme d’habitude. Tu jouais dans la cour ?",
+            "feedback": {
+              "fa": "«tu» برای خطاب خودمانی به یک نفر است و با «jouais» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«vous» برای چند نفر یا خطاب محترمانه است و با «jouiez» می‌آید.",
+              "c": "«ils» برای کسانی است که درباره‌شان صحبت می‌کنیم و با «jouaient» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "tu-vs-vous"
+        },
+        {
+          "id": "fr.a2.enfance.1.g9",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g9",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Aujourd’hui, je ___ au foot.",
+            "prompt": {
+              "fa": "جمله را با زمان حالِ فعل « jouer » کامل کنید.",
+              "fr": "Complétez la phrase (présent de « jouer »)."
+            },
+            "options": {
+              "a": "jouais",
+              "b": "jouerai",
+              "c": "joue"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Aujourd’hui, je joue au foot.",
+            "feedback": {
+              "fa": "«joue» شکل زمان حالِ «jouer» با «je» است."
+            },
+            "distractorFeedback": {
+              "a": "«jouais» شکل گذشتهٔ استمراری است.",
+              "b": "«jouerai» شکل آیندهٔ ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.enfance.1.g10",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g10",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Demain, je vais ___ à la piscine.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "vais",
+              "b": "aller",
+              "c": "allé"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Demain, je vais aller à la piscine.",
+            "feedback": {
+              "fa": "آیندهٔ نزدیک با «vais» و مصدر «aller» ساخته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«vais» صورت صرف‌شده است و جای مصدر نمی‌آید.",
+              "c": "«allé» اسم مفعول است و جای مصدر نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.enfance.1.g11",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g11",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Nous prenions le goûter à la maison. → Nous prenions le goûter chez ___.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "nous",
+              "b": "on",
+              "c": "nos"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nous prenions le goûter chez nous.",
+            "feedback": {
+              "fa": "پس از «chez» ضمیر تأکیدی «nous» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«on» ضمیر فاعلی است و بعد از «chez» نمی‌آید.",
+              "c": "«nos» صفت ملکیِ جمع است و باید پیش از اسم بیاید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-toniques"
+        },
+        {
+          "id": "fr.a2.enfance.1.g12",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g12",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On prenait le goûter chez ma grand-mère. Complétez avec un adverbe de fréquence : on prenait ___ le goûter chez elle.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "ensemble",
+              "b": "dehors",
+              "c": "souvent"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "On prenait le goûter chez ma grand-mère. Complétez avec un adverbe de fréquence : on prenait souvent le goûter chez elle.",
+            "feedback": {
+              "fa": "«souvent» تعداد دفعات را به‌صورت کلی بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "«ensemble» چگونگی انجام کار را می‌رساند و بسامد را نشان نمی‌دهد.",
+              "b": "«dehors» مکان را نشان می‌دهد و قید بسامد نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbes"
+        },
+        {
+          "id": "fr.a2.enfance.1.g13",
+          "exercise": {
+            "id": "fr.a2.enfance.1.g13",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Remplacez « le goûter » par un pronom. Le goûter est prêt. → ___ prêt.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "C’est un",
+              "b": "Il est",
+              "c": "Il a"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Il est prêt.",
+            "feedback": {
+              "fa": "برای توصیف «le goûter» با صفت «prêt» می‌گوییم «il est prêt»."
+            },
+            "distractorFeedback": {
+              "a": "«c’est un» باید با یک اسم کامل شود و «prêt» اینجا صفت است.",
+              "c": "برای توصیف آمادگی با صفت «prêt» از «être» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "c-est-vs-il-est"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 1,
+      "grammarNoteIds": [
+        "imparfait",
+        "date-et-heure",
+        "pronom-on",
+        "articles",
+        "prepositions-de-lieu",
+        "adjectifs-possessifs",
+        "interrogation",
+        "accord-adjectif",
+        "tu-vs-vous",
+        "present",
+        "futur",
+        "pronoms-toniques",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای گفتن عادت‌های گذشته از گذشتهٔ استمراری («imparfait») استفاده می‌کنیم. در این زمان، «jouer» با «je» به صورت «jouais» و با «on» به صورت «jouait» می‌آید.",
+          "examplesFr": [
+            "Le lundi, je jouais au foot avec mon frère.",
+            "Non, on jouait au parc, près de chez nous."
+          ]
+        },
+        {
+          "noteId": "date-et-heure",
+          "tipFa": "وقتی از یک عادت هفتگی حرف می‌زنیم، «le lundi» یعنی «دوشنبه‌ها».",
+          "examplesFr": [
+            "Moi, le lundi, j’allais à la piscine avec ma sœur."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "ecole"
+      ],
+      "cover": "images/a2/unit-4/lessonimg_enfance_1.webp",
+      "study": {
+        "canDoFr": [
+          "Je peux décrire une habitude répétée après l’école.",
+          "Je peux préciser avec qui et où je faisais cette activité."
+        ],
+        "goals": [
+          "childhood-habit",
+          "frequency",
+          "compare-experience"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Racontez à un correspondant une habitude après l’école quand vous étiez enfant : avec qui, où et ce que vous faisiez ensuite.",
+          "promptFa": "برای دوست مکاتبه‌ای‌تان از عادتی پس از مدرسه در کودکی بگویید: با چه کسی و کجا بودید و بعد چه می‌کردید.",
+          "sampleAnswer": "Quand j’étais petit, je jouais souvent aux cartes avec mon voisin après l’école. Nous restions chez lui, puis je rentrais à la maison pour goûter avec ma sœur.",
+          "checklistFr": [
+            "L’habitude est présentée comme répétée.",
+            "Le lieu ou la personne est précisé.",
+            "Une action qui suivait est ajoutée."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "enfance1_1",
+            "enfance1_2",
+            "enfance1_5",
+            "enfance1_7"
+          ],
+          "promptFr": "Où les enfants jouaient-ils au foot ?",
+          "options": {
+            "a": "Dans la cour de l’école.",
+            "b": "Au parc près de chez eux.",
+            "c": "Chez leur grand-mère."
+          },
+          "correctOptionId": "b"
+        },
+        "readingText": "Quand j’étais petit, je jouais au foot le lundi après l’école. Mon frère et moi allions au parc près de chez nous. Nous restions dehors jusqu’au goûter. Une amie de ma classe allait à la piscine avec sa sœur le même jour. Après la piscine, elles prenaient du chocolat chaud chez leur grand-mère. Chez nous, on mangeait plutôt du pain avec de la confiture."
+      }
+    },
+    {
+      "id": "fr.a2.enfance.2",
+      "targetLanguage": "fr",
+      "titleFr": "Notre ancien appartement",
+      "objectiveFr": "Décrire son logement et son quartier quand on était enfant.",
+      "turns": [
+        {
+          "id": "enfance2_1",
+          "speaker": "Amir",
+          "french": "Tu habitais où quand tu étais petite ?",
+          "persian": "وقتی بچه بودی، کجا زندگی می‌کردی؟"
+        },
+        {
+          "id": "enfance2_2",
+          "speaker": "Inès",
+          "french": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+          "persian": "بالای یک نانوایی، نزدیک مدرسه زندگی می‌کردم."
+        },
+        {
+          "id": "enfance2_3",
+          "speaker": "Amir",
+          "french": "L’appartement était grand ?",
+          "persian": "آپارتمان بزرگ بود؟"
+        },
+        {
+          "id": "enfance2_4",
+          "speaker": "Inès",
+          "french": "Non, il était petit. J’avais une petite chambre. Je la partageais avec ma sœur.",
+          "persian": "نه، کوچک بود. من و خواهرم یک اتاق کوچک مشترک داشتیم."
+        },
+        {
+          "id": "enfance2_5",
+          "speaker": "Amir",
+          "french": "Il y avait un jardin derrière l’immeuble ?",
+          "persian": "پشت ساختمان باغچه‌ای بود؟"
+        },
+        {
+          "id": "enfance2_6",
+          "speaker": "Inès",
+          "french": "Il n’y avait pas de jardin. Mais il y avait des arbres devant l’immeuble.",
+          "persian": "باغچه‌ای نبود. ولی جلوی ساختمان چند درخت بود.",
+          "image": "images/a2/unit-4/lessonimg_enfance_2_mid.webp"
+        },
+        {
+          "id": "enfance2_7",
+          "speaker": "Amir",
+          "french": "Et tu aimais ce quartier ?",
+          "persian": "محله را دوست داشتی؟"
+        },
+        {
+          "id": "enfance2_8",
+          "speaker": "Inès",
+          "french": "Oui, j’aimais surtout l’odeur du pain chaud le matin. Je passais devant la boulangerie tous les jours en allant à l’école.",
+          "persian": "آره، به‌خصوص صبح‌ها از بوی نان داغ خوشم می‌آمد. هر روز در راه مدرسه از جلوی نانوایی رد می‌شدم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "au-dessus de",
+          "persian": "بالایِ"
+        },
+        {
+          "french": "une boulangerie",
+          "persian": "نانوایی"
+        },
+        {
+          "french": "une chambre",
+          "persian": "اتاق خواب"
+        },
+        {
+          "french": "un immeuble",
+          "persian": "ساختمان چندطبقه"
+        },
+        {
+          "french": "un quartier",
+          "persian": "محله"
+        },
+        {
+          "french": "l’odeur du pain chaud",
+          "persian": "بوی نان داغ"
+        }
+      ],
+      "usageNoteFa": "وقتی از خانهٔ دوران کودکی‌تان حرف می‌زنید، می‌توانید اول بگویید کجا زندگی می‌کردید و بعد اتاق‌ها یا اطراف ساختمان را توصیف کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.2.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "J’habitais au-dessus d’une boulangerie, près de l’école.",
+            "prompt": {
+              "fa": "خانهٔ اینس بالای چه جایی بود؟",
+              "fr": "Au-dessus de quel commerce Inès habitait-elle ?"
+            },
+            "options": {
+              "o1": "Une pharmacie",
+              "o2": "Une boulangerie",
+              "o3": "Une librairie"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "au-dessus d’une boulangerie",
+            "feedback": {
+              "fa": "اینس می‌گوید بالای یک نانوایی زندگی می‌کرد."
+            },
+            "distractorFeedback": {
+              "o1": "«Boulangerie» یعنی نانوایی.",
+              "o3": "در جمله به یک نانوایی اشاره می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Mais il y avait des arbres devant l’immeuble.",
+            "prompt": {
+              "fa": "جلوی ساختمان چه چیزی بود؟",
+              "fr": "Qu’y avait-il devant l’immeuble ?"
+            },
+            "options": {
+              "o1": "Des arbres",
+              "o2": "Des bancs",
+              "o3": "Des pots de fleurs"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "des arbres devant l’immeuble",
+            "feedback": {
+              "fa": "جلوی ساختمان چند درخت بود."
+            },
+            "distractorFeedback": {
+              "o2": "«Des arbres» یعنی چند درخت.",
+              "o3": "اینس می‌گوید که جلوی ساختمان درخت بود."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.2.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.2.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "J’___ une petite chambre.",
+            "prompt": {
+              "fa": "برای توصیف وضعیت خانه در گذشته، فعل را در زمان گذشتهٔ استمراری بگذارید.",
+              "fr": "Choisissez le verbe à l’imparfait pour décrire la chambre dans le passé."
+            },
+            "options": {
+              "o1": "ai",
+              "o2": "aurai",
+              "o3": "avais"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "J’___ une petite chambre",
+            "feedback": {
+              "fa": "«Avais» صورت گذشتهٔ استمراریِ «avoir» با «je» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Ai» با «je» زمان حال است.",
+              "o2": "«Aurai» زمان آینده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imparfait"
+        },
+        {
+          "id": "fr.a2.enfance.2.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.2.q4",
+            "sentence": "Je la partageais avec ma sœur.",
+            "tokens": [
+              "avec",
+              "sœur.",
+              "la",
+              "Je",
+              "ma",
+              "partageais"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جمله‌ای بسازید که بگوید «آن اتاق بین من و خواهرم مشترک بود». از فاعل شروع کنید.",
+              "fr": "Reconstituez la phrase qui explique avec qui Inès partageait sa chambre. Commencez par le sujet."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.2.g1",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Transformez : Il y avait un jardin. → Il n’y avait pas ___ jardin.",
+            "prompt": {
+              "fa": "شکل منفی را کامل کنید.",
+              "fr": "Mettez la deuxième phrase à la forme négative."
+            },
+            "options": {
+              "a": "de",
+              "b": "un",
+              "c": "du"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Il n’y avait pas de jardin.",
+            "feedback": {
+              "fa": "در این جمله پس از «pas» حرف تعریف نامعین به «de» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "«un» در این جملهٔ منفی پس از «pas» به «de» تبدیل می‌شود.",
+              "c": "در این ساخت منفی بعد از «pas» از «de» استفاده می‌کنیم، نه «du»."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "negation"
+        },
+        {
+          "id": "fr.a2.enfance.2.g2",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’avais ___ petite chambre.",
+            "prompt": {
+              "fa": "جای خالی را برای اشاره به اتاقی نامعین کامل کنید.",
+              "fr": "Complétez la phrase (une chambre parmi d’autres)."
+            },
+            "options": {
+              "a": "un",
+              "b": "des",
+              "c": "une"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’avais une petite chambre.",
+            "feedback": {
+              "fa": "«une» حرف تعریف نامعینِ «chambre» مؤنث مفرد است."
+            },
+            "distractorFeedback": {
+              "a": "«un» برای اسم مذکر مفرد است.",
+              "b": "«des» برای اسم جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a2.enfance.2.g3",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "La boulangerie était au rez-de-chaussée. J’habitais au premier étage, ___ la boulangerie.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "au-dessous de",
+              "b": "au-dessus de",
+              "c": "loin de"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "La boulangerie était au rez-de-chaussée. J’habitais au premier étage, au-dessus de la boulangerie.",
+            "feedback": {
+              "fa": "«au-dessus de» یعنی خانه در طبقه‌ای بالاتر از نانوایی بود."
+            },
+            "distractorFeedback": {
+              "a": "«au-dessous de» یعنی خانه پایین‌تر از نانوایی بود.",
+              "c": "«loin de» دوری را می‌رساند و جای طبقهٔ بالا را نشان نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a2.enfance.2.g4",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g4",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Ma chambre était ___.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "petite",
+              "b": "petit",
+              "c": "petites"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Ma chambre était petite.",
+            "feedback": {
+              "fa": "«petite» با «chambre» مؤنث مفرد هماهنگ است."
+            },
+            "distractorFeedback": {
+              "b": "«petit» صورت مذکر مفرد است.",
+              "c": "«petites» صورت مؤنث جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "accord-adjectif"
+        },
+        {
+          "id": "fr.a2.enfance.2.g5",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’habitais près de l’école. Tu habitais ___ ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "quand",
+              "b": "pourquoi",
+              "c": "où"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’habitais près de l’école. Tu habitais où ?",
+            "feedback": {
+              "fa": "«où» محل زندگی را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "a": "«quand» زمان را می‌پرسد.",
+              "b": "«pourquoi» دلیل را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.enfance.2.g6",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g6",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je passais devant la boulangerie tous ___ jours.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "le",
+              "b": "les",
+              "c": "du"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je passais devant la boulangerie tous les jours.",
+            "feedback": {
+              "fa": "«tous les jours» یعنی هر روز و بعد از «tous» حرف تعریف جمع «les» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«le» حرف تعریف مفرد است و با «jours» جمع هماهنگ نیست.",
+              "c": "«du» برای ساخت عبارت تکرار «tous les jours» به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a2.enfance.2.g7",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g7",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’avais une petite chambre. Je ___ partageais avec ma sœur.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "la",
+              "b": "le",
+              "c": "les"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "J’avais une petite chambre. Je la partageais avec ma sœur.",
+            "feedback": {
+              "fa": "«la» جای «une petite chambre» مؤنث مفرد را می‌گیرد."
+            },
+            "distractorFeedback": {
+              "b": "«le» برای مفعول مذکر مفرد است.",
+              "c": "«les» برای مفعول جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        },
+        {
+          "id": "fr.a2.enfance.2.g8",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g8",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je partageais ma chambre avec ___ sœur.",
+            "prompt": {
+              "fa": "جای خالی را با صفت ملکیِ «مال من» کامل کنید.",
+              "fr": "Complétez la phrase (la mienne)."
+            },
+            "options": {
+              "a": "mon",
+              "b": "mes",
+              "c": "ma"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Je partageais ma chambre avec ma sœur.",
+            "feedback": {
+              "fa": "«ma» برای مالک «je» و اسم مؤنث مفرد «sœur» به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "«mon» پیش از «sœur» که مؤنث و با آغاز صامت است نمی‌آید.",
+              "b": "«mes» پیش از اسم جمع می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a2.enfance.2.g9",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g9",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Aujourd’hui, j’___ près de l’école.",
+            "prompt": {
+              "fa": "جمله را با زمان حالِ فعل « habiter » کامل کنید.",
+              "fr": "Complétez la phrase (présent de « habiter »)."
+            },
+            "options": {
+              "a": "habitais",
+              "b": "habite",
+              "c": "habiterai"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Aujourd’hui, j’habite près de l’école.",
+            "feedback": {
+              "fa": "«habite» شکل زمان حالِ «habiter» با «je» است."
+            },
+            "distractorFeedback": {
+              "a": "«habitais» شکل گذشتهٔ استمراری است.",
+              "c": "«habiterai» شکل آیندهٔ ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.enfance.2.g10",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g10",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Demain, je vais ___ devant la boulangerie.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "passer",
+              "b": "passe",
+              "c": "passé"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Demain, je vais passer devant la boulangerie.",
+            "feedback": {
+              "fa": "در آیندهٔ نزدیک بعد از «vais» مصدر «passer» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«passe» صورت صرف‌شده است و بعد از «vais» باید مصدر بیاید.",
+              "c": "«passé» اسم مفعول است و آیندهٔ نزدیک با مصدر ساخته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.enfance.2.g11",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g11",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’aimais ___ quartier.",
+            "prompt": {
+              "fa": "با صفت اشاره، همان محله‌ای را مشخص کنید که درباره‌اش حرف می‌زنیم.",
+              "fr": "Complétez la phrase (le quartier dont on parle)."
+            },
+            "options": {
+              "a": "cette",
+              "b": "ces",
+              "c": "ce"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’aimais ce quartier.",
+            "feedback": {
+              "fa": "برای اشاره به «quartier» مذکر مفرد با آغاز صامت از «ce» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«cette» برای اسم مؤنث مفرد است.",
+              "b": "«ces» برای اسم جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "demonstratifs"
+        },
+        {
+          "id": "fr.a2.enfance.2.g12",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g12",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’aimais l’odeur du pain chaud plus que tout le reste. → J’aimais ___ l’odeur du pain chaud.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "parfois",
+              "b": "surtout",
+              "c": "dehors"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’aimais surtout l’odeur du pain chaud.",
+            "feedback": {
+              "fa": "«surtout» چیزی را برجسته می‌کند که از بقیه مهم‌تر است."
+            },
+            "distractorFeedback": {
+              "a": "«parfois» بسامد را می‌رساند و اولویت را نشان نمی‌دهد.",
+              "c": "«dehors» مکان را می‌رساند و اولویت را نشان نمی‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbes"
+        },
+        {
+          "id": "fr.a2.enfance.2.g13",
+          "exercise": {
+            "id": "fr.a2.enfance.2.g13",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "L’appartement était grand ? — Non, ___ petit.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "il était",
+              "b": "c’étaient",
+              "c": "ils étaient"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "L’appartement était grand ? — Non, il était petit.",
+            "feedback": {
+              "fa": "برای توصیف «l’appartement» با صفت «petit» ضمیر مفرد «il» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«c’étaient» جمع است و با صفت مفرد «petit» سازگار نیست.",
+              "c": "«ils étaient» فاعل جمع دارد، ولی صحبت از یک آپارتمان است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "c-est-vs-il-est"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 2,
+      "grammarNoteIds": [
+        "imparfait",
+        "negation",
+        "articles",
+        "prepositions-de-lieu",
+        "accord-adjectif",
+        "interrogation",
+        "date-et-heure",
+        "pronoms-cod-coi",
+        "adjectifs-possessifs",
+        "present",
+        "futur",
+        "demonstratifs",
+        "adverbes",
+        "c-est-vs-il-est"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "با گذشتهٔ استمراری می‌توان وضعیت خانه و اطرافش را در گذشته توصیف کرد. در «Non, il était petit.»، اینس می‌گوید آپارتمان کوچک بود. «il y avait» یعنی چیزی در آنجا وجود داشت.",
+          "examplesFr": [
+            "Non, il était petit.",
+            "Mais il y avait des arbres devant l’immeuble."
+          ]
+        },
+        {
+          "noteId": "negation",
+          "tipFa": "برای گفتن اینکه جایی باغچه‌ای نبود، می‌گوییم «il n’y avait pas de jardin». در این جمله، «un jardin» پس از منفی‌شدن به «de jardin» تبدیل می‌شود.",
+          "examplesFr": [
+            "Il y avait un jardin derrière l’immeuble ?",
+            "Il n’y avait pas de jardin."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "maison"
+      ],
+      "cover": "images/a2/unit-4/lessonimg_enfance_2.webp",
+      "study": {
+        "canDoFr": [
+          "Je peux décrire mon ancien logement et mon quartier.",
+          "Je peux dire ce que j’aimais dans ce lieu."
+        ],
+        "goals": [
+          "past-description",
+          "home-neighborhood",
+          "likes-dislikes"
+        ],
+        "reviewOf": [
+          "fr.a2.enfance.1"
+        ],
+        "production": {
+          "promptFr": "Décrivez à un ami le logement et le quartier où vous avez grandi : taille, pièce partagée ou non, et un détail que vous aimiez.",
+          "promptFa": "خانه و محلهٔ کودکی‌تان را توصیف کنید: اندازهٔ خانه، ویژگی اتاق‌ها و چیزی که دوست داشتید.",
+          "sampleAnswer": "Quand j’étais enfant, j’habitais dans un petit appartement près du marché. J’avais ma propre chambre, mais je partageais le balcon avec mon frère. J’aimais les arbres dans la rue.",
+          "checklistFr": [
+            "La description situe clairement le logement dans le passé.",
+            "Deux détails concrets du logement/quartier sont donnés.",
+            "Une préférence personnelle est exprimée."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "enfance2_1",
+            "enfance2_2",
+            "enfance2_4",
+            "enfance2_6",
+            "enfance2_8"
+          ],
+          "promptFr": "Qu’est-ce qu’il y avait devant l’immeuble ?",
+          "options": {
+            "a": "Un jardin.",
+            "b": "Une boulangerie.",
+            "c": "Des arbres."
+          },
+          "correctOptionId": "c"
+        },
+        "readingText": "Quand j’étais petite, nous habitions au-dessus d’une boulangerie. L’école n’était pas loin et j’y allais à pied. Notre appartement était petit et je dormais dans la même chambre que ma sœur. Il n’y avait pas de jardin derrière l’immeuble, mais nous voyions des arbres depuis la fenêtre. Ce que j’aimais le plus, c’était l’odeur du pain chaud quand je sortais le matin."
+      }
+    },
+    {
+      "id": "fr.a2.enfance.3",
+      "targetLanguage": "fr",
+      "titleFr": "Le gâteau du dimanche",
+      "objectiveFr": "Distinguer une habitude et un événement dans un souvenir.",
+      "turns": [
+        {
+          "id": "enfance3_1",
+          "speaker": "Adam",
+          "french": "Cette photo, c’est chez ta grand-mère ?",
+          "persian": "این عکس را در خانهٔ مادربزرگت گرفته‌اند؟"
+        },
+        {
+          "id": "enfance3_2",
+          "speaker": "Maya",
+          "french": "Oui. Le dimanche, on préparait un gâteau ensemble.",
+          "persian": "آره. یکشنبه‌ها با هم کیک درست می‌کردیم."
+        },
+        {
+          "id": "enfance3_3",
+          "speaker": "Adam",
+          "french": "Vous faisiez toujours le même gâteau ?",
+          "persian": "همیشه یک جور کیک درست می‌کردید؟"
+        },
+        {
+          "id": "enfance3_4",
+          "speaker": "Maya",
+          "french": "Oui, on faisait un gâteau au yaourt. Ma grand-mère ajoutait des pommes.",
+          "persian": "آره، کیک ماست درست می‌کردیم. مادربزرگم به آن سیب اضافه می‌کرد."
+        },
+        {
+          "id": "enfance3_5",
+          "speaker": "Adam",
+          "french": "Et sur la photo, pourquoi tu as du chocolat sur les mains ?",
+          "persian": "پس چرا توی عکس روی دست‌هایت شکلات هست؟"
+        },
+        {
+          "id": "enfance3_6",
+          "speaker": "Maya",
+          "french": "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire.",
+          "persian": "آن روز برای تولدش کیک شکلاتی درست کردم.",
+          "image": "images/a2/unit-4/lessonimg_enfance_3_mid.webp"
+        },
+        {
+          "id": "enfance3_7",
+          "speaker": "Adam",
+          "french": "Elle a aimé le gâteau ?",
+          "persian": "از کیک خوشش آمد؟"
+        },
+        {
+          "id": "enfance3_8",
+          "speaker": "Maya",
+          "french": "Oui ! Elle a pris deux parts. J’étais très contente, parce que c’était mon premier gâteau au chocolat.",
+          "persian": "آره! دو تکه برداشت. خیلی خوشحال بودم، چون اولین کیک شکلاتی‌ام بود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "ensemble",
+          "persian": "با هم"
+        },
+        {
+          "french": "un gâteau au yaourt",
+          "persian": "کیک ماست"
+        },
+        {
+          "french": "ajouter",
+          "persian": "اضافه کردن"
+        },
+        {
+          "french": "ce jour-là",
+          "persian": "آن روز"
+        },
+        {
+          "french": "un anniversaire",
+          "persian": "تولد"
+        },
+        {
+          "french": "une part de gâteau",
+          "persian": "یک تکه کیک"
+        }
+      ],
+      "usageNoteFa": "اگر می‌خواهید در میان عادت‌های گذشته از یک روز خاص حرف بزنید، می‌توانید از «ce jour-là» به معنی «آن روز» استفاده کنید.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.3.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, on faisait un gâteau au yaourt.",
+            "prompt": {
+              "fa": "مایا و مادربزرگش معمولاً چه کیکی درست می‌کردند؟",
+              "fr": "Quel gâteau Maya et sa grand-mère faisaient-elles d’habitude ?"
+            },
+            "options": {
+              "o1": "Un gâteau au chocolat",
+              "o2": "Un gâteau au citron",
+              "o3": "Un gâteau au yaourt"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "un gâteau au yaourt",
+            "feedback": {
+              "fa": "یکشنبه‌ها کیک ماست درست می‌کردند."
+            },
+            "distractorFeedback": {
+              "o1": "مایا کیک شکلاتی را برای تولد مادربزرگش درست کرد.",
+              "o2": "«Au yaourt» یعنی با ماست."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui ! Elle a pris deux parts.",
+            "prompt": {
+              "fa": "مادربزرگ چند تکه از کیک برداشت؟",
+              "fr": "Combien de parts la grand-mère a-t-elle prises ?"
+            },
+            "options": {
+              "o1": "Deux parts",
+              "o2": "Trois parts",
+              "o3": "Quatre parts"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "deux parts",
+            "feedback": {
+              "fa": "مادربزرگ دو تکه کیک برداشت."
+            },
+            "distractorFeedback": {
+              "o2": "«Deux» یعنی دو.",
+              "o3": "برای چهار می‌گوییم «quatre»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.3.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.3.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Ce jour-là, ___ un gâteau au chocolat pour son anniversaire.",
+            "prompt": {
+              "fa": "برای گفتن اینکه مایا در آن روز خاص چه کرد، فعل را در زمان گذشتهٔ مرکب بگذارید.",
+              "fr": "Choisissez le verbe au passé composé pour raconter ce que Maya a fait ce jour-là."
+            },
+            "options": {
+              "o1": "je faisais",
+              "o2": "j’ai fait",
+              "o3": "je vais faire"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "___ un gâteau",
+            "feedback": {
+              "fa": "در «j’ai fait»، «ai» صورت زمان حالِ فعل کمکی «avoir» است و «fait» اسم مفعولِ «faire» است."
+            },
+            "distractorFeedback": {
+              "o1": "«Je faisais» زمان گذشتهٔ استمراری است و می‌تواند کاری را توصیف کند که در جریان بود.",
+              "o3": "«Je vais faire» آیندهٔ نزدیک است و به کاری اشاره می‌کند که هنوز انجام نشده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passe-compose"
+        },
+        {
+          "id": "fr.a2.enfance.3.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.3.q4",
+            "sentence": "Ma grand-mère ajoutait des pommes.",
+            "tokens": [
+              "pommes.",
+              "des",
+              "grand-mère",
+              "Ma",
+              "ajoutait"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها جملهٔ «مادربزرگم سیب اضافه می‌کرد» را بسازید.",
+              "fr": "Remettez les mots dans l’ordre pour former une phrase du dialogue."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.3.g1",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Le dimanche, on ___ un gâteau ensemble.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ استمراریِ فعل « préparer » کامل کنید.",
+              "fr": "Complétez la phrase (imparfait de « préparer »)."
+            },
+            "options": {
+              "a": "prépare",
+              "b": "préparera",
+              "c": "préparait"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Le dimanche, on préparait un gâteau ensemble.",
+            "feedback": {
+              "fa": "«préparait» صورت گذشتهٔ استمراریِ «préparer» با «on» است."
+            },
+            "distractorFeedback": {
+              "a": "«prépare» صورت زمان حال است.",
+              "b": "«préparera» صورت آیندهٔ ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imparfait"
+        },
+        {
+          "id": "fr.a2.enfance.3.g2",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tous les dimanches, on préparait un gâteau. → ___ dimanche, on préparait un gâteau.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Au",
+              "b": "Le",
+              "c": "En"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Le dimanche, on préparait un gâteau.",
+            "feedback": {
+              "fa": "«le» پیش از روز هفته نشان می‌دهد کار هر هفته تکرار می‌شد."
+            },
+            "distractorFeedback": {
+              "a": "«au» برای بیان عادت در یک روز هفته به کار نمی‌رود.",
+              "c": "«en» پیش از نام روز هفته برای عادت نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a2.enfance.3.g3",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "___ photo, c’est chez ta grand-mère ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Cette",
+              "b": "Ce",
+              "c": "Ces"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Cette photo, c’est chez ta grand-mère ?",
+            "feedback": {
+              "fa": "«cette» برای اشاره به «photo» مؤنث مفرد به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "b": "«ce» برای اسم مذکر مفرد با آغاز صامت است.",
+              "c": "«ces» برای اسم جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "demonstratifs"
+        },
+        {
+          "id": "fr.a2.enfance.3.g4",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g4",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "On ___ un gâteau au yaourt.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ استمراریِ فعل « faire » کامل کنید.",
+              "fr": "Complétez la phrase (imparfait de « faire »)."
+            },
+            "options": {
+              "a": "faisaient",
+              "b": "faisions",
+              "c": "faisait"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "On faisait un gâteau au yaourt.",
+            "feedback": {
+              "fa": "با «on» فعل به صورت سوم‌شخص مفرد «faisait» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«faisaient» برای فاعل سوم‌شخص جمع است.",
+              "b": "«faisions» برای فاعل «nous» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronom-on"
+        },
+        {
+          "id": "fr.a2.enfance.3.g5",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Pourquoi tu as ___ chocolat sur les mains ?",
+            "prompt": {
+              "fa": "مقدار نامشخصی از این ماده را بیان کنید.",
+              "fr": "Complétez la phrase (une quantité, sans préciser laquelle)."
+            },
+            "options": {
+              "a": "de la",
+              "b": "du",
+              "c": "de l’"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Pourquoi tu as du chocolat sur les mains ?",
+            "feedback": {
+              "fa": "«du» حرف تعریف جزئیِ «chocolat» مذکر با آغاز صامت است."
+            },
+            "distractorFeedback": {
+              "a": "«de la» برای اسم مؤنث با آغاز صامت است.",
+              "c": "«de l’» پیش از مصوت یا «h» بی‌صدا می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a2.enfance.3.g6",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g6",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai fait mon premier gâteau avec ___ grand-mère.",
+            "prompt": {
+              "fa": "جای خالی را با صفت ملکیِ «مال من» کامل کنید.",
+              "fr": "Complétez la phrase (la mienne)."
+            },
+            "options": {
+              "a": "ma",
+              "b": "mon",
+              "c": "mes"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "J’ai fait mon premier gâteau avec ma grand-mère.",
+            "feedback": {
+              "fa": "«ma» برای مالک «je» و اسم مؤنث مفرد «grand-mère» است."
+            },
+            "distractorFeedback": {
+              "b": "«mon» پیش از «grand-mère» مؤنث با آغاز صامت نمی‌آید.",
+              "c": "«mes» برای اسم جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a2.enfance.3.g7",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g7",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’ai du chocolat sur les mains parce que j’ai fait un gâteau. ___ tu as du chocolat sur les mains ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Où",
+              "b": "Quand",
+              "c": "Pourquoi"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’ai du chocolat sur les mains parce que j’ai fait un gâteau. Pourquoi tu as du chocolat sur les mains ?",
+            "feedback": {
+              "fa": "«Pourquoi» علت را می‌پرسد و پاسخ می‌تواند با «parce que» شروع شود."
+            },
+            "distractorFeedback": {
+              "a": "«Où» مکان را می‌پرسد.",
+              "b": "«Quand» زمان را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.enfance.3.g8",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g8",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Dimanche prochain, je vais ___ un gâteau.",
+            "prompt": {
+              "fa": "جمله را با آیندهٔ نزدیک کامل کنید.",
+              "fr": "Complétez la phrase (futur proche)."
+            },
+            "options": {
+              "a": "fais",
+              "b": "faire",
+              "c": "fait"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Dimanche prochain, je vais faire un gâteau.",
+            "feedback": {
+              "fa": "بعد از «vais» در آیندهٔ نزدیک مصدر «faire» می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "«fais» صورت صرف‌شدهٔ زمان حال است.",
+              "c": "«fait» اسم مفعول است و در آیندهٔ نزدیک به مصدر نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "futur"
+        },
+        {
+          "id": "fr.a2.enfance.3.g9",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g9",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu parles à ta sœur. ___ as du chocolat sur les mains !",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Tu",
+              "b": "Vous",
+              "c": "Elles"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu parles à ta sœur. Tu as du chocolat sur les mains !",
+            "feedback": {
+              "fa": "برای خطاب خودمانیِ مفرد «tu» با «as» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«vous» برای مخاطب جمع یا خطاب محترمانه است و با «avez» می‌آید.",
+              "c": "«elles» برای صحبت دربارهٔ چند نفر است و با «ont» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "tu-vs-vous"
+        },
+        {
+          "id": "fr.a2.enfance.3.g10",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g10",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Chaque dimanche, sans exception, on faisait le même gâteau. → On faisait ___ le même gâteau.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "parfois",
+              "b": "jamais",
+              "c": "toujours"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "On faisait toujours le même gâteau.",
+            "feedback": {
+              "fa": "«toujours» تکرار بدون استثنا را می‌رساند."
+            },
+            "distractorFeedback": {
+              "a": "«parfois» یعنی فقط بعضی وقت‌ها.",
+              "b": "«jamais» با ساخت منفی یعنی هیچ‌وقت."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "deja-encore-toujours"
+        },
+        {
+          "id": "fr.a2.enfance.3.g11",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g11",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Écrivez le nombre en lettres. Elle a pris 2 parts. → Elle a pris ___ parts.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "douze",
+              "b": "deux",
+              "c": "dix"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Elle a pris deux parts.",
+            "feedback": {
+              "fa": "عدد ۲ به حروف «deux» نوشته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«douze» به معنای ۱۲ است.",
+              "c": "«dix» به معنای ۱۰ است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "nombres"
+        },
+        {
+          "id": "fr.a2.enfance.3.g12",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g12",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Cette photo a été prise à la maison de ta grand-mère. → C’est ___ ta grand-mère.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "chez",
+              "b": "au",
+              "c": "en"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "C’est chez ta grand-mère.",
+            "feedback": {
+              "fa": "برای گفتن «در خانهٔ کسی» از «chez» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "«au» ترکیب «à» و «le» است و پیش از «ta grand-mère» نمی‌آید.",
+              "c": "«en» برای حضور در خانهٔ شخص به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a2.enfance.3.g13",
+          "exercise": {
+            "id": "fr.a2.enfance.3.g13",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’étais ___ contente. Choisissez le mot qui renforce « contente ».",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "hier",
+              "b": "ensemble",
+              "c": "très"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’étais très contente. Choisissez le mot qui renforce « contente ».",
+            "feedback": {
+              "fa": "«très» شدت صفت «contente» را بیشتر می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "«hier» زمان را نشان می‌دهد و شدت صفت را تغییر نمی‌دهد.",
+              "b": "«ensemble» انجام کار با هم را می‌رساند و شدت صفت را بیشتر نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbes"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 3,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "date-et-heure",
+        "demonstratifs",
+        "pronom-on",
+        "articles",
+        "adjectifs-possessifs",
+        "interrogation",
+        "futur",
+        "tu-vs-vous",
+        "deja-encore-toujours",
+        "nombres",
+        "prepositions-de-lieu",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "برای بیان کاری که یکشنبه‌ها تکرار می‌شد، از گذشتهٔ استمراری استفاده می‌کنیم. «On préparait» در اینجا یعنی «درست می‌کردیم».",
+          "examplesFr": [
+            "Le dimanche, on préparait un gâteau ensemble."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "مایا برای گفتن اینکه آن روز خاص چه کرد، از گذشتهٔ مرکب («passé composé») استفاده می‌کند. «J’ai fait» یعنی «درست کردم».",
+          "examplesFr": [
+            "Ce jour-là, j’ai fait un gâteau au chocolat pour son anniversaire."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "cuisine"
+      ],
+      "cover": "images/a2/unit-4/lessonimg_enfance_3.webp",
+      "study": {
+        "canDoFr": [
+          "Je peux distinguer une habitude familiale d’un événement particulier.",
+          "Je peux raconter la réaction à un événement passé."
+        ],
+        "goals": [
+          "habit-vs-event",
+          "memory-narrative",
+          "reaction"
+        ],
+        "reviewOf": [
+          "fr.a2.enfance.1",
+          "fr.a2.enfance.2"
+        ],
+        "production": {
+          "promptFr": "Envoyez à votre famille une légende pour une vieille photo de fête : décrivez une habitude familiale et expliquez ce qui s’est passé ce jour-là, puis la réaction de quelqu’un.",
+          "promptFa": "برای عکس جشن خانوادگی شرح بنویسید: عادت همیشگی را توضیح دهید، رویداد ویژهٔ آن روز و واکنش دیگران را بگویید.",
+          "sampleAnswer": "Le dimanche, mon père préparait toujours une soupe avec nous. Mais ce jour-là, pour mon anniversaire, ma sœur a fait un grand gâteau au citron. Tout le monde a repris une part !",
+          "checklistFr": [
+            "Une action habituelle est distinguée de l’événement particulier.",
+            "Le jour exceptionnel est identifié par un détail.",
+            "La réaction d’une personne ou du groupe est donnée."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "enfance3_2",
+            "enfance3_4",
+            "enfance3_6",
+            "enfance3_8"
+          ],
+          "promptFr": "Qu’a préparé la famille habituellement le dimanche ?",
+          "options": {
+            "a": "Un gâteau au yaourt.",
+            "b": "Un gâteau au chocolat.",
+            "c": "Une tarte aux pommes."
+          },
+          "correctOptionId": "a"
+        },
+        "readingText": "Le dimanche, je faisais souvent un gâteau avec ma grand-mère. Nous préparions toujours un gâteau au yaourt et elle y ajoutait des pommes. Le jour de son anniversaire, j’ai voulu faire quelque chose de différent. J’ai préparé un gâteau au chocolat. Sur la photo de ce jour-là, j’ai du chocolat sur les mains. Ma grand-mère a aimé le gâteau : elle en a pris deux parts."
+      }
+    },
+    {
+      "id": "fr.a2.enfance.4",
+      "targetLanguage": "fr",
+      "titleFr": "Une chute à vélo",
+      "objectiveFr": "Décrire ce qu’on faisait quand un événement est arrivé.",
+      "turns": [
+        {
+          "id": "enfance4_1",
+          "speaker": "Noé",
+          "french": "Tu te souviens de ton premier vélo ?",
+          "persian": "اولین دوچرخه‌ات یادت هست؟"
+        },
+        {
+          "id": "enfance4_2",
+          "speaker": "Zoé",
+          "french": "Oui, il était bleu. Je faisais du vélo presque tous les jours.",
+          "persian": "آره، آبی بود. تقریباً هر روز دوچرخه‌سواری می‌کردم."
+        },
+        {
+          "id": "enfance4_3",
+          "speaker": "Noé",
+          "french": "Même quand il pleuvait ?",
+          "persian": "حتی وقتی باران می‌بارید؟"
+        },
+        {
+          "id": "enfance4_4",
+          "speaker": "Zoé",
+          "french": "Parfois, oui. Un jour, je roulais sous la pluie quand je suis tombée.",
+          "persian": "بعضی وقت‌ها، آره. یک روز داشتم زیر باران رکاب می‌زدم که افتادم.",
+          "image": "images/a2/unit-4/lessonimg_enfance_4_mid.webp"
+        },
+        {
+          "id": "enfance4_5",
+          "speaker": "Noé",
+          "french": "Tu as eu mal ?",
+          "persian": "دردت گرفت؟"
+        },
+        {
+          "id": "enfance4_6",
+          "speaker": "Zoé",
+          "french": "Oui, un peu. J’avais mal au genou.",
+          "persian": "آره، کمی. زانویم درد می‌کرد."
+        },
+        {
+          "id": "enfance4_7",
+          "speaker": "Noé",
+          "french": "Tu es rentrée à vélo ?",
+          "persian": "با دوچرخه به خانه برگشتی؟"
+        },
+        {
+          "id": "enfance4_8",
+          "speaker": "Zoé",
+          "french": "Non, mon père est venu me chercher en voiture. Nous avons mis le vélo dans le coffre avant de repartir.",
+          "persian": "نه، پدرم با ماشین آمد دنبالم. قبل از راه افتادن دوچرخه را در صندوق عقب گذاشتیم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "se souvenir de",
+          "persian": "به یاد داشتن"
+        },
+        {
+          "french": "faire du vélo",
+          "persian": "دوچرخه‌سواری کردن"
+        },
+        {
+          "french": "presque tous les jours",
+          "persian": "تقریباً هر روز"
+        },
+        {
+          "french": "sous la pluie",
+          "persian": "زیر باران"
+        },
+        {
+          "french": "avoir mal au genou",
+          "persian": "زانو درد داشتن"
+        },
+        {
+          "french": "venir chercher quelqu’un",
+          "persian": "دنبال کسی آمدن"
+        }
+      ],
+      "usageNoteFa": "برای تعریف یک خاطره، می‌توانید اول با «un jour» به یک روز خاص اشاره کنید، بعد بگویید مشغول چه کاری بودید و چه اتفاقی افتاد.",
+      "questions": [
+        {
+          "id": "fr.a2.enfance.4.q1",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q1",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Oui, il était bleu.",
+            "prompt": {
+              "fa": "اولین دوچرخهٔ زوئه چه رنگی بود؟",
+              "fr": "De quelle couleur était le premier vélo de Zoé ?"
+            },
+            "options": {
+              "o1": "Vert",
+              "o2": "Bleu",
+              "o3": "Rouge"
+            },
+            "acceptedOptionIds": [
+              "o2"
+            ],
+            "evidence": "il était bleu",
+            "feedback": {
+              "fa": "«Bleu» یعنی آبی. دوچرخهٔ زوئه آبی بود."
+            },
+            "distractorFeedback": {
+              "o1": "برای سبز می‌گوییم «vert».",
+              "o3": "برای قرمز می‌گوییم «rouge»."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q2",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q2",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک گفت‌وگو"
+            },
+            "stimulus": "Non, mon père est venu me chercher en voiture.",
+            "prompt": {
+              "fa": "پدر زوئه با چه وسیله‌ای دنبالش آمد؟",
+              "fr": "Comment le père de Zoé est-il venu la chercher ?"
+            },
+            "options": {
+              "o1": "À vélo",
+              "o2": "À moto",
+              "o3": "En voiture"
+            },
+            "acceptedOptionIds": [
+              "o3"
+            ],
+            "evidence": "en voiture",
+            "feedback": {
+              "fa": "زوئه می‌گوید پدرش با ماشین آمد دنبالش."
+            },
+            "distractorFeedback": {
+              "o1": "«À vélo» یعنی با دوچرخه. زوئه در جواب از ماشین حرف می‌زند.",
+              "o2": "«En voiture» یعنی با ماشین."
+            }
+          }
+        },
+        {
+          "id": "fr.a2.enfance.4.q3",
+          "exercise": {
+            "id": "fr.a2.enfance.4.q3",
+            "revision": 2,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تکمیل جمله"
+            },
+            "stimulus": "Un jour, ___ sous la pluie quand je suis tombée.",
+            "prompt": {
+              "fa": "برای کاری که هنگام زمین خوردن در جریان بود، فعل را در زمان گذشتهٔ استمراری بگذارید.",
+              "fr": "Choisissez le verbe à l’imparfait pour l’action en cours au moment de la chute."
+            },
+            "options": {
+              "o1": "je roulais",
+              "o2": "je roule",
+              "o3": "j’ai roulé"
+            },
+            "acceptedOptionIds": [
+              "o1"
+            ],
+            "evidence": "___ sous la pluie",
+            "feedback": {
+              "fa": "«Roulais» صورت گذشتهٔ استمراریِ «rouler» با «je» است."
+            },
+            "distractorFeedback": {
+              "o2": "«Je roule» زمان حال است و نمی‌گوید آن موقع مشغول چه کاری بود.",
+              "o3": "«J’ai roulé» زمان گذشتهٔ مرکب است. اینجا زوئه می‌گوید موقع افتادن مشغول چه کاری بود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imparfait"
+        },
+        {
+          "id": "fr.a2.enfance.4.q4",
+          "reorder": {
+            "id": "fr.a2.enfance.4.q4",
+            "sentence": "Tu es rentrée à vélo ?",
+            "tokens": [
+              "rentrée",
+              "vélo",
+              "es",
+              "?",
+              "à",
+              "Tu"
+            ],
+            "prompt": {
+              "fa": "با واژه‌ها پرسش «با دوچرخه به خانه برگشتی؟» را بسازید. از فاعل شروع کنید.",
+              "fr": "Reconstituez la question sur le retour à vélo. Commencez par le sujet."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "fr.a2.enfance.4.g1",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je roulais sous la pluie quand je ___ tombée.",
+            "prompt": {
+              "fa": "جمله را با گذشتهٔ مرکب کامل کنید.",
+              "fr": "Complétez la phrase (passé composé)."
+            },
+            "options": {
+              "a": "ai",
+              "b": "suis",
+              "c": "es"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je roulais sous la pluie quand je suis tombée.",
+            "feedback": {
+              "fa": "«tomber» در گذشتهٔ مرکب با «être» می‌آید و صورت آن برای «je» «suis» است."
+            },
+            "distractorFeedback": {
+              "a": "«ai» از «avoir» است، ولی «tomber» با «être» می‌آید.",
+              "c": "«es» صورت «être» برای «tu» است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "passe-compose"
+        },
+        {
+          "id": "fr.a2.enfance.4.g2",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu te souviens de ___ premier vélo ?",
+            "prompt": {
+              "fa": "جای خالی را با صفت ملکیِ «مال تو» کامل کنید.",
+              "fr": "Complétez la phrase (le tien)."
+            },
+            "options": {
+              "a": "ton",
+              "b": "ta",
+              "c": "tes"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu te souviens de ton premier vélo ?",
+            "feedback": {
+              "fa": "«ton» برای مالک «tu» و اسم مذکر مفرد «vélo» است."
+            },
+            "distractorFeedback": {
+              "b": "«ta» برای اسم مؤنث مفرد با آغاز صامت است.",
+              "c": "«tes» برای اسم جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adjectifs-possessifs"
+        },
+        {
+          "id": "fr.a2.enfance.4.g3",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Mon premier vélo était ___.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "bleue",
+              "b": "bleus",
+              "c": "bleu"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Mon premier vélo était bleu.",
+            "feedback": {
+              "fa": "«bleu» با «vélo» مذکر مفرد هماهنگ است."
+            },
+            "distractorFeedback": {
+              "a": "«bleue» صورت مؤنث مفرد است.",
+              "b": "«bleus» صورت مذکر جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "accord-adjectif"
+        },
+        {
+          "id": "fr.a2.enfance.4.g4",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g4",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "J’avais mal au genou. ___ avais-tu mal ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Quand",
+              "b": "Où",
+              "c": "Pourquoi"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’avais mal au genou. Où avais-tu mal ?",
+            "feedback": {
+              "fa": "«Où» محل درد را می‌پرسد."
+            },
+            "distractorFeedback": {
+              "a": "«Quand» زمان درد را می‌پرسد.",
+              "c": "«Pourquoi» علت درد را می‌پرسد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "interrogation"
+        },
+        {
+          "id": "fr.a2.enfance.4.g5",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g5",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Tu ___ souviens de ton premier vélo ?",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "te",
+              "b": "me",
+              "c": "se"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Tu te souviens de ton premier vélo ?",
+            "feedback": {
+              "fa": "در فعل ضمیری «se souvenir» با فاعل «tu» ضمیر «te» می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "«me» با فاعل «je» می‌آید.",
+              "c": "«se» با فاعل سوم‌شخص می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "verbes-pronominaux"
+        },
+        {
+          "id": "fr.a2.enfance.4.g6",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g6",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Nous avons mis le vélo dans le coffre. → Nous ___ avons mis dans le coffre.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "lui",
+              "b": "y",
+              "c": "l’"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Nous l’avons mis dans le coffre.",
+            "feedback": {
+              "fa": "پیش از «avons»، ضمیر مستقیم «le» به «l’» تبدیل می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«lui» ضمیر مفعول غیرمستقیم است و جای «le vélo» نمی‌آید.",
+              "b": "«y» می‌تواند جای مکان را بگیرد و جای مفعول مستقیم «le vélo» نمی‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "pronoms-cod-coi"
+        },
+        {
+          "id": "fr.a2.enfance.4.g7",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g7",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je faisais ___ vélo presque tous les jours.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "de la",
+              "b": "du",
+              "c": "des"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Je faisais du vélo presque tous les jours.",
+            "feedback": {
+              "fa": "برای نام بردن از فعالیت می‌گوییم «faire du vélo» چون «vélo» مذکر مفرد است."
+            },
+            "distractorFeedback": {
+              "a": "«de la» با اسم مؤنث مفرد می‌آید.",
+              "c": "«des» برای اسم جمع است و «vélo» اینجا مفرد است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "articles"
+        },
+        {
+          "id": "fr.a2.enfance.4.g8",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g8",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Le vélo est à l’intérieur du coffre. → Le vélo est ___ le coffre.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "dans",
+              "b": "sur",
+              "c": "devant"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Le vélo est dans le coffre.",
+            "feedback": {
+              "fa": "«dans» یعنی دوچرخه داخل صندوق است."
+            },
+            "distractorFeedback": {
+              "b": "«sur» جای چیزی را روی سطح نشان می‌دهد.",
+              "c": "«devant» یعنی چیزی جلوی صندوق است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-de-lieu"
+        },
+        {
+          "id": "fr.a2.enfance.4.g9",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g9",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Nous avons d’abord mis le vélo dans le coffre, puis nous sommes repartis. → Nous avons mis le vélo dans le coffre ___ repartir.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "après de",
+              "b": "depuis",
+              "c": "avant de"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Nous avons mis le vélo dans le coffre avant de repartir.",
+            "feedback": {
+              "fa": "«avant de» پیش از مصدر می‌آید و کارِ زودتر را مشخص می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "برای پس از کاری در این ساخت «après de» نمی‌گوییم و اینجا گذاشتن دوچرخه زودتر اتفاق افتاده است.",
+              "b": "«depuis» آغاز زمانِ ادامه‌دار را نشان می‌دهد و اینجا ترتیب دو کار مطرح است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.a2.enfance.4.g10",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g10",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Écrivez le nombre en lettres. J’avais 1 vélo. → J’avais ___ vélo.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "onze",
+              "b": "un",
+              "c": "deux"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "J’avais un vélo.",
+            "feedback": {
+              "fa": "عدد ۱ پیش از اسم مذکر «un» نوشته می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "«onze» عدد ۱۱ را نشان می‌دهد.",
+              "c": "«deux» عدد ۲ را نشان می‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "nombres"
+        },
+        {
+          "id": "fr.a2.enfance.4.g11",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g11",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Aujourd’hui, je ___ du vélo.",
+            "prompt": {
+              "fa": "جمله را با زمان حالِ فعل « faire » کامل کنید.",
+              "fr": "Complétez la phrase (présent de « faire »)."
+            },
+            "options": {
+              "a": "fais",
+              "b": "faisais",
+              "c": "ferai"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Aujourd’hui, je fais du vélo.",
+            "feedback": {
+              "fa": "«fais» صورت زمان حالِ «faire» با «je» است."
+            },
+            "distractorFeedback": {
+              "b": "«faisais» صورت گذشتهٔ استمراری است.",
+              "c": "«ferai» صورت آیندهٔ ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present"
+        },
+        {
+          "id": "fr.a2.enfance.4.g12",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g12",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Je faisais du vélo presque ___ les jours.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "tout",
+              "b": "toutes",
+              "c": "tous"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Je faisais du vélo presque tous les jours.",
+            "feedback": {
+              "fa": "«tous» با «les jours» مذکر جمع هماهنگ است."
+            },
+            "distractorFeedback": {
+              "a": "«tout» صورت مذکر مفرد است.",
+              "b": "«toutes» صورت مؤنث جمع است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "tout"
+        },
+        {
+          "id": "fr.a2.enfance.4.g13",
+          "exercise": {
+            "id": "fr.a2.enfance.4.g13",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "تمرین دستور زبان"
+            },
+            "stimulus": "Il m’arrivait de rouler sous la pluie. → ___, je roulais sous la pluie.",
+            "prompt": {
+              "fa": "جای خالی را کامل کنید.",
+              "fr": "Complétez la phrase."
+            },
+            "options": {
+              "a": "Presque",
+              "b": "Parfois",
+              "c": "Très"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Parfois, je roulais sous la pluie.",
+            "feedback": {
+              "fa": "«parfois» نشان می‌دهد کاری بعضی وقت‌ها انجام می‌شد."
+            },
+            "distractorFeedback": {
+              "a": "«presque» یعنی تقریباً و به‌تنهایی بسامدِ «گاهی» را نمی‌رساند.",
+              "c": "«très» شدت را نشان می‌دهد و قید بسامد نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "adverbes"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A2",
+      "unitId": "fr.a2.u4",
+      "order": 4,
+      "grammarNoteIds": [
+        "imparfait",
+        "passe-compose",
+        "adjectifs-possessifs",
+        "accord-adjectif",
+        "interrogation",
+        "verbes-pronominaux",
+        "pronoms-cod-coi",
+        "articles",
+        "prepositions-de-lieu",
+        "date-et-heure",
+        "nombres",
+        "present",
+        "tout",
+        "adverbes"
+      ],
+      "grammarTips": [
+        {
+          "noteId": "imparfait",
+          "tipFa": "«Je roulais» در گذشتهٔ استمراری است و می‌گوید زوئه آن موقع داشت رکاب می‌زد. «Je suis tombée» در گذشتهٔ مرکب است و اتفاقی را بیان می‌کند که همان موقع افتاد.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        },
+        {
+          "noteId": "passe-compose",
+          "tipFa": "گذشتهٔ مرکبِ «tomber» با فعل کمکی «être» ساخته می‌شود. چون فاعلِ جمله زوئه است، اسم مفعول به شکل مؤنث «tombée» می‌آید.",
+          "examplesFr": [
+            "Un jour, je roulais sous la pluie quand je suis tombée."
+          ]
+        }
+      ],
+      "resourceTags": [
+        "imparfait",
+        "passe-compose"
+      ],
+      "cover": "images/a2/unit-4/lessonimg_enfance_4.webp",
+      "study": {
+        "canDoFr": [
+          "Je peux décrire ce qui était en cours quand un événement est arrivé.",
+          "Je peux raconter la conséquence d’un incident passé."
+        ],
+        "goals": [
+          "background-interruption",
+          "childhood-memory",
+          "event-outcome"
+        ],
+        "reviewOf": [
+          "fr.a2.enfance.1",
+          "fr.a2.enfance.2",
+          "fr.a2.enfance.3"
+        ],
+        "production": {
+          "promptFr": "Racontez dans un message un petit accident ou une surprise de votre enfance. Décrivez ce que vous étiez en train de faire, l’événement qui a interrompu l’action et la suite.",
+          "promptFa": "خاطره‌ای از حادثه یا غافلگیری کودکی بنویسید: مشغول چه بودید، چه رخ داد و بعد چه شد.",
+          "sampleAnswer": "Quand j’étais petite, je rentrais souvent à vélo. Un jour, je roulais près de l’école quand un pneu a crevé. Mon voisin m’a aidée et mon père est venu chercher le vélo.",
+          "checklistFr": [
+            "Le contexte habituel ou en cours est décrit.",
+            "L’événement ponctuel est raconté distinctement.",
+            "La conséquence ou l’aide reçue est indiquée."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "enfance4_2",
+            "enfance4_4",
+            "enfance4_6",
+            "enfance4_8"
+          ],
+          "promptFr": "Qui est venu chercher Zoé ?",
+          "options": {
+            "a": "Sa grand-mère.",
+            "b": "Son père.",
+            "c": "Son frère."
+          },
+          "correctOptionId": "b"
+        },
+        "readingText": "Mon premier vélo était bleu. Quand j’étais petite, je l’utilisais presque tous les jours. Parfois, je sortais même quand il pleuvait. Un jour, je suis tombée sur le chemin. J’avais un peu mal au genou et je n’ai pas voulu continuer à rouler. Mon père est venu me chercher en voiture. Nous avons mis le vélo dans le coffre et nous sommes rentrés ensemble."
+      }
+    }
+  ]
+}

@@ -21,8 +21,8 @@
             },
             "stimulus": "Jay: Hello! How are you?",
             "prompt": {
-              "fr": "What can you say?",
-              "fa": "چه می‌توانید بگویید؟"
+              "fr": "Jay asks how you are. How can you answer?",
+              "fa": "جِی حالتان را می‌پرسد. چه جوابی می‌دهید؟"
             },
             "options": {
               "a": "I am from Canada.",
@@ -57,7 +57,7 @@
             },
             "stimulus": "Name: Ava\nCountry: Canada\nAge: 9\n\nName: Leo\nCountry: United States\nAge: 10",
             "prompt": {
-              "fr": "What can Ava say?",
+              "fr": "Which introduction matches Ava’s card?",
               "fa": "کدام معرفی با کارت آوا جور است؟"
             },
             "options": {
@@ -70,7 +70,7 @@
             ],
             "evidence": "Name: Ava\nCountry: Canada\nAge: 9",
             "feedback": {
-              "fa": "نام آوا، کشور کانادا و سن نه سال هر سه با کارت آوا جور هستند."
+              "fa": "هر سه مورد با کارت آوا جور است: نامش آواست، اهل کاناداست و نه سال دارد."
             },
             "distractorFeedback": {
               "b": "نام آوا درست است، اما کشور و سن در این معرفی از کارت لئو آمده‌اند.",
@@ -102,7 +102,7 @@
             },
             "stimulus": "Ruby: I am Ruby. Ben is my brother. Eva is my sister. This is a photo of Eva.",
             "prompt": {
-              "fr": "Who is this, Ruby?",
+              "fr": "What can Ruby say about the person in the photo?",
               "fa": "روبی دربارهٔ فردی که در عکس است چه می‌تواند بگوید؟"
             },
             "options": {
@@ -138,7 +138,7 @@
             },
             "stimulus": "Kim: That bag is on the chair.\nJay: This is my book.",
             "prompt": {
-              "fr": "What can you ask?",
+              "fr": "Which question asks who owns the bag on the chair?",
               "fa": "می‌خواهید بدانید کیف روی صندلی مال چه کسی است. چه می‌پرسید؟"
             },
             "options": {
@@ -200,7 +200,7 @@
             },
             "distractorFeedback": {
               "a": "در جملهٔ الکس کلمه‌های coffee و cookie آمده‌اند. او چای و ساندویچ سفارش نمی‌دهد.",
-              "c": "الکس کلوچه می‌خواهد، نه کیک."
+              "c": "الکس همراه قهوه یک «cookie» سفارش می‌دهد؛ «cake» واژهٔ کیک است."
             }
           },
           "skill": "comprehension"
@@ -235,8 +235,8 @@
               "fa": "فروشنده می‌گوید قیمت سفارش شش دلار است."
             },
             "distractorFeedback": {
-              "a": "گارسون مبلغ چهار دلار را نمی‌گوید.",
-              "c": "گارسون مبلغ هشت دلار را نمی‌گوید."
+              "a": "میا ده دلار می‌دهد و سفارش شش دلار است؛ چهار دلار باقی‌ماندهٔ پول است.",
+              "c": "فروشنده برای قیمت سفارش می‌گوید «six dollars»؛ «eight» یعنی هشت."
             }
           },
           "skill": "comprehension"
@@ -281,7 +281,7 @@
             },
             "distractorFeedback": {
               "c": "نورا می‌گوید ساعت شش بیدار می‌شود.",
-              "a": "نورا گاهی در پارک چای می‌نوشد؛ این کار را معمولاً انجام نمی‌دهد."
+              "a": "نورا برای چای‌نوشیدن از «sometimes» به معنی «گاهی» استفاده می‌کند؛ برای پیاده رفتن به پارک می‌گوید «usually»."
             }
           },
           "skill": "comprehension"
@@ -356,7 +356,7 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "Let's meet at nine in the morning.",
+            "evidence": "Are you free on Sunday?\nJay: Yes. Let's meet at nine in the morning.",
             "feedback": {
               "fa": "آن‌ها یکشنبه ساعت نه صبح قرار می‌گذارند."
             },
@@ -426,13 +426,13 @@
             },
             "stimulus": "Mia: We have some bread and eggs at home.\nNoah: I like eggs. I do not like bread.",
             "prompt": {
-              "fr": "What can Noah say about breakfast?",
-              "fa": "نوآ دربارهٔ صبحانه چه می‌تواند بگوید؟"
+              "fr": "What does Noah say he likes?",
+              "fa": "نوآ می‌گوید چه چیزی را دوست دارد؟"
             },
             "options": {
-              "a": "I like eggs.",
-              "b": "I like bread.",
-              "c": "I like milk."
+              "a": "Eggs",
+              "b": "Bread",
+              "c": "Milk"
             },
             "acceptedOptionIds": [
               "a"
@@ -507,8 +507,8 @@
             },
             "stimulus": "At a market:\nMia: How much are these oranges?\nJay: They are four dollars.\nMia: And this pear?\nJay: It is one dollar.",
             "prompt": {
-              "fr": "What can Mia say about the oranges?",
-              "fa": "میا دربارهٔ پرتقال‌ها چه می‌تواند بگوید؟"
+              "fr": "Which sentence does Jay use to give the price of the oranges?",
+              "fa": "جِی برای گفتن قیمت پرتقال‌ها کدام جمله را به کار می‌برد؟"
             },
             "options": {
               "a": "They are one dollar.",
@@ -524,7 +524,7 @@
             },
             "distractorFeedback": {
               "a": "یک دلار قیمت گلابی است، نه پرتقال‌ها.",
-              "c": "پرتقال‌ها جمع هستند؛ متن می‌گوید «They are four dollars»."
+              "c": "جِی برای اشاره به چند پرتقال از «They are» استفاده می‌کند؛ «It is» در جواب مربوط به یک گلابی آمده است."
             }
           },
           "skill": "comprehension"
@@ -559,7 +559,7 @@
               "fa": "برای پرسیدن تعداد اسم‌های جمعِ قابل‌شمارش، از «How many» استفاده می‌کنیم."
             },
             "distractorFeedback": {
-              "a": "برای پرسیدن تعداد سیب‌های قابل‌شمارش باید بگوییم «How many apples».",
+              "a": "«How much» برای مقدارِ چیزهای غیرقابل‌شمارش به کار می‌رود؛ برای شمردن سیب‌ها باید گفت «How many apples».",
               "b": "این پرسش قیمت یک سیب را می‌پرسد، نه تعداد سیب‌ها را."
             }
           },
@@ -604,8 +604,8 @@
               "fa": "میا می‌گوید صندلی کنار میز تحریر است."
             },
             "distractorFeedback": {
-              "b": "میا می‌گوید صندلی کنار میز تحریر است.",
-              "a": "صندلی روی میز نیست؛ کنار آن است."
+              "b": "«In front of» یعنی جلوِ میز؛ در جملهٔ میا «next to» به معنی کنار آمده است.",
+              "a": "«On the desk» یعنی روی میز؛ میا می‌گوید صندلی کنار میز است."
             }
           },
           "skill": "comprehension"
@@ -635,7 +635,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "My classroom is small.",
+            "evidence": "There is a board on the wall.",
             "feedback": {
               "fa": "برای پرسیدن دربارهٔ وجود یک وسیله می‌توانید بگویید «Is there a ...?»."
             },
@@ -675,7 +675,7 @@
             "options": {
               "a": "Where is the bus stop?",
               "b": "Where is the shop?",
-              "c": "Is the school at home?"
+              "c": "Where is the school?"
             },
             "acceptedOptionIds": [
               "a"
@@ -686,7 +686,7 @@
             },
             "distractorFeedback": {
               "b": "این پرسش دربارهٔ مغازه است. میا دنبال ایستگاه اتوبوس می‌گردد.",
-              "c": "در متن، مدرسه روبه‌روی خانه معرفی نشده است."
+              "c": "در این پرسش جای مدرسه مطرح است؛ میا دنبال ایستگاه اتوبوس می‌گردد."
             }
           },
           "skill": "comprehension"
@@ -710,7 +710,7 @@
             },
             "options": {
               "a": "Go to the school. The post office is near it.",
-              "b": "Go to the bank. The post office is next to it.",
+              "b": "The post office is next to this bank.",
               "c": "Turn left. The park is next to the post office."
             },
             "acceptedOptionIds": [
@@ -718,10 +718,10 @@
             ],
             "evidence": "The post office is next to the bank.",
             "feedback": {
-              "fa": "ادارهٔ پست کنار بانک است؛ پس می‌توانید بگویید به بانک بروید."
+              "fa": "نورا می‌گوید ادارهٔ پست کنار بانک است؛ «this bank» به بانکی اشاره می‌کند که اکنون در آن هستید."
             },
             "distractorFeedback": {
-              "c": "متن دربارهٔ پیچیدن به چپ چیزی نمی‌گوید و پارک را کنار ادارهٔ پست نمی‌گذارد.",
+              "c": "نورا جای پارک را نسبت به مدرسه می‌گوید و دربارهٔ پیچیدن به چپ راهنمایی نمی‌دهد.",
               "a": "پارک نزدیک مدرسه است؛ ادارهٔ پست کنار بانک است."
             }
           },
@@ -763,11 +763,11 @@
             ],
             "evidence": "I play the piano at home.",
             "feedback": {
-              "fa": "می‌توانید بپرسید آیا میا پیانو می‌زند."
+              "fa": "«Can you play the piano?» با «can» دربارهٔ توانایی پیانو زدن می‌پرسد."
             },
             "distractorFeedback": {
               "c": "این پرسش جای خانه را می‌پرسد، نه توانایی میا.",
-              "a": "این پرسش دربارهٔ نوشیدنی مورد علاقه است، نه توانایی میا."
+              "a": "«Do you like tea?» دربارهٔ علاقه به چای می‌پرسد؛ برای پرسیدن توانایی از «can» استفاده می‌کنیم."
             }
           },
           "skill": "comprehension"
@@ -784,7 +784,7 @@
             "objective": {
               "fa": "گفتن اینکه فعالیتی را دوست دارید"
             },
-            "stimulus": "Ava: I like reading at home.\nBen: I like music, too.",
+            "stimulus": "Ava: I like reading at home.\nBen: I like music.",
             "prompt": {
               "fr": "You enjoy reading. What can you say to Ava?",
               "fa": "از کتاب‌خواندن لذت می‌برید. به اوا چه می‌گویید؟"
@@ -799,7 +799,7 @@
             ],
             "evidence": "I like reading at home.",
             "feedback": {
-              "fa": "برای گفتن اینکه کتاب‌خواندن را دوست دارید، می‌گویید I like reading."
+              "fa": "با «I like reading, too» می‌گویید شما هم مثل آوا کتاب‌خواندن را دوست دارید."
             },
             "distractorFeedback": {
               "b": "این گزینه می‌گوید نمی‌توانید بخوانید، اما می‌خواهید از علاقه‌تان بگویید.",
@@ -865,9 +865,9 @@
             "objective": {
               "fa": "پرسیدن دربارهٔ لباس کسی در موقعیتی تازه"
             },
-            "stimulus": "At the bus stop, Amir sees Leila. She has a yellow umbrella and a green jacket.",
+            "stimulus": "At the bus stop, Amir sees Leila. She is holding a yellow umbrella and wearing a green jacket.",
             "prompt": {
-              "fr": "What can Amir ask about Leila?",
+              "fr": "What can Amir ask to find out what Leila is wearing?",
               "fa": "امیر برای پرسیدن دربارهٔ لباس لیلا چه می‌تواند بگوید؟"
             },
             "options": {
@@ -878,13 +878,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "She has a yellow umbrella and a green jacket.",
+            "evidence": "She is holding a yellow umbrella and wearing a green jacket.",
             "feedback": {
               "fa": "امیر می‌تواند بپرسد لیلا چه لباسی پوشیده است."
             },
             "distractorFeedback": {
-              "b": "متن دربارهٔ خوردن چیزی نیست؛ دربارهٔ وسایل و لباس لیلاست.",
-              "c": "متن چیزی دربارهٔ محل کار لیلا نمی‌گوید."
+              "b": "«What is she eating?» می‌پرسد لیلا چه چیزی می‌خورد؛ برای پرسیدن دربارهٔ لباس از «wearing» استفاده می‌کنیم.",
+              "c": "«Where is she working?» می‌پرسد لیلا کجا کار می‌کند؛ پرسش دربارهٔ لباس با «What is she wearing?» ساخته می‌شود."
             }
           },
           "skill": "comprehension"
@@ -948,8 +948,8 @@
             },
             "stimulus": "Nora: This is my brother’s office. He works with computers.\nNora: I visit him after class. He helps me with my homework.",
             "prompt": {
-              "fr": "What does Nora’s brother do?",
-              "fa": "برادر نورا چه کاری انجام می‌دهد؟"
+              "fr": "What does Nora’s brother do at work?",
+              "fa": "برادر نورا در محل کار چه‌کار می‌کند؟"
             },
             "options": {
               "a": "He studies after class.",
@@ -961,10 +961,10 @@
             ],
             "evidence": "He works with computers.",
             "feedback": {
-              "fa": "نورا می‌گوید برادرش با کامپیوترها کار می‌کند."
+              "fa": "نورا می‌گوید برادرش با رایانه کار می‌کند."
             },
             "distractorFeedback": {
-              "c": "برادرش در تکالیف به نورا کمک می‌کند، اما نگفته که معلم اوست.",
+              "c": "نورا می‌گوید برادرش در انجام تکالیف کمکش می‌کند؛ برای توضیح کارش می‌گوید «He works with computers».",
               "a": "نورا بعد از کلاس به دیدن برادرش می‌رود؛ نگفته که او درس می‌خواند."
             }
           },
@@ -1029,7 +1029,7 @@
             },
             "stimulus": "At the bus station:\nAva: I would like a ticket to the lake, please.\nSam: The bus leaves at nine.",
             "prompt": {
-              "fr": "You want to know the bus time. What do you ask?",
+              "fr": "You want to know when the bus leaves. What do you ask?",
               "fa": "می‌خواهید زمان حرکت اتوبوس را بدانید. چه می‌پرسید؟"
             },
             "options": {
@@ -1042,7 +1042,7 @@
             ],
             "evidence": "The bus leaves at nine.",
             "feedback": {
-              "fa": "برای پرسیدن زمان حرکت اتوبوس می‌پرسید: What time does the bus leave? یعنی اتوبوس چه ساعتی حرکت می‌کند؟"
+              "fa": "عبارت «What time» ساعت حرکت اتوبوس را می‌پرسد."
             },
             "distractorFeedback": {
               "b": "این پرسش دربارهٔ جای دریاچه است، نه زمان حرکت اتوبوس.",
@@ -1072,9 +1072,9 @@
             "objective": {
               "fa": "پرسیدن دربارهٔ حال یک دوست در موقعیتی تازه"
             },
-            "stimulus": "At school, Mia says, I am not well. I have got a headache.",
+            "stimulus": "At school, Mia says, “I am not well. I have got a headache.”",
             "prompt": {
-              "fr": "What can you ask Mia?",
+              "fr": "What can you ask Mia about how she feels?",
               "fa": "میا در مدرسه می‌گوید حالش خوب نیست و سردرد دارد. چه می‌پرسید؟"
             },
             "options": {
@@ -1087,7 +1087,7 @@
             ],
             "evidence": "I am not well.",
             "feedback": {
-              "fa": "برای پرسیدن حال میا می‌توانید بگویید: «حالت خوب است؟»"
+              "fa": "«Are you all right?» برای پرسیدن حال میا به کار می‌رود و یعنی «حالت خوب است؟»."
             },
             "distractorFeedback": {
               "b": "این پرسش دربارهٔ داشتن کتاب است، نه حال میا.",
@@ -1108,7 +1108,7 @@
             "objective": {
               "fa": "فهمیدن اینکه همکلاسی حالش خوب نیست"
             },
-            "stimulus": "At the library, Eli says, I have got a cough. I am not well today.",
+            "stimulus": "At the library, Eli says, “I have got a cough. I am not well today.”",
             "prompt": {
               "fr": "What can you say to Eli?",
               "fa": "الی در کتابخانه می‌گوید سرفه دارد و امروز حالش خوب نیست. چه پاسخی می‌دهید؟"
@@ -1123,7 +1123,7 @@
             ],
             "evidence": "I am not well today.",
             "feedback": {
-              "fa": "وقتی کسی حالش خوب نیست، ابراز تأسف می‌کنید و پیشنهاد استراحت می‌دهید."
+              "fa": "با «I am sorry» همدلی می‌کنید و با «You can rest» پیشنهاد استراحت می‌دهید."
             },
             "distractorFeedback": {
               "b": "این جمله دربارهٔ کیف است و به حال الی ربطی ندارد.",
@@ -1191,8 +1191,8 @@
             },
             "stimulus": "Omid: I was at home on Saturday. I cooked dinner and watched a film.",
             "prompt": {
-              "fr": "What can you ask Omid about his weekend?",
-              "fa": "می‌خواهید از امید دربارهٔ کاری که آخر هفتهٔ گذشته انجام داده بپرسید. چه می‌پرسید؟"
+              "fr": "What can you ask to find out what Omid cooked?",
+              "fa": "برای اینکه بفهمید امید چه غذایی پخت، چه می‌پرسید؟"
             },
             "options": {
               "a": "Where are you now?",
@@ -1204,11 +1204,11 @@
             ],
             "evidence": "I cooked dinner",
             "feedback": {
-              "fa": "برای پرسیدن دربارهٔ کاری که امید در گذشته انجام داده، می‌توانید بپرسید چه چیزی پخته است."
+              "fa": "«What did you cook?» می‌پرسد امید چه غذایی پخته است."
             },
             "distractorFeedback": {
-              "c": "این پرسش دربارهٔ علاقهٔ کلی اوست؛ شما می‌خواهید دربارهٔ کاری که انجام داده بپرسید.",
-              "a": "این پرسش دربارهٔ جای فعلی امید است؛ او دربارهٔ آخر هفتهٔ گذشته حرف زده است."
+              "c": "«Do you like films?» دربارهٔ علاقه به فیلم می‌پرسد؛ برای پرسیدن دربارهٔ غذای پخته‌شده از «What did you cook?» استفاده می‌کنیم.",
+              "a": "«Where are you now?» جای فعلی امید را می‌پرسد؛ شما می‌خواهید بدانید شنبه چه غذایی پخت."
             }
           },
           "skill": "comprehension"

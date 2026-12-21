@@ -121,10 +121,10 @@
             "objective": {
               "fa": "درک داستان و ترتیب رویدادها"
             },
-            "stimulus": "Marcus: We were packing boxes for families when the delivery truck arrived early.\nMarcus: Suddenly, one box split open, and cans rolled across the floor.",
+            "stimulus": "Marcus: Suddenly, one box split open, and cans rolled across the floor.\n\nMarcus: No, but the driver was waiting, and we had to sort the cans quickly.",
             "prompt": {
-              "fr": "What caused the delay?",
-              "fa": "بر اساس گفت‌وگو پاسخ دهید."
+              "fr": "What problem did the volunteers have to deal with while the driver waited?",
+              "fa": "وقتی راننده منتظر بود، داوطلب‌ها با چه مشکلی روبه‌رو شدند؟"
             },
             "options": {
               "a": "A box split open.",
@@ -136,13 +136,14 @@
             ],
             "evidence": "one box split open",
             "feedback": {
-              "fa": "یک جعبه باز شد و قوطی‌ها روی زمین ریختند."
+              "fa": "جعبه از هم باز شد و قوطی‌ها روی زمین ریختند."
             },
             "distractorFeedback": {
-              "b": "فهرست گم نشد.",
-              "c": "راننده زودتر نرفت."
+              "b": "نینا مشغول بررسی فهرست بود؛ مشکل از جعبه بود.",
+              "c": "راننده منتظر ماند تا قوطی‌ها را جمع کنند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-1.q2",
@@ -169,13 +170,14 @@
             ],
             "evidence": "Nina held the box together",
             "feedback": {
-              "fa": "نینا جعبه را نگه داشت تا مارکوس قوطی‌ها را جمع کند."
+              "fa": "نینا جعبه را نگه داشت و هم‌زمان مارکوس قوطی‌ها را جمع کرد."
             },
             "distractorFeedback": {
-              "a": "او به‌تنهایی همهٔ اقلام را بررسی نکرد.",
-              "c": "او راننده نبود."
+              "a": "بررسی اقلام کار گروه بود؛ نینا بلافاصله پس از باز شدن جعبه آن را نگه داشت.",
+              "c": "نینا جعبه را نگه داشت و راننده منتظر بود."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-1.q3",
@@ -194,19 +196,19 @@
             },
             "options": {
               "a": "while",
-              "b": "because",
-              "c": "until"
+              "b": "during",
+              "c": "meanwhile"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "Nina was checking the list.",
+            "evidence": "I was labeling the bags while Nina was checking the list.",
             "feedback": {
-              "fa": "while دو کارِ هم‌زمانِ در جریان را پیوند می‌دهد."
+              "fa": "while دو کار هم‌زمان را در دو بند به هم وصل می‌کند."
             },
             "distractorFeedback": {
-              "b": "because علت را می‌رساند، نه هم‌زمانی را.",
-              "c": "until معنی تا زمانی که می‌دهد."
+              "b": "during پیش از گروه اسمی می‌آید، نه بند کامل.",
+              "c": "meanwhile قید است و بدون نشانه‌گذاری نمی‌تواند دو بند را به هم وصل کند."
             }
           },
           "kind": "fill",
@@ -239,7 +241,9 @@
               "b": "because علت را می‌رساند، نه هم‌زمانی را.",
               "c": "until معنی تا زمانی که می‌دهد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
         },
         {
           "id": "en.b1.sharing-a-story-1.q4",
@@ -266,13 +270,14 @@
             ],
             "evidence": "loaded the boxes before lunch",
             "feedback": {
-              "fa": "آن‌ها پیش از ناهار محموله را آماده کردند."
+              "fa": "جعبه‌ها را پیش از ناهار بار زدند."
             },
             "distractorFeedback": {
-              "b": "تحویل لغو نشد.",
-              "c": "قوطی‌ها را پس نفرستادند."
+              "b": "تحویل لغو نشد؛ جعبه‌ها را بار زدند.",
+              "c": "قوطی‌ها را جمع کردند و جعبه‌ها را بار زدند."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-1.q5",
@@ -297,6 +302,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.g1",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-1.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کار در جریان در گذشته، با فاعل we از were و فعل با ing استفاده می‌کنیم."
+            },
+            "stimulus": "We ___ packing boxes when the delivery truck arrived.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "was",
+              "b": "were",
+              "c": "did"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We were packing boxes when the delivery truck arrived.",
+            "feedback": {
+              "fa": "برای کار در جریان در گذشته، با فاعل we از were و فعل با ing استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در گذشتهٔ استمراری، با فاعل we از were استفاده می‌کنیم؛ was با فاعلی مانند I یا she می‌آید.",
+              "c": "did با شکل ساده می‌آید، نه با packing."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.g2",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-1.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در گذشتهٔ استمراری بعد از was فعل با ing می‌آید."
+            },
+            "stimulus": "I was ___ the bags while Nina was checking the list.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "label",
+              "b": "labeled",
+              "c": "labeling"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I was labeling the bags while Nina was checking the list.",
+            "feedback": {
+              "fa": "در گذشتهٔ استمراری بعد از was فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "label شکل ساده است و بعد از was برای بیان کار در جریان به labeling نیاز داریم.",
+              "b": "labeled قسمت سوم فعل است و با was می‌تواند مجهول بسازد، اما اینجا فاعل کار را انجام می‌دهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.b1.sharing-a-story-1.g3",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-1.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اتفاق کوتاه و کامل در دل یک کار در جریان، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "stimulus": "While we were packing, one box suddenly ___ open.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "split",
+              "b": "splitting",
+              "c": "splits"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "While we were packing, one box suddenly split open.",
+            "feedback": {
+              "fa": "برای اتفاق کوتاه و کامل در دل یک کار در جریان، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "splitting به‌تنهایی فعل صرف‌شدهٔ جمله نیست.",
+              "c": "splits حال ساده است، اما باز شدن جعبه در گذشته رخ داد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
         }
       ],
       "generation": "llm",
@@ -310,15 +420,18 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "در روایت، برای کارِ در جریان was/were + فعل ing و برای رخداد کامل گذشتهٔ ساده به کار می‌رود. فعل کمکی را حذف نکنید و جای آن را پیش از فاعل در جملهٔ خبری نگه دارید: I was labeling، نه I labeling. while دو عمل هم‌زمان را نشان می‌دهد؛ when رویداد کوتاه را به زمینه وصل می‌کند.",
+          "tipFa": "در جملهٔ خبریِ گذشتهٔ استمراری، فاعل پیش از was یا were می‌آید و بعد از آن فعل ing قرار می‌گیرد. while دو کار هم‌زمان را پیوند می‌دهد و when می‌تواند اتفاقی را در میان کاری در جریان معرفی کند.",
           "examplesFr": [
-            "Were you ready for it?",
-            "Suddenly, one box split open, and cans rolled across the floor."
+            "We were packing boxes for families when the delivery truck arrived early.",
+            "I was labeling the bags while Nina was checking the list."
           ],
           "noteId": "past-continuous"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "storytelling",
+        "volunteering"
+      ],
       "study": {
         "canDoFr": [
           "I can tell a clear story and show which action was in progress when another event happened."
@@ -346,11 +459,11 @@
             "t4",
             "t6"
           ],
-          "promptFr": "What happened while Marcus was picking up the cans?",
+          "promptFr": "What went wrong after the truck arrived early?",
           "options": {
-            "a": "Nina held the box together.",
-            "b": "They loaded the truck.",
-            "c": "The driver left."
+            "a": "A box split open and cans rolled onto the floor.",
+            "b": "The driver left without the delivery.",
+            "c": "Nina lost the list."
           },
           "correctOptionId": "a"
         }
@@ -495,10 +608,11 @@
               "fa": "چراغ‌ها خاموش شدند و تمرین را مختل کردند."
             },
             "distractorFeedback": {
-              "b": "خبرنگار بعداً آمد.",
-              "c": "صندلی‌ها نشکستند."
+              "b": "خبرنگار دربارهٔ راه‌حل نوشت؛ خاموشی چراغ‌ها تمرین را قطع کرد.",
+              "c": "مشکل از برق بود و گروه بعداً صندلی‌ها را کنار پنجره‌ها برد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-2.q2",
@@ -512,7 +626,7 @@
             },
             "stimulus": "Rosa: Yes. While Ben was checking the fuse box, we moved the chairs near the windows.\nRosa: It came back ten minutes later, just as we finished the last scene.",
             "prompt": {
-              "fr": "What did the group do while Ben checked the fuse box?",
+              "fr": "What did the group do while Ben was checking the fuse box?",
               "fa": "بر اساس گفت‌وگو پاسخ دهید."
             },
             "options": {
@@ -528,10 +642,11 @@
               "fa": "آن‌ها صندلی‌ها را نزدیک پنجره‌ها بردند."
             },
             "distractorFeedback": {
-              "b": "گروه مدرسه را ترک نکرد.",
-              "c": "آن‌ها به خبرنگار زنگ نزدند."
+              "b": "آن‌ها در مدرسه ماندند و صندلی‌ها را نزدیک پنجره‌ها بردند.",
+              "c": "گروه صندلی‌ها را جابه‌جا کرد؛ تماس با خبرنگار مطرح نشد."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-2.q3",
@@ -550,19 +665,19 @@
             },
             "options": {
               "a": "when",
-              "b": "although",
-              "c": "unless"
+              "b": "during",
+              "c": "at"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the lights suddenly went out.",
+            "evidence": "We were rehearsing the final scene when the lights suddenly went out.",
             "feedback": {
-              "fa": "when رویداد کوتاه را به کاری که در جریان بود وصل می‌کند."
+              "fa": "when بندِ رویدادی را معرفی می‌کند که وسط تمرین رخ داد."
             },
             "distractorFeedback": {
-              "b": "although تضاد می‌سازد.",
-              "c": "unless شرط منفی می‌سازد."
+              "b": "during پیش از گروه اسمی می‌آید، نه جملهٔ the lights suddenly went out.",
+              "c": "at می‌تواند زمان را با گروهی مثل at noon مشخص کند، اما این بند را معرفی نمی‌کند."
             }
           },
           "kind": "fill",
@@ -595,7 +710,9 @@
               "b": "although تضاد می‌سازد.",
               "c": "unless شرط منفی می‌سازد."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
         },
         {
           "id": "en.b1.sharing-a-story-2.q4",
@@ -628,7 +745,8 @@
               "b": "نمایش لغو نشد.",
               "c": "در گفت‌وگو مسابقه‌ای مطرح نشده است."
             }
-          }
+          },
+          "skill": "comprehension"
         },
         {
           "id": "en.b1.sharing-a-story-2.q5",
@@ -654,6 +772,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.g1",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-2.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای کار در جریان در گذشته، با we از were و فعل با ing استفاده می‌کنیم."
+            },
+            "stimulus": "We ___ rehearsing the final scene when the lights went out.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "was",
+              "b": "were",
+              "c": "did"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "We were rehearsing the final scene when the lights went out.",
+            "feedback": {
+              "fa": "برای کار در جریان در گذشته، با we از were و فعل با ing استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "با we در گذشتهٔ استمراری were می‌آید.",
+              "c": "did نمی‌تواند با rehearsing گذشتهٔ استمراری بسازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.g2",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-2.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "در گذشتهٔ استمراری پس از was فعل با ing می‌آید."
+            },
+            "stimulus": "I was ___ the script while Ben was looking for a flashlight.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "hold",
+              "b": "held",
+              "c": "holding"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I was holding the script while Ben was looking for a flashlight.",
+            "feedback": {
+              "fa": "در گذشتهٔ استمراری پس از was فعل با ing می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "hold شکل ساده است و برای کار در جریان به holding نیاز داریم.",
+              "b": "held در این ساخت عملِ در جریانِ فاعل را بیان نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
+        },
+        {
+          "id": "en.b1.sharing-a-story-2.g3",
+          "exercise": {
+            "id": "en.b1.sharing-a-story-2.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "برای اتفاق کوتاهی که هنگام یک کار در جریان رخ داد، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "stimulus": "We were rehearsing when the lights suddenly ___ out.",
+            "prompt": {
+              "fr": "Choose the best answer.",
+              "fa": "بهترین گزینه را انتخاب کنید."
+            },
+            "options": {
+              "a": "went",
+              "b": "going",
+              "c": "go"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "We were rehearsing when the lights suddenly went out.",
+            "feedback": {
+              "fa": "برای اتفاق کوتاهی که هنگام یک کار در جریان رخ داد، از گذشتهٔ ساده استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "b": "going بدون فعل کمکی زمان گذشته را نشان نمی‌دهد.",
+              "c": "go شکل گذشته نیست؛ گذشتهٔ go می‌شود went."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-continuous"
         }
       ],
       "generation": "llm",
@@ -667,15 +890,18 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "برای کاری که در لحظه‌ای ادامه داشت was/were + فعل ing بیاورید و برای اتفاق کامل از گذشتهٔ ساده استفاده کنید. صفت و اسم را با هم حفظ کنید: the final scene. suddenly معمولاً قبل از فعل اصلی می‌آید: the lights suddenly went out. در جملهٔ خبری ترتیب فاعل و فعل را وارونه نکنید.",
+          "tipFa": "گذشتهٔ استمراری با was/were و فعل ing زمینهٔ ماجرا را نشان می‌دهد. در این مثال، تمرین در جریان بود و خاموش شدن چراغ‌ها با گذشتهٔ ساده بیان می‌شود.",
           "examplesFr": [
-            "That sounds like a disaster. What did you do?",
-            "No audience was there yet. Suddenly, our teacher opened the side door."
+            "We were rehearsing the final scene when the lights suddenly went out.",
+            "While Ben was checking the fuse box, we moved the chairs near the windows."
           ],
           "noteId": "past-continuous"
         }
       ],
-      "resourceTags": [],
+      "resourceTags": [
+        "storytelling",
+        "school-play"
+      ],
       "study": {
         "canDoFr": [
           "I can tell a clear story and show which action was in progress when another event happened."
@@ -705,11 +931,11 @@
             "t6",
             "t8"
           ],
-          "promptFr": "What were Rosa and Ben doing when the teacher opened the side door?",
+          "promptFr": "What did the group do while Ben was checking the fuse box?",
           "options": {
-            "a": "They were rehearsing.",
-            "b": "They were checking the fuse box.",
-            "c": "They were moving the chairs."
+            "a": "They moved the chairs near the windows.",
+            "b": "They left the building.",
+            "c": "They started the show."
           },
           "correctOptionId": "a"
         }

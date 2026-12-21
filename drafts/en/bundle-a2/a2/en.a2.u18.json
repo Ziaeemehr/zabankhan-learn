@@ -3,7 +3,7 @@
     {
       "id": "en.a2.u18.l1",
       "targetLanguage": "en",
-      "titleFr": "Comparing Things: Choosing Headphones",
+      "titleFr": "Choosing Headphones",
       "objectiveFr": "Compare two pairs of headphones and choose the one that fits a daily commute.",
       "turns": [
         {
@@ -124,7 +124,7 @@
             },
             "options": {
               "a": "Comfort for a long bus ride",
-              "b": "The headphones color",
+              "b": "The color of the headphones",
               "c": "A lower price"
             },
             "acceptedOptionIds": [
@@ -132,11 +132,11 @@
             ],
             "evidence": "comfort matters more than color",
             "feedback": {
-              "fa": "از آنجا که رزا ساعت‌ها در مسیر هدفون می‌زند، راحتی برایش مهم‌تر است."
+              "fa": "رزا در هر مسیر یک ساعت هدفون می‌زند و راحتی برایش از رنگ مهم‌تر است."
             },
             "distractorFeedback": {
-              "b": "رزا می‌گوید رنگ از راحتی مهم‌تر نیست.",
-              "c": "او قیمت را مطرح می‌کند، اما می‌گوید راحتی اهمیت بیشتری دارد."
+              "b": "رزا رنگ را در درجهٔ دوم اهمیت قرار می‌دهد.",
+              "c": "رزا در این جمله راحتی را با رنگ مقایسه می‌کند؛ از قیمت حرفی نمی‌زند."
             }
           }
         },
@@ -150,10 +150,10 @@
             "objective": {
               "fa": "درک گفت‌وگو و مقایسهٔ گزینه‌ها"
             },
-            "stimulus": "Rosa: That changes things. I take calls on the bus every morning.\nMark: Then the blue pair is the better choice for your routine.",
+            "stimulus": "Rosa: Yes, but I thought both pairs had a microphone.\nMark: The label says the blue pair has one. The black pair does not.\nRosa: That changes things. I take calls on the bus every morning.\nMark: Then the blue pair is the better choice for your routine.",
             "prompt": {
-              "fr": "Why does Rosa choose the blue pair?",
-              "fa": "چرا رزا مدل آبی را انتخاب می‌کند؟"
+              "fr": "Why is the blue pair better for Rosa’s calls?",
+              "fa": "چرا مدل آبی برای تماس‌های رزا مناسب‌تر است؟"
             },
             "options": {
               "a": "It has softer ear pads.",
@@ -163,9 +163,9 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "I take calls on the bus every morning.",
+            "evidence": "The label says the blue pair has one. The black pair does not.",
             "feedback": {
-              "fa": "این مدل میکروفون دارد و رزا هر روز در اتوبوس تماس می‌گیرد."
+              "fa": "مدل آبی میکروفون دارد و رزا هر روز صبح در اتوبوس تماس می‌گیرد."
             },
             "distractorFeedback": {
               "a": "پدهای نرم‌تر مربوط به مدل مشکی است.",
@@ -185,8 +185,8 @@
             },
             "stimulus": "The black pair costs twelve dollars ___.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "مدل مشکی دوازده دلار ___ است."
+              "fr": "Complete the price comparison from the dialogue.",
+              "fa": "مقایسهٔ قیمت را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "more",
@@ -196,13 +196,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The black pair costs twelve dollars",
+            "evidence": "The black pair costs twelve dollars more.",
             "feedback": {
-              "fa": "در گفت‌وگو گفته می‌شود مدل مشکی دوازده دلار گران‌تر است."
+              "fa": "twelve dollars more یعنی مدل مشکی دوازده دلار گران‌تر است."
             },
             "distractorFeedback": {
-              "b": "این واژه دربارهٔ فاصله است.",
-              "c": "این صفت عالی برای قیمت در این جمله به کار نمی‌رود."
+              "b": "closer فاصله را مقایسه می‌کند؛ اختلاف قیمت را با twelve dollars more می‌گوییم.",
+              "c": "quietest یعنی «بی‌صداترین» و قیمت بیشتر را نشان نمی‌دهد."
             }
           }
         },
@@ -225,8 +225,8 @@
               "the"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -238,30 +238,135 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و مقایسهٔ گزینه‌ها"
+              "fa": "فهمیدن تفاوت دو مدل از نظر داشتن میکروفون"
             },
-            "stimulus": "Mark: The label says the blue pair has one. The black pair does not.\nRosa: That changes things. I take calls on the bus every morning.",
+            "stimulus": "Rosa: Yes, but I thought both pairs had a microphone.\nMark: The label says the blue pair has one. The black pair does not.\nRosa: That changes things. I take calls on the bus every morning.",
             "prompt": {
-              "fr": "What new detail changes Rosa’s decision?",
-              "fa": "چه اطلاعات تازه‌ای تصمیم رزا را عوض می‌کند؟"
+              "fr": "What does Rosa learn about the black pair’s microphone?",
+              "fa": "رزا دربارهٔ میکروفون مدل مشکی چه می‌فهمد؟"
             },
             "options": {
-              "a": "The blue pair has a microphone.",
-              "b": "The black pair is on sale.",
-              "c": "Both pairs are equally comfortable."
+              "a": "It has no microphone.",
+              "b": "It has the same microphone as the blue pair.",
+              "c": "It has a better microphone than the blue pair."
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I take calls on the bus every morning.",
+            "evidence": "The black pair does not.",
             "feedback": {
-              "fa": "رزا به میکروفون برای تماس‌های صبحگاهی نیاز دارد و فقط مدل آبی آن را دارد."
+              "fa": "مارک با The black pair does not می‌گوید مدل مشکی میکروفون ندارد."
             },
             "distractorFeedback": {
-              "b": "گفت‌وگو نمی‌گوید مدل مشکی حراج است.",
-              "c": "رزا می‌گوید مدل آبی به گوشش فشار می‌آورد."
+              "b": "طبق برچسب، فقط مدل آبی میکروفون دارد؛ مدل مشکی میکروفون ندارد.",
+              "c": "مارک دربارهٔ کیفیت میکروفون مقایسه‌ای نمی‌کند؛ مدل مشکی اصلاً میکروفون ندارد."
             }
           }
+        },
+        {
+          "id": "en.a2.u18.l1.g1",
+          "exercise": {
+            "id": "en.a2.u18.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "The blue pair is ___ than the black pair.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "more cheaper",
+              "b": "cheaper",
+              "c": "cheap"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The blue pair is cheaper than the black pair.",
+            "feedback": {
+              "fa": "ارزان‌تر بودن مدل آبی را با cheaper than بیان می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "more cheaper دو نشانهٔ مقایسه دارد؛ برای cheap همان er کافی است.",
+              "c": "cheap فقط یعنی «ارزان»؛ برای «ارزان‌تر» به cheaper نیاز داریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.u18.l1.g2",
+          "exercise": {
+            "id": "en.a2.u18.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "The black headphones feel ___ than the blue ones.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "lighter",
+              "b": "light",
+              "c": "more lighter"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The black headphones feel lighter than the blue ones.",
+            "feedback": {
+              "fa": "در این مقایسه، «lighter» شکل مقایسه‌ای «light» است."
+            },
+            "distractorFeedback": {
+              "b": "با than به شکل مقایسه‌ای نیاز داریم و «light» شکل ساده است.",
+              "c": "در «lighter» پایان واژه مقایسه را نشان می‌دهد و more اضافه است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.u18.l1.g3",
+          "exercise": {
+            "id": "en.a2.u18.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "شکل مقایسه‌ای بی‌قاعدهٔ good"
+            },
+            "stimulus": "The blue pair is the ___ choice for calls on the bus.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "gooder",
+              "b": "more better",
+              "c": "better"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The blue pair is the better choice for calls on the bus.",
+            "feedback": {
+              "fa": "برای مقایسهٔ دو گزینه better شکل مقایسه‌ایِ good است."
+            },
+            "distractorFeedback": {
+              "a": "good بی‌قاعده است و شکل مقایسه‌ای آن better است.",
+              "b": "better خودش شکل مقایسه‌ای است و more نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-full"
         }
       ],
       "generation": "llm",
@@ -269,20 +374,33 @@
       "level": "A2",
       "cover": "images/en/a2/en.a2.u18.l1.webp",
       "grammarNoteIds": [
-        "comparatives-superlatives-full"
+        "comparatives-superlatives-full",
+        "comparatives-superlatives-basic"
       ],
       "unitId": "en.a2.u18",
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "در مقایسهٔ دو چیز، صفت تفضیلی معمولاً با than می‌آید؛ قبل از صفت عالی یا انتخاب برتر اغلب the می‌آید. صفت را پیش از اسم بگذارید، نه پس از آن.",
-          "examplesFr": "The black pair has softer ear pads than the blue pair.",
+          "tipFa": "better شکل مقایسه‌ایِ بی‌قاعدهٔ good است؛ less comfortable یعنی «کمتر راحت» یا «ناراحت‌تر».",
+          "examplesFr": [
+            "The blue pair is the better choice for your routine.",
+            "It is less comfortable, but it is the only one with a microphone."
+          ],
           "noteId": "comparatives-superlatives-full"
+        },
+        {
+          "tipFa": "برای مقایسهٔ قیمت و وزن این دو مدل، به cheap و light پسوند er اضافه می‌کنیم.",
+          "examplesFr": [
+            "The blue pair is cheaper than the black pair.",
+            "The black pair feels lighter than the blue pair."
+          ],
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "resourceTags": [
         "comparisons",
-        "a2"
+        "shopping",
+        "headphones"
       ],
       "study": {
         "canDoFr": [
@@ -322,7 +440,7 @@
     {
       "id": "en.a2.u18.l2",
       "targetLanguage": "en",
-      "titleFr": "Comparing Things: Choosing a Museum",
+      "titleFr": "Choosing a Museum",
       "objectiveFr": "Compare two museums and choose one that fits a limited afternoon schedule.",
       "turns": [
         {
@@ -467,12 +585,12 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک گفت‌وگو و مقایسهٔ گزینه‌ها"
+              "fa": "فهمیدن تأثیر ساعت حرکت اتوبوس بر زمان بازدید"
             },
             "stimulus": "Omar: Wait, the bus to the history museum stops running at three.\nLena: Then we would have to leave right after the tour.",
             "prompt": {
-              "fr": "What is the problem with the history museum plan?",
-              "fa": "مشکل برنامهٔ موزهٔ تاریخ چیست؟"
+              "fr": "Why would they have to leave right after the history museum tour?",
+              "fa": "چرا باید بلافاصله بعد از تور موزهٔ تاریخ راه بیفتند؟"
             },
             "options": {
               "a": "The bus stops running at three.",
@@ -484,11 +602,11 @@
             ],
             "evidence": "the bus to the history museum stops running at three",
             "feedback": {
-              "fa": "پس از ساعت سه اتوبوسی نیست و آن‌ها باید بلافاصله بعد از بازدید برگردند."
+              "fa": "سرویس اتوبوس موزهٔ تاریخ ساعت سه تمام می‌شود و برای همین باید بلافاصله بعد از تور راه بیفتند."
             },
             "distractorFeedback": {
-              "b": "بازدید ساعت دو است و شام ساعت چهار.",
-              "c": "گفت‌وگو می‌گوید موزهٔ علوم به هتل نزدیک‌تر است."
+              "b": "بازدید ساعت دو است؛ مشکل این است که اتوبوس فقط تا ساعت سه کار می‌کند.",
+              "c": "دلیل برگشتن بلافاصله بعد از بازدید، ساعت پایان کار اتوبوس است."
             }
           }
         },
@@ -504,8 +622,8 @@
             },
             "stimulus": "The science museum has the ___ exhibits, though.",
             "prompt": {
-              "fr": "Complete the sentence.",
-              "fa": "موزهٔ علوم نمایشگاه‌های ___ دارد."
+              "fr": "Complete the comparison about the age of the exhibits.",
+              "fa": "مقایسهٔ مربوط به قدیمی یا جدید بودن آثار را کامل کنید."
             },
             "options": {
               "a": "newer",
@@ -515,13 +633,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The science museum has the",
+            "evidence": "The science museum has the newer exhibits, though.",
             "feedback": {
-              "fa": "در جمله، نمایشگاه‌های موزهٔ علوم جدیدتر توصیف شده‌اند."
+              "fa": "newer شکل مقایسه‌ای new است و نشان می‌دهد آثار موزهٔ علوم جدیدترند."
             },
             "distractorFeedback": {
-              "b": "این صفت دربارهٔ ارزان بودن است.",
-              "c": "این صفت برای فاصله به کار می‌رود و پیش از اسم exhibits اینجا درست نیست."
+              "b": "cheapest دربارهٔ پایین‌ترین قیمت است؛ اینجا سن آثار را مقایسه می‌کنند.",
+              "c": "closer دربارهٔ فاصله است؛ برای مقایسهٔ جدید بودن آثار از newer استفاده می‌کنیم."
             }
           }
         },
@@ -539,8 +657,8 @@
               "we"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the order you hear in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبی بچینید که در گفت‌وگو می‌شنوید."
             }
           }
         },
@@ -554,7 +672,7 @@
             "objective": {
               "fa": "درک گفت‌وگو و مقایسهٔ گزینه‌ها"
             },
-            "stimulus": "Lena: It is the more expensive option, but we would have more time there.\nOmar: Let us choose the science museum. We can take the bus back before dinner.",
+            "stimulus": "Omar: The science museum stays open later, and it is an easy walk from here.\nLena: It is the more expensive option, but we would have more time there.\nOmar: Let us choose the science museum. We can take the bus back before dinner.",
             "prompt": {
               "fr": "Why do they choose the science museum?",
               "fa": "چرا موزهٔ علوم را انتخاب می‌کنند؟"
@@ -567,15 +685,120 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "we would have more time there",
+            "evidence": "The science museum stays open later, and it is an easy walk from here.",
             "feedback": {
-              "fa": "با اینکه گران‌تر است، دیرتر باز می‌ماند و آن‌ها پیش از شام فرصت بیشتری دارند."
+              "fa": "موزهٔ علوم دیرتر بسته می‌شود و آن‌ها برای بازدید پیش از شام وقت بیشتری دارند."
             },
             "distractorFeedback": {
-              "a": "گفت‌وگو می‌گوید موزهٔ تاریخ ارزان‌تر است.",
-              "c": "موزهٔ تاریخ ساعت دو بازدید دارد."
+              "a": "موزهٔ تاریخ ارزان‌تر است؛ دلیل انتخاب موزهٔ علوم فرصت بیشتر برای بازدید است.",
+              "c": "موزهٔ تاریخ ساعت دو بازدید گروهی دارد؛ مشکل برنامه، اتوبوس برگشت است."
             }
           }
+        },
+        {
+          "id": "en.a2.u18.l2.g1",
+          "exercise": {
+            "id": "en.a2.u18.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "The science museum is ___ to the hotel than the history museum.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "closer",
+              "b": "close",
+              "c": "more closer"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "The science museum is closer to the hotel than the history museum.",
+            "feedback": {
+              "fa": "در این مقایسه، «closer» شکل مقایسه‌ای «close» است."
+            },
+            "distractorFeedback": {
+              "b": "با than به شکل مقایسه‌ای نیاز داریم و «close» شکل ساده است.",
+              "c": "در «closer» پایان واژه مقایسه را نشان می‌دهد و more اضافه است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.u18.l2.g2",
+          "exercise": {
+            "id": "en.a2.u18.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "مقایسه با more"
+            },
+            "stimulus": "The science museum is ___ than the history museum.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "expensiver",
+              "b": "most expensive",
+              "c": "more expensive"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The science museum is more expensive than the history museum.",
+            "feedback": {
+              "fa": "موزهٔ علوم گران‌تر است و expensive برای مقایسه more می‌گیرد."
+            },
+            "distractorFeedback": {
+              "a": "expensiver شکل معیار نیست؛ expensive با more مقایسه‌ای می‌شود.",
+              "b": "most expensive بالاترین درجه است؛ مقایسهٔ دو موزه با more expensive than ساخته می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
+        },
+        {
+          "id": "en.a2.u18.l2.g3",
+          "exercise": {
+            "id": "en.a2.u18.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "صفت یا قید مقایسه‌ای کوتاه"
+            },
+            "stimulus": "The science museum stays open ___ than the history museum.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "more later",
+              "b": "later",
+              "c": "late"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The science museum stays open later than the history museum.",
+            "feedback": {
+              "fa": "در این مقایسه، «later» شکل مقایسه‌ای «late» است."
+            },
+            "distractorFeedback": {
+              "a": "در «later» پایان واژه مقایسه را نشان می‌دهد و more اضافه است.",
+              "c": "با than به شکل مقایسه‌ای نیاز داریم و «late» شکل ساده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "generation": "llm",
@@ -583,20 +806,25 @@
       "level": "A2",
       "cover": "images/en/a2/en.a2.u18.l2.webp",
       "grammarNoteIds": [
-        "comparatives-superlatives-full"
+        "comparatives-superlatives-basic"
       ],
       "unitId": "en.a2.u18",
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "در فارسی ترتیب واژه‌ها با انگلیسی فرق دارد: صفت معمولاً بعد از اسم می‌آید، اما در انگلیسی پیش از اسم قرار می‌گیرد. برای صفت‌های بلند از more استفاده کنید و than را پس از صفت تفضیلی بیاورید.",
-          "examplesFr": "The history museum is cheaper than the science museum.",
-          "noteId": "comparatives-superlatives-full"
+          "tipFa": "برای مقایسه با صفت کوتاهی مثل cheap از پسوند er و با صفتی مثل expensive از more استفاده می‌کنیم. اگر واژه به e ختم شود، مثل close یا late، فقط r اضافه می‌کنیم.",
+          "examplesFr": [
+            "The history museum is cheaper than the science museum.",
+            "The science museum is more expensive than the history museum.",
+            "The science museum stays open later than the history museum."
+          ],
+          "noteId": "comparatives-superlatives-basic"
         }
       ],
       "resourceTags": [
         "comparisons",
-        "a2"
+        "museums",
+        "travel"
       ],
       "study": {
         "canDoFr": [

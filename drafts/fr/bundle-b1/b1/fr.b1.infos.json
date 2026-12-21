@@ -1,0 +1,932 @@
+{
+  "lessons": [
+    {
+      "id": "fr.b1.infos.article",
+      "unitId": "fr.b1.infos",
+      "targetLanguage": "fr",
+      "level": "B1",
+      "titleFr": "Résumer un article local",
+      "objectiveFr": "Je peux distinguer un fait, un projet et une opinion dans un texte simple.",
+      "usageNoteFa": "با «selon» نظر را به گوینده نسبت دهید. «La mairie étudie le projet» یعنی طرح هنوز در دست بررسی است.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "Le journal dit que la ville va ouvrir une bibliothèque de quartier ? J’ai lu le titre dans le bus, mais je n’ai pas eu le temps d’aller jusqu’à la fin.",
+          "persian": "روزنامه می‌گوید شهرداری در محله کتابخانه باز می‌کند؟ عنوان را در اتوبوس خواندم، ولی فرصت نکردم تا آخر متن را بخوانم."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "Il dit que la mairie étudie le projet. L’ouverture n’a pas encore été décidée. Il reste notamment à vérifier si la salle est assez grande pour accueillir les lecteurs et les activités.",
+          "persian": "می‌گوید شهرداری طرح را بررسی می‌کند. هنوز دربارهٔ افتتاح تصمیم نگرفته‌اند. از جمله هنوز باید بررسی کنند اتاق برای پذیرش خوانندگان و برگزاری برنامه‌ها به‌اندازهٔ کافی بزرگ هست یا نه."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "Quels éléments sont déjà certains ? Pour le bulletin de l’association, je voudrais donner aux voisins deux informations qu’ils pourront vérifier eux-mêmes.",
+          "persian": "چه چیزهایی از قبل قطعی است؟ برای خبرنامهٔ انجمن می‌خواهم دو نکته به همسایه‌ها بدهم که خودشان بتوانند درستی‌شان را بررسی کنند."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "La salle a été visitée par les élus, et une réunion publique aura lieu jeudi. À la réunion, les habitants pourront poser leurs questions. L’article indique qu’elle se tiendra à la mairie.",
+          "persian": "اعضای منتخب شورا از سالن بازدید کرده‌اند و پنجشنبه جلسه‌ای عمومی برگزار می‌شود. در جلسه ساکنان می‌توانند سؤال‌هایشان را بپرسند. مقاله می‌گوید جلسه در شهرداری برگزار می‌شود."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "Le journaliste trouve que ce serait utile pour les étudiants. Son argument, c’est qu’ils auraient un endroit calme pour travailler après la fermeture de leur établissement.",
+          "persian": "روزنامه‌نگار فکر می‌کند برای دانشجویان مفید خواهد بود. استدلالش این است که بعد از بسته شدن مرکز آموزشی‌شان جای آرامی برای مطالعه خواهند داشت."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Oui, c’est son avis. Il ne faut pas le présenter comme une décision de la mairie. Si tu reprends cette idée, écris selon le journaliste. Garde une phrase séparée pour les faits déjà établis.",
+          "persian": "بله، این نظر اوست. نباید آن را تصمیم شهرداری معرفی کرد. اگر این نظر را نقل می‌کنی، بنویس به‌گفتهٔ خبرنگار. برای واقعیت‌های قطعی جملهٔ جداگانه‌ای بنویس."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "étudier un projet",
+          "persian": "بررسی یک طرح"
+        },
+        {
+          "french": "un élu",
+          "persian": "نمایندهٔ منتخب"
+        },
+        {
+          "french": "une réunion publique",
+          "persian": "جلسهٔ عمومی"
+        },
+        {
+          "french": "un avis",
+          "persian": "نظر"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.infos.article.q1",
+          "exercise": {
+            "id": "fr.b1.infos.article.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "La salle a été visitée par les élus, et une réunion publique aura lieu jeudi.",
+            "evidence": "La salle a été visitée par les élus, et une réunion publique aura lieu jeudi.",
+            "prompt": {
+              "fr": "Quelle étape du projet a déjà eu lieu ?",
+              "fa": "کدام مرحلهٔ طرح تا حالا انجام شده است؟"
+            },
+            "options": {
+              "b": "L’ouverture de la bibliothèque.",
+              "a": "La visite de la salle.",
+              "c": "La réunion publique de jeudi."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "بازدید از سالن انجام شده است."
+            },
+            "distractorFeedback": {
+              "b": "افتتاح هنوز تصویب نشده است.",
+              "c": "جلسه هنوز برگزار نشده است."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.article.q2",
+          "exercise": {
+            "id": "fr.b1.infos.article.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Le journaliste trouve que ce serait utile pour les étudiants.",
+            "evidence": "Le journaliste trouve que ce serait utile pour les étudiants.",
+            "prompt": {
+              "fr": "Qui juge le projet utile pour les étudiants ?",
+              "fa": "چه کسی این طرح را برای دانشجویان مفید می‌داند؟"
+            },
+            "options": {
+              "b": "Tous les élus.",
+              "c": "La mairie.",
+              "a": "L’auteur de l’article."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "این نظر نویسنده است."
+            },
+            "distractorFeedback": {
+              "b": "نظر همهٔ منتخبان ذکر نشده است.",
+              "c": "شهرداری در حال بررسی طرح است؛ مفید بودن آن برای دانشجویان نظر نویسنده است."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.article.g1",
+          "exercise": {
+            "id": "fr.b1.infos.article.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "La salle a été ___ par les élus.",
+            "evidence": "La salle a été visitée par les élus.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "visité",
+              "b": "visitée",
+              "c": "visiter"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "feedback": {
+              "fa": "در مجهول، « visitée » با فاعل مؤنث « la salle » مطابقت دارد."
+            },
+            "distractorFeedback": {
+              "a": "« Visité » مذکر است و با فاعل مؤنث « la salle » مطابقت ندارد.",
+              "c": "پس از فعل کمکی در مجهول اسم مفعول می‌آید، نه مصدر."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "voix-passive"
+        },
+        {
+          "id": "fr.b1.infos.article.g2",
+          "exercise": {
+            "id": "fr.b1.infos.article.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Le journal écrit : « La mairie étudie le projet. » → Le journal écrit ___ la mairie étudie le projet.",
+            "evidence": "Le journal écrit : « La mairie étudie le projet. » → Le journal écrit que la mairie étudie le projet.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "si",
+              "b": "de",
+              "c": "que"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "feedback": {
+              "fa": "در نقل غیرمستقیم یک خبر، « que » جملهٔ خبری را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Si » یک سؤال بله‌یاخیر را نقل می‌کند؛ روزنامه در اینجا خبری دربارهٔ بررسی طرح می‌دهد.",
+              "b": "پس از « écrit »، جملهٔ خبریِ « la mairie étudie le projet » با « que » معرفی می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "discours-indirect"
+        },
+        {
+          "id": "fr.b1.infos.article.g3",
+          "exercise": {
+            "id": "fr.b1.infos.article.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Les élus ont visité la salle. → La salle a été visitée ___ les élus.",
+            "evidence": "Les élus ont visité la salle. → La salle a été visitée par les élus.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "par",
+              "b": "pour",
+              "c": "chez"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "feedback": {
+              "fa": "« Par » در جملهٔ مجهول انجام‌دهندهٔ عمل را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "« Pour » هدف یا ذی‌نفع را بیان می‌کند و عامل این جملهٔ مجهول را معرفی نمی‌کند.",
+              "c": "« Chez » مکان یا محل حضور را بیان می‌کند و عامل مجهول را معرفی نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "voix-passive"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "study": {
+        "canDoFr": [
+          "Je peux distinguer un fait, un projet et une opinion dans un texte simple."
+        ],
+        "goals": [
+          "Je peux distinguer un fait, un projet et une opinion dans un texte simple."
+        ],
+        "readingText": "Le conseil municipal étudie l’ouverture d’une bibliothèque dans le quartier. Mardi, des élus ont visité la salle qui pourrait l’accueillir. Ils doivent encore vérifier si elle est assez grande pour les livres et pour les activités proposées. À ce stade, aucune date d’ouverture n’a été fixée et le conseil n’a pas encore décidé de lancer le projet.\n\nLa mairie tiendra une réunion publique jeudi. Les habitants pourront poser leurs questions et expliquer quels services ils aimeraient trouver sur place. L’association de quartier prévoit d’y envoyer deux personnes. Elles voudraient notamment savoir si la salle serait ouverte le soir et accessible à pied depuis l’arrêt du bus.\n\nÀ mon avis, une bibliothèque serait utile aux étudiants qui cherchent un endroit calme pour travailler après la fermeture de leur établissement. D’autres habitants pourraient avoir des besoins différents. La réunion permettra de recueillir leurs avis. Ensuite, il faudra attendre une décision de la mairie avant d’annoncer un changement dans le quartier.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Quel résumé distingue correctement les faits de l’avis du journaliste ?",
+          "options": {
+            "a": "La bibliothèque ouvrira jeudi parce que le conseil l’a jugée utile.",
+            "b": "Le projet est à l’étude et la réunion est prévue ; l’utilité pour les étudiants est l’avis du journaliste.",
+            "c": "Les étudiants ont demandé l’ouverture avant la visite des élus."
+          },
+          "correctOptionId": "b"
+        },
+        "production": {
+          "promptFr": "Résumez l’article à un ami : donnez un fait, indiquez ce qui reste incertain et attribuez l’opinion à son auteur.",
+          "promptFa": "خبر را برای دوستی خلاصه کنید. یک واقعیت بگویید، نکتهٔ نامعلوم را ذکر کنید و نظر را به نویسنده نسبت دهید.",
+          "sampleAnswer": "La mairie étudie un projet de bibliothèque dans le quartier. Des élus ont déjà visité la salle et une réunion publique doit se tenir jeudi. L’ouverture n’a pas été décidée. L’auteur de l’article pense que la bibliothèque aiderait les étudiants, mais il s’agit de son point de vue.",
+          "hintFa": "با یک واقعیت شروع کنید، بعد وضعیت تصمیم را توضیح دهید و دیدگاه نویسنده را با «selon…» جدا کنید.",
+          "checklistFr": [
+            "Je distingue le projet et les faits établis.",
+            "J’attribue l’opinion à son auteur."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Un ami croit que la bibliothèque ouvre jeudi. Corrigez le malentendu et reformulez ce qui se passe jeudi.",
+          "promptFa": "دوستی فکر می‌کند کتابخانه پنجشنبه افتتاح می‌شود. سوءتفاهم را برطرف کنید و توضیح دهید پنجشنبه چه اتفاقی می‌افتد.",
+          "sampleAnswer": "Je comprends la confusion, mais jeudi, c’est la réunion publique. La mairie étudie encore le projet. Des élus ont visité le lieu, mais l’ouverture n’a pas été décidée. On pourra en savoir plus après la réunion.",
+          "hintFa": "اول رویداد واقعی پنجشنبه را روشن کنید، بعد دربارهٔ وضعیت افتتاح توضیح کوتاهی بدهید.",
+          "checklistFr": [
+            "Je corrige l’information avec tact.",
+            "Je signale que l’ouverture reste incertaine."
+          ]
+        }
+      },
+      "order": 1,
+      "cover": "images/practice-pilot/lesson_pilot_b1_article.jpg",
+      "grammarTips": [
+        {
+          "tipFa": "در مجهولِ گذشتهٔ مرکب، « a été » با اسم مفعول می‌آید. « Visitée » با فاعل مؤنث « la salle » مطابقت دارد. « Par » عامل را معرفی می‌کند.",
+          "examplesFr": [
+            "La salle a été visitée par les élus, et une réunion publique aura lieu jeudi."
+          ],
+          "noteId": "voix-passive"
+        }
+      ],
+      "grammarNoteIds": [
+        "voix-passive",
+        "discours-indirect"
+      ],
+      "resourceTags": [
+        "presse-locale",
+        "bibliothèque",
+        "réunion-publique"
+      ]
+    },
+    {
+      "id": "fr.b1.infos.sources",
+      "unitId": "fr.b1.infos",
+      "level": "B1",
+      "targetLanguage": "fr",
+      "titleFr": "Comparer deux annonces locales",
+      "objectiveFr": "Je peux repérer ce que deux sources confirment et ce qui reste incertain.",
+      "order": 2,
+      "cover": "images/practice-pilot/lesson_pilot_b1_sources.jpg",
+      "generation": "llm",
+      "status": "draft",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "Le journal dit que le marché pourrait déménager sur la place de la mairie. D’après l’article, les camions occupent beaucoup de place dans la rue actuelle dès le début de la matinée.",
+          "persian": "روزنامه می‌گوید ممکن است بازار به میدان شهرداری منتقل شود. به‌گفتهٔ مقاله، کامیون‌ها از اول صبح جای زیادی در خیابان فعلی می‌گیرند."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "Sur le site de la ville, je lis qu’un essai est prévu samedi, mais aucune décision définitive n’est annoncée. La page municipale invite les gens à donner leur avis après avoir fait leurs courses ce jour-là.",
+          "persian": "در سایت شهر می‌خوانم که شنبه آزمایشی در کار است، اما تصمیم قطعی اعلام نشده. صفحهٔ شهرداری از مردم می‌خواهد بعد از خریدشان در همان روز نظر بدهند."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "Les deux sources parlent donc du projet, mais seul le site précise la date de l’essai. Pour que les voisins sachent où aller samedi, je vais leur donner le lien vers la page officielle.",
+          "persian": "پس هر دو منبع دربارهٔ طرح می‌گویند، اما فقط سایت تاریخ آزمایش را مشخص می‌کند. برای اینکه همسایه‌ها بدانند شنبه کجا بروند، پیوند صفحهٔ رسمی را به آن‌ها می‌دهم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "Oui. Le journal cite aussi une commerçante qui craint de perdre des clients. Elle explique que ses habitués viennent à pied et qu’ils ne connaissent pas toujours le chemin jusqu’à la place.",
+          "persian": "بله. روزنامه از یک فروشنده هم نقل می‌کند که نگران ازدست‌دادن مشتریان است. توضیح می‌دهد که مشتریان همیشگی‌اش پیاده می‌آیند و بعضی‌هایشان راه میدان را بلد نیستند."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "C’est un témoignage, pas un résultat confirmé. Après le test, on pourra lui demander si elle a remarqué un changement et ce que ses clients lui ont dit.",
+          "persian": "این گفتهٔ یک نفر است، نه نتیجه‌ای تأییدشده. بعد از امتحان می‌شود از او پرسید آیا تغییری دیده و مشتریانش به او چه گفته‌اند."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Je vais résumer l’essentiel et préciser d’où vient chaque information. Je noterai aussi la date où j’ai consulté le site. Les détails pourraient changer avant le week-end.",
+          "persian": "اصل مطلب را خلاصه می‌کنم و می‌گویم هر خبر از کجا آمده است. تاریخ مراجعه‌ام به سایت را هم می‌نویسم. شاید جزئیات تا پیش از آخر هفته عوض شوند."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "une source",
+          "persian": "منبع"
+        },
+        {
+          "french": "un essai",
+          "persian": "اجرای آزمایشی"
+        },
+        {
+          "french": "un témoignage",
+          "persian": "گفتهٔ شاهد"
+        },
+        {
+          "french": "une décision définitive",
+          "persian": "تصمیم قطعی"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.infos.sources.q1",
+          "exercise": {
+            "id": "fr.b1.infos.sources.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Sur le site de la ville, je lis qu’un essai est prévu samedi, mais aucune décision définitive n’est annoncée.",
+            "prompt": {
+              "fr": "Qu’annonce le site municipal au sujet du déménagement ?",
+              "fa": "وب‌سایت شهرداری دربارهٔ جابه‌جایی بازار چه اعلام می‌کند؟"
+            },
+            "options": {
+              "c": "Le site ne confirme même pas qu’un essai aura lieu.",
+              "b": "Le site annonce que le marché déménagera définitivement samedi.",
+              "a": "Le site confirme un essai samedi, sans annoncer de décision définitive."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Sur le site de la ville, je lis qu’un essai est prévu samedi, mais aucune décision définitive n’est annoncée.",
+            "feedback": {
+              "fa": "وب‌سایت اجرای آزمایشی طرح در شنبه را اعلام می‌کند، اما از تصمیم قطعی خبر نمی‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "شنبه زمان اجرای آزمایشی طرح است؛ جابه‌جایی قطعی اعلام نشده است.",
+              "c": "وب‌سایت به‌روشنی می‌گوید طرح شنبه آزمایش می‌شود."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.sources.q2",
+          "exercise": {
+            "id": "fr.b1.infos.sources.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "Le journal cite aussi une commerçante qui craint de perdre des clients. C’est un témoignage, pas un résultat confirmé.",
+            "prompt": {
+              "fr": "Comment présenter la crainte de la commerçante sans en faire un fait établi ?",
+              "fa": "چطور می‌شود نگرانی فروشنده را بیان کرد بی‌آنکه به‌عنوان واقعیتی قطعی مطرح شود؟"
+            },
+            "options": {
+              "b": "Comme un résultat vérifié.",
+              "a": "Comme un témoignage.",
+              "c": "Comme une décision de la mairie."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Le journal cite aussi une commerçante qui craint de perdre des clients. C’est un témoignage, pas un résultat confirmé.",
+            "feedback": {
+              "fa": "این گفته نگرانی فروشنده را بازتاب می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "هنوز معلوم نیست جابه‌جایی واقعاً باعث از دست رفتن مشتری‌ها می‌شود یا نه.",
+              "c": "فروشنده نگرانی خودش را بیان می‌کند و از تصمیم شهرداری خبر نمی‌دهد."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.sources.g1",
+          "exercise": {
+            "id": "fr.b1.infos.sources.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Le site annonce un essai, mais ___ décision définitive n’est annoncée.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "chaque",
+              "b": "quelques",
+              "c": "aucune"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Le site annonce un essai, mais aucune décision définitive n’est annoncée.",
+            "feedback": {
+              "fa": "« Aucune » با « ne » نشان می‌دهد هیچ تصمیمی اعلام نشده است."
+            },
+            "distractorFeedback": {
+              "a": "« Chaque » معنی « هر » دارد و نفی کامل نمی‌سازد.",
+              "b": "« Quelques » با اسم جمع می‌آید و برای نفی کامل به کار نمی‌رود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "indefinis"
+        },
+        {
+          "id": "fr.b1.infos.sources.g2",
+          "exercise": {
+            "id": "fr.b1.infos.sources.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "« Avez-vous remarqué un changement ? » → On demandera à la commerçante ___ un changement.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "si elle a remarqué",
+              "b": "qu’elle a remarqué",
+              "c": "si a-t-elle remarqué"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "« Avez-vous remarqué un changement ? » → On demandera à la commerçante si elle a remarqué un changement.",
+            "feedback": {
+              "fa": "در پرسش غیرمستقیم بله‌یاخیر، « si » با ترتیب عادی فاعل و فعل می‌آید."
+            },
+            "distractorFeedback": {
+              "b": "« Qu’elle a remarqué » خبری را نقل می‌کند؛ « si elle a remarqué » نشان می‌دهد هنوز نمی‌دانیم فروشنده تغییری دیده است یا نه.",
+              "c": "در پرسش غیرمستقیم پس از « si » جای فاعل و فعل عوض نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "discours-indirect"
+        },
+        {
+          "id": "fr.b1.infos.sources.g3",
+          "exercise": {
+            "id": "fr.b1.infos.sources.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Le marché est toujours au même endroit et rien n’est décidé pour la suite : « Selon le journal, le marché ___ déménager. »",
+            "prompt": {
+              "fr": "Quelle forme présente le déménagement comme une possibilité à venir selon le journal ?",
+              "fa": "کدام صورت جابه‌جایی بازار را از دید روزنامه به‌عنوان احتمالی در آینده بیان می‌کند؟"
+            },
+            "options": {
+              "a": "pouvait",
+              "b": "pourrait",
+              "c": "a pu"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Le marché est toujours au même endroit et rien n’est décidé pour la suite : « Selon le journal, le marché pourrait déménager. »",
+            "feedback": {
+              "fa": "شرطی حال خبر تأییدنشده را به‌صورت یک احتمال بیان می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Pouvait » امکان جابه‌جایی را در گذشته بیان می‌کند.",
+              "c": "« A pu » امکان جابه‌جایی را به موقعیتی در گذشته محدود می‌کند و احتمال کنونی را بیان نمی‌کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "conditionnel-present"
+        }
+      ],
+      "usageNoteFa": "نام منبع را کنار هر خبر بیاورید. پیشنهاد، نظر و تصمیم اجراشده را از هم جدا کنید.",
+      "grammarTips": [
+        {
+          "tipFa": "« Aucune » با اسم مفرد مؤنث « décision » می‌آید و همراه « ne » یعنی هیچ تصمیمی اعلام نشده است.",
+          "examplesFr": [
+            "Sur le site de la ville, je lis qu’un essai est prévu samedi, mais aucune décision définitive n’est annoncée."
+          ],
+          "noteId": "indefinis"
+        }
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux repérer ce que deux sources confirment et ce qui reste incertain."
+        ],
+        "goals": [
+          "Je peux repérer ce que deux sources confirment et ce qui reste incertain."
+        ],
+        "reviewOf": [
+          "fr.b1.infos.article"
+        ],
+        "readingText": "Dans le journal de ce matin, on apprend que le marché pourrait quitter sa rue actuelle et s’installer sur la place de la mairie. L’article indique que les camions occupent beaucoup d’espace le matin. Il donne aussi la parole à une commerçante. Elle craint que certains clients qui viennent à pied ne trouvent pas le nouvel emplacement. C’est une inquiétude qu’elle exprime avant le déplacement.\n\nLe site officiel de la ville donne une précision utile pour les courses de ce week-end : un essai se tiendra samedi, sur la place. Après leurs achats, les habitants pourront donner leur avis. La page ne dit pas que le changement sera définitif.\n\nPour le bulletin du quartier, vous pouvez donc annoncer où se tiendra l’essai et joindre le lien municipal. Si vous mentionnez la crainte de la commerçante, attribuez-la à la personne interrogée par le journal. Vous pourrez comparer ses prévisions et son expérience après le samedi d’essai, quand elle aura vu comment les clients réagissent.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Que faut-il attribuer au site municipal et que faut-il attribuer à la commerçante ?",
+          "options": {
+            "a": "La décision de déménager vient du site, le prix des places vient de la commerçante.",
+            "b": "La date du test vient de la commerçante, la baisse des ventes vient du site.",
+            "c": "Le site annonce l’essai de samedi et la commerçante exprime une crainte pour sa clientèle."
+          },
+          "correctOptionId": "c"
+        },
+        "production": {
+          "promptFr": "Un blog annonce qu’une rue sera piétonne. La mairie annonce un essai d’une journée, sans décision définitive. Rédigez un bref résumé qui distingue les deux sources.",
+          "promptFa": "وبلاگی می‌گوید خیابانی پیاده‌راه می‌شود. شهرداری فقط از اجرای آزمایشی یک‌روزه خبر می‌دهد. خلاصه‌ای بنویسید که تفاوت دو منبع را روشن کند.",
+          "hintFa": "هر خبر را به منبعش نسبت دهید. مشخص کنید چه چیزی قطعی و چه چیزی در دست بررسی است.",
+          "sampleAnswer": "Le blog présente la rue comme un futur espace piéton. Selon la mairie, seul un essai d’une journée est prévu. Le passage permanent en rue piétonne n’a donc pas encore été décidé.",
+          "checklistFr": [
+            "J’attribue les informations aux deux sources.",
+            "Je sépare l’essai de la décision."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Un voisin annonce un déménagement définitif dès samedi. Corrigez l’information et dites où la vérifier.",
+          "promptFa": "همسایه می‌گوید جابه‌جایی از شنبه قطعی است. خبر را اصلاح کنید و منبع بررسی را پیشنهاد دهید.",
+          "hintFa": "اول بخش درست را بگویید. بعد برداشت قطعی را با اشاره به منبع اصلاح کنید.",
+          "sampleAnswer": "Samedi, il y aura bien un changement, mais c’est seulement un essai. Pour savoir si le déplacement deviendra permanent, on peut consulter la prochaine annonce sur le site de la ville.",
+          "checklistFr": [
+            "Je clarifie ce qui a lieu samedi.",
+            "Je donne une source de vérification."
+          ]
+        }
+      },
+      "grammarNoteIds": [
+        "indefinis",
+        "discours-indirect",
+        "conditionnel-present"
+      ],
+      "resourceTags": [
+        "presse-locale",
+        "marché",
+        "mairie",
+        "vérification-des-sources"
+      ]
+    },
+    {
+      "id": "fr.b1.infos.rectificatif",
+      "unitId": "fr.b1.infos",
+      "level": "B1",
+      "targetLanguage": "fr",
+      "titleFr": "Rectifier une information publique",
+      "objectiveFr": "Je peux corriger un malentendu sans diffuser de détails incertains.",
+      "order": 3,
+      "cover": "images/practice-pilot/lesson_pilot_b1_rectificatif.jpg",
+      "generation": "llm",
+      "status": "draft",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Lina",
+          "french": "Le message du groupe affirme que la bibliothèque est fermée toute la semaine. Une voisine a failli annuler son rendez-vous avec le club de lecture. Elle avait déjà transféré la nouvelle.",
+          "persian": "پیام گروه با قطعیت می‌گوید کتابخانه تمام هفته بسته است. نزدیک بود همسایه‌ای قرارش با گروه کتاب‌خوانی را لغو کند. خبر را هم برای دیگران فرستاده بود."
+        },
+        {
+          "id": "t2",
+          "speaker": "Paul",
+          "french": "L’affiche dit seulement que l’entrée principale sera fermée mercredi matin. J’ai pris une photo en passant devant. On y voit aussi un petit plan avec le chemin à suivre.",
+          "persian": "روی تابلو فقط نوشته که ورودی اصلی چهارشنبه صبح بسته خواهد بود. وقتی از جلویش رد شدم عکس گرفتم. در عکس نقشهٔ کوچکی هم از مسیر پیداست."
+        },
+        {
+          "id": "t3",
+          "speaker": "Lina",
+          "french": "Est-ce qu’on peut entrer par la cour pendant les travaux ? Je voudrais vérifier avant de répondre, parce que certaines personnes ont déjà organisé leur déplacement pour ce matin-là.",
+          "persian": "موقع کار می‌توان از حیاط وارد شد؟ می‌خواهم قبل از پاسخ مطمئن شوم، چون بعضی‌ها برای رفتن در آن صبح برنامه ریخته‌اند."
+        },
+        {
+          "id": "t4",
+          "speaker": "Paul",
+          "french": "Oui, l’entrée par la cour est autorisée de neuf heures à midi. Pour trouver la cour, il faut longer le bâtiment et prendre le portail à gauche après les travaux.",
+          "persian": "بله، ورود از حیاط از ساعت نه تا ظهر مجاز است. برای پیدا کردن حیاط باید از کنار ساختمان بروید و بعد از محل تعمیرات از درِ سمت چپ وارد شوید."
+        },
+        {
+          "id": "t5",
+          "speaker": "Lina",
+          "french": "Alors je corrige le message en précisant le jour, l’heure et l’entrée. Je vais joindre la photo de l’avis et demander aux personnes qui ont partagé l’information de transmettre la correction.",
+          "persian": "پس پیام را با ذکر روز، ساعت و ورودی درست اصلاح می‌کنم. عکس اطلاعیه را ضمیمه می‌کنم و از کسانی که خبر را پخش کرده‌اند می‌خواهم اصلاحیه را هم بفرستند."
+        },
+        {
+          "id": "t6",
+          "speaker": "Paul",
+          "french": "Bonne idée. Ajoute que les horaires habituels reprennent l’après-midi. Mets le mot correction au début du message. Les gens comprendront qu’il remplace celui qu’ils ont déjà lu.",
+          "persian": "فکر خوبی است. اضافه کن که بعدازظهر ساعت‌های عادی دوباره برقرار می‌شود. کلمهٔ اصلاحیه را اول پیام بگذار. این‌طوری می‌فهمند جای پیام قبلی را می‌گیرد."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "un rectificatif",
+          "persian": "اصلاحیه"
+        },
+        {
+          "french": "affirmer",
+          "persian": "با قطعیت گفتن"
+        },
+        {
+          "french": "une entrée principale",
+          "persian": "ورودی اصلی"
+        },
+        {
+          "french": "reprendre",
+          "persian": "از سر گرفته شدن"
+        }
+      ],
+      "questions": [
+        {
+          "id": "fr.b1.infos.rectificatif.q1",
+          "exercise": {
+            "id": "fr.b1.infos.rectificatif.q1",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "L’affiche dit seulement que l’entrée principale sera fermée mercredi matin.",
+            "prompt": {
+              "fr": "Quelle partie de la bibliothèque est touchée par la fermeture du mercredi matin ?",
+              "fa": "تعطیلی صبح چهارشنبه کدام بخش کتابخانه را در بر می‌گیرد؟"
+            },
+            "options": {
+              "b": "Toute la bibliothèque.",
+              "c": "La cour.",
+              "a": "L’entrée principale."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "L’affiche dit seulement que l’entrée principale sera fermée mercredi matin.",
+            "feedback": {
+              "fa": "طبق اطلاعیه فقط ورودی اصلی صبح چهارشنبه بسته است."
+            },
+            "distractorFeedback": {
+              "b": "اطلاعیه فقط از بسته شدن ورودی اصلی خبر می‌دهد و ورود از حیاط ممکن است.",
+              "c": "ورود از حیاط از ساعت ۹ تا ۱۲ مجاز است."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.q2",
+          "exercise": {
+            "id": "fr.b1.infos.rectificatif.q2",
+            "revision": 2,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "درک نکتهٔ کلیدی گفت‌وگو"
+            },
+            "stimulus": "L’affiche dit seulement que l’entrée principale sera fermée mercredi matin. Ajoute que les horaires habituels reprennent l’après-midi.",
+            "prompt": {
+              "fr": "Quand les horaires habituels reprennent-ils ?",
+              "fa": "ساعت کاری عادی کتابخانه از چه زمانی دوباره برقرار می‌شود؟"
+            },
+            "options": {
+              "a": "Mercredi après-midi.",
+              "b": "Vendredi.",
+              "c": "La semaine suivante."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "L’affiche dit seulement que l’entrée principale sera fermée mercredi matin. Ajoute que les horaires habituels reprennent l’après-midi.",
+            "feedback": {
+              "fa": "ساعت کاری عادی از بعدازظهر چهارشنبه دوباره برقرار است."
+            },
+            "distractorFeedback": {
+              "b": "ساعت کاری عادی همان چهارشنبه بعدازظهر برمی‌گردد.",
+              "c": "برای مراجعه در ساعت‌های عادی فقط باید تا بعدازظهر همان روز صبر کرد."
+            }
+          }
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.g1",
+          "exercise": {
+            "id": "fr.b1.infos.rectificatif.g1",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "Pour indiquer les deux limites de l’horaire : « L’entrée par la cour est autorisée ___ neuf heures à midi. »",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "de",
+              "b": "depuis",
+              "c": "pendant"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Pour indiquer les deux limites de l’horaire : « L’entrée par la cour est autorisée de neuf heures à midi. »",
+            "feedback": {
+              "fa": "« De … à … » ابتدا و انتهای بازهٔ زمانی را مشخص می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "« Depuis » آغاز وضعیتی ادامه‌دار را بیان می‌کند و در این ساخت با « à midi » جفت نمی‌شود.",
+              "c": "« Pendant » مدت یا بازه را معرفی می‌کند و جای « de » را در « de … à … » نمی‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "date-et-heure"
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.g2",
+          "exercise": {
+            "id": "fr.b1.infos.rectificatif.g2",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "L’affiche dit : « L’entrée principale sera fermée mercredi matin. » → L’affiche indique ___ l’entrée principale sera fermée mercredi matin.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "si",
+              "b": "que",
+              "c": "de"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "L’affiche dit : « L’entrée principale sera fermée mercredi matin. » → L’affiche indique que l’entrée principale sera fermée mercredi matin.",
+            "feedback": {
+              "fa": "« Que » جملهٔ خبریِ نقل‌شده را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "« Si » برای نقل سؤال بله‌یاخیر است؛ اطلاعیه بسته شدن ورودی را اعلام می‌کند.",
+              "c": "« De » نمی‌تواند جملهٔ صرف‌شدهٔ « l’entrée principale sera fermée » را پس از « indique » معرفی کند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "discours-indirect"
+        },
+        {
+          "id": "fr.b1.infos.rectificatif.g3",
+          "exercise": {
+            "id": "fr.b1.infos.rectificatif.g3",
+            "revision": 1,
+            "level": "B1",
+            "targetLanguage": "fr",
+            "objective": {
+              "fa": "انتخاب صورت درست برای کامل کردن جمله"
+            },
+            "stimulus": "J’ai pris une photo de l’affiche en ___ devant la bibliothèque.",
+            "prompt": {
+              "fr": "Quel choix complète la phrase ?",
+              "fa": "کدام گزینه جمله را کامل می‌کند؟"
+            },
+            "options": {
+              "a": "passer",
+              "b": "passe",
+              "c": "passant"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "J’ai pris une photo de l’affiche en passant devant la bibliothèque.",
+            "feedback": {
+              "fa": "« En passant » شکل « gérondif » است و هم‌زمانی دو کار را نشان می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "پس از « en » در ساخت « gérondif » مصدر نمی‌آید.",
+              "b": "« Passe » فعل صرف‌شده است و پس از « en » این ساخت را نمی‌سازد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "gerondif"
+        }
+      ],
+      "usageNoteFa": "اصلاحیه را با همان بخش اشتباه شروع کنید و تنها اطلاعاتی را قطعی بنویسید که در اطلاعیه آمده است.",
+      "grammarTips": [
+        {
+          "tipFa": "« De … à … » دو سر یک بازه را مشخص می‌کند. این بازه به مجوز ورود از حیاط مربوط است.",
+          "examplesFr": [
+            "Oui, l’entrée par la cour est autorisée de neuf heures à midi."
+          ],
+          "noteId": "date-et-heure"
+        }
+      ],
+      "study": {
+        "canDoFr": [
+          "Je peux corriger un malentendu sans diffuser de détails incertains."
+        ],
+        "goals": [
+          "Je peux corriger un malentendu sans diffuser de détails incertains."
+        ],
+        "reviewOf": [
+          "fr.b1.infos.sources"
+        ],
+        "readingText": "Correction au sujet de la bibliothèque municipale. Un message diffusé hier dans le groupe annonçait une fermeture pour toute la semaine. Nous avons vérifié l’affiche à l’entrée : seuls les travaux de mercredi matin empêchent d’utiliser la porte principale. La bibliothèque restera ouverte et le club de lecture se retrouvera à l’heure prévue.\n\nMercredi, entre neuf heures et midi, prenez l’entrée qui donne sur la cour. En venant de l’arrêt de bus, longez le bâtiment, puis prenez le portail à gauche après la zone de travaux. Le plan joint à ce message montre ce trajet. L’après-midi, l’entrée principale sera à nouveau ouverte et la bibliothèque reprendra ses horaires habituels.\n\nSi vous avez transféré le premier message, merci d’envoyer cette correction aux mêmes personnes. Une lectrice avait déjà prévu de changer son rendez-vous à cause de cette erreur. En cas de doute, vérifiez l’affiche ou demandez confirmation à l’accueil avant de modifier vos projets.",
+        "listening": {
+          "turnIds": [
+            "t1",
+            "t2",
+            "t3",
+            "t4",
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Quelle correction le groupe doit-il transmettre aux personnes qui ont lu le premier message ?",
+          "options": {
+            "a": "Mercredi matin, on peut entrer par la cour, puis les horaires habituels reprennent l’après-midi.",
+            "b": "Toute la bibliothèque est fermée jusqu’à mercredi midi, puis la cour rouvre.",
+            "c": "L’entrée principale ferme toute la semaine et l’accès passe par la cour chaque jour."
+          },
+          "correctOptionId": "a"
+        },
+        "production": {
+          "promptFr": "Un groupe affirme que la piscine ferme vendredi. L’avis dit que seul le grand bassin ferme vendredi matin. Le petit bassin reste ouvert. Écrivez un rectificatif.",
+          "promptFa": "گروه می‌گوید استخر جمعه بسته است. اطلاعیه می‌گوید فقط حوض بزرگ جمعه صبح بسته است و حوض کوچک باز می‌ماند. اصلاحیه بنویسید.",
+          "hintFa": "به پیام قبلی اشاره کنید، تفاوت را بگویید و گزینهٔ قابل استفاده را مشخص کنید.",
+          "sampleAnswer": "Petite correction : la piscine ne ferme pas entièrement vendredi. Selon l’avis, seul le grand bassin est fermé le matin. Le petit bassin reste ouvert. Pensez à vérifier les horaires habituels avant de venir.",
+          "checklistFr": [
+            "Je corrige la généralisation.",
+            "Je précise ce qui reste ouvert."
+          ]
+        },
+        "speaking": {
+          "promptFr": "Quelqu’un demande si les vestiaires seront ouverts. L’avis n’en parle pas. Répondez en distinguant ce que vous savez de ce qu’il faut vérifier.",
+          "promptFa": "کسی می‌پرسد رختکن‌ها بازند یا نه. اطلاعیه چیزی نمی‌گوید. دانسته‌ها را از اطلاعاتی که باید بررسی شوند جدا کنید.",
+          "hintFa": "آنچه را اطلاعیه تأیید می‌کند بگویید و برای بخش نامعلوم یک راه بررسی بدهید.",
+          "sampleAnswer": "Je sais que le petit bassin reste ouvert, mais l’avis ne donne aucune information sur les vestiaires. Le mieux serait d’appeler l’accueil avant de partir.",
+          "checklistFr": [
+            "Je marque la limite de l’information.",
+            "Je propose une vérification concrète."
+          ]
+        }
+      },
+      "grammarNoteIds": [
+        "date-et-heure",
+        "discours-indirect",
+        "gerondif"
+      ],
+      "resourceTags": [
+        "bibliothèque",
+        "horaires",
+        "travaux",
+        "rectification"
+      ]
+    }
+  ]
+}

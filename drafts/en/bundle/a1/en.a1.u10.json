@@ -93,12 +93,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "تشخیص فعالیت‌هایی که سم دوست دارد"
+              "fa": "تشخیص فعالیت‌هایی که سَم دوست دارد"
             },
             "stimulus": "Sam: I like drawing and listening to music.",
             "prompt": {
-              "fr": "What does Sam like?",
-              "fa": "سم چه فعالیت‌هایی را دوست دارد؟"
+              "fr": "Which two activities does Sam name here?",
+              "fa": "سَم در اینجا از کدام دو فعالیت نام می‌برد؟"
             },
             "options": {
               "a": "Drawing and listening to music",
@@ -110,11 +110,11 @@
             ],
             "evidence": "I like drawing and listening to music.",
             "feedback": {
-              "fa": "سم نقاشی‌کشیدن و گوش‌دادن به موسیقی را دوست دارد."
+              "fa": "سَم از نقاشی کشیدن و گوش دادن به موسیقی نام می‌برد."
             },
             "distractorFeedback": {
-              "b": "سم در این جمله نقاشی‌کشیدن و گوش‌دادن به موسیقی را می‌گوید.",
-              "c": "سم در این جمله نقاشی‌کشیدن و گوش‌دادن به موسیقی را می‌گوید."
+              "b": "در این جمله سَم از نقاشی و گوش دادن به موسیقی می‌گوید؛ «playing games» را مایا در جمله‌ای دیگر به کار می‌برد.",
+              "c": "«drawing» یعنی نقاشی کشیدن و «listening to music» یعنی گوش دادن به موسیقی."
             }
           }
         },
@@ -126,12 +126,12 @@
             "level": "A1",
             "targetLanguage": "en",
             "objective": {
-              "fa": "فهمیدن اینکه سم کجا کتاب می‌خواند"
+              "fa": "فهمیدن اینکه سَم کجا کتاب می‌خواند"
             },
-            "stimulus": "Sam: Yes, I do. I read at home in the evening.",
+            "stimulus": "Maya: Do you like reading, too?\nSam: Yes, I do. I read at home in the evening.",
             "prompt": {
               "fr": "Where does Sam read?",
-              "fa": "سم کجا کتاب می‌خواند؟"
+              "fa": "سَم کجا کتاب می‌خواند؟"
             },
             "options": {
               "a": "At school",
@@ -143,11 +143,11 @@
             ],
             "evidence": "I read at home in the evening.",
             "feedback": {
-              "fa": "سم می‌گوید در خانه کتاب می‌خواند."
+              "fa": "سَم می‌گوید در خانه کتاب می‌خواند."
             },
             "distractorFeedback": {
-              "a": "سم در خانه کتاب می‌خواند، نه در مدرسه.",
-              "c": "سم در خانه کتاب می‌خواند، نه در پارک."
+              "a": "سَم در خانه کتاب می‌خواند، نه در مدرسه.",
+              "c": "سَم در خانه کتاب می‌خواند، نه در پارک."
             }
           }
         },
@@ -174,15 +174,17 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "I like ___ games with my sister.",
+            "evidence": "I like playing games with my sister.",
             "feedback": {
-              "fa": "بعد از like برای بیان علاقه به فعالیت، playing به کار می‌رود."
+              "fa": "در الگوی «like + ing» برای نام بردن از فعالیت، «playing» می‌آید."
             },
             "distractorFeedback": {
-              "a": "پس از like برای بیان علاقه به این فعالیت، شکل playing لازم است.",
-              "b": "پس از like برای بیان علاقه به این فعالیت، شکل playing لازم است."
+              "a": "«play» شکل پایه است و در این الگو بعد از «like» باید «playing» بیاید.",
+              "b": "«plays» شکل حال سادهٔ سوم‌شخص مفرد است؛ برای نام بردن از بازی در این جمله از «playing» استفاده می‌کنیم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "like-ing"
         },
         {
           "id": "en.a1.free-time.hobbies.q4",
@@ -203,6 +205,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.free-time.hobbies.g1",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان علاقه با like، love و hate و فعل ing‌دار"
+            },
+            "stimulus": "I like ___ to music.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "listening",
+              "b": "listen",
+              "c": "listens"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I like listening to music.",
+            "feedback": {
+              "fa": "«listening» شکل «ing»دار فعل برای بیان علاقه به گوش دادن است."
+            },
+            "distractorFeedback": {
+              "b": "«listen» شکل پایه است؛ در الگوی «like + ing» به «listening» نیاز داریم.",
+              "c": "«listens» شکل حال سادهٔ سوم‌شخص مفرد است؛ اینجا «listening» نامِ فعالیتِ گوش دادن به موسیقی را می‌رساند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "like-ing"
+        },
+        {
+          "id": "en.a1.free-time.hobbies.g2",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حال ساده: جملهٔ مثبت"
+            },
+            "stimulus": "I ___ at home in the evening.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "reads",
+              "b": "read",
+              "c": "reading"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "I read at home in the evening.",
+            "feedback": {
+              "fa": "«read» شکل پایهٔ فعل است که با «I» برای بیان عادت به کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "پایان «s» در «reads» برای سوم‌شخص مفرد است.",
+              "c": "جملهٔ خبری حال ساده با «I» شکل پایهٔ فعل را می‌گیرد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple"
+        },
+        {
+          "id": "en.a1.free-time.hobbies.g3",
+          "exercise": {
+            "id": "en.a1.free-time.hobbies.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختن پرسش حال ساده با «do»"
+            },
+            "stimulus": "___ you like reading, too?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Does",
+              "b": "Are",
+              "c": "Do"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Do you like reading, too?",
+            "feedback": {
+              "fa": "در پرسش حال ساده با «you like»، جمله را با «Do» شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Does» با سوم‌شخص مفرد می‌آید؛ برای پرسیدن از مخاطب می‌گوییم «Do you like reading?».",
+              "b": "برای پرسیدن با فعل «like» در حال ساده و فاعل «you» از «Do» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "present-simple-neg-questions"
         }
       ],
       "generation": "llm",
@@ -212,13 +319,13 @@
       "grammarNoteIds": [
         "like-ing",
         "present-simple",
-        "yes-no-questions"
+        "present-simple-neg-questions"
       ],
       "unitId": "en.a1.u10",
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "بعد از like، برای نام‌بردن از فعالیت، فعل را با ing بیاورید؛ مانند like reading و like playing.",
+          "tipFa": "برای گفتن اینکه فعالیتی را دوست دارید، می‌توانید بعد از «like» شکل «ing»دار فعل را بیاورید.",
           "examplesFr": [
             "I like drawing.",
             "I like playing games."
@@ -226,12 +333,12 @@
           "noteId": "like-ing"
         },
         {
-          "tipFa": "برای پرسیدن دربارهٔ علاقه، از Do you like و سپس نام فعالیت استفاده کنید.",
+          "tipFa": "برای پرسیدن اینکه مخاطب کاری یا چیزی را دوست دارد، از «Do you like ...?» استفاده کنید.",
           "examplesFr": [
             "Do you like reading?",
             "Do you like music?"
           ],
-          "noteId": "yes-no-questions"
+          "noteId": "present-simple-neg-questions"
         }
       ],
       "resourceTags": [
@@ -362,7 +469,7 @@
             "objective": {
               "fa": "تشخیص توانایی لئو در شنا"
             },
-            "stimulus": "Leo: Yes, I can. I can swim in the pool.",
+            "stimulus": "Ava: Hi, Leo. Can you swim?\nLeo: Yes, I can. I can swim in the pool.",
             "prompt": {
               "fr": "Can Leo swim?",
               "fa": "آیا لئو می‌تواند شنا کند؟"
@@ -370,7 +477,7 @@
             "options": {
               "a": "No, he can’t.",
               "b": "Yes, he can.",
-              "c": "Yes, he can ride a bike."
+              "c": "Yes, but not in a pool."
             },
             "acceptedOptionIds": [
               "b"
@@ -380,8 +487,8 @@
               "fa": "لئو می‌گوید که می‌تواند در استخر شنا کند."
             },
             "distractorFeedback": {
-              "c": "لئو می‌تواند شنا کند؛ دوچرخه‌سواری را در این گفت‌وگو بلد نیست.",
-              "a": "لئو می‌گوید که می‌تواند شنا کند."
+              "c": "لئو مشخصاً می‌گوید در استخر می‌تواند شنا کند.",
+              "a": "لئو به پرسش «Can you swim?» با «Yes, I can» جواب می‌دهد."
             }
           }
         },
@@ -395,7 +502,7 @@
             "objective": {
               "fa": "فهمیدن اینکه لئو چه کاری را نمی‌تواند انجام دهد"
             },
-            "stimulus": "Leo: No, I can’t. But I can play football.",
+            "stimulus": "Leo: Yes, I can. I can swim in the pool.\nAva: Can you ride a bike?\nLeo: No, I can’t. But I can play football.",
             "prompt": {
               "fr": "What can’t Leo do?",
               "fa": "لئو چه کاری را نمی‌تواند انجام دهد؟"
@@ -408,12 +515,12 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "No, I can’t.",
+            "evidence": "Can you ride a bike?\nLeo: No, I can’t.",
             "feedback": {
               "fa": "لئو در پاسخ به پرسش دربارهٔ دوچرخه‌سواری می‌گوید که نمی‌تواند این کار را انجام دهد."
             },
             "distractorFeedback": {
-              "a": "لئو می‌گوید که می‌تواند شنا کند.",
+              "a": "لئو می‌گوید می‌تواند در استخر شنا کند؛ دوچرخه‌سواری بلد نیست.",
               "b": "لئو می‌گوید که می‌تواند فوتبال بازی کند."
             }
           }
@@ -441,15 +548,17 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "you draw?",
+            "evidence": "Can you draw?",
             "feedback": {
               "fa": "برای پرسیدن دربارهٔ توانایی، Can را پیش از you می‌آوریم."
             },
             "distractorFeedback": {
-              "b": "برای پرسیدن دربارهٔ توانایی از Can استفاده می‌کنیم، نه Are.",
-              "c": "برای پرسیدن دربارهٔ توانایی از Can استفاده می‌کنیم، نه Do."
+              "b": "«Are» در پرسش حال استمراری با «drawing» می‌آید؛ اینجا برای توانایی «Can you draw?» می‌گوییم.",
+              "c": "«Do you draw?» دربارهٔ انجام این کار می‌پرسد؛ برای پرسیدن توانایی از «Can» استفاده می‌کنیم."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
         },
         {
           "id": "en.a1.free-time.abilities.q4",
@@ -472,6 +581,111 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.free-time.abilities.g1",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "توانایی و اجازه با can و can't"
+            },
+            "stimulus": "I can ___ in the pool.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "swims",
+              "b": "swimming",
+              "c": "swim"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "I can swim in the pool.",
+            "feedback": {
+              "fa": "برای بیان توانایی، بعد از «can» فعل «swim» به شکل ساده می‌آید."
+            },
+            "distractorFeedback": {
+              "a": "پس از «can» به فعل «swim» حرف «s» اضافه نمی‌کنیم.",
+              "b": "پس از «can» شکل سادهٔ فعل می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
+        },
+        {
+          "id": "en.a1.free-time.abilities.g2",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان علاقه با like، love و hate و فعل ing‌دار"
+            },
+            "stimulus": "I like ___ at home.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "drawing",
+              "b": "draw",
+              "c": "draws"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I like drawing at home.",
+            "feedback": {
+              "fa": "«drawing» شکل «ing»دار فعل برای بیان علاقه به نقاشی است."
+            },
+            "distractorFeedback": {
+              "b": "«draw» شکل پایه است؛ در الگوی «like + ing» به «drawing» نیاز داریم.",
+              "c": "«draws» شکل حال سادهٔ سوم‌شخص مفرد است؛ اینجا «drawing» نامِ فعالیتِ نقاشی کشیدن را می‌رساند."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "like-ing"
+        },
+        {
+          "id": "en.a1.free-time.abilities.g3",
+          "exercise": {
+            "id": "en.a1.free-time.abilities.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ساختن پرسش توانایی با «can»"
+            },
+            "stimulus": "Ava asks Leo about swimming.",
+            "prompt": {
+              "fr": "Which question asks Leo if he can swim?",
+              "fa": "کدام پرسش از لئو می‌پرسد که آیا می‌تواند شنا کند؟"
+            },
+            "options": {
+              "a": "Do you swim?",
+              "b": "Can you swim?",
+              "c": "You can swim."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Can you swim?",
+            "feedback": {
+              "fa": "برای پرسیدن دربارهٔ توانایی، «Can» را پیش از «you» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "«Do you swim?» دربارهٔ انجام این کار می‌پرسد؛ برای پرسیدن توانایی شنا از «Can you swim?» استفاده می‌کنیم.",
+              "c": "«You can swim.» جملهٔ خبری است؛ در پرسش دربارهٔ توانایی، «can» پیش از «you» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "can-cant"
         }
       ],
       "generation": "llm",
@@ -480,8 +694,7 @@
       "cover": "images/en/a1/en.a1.free-time.abilities.webp",
       "grammarNoteIds": [
         "can-cant",
-        "like-ing",
-        "yes-no-questions"
+        "like-ing"
       ],
       "unitId": "en.a1.u10",
       "order": 2,

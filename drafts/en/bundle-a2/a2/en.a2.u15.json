@@ -140,7 +140,7 @@
             },
             "distractorFeedback": {
               "b": "جردن می‌گوید اتاق جمعه در دسترس است.",
-              "c": "جردن تأیید می‌کند که صبحانه شامل هزینه است."
+              "c": "جردن تأیید می‌کند که هزینهٔ صبحانه در قیمت اتاق حساب شده است."
             }
           }
         },
@@ -200,7 +200,7 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "I booked online ",
+            "evidence": "I booked online last week.",
             "feedback": {
               "fa": "مایا می‌گوید هفتهٔ پیش آنلاین رزرو کرده است."
             },
@@ -224,8 +224,8 @@
               "I"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -261,6 +261,111 @@
               "c": "رزرو مایا اصلاح شده و نیازی به رزرو دوباره نیست."
             }
           }
+        },
+        {
+          "id": "en.a2.u15.l1.g1",
+          "exercise": {
+            "id": "en.a2.u15.l1.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could I ___ your confirmation email?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "seeing",
+              "b": "see",
+              "c": "to see"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could I see your confirmation email?",
+            "feedback": {
+              "fa": "برای درخواست دیدن ایمیل رزرو، در ساختار «Could» شکل سادهٔ «see» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "a": "«seeing» شکل ing است؛ در این جمله «Could» به شکل سادهٔ «see» نیاز دارد.",
+              "c": "«to see» با to آمده است؛ در این جمله «Could» با شکل سادهٔ «see» می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.a2.u15.l1.g2",
+          "exercise": {
+            "id": "en.a2.u15.l1.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "I ___ the original reservation a minute ago.",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "found",
+              "b": "find",
+              "c": "finded"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "I found the original reservation a minute ago.",
+            "feedback": {
+              "fa": "«found» شکل گذشتهٔ «find» است."
+            },
+            "distractorFeedback": {
+              "b": "«find» شکل پایه است و این جمله به شکل گذشته نیاز دارد.",
+              "c": "«find» بی‌قاعده است و با افزودن ed به گذشته تبدیل نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
+        },
+        {
+          "id": "en.a2.u15.l1.g3",
+          "exercise": {
+            "id": "en.a2.u15.l1.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ a room away from the elevator, please?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Do I could have",
+              "b": "Could have I",
+              "c": "Could I have"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Could I have a room away from the elevator, please?",
+            "feedback": {
+              "fa": "در درخواست مؤدبانهٔ اتاق، ترتیب Could + I + have است."
+            },
+            "distractorFeedback": {
+              "a": "خود Could پرسش را می‌سازد و به do نیازی ندارد.",
+              "b": "در Could have I، جای have و I عوض شده است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -275,7 +380,7 @@
       "order": 1,
       "grammarTips": [
         {
-          "tipFa": "Could I و Could you درخواست را مؤدبانه می‌کنند. پس از could، فعل ساده و بدون to می‌آید؛ در انگلیسی پیش از room و email مفرد، حرف تعریف را فراموش نکنید.",
+          "tipFa": "برای درخواست مؤدبانه، could را اول می‌آوریم و بعد از فاعل از شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
             "Could I see your confirmation email?",
             "Could I have a room away from the elevator?"
@@ -283,17 +388,17 @@
           "noteId": "could-requests"
         },
         {
-          "tipFa": "وقتی زمان گذشته مشخص است، گذشتهٔ ساده به کار می‌رود. booked با last week به کار رفته و شکل گذشتهٔ book است.",
+          "tipFa": "found شکل بی‌قاعدهٔ گذشتهٔ find است؛ کارمند هتل می‌گوید رزرو اولیه را پیدا کرده است.",
           "examplesFr": [
-            "I booked online last week."
+            "I found the original reservation."
           ],
           "noteId": "past-simple-irregular"
         }
       ],
       "resourceTags": [
         "hotels",
-        "travel",
-        "a2"
+        "reservations",
+        "polite-requests"
       ],
       "study": {
         "canDoFr": [
@@ -471,7 +576,7 @@
             },
             "distractorFeedback": {
               "b": "موزه در گفت‌وگو محدودیتی برای چمدان اعلام نکرده است.",
-              "c": "نوآ برای دو شب اتاق رزرو کرده و قصد تحویل اتاق را ندارد."
+              "c": "نوآ برای ورود به هتل آمده و هنوز اتاقش را تحویل نگرفته است."
             }
           }
         },
@@ -483,28 +588,28 @@
             "level": "A2",
             "targetLanguage": "en",
             "objective": {
-              "fa": "درک جزئیات گفت‌وگو"
+              "fa": "فهمیدن زمان جابه‌جایی ایستگاه اتوبوس"
             },
-            "stimulus": "Priya: Here you are. The museum is three stops away, and the bus comes every twenty minutes.\nNoah: The next bus is in twenty-five minutes, so I will walk to the park first.",
+            "stimulus": "Noah: Thanks. Can I take the number 6 bus to the science museum?\nPriya: Yes, but the bus stop moved across the street during road work.",
             "prompt": {
-              "fr": "Why will Noah walk to the park first?",
-              "fa": "چرا نوآ اول تا پارک پیاده می‌رود؟"
+              "fr": "When did the bus stop move across the street?",
+              "fa": "ایستگاه اتوبوس چه زمانی به آن طرف خیابان منتقل شد؟"
             },
             "options": {
-              "a": "The next bus comes in twenty-five minutes.",
-              "b": "The museum is closed today.",
-              "c": "The bus stop is inside the park."
+              "a": "During road work",
+              "b": "When the museum moved",
+              "c": "When the hotel opened"
             },
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "The next bus is in twenty-five minutes,",
+            "evidence": "the bus stop moved across the street during road work.",
             "feedback": {
-              "fa": "نوآ می‌گوید اتوبوس بعدی بیست‌وپنج دقیقهٔ دیگر می‌رسد."
+              "fa": "پریا می‌گوید ایستگاه هنگام کارهای عمرانی خیابان به آن طرف خیابان منتقل شد."
             },
             "distractorFeedback": {
-              "b": "هیچ‌کس نمی‌گوید موزه امروز تعطیل است.",
-              "c": "ایستگاه به آن طرف خیابان منتقل شده، نه داخل پارک."
+              "b": "موزه مقصد نوآست؛ پریا می‌گوید ایستگاه هنگام کارهای عمرانی جابه‌جا شد.",
+              "c": "پریا زمان جابه‌جایی را به کارهای عمرانی مربوط می‌داند و حرفی از افتتاح هتل نمی‌زند."
             }
           }
         },
@@ -520,8 +625,8 @@
             },
             "stimulus": "The museum is three stops away, and the bus comes every ___ minutes.",
             "prompt": {
-              "fr": "The bus comes every ___ minutes.",
-              "fa": "اتوبوس هر چند دقیقه می‌آید؟"
+              "fr": "Complete the sentence from the dialogue.",
+              "fa": "جمله را طبق گفت‌وگو کامل کنید."
             },
             "options": {
               "a": "twenty",
@@ -531,13 +636,13 @@
             "acceptedOptionIds": [
               "a"
             ],
-            "evidence": "the bus comes every ",
+            "evidence": "The museum is three stops away, and the bus comes every twenty minutes.",
             "feedback": {
-              "fa": "روزا می‌گوید اتوبوس هر بیست دقیقه می‌آید."
+              "fa": "پریا می‌گوید اتوبوس هر بیست دقیقه می‌آید."
             },
             "distractorFeedback": {
-              "b": "در گفت‌وگو فاصلهٔ پانزده‌دقیقه‌ای گفته نشده است.",
-              "c": "در گفت‌وگو فاصلهٔ سی‌دقیقه‌ای گفته نشده است."
+              "b": "فاصلهٔ حرکت اتوبوس‌ها بیست دقیقه است، نه پانزده دقیقه.",
+              "c": "پریا می‌گوید اتوبوس هر بیست دقیقه می‌آید، نه هر نیم ساعت."
             }
           }
         },
@@ -563,8 +668,8 @@
               "claim"
             ],
             "prompt": {
-              "fr": "Put the words in order.",
-              "fa": "واژه‌ها را به ترتیب درست بچینید."
+              "fr": "Put the words in the same order as in the dialogue.",
+              "fa": "واژه‌ها را به همان ترتیبِ گفت‌وگو بچینید."
             }
           }
         },
@@ -600,6 +705,111 @@
               "c": "نقشه برای پیدا کردن مسیر بود و پریا آن را درخواست نمی‌کند."
             }
           }
+        },
+        {
+          "id": "en.a2.u15.l2.g1",
+          "exercise": {
+            "id": "en.a2.u15.l2.g1",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "فعل ساده پس از فعل کمکی"
+            },
+            "stimulus": "Could you ___ my suitcase here?",
+            "prompt": {
+              "fr": "Complete the sentence.",
+              "fa": "جمله را کامل کنید."
+            },
+            "options": {
+              "a": "keep",
+              "b": "to keep",
+              "c": "keeping"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Could you keep my suitcase here?",
+            "feedback": {
+              "fa": "برای درخواست نگهداری چمدان، در ساختار «Could» شکل سادهٔ «keep» را به کار می‌بریم."
+            },
+            "distractorFeedback": {
+              "b": "«to keep» با to آمده است؛ در این جمله «Could» با شکل سادهٔ «keep» می‌آید.",
+              "c": "«keeping» شکل ing است؛ در این جمله «Could» به شکل سادهٔ «keep» نیاز دارد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
+        },
+        {
+          "id": "en.a2.u15.l2.g2",
+          "exercise": {
+            "id": "en.a2.u15.l2.g2",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "گذشتهٔ فعل بی‌قاعده"
+            },
+            "stimulus": "The last guest ___ late.",
+            "prompt": {
+              "fr": "Complete the hotel clerk’s line about the last guest.",
+              "fa": "جملهٔ کارمند هتل را دربارهٔ مهمان قبلی کامل کنید."
+            },
+            "options": {
+              "a": "leave",
+              "b": "leaved",
+              "c": "left"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "The last guest left late.",
+            "feedback": {
+              "fa": "«left» شکل گذشتهٔ «leave» است."
+            },
+            "distractorFeedback": {
+              "a": "«leave» شکل پایه است و این جمله به شکل گذشته نیاز دارد.",
+              "b": "«leave» بی‌قاعده است و با افزودن ed به گذشته تبدیل نمی‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "past-simple-irregular"
+        },
+        {
+          "id": "en.a2.u15.l2.g3",
+          "exercise": {
+            "id": "en.a2.u15.l2.g3",
+            "revision": 1,
+            "level": "A2",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "ترتیب واژه‌ها در پرسش"
+            },
+            "stimulus": "___ in now, please?",
+            "prompt": {
+              "fr": "Complete the sentence. Make a question.",
+              "fa": "جمله را کامل کنید. جمله را به شکل پرسشی کامل کنید."
+            },
+            "options": {
+              "a": "Could check I",
+              "b": "Could I check",
+              "c": "Do I could check"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Could I check in now, please?",
+            "feedback": {
+              "fa": "نوآ برای درخواست پذیرش از ترتیب Could + I + check in استفاده می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "در Could check I، فاعل I باید پیش از فعل check بیاید.",
+              "c": "در درخواست پرسشی، Could پیش از I می‌آید و به do نیازی نیست."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "could-requests"
         }
       ],
       "generation": "llm",
@@ -614,10 +824,10 @@
       "order": 2,
       "grammarTips": [
         {
-          "tipFa": "Can I دربارهٔ اجازه یا امکان روزمره است؛ Could I درخواست را ملایم‌تر می‌کند. Could you درخواست از مخاطب است. پس از هرکدام فعل ساده می‌آید، نه مصدر با to.",
+          "tipFa": "برای درخواست مؤدبانه از Could I یا Could you و شکل سادهٔ فعل استفاده می‌کنیم.",
           "examplesFr": [
-            "Can I take the number 6 bus to the science museum?",
-            "Could you keep my suitcase here?"
+            "Could I check in now?",
+            "Could you keep my suitcase here while I go out?"
           ],
           "noteId": "could-requests"
         },
@@ -632,7 +842,7 @@
       "resourceTags": [
         "hotels",
         "travel",
-        "a2"
+        "luggage"
       ],
       "study": {
         "canDoFr": [

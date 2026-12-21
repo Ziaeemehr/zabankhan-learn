@@ -21,10 +21,12 @@ def build(bundle: pathlib.Path, out: pathlib.Path, version: int, language: str |
     if language is not None and not re.fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*", language):
         sys.exit(f"invalid language tag: {language!r}")
     index = json.loads((bundle / "index.json").read_text(encoding="utf-8"))
-    units = index["units"]
+    # bundleFile: where the unit's lessons live in the bundle when "file" is a sentinel (e.g. "remote-pack").
+    units = [{k: v for k, v in u.items() if k != "bundleFile"} for u in index["units"]]
+    bundle_files = {u["id"]: u.get("bundleFile", u["file"]) for u in index["units"]}
     lessons = []
     for unit in units:
-        lessons.extend(json.loads((bundle / unit["file"]).read_text(encoding="utf-8"))["lessons"])
+        lessons.extend(json.loads((bundle / bundle_files[unit["id"]]).read_text(encoding="utf-8"))["lessons"])
     catalog_path = out / (f"catalog-{language}.json" if language else "catalog.json")
     catalog = json.loads(catalog_path.read_text(encoding="utf-8")) if catalog_path.exists() else {"schemaVersion": 1, "packs": []}
     pack_dir = pathlib.Path("packs")

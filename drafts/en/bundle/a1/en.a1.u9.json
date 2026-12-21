@@ -89,26 +89,26 @@
             "objective": {
               "fa": "فهمیدن جای بانک"
             },
-            "stimulus": "Maya: Is the bank near the museum?\nSam: No. The bank is next to the library.\nMaya: Is it far?\nSam: No. It is across from the café.",
+            "stimulus": "Maya: Excuse me, where is the museum?\nSam: It is near the park.\nMaya: Is the bank near the museum?\nSam: No. The bank is next to the library.\nMaya: Is it far?\nSam: No. It is across from the café.",
             "prompt": {
-              "fr": "Where is the bank?",
-              "fa": "بانک کجاست؟"
+              "fr": "Which place does Sam say is next to the bank?",
+              "fa": "سَم می‌گوید چه جایی کنار بانک است؟"
             },
             "options": {
-              "a": "Across from the museum",
-              "b": "Near the park",
-              "c": "Next to the library"
+              "a": "The museum",
+              "b": "The café",
+              "c": "The library"
             },
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "Sam: No. The bank is next to the library.",
+            "evidence": "The bank is next to the library.",
             "feedback": {
-              "fa": "سَم می‌گوید بانک کنار کتابخانه است."
+              "fa": "سَم با «next to the library» می‌گوید بانک کنار کتابخانه است."
             },
             "distractorFeedback": {
-              "b": "موزه نزدیک پارک است؛ بانک کنار کتابخانه است.",
-              "a": "در گفت‌وگو گفته می‌شود بانک روبه‌روی کافه است، نه موزه."
+              "b": "«Across from the café» یعنی روبه‌روی کافه؛ جایی که سَم با «next to» معرفی می‌کند کتابخانه است.",
+              "a": "سَم به پرسش دربارهٔ نزدیک بودن بانک به موزه جواب منفی می‌دهد و بانک را کنار کتابخانه معرفی می‌کند."
             }
           }
         },
@@ -124,13 +124,13 @@
             },
             "stimulus": "Sam: Go straight and turn left.",
             "prompt": {
-              "fr": "What should Maya do?",
-              "fa": "مایا باید چه کار کند؟"
+              "fr": "Which way should Maya turn?",
+              "fa": "مایا باید به کدام طرف بپیچد؟"
             },
             "options": {
-              "a": "Turn left",
-              "b": "Turn right",
-              "c": "Stop here"
+              "a": "Left",
+              "b": "Right",
+              "c": "Back"
             },
             "acceptedOptionIds": [
               "a"
@@ -140,8 +140,8 @@
               "fa": "سَم می‌گوید مستقیم برود و به چپ بپیچد."
             },
             "distractorFeedback": {
-              "c": "سَم می‌گوید به چپ بپیچد، نه اینکه همان‌جا بایستد.",
-              "b": "سَم می‌گوید به چپ بپیچد."
+              "c": "سَم می‌گوید به چپ بپیچد؛ «turn back» یعنی برگردد.",
+              "b": "«Turn left» یعنی به چپ بپیچید؛ «right» یعنی راست."
             }
           }
         },
@@ -157,8 +157,8 @@
             },
             "stimulus": "The bank is ___ the library.",
             "prompt": {
-              "fr": "Fill in the blank.",
-              "fa": "جای خالی را پر کنید."
+              "fr": "Say the bank is beside the library.",
+              "fa": "بگویید بانک کنار کتابخانه است."
             },
             "options": {
               "a": "under",
@@ -168,7 +168,7 @@
             "acceptedOptionIds": [
               "b"
             ],
-            "evidence": "The bank is ___ the library.",
+            "evidence": "The bank is next to the library.",
             "feedback": {
               "fa": "بانک کنار کتابخانه است؛ برای «کنار» از «next to» استفاده می‌کنیم."
             },
@@ -176,7 +176,9 @@
               "a": "«under» به معنی زیر است، اما بانک کنار کتابخانه است.",
               "c": "«behind» به معنی پشت است، اما بانک کنار کتابخانه است."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
         },
         {
           "id": "en.a1.city-map.q4",
@@ -195,6 +197,146 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.city-map.g1",
+          "exercise": {
+            "id": "en.a1.city-map.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "کلمه‌های پرسشی"
+            },
+            "stimulus": "___ is the museum?",
+            "prompt": {
+              "fr": "Ask where to find the museum.",
+              "fa": "بپرسید موزه کجاست."
+            },
+            "options": {
+              "a": "Who",
+              "b": "When",
+              "c": "Where"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Where is the museum?",
+            "feedback": {
+              "fa": "برای پرسیدن جای موزه از «Where» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«Who» برای پرسیدن دربارهٔ شخص است؛ مایا می‌خواهد جای موزه را بداند.",
+              "b": "«When» برای پرسیدن زمان است؛ مایا نشانی موزه را می‌خواهد."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "wh-questions"
+        },
+        {
+          "id": "en.a1.city-map.g2",
+          "exercise": {
+            "id": "en.a1.city-map.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش بله یا خیر"
+            },
+            "stimulus": "___ the bank near the museum?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Is",
+              "b": "Are",
+              "c": "Does"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Is the bank near the museum?",
+            "feedback": {
+              "fa": "برای ساختن این پرسش «Is» را پیش از فاعل مفرد «the bank» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "«Are» در این پرسش با فاعل جمع می‌آید.",
+              "c": "«Does» در پرسش حال ساده با فعل اصلی می‌آید؛ اینجا «Is» را پیش از «the bank» می‌آوریم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "yes-no-questions"
+        },
+        {
+          "id": "en.a1.city-map.g3",
+          "exercise": {
+            "id": "en.a1.city-map.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ مکان"
+            },
+            "stimulus": "The museum is ___ the park.",
+            "prompt": {
+              "fr": "Say the museum is close to the park.",
+              "fa": "بگویید موزه نزدیک پارک است."
+            },
+            "options": {
+              "a": "inside",
+              "b": "near",
+              "c": "far from"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The museum is near the park.",
+            "feedback": {
+              "fa": "«near» نشان می‌دهد موزه نزدیک پارک است."
+            },
+            "distractorFeedback": {
+              "a": "«inside» یعنی داخل پارک؛ برای گفتن «نزدیک پارک» از «near» استفاده می‌کنیم.",
+              "c": "«far from» یعنی دور از چیزی."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a1.city-map.g4",
+          "exercise": {
+            "id": "en.a1.city-map.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جمله‌های امری و پیشنهاد با let's"
+            },
+            "stimulus": "___ straight and turn left.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Goes",
+              "b": "Going",
+              "c": "Go"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Go straight and turn left.",
+            "feedback": {
+              "fa": "برای دستور دادن، جمله را با شکل سادهٔ «Go» شروع می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "در دستور مسیر به فعل «go» حرف «s» اضافه نمی‌کنیم.",
+              "b": "دستور مسیر با شکل سادهٔ فعل شروع می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
         }
       ],
       "generation": "llm",
@@ -227,7 +369,7 @@
         {
           "tipFa": "برای گفتن اینکه جایی کنار مکان دیگری است، از «next to» استفاده کنید.",
           "examplesFr": [
-            "It is next to the library."
+            "The bank is next to the library."
           ],
           "noteId": "prepositions-place"
         }
@@ -358,7 +500,7 @@
             "objective": {
               "fa": "پیدا کردن مکان کافه"
             },
-            "stimulus": "Leo: No, it is opposite the supermarket.",
+            "stimulus": "Ava: Is there a café near here?\nLeo: Yes, there is one on this street.\nAva: Is it next to the hotel?\nLeo: No, it is opposite the supermarket.",
             "prompt": {
               "fr": "Where is the café?",
               "fa": "کافه کجاست؟"
@@ -376,7 +518,7 @@
               "fa": "کافه روبه‌روی سوپرمارکت است."
             },
             "distractorFeedback": {
-              "c": "در متن گفته شده کافه روبه‌روی سوپرمارکت است.",
+              "c": "لئو کافه را در همین خیابان و روبه‌روی سوپرمارکت معرفی می‌کند؛ از پارک حرفی نمی‌زند.",
               "b": "کافه روبه‌روی سوپرمارکت است، نه کنار هتل."
             }
           }
@@ -399,7 +541,7 @@
             "options": {
               "a": "Left",
               "b": "Right",
-              "c": "Straight"
+              "c": "Back"
             },
             "acceptedOptionIds": [
               "b"
@@ -409,8 +551,8 @@
               "fa": "لئو می‌گوید به راست بپیچد."
             },
             "distractorFeedback": {
-              "c": "دستور این است که به راست بپیچد.",
-              "a": "لئو می‌گوید به راست بپیچد."
+              "c": "«Turn back» یعنی برگردید؛ لئو می‌گوید «turn right».",
+              "a": "«Left» یعنی چپ؛ لئو می‌گوید به راست بپیچد."
             }
           }
         },
@@ -437,15 +579,17 @@
             "acceptedOptionIds": [
               "c"
             ],
-            "evidence": "there a café near here?",
+            "evidence": "Is there a café near here?",
             "feedback": {
               "fa": "برای پرسیدن دربارهٔ وجود یک کافه، می‌گوییم «Is there a café ...?»."
             },
             "distractorFeedback": {
-              "a": "برای یک کافه از «Is there» استفاده می‌کنیم، نه «Are there».",
-              "b": "در این پرسش ساختار درست «Is there» است، نه «Do there»."
+              "a": "«Are there» با اسم جمع می‌آید؛ اینجا دربارهٔ یک کافه می‌پرسیم.",
+              "b": "برای پرسیدن دربارهٔ وجود کافه، «is» را پیش از «there» می‌آوریم و فعل کمکی «do» لازم نیست."
             }
-          }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
         },
         {
           "id": "en.a1.find-the-cafe.q4",
@@ -465,6 +609,146 @@
               "fa": "واژه‌ها را به ترتیب درست بچینید."
             }
           }
+        },
+        {
+          "id": "en.a1.find-the-cafe.g1",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.g1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "بیان وجود با there is و there are"
+            },
+            "stimulus": "There ___ a café on this street.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Are",
+              "b": "Am",
+              "c": "Is"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "There is a café on this street.",
+            "feedback": {
+              "fa": "برای گفتن اینکه یک کافه در این خیابان هست از «There is» استفاده می‌کنیم."
+            },
+            "distractorFeedback": {
+              "a": "«There are» با اسم جمع می‌آید؛ «a café» مفرد است.",
+              "b": "«Am» با «I» می‌آید؛ برای بیان وجود یک کافه از «There is» استفاده می‌کنیم."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "there-is-are"
+        },
+        {
+          "id": "en.a1.find-the-cafe.g2",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.g2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "پرسش بله یا خیر"
+            },
+            "stimulus": "___ it next to the hotel?",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "Is",
+              "b": "Are",
+              "c": "Does"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Is it next to the hotel?",
+            "feedback": {
+              "fa": "برای پرسش بله یا خیر، «Is» را پیش از «it» می‌آوریم."
+            },
+            "distractorFeedback": {
+              "b": "با «it» از «is» استفاده می‌کنیم.",
+              "c": "در پرسش با «be» خود فعل «be» پیش از فاعل می‌آید."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "yes-no-questions"
+        },
+        {
+          "id": "en.a1.find-the-cafe.g3",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.g3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "حرف‌های اضافهٔ مکان"
+            },
+            "stimulus": "The café is ___ the supermarket.",
+            "prompt": {
+              "fr": "Say the café is across from the supermarket.",
+              "fa": "بگویید کافه روبه‌روی سوپرمارکت است."
+            },
+            "options": {
+              "a": "next to",
+              "b": "opposite",
+              "c": "inside"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "The café is opposite the supermarket.",
+            "feedback": {
+              "fa": "«opposite» یعنی کافه روبه‌روی سوپرمارکت است."
+            },
+            "distractorFeedback": {
+              "a": "«next to» یعنی کنار؛ کافه روبه‌روی سوپرمارکت است.",
+              "c": "«inside» یعنی داخل؛ کافه در سمت مقابل سوپرمارکت است."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "prepositions-place"
+        },
+        {
+          "id": "en.a1.find-the-cafe.g4",
+          "exercise": {
+            "id": "en.a1.find-the-cafe.g4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "en",
+            "objective": {
+              "fa": "جمله‌های امری و پیشنهاد با let's"
+            },
+            "stimulus": "Walk past the hotel and ___ right.",
+            "prompt": {
+              "fr": "Fill in the blank.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "turns",
+              "b": "turning",
+              "c": "turn"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Walk past the hotel and turn right.",
+            "feedback": {
+              "fa": "در دستور مسیر، «turn» را به شکل ساده می‌آوریم."
+            },
+            "distractorFeedback": {
+              "a": "برای دستور دادن به فعل «turn» حرف «s» اضافه نمی‌کنیم.",
+              "b": "دستور دادن جهت با شکل سادهٔ فعل انجام می‌شود."
+            }
+          },
+          "skill": "grammar",
+          "noteId": "imperatives"
         }
       ],
       "generation": "llm",
