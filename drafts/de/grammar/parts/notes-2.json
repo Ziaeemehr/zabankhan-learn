@@ -1,0 +1,2704 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "reflexive-verben",
+      "group": "pronouns",
+      "level": "A2",
+      "titleDe": "Reflexive Verben",
+      "titleFa": "فعل‌های بازتابی",
+      "aliasesDe": [
+        "Reflexivverben",
+        "Reflexivpronomen",
+        "sich"
+      ],
+      "aliasesFa": [
+        "فعل بازتابی",
+        "ضمیر بازتابی"
+      ],
+      "related": [
+        "akkusativ-pronomen",
+        "dativ-pronomen",
+        "verben-mit-praepositionen"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در فعل‌های بازتابی، ضمیر بازتابی (`Reflexivpronomen`) به فاعل برمی‌گردد. مثلاً در `Ich beeile mich.` (عجله می‌کنم.) هم فاعل و هم ضمیر به یک نفر اشاره می‌کنند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای بعضی فعل‌ها ضمیر بخشی از کاربرد فعل است، مثل `sich beeilen` (عجله کردن)."
+            },
+            {
+              "kind": "li",
+              "text": "در بعضی فعل‌ها ضمیر نشان می‌دهد کار را روی خودمان انجام می‌دهیم. `Du wäschst dich.` یعنی «خودت را می‌شویی.»"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Akkusativ: ich → mich | du → dich | er / sie / es → sich",
+            "Akkusativ: wir → uns | ihr → euch | sie / Sie → sich",
+            "Dativ: ich → mir | du → dir"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "اگر فعل ضمیر بازتابیِ مفعول مستقیم بگیرد، از شکل‌هایی مثل `mich` و `dich` استفاده می‌کنیم. در ترکیبی مثل `sich die Hände waschen` (دست‌های خود را شستن)، دست‌ها مفعول مستقیم‌اند و ضمیر در حالت مفعولی غیرمستقیم است. در این حالت فقط شکل‌های `ich` و `du` با حالت مفعولی مستقیم فرق دارند."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich beeile mich.",
+              "fa": "عجله می‌کنم.",
+              "highlights": [
+                [
+                  11,
+                  15
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Du setzt dich ans Fenster.",
+              "fa": "کنار پنجره می‌نشینی.",
+              "highlights": [
+                [
+                  9,
+                  13
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Mina freut sich auf den Urlaub.",
+              "fa": "مینا برای تعطیلات ذوق دارد.",
+              "highlights": [
+                [
+                  11,
+                  15
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wir setzen uns vor das Kino.",
+              "fa": "جلوی سینما می‌نشینیم.",
+              "highlights": [
+                [
+                  11,
+                  14
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich wasche mir die Hände.",
+              "fa": "دست‌هایم را می‌شویم.",
+              "highlights": [
+                [
+                  11,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Du musst sich beeilen.",
+          "right": "Du musst dich beeilen.",
+          "why": "با فاعل `du`، ضمیر بازتابی این فعل `dich` است. جمله یعنی «باید عجله کنی.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی معمولاً در «عجله می‌کنم» معادلی برای `mich` نمی‌آوریم. ضمیر را همراه فعل آلمانی یاد بگیرید."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjektivendungen-bestimmt",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "Adjektive nach der, die, das",
+      "titleFa": "پایان صفت بعد از حرف تعریف معیّن",
+      "aliasesDe": [
+        "schwache Deklination",
+        "Adjektivendungen mit bestimmtem Artikel"
+      ],
+      "aliasesFa": [
+        "صرف ضعیف صفت",
+        "پایان صفت با حرف تعریف معین"
+      ],
+      "related": [
+        "genus-der-die-das",
+        "akkusativ",
+        "dativ",
+        "adjektivendungen-unbestimmt"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "وقتی صفت بعد از حرف تعریف معیّن و قبل از اسم می‌آید، پایان آن در آلمانی عوض می‌شود. در این الگو که به آن صرف ضعیف (`schwache Deklination`) می‌گویند، صفت پایان `-e` یا `-en` می‌گیرد."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در حالت فاعلی مفرد، هر سه جنس پایان `-e` دارند."
+            },
+            {
+              "kind": "li",
+              "text": "در حالت مفعولی مستقیم مفرد، فقط مذکر پایان `-en` دارد. مؤنث و خنثی `-e` می‌گیرند."
+            },
+            {
+              "kind": "li",
+              "text": "در حالت مفعولی غیرمستقیم و در جمع با حرف تعریف معیّن، پایان صفت `-en` است."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Nominativ: der kleine Hund | die kleine Katze | das kleine Kind",
+            "Akkusativ: den kleinen Hund | die kleine Katze | das kleine Kind",
+            "Dativ: dem kleinen Hund | der kleinen Katze | dem kleinen Kind",
+            "Plural: die kleinen Hunde (Nom. / Akk.) | den kleinen Hunden (Dat.)"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "اول حالت و جنس یا جمع بودن اسم را مشخص کنید. بعد حرف تعریف و پایان صفت را با هم انتخاب کنید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Der alte Bus kommt gleich.",
+              "fa": "اتوبوس قدیمی تا چند لحظهٔ دیگر می‌رسد.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ich nehme den schwarzen Mantel.",
+              "fa": "پالتوی مشکی را برمی‌دارم.",
+              "highlights": [
+                [
+                  14,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Sie öffnet die schwere Tür.",
+              "fa": "او درِ سنگین را باز می‌کند.",
+              "highlights": [
+                [
+                  15,
+                  22
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Das müde Kind schläft.",
+              "fa": "بچهٔ خسته خواب است.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Wir fahren mit den neuen Fahrrädern.",
+              "fa": "با دوچرخه‌های نو می‌رویم.",
+              "highlights": [
+                [
+                  19,
+                  24
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich sehe den kleine Hund.",
+          "right": "Ich sehe den kleinen Hund.",
+          "why": "`Hund` مذکر است و بعد از `sehe` نقش مفعول مستقیم دارد. با `den`، صفت پایان `-en` می‌گیرد. معنی جمله «سگ کوچک را می‌بینم.» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «کوچک» در «سگ کوچک» و «سگ‌های کوچک» یک شکل دارد. در آلمانی، صفتِ پیش از اسم پایان می‌گیرد. وقتی صفت با فعل `sein` ویژگی فاعل را بیان می‌کند، شکل پایه را داریم. `Die Hunde sind klein.` یعنی «سگ‌ها کوچک‌اند.»"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjektivendungen-unbestimmt",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "Adjektive nach ein, kein, mein",
+      "titleFa": "پایان صفت بعد از واژه‌هایی مثل `ein`، `kein` و `mein`",
+      "aliasesDe": [
+        "gemischte Deklination",
+        "Adjektivendungen nach ein",
+        "kein",
+        "mein"
+      ],
+      "aliasesFa": [
+        "صرف ترکیبی صفت",
+        "پایان صفت با حرف تعریف نامعین"
+      ],
+      "related": [
+        "unbestimmter-artikel",
+        "possessivartikel",
+        "adjektivendungen-bestimmt",
+        "adjektivendungen-ohne-artikel"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "بعد از `ein`، `kein` و واژه‌های ملکی مثل `mein`، پایان صفت به جنس، شمار و حالت اسم بستگی دارد. به این الگو صرف ترکیبی صفت (`gemischte Deklination`) می‌گویند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فاعل مذکر، صفت بعد از `ein` پایان `-er` دارد. در فاعل یا مفعول مستقیم خنثی، پایان `-es` می‌گیرد."
+            },
+            {
+              "kind": "li",
+              "text": "در مؤنث مفرد، بعد از `eine` در حالت فاعلی و مفعولی مستقیم، پایان صفت `-e` است."
+            },
+            {
+              "kind": "li",
+              "text": "در مفعول مستقیم مذکر، در مفعول غیرمستقیم و در جمع بعد از شکل‌هایی مثل `keine` و `meine`، صفت پایان `-en` می‌گیرد."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Nominativ: ein neuer Tisch | eine neue Lampe | ein neues Bett",
+            "Akkusativ: einen neuen Tisch | eine neue Lampe | ein neues Bett",
+            "Dativ: einem neuen Tisch | einer neuen Lampe | einem neuen Bett",
+            "Plural: meine neuen Bücher (Nom. / Akk.) | meinen neuen Büchern (Dat.)"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "`ein` حرف تعریف مفرد است. برای تمرین همین الگو در جمع از `kein` یا واژهٔ ملکی استفاده کنید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ein alter Freund kommt heute.",
+              "fa": "یک دوست قدیمی امروز می‌آید.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ich suche eine ruhige Wohnung.",
+              "fa": "دنبال یک خانهٔ آرام می‌گردم.",
+              "highlights": [
+                [
+                  15,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Wir brauchen ein größeres Zimmer.",
+              "fa": "به اتاق بزرگ‌تری نیاز داریم.",
+              "highlights": [
+                [
+                  17,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Er fährt mit seinem neuen Rad.",
+              "fa": "او با دوچرخهٔ جدیدش می‌رود.",
+              "highlights": [
+                [
+                  20,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Meine kleinen Kinder schlafen schon.",
+              "fa": "بچه‌های کوچکم دیگر خوابیده‌اند.",
+              "highlights": [
+                [
+                  6,
+                  13
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Das ist ein neu Fahrrad.",
+          "right": "Das ist ein neues Fahrrad.",
+          "why": "`Fahrrad` خنثی است. در اینجا بعد از `ein`، صفت `-es` می‌گیرد. جمله یعنی «این یک دوچرخهٔ نو است.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی، افزودن «یک» یا «من» شکل صفت را عوض نمی‌کند. در آلمانی، `ein guter Plan` (یک برنامهٔ خوب) و `mein guter Plan` (برنامهٔ خوب من) از یک الگو پیروی می‌کنند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "komparativ-superlativ",
+      "group": "comparisons",
+      "level": "A2",
+      "titleDe": "Komparativ und Superlativ",
+      "titleFa": "صفت تفضیلی و عالی",
+      "aliasesDe": [
+        "Steigerung",
+        "Komparativ",
+        "Superlativ",
+        "am besten"
+      ],
+      "aliasesFa": [
+        "صفت تفضیلی",
+        "صفت عالی",
+        "تر و ترین"
+      ],
+      "related": [
+        "vergleiche-als-wie",
+        "adjektivendungen-bestimmt",
+        "je-desto"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای گفتن «بزرگ‌تر» یا «سریع‌تر» از شکل تفضیلی (`Komparativ`) و برای گفتن «بزرگ‌ترین» یا «سریع‌ترین» از شکل عالی (`Superlativ`) استفاده می‌کنیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "شکل تفضیلی معمولاً با `-er` ساخته می‌شود."
+            },
+            {
+              "kind": "li",
+              "text": "وقتی صفت کنار اسم نمی‌آید، شکل عالی اغلب `am` و پایان `-sten` یا `-esten` دارد."
+            },
+            {
+              "kind": "li",
+              "text": "برخی صفت‌ها تغییر واکه یا شکل ویژه دارند. `groß → größer → am größten` و `gut → besser → am besten` را یکجا یاد بگیرید."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "schnell → schneller → am schnellsten",
+            "laut → lauter → am lautesten",
+            "gut → besser → am besten",
+            "der schnellste Zug | die schnellste Bahn"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "قبل از اسم، پایان مناسب صفت را هم بیاورید. در `der schnellste Zug` (سریع‌ترین قطار)، بخش `-st-` نشان می‌دهد صفت عالی است و `-e` پایان صرفی آن است."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Heute ist es wärmer.",
+              "fa": "امروز هوا گرم‌تر است.",
+              "highlights": [
+                [
+                  13,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Mit dem Zug sind wir schneller.",
+              "fa": "با قطار زودتر می‌رسیم.",
+              "highlights": [
+                [
+                  21,
+                  30
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Dieses Brot schmeckt besser.",
+              "fa": "این نان خوشمزه‌تر است.",
+              "highlights": [
+                [
+                  21,
+                  27
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Hier ist es am lautesten.",
+              "fa": "اینجا از همه‌جا پرصداتر است.",
+              "highlights": [
+                [
+                  12,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Das ist der kürzeste Weg zum Bahnhof.",
+              "fa": "این کوتاه‌ترین راه به ایستگاه قطار است.",
+              "highlights": [
+                [
+                  12,
+                  20
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Das schmeckt guter.",
+          "right": "Das schmeckt besser.",
+          "why": "شکل تفضیلی `gut`، واژهٔ `besser` است. جمله یعنی «این خوشمزه‌تر است.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «خوب، بهتر، بهترین» را داریم. در آلمانی هم تغییر شکل را در `gut, besser, am besten` می‌بینید. پیش از اسم می‌توان گفت `der beste Plan` (بهترین برنامه)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vergleiche-als-wie",
+      "group": "comparisons",
+      "level": "A2",
+      "titleDe": "Vergleiche mit als und wie",
+      "titleFa": "مقایسه با «از» و «به‌اندازهٔ»",
+      "aliasesDe": [
+        "Vergleich mit als",
+        "so wie",
+        "genauso wie"
+      ],
+      "aliasesFa": [
+        "مقایسهٔ نابرابر",
+        "مقایسهٔ برابر"
+      ],
+      "related": [
+        "komparativ-superlativ",
+        "nebensatz-wenn-als",
+        "je-desto"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در مقایسه (`Vergleich`)، در آلمانی معیار بعد از صفت تفضیلی از `als` استفاده می‌کنیم. برای برابری، الگوی `so … wie` یا `genauso … wie` را با شکل پایهٔ صفت می‌سازیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای گفتن «بلندتر از» از `größer als` استفاده کنید."
+            },
+            {
+              "kind": "li",
+              "text": "برای گفتن «به همان اندازه بلند» از `genauso groß wie` استفاده کنید."
+            },
+            {
+              "kind": "li",
+              "text": "الگوی `nicht so … wie` یعنی «به‌اندازهٔ … نیست». در اینجا هم شکل پایهٔ صفت به کار می‌رود."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Komparativ + als: schneller als",
+            "so / genauso + Grundform + wie: genauso schnell wie",
+            "nicht so + Grundform + wie: nicht so schnell wie"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "`als` و `wie` در این ساختار خودشان حالت دستوری تعیین نمی‌کنند. در `Du bist größer als ich.` (تو از من بلندتری.)، `ich` فاعل بخش کوتاه‌شدهٔ مقایسه است."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Der Zug ist schneller als der Bus.",
+              "fa": "قطار از اتوبوس سریع‌تر است.",
+              "highlights": [
+                [
+                  12,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Nora ist genauso alt wie Amir.",
+              "fa": "نورا هم‌سن امیر است.",
+              "highlights": [
+                [
+                  9,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Mein Kaffee ist nicht so heiß wie deiner.",
+              "fa": "قهوهٔ من به‌اندازهٔ قهوهٔ تو داغ نیست.",
+              "highlights": [
+                [
+                  16,
+                  33
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Das kostet mehr als zehn Euro.",
+              "fa": "قیمتش بیشتر از ده یورو است.",
+              "highlights": [
+                [
+                  11,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Heute ist es so kalt wie gestern.",
+              "fa": "امروز هوا به‌اندازهٔ دیروز سرد است.",
+              "highlights": [
+                [
+                  13,
+                  24
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Der Weg ist kürzer wie der alte Weg.",
+          "right": "Der Weg ist kürzer als der alte Weg.",
+          "why": "در آلمانی معیار، با شکل تفضیلی `kürzer` از `als` استفاده می‌کنیم. جمله یعنی «این راه از راه قبلی کوتاه‌تر است.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی جای «از» با جای `als` یکی نیست. «از علی بلندتر» را به ترتیب `größer als Ali` می‌گوییم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partizip-zwei-besonderheiten",
+      "group": "tenses",
+      "level": "A2",
+      "titleDe": "Partizip II: trennbar, untrennbar, -ieren",
+      "titleFa": "ساخت شکل سوم فعل با پیشوند و پایان‌های خاص",
+      "aliasesDe": [
+        "Partizip II",
+        "trennbare Verben",
+        "untrennbare Verben",
+        "Verben auf -ieren"
+      ],
+      "aliasesFa": [
+        "شکل سوم فعل",
+        "پیشوند جداشدنی",
+        "پیشوند جدانشدنی"
+      ],
+      "related": [
+        "perfekt-haben",
+        "perfekt-sein",
+        "trennbare-verben",
+        "plusquamperfekt"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در ساخت شکل سوم فعل (`Partizip II`)، جای `ge-` به نوع فعل بستگی دارد. برای نمونه `einkaufen → eingekauft`، `verkaufen → verkauft` و `studieren → studiert`."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فعل جداشدنی، `ge` معمولاً بین بخش جداشدنی و بقیهٔ فعل می‌آید."
+            },
+            {
+              "kind": "li",
+              "text": "با پیشوندهای جدانشدنی رایج مانند `be-`، `ent-`، `er-`، `ver-` و `zer-`، `ge-` اضافه نمی‌کنیم."
+            },
+            {
+              "kind": "li",
+              "text": "فعل‌هایی که به پسوند `-ieren` ختم می‌شوند، مانند `reparieren`، شکل سوم بدون `ge-` و با پایان `-t` دارند."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "aufmachen → auf + ge + macht",
+            "besuchen → besucht",
+            "telefonieren → telefoniert",
+            "anrufen → an + ge + rufen"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "جداشدنی بودن به‌تنهایی پایان شکل سوم را تعیین نمی‌کند. شکل‌های بی‌قاعده‌ای مثل `angerufen` و `verstanden` را همراه فعل یاد بگیرید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich habe die Tür zugemacht.",
+              "fa": "در را بستم.",
+              "highlights": [
+                [
+                  17,
+                  26
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Der Zug ist pünktlich angekommen.",
+              "fa": "قطار به‌موقع رسید.",
+              "highlights": [
+                [
+                  22,
+                  32
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Wir haben den Schlüssel verloren.",
+              "fa": "کلید را گم کردیم.",
+              "highlights": [
+                [
+                  24,
+                  32
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Sie hat die Frage beantwortet.",
+              "fa": "او به سؤال جواب داد.",
+              "highlights": [
+                [
+                  18,
+                  29
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Er hat das Radio repariert.",
+              "fa": "او رادیو را تعمیر کرد.",
+              "highlights": [
+                [
+                  17,
+                  26
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Wir haben gestern getelefoniert.",
+          "right": "Wir haben gestern telefoniert.",
+          "why": "فعل `telefonieren` با پسوند `-ieren` شکل سومِ بدون `ge-` دارد. جمله یعنی «دیروز تلفنی صحبت کردیم.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در آلمانی بهتر است شکل سوم هر فعل را همراه با فعل کمکی آن یاد بگیرید. `Der Bus ist angekommen.` یعنی «اتوبوس رسیده است.»"
+            },
+            {
+              "kind": "li",
+              "text": "اگر بخش اصلی فعل خودش بدون `ge-` شکل سوم بسازد، بخش جداشدنی لزوماً `ge-` نمی‌آورد. مثلاً `vorbereiten → vorbereitet`."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praeteritum-modalverben",
+      "group": "tenses",
+      "level": "A2",
+      "titleDe": "Präteritum der Modalverben",
+      "titleFa": "گذشتهٔ سادهٔ فعل‌های وجهی",
+      "aliasesDe": [
+        "Modalverben im Präteritum",
+        "konnte",
+        "musste",
+        "wollte"
+      ],
+      "aliasesFa": [
+        "گذشتهٔ فعل وجهی",
+        "گذشتهٔ توانستن و باید"
+      ],
+      "related": [
+        "modalverben",
+        "praeteritum-sein-haben",
+        "praeteritum",
+        "sollte-ratschlag"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در گفتگو دربارهٔ گذشته، معمولاً فعل‌های وجهی را در گذشتهٔ ساده (`Präteritum`) هم می‌شنوید. مثلاً `Ich musste arbeiten.` یعنی «مجبور بودم کار کنم.»"
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "توانستن در گذشته: `Ich konnte noch nicht schwimmen.` (هنوز شنا بلد نبودم.)"
+            },
+            {
+              "kind": "li",
+              "text": "اجازه در گذشته: `Wir durften draußen spielen.` (اجازه داشتیم بیرون بازی کنیم.)"
+            },
+            {
+              "kind": "li",
+              "text": "خواستن در گذشته: `Sie wollte nach Hause gehen.` (می‌خواست به خانه برود.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "können → konnte | müssen → musste | dürfen → durfte",
+            "wollen → wollte | sollen → sollte | mögen → mochte",
+            "ich / er / sie / es: konnte | du: konntest",
+            "wir / sie / Sie: konnten | ihr: konntet"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در جملهٔ خبری ساده، شکل صرف‌شدهٔ فعل وجهی در جای دوم و مصدر فعل اصلی در پایان می‌آید. شکل‌های `konnte`، `musste`، `durfte` و `mochte` اوملاوت ندارند."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich musste gestern arbeiten.",
+              "fa": "دیروز مجبور بودم کار کنم.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ],
+                [
+                  19,
+                  27
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Konntest du gut schlafen?",
+              "fa": "توانستی خوب بخوابی؟",
+              "highlights": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  16,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Wir durften länger bleiben.",
+              "fa": "اجازه داشتیم بیشتر بمانیم.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  19,
+                  26
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Er wollte früh aufstehen.",
+              "fa": "می‌خواست زود از تخت بلند شود.",
+              "highlights": [
+                [
+                  3,
+                  9
+                ],
+                [
+                  15,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr solltet um acht hier sein.",
+              "fa": "قرار بود ساعت هشت اینجا باشید.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  25,
+                  29
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Er konnte nicht kam.",
+          "right": "Er konnte nicht kommen.",
+          "why": "زمان گذشته روی `konnte` آمده است. فعل اصلی در این ساختار به شکل مصدر `kommen` می‌آید. جمله یعنی «او نتوانست بیاید.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «مجبور بودم بروم» دو بخش صرف‌شده دارد. در آلمانی، در `Ich musste gehen.` (مجبور بودم بروم.) فقط فعل وجهی صرف شده است."
+            },
+            {
+              "kind": "li",
+              "text": "`konnte` را با `könnte` اشتباه نگیرید. دومی مثلاً در درخواست مؤدبانه به کار می‌رود."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "futur-eins",
+      "group": "tenses",
+      "level": "A2",
+      "titleDe": "Zukunft: Präsens und Futur I",
+      "titleFa": "آینده با زمان حال و ساخت آیندهٔ ساده",
+      "aliasesDe": [
+        "Futur I",
+        "werden",
+        "Präsens für die Zukunft"
+      ],
+      "aliasesFa": [
+        "زمان آینده",
+        "آینده با زمان حال"
+      ],
+      "related": [
+        "praesens-regelmaessig",
+        "satzklammer-tekamolo",
+        "werden-funktionen"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای حرف زدن دربارهٔ آینده، در آلمانی اغلب زمان حال (`Präsens`) کافی است، به‌ویژه وقتی عبارتی مانند `morgen` (فردا) زمان را روشن کند. برای ساخت آیندهٔ ساده (`Futur I`) از `werden` و مصدر استفاده می‌کنیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای یک برنامه: `Morgen fahre ich nach Köln.` (فردا به کلن می‌روم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای قول: `Ich werde dir helfen.` (کمکت خواهم کرد.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای پیش‌بینی: `Es wird morgen regnen.` (فردا باران خواهد بارید.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Präsens: Zeitangabe + konjugiertes Verb + Subjekt + …",
+            "Präsens: Subjekt + konjugiertes Verb + … + Zeitangabe.",
+            "Futur I: Subjekt + werde / wirst / wird / werden / werdet / werden + … + Infinitiv"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در جملهٔ خبری با ساخت آیندهٔ ساده، `werden` صرف می‌شود و در جای دوم می‌آید. مصدر در پایان می‌ماند. در زمان حال، عبارت زمانی می‌تواند اول جمله یا در بخش دیگری از آن بیاید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Am Samstag besuchen wir Oma.",
+              "fa": "شنبه به دیدن مادربزرگ می‌رویم.",
+              "highlights": [
+                [
+                  0,
+                  10
+                ],
+                [
+                  11,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Morgen beginnt der Kurs um neun.",
+              "fa": "فردا کلاس ساعت نه شروع می‌شود.",
+              "highlights": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  7,
+                  14
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Ich werde dich am Abend anrufen.",
+              "fa": "عصر به تو زنگ خواهم زد.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ],
+                [
+                  24,
+                  31
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Ihr werdet den Weg finden.",
+              "fa": "راه را پیدا خواهید کرد.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ],
+                [
+                  19,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Es wird später schneien.",
+              "fa": "بعداً برف خواهد بارید.",
+              "highlights": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  15,
+                  23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Wir werden morgen kommen an.",
+          "right": "Wir werden morgen ankommen.",
+          "why": "در ساخت آینده، مصدر فعل جداشدنی یک‌تکه می‌آید، یعنی `ankommen`. جمله یعنی «فردا خواهیم رسید.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هم برای آینده زیاد از زمان حال استفاده می‌کنیم، مثل «فردا می‌آیم». در آلمانی هم `Ich komme morgen.` (فردا می‌آیم.) برای بیان یک برنامه کاملاً طبیعی است."
+            },
+            {
+              "kind": "li",
+              "text": "ساخت `werden` با مصدر گاهی حدس دربارهٔ همین حالا را هم می‌رساند. `Er wird schon zu Hause sein.` یعنی «احتمالاً دیگر خانه است.»"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nebensatz-weil-dass",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "Nebensätze mit weil und dass",
+      "titleFa": "جملهٔ وابسته با «چون» و «که»",
+      "aliasesDe": [
+        "Nebensatz",
+        "weil",
+        "dass",
+        "Verb am Ende"
+      ],
+      "aliasesFa": [
+        "جملهٔ وابسته",
+        "چون و که",
+        "جای فعل"
+      ],
+      "related": [
+        "satzbau-verb-zweite-stelle",
+        "nebensatz-wenn-als",
+        "indirekte-fragen",
+        "deshalb-trotzdem"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "جملهٔ وابسته (`Nebensatz`) با `weil` دلیل را می‌گوید و با `dass` معمولاً محتوای یک فکر، حرف یا احساس را بیان می‌کند. در ساخت‌های ساده، فعل صرف‌شده در پایان جملهٔ وابسته می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای جواب به «چرا؟»: `Ich bleibe zu Hause, weil ich krank bin.` (خانه می‌مانم چون بیمارم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای بیان محتوای یک حرف: `Sie sagt, dass sie morgen kommt.` (می‌گوید که فردا می‌آید.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Hauptsatz, weil + Subjekt + … + finites Verb.",
+            "Hauptsatz, dass + Subjekt + … + finites Verb.",
+            "Weil + Subjekt + … + finites Verb, finites Verb + Subjekt + …"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "بین جملهٔ اصلی و وابسته ویرگول بگذارید. وقتی بخشِ `weil` در آغاز جمله جای اول را می‌گیرد، فعل صرف‌شدهٔ جملهٔ اصلی بلافاصله بعد از ویرگول می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich bleibe zu Hause, weil ich krank bin.",
+              "fa": "خانه می‌مانم چون بیمارم.",
+              "highlights": [
+                [
+                  21,
+                  25
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Sie sagt, dass sie morgen kommt.",
+              "fa": "می‌گوید که فردا می‌آید.",
+              "highlights": [
+                [
+                  10,
+                  14
+                ],
+                [
+                  26,
+                  31
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Weil es regnet, bleiben wir drin.",
+              "fa": "چون باران می‌بارد، داخل می‌مانیم.",
+              "highlights": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  8,
+                  14
+                ],
+                [
+                  16,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Ich hoffe, dass du Zeit hast.",
+              "fa": "امیدوارم وقت داشته باشی.",
+              "highlights": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  24,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Er kommt später, weil er noch arbeiten muss.",
+              "fa": "او دیرتر می‌آید، چون هنوز باید کار کند.",
+              "highlights": [
+                [
+                  17,
+                  21
+                ],
+                [
+                  30,
+                  43
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich glaube, dass er ist zu Hause.",
+          "right": "Ich glaube, dass er zu Hause ist.",
+          "why": "در این جملهٔ وابسته با `dass`، فعل صرف‌شدهٔ `ist` در پایان می‌آید. معنی جمله «فکر می‌کنم او خانه است.» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هم «چون» و «که» بخش وابسته می‌سازند، اما جای فعل در آلمانی را باید با خود الگو یاد گرفت. در نوشتار معیار آلمانی، هم ویرگول و هم جای فعل را بررسی کنید."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nebensatz-wenn-als",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "wenn oder als",
+      "titleFa": "«وقتی که» در گذشته، حال و آینده",
+      "aliasesDe": [
+        "wenn oder als",
+        "temporale Nebensätze",
+        "als ich klein war"
+      ],
+      "aliasesFa": [
+        "وقتی که",
+        "جملهٔ زمانی",
+        "وقتی و اگر"
+      ],
+      "related": [
+        "nebensatz-weil-dass",
+        "praeteritum",
+        "temporale-nebensaetze"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در جملهٔ وابستهٔ زمانی (`Temporalsatz`)، `als` به یک اتفاق یا یک دورهٔ مشخص در گذشته اشاره می‌کند. `wenn` را برای تکرار، حال یا آینده به کار می‌بریم. `wenn` می‌تواند معنی «اگر» هم بدهد."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "یک بار در گذشته: `Als ich ankam, war es schon dunkel.` (وقتی رسیدم، هوا دیگر تاریک شده بود.)"
+            },
+            {
+              "kind": "li",
+              "text": "تکرار در گذشته: با `immer wenn` می‌توان گفت «هر وقت که»."
+            },
+            {
+              "kind": "li",
+              "text": "برای موقعیتی در حال یا آینده: `Wenn ich morgen Zeit habe, komme ich vorbei.` (اگر فردا وقت داشته باشم، سری می‌زنم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Als + Subjekt + … + finites Verb, finites Verb + Subjekt + …",
+            "(Immer) wenn + Subjekt + … + finites Verb, finites Verb + Subjekt + …"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "هر دو جملهٔ وابسته می‌سازند. در ساخت ساده، فعل صرف‌شده در پایان بخش وابسته می‌آید و دو بخش را با ویرگول جدا می‌کنیم."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Als ich ankam, war es schon dunkel.",
+              "fa": "وقتی رسیدم، هوا دیگر تاریک بود.",
+              "highlights": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  8,
+                  13
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Als ich klein war, wohnte ich in Bonn.",
+              "fa": "وقتی بچه بودم، در بن زندگی می‌کردم.",
+              "highlights": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  14,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Immer wenn es schneite, spielten wir draußen.",
+              "fa": "هر وقت برف می‌بارید، بیرون بازی می‌کردیم.",
+              "highlights": [
+                [
+                  6,
+                  10
+                ],
+                [
+                  14,
+                  22
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wenn ich müde bin, trinke ich Tee.",
+              "fa": "وقتی خسته‌ام، چای می‌نوشم.",
+              "highlights": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  14,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich rufe dich an, wenn ich zu Hause bin.",
+              "fa": "وقتی به خانه برسم، به تو زنگ می‌زنم.",
+              "highlights": [
+                [
+                  18,
+                  22
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Wenn ich gestern ankam, war es schon dunkel.",
+          "right": "Als ich gestern ankam, war es schon dunkel.",
+          "why": "رسیدن در این جمله یک اتفاق مشخص در گذشته است، پس `als` می‌آید. جمله یعنی «دیروز وقتی رسیدم، هوا دیگر تاریک بود.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هر دو جملهٔ «وقتی بچه بودم» و «هر وقت برف می‌بارید» با «وقت» ساخته می‌شوند. در آلمانی، برای اولی `als` و برای دومی `wenn` به کار می‌رود."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indirekte-fragen",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "Indirekte Fragen mit ob und W-Wort",
+      "titleFa": "پرسش غیرمستقیم",
+      "aliasesDe": [
+        "indirekte Frage",
+        "ob",
+        "W-Frage"
+      ],
+      "aliasesFa": [
+        "سؤال غیرمستقیم",
+        "آیا",
+        "پرسش در جملهٔ وابسته"
+      ],
+      "related": [
+        "ja-nein-fragen",
+        "w-fragen",
+        "nebensatz-weil-dass"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "وقتی پرسشی را در جمله‌ای دیگر می‌آوریم، پرسش غیرمستقیم (`indirekte Frage`) می‌سازیم. سؤال بله‌یاخیر با `ob` شروع می‌شود. در سؤال‌هایی مثل «کِی؟» یا «کجا؟» همان واژهٔ پرسشی می‌ماند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "سؤال بله‌یاخیر با `ob`: `Ich weiß nicht, ob der Laden offen ist.` (نمی‌دانم آیا مغازه باز است یا نه.)"
+            },
+            {
+              "kind": "li",
+              "text": "سؤال با واژهٔ پرسشی: `Sag mir bitte, wo du wohnst.` (لطفاً به من بگو کجا زندگی می‌کنی.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ob + Subjekt + … + finites Verb",
+            "W-Wort + Subjekt + … + finites Verb",
+            "Wer kommt? → Ich weiß nicht, wer kommt."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در ساخت ساده فعل صرف‌شده به پایان بخش پرسشی می‌رود. اگر خود واژهٔ پرسشی فاعل باشد، مثل `wer` در الگوی بالا، فاعل جداگانه اضافه نمی‌کنیم. پیش از بخش وابسته ویرگول می‌گذاریم."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich weiß nicht, ob der Laden offen ist.",
+              "fa": "نمی‌دانم آیا مغازه باز است یا نه.",
+              "highlights": [
+                [
+                  16,
+                  18
+                ],
+                [
+                  35,
+                  38
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Sag mir bitte, wo du wohnst.",
+              "fa": "لطفاً به من بگو کجا زندگی می‌کنی.",
+              "highlights": [
+                [
+                  15,
+                  17
+                ],
+                [
+                  21,
+                  27
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Weißt du, wann der Film beginnt?",
+              "fa": "می‌دانی فیلم کِی شروع می‌شود؟",
+              "highlights": [
+                [
+                  10,
+                  14
+                ],
+                [
+                  24,
+                  31
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Kannst du mir sagen, wie viel das kostet?",
+              "fa": "می‌توانی بگویی این چقدر قیمت دارد؟",
+              "highlights": [
+                [
+                  21,
+                  29
+                ],
+                [
+                  34,
+                  40
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich frage mich, wer heute kommt.",
+              "fa": "از خودم می‌پرسم امروز چه کسی می‌آید.",
+              "highlights": [
+                [
+                  16,
+                  19
+                ],
+                [
+                  26,
+                  31
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Weißt du, wo ist der Bahnhof?",
+          "right": "Weißt du, wo der Bahnhof ist?",
+          "why": "در بخش پرسش غیرمستقیم، `ist` در پایان می‌آید. معنی جمله «می‌دانی ایستگاه قطار کجاست؟» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌گوییم «نمی‌دانم اتوبوس می‌آید یا نه». در آلمانی `ob` را در آغاز بخش پرسشی می‌آوریم. نشانهٔ پایان را از جملهٔ اصلی بگیرید. `Weißt du, ob er kommt?` (می‌دانی می‌آید یا نه؟) علامت سؤال می‌گیرد چون جملهٔ اصلی خودش سؤال است."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deshalb-trotzdem",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "deshalb und trotzdem",
+      "titleFa": "بیان نتیجه و اتفاقِ خلاف انتظار",
+      "aliasesDe": [
+        "deshalb",
+        "trotzdem",
+        "Konjunktionaladverb"
+      ],
+      "aliasesFa": [
+        "برای همین",
+        "با این حال",
+        "قید ربطی"
+      ],
+      "related": [
+        "nebensatz-weil-dass",
+        "satzbau-verb-zweite-stelle",
+        "obwohl-waehrend"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "`deshalb` یعنی «برای همین» و نتیجهٔ یک وضعیت را می‌گوید. `trotzdem` یعنی «با این حال» و نشان می‌دهد نتیجه برخلاف انتظار است. این دو در این کاربرد قید ربطی (`Konjunktionaladverb`) هستند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "نتیجهٔ مورد انتظار: هوا بارانی است و برای همین خانه می‌مانیم."
+            },
+            {
+              "kind": "li",
+              "text": "نتیجهٔ خلاف انتظار: هوا بارانی است و با این حال بیرون می‌رویم."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Grund. Deshalb + finites Verb + Subjekt + …",
+            "Hindernis. Trotzdem + finites Verb + Subjekt + …"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "اگر `deshalb` یا `trotzdem` در جای اول بیاید، فعل صرف‌شده درست بعد از آن می‌آید. این واژه‌ها می‌توانند در میانهٔ جمله هم بیایند. `Wir gehen trotzdem raus.` یعنی «با این حال بیرون می‌رویم.»"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Es regnet. Deshalb bleiben wir zu Hause.",
+              "fa": "باران می‌بارد. برای همین خانه می‌مانیم.",
+              "highlights": [
+                [
+                  11,
+                  26
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Es regnet. Trotzdem gehen wir raus.",
+              "fa": "باران می‌بارد. با این حال بیرون می‌رویم.",
+              "highlights": [
+                [
+                  11,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Der Laden ist zu. Deshalb kaufe ich morgen ein.",
+              "fa": "مغازه بسته است. برای همین فردا خرید می‌کنم.",
+              "highlights": [
+                [
+                  18,
+                  31
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Ich bin müde. Trotzdem koche ich noch etwas.",
+              "fa": "خسته‌ام. با این حال چیزی می‌پزم.",
+              "highlights": [
+                [
+                  14,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Wir haben Besuch. Wir kochen deshalb mehr.",
+              "fa": "مهمان داریم. برای همین غذای بیشتری درست می‌کنیم.",
+              "highlights": [
+                [
+                  22,
+                  28
+                ],
+                [
+                  29,
+                  36
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Der Bus fällt aus. Deshalb ich gehe zu Fuß.",
+          "right": "Der Bus fällt aus. Deshalb gehe ich zu Fuß.",
+          "why": "`Deshalb` جای اول را گرفته است، پس `gehe` درست بعد از آن می‌آید. جمله یعنی «اتوبوس نمی‌آید. برای همین پیاده می‌روم.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی بعد از «برای همین» می‌توانیم اول فاعل را بگوییم. در آلمانی وقتی `deshalb` در آغاز جملهٔ خبری است، بعد از آن فعل صرف‌شده می‌آید."
+            },
+            {
+              "kind": "li",
+              "text": "با `weil` دلیل را می‌آوریم، با `deshalb` نتیجه را. در جملهٔ وابسته با `weil` جای فعل هم فرق می‌کند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "konjunktiv-hoeflich",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "könnte, würde, hätte gern",
+      "titleFa": "درخواست و بیان خواسته به‌شکل مؤدبانه",
+      "aliasesDe": [
+        "Konjunktiv II",
+        "höfliche Bitte",
+        "könnte",
+        "würde",
+        "hätte gern"
+      ],
+      "aliasesFa": [
+        "درخواست مؤدبانه",
+        "سفارش دادن",
+        "خواستهٔ مؤدبانه"
+      ],
+      "related": [
+        "modalverben",
+        "sollte-ratschlag",
+        "konjunktiv-zwei-irreal"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "با شکل‌هایی مثل `könnte`، `würde` و `hätte gern` می‌توانیم مؤدبانه درخواست کنیم یا خواسته‌ای را بگوییم. این شکل‌ها از وجه فرضی (`Konjunktiv II`) می‌آیند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "درخواست کمک: `Könnten Sie mir bitte helfen?` (ممکن است لطفاً کمکم کنید؟)"
+            },
+            {
+              "kind": "li",
+              "text": "درخواست انجام کاری: `Würdest du bitte das Fenster öffnen?` (می‌شود لطفاً پنجره را باز کنی؟)"
+            },
+            {
+              "kind": "li",
+              "text": "سفارش یا خواسته: `Ich hätte gern einen Tee.` (لطفاً یک فنجان چای.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Könntest du / Könnten Sie + … + Infinitiv?",
+            "Würdest du / Würden Sie + … + Infinitiv?",
+            "Ich hätte gern + Nomen im Akkusativ."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در سؤال با `könnte` یا `würde`، شکل صرف‌شده در آغاز و مصدر در پایان می‌آید. با `hätte gern` می‌توانیم خود چیزی را که می‌خواهیم نام ببریم."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Könnten Sie mir bitte helfen?",
+              "fa": "ممکن است لطفاً کمکم کنید؟",
+              "highlights": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  22,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Könntest du bitte leiser sprechen?",
+              "fa": "ممکن است لطفاً آرام‌تر حرف بزنی؟",
+              "highlights": [
+                [
+                  0,
+                  8
+                ],
+                [
+                  25,
+                  33
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Würdest du bitte das Fenster öffnen?",
+              "fa": "می‌شود لطفاً پنجره را باز کنی؟",
+              "highlights": [
+                [
+                  0,
+                  7
+                ],
+                [
+                  29,
+                  35
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Würden Sie bitte kurz warten?",
+              "fa": "می‌شود لطفاً کمی صبر کنید؟",
+              "highlights": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  22,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich hätte gern einen Tee.",
+              "fa": "لطفاً یک فنجان چای.",
+              "highlights": [
+                [
+                  4,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Könntest Sie mir bitte helfen?",
+          "right": "Könnten Sie mir bitte helfen?",
+          "why": "در خطاب رسمی، «شما» با شکل `Könnten Sie` می‌آید. جمله یعنی «ممکن است لطفاً کمکم کنید؟»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی با «می‌شود…؟» یا «ممکن است…؟» درخواست را نرم‌تر می‌کنیم. در آلمانی هم می‌توانیم از `Könnten Sie …?` استفاده کنیم. برای خطاب خودمانیِ مفرد از `du`، برای خطاب خودمانیِ جمع از `ihr` و برای خطاب رسمیِ مفرد یا جمع از `Sie` استفاده می‌کنیم."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sollte-ratschlag",
+      "group": "structures",
+      "level": "A2",
+      "titleDe": "Ratschläge mit sollte",
+      "titleFa": "پیشنهاد و توصیه با «بهتر است»",
+      "aliasesDe": [
+        "Ratschläge",
+        "sollte",
+        "solltest",
+        "du solltest"
+      ],
+      "aliasesFa": [
+        "توصیه",
+        "بهتر است",
+        "پیشنهاد دادن"
+      ],
+      "related": [
+        "modalverben",
+        "praeteritum-modalverben",
+        "konjunktiv-hoeflich"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای توصیه می‌توانیم از `sollte` استفاده کنیم. در این کاربرد، فعل `sollen` در وجه فرضی (`Konjunktiv II`) می‌آید و اغلب معنی «بهتر است» می‌دهد."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "پیشنهاد برای سلامتی: `Du solltest mehr Wasser trinken.` (بهتر است آب بیشتری بنوشی.)"
+            },
+            {
+              "kind": "li",
+              "text": "پیشنهاد برای خود و دیگران: `Wir sollten früher losgehen.` (بهتر است زودتر راه بیفتیم.)"
+            },
+            {
+              "kind": "li",
+              "text": "توصیه برای انجام ندادن کاری هم ممکن است. `Du solltest nicht so spät essen.` یعنی «بهتر است این‌قدر دیر غذا نخوری.»"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich / er / sie / es: sollte | du: solltest",
+            "wir / sie / Sie: sollten | ihr: solltet",
+            "Subjekt + sollte / solltest / … + … + Infinitiv."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در جملهٔ خبری ساده، شکل صرف‌شدهٔ فعل وجهی در جای دوم و فعل اصلی به صورت مصدر در پایان می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Du solltest mehr Wasser trinken.",
+              "fa": "بهتر است آب بیشتری بنوشی.",
+              "highlights": [
+                [
+                  3,
+                  11
+                ],
+                [
+                  24,
+                  31
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Wir sollten früher losgehen.",
+              "fa": "بهتر است زودتر راه بیفتیم.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  19,
+                  27
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Ich sollte öfter zu Fuß gehen.",
+              "fa": "بهتر است بیشتر اوقات پیاده بروم.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ],
+                [
+                  24,
+                  29
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Ihr solltet die Fenster schließen.",
+              "fa": "بهتر است پنجره‌ها را ببندید.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ],
+                [
+                  24,
+                  33
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Herr Weber, Sie sollten hier nicht parken.",
+              "fa": "آقای وبر، بهتر است اینجا پارک نکنید.",
+              "highlights": [
+                [
+                  16,
+                  23
+                ],
+                [
+                  35,
+                  41
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Du sollte eine Pause machen.",
+          "right": "Du solltest eine Pause machen.",
+          "why": "برای `du` شکل `solltest` را می‌آوریم. جمله یعنی «بهتر است کمی استراحت کنی.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «بهتر است» برای همهٔ اشخاص یک شکل دارد. در آلمانی، شکلِ `sollte` با فاعل تغییر می‌کند."
+            },
+            {
+              "kind": "li",
+              "text": "شکل گذشتهٔ سادهٔ `sollen` هم `sollte` است. در `Gestern sollte ich um acht da sein.` (دیروز قرار بود ساعت هشت آنجا باشم.) زمان و موقعیت جمله معنی گذشته را روشن می‌کند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "welcher-dieser",
+      "group": "pronouns",
+      "level": "A2",
+      "titleDe": "welcher und dieser",
+      "titleFa": "پرسیدن «کدام» و اشاره با «این»",
+      "aliasesDe": [
+        "welcher",
+        "dieser",
+        "Fragewort welcher",
+        "Demonstrativartikel"
+      ],
+      "aliasesFa": [
+        "کدام",
+        "این",
+        "واژهٔ اشاره"
+      ],
+      "related": [
+        "genus-der-die-das",
+        "w-fragen",
+        "akkusativ",
+        "dativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "با واژهٔ پرسشی `welcher` می‌پرسیم «کدام؟» و با واژهٔ اشاره (`Demonstrativartikel`) `dieser` چیزی را مشخص می‌کنیم. قبل از اسم، پایان هر دو واژه با جنس، شمار و حالت اسم هماهنگ می‌شود."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در حالت فاعلی برای مذکر، مؤنث و خنثی به‌ترتیب از `welcher`، `welche` و `welches` استفاده می‌کنیم. شکل جمع `welche` است."
+            },
+            {
+              "kind": "li",
+              "text": "برای پاسخ در حالت فاعلی، به‌ترتیب از `dieser` (مذکر)، `diese` (مؤنث)، `dieses` (خنثی) و `diese` (جمع) استفاده می‌کنیم."
+            },
+            {
+              "kind": "li",
+              "text": "در حالت مفعولی مستقیم مذکر، پایان هر دو `-en` می‌شود."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Nominativ: welcher / dieser | welche / diese | welches / dieses | welche / diese",
+            "Akkusativ: welchen / diesen | welche / diese | welches / dieses | welche / diese",
+            "Dativ: welchem / diesem | welcher / dieser | welchem / diesem | welchen / diesen"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "ترتیب شکل‌ها در هر ردیف مذکر، مؤنث، خنثی و جمع است. در مفعولی غیرمستقیم، شکل واژه را با حرف اضافه یا نقش اسم در جمله بررسی کنید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Welcher Bus fährt zum Bahnhof?",
+              "fa": "کدام اتوبوس به ایستگاه قطار می‌رود؟",
+              "highlights": [
+                [
+                  0,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ich nehme diesen Bus.",
+              "fa": "سوار این اتوبوس می‌شوم.",
+              "highlights": [
+                [
+                  10,
+                  16
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Welche Jacke gefällt dir?",
+              "fa": "از کدام کاپشن خوشت می‌آید؟",
+              "highlights": [
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Dieses Buch gehört mir.",
+              "fa": "این کتاب مال من است.",
+              "highlights": [
+                [
+                  0,
+                  6
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Mit welchen Schuhen gehst du wandern?",
+              "fa": "با کدام کفش‌ها به پیاده‌روی می‌روی؟",
+              "highlights": [
+                [
+                  4,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Welcher Film siehst du heute?",
+          "right": "Welchen Film siehst du heute?",
+          "why": "`Film` مذکر است و اینجا مفعول مستقیم است. بنابراین `welchen` می‌آید. جمله یعنی «امروز کدام فیلم را می‌بینی؟»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «کدام» و «این» با جنس اسم تغییر نمی‌کنند. در آلمانی `dieser Tisch` (این میز) و `diese Lampe` (این چراغ) پایان متفاوت دارند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praeteritum",
+      "group": "tenses",
+      "level": "B1",
+      "titleDe": "Präteritum",
+      "titleFa": "گذشتهٔ ساده",
+      "aliasesDe": [
+        "Präteritum",
+        "einfache Vergangenheit",
+        "schwache und starke Verben"
+      ],
+      "aliasesFa": [
+        "گذشتهٔ ساده",
+        "فعل باقاعده و بی‌قاعده"
+      ],
+      "related": [
+        "praeteritum-sein-haben",
+        "praeteritum-modalverben",
+        "perfekt-haben",
+        "plusquamperfekt"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "گذشتهٔ ساده (`Präteritum`) در داستان‌ها و گزارش‌های نوشتاری رایج است. در گفت‌وگوی روزمره بسیاری از فعل‌ها بیشتر با گذشتهٔ نقلی به کار می‌روند، اما شکل‌هایی مثل `war`، `hatte` و `musste` در گفتار هم رایج‌اند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در داستان: `Am nächsten Morgen fand sie den Brief.` (صبح روز بعد نامه را پیدا کرد.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای توصیف گذشته: `Das Zimmer war kalt.` (اتاق سرد بود.)"
+            },
+            {
+              "kind": "li",
+              "text": "در فعل باقاعده بخشی مثل `-te-` به پایهٔ فعل اضافه می‌شود. در بسیاری از فعل‌های بی‌قاعده واکهٔ پایه عوض می‌شود."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "machen: machte | machtest | machte | machten | machtet | machten",
+            "arbeiten: ich arbeitete | wir arbeiteten",
+            "gehen: ging | gingst | ging | gingen | gingt | gingen",
+            "denken: dachte | finden: fand | kommen: kam"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "ترتیب صرف‌ها `ich, du, er/sie/es, wir, ihr, sie/Sie` است. در فعل‌های باقاعده‌ای مثل `arbeiten` یک `e` اضافه می‌آید تا تلفظ آسان شود. بعضی فعل‌ها مثل `denken → dachte` هم تغییر پایه دارند و هم پایانِ گروه باقاعده."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Oma erzählte uns eine Geschichte.",
+              "fa": "مادربزرگ برایمان قصه‌ای تعریف کرد.",
+              "highlights": [
+                [
+                  4,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Paul wartete vor der Tür.",
+              "fa": "پاول جلوی در منتظر ماند.",
+              "highlights": [
+                [
+                  5,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Am nächsten Morgen fand sie den Brief.",
+              "fa": "صبح روز بعد نامه را پیدا کرد.",
+              "highlights": [
+                [
+                  19,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Nach dem Essen gingen wir nach Hause.",
+              "fa": "بعد از غذا به خانه رفتیم.",
+              "highlights": [
+                [
+                  15,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Das Zimmer war kalt.",
+              "fa": "اتاق سرد بود.",
+              "highlights": [
+                [
+                  11,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Gestern gehte er zu Fuß zur Arbeit.",
+          "right": "Gestern ging er zu Fuß zur Arbeit.",
+          "why": "گذشتهٔ سادهٔ `gehen` با فاعل `er`، واژهٔ `ging` است. جمله یعنی «دیروز پیاده سر کار رفت.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "«رفتم» در فارسی در گفتار و نوشتار رایج است. برای همان رویداد، در آلمانیِ گفتاری زیاد `Ich bin gegangen.` و در روایت نوشتاری `Ich ging.` می‌بینیم. هر دو یعنی «رفتم» و انتخاب زمان به بافت و سبک بستگی دارد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plusquamperfekt",
+      "group": "tenses",
+      "level": "B1",
+      "titleDe": "Plusquamperfekt",
+      "titleFa": "گذشتهٔ دور",
+      "aliasesDe": [
+        "Plusquamperfekt",
+        "Vorvergangenheit",
+        "hatte oder war + Partizip II"
+      ],
+      "aliasesFa": [
+        "گذشتهٔ دور",
+        "پیش از یک اتفاق در گذشته"
+      ],
+      "related": [
+        "perfekt-haben",
+        "perfekt-sein",
+        "praeteritum",
+        "temporale-nebensaetze"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "گذشتهٔ دور (`Plusquamperfekt`) نشان می‌دهد کاری پیش از یک زمان یا اتفاق دیگر در گذشته انجام شده بود. آن را با گذشتهٔ سادهٔ `haben` یا `sein` و شکل سوم فعل می‌سازیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای کاری که قبلاً انجام شده بود: `Als wir ankamen, hatte der Film schon angefangen.` (وقتی رسیدیم، فیلم شروع شده بود.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای توضیح یک وضعیت در گذشته: `Sie war müde, weil sie schlecht geschlafen hatte.` (خسته بود، چون بد خوابیده بود.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Perfekt: ich habe gegessen → Plusquamperfekt: ich hatte gegessen",
+            "Perfekt: sie ist gegangen → Plusquamperfekt: sie war gegangen",
+            "Hauptsatz: Subjekt + hatte / war + … + Partizip II."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "همان فعل کمکی را انتخاب کنید که در گذشتهٔ نقلی می‌آید. در جملهٔ خبریِ اصلی فعل کمکی صرف می‌شود و شکل سوم در پایان می‌آید. در بخش وابستهٔ ساده، فعل کمکی پس از شکل سوم می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Als wir ankamen, hatte der Film schon angefangen.",
+              "fa": "وقتی رسیدیم، فیلم شروع شده بود.",
+              "highlights": [
+                [
+                  17,
+                  22
+                ],
+                [
+                  38,
+                  48
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Der Zug war schon abgefahren, als wir am Bahnhof ankamen.",
+              "fa": "وقتی به ایستگاه رسیدیم، قطار حرکت کرده بود.",
+              "highlights": [
+                [
+                  8,
+                  11
+                ],
+                [
+                  18,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Sie war müde, weil sie schlecht geschlafen hatte.",
+              "fa": "خسته بود، چون بد خوابیده بود.",
+              "highlights": [
+                [
+                  32,
+                  48
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Ich hatte den Schlüssel zu Hause vergessen.",
+              "fa": "کلید را در خانه جا گذاشته بودم.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ],
+                [
+                  33,
+                  42
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Als ich anrief, waren die Kinder schon eingeschlafen.",
+              "fa": "وقتی زنگ زدم، بچه‌ها دیگر خوابشان برده بود.",
+              "highlights": [
+                [
+                  16,
+                  21
+                ],
+                [
+                  39,
+                  52
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Der Zug hatte schon abgefahren.",
+          "right": "Der Zug war schon abgefahren.",
+          "why": "گذشتهٔ نقلیِ `abfahren` برای حرکت قطار با `sein` ساخته می‌شود. در گذشتهٔ دور شکل آن `war` است. جمله یعنی «قطار دیگر حرکت کرده بود.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هم «خورده بودم» یعنی خوردن پیش از زمان دیگری در گذشته انجام شده بود. برابر رایج آن `ich hatte gegessen` است. لازم نیست حتماً زمان دوم را در همان جمله بگوییم، اگر از بافت روشن باشد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passiv",
+      "group": "structures",
+      "level": "B1",
+      "titleDe": "Passiv im Präsens und Präteritum",
+      "titleFa": "مجهول در حال و گذشتهٔ ساده",
+      "aliasesDe": [
+        "Vorgangspassiv",
+        "Passiv mit werden",
+        "wird gemacht",
+        "wurde gemacht"
+      ],
+      "aliasesFa": [
+        "مجهول",
+        "مجهول زمان حال",
+        "مجهول گذشته"
+      ],
+      "related": [
+        "werden-funktionen",
+        "partizip-zwei-besonderheiten",
+        "praeteritum"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در مجهولِ رویدادی (`Vorgangspassiv`) تمرکز روی کاری است که انجام می‌شود یا انجام شد. آن را با شکل صرف‌شدهٔ `werden` و شکل سوم فعل می‌سازیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در زمان حال: `Die Tür wird geöffnet.` (در را باز می‌کنند.)"
+            },
+            {
+              "kind": "li",
+              "text": "در گذشتهٔ ساده: `Die Tür wurde geöffnet.` (در را باز کردند.)"
+            },
+            {
+              "kind": "li",
+              "text": "اگر انجام‌دهنده مهم باشد، اغلب می‌توان آن را با `von` و حالت مفعولی غیرمستقیم آورد."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Präsens: Subjekt + wird / werden + … + Partizip II.",
+            "Präteritum: Subjekt + wurde / wurden + … + Partizip II.",
+            "Aktiv: Die Werkstatt repariert das Rad. → Passiv: Das Rad wird repariert."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در تبدیل جمله‌هایی مثل الگوی بالا، مفعول مستقیم به فاعل مجهول تبدیل می‌شود. فعل کمکی را با فاعل تازه هماهنگ کنید. برای مثال، در جمعِ گذشته از `wurden` استفاده کنید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Die Tür wird geöffnet.",
+              "fa": "در را باز می‌کنند.",
+              "highlights": [
+                [
+                  8,
+                  12
+                ],
+                [
+                  13,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Die Fenster werden jeden Freitag geputzt.",
+              "fa": "هر جمعه پنجره‌ها را تمیز می‌کنند.",
+              "highlights": [
+                [
+                  12,
+                  18
+                ],
+                [
+                  33,
+                  40
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Das Paket wurde gestern geliefert.",
+              "fa": "بسته را دیروز تحویل دادند.",
+              "highlights": [
+                [
+                  10,
+                  15
+                ],
+                [
+                  24,
+                  33
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Die Räder wurden von einem Mechaniker repariert.",
+              "fa": "یک تعمیرکار دوچرخه‌ها را تعمیر کرد.",
+              "highlights": [
+                [
+                  10,
+                  16
+                ],
+                [
+                  38,
+                  47
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Wann wird der Müll abgeholt?",
+              "fa": "زباله‌ها را کِی جمع می‌کنند؟",
+              "highlights": [
+                [
+                  5,
+                  9
+                ],
+                [
+                  19,
+                  27
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Die Pakete wurde gestern geliefert.",
+          "right": "Die Pakete wurden gestern geliefert.",
+          "why": "فاعل `Die Pakete` جمع است، پس در گذشتهٔ سادهٔ مجهول `wurden` می‌آید. جمله یعنی «بسته‌ها را دیروز تحویل دادند.»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌توانیم «در را باز کردند» بگوییم، حتی وقتی نمی‌دانیم چه کسی در را باز کرد. در آلمانی `Die Tür wurde geöffnet.` (در را باز کردند.) همین تمرکز روی کار را دارد."
+            },
+            {
+              "kind": "li",
+              "text": "`Die Tür wird geschlossen.` (دارند در را می‌بندند.) انجام کار را نشان می‌دهد. `Die Tür ist geschlossen.` (در بسته است.) وضعیت در را بیان می‌کند."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

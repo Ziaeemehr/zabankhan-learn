@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render French and English grammar posters (style A, 1080x1920) with Chrome and cwebp.
+"""Render French, English and German grammar posters (style A, 1080x1920) with Chrome and cwebp.
 
 Markup in every text field: {a|text} colors text with role a; `text` marks learning-language text
 inside Persian (wrapped in <bdi>). Roles (same meaning on every poster):
@@ -63,7 +63,7 @@ h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap
 .bot { background:#ece7fa; flex:0 0 auto; min-height:230px; padding:22px 32px }
 .cols { display:flex; gap:28px; flex-wrap:wrap }
 .cols > div { flex:1 }
-.cols h3 { margin:0 0 6px; font-size:36px }
+.cols h3 { margin:0 0 6px; font-size:36px; text-align:start }
 .cols .fa { font-size:30px }
 .cols p { font-size:34px; font-weight:600; line-height:1.25; text-align:left }
 .cols p.fa { text-align:right }
@@ -290,7 +290,7 @@ def trig(text):
 def bottom(b, lang):
     if b["type"] == "triggers":
         cols = "".join(
-            f'<div><h3 class="{role(c)}">{mk(c["label"])}</h3><p{trig(c["items"])}>{mk(c["items"])}</p></div>' for c in b["cols"]
+            f'<div><h3 dir="auto" class="{role(c)}">{mk(c["label"])}</h3><p{trig(c["items"])}>{mk(c["items"])}</p></div>' for c in b["cols"]
         )
         return f'<div class="card bot"><div class="cols">{cols}</div></div>'
     return f'<div class="card bot note"><p>{mk(b[lang])}</p>{fa(b["fa"])}</div>'
@@ -358,7 +358,7 @@ def render(poster, scratch, destination, lang):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*", help="poster IDs (default: all)")
-    parser.add_argument("--lang", choices=("fr", "en"), default="fr", help="poster language (default: fr)")
+    parser.add_argument("--lang", choices=("fr", "en", "de"), default="fr", help="poster language (default: fr)")
     parser.add_argument("--check", action="store_true", help="validate data without rendering")
     parser.add_argument("--png-dir", help="also keep PNGs here (for review)")
     args = parser.parse_args()

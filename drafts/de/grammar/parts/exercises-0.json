@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "exercises": {
+    "alphabet-aussprache": [
+      {
+        "id": "alphabet-aussprache.e1",
+        "type": "choice",
+        "prompt": "Welche Buchstaben in „leise“ stehen für den Doppellaut in „mein“?",
+        "options": [
+          "eu",
+          "ei",
+          "ie"
+        ],
+        "answer": 1,
+        "explanationFa": "در `leise` (آرام) و `mein` (مال من)، ترکیب `ei` صدایی شبیه «آی» دارد."
+      },
+      {
+        "id": "alphabet-aussprache.e2",
+        "type": "choice",
+        "prompt": "Welches Wort hat denselben langen i-Laut wie „viel“?",
+        "options": [
+          "Bett",
+          "Bein",
+          "Brief"
+        ],
+        "answer": 2,
+        "explanationFa": "در `Brief` (نامه) و `viel` (زیاد)، `ie` صدای «ای» کشیده دارد."
+      },
+      {
+        "id": "alphabet-aussprache.e3",
+        "type": "choice",
+        "prompt": "Welches Wort beginnt mit demselben Laut wie „Schuh“?",
+        "options": [
+          "Schrank",
+          "Zug",
+          "Sonne"
+        ],
+        "answer": 0,
+        "explanationFa": "`Schuh` (کفش) و `Schrank` (کمد) با `sch` و صدایی شبیه «ش» شروع می‌شوند."
+      },
+      {
+        "id": "alphabet-aussprache.e4",
+        "type": "choice",
+        "prompt": "In welchem Wort steht ein Umlaut?",
+        "options": [
+          "Tag",
+          "Tür",
+          "Tier"
+        ],
+        "answer": 1,
+        "explanationFa": "حرف `ü` در `Tür` (در) اوملات دارد."
+      },
+      {
+        "id": "alphabet-aussprache.e5",
+        "type": "choice",
+        "prompt": "Welche Schreibweise ist in Deutschland standardsprachlich korrekt?",
+        "options": [
+          "Fuss",
+          "Fus",
+          "Fuß"
+        ],
+        "answer": 2,
+        "explanationFa": "در املای معیار آلمان، `Fuß` (پا) با `ß` نوشته می‌شود."
+      }
+    ],
+    "zahlen": [
+      {
+        "id": "zahlen.e1",
+        "type": "choice",
+        "prompt": "Wie schreibt man 47?",
+        "options": [
+          "vierundsiebzig",
+          "siebenundfünfzig",
+          "siebenundvierzig"
+        ],
+        "answer": 2,
+        "explanationFa": "برای ۴۷، `sieben` (هفت) را پیش از `und` و `vierzig` (چهل) می‌آوریم."
+      },
+      {
+        "id": "zahlen.e2",
+        "type": "choice",
+        "prompt": "Welche Zahl ist „dreiundachtzig“?",
+        "options": [
+          "83",
+          "87",
+          "38"
+        ],
+        "answer": 0,
+        "explanationFa": "`drei` یعنی سه و `achtzig` یعنی هشتاد. اینجا یکان اول می‌آید."
+      },
+      {
+        "id": "zahlen.e3",
+        "type": "choice",
+        "prompt": "Wie schreibt man 17?",
+        "options": [
+          "siebenzehn",
+          "siebzehn",
+          "siebzig"
+        ],
+        "answer": 1,
+        "explanationFa": "در ۱۷ شکل کوتاه `sieb` به `zehn` می‌چسبد."
+      },
+      {
+        "id": "zahlen.e4",
+        "type": "choice",
+        "prompt": "Wie schreibt man 30?",
+        "options": [
+          "dreizehn",
+          "dreizig",
+          "dreißig"
+        ],
+        "answer": 2,
+        "explanationFa": "املای عدد سی `dreißig` است. `dreizehn` یعنی سیزده."
+      },
+      {
+        "id": "zahlen.e5",
+        "type": "choice",
+        "prompt": "Welche Zahl heißt „einundfünfzig“?",
+        "options": [
+          "51",
+          "15",
+          "50"
+        ],
+        "answer": 0,
+        "explanationFa": "در ۵۱، `ein` (یک) قبل از `und` و `fünfzig` (پنجاه) می‌آید."
+      }
+    ],
+    "uhrzeit-datum": [
+      {
+        "id": "uhrzeit-datum.e1",
+        "type": "choice",
+        "prompt": "Wie spät ist es? 10:30",
+        "options": [
+          "halb elf",
+          "halb zwölf",
+          "halb zehn"
+        ],
+        "answer": 0,
+        "explanationFa": "در ده‌ونیم تا یازده نیم ساعت مانده است. پس می‌گوییم `halb elf`."
+      },
+      {
+        "id": "uhrzeit-datum.e2",
+        "type": "choice",
+        "prompt": "Ergänze die Präposition: Der Bus fährt ___ 14 Uhr.",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "answer": 1,
+        "explanationFa": "ساعتِ یک رویداد را با `um` می‌گوییم. معنی جمله «اتوبوس ساعت ۱۴ حرکت می‌کند» است."
+      },
+      {
+        "id": "uhrzeit-datum.e3",
+        "type": "choice",
+        "prompt": "Wie liest man „am 5. März“?",
+        "options": [
+          "am fünf März",
+          "am fünfte März",
+          "am fünften März"
+        ],
+        "answer": 2,
+        "explanationFa": "در تاریخِ «پنجم مارس» بعد از `am` شکل `fünften` می‌آید."
+      },
+      {
+        "id": "uhrzeit-datum.e4",
+        "type": "choice",
+        "prompt": "Was bedeutet „Viertel vor zwölf“?",
+        "options": [
+          "11:45",
+          "12:15",
+          "12:45"
+        ],
+        "answer": 0,
+        "explanationFa": "`Viertel vor zwölf` یعنی یک ربع مانده به دوازده."
+      },
+      {
+        "id": "uhrzeit-datum.e5",
+        "type": "choice",
+        "prompt": "Wie liest man „der 21. April“?",
+        "options": [
+          "der einundzwanzigsten April",
+          "der einundzwanzigste April",
+          "der einundzwanzig April"
+        ],
+        "answer": 1,
+        "explanationFa": "در «بیست‌ویکم آوریل» بعد از `der` شکل `einundzwanzigste` می‌آید."
+      }
+    ],
+    "personalpronomen": [
+      {
+        "id": "personalpronomen.e1",
+        "type": "choice",
+        "prompt": "Ersetze „der Schlüssel“: Wo ist der Schlüssel? ___ liegt hier.",
+        "options": [
+          "Sie",
+          "Er",
+          "Es"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `der Schlüssel` (کلید) ضمیر فاعلی `er` می‌آید. معنی پاسخ «اینجا افتاده است» است."
+      },
+      {
+        "id": "personalpronomen.e2",
+        "type": "choice",
+        "prompt": "Ersetze „die Flasche“: ___ ist leer.",
+        "options": [
+          "Es",
+          "Er",
+          "Sie"
+        ],
+        "answer": 2,
+        "explanationFa": "جنس دستوری `die Flasche` (بطری) مؤنث است و ضمیر آن `sie` است. جمله یعنی «خالی است»."
+      },
+      {
+        "id": "personalpronomen.e3",
+        "type": "choice",
+        "prompt": "Ersetze „das Fenster“: ___ ist offen.",
+        "options": [
+          "Es",
+          "Er",
+          "Sie"
+        ],
+        "answer": 0,
+        "explanationFa": "برای `das Fenster` (پنجره) از `es` استفاده می‌کنیم. جمله یعنی «باز است»."
+      },
+      {
+        "id": "personalpronomen.e4",
+        "type": "choice",
+        "prompt": "Ersetze „Nora und ich“: ___ arbeiten heute.",
+        "options": [
+          "Sie",
+          "Wir",
+          "Ihr"
+        ],
+        "answer": 1,
+        "explanationFa": "گوینده همراه نورا در فاعل است، پس ضمیر `wir` (ما) می‌آید. جمله یعنی «امروز کار می‌کنیم»."
+      },
+      {
+        "id": "personalpronomen.e5",
+        "type": "choice",
+        "prompt": "Ersetze „die Stühle“: ___ sind neu.",
+        "options": [
+          "Er",
+          "Es",
+          "Sie"
+        ],
+        "answer": 2,
+        "explanationFa": "`die Stühle` (صندلی‌ها) جمع است. ضمیر فاعلی جمع `sie` است و جمله یعنی «نو هستند»."
+      }
+    ],
+    "verb-sein": [
+      {
+        "id": "verb-sein.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Meine Jacke ___ nass.",
+        "options": [
+          "sind",
+          "bin",
+          "ist"
+        ],
+        "answer": 2,
+        "explanationFa": "`meine Jacke` (کاپشنم) مفرد است، پس `ist` می‌آید. جمله یعنی «کاپشنم خیس است»."
+      },
+      {
+        "id": "verb-sein.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Ihr ___ heute frei.",
+        "options": [
+          "seid",
+          "sind",
+          "bist"
+        ],
+        "answer": 0,
+        "explanationFa": "با `ihr` شکل `seid` می‌آید. جمله یعنی «امروز تعطیل هستید»."
+      },
+      {
+        "id": "verb-sein.e3",
+        "type": "choice",
+        "prompt": "Ergänze: ___ du krank?",
+        "options": [
+          "Seid",
+          "Bist",
+          "Bin"
+        ],
+        "answer": 1,
+        "explanationFa": "شکل فعل با `du`، `bist` است. این پرسش یعنی «بیماری؟»"
+      },
+      {
+        "id": "verb-sein.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Die Fenster ___ offen.",
+        "options": [
+          "ist",
+          "seid",
+          "sind"
+        ],
+        "answer": 2,
+        "explanationFa": "`die Fenster` (پنجره‌ها) جمع است. جمله یعنی «پنجره‌ها بازند»."
+      },
+      {
+        "id": "verb-sein.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Ich ___ hungrig.",
+        "options": [
+          "bin",
+          "ist",
+          "bist"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل فعل با `ich`، `bin` است. جمله یعنی «گرسنه‌ام»."
+      }
+    ],
+    "verb-haben": [
+      {
+        "id": "verb-haben.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Der Laden ___ heute lange offen.",
+        "options": [
+          "hat",
+          "hast",
+          "haben"
+        ],
+        "answer": 0,
+        "explanationFa": "`der Laden` (مغازه) سوم‌شخص مفرد است و `hat` می‌گیرد. جمله یعنی «مغازه امروز تا دیروقت باز است»."
+      },
+      {
+        "id": "verb-haben.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Du ___ viel Geduld.",
+        "options": [
+          "habt",
+          "hast",
+          "hat"
+        ],
+        "answer": 1,
+        "explanationFa": "با `du` شکل `hast` می‌آید. جمله یعنی «خیلی صبر داری»."
+      },
+      {
+        "id": "verb-haben.e3",
+        "type": "choice",
+        "prompt": "Ergänze: ___ ihr noch Tee?",
+        "options": [
+          "Haben",
+          "Hast",
+          "Habt"
+        ],
+        "answer": 2,
+        "explanationFa": "با `ihr` از `habt` استفاده می‌کنیم. سؤال یعنی «هنوز چای دارید؟»"
+      },
+      {
+        "id": "verb-haben.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Meine Eltern ___ einen Garten.",
+        "options": [
+          "haben",
+          "habt",
+          "hat"
+        ],
+        "answer": 0,
+        "explanationFa": "`meine Eltern` (پدر و مادرم) جمع است و `haben` می‌گیرد. جمله یعنی «پدر و مادرم باغچه دارند»."
+      },
+      {
+        "id": "verb-haben.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Ich habe ___ Ball. (der Ball)",
+        "options": [
+          "ein",
+          "einen",
+          "eine"
+        ],
+        "answer": 1,
+        "explanationFa": "`Ball` مذکر است و بعد از `haben` شکل مفعولی `einen` می‌آید. معنی جمله «توپ دارم» است."
+      }
+    ],
+    "du-sie": [
+      {
+        "id": "du-sie.e1",
+        "type": "choice",
+        "prompt": "Du duzt eine Person. Welche Frage passt?",
+        "options": [
+          "Habt ihr kurz Zeit?",
+          "Hast du kurz Zeit?",
+          "Haben Sie kurz Zeit?"
+        ],
+        "answer": 1,
+        "explanationFa": "برای یک نفر در خطاب دوستانه، `du` با `hast` می‌آید. معنی سؤال «یک دقیقه وقت داری؟» است."
+      },
+      {
+        "id": "du-sie.e2",
+        "type": "choice",
+        "prompt": "Ergänze die Anrede: Frau Klein, können ___ mir helfen?",
+        "options": [
+          "sie",
+          "du",
+          "Sie"
+        ],
+        "answer": 2,
+        "explanationFa": "در خطاب محترمانه، `Sie` را با حرف بزرگ می‌نویسیم. سؤال یعنی «خانم کلاین، می‌توانید به من کمک کنید؟»"
+      },
+      {
+        "id": "du-sie.e3",
+        "type": "choice",
+        "prompt": "Du duzt zwei Freunde und sprichst beide an. Welche Frage passt?",
+        "options": [
+          "Wohnt ihr hier?",
+          "Wohnen Sie hier?",
+          "Wohnst du hier?"
+        ],
+        "answer": 0,
+        "explanationFa": "برای چند نفر در خطاب دوستانه، `ihr` می‌آید. معنی سؤال «اینجا زندگی می‌کنید؟» است."
+      },
+      {
+        "id": "du-sie.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Herr Roth, ___ Sie morgen da?",
+        "options": [
+          "bist",
+          "sind",
+          "seid"
+        ],
+        "answer": 1,
+        "explanationFa": "در خطاب محترمانه به آقای روت، `sind Sie` می‌گوییم. سؤال یعنی «آقای روت، فردا اینجا هستید؟»"
+      },
+      {
+        "id": "du-sie.e5",
+        "type": "choice",
+        "prompt": "Eine Angestellte siezt zwei Kunden. Was fragt sie?",
+        "options": [
+          "Möchtest du Platz nehmen?",
+          "Möchtet ihr Platz nehmen?",
+          "Möchten Sie Platz nehmen?"
+        ],
+        "answer": 2,
+        "explanationFa": "`Sie` در خطاب محترمانه برای یک نفر و چند نفر به کار می‌رود. سؤال یعنی «مایلید بنشینید؟»"
+      }
+    ],
+    "genus-der-die-das": [
+      {
+        "id": "genus-der-die-das.e1",
+        "type": "choice",
+        "prompt": "Welcher bestimmte Artikel passt? ___ Stuhl ist frei.",
+        "options": [
+          "Die",
+          "Das",
+          "Der"
+        ],
+        "answer": 2,
+        "explanationFa": "`Stuhl` (صندلی) مذکر است و در جای فاعل `der` می‌گیرد. جمله یعنی «صندلی خالی است»."
+      },
+      {
+        "id": "genus-der-die-das.e2",
+        "type": "choice",
+        "prompt": "Welcher bestimmte Artikel passt? ___ Zeitung liegt hier.",
+        "options": [
+          "Die",
+          "Das",
+          "Der"
+        ],
+        "answer": 0,
+        "explanationFa": "`Zeitung` (روزنامه) مؤنث است. جمله یعنی «روزنامه اینجاست»."
+      },
+      {
+        "id": "genus-der-die-das.e3",
+        "type": "choice",
+        "prompt": "Welcher bestimmte Artikel passt? ___ Bett ist neu.",
+        "options": [
+          "Die",
+          "Das",
+          "Der"
+        ],
+        "answer": 1,
+        "explanationFa": "`Bett` (تخت) خنثی است و حرف تعریف فاعلی‌اش `das` است. جمله یعنی «تخت نو است»."
+      },
+      {
+        "id": "genus-der-die-das.e4",
+        "type": "choice",
+        "prompt": "Welcher bestimmte Artikel passt? ___ Schuhe sind trocken.",
+        "options": [
+          "Der",
+          "Das",
+          "Die"
+        ],
+        "answer": 2,
+        "explanationFa": "`Schuhe` (کفش‌ها) جمع است و در اینجا `die` می‌گیرد. جمله یعنی «کفش‌ها خشک‌اند»."
+      },
+      {
+        "id": "genus-der-die-das.e5",
+        "type": "choice",
+        "prompt": "Welchen bestimmten Artikel hat „Brötchen“ im Singular im Nominativ?",
+        "options": [
+          "das",
+          "der",
+          "die"
+        ],
+        "answer": 0,
+        "explanationFa": "پسوند کوچک‌کنندهٔ `-chen` اسم را خنثی می‌کند. `das Brötchen` یعنی نان کوچک."
+      }
+    ],
+    "unbestimmter-artikel": [
+      {
+        "id": "unbestimmter-artikel.e1",
+        "type": "choice",
+        "prompt": "Wähle den unbestimmten Artikel: ___ Vogel sitzt hier. (der Vogel)",
+        "options": [
+          "Ein",
+          "Einen",
+          "Eine"
+        ],
+        "answer": 0,
+        "explanationFa": "`Vogel` (پرنده) مذکر است و در جای فاعل `ein` می‌گیرد. جمله یعنی «پرنده‌ای اینجا نشسته است»."
+      },
+      {
+        "id": "unbestimmter-artikel.e2",
+        "type": "choice",
+        "prompt": "Wähle den unbestimmten Artikel: ___ Tasse steht hier. (die Tasse)",
+        "options": [
+          "Ein",
+          "Eine",
+          "Einen"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `die Tasse` (فنجان) در جای فاعل، `eine` می‌آید. جمله یعنی «فنجانی اینجا هست»."
+      },
+      {
+        "id": "unbestimmter-artikel.e3",
+        "type": "choice",
+        "prompt": "Wähle den unbestimmten Artikel: ___ Glas fehlt. (das Glas)",
+        "options": [
+          "Einen",
+          "Eine",
+          "Ein"
+        ],
+        "answer": 2,
+        "explanationFa": "`Glas` (لیوان) خنثی است و در جای فاعل `ein` می‌گیرد. معنی جمله «یک لیوان کم است» است."
+      },
+      {
+        "id": "unbestimmter-artikel.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz hat vor „Tomaten“ keinen Artikel?",
+        "options": [
+          "Wir kaufen Tomaten.",
+          "Wir kaufen die Tomaten.",
+          "Wir kaufen eine Tomate."
+        ],
+        "answer": 0,
+        "explanationFa": "در جملهٔ «گوجه‌فرنگی می‌خریم»، `Tomaten` جمع است و بدون حرف تعریف آمده است."
+      },
+      {
+        "id": "unbestimmter-artikel.e5",
+        "type": "choice",
+        "prompt": "Wähle den unbestimmten Artikel: Ich suche ___ Schlüssel. (der Schlüssel)",
+        "options": [
+          "eine",
+          "einen",
+          "ein"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم مذکر `Schlüssel` (کلید) اینجا مفعول مستقیم است، پس `einen` می‌آید. جمله یعنی «دنبال یک کلید می‌گردم»."
+      }
+    ],
+    "plural": [
+      {
+        "id": "plural.e1",
+        "type": "choice",
+        "prompt": "Wie lautet der Plural von „der Stuhl“?",
+        "options": [
+          "die Stuhlen",
+          "die Stühle",
+          "die Stuhls"
+        ],
+        "answer": 1,
+        "explanationFa": "در جمعِ `Stuhl` (صندلی)، `u` به `ü` تبدیل می‌شود و `-e` می‌آید."
+      },
+      {
+        "id": "plural.e2",
+        "type": "choice",
+        "prompt": "Ergänze mit dem Plural von „das Ei“: Wir kaufen sechs ___.",
+        "options": [
+          "Eien",
+          "Eie",
+          "Eier"
+        ],
+        "answer": 2,
+        "explanationFa": "جمع `Ei` (تخم‌مرغ) `Eier` است. جمله یعنی «شش تخم‌مرغ می‌خریم»."
+      },
+      {
+        "id": "plural.e3",
+        "type": "choice",
+        "prompt": "Wie lautet der Plural von „die Blume“?",
+        "options": [
+          "die Blumen",
+          "die Blumes",
+          "die Blümer"
+        ],
+        "answer": 0,
+        "explanationFa": "جمع `Blume` (گل) با افزودن `-n` ساخته می‌شود."
+      },
+      {
+        "id": "plural.e4",
+        "type": "choice",
+        "prompt": "Wie lautet der Plural von „das Foto“?",
+        "options": [
+          "die Föter",
+          "die Fotos",
+          "die Foten"
+        ],
+        "answer": 1,
+        "explanationFa": "جمع `Foto` (عکس) `Fotos` است."
+      },
+      {
+        "id": "plural.e5",
+        "type": "choice",
+        "prompt": "Wie lautet der Plural von „der Lehrer“?",
+        "options": [
+          "die Lehreren",
+          "die Lehrers",
+          "die Lehrer"
+        ],
+        "answer": 2,
+        "explanationFa": "`Lehrer` (معلم مرد) در جمع همان شکل مفرد را دارد. حرف تعریف معین فاعلی در جمع `die` است."
+      }
+    ],
+    "negation-kein-nicht": [
+      {
+        "id": "negation-kein-nicht.e1",
+        "type": "choice",
+        "prompt": "Verneine „eine Jacke“: Das ist ___ Jacke.",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "answer": 2,
+        "explanationFa": "با اسم مؤنث `Jacke` (کاپشن)، شکل فاعلی `keine` می‌آید. جمله یعنی «این کاپشن نیست»."
+      },
+      {
+        "id": "negation-kein-nicht.e2",
+        "type": "choice",
+        "prompt": "Verneine „warm“: Die Milch ist ___ warm.",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "answer": 0,
+        "explanationFa": "برای منفی کردن صفت `warm` (گرم) از `nicht` استفاده می‌کنیم. جمله یعنی «شیر گرم نیست»."
+      },
+      {
+        "id": "negation-kein-nicht.e3",
+        "type": "choice",
+        "prompt": "Ergänze die passende Form von „kein“: Leo hat ___ Bruder.",
+        "options": [
+          "keine",
+          "keinen",
+          "kein"
+        ],
+        "answer": 1,
+        "explanationFa": "`Bruder` (برادر) مذکر است و در این جمله مفعول مستقیم است. جمله یعنی «لئو برادر ندارد»."
+      },
+      {
+        "id": "negation-kein-nicht.e4",
+        "type": "choice",
+        "prompt": "Verneine den ganzen Satz: „Wir warten.“",
+        "options": [
+          "Wir warten kein.",
+          "Wir warten keine.",
+          "Wir warten nicht."
+        ],
+        "answer": 2,
+        "explanationFa": "برای منفی کردن فعل `warten` (منتظر ماندن)، در این جمله `nicht` بعد از فعل می‌آید. معنی جمله «منتظر نمی‌مانیم» است."
+      },
+      {
+        "id": "negation-kein-nicht.e5",
+        "type": "choice",
+        "prompt": "Ergänze die passende Form von „kein“: Ich brauche ___ neuen Schuhe.",
+        "options": [
+          "keine",
+          "kein",
+          "keinen"
+        ],
+        "answer": 0,
+        "explanationFa": "`Schuhe` (کفش‌ها) جمع است و در حالت مفعولی مستقیم `keine` می‌گیرد. جمله یعنی «کفش نو لازم ندارم»."
+      }
+    ],
+    "possessivartikel": [
+      {
+        "id": "possessivartikel.e1",
+        "type": "choice",
+        "prompt": "Ergänze den Possessivartikel zu „ich“: ___ Jacke ist blau. (die Jacke)",
+        "options": [
+          "Meine",
+          "Mein",
+          "Meinen"
+        ],
+        "answer": 0,
+        "explanationFa": "صاحب `ich` (من) است و `Jacke` (کاپشن) مؤنث است. جمله یعنی «کاپشنم آبی است»."
+      },
+      {
+        "id": "possessivartikel.e2",
+        "type": "choice",
+        "prompt": "Ergänze den Possessivartikel zu „du“: Ich sehe ___ Hund. (der Hund)",
+        "options": [
+          "deine",
+          "deinen",
+          "dein"
+        ],
+        "answer": 1,
+        "explanationFa": "با صاحب `du` (تو)، پایه `dein` است. `Hund` (سگ) مفعول مستقیم مذکر است. جمله یعنی «سگت را می‌بینم»."
+      },
+      {
+        "id": "possessivartikel.e3",
+        "type": "choice",
+        "prompt": "Paul hat ein Rad. Ergänze den Possessivartikel für Paul: ___ Rad ist rot.",
+        "options": [
+          "Ihr",
+          "Unser",
+          "Sein"
+        ],
+        "answer": 2,
+        "explanationFa": "صاحب پائول است و از `sein` استفاده می‌کنیم. `Rad` (دوچرخه) خنثی است. جمله یعنی «دوچرخه‌اش قرمز است»."
+      },
+      {
+        "id": "possessivartikel.e4",
+        "type": "choice",
+        "prompt": "Wir haben Karten. Ergänze: Hier sind ___ Karten.",
+        "options": [
+          "unsere",
+          "unseren",
+          "unser"
+        ],
+        "answer": 0,
+        "explanationFa": "صاحب `wir` (ما) است و `Karten` (کارت‌ها) جمع است. جملهٔ دوم یعنی «کارت‌هایمان اینجاست»."
+      },
+      {
+        "id": "possessivartikel.e5",
+        "type": "choice",
+        "prompt": "Ergänze in der höflichen Anrede: Frau Weber, wo ist ___ Handy? (das Handy)",
+        "options": [
+          "Ihre",
+          "Ihr",
+          "Ihren"
+        ],
+        "answer": 1,
+        "explanationFa": "پایهٔ محترمانه `Ihr` است و `Handy` (گوشی) در این جمله خنثی و فاعل است. سؤال یعنی «خانم وبر، گوشی‌تان کجاست؟»"
+      }
+    ],
+    "praesens-regelmaessig": [
+      {
+        "id": "praesens-regelmaessig.e1",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „machen“: Ich ___ eine Pause.",
+        "options": [
+          "macht",
+          "mache",
+          "machst"
+        ],
+        "answer": 1,
+        "explanationFa": "با `ich` شکل `mache` می‌آید. جمله یعنی «کمی استراحت می‌کنم»."
+      },
+      {
+        "id": "praesens-regelmaessig.e2",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „hören“: Du ___ Musik.",
+        "options": [
+          "höre",
+          "hört",
+          "hörst"
+        ],
+        "answer": 2,
+        "explanationFa": "با `du` به ریشهٔ `hör-` پایان `-st` اضافه می‌شود. جمله یعنی «تو موسیقی گوش می‌دهی»."
+      },
+      {
+        "id": "praesens-regelmaessig.e3",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „wohnen“: Ali ___ in Bremen.",
+        "options": [
+          "wohnt",
+          "wohnen",
+          "wohne"
+        ],
+        "answer": 0,
+        "explanationFa": "علی یک نفر است و به شکل سوم‌شخص مفرد `wohnt` نیاز داریم. جمله یعنی «علی در برمن زندگی می‌کند»."
+      },
+      {
+        "id": "praesens-regelmaessig.e4",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „warten“: Ihr ___ hier.",
+        "options": [
+          "wart",
+          "wartet",
+          "warten"
+        ],
+        "answer": 1,
+        "explanationFa": "ریشهٔ `wart-` در اینجا پیش از پایان `-t` یک `e` می‌گیرد. جمله یعنی «شما اینجا منتظر می‌مانید»."
+      },
+      {
+        "id": "praesens-regelmaessig.e5",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „fragen“: Wir ___ Nina.",
+        "options": [
+          "frage",
+          "fragt",
+          "fragen"
+        ],
+        "answer": 2,
+        "explanationFa": "با `wir` شکل `fragen` می‌آید. جمله یعنی «از نینا می‌پرسیم»."
+      }
+    ],
+    "praesens-vokalwechsel": [
+      {
+        "id": "praesens-vokalwechsel.e1",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „schlafen“: Das Baby ___.",
+        "options": [
+          "schlaft",
+          "schlafen",
+          "schläft"
+        ],
+        "answer": 2,
+        "explanationFa": "در سوم‌شخص مفرد، `schlafen` (خوابیدن) به `schläft` تبدیل می‌شود. جمله یعنی «نوزاد خواب است»."
+      },
+      {
+        "id": "praesens-vokalwechsel.e2",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „geben“: Du ___ mir das Buch.",
+        "options": [
+          "gibst",
+          "gibt",
+          "gebst"
+        ],
+        "answer": 0,
+        "explanationFa": "در `geben` (دادن)، با `du` واکهٔ `e` به `i` تبدیل می‌شود. جمله یعنی «تو کتاب را به من می‌دهی»."
+      },
+      {
+        "id": "praesens-vokalwechsel.e3",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „sehen“: Er ___ den Mond.",
+        "options": [
+          "seht",
+          "sieht",
+          "siehst"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `er`، شکل درست `sieht` است. جمله یعنی «او ماه را می‌بیند»."
+      },
+      {
+        "id": "praesens-vokalwechsel.e4",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „sprechen“: Ihr ___ sehr gut Englisch.",
+        "options": [
+          "sprechen",
+          "spricht",
+          "sprecht"
+        ],
+        "answer": 2,
+        "explanationFa": "با `ihr` واکهٔ ریشهٔ `sprechen` (حرف زدن) عوض نمی‌شود. جمله یعنی «شما خیلی خوب انگلیسی حرف می‌زنید»."
+      },
+      {
+        "id": "praesens-vokalwechsel.e5",
+        "type": "choice",
+        "prompt": "Ergänze die Präsensform von „essen“: Wir ___ gern Nudeln.",
+        "options": [
+          "essen",
+          "isst",
+          "esst"
+        ],
+        "answer": 0,
+        "explanationFa": "با `wir` همان واکهٔ مصدر `essen` (خوردن) را داریم. جمله یعنی «دوست داریم پاستا بخوریم»."
+      }
+    ],
+    "trennbare-verben": [
+      {
+        "id": "trennbare-verben.e1",
+        "type": "choice",
+        "prompt": "Wähle den richtigen Hauptsatz mit „aufmachen“.",
+        "options": [
+          "Sara macht das Fenster auf.",
+          "Sara machen das Fenster auf.",
+          "Sara aufmacht das Fenster."
+        ],
+        "answer": 0,
+        "explanationFa": "در جملهٔ خبری، `macht` در جای دوم و `auf` در آخر است. جمله یعنی «سارا پنجره را باز می‌کند»."
+      },
+      {
+        "id": "trennbare-verben.e2",
+        "type": "choice",
+        "prompt": "Ergänze mit „mitkommen“: Kommst du heute ___?",
+        "options": [
+          "an",
+          "mit",
+          "auf"
+        ],
+        "answer": 1,
+        "explanationFa": "بخش جداشدنیِ `mitkommen` (همراه آمدن) `mit` است. سؤال یعنی «امروز همراه می‌آیی؟»"
+      },
+      {
+        "id": "trennbare-verben.e3",
+        "type": "choice",
+        "prompt": "Ergänze mit „einsteigen“: Hier ___ wir ___.",
+        "options": [
+          "steigen / um",
+          "steigen / aus",
+          "steigen / ein"
+        ],
+        "answer": 2,
+        "explanationFa": "`steigen` در جای دوم و `ein` در پایان می‌آید. معنی جمله «اینجا سوار می‌شویم» است."
+      },
+      {
+        "id": "trennbare-verben.e4",
+        "type": "choice",
+        "prompt": "Ergänze mit „zuhören“: Du musst gut ___.",
+        "options": [
+          "zuhören",
+          "hörst zu",
+          "hören zu"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `musst`، مصدر `zuhören` به شکل یک‌تکه می‌آید. جمله یعنی «باید خوب گوش بدهی»."
+      },
+      {
+        "id": "trennbare-verben.e5",
+        "type": "choice",
+        "prompt": "Wähle die richtige Frage mit „abholen“.",
+        "options": [
+          "Wann holst du ab Lea?",
+          "Wann holst du Lea ab?",
+          "Wann abholst du Lea?"
+        ],
+        "answer": 1,
+        "explanationFa": "در این سؤال `holst` بعد از `Wann` می‌آید و `ab` آخر می‌ماند. جمله یعنی «کی دنبال لئا می‌روی؟»"
+      }
+    ],
+    "modalverben": [
+      {
+        "id": "modalverben.e1",
+        "type": "choice",
+        "prompt": "Ergänze mit „können“: Meine Schwester ___ gut singen.",
+        "options": [
+          "könnt",
+          "kann",
+          "können"
+        ],
+        "answer": 1,
+        "explanationFa": "فاعل مفرد است و شکل `kann` می‌گیرد. جمله یعنی «خواهرم می‌تواند خوب آواز بخواند»."
+      },
+      {
+        "id": "modalverben.e2",
+        "type": "choice",
+        "prompt": "Ergänze mit „müssen“: Ihr ___ jetzt warten.",
+        "options": [
+          "müssen",
+          "muss",
+          "müsst"
+        ],
+        "answer": 2,
+        "explanationFa": "با `ihr` از `müsst` استفاده می‌کنیم. جمله یعنی «شما باید الان منتظر بمانید»."
+      },
+      {
+        "id": "modalverben.e3",
+        "type": "choice",
+        "prompt": "Ergänze mit „dürfen“: ___ ich das Fenster öffnen?",
+        "options": [
+          "Darf",
+          "Dürfen",
+          "Darfst"
+        ],
+        "answer": 0,
+        "explanationFa": "با `ich` شکل `darf` می‌آید. در پرسش بله‌ـ‌خیر فعل صرف‌شده اول است. سؤال یعنی «اجازه دارم پنجره را باز کنم؟»"
+      },
+      {
+        "id": "modalverben.e4",
+        "type": "choice",
+        "prompt": "Ergänze den Satz mit einer Form von „lesen“: Ben will die Zeitung ___.",
+        "options": [
+          "liest zu",
+          "lesen",
+          "liest"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `will` مصدر `lesen` بدون `zu` می‌آید. جمله یعنی «بن می‌خواهد روزنامه بخواند»."
+      },
+      {
+        "id": "modalverben.e5",
+        "type": "choice",
+        "prompt": "Ergänze mit „sollen“: Wir ___ um neun da sein.",
+        "options": [
+          "sollt",
+          "soll",
+          "sollen"
+        ],
+        "answer": 2,
+        "explanationFa": "با `wir` شکل `sollen` می‌آید. جمله یعنی «از ما خواسته‌اند ساعت نه آنجا باشیم»."
+      }
+    ],
+    "imperativ": [
+      {
+        "id": "imperativ.e1",
+        "type": "choice",
+        "prompt": "Wähle den Imperativ von „schreiben“ für eine Person, die du duzt.",
+        "options": [
+          "Schreiben Sie Ihren Namen.",
+          "Schreibt euren Namen.",
+          "Schreib deinen Namen."
+        ],
+        "answer": 2,
+        "explanationFa": "در خطاب دوستانه به یک نفر، `schreib` شکل درست است. جمله یعنی «اسمت را بنویس»."
+      },
+      {
+        "id": "imperativ.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Imperativ für „ihr“: ___ bitte pünktlich! (kommen)",
+        "options": [
+          "Kommt",
+          "Komm",
+          "Kommen Sie"
+        ],
+        "answer": 0,
+        "explanationFa": "برای چند مخاطب در خطاب دوستانه، `kommt` را به کار می‌بریم. جمله یعنی «لطفاً به‌موقع بیایید»."
+      },
+      {
+        "id": "imperativ.e3",
+        "type": "choice",
+        "prompt": "Wähle den Imperativ in der Sie-Form.",
+        "options": [
+          "Setzt euch bitte.",
+          "Setzen Sie sich bitte.",
+          "Setz dich bitte."
+        ],
+        "answer": 1,
+        "explanationFa": "در دستور محترمانه، `Sie` بعد از فعل می‌آید. جمله یعنی «لطفاً بنشینید»."
+      },
+      {
+        "id": "imperativ.e4",
+        "type": "choice",
+        "prompt": "Ergänze im Imperativ für „du“: ___ den Text laut! (lesen)",
+        "options": [
+          "Les",
+          "Lesen",
+          "Lies"
+        ],
+        "answer": 2,
+        "explanationFa": "امر مفردِ دوستانهٔ `lesen` (خواندن) `lies` است. جمله یعنی «متن را بلند بخوان»."
+      },
+      {
+        "id": "imperativ.e5",
+        "type": "choice",
+        "prompt": "Ergänze im Imperativ für „ihr“: ___ bitte vorsichtig! (sein)",
+        "options": [
+          "Seid",
+          "Seien Sie",
+          "Sei"
+        ],
+        "answer": 0,
+        "explanationFa": "امر `sein` (بودن) برای `ihr`، `seid` است. جمله یعنی «لطفاً مراقب باشید»."
+      }
+    ],
+    "satzbau-verb-zweite-stelle": [
+      {
+        "id": "satzbau-verb-zweite-stelle.e1",
+        "type": "choice",
+        "prompt": "Wähle den richtigen Aussagesatz mit „Morgen“ am Anfang.",
+        "options": [
+          "Morgen kommt Nina.",
+          "Morgen Nina kommt.",
+          "Morgen Nina komme."
+        ],
+        "answer": 0,
+        "explanationFa": "`Morgen` (فردا) جای اول و `kommt` جای دوم است. جمله یعنی «فردا نینا می‌آید»."
+      },
+      {
+        "id": "satzbau-verb-zweite-stelle.e2",
+        "type": "choice",
+        "prompt": "Welcher Aussagesatz mit „Um acht Uhr“ am Anfang ist richtig?",
+        "options": [
+          "Um acht Uhr der Laden öffnen.",
+          "Um acht Uhr öffnet der Laden.",
+          "Um acht Uhr der Laden öffnet."
+        ],
+        "answer": 1,
+        "explanationFa": "عبارت `Um acht Uhr` (ساعت هشت) یک جایگاه است و `öffnet` بعد از آن می‌آید. جمله یعنی «مغازه ساعت هشت باز می‌شود»."
+      },
+      {
+        "id": "satzbau-verb-zweite-stelle.e3",
+        "type": "choice",
+        "prompt": "Ordne die Wörter. Beginne mit „Hier“: hier / wohnt / Amir.",
+        "options": [
+          "Hier Amir wohnt.",
+          "Hier Amir wohnen.",
+          "Hier wohnt Amir."
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `Hier` (اینجا)، فعل `wohnt` می‌آید. جمله یعنی «امیر اینجا زندگی می‌کند»."
+      },
+      {
+        "id": "satzbau-verb-zweite-stelle.e4",
+        "type": "choice",
+        "prompt": "Wähle den richtigen Aussagesatz mit „Am Samstag“ am Anfang.",
+        "options": [
+          "Am Samstag wollen wir kochen.",
+          "Am Samstag wir kochen wollen.",
+          "Am Samstag wir wollen kochen."
+        ],
+        "answer": 0,
+        "explanationFa": "`wollen` صرف شده و بعد از `Am Samstag` (شنبه) می‌آید. جمله یعنی «شنبه می‌خواهیم آشپزی کنیم»."
+      },
+      {
+        "id": "satzbau-verb-zweite-stelle.e5",
+        "type": "choice",
+        "prompt": "Wähle den richtigen Aussagesatz mit „Heute“ am Anfang.",
+        "options": [
+          "Heute Lena räumt auf.",
+          "Heute räumt Lena auf.",
+          "Heute aufräumt Lena."
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `Heute` (امروز)، `räumt` می‌آید و `auf` آخر می‌ماند. جمله یعنی «لنا امروز مرتب می‌کند»."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "ja-nein-fragen",
+    "level": "A1",
+    "titleDe": "Ja/Nein-Fragen und doch",
+    "titleFa": "پرسش بله‌یاخیر و جواب مثبت به پرسش منفی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "جمله",
+          "parts": [
+            {
+              "t": "Du",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "bist",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "müde.",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        },
+        {
+          "label": "پرسش",
+          "parts": [
+            {
+              "t": "Bist",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "du",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "müde?",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Verb} + Subjekt + …?",
+    "examples": [
+      {
+        "de": "{a|Kommst} du heute?",
+        "fa": "امروز می‌آیی؟"
+      },
+      {
+        "de": "Hast du keine Zeit? {c|Doch}, ich habe Zeit.",
+        "fa": "وقت نداری؟ چرا، وقت دارم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اگر می‌خواهید منفیِ پرسش را رد کنید، در جواب `doch` بگویید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "w-fragen",
+    "level": "A1",
+    "titleDe": "W-Fragen",
+    "titleFa": "پرسش با کلمهٔ پرسشی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "پرسش دربارهٔ زمان",
+          "parts": [
+            {
+              "t": "Wann",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "kommt",
+              "r": "c",
+              "w": 3
+            },
+            {
+              "t": "der Bus?",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        },
+        {
+          "label": "پرسش دربارهٔ فاعل",
+          "parts": [
+            {
+              "t": "Wer",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "kommt",
+              "r": "c",
+              "w": 3
+            },
+            {
+              "t": "heute?",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|W-Wort} + {c|Verb} + …?",
+    "examples": [
+      {
+        "de": "{a|Was} {c|liest} du?",
+        "fa": "چه می‌خوانی؟"
+      },
+      {
+        "de": "{a|Woher} {c|kommst} du?",
+        "fa": "اهل کجایی؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای محل `wo`، برای مبدأ `woher` و برای مقصد `wohin` را به کار ببرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "konnektoren-aduso",
+    "level": "A1",
+    "titleDe": "und, aber, oder, denn, sondern",
+    "titleFa": "وصل کردن جمله‌های هم‌پایه",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "+",
+          "f": "und",
+          "r": "a"
+        },
+        {
+          "p": "≠",
+          "f": "aber",
+          "r": "c"
+        },
+        {
+          "p": "A / B",
+          "f": "oder",
+          "r": "b"
+        },
+        {
+          "p": "Grund",
+          "f": "denn",
+          "r": "a"
+        },
+        {
+          "p": "nicht A → B",
+          "f": "sondern",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "Hauptsatz + {a|Konnektor} + Hauptsatz",
+    "examples": [
+      {
+        "de": "Es regnet, {c|aber} wir gehen raus.",
+        "fa": "باران می‌بارد، اما ما بیرون می‌رویم."
+      },
+      {
+        "de": "Ich gehe jetzt, {a|denn} ich bin müde.",
+        "fa": "الان می‌روم، چون خسته‌ام."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "حرف ربط را جای اول جملهٔ بعدی حساب نکنید. `sondern` بعد از بخش منفی، گزینهٔ دیگری را جایگزین می‌کند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "akkusativ",
+    "level": "A1",
+    "titleDe": "Akkusativ: den, einen, keinen",
+    "titleFa": "حالت مفعول مستقیم و حرف تعریف",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "{a|der}",
+          "f": "den",
+          "r": "a"
+        },
+        {
+          "p": "{d|die}",
+          "f": "die",
+          "r": "d"
+        },
+        {
+          "p": "{c|das}",
+          "f": "das",
+          "r": "c"
+        },
+        {
+          "p": "{b|die (Plural)}",
+          "f": "die",
+          "r": "b"
+        },
+        {
+          "p": "{a|ein}",
+          "f": "einen",
+          "r": "a"
+        },
+        {
+          "p": "{d|eine}",
+          "f": "eine",
+          "r": "d"
+        },
+        {
+          "p": "{c|ein}",
+          "f": "ein",
+          "r": "c"
+        },
+        {
+          "p": "{b|keine (Plural)}",
+          "f": "keine",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|der → den · ein → einen · kein → keinen}",
+    "examples": [
+      {
+        "de": "Ich sehe {a|den Hund}.",
+        "fa": "سگ را می‌بینم."
+      },
+      {
+        "de": "Er liest {c|das Buch}.",
+        "fa": "او کتاب را می‌خواند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در حالت مفعولی مستقیم، تغییر حرف تعریف را در اسم مفرد مذکر می‌بینید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "akkusativ-pronomen",
+    "level": "A1",
+    "titleDe": "Personalpronomen im Akkusativ",
+    "titleFa": "ضمیرهای شخصی در حالت مفعول مستقیم",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "mich",
+          "r": "n"
+        },
+        {
+          "p": "du",
+          "f": "dich",
+          "r": "n"
+        },
+        {
+          "p": "{a|er}",
+          "f": "ihn",
+          "r": "a"
+        },
+        {
+          "p": "{d|sie}",
+          "f": "sie",
+          "r": "d"
+        },
+        {
+          "p": "{c|es}",
+          "f": "es",
+          "r": "c"
+        },
+        {
+          "p": "{b|wir}",
+          "f": "uns",
+          "r": "b"
+        },
+        {
+          "p": "{b|ihr}",
+          "f": "euch",
+          "r": "b"
+        },
+        {
+          "p": "{b|sie} / Sie",
+          "f": "{b|sie} / Sie",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "ich → {n|mich} · du → {n|dich} · {a|er → ihn}",
+    "examples": [
+      {
+        "de": "Siehst du {n|mich}?",
+        "fa": "مرا می‌بینی؟"
+      },
+      {
+        "de": "Wo ist {a|der Schlüssel}? Ich finde {a|ihn} nicht.",
+        "fa": "کلید کجاست؟ پیدایش نمی‌کنم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل محترمانهٔ «شما را» `Sie` است و با حرف بزرگ نوشته می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praepositionen-akkusativ",
+    "level": "A1",
+    "titleDe": "Präpositionen mit Akkusativ",
+    "titleFa": "حرف‌های اضافه با حالت مفعولی مستقیم",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "از میان",
+          "f": "durch",
+          "r": "n"
+        },
+        {
+          "p": "برای",
+          "f": "für",
+          "r": "n"
+        },
+        {
+          "p": "علیه یا حدودِ",
+          "f": "gegen",
+          "r": "n"
+        },
+        {
+          "p": "بدون",
+          "f": "ohne",
+          "r": "n"
+        },
+        {
+          "p": "دورِ یا رأسِ",
+          "f": "um",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "durch / für / gegen / ohne / um + {n|Akkusativ}",
+    "examples": [
+      {
+        "de": "Wir gehen durch {a|den Park}.",
+        "fa": "از میان پارک رد می‌شویم."
+      },
+      {
+        "de": "Das ist für {n|dich}.",
+        "fa": "این برای توست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "حالت را حرف اضافه تعیین می‌کند. مثلاً `ohne mich` یعنی «بدون من»."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dativ",
+    "level": "A1",
+    "titleDe": "Dativ: dem, der, den",
+    "titleFa": "حالت مفعول غیرمستقیم و حرف تعریف",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "{a|der}",
+          "f": "dem",
+          "r": "a"
+        },
+        {
+          "p": "{d|die}",
+          "f": "der",
+          "r": "d"
+        },
+        {
+          "p": "{c|das}",
+          "f": "dem",
+          "r": "c"
+        },
+        {
+          "p": "{b|die (Plural)}",
+          "f": "den",
+          "r": "b"
+        },
+        {
+          "p": "{a|ein}",
+          "f": "einem",
+          "r": "a"
+        },
+        {
+          "p": "{d|eine}",
+          "f": "einer",
+          "r": "d"
+        },
+        {
+          "p": "{c|ein}",
+          "f": "einem",
+          "r": "c"
+        },
+        {
+          "p": "{b|Kinder}",
+          "f": "Kindern",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|dem} · {d|der} · {c|dem} · {b|den}",
+    "examples": [
+      {
+        "de": "Ich gebe {c|dem Kind} ein Glas Wasser.",
+        "fa": "به بچه یک لیوان آب می‌دهم."
+      },
+      {
+        "de": "Wir zeigen {b|den Gästen} das Zimmer.",
+        "fa": "اتاق را به مهمان‌ها نشان می‌دهیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اسم جمع معمولاً `-n` می‌گیرد. به جمعی که پایانش `-n` یا `-s` است، `-n` دیگری اضافه نکنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dativ-pronomen",
+    "level": "A1",
+    "titleDe": "Personalpronomen im Dativ",
+    "titleFa": "ضمیرهای شخصی در حالت مفعول غیرمستقیم",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "mir",
+          "r": "n"
+        },
+        {
+          "p": "du",
+          "f": "dir",
+          "r": "n"
+        },
+        {
+          "p": "{a|er} / {c|es}",
+          "f": "{a|ihm} / {c|ihm}",
+          "r": "n"
+        },
+        {
+          "p": "{d|sie}",
+          "f": "ihr",
+          "r": "d"
+        },
+        {
+          "p": "{b|wir}",
+          "f": "uns",
+          "r": "b"
+        },
+        {
+          "p": "{b|ihr}",
+          "f": "euch",
+          "r": "b"
+        },
+        {
+          "p": "{b|sie}",
+          "f": "ihnen",
+          "r": "b"
+        },
+        {
+          "p": "Sie",
+          "f": "Ihnen",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "ich → {n|mir} · du → {n|dir} · Sie → {n|Ihnen}",
+    "examples": [
+      {
+        "de": "Ich schicke {n|dir} ein Foto.",
+        "fa": "یک عکس برایت می‌فرستم."
+      },
+      {
+        "de": "Kann ich {n|Ihnen} helfen?",
+        "fa": "می‌توانم کمکتان کنم؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای چند نفر `ihnen` و برای مخاطب محترمانه `Ihnen` می‌نویسیم."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praepositionen-dativ",
+    "level": "A1",
+    "titleDe": "Präpositionen mit Dativ",
+    "titleFa": "حرف‌های اضافه با حالت مفعولی غیرمستقیم",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "مبدأ",
+          "f": "aus",
+          "r": "n"
+        },
+        {
+          "p": "پیش کسی",
+          "f": "bei",
+          "r": "n"
+        },
+        {
+          "p": "با کسی یا چیزی",
+          "f": "mit",
+          "r": "n"
+        },
+        {
+          "p": "بعد از",
+          "f": "nach",
+          "r": "n"
+        },
+        {
+          "p": "از آن موقع",
+          "f": "seit",
+          "r": "n"
+        },
+        {
+          "p": "فرستنده",
+          "f": "von",
+          "r": "n"
+        },
+        {
+          "p": "مقصد",
+          "f": "zu",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "aus, bei, mit, nach, seit, von, zu + {n|Dativ}",
+    "examples": [
+      {
+        "de": "Wir fahren mit {a|dem Zug}.",
+        "fa": "با قطار می‌رویم."
+      },
+      {
+        "de": "Sie wohnt seit {c|einem Jahr} hier.",
+        "fa": "یک سال است که اینجا زندگی می‌کند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`zum` از `zu dem` و `zur` از `zu der` ساخته می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "zeitpraepositionen",
+    "level": "A1",
+    "titleDe": "Zeit: am, um, im, von … bis",
+    "titleFa": "حرف اضافه برای ساعت، روز، ماه و بازه",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "label": "von acht",
+          "fa": "شروع",
+          "r": "a",
+          "w": 2
+        },
+        {
+          "k": "span",
+          "label": "Arbeitszeit",
+          "fa": "ساعت کار",
+          "r": "n",
+          "w": 3
+        },
+        {
+          "k": "point",
+          "label": "bis vier",
+          "fa": "پایان",
+          "r": "b",
+          "w": 2
+        }
+      ]
+    },
+    "formula": "{a|um} acht · {b|am} Freitag · {c|im} Sommer",
+    "examples": [
+      {
+        "de": "Der Film beginnt {a|um acht Uhr}.",
+        "fa": "فیلم ساعت هشت شروع می‌شود."
+      },
+      {
+        "de": "Ich arbeite {a|von acht} {b|bis vier Uhr}.",
+        "fa": "از ساعت هشت تا چهار کار می‌کنم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای ساعت مشخص `um`، برای روز یا تاریخ `am` و برای ماه یا فصل معمولاً `im` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "perfekt-haben",
+    "level": "A1",
+    "titleDe": "Perfekt mit haben",
+    "titleFa": "گذشتهٔ گفتاری با فعل کمکی داشتن",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "جملهٔ خبری",
+          "parts": [
+            {
+              "t": "Ich",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "habe",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "Brot",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "gekauft.",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "پرسش",
+          "parts": [
+            {
+              "t": "Hast",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "du",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "Brot",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "gekauft?",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|haben} + … + {c|Partizip II}",
+    "examples": [
+      {
+        "de": "Ich {a|habe} gestern Brot {c|gekauft}.",
+        "fa": "دیروز نان خریدم."
+      },
+      {
+        "de": "Wir {a|haben} Pizza {c|gegessen}.",
+        "fa": "پیتزا خوردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "فعل کمکی صرف می‌شود. شکل گذشتهٔ فعل اصلی در پایان این جمله‌ها می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "perfekt-sein",
+    "level": "A1",
+    "titleDe": "Perfekt mit sein",
+    "titleFa": "گذشتهٔ گفتاری با فعل کمکی بودن",
+    "diagram": {
+      "type": "tree",
+      "q": "Wann mit sein?",
+      "branches": [
+        {
+          "cond": "جابه‌جایی فاعل",
+          "ans": "gehen",
+          "r": "a"
+        },
+        {
+          "cond": "تغییر حالت",
+          "ans": "aufwachen",
+          "r": "c"
+        },
+        {
+          "cond": "ماندن",
+          "ans": "bleiben",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|sein} + … + {c|Partizip II}",
+    "examples": [
+      {
+        "de": "Das Kind {a|ist} früh {c|aufgewacht}.",
+        "fa": "بچه زود بیدار شد."
+      },
+      {
+        "de": "Wir {a|sind} zu Hause {c|geblieben}.",
+        "fa": "خانه ماندیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بسیاری از فعل‌های جابه‌جایی با `sein` می‌آیند. فعل کمکی را همراه خودِ فعل یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praeteritum-sein-haben",
+    "level": "A1",
+    "titleDe": "Präteritum: war und hatte",
+    "titleFa": "گذشتهٔ سادهٔ بودن و داشتن",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "war",
+          "fa": "بودم، بود",
+          "r": "a",
+          "ex": "ich war · wir waren"
+        },
+        {
+          "head": "hatte",
+          "fa": "داشتم، داشت",
+          "r": "c",
+          "ex": "ich hatte · wir hatten"
+        }
+      ]
+    },
+    "formula": "sein → {a|war} · haben → {c|hatte}",
+    "examples": [
+      {
+        "de": "Die Kinder {a|waren} müde.",
+        "fa": "بچه‌ها خسته بودند."
+      },
+      {
+        "de": "Wir {c|hatten} keine Zeit.",
+        "fa": "وقت نداشتیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این دو فعل در گفت‌وگو هم زیاد به شکل گذشتهٔ ساده می‌آیند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "wechselpraepositionen",
+    "level": "A2",
+    "titleDe": "Wechselpräpositionen",
+    "titleFa": "حرف‌های اضافهٔ دوحالتی برای جا و مقصد",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Wo?",
+          "fa": "محل انجام کار",
+          "r": "n",
+          "ex": "in {a|dem Park}"
+        },
+        {
+          "head": "Wohin?",
+          "fa": "مقصد یا جای تازه",
+          "r": "n",
+          "ex": "in {a|den Park}"
+        }
+      ]
+    },
+    "formula": "Wo? → {n|Dativ} · Wohin? → {n|Akkusativ}",
+    "examples": [
+      {
+        "de": "Die Kinder laufen {a|im Park}.",
+        "fa": "بچه‌ها در پارک می‌دوند."
+      },
+      {
+        "de": "Die Kinder laufen {a|in den Park}.",
+        "fa": "بچه‌ها دوان‌دوان وارد پارک می‌شوند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در کاربرد مکانی، خودِ حرکت کافی نیست. ببینید عبارت محل حرکت را می‌گوید یا مقصد را."
+        }
+      ]
+    }
+  },
+  {
+    "id": "stellen-stehen-legen-liegen",
+    "level": "A2",
+    "titleDe": "stellen/stehen, legen/liegen",
+    "titleFa": "گذاشتن و قرار داشتن",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "Flasche → Tisch",
+          "f": "stellen",
+          "r": "a"
+        },
+        {
+          "p": "Flasche auf dem Tisch",
+          "f": "stehen",
+          "r": "c"
+        },
+        {
+          "p": "Handtuch → Bett",
+          "f": "legen",
+          "r": "a"
+        },
+        {
+          "p": "Handtuch auf dem Bett",
+          "f": "liegen",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|stellen / legen} ↔ {c|stehen / liegen}",
+    "examples": [
+      {
+        "de": "Ich {a|stelle} die Flasche auf den Tisch.",
+        "fa": "بطری را ایستاده روی میز می‌گذارم."
+      },
+      {
+        "de": "Die Flasche {c|steht} auf dem Tisch.",
+        "fa": "بطری روی میز ایستاده است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در دو فعل اول کسی چیزی را می‌گذارد. در دو فعل دوم می‌گوییم خودِ آن چیز کجا قرار دارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "nach-zu-in",
+    "level": "A2",
+    "titleDe": "nach, zu, in",
+    "titleFa": "انتخاب حرف اضافه برای گفتن مقصد",
+    "diagram": {
+      "type": "tree",
+      "q": "Wohin?",
+      "branches": [
+        {
+          "cond": "شهر یا کشور بدون حرف تعریف",
+          "ans": "nach",
+          "r": "a"
+        },
+        {
+          "cond": "پیش کسی یا به مقصدی مثل مطب",
+          "ans": "zu",
+          "r": "c"
+        },
+        {
+          "cond": "به داخل یا کشور دارای حرف تعریف",
+          "ans": "in",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "nach Köln · {a|zum Arzt} · {c|ins Kino}",
+    "examples": [
+      {
+        "de": "Wir fahren {a|nach Köln}.",
+        "fa": "به کلن می‌رویم."
+      },
+      {
+        "de": "Sie fährt in {d|die Schweiz}.",
+        "fa": "او به سوئیس می‌رود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای مقصد خانه بگویید `nach Hause` (به خانه). `zu Hause` یعنی «در خانه»."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verben-mit-dativ",
+    "level": "A2",
+    "titleDe": "Verben mit Dativ",
+    "titleFa": "فعل‌های رایج با مفعول غیرمستقیم",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "کمک کردن",
+          "f": "helfen",
+          "r": "n"
+        },
+        {
+          "p": "تشکر کردن",
+          "f": "danken",
+          "r": "n"
+        },
+        {
+          "p": "دنبال کردن",
+          "f": "folgen",
+          "r": "n"
+        },
+        {
+          "p": "خوش آمدن",
+          "f": "gefallen",
+          "r": "n"
+        },
+        {
+          "p": "متعلق بودن",
+          "f": "gehören",
+          "r": "n"
+        },
+        {
+          "p": "تبریک گفتن",
+          "f": "gratulieren",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "Wem? → {n|Dativ}",
+    "examples": [
+      {
+        "de": "Ich helfe {a|meinem Vater}.",
+        "fa": "به پدرم کمک می‌کنم."
+      },
+      {
+        "de": "Die Schuhe gefallen {n|mir}.",
+        "fa": "از کفش‌ها خوشم می‌آید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با `gefallen` چیزی که پسندیده می‌شود فاعل است. کسی که خوشش می‌آید مفعول است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "dativ-akkusativ-objekte",
+    "level": "A2",
+    "titleDe": "Dativ- und Akkusativobjekt",
+    "titleFa": "ترتیب مفعول مستقیم و گیرنده",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "دو گروه اسمی",
+          "parts": [
+            {
+              "t": "dem Kind",
+              "r": "c",
+              "w": 5
+            },
+            {
+              "t": "den Ball",
+              "r": "a",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "دو ضمیر شخصی",
+          "parts": [
+            {
+              "t": "ihn",
+              "r": "a",
+              "w": 5
+            },
+            {
+              "t": "ihm",
+              "r": "c",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Nomen: Dativ → Akkusativ · Pronomen: Akkusativ → Dativ",
+    "examples": [
+      {
+        "de": "Ich gebe {c|dem Kind} {a|den Ball}.",
+        "fa": "توپ را به بچه می‌دهم."
+      },
+      {
+        "de": "Der Ball ist hier. Ich gebe {a|ihn} {c|ihm}.",
+        "fa": "توپ اینجاست. آن را به او می‌دهم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با یک ضمیر شخصی و یک اسم، معمولاً ضمیر زودتر می‌آید."
+        }
+      ]
+    }
+  }
+]

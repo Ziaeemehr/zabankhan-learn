@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "exercises": {
+    "reflexive-verben": [
+      {
+        "id": "reflexive-verben.e1",
+        "type": "choice",
+        "prompt": "Ergänze das Reflexivpronomen: Er zieht ___ an.",
+        "options": [
+          "mich",
+          "sich",
+          "euch"
+        ],
+        "answer": 1,
+        "explanationFa": "با فاعل `er` ضمیر بازتابی `sich` است."
+      },
+      {
+        "id": "reflexive-verben.e2",
+        "type": "choice",
+        "prompt": "Ihr sollt ___ ausruhen.",
+        "options": [
+          "euch",
+          "sich",
+          "uns"
+        ],
+        "answer": 0,
+        "explanationFa": "ضمیر بازتابی با `ihr` به شکل `euch` می‌آید."
+      },
+      {
+        "id": "reflexive-verben.e3",
+        "type": "choice",
+        "prompt": "Ergänze das Reflexivpronomen: Ich putze ___ die Zähne.",
+        "options": [
+          "mich",
+          "dir",
+          "mir"
+        ],
+        "answer": 2,
+        "explanationFa": "`die Zähne` مفعول مستقیم است و ضمیر بازتابی با `ich` در این ساختار `mir` می‌شود."
+      },
+      {
+        "id": "reflexive-verben.e4",
+        "type": "choice",
+        "prompt": "Freust du ___ auf das Konzert?",
+        "options": [
+          "sich",
+          "dich",
+          "dir"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `sich freuen` با فاعل `du` ضمیر `dich` می‌گیرد."
+      },
+      {
+        "id": "reflexive-verben.e5",
+        "type": "choice",
+        "prompt": "Ergänze das Reflexivpronomen: Wir erinnern ___ an den Ausflug.",
+        "options": [
+          "euch",
+          "sich",
+          "uns"
+        ],
+        "answer": 2,
+        "explanationFa": "با فاعل `wir`، ضمیر بازتابی `uns` است."
+      }
+    ],
+    "adjektivendungen-bestimmt": [
+      {
+        "id": "adjektivendungen-bestimmt.e1",
+        "type": "choice",
+        "prompt": "Er liest den ___ Brief.",
+        "options": [
+          "langes",
+          "lange",
+          "langen"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `den` در مفعول مستقیم مذکر، پایان صفت `-en` است."
+      },
+      {
+        "id": "adjektivendungen-bestimmt.e2",
+        "type": "choice",
+        "prompt": "Die ___ Suppe ist fertig.",
+        "options": [
+          "warmen",
+          "warme",
+          "warmes"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از حرف تعریف معیّن، صفت در حالت فاعلیِ مؤنث مفرد پایانهٔ `-e` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-bestimmt.e3",
+        "type": "choice",
+        "prompt": "Sie spielt mit dem ___ Ball.",
+        "options": [
+          "roten",
+          "roter",
+          "rote"
+        ],
+        "answer": 0,
+        "explanationFa": "حرف اضافهٔ `mit` حالت مفعولی غیرمستقیم می‌گیرد. بعد از `dem` پایان صفت `-en` است."
+      },
+      {
+        "id": "adjektivendungen-bestimmt.e4",
+        "type": "choice",
+        "prompt": "Ich kaufe das ___ Brot.",
+        "options": [
+          "frischen",
+          "frischer",
+          "frische"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `das` در مفعول مستقیم خنثی، صفت پایان `-e` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-bestimmt.e5",
+        "type": "choice",
+        "prompt": "Die ___ Schuhe stehen im Flur.",
+        "options": [
+          "nassen",
+          "nasses",
+          "nasse"
+        ],
+        "answer": 0,
+        "explanationFa": "صفت قبل از اسم جمع با حرف تعریف `die` پایان `-en` می‌گیرد."
+      }
+    ],
+    "adjektivendungen-unbestimmt": [
+      {
+        "id": "adjektivendungen-unbestimmt.e1",
+        "type": "choice",
+        "prompt": "Ein ___ Film beginnt um acht.",
+        "options": [
+          "spannender",
+          "spannende",
+          "spannenden"
+        ],
+        "answer": 0,
+        "explanationFa": "`Film` مذکر است و اینجا فاعل است. بعد از `ein` پایان صفت `-er` می‌شود."
+      },
+      {
+        "id": "adjektivendungen-unbestimmt.e2",
+        "type": "choice",
+        "prompt": "Sie hat ein ___ Handy.",
+        "options": [
+          "neue",
+          "neuen",
+          "neues"
+        ],
+        "answer": 2,
+        "explanationFa": "`Handy` خنثی است و در مفعول مستقیم بعد از `ein` پایان `-es` می‌آید."
+      },
+      {
+        "id": "adjektivendungen-unbestimmt.e3",
+        "type": "choice",
+        "prompt": "Wir trinken einen ___ Tee.",
+        "options": [
+          "heißer",
+          "heißen",
+          "heiße"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `einen`، در مفعول مستقیم مذکر، پایان صفت `-en` است."
+      },
+      {
+        "id": "adjektivendungen-unbestimmt.e4",
+        "type": "choice",
+        "prompt": "Er wohnt in einer ___ Straße.",
+        "options": [
+          "ruhigen",
+          "ruhiger",
+          "ruhige"
+        ],
+        "answer": 0,
+        "explanationFa": "`in` برای مکان ثابت در اینجا حالت مفعولی غیرمستقیم می‌گیرد. صفت بعد از `einer` به `-en` ختم می‌شود."
+      },
+      {
+        "id": "adjektivendungen-unbestimmt.e5",
+        "type": "choice",
+        "prompt": "Sie hat keine ___ Socken mehr.",
+        "options": [
+          "trockene",
+          "trockenen",
+          "trockenes"
+        ],
+        "answer": 1,
+        "explanationFa": "`Socken` جمع است و صفت بعد از `keine` پایان `-en` می‌گیرد."
+      }
+    ],
+    "komparativ-superlativ": [
+      {
+        "id": "komparativ-superlativ.e1",
+        "type": "choice",
+        "prompt": "Ergänze die Steigerung: kalt, ___, am kältesten.",
+        "options": [
+          "kältest",
+          "kälter",
+          "kalter"
+        ],
+        "answer": 1,
+        "explanationFa": "در صفت `kalt` شکل تفضیلی هم تغییر واکه دارد و هم پایان `-er`."
+      },
+      {
+        "id": "komparativ-superlativ.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Von allen Wohnungen ist diese am ___. (hell)",
+        "options": [
+          "hellsten",
+          "heller",
+          "hellste"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `am` شکل عالی `hellsten` است."
+      },
+      {
+        "id": "komparativ-superlativ.e3",
+        "type": "choice",
+        "prompt": "Das ist die ___ Antwort. (gut, Superlativ)",
+        "options": [
+          "guteste",
+          "bessere",
+          "beste"
+        ],
+        "answer": 2,
+        "explanationFa": "شکل عالی `gut` پیش از اسم در این جمله `beste` است."
+      },
+      {
+        "id": "komparativ-superlativ.e4",
+        "type": "choice",
+        "prompt": "Ergänze die Steigerung: hoch, höher, am ___.",
+        "options": [
+          "höheren",
+          "höchsten",
+          "hochsten"
+        ],
+        "answer": 1,
+        "explanationFa": "شکل عالی `hoch` به صورت `am höchsten` است."
+      },
+      {
+        "id": "komparativ-superlativ.e5",
+        "type": "choice",
+        "prompt": "Welches Wort ist der Komparativ von „viel“?",
+        "options": [
+          "viele",
+          "meistens",
+          "mehr"
+        ],
+        "answer": 2,
+        "explanationFa": "شکل تفضیلی `viel`، واژهٔ `mehr` است."
+      }
+    ],
+    "vergleiche-als-wie": [
+      {
+        "id": "vergleiche-als-wie.e1",
+        "type": "choice",
+        "prompt": "Ergänze standardsprachlich: Das Bad ist kleiner ___ die Küche.",
+        "options": [
+          "wie",
+          "dass",
+          "als"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از شکل تفضیلی `kleiner`، واژهٔ `als` می‌آید."
+      },
+      {
+        "id": "vergleiche-als-wie.e2",
+        "type": "choice",
+        "prompt": "Der Film ist genauso lang ___ das Konzert.",
+        "options": [
+          "wenn",
+          "wie",
+          "als"
+        ],
+        "answer": 1,
+        "explanationFa": "با الگوی `genauso lang` برای برابری از `wie` استفاده می‌کنیم."
+      },
+      {
+        "id": "vergleiche-als-wie.e3",
+        "type": "choice",
+        "prompt": "Welcher Satz ist standardsprachlich richtig?",
+        "options": [
+          "Mein Rad ist nicht so neu wie deins.",
+          "Mein Rad ist nicht so neuer wie deins.",
+          "Mein Rad ist nicht so neu als deins."
+        ],
+        "answer": 0,
+        "explanationFa": "در الگوی `nicht so … wie` شکل پایهٔ صفت می‌آید. جمله یعنی «دوچرخهٔ من به‌اندازهٔ مال تو نو نیست.»"
+      },
+      {
+        "id": "vergleiche-als-wie.e4",
+        "type": "choice",
+        "prompt": "Ergänze standardsprachlich: Mit dem Bus dauert es länger ___ mit der Bahn.",
+        "options": [
+          "ob",
+          "wie",
+          "als"
+        ],
+        "answer": 2,
+        "explanationFa": "با شکل تفضیلی `länger`، واژهٔ مقایسه `als` است."
+      },
+      {
+        "id": "vergleiche-als-wie.e5",
+        "type": "choice",
+        "prompt": "Der rote Schal ist so ___ wie der blaue.",
+        "options": [
+          "warm",
+          "wärmer",
+          "wärmsten"
+        ],
+        "answer": 0,
+        "explanationFa": "بین `so` و `wie` شکل پایهٔ صفت می‌آید."
+      }
+    ],
+    "partizip-zwei-besonderheiten": [
+      {
+        "id": "partizip-zwei-besonderheiten.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Ich habe im Supermarkt ___. (einkaufen)",
+        "options": [
+          "eingekauft",
+          "einkauft",
+          "geeinkauft"
+        ],
+        "answer": 0,
+        "explanationFa": "در `einkaufen` بخش `ein-` جداشدنی است. `ge` بعد از آن می‌آید."
+      },
+      {
+        "id": "partizip-zwei-besonderheiten.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Sie hat ihre Oma ___. (besuchen)",
+        "options": [
+          "gebesucht",
+          "begesucht",
+          "besucht"
+        ],
+        "answer": 2,
+        "explanationFa": "در شکل سومِ `besuchen`، پیشوند جدانشدنیِ `be-` می‌ماند و `ge-` اضافه نمی‌شود. شکل درست `besucht` است."
+      },
+      {
+        "id": "partizip-zwei-besonderheiten.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Wir haben lange ___. (diskutieren)",
+        "options": [
+          "diskutieren",
+          "diskutiert",
+          "gediskutiert"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `diskutieren` با پسوند `-ieren`، شکل سوم `diskutiert` دارد."
+      },
+      {
+        "id": "partizip-zwei-besonderheiten.e4",
+        "type": "choice",
+        "prompt": "Was ist das Partizip II von „anrufen“?",
+        "options": [
+          "angerufen",
+          "angeruft",
+          "geanrufen"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل `anrufen` جداشدنی است. `ge` بعد از `an-` می‌آید."
+      },
+      {
+        "id": "partizip-zwei-besonderheiten.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Hast du mich ___? (verstehen)",
+        "options": [
+          "versteht",
+          "verstanden",
+          "geverstanden"
+        ],
+        "answer": 1,
+        "explanationFa": "پیشوند جدانشدنی `ver-` بدون `ge-` می‌آید و شکل سوم این فعل `verstanden` است."
+      }
+    ],
+    "praeteritum-modalverben": [
+      {
+        "id": "praeteritum-modalverben.e1",
+        "type": "choice",
+        "prompt": "Gestern ___ ich den Bus nehmen. (müssen, Präteritum)",
+        "options": [
+          "muss",
+          "musste",
+          "mussten"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `ich` گذشتهٔ سادهٔ `müssen` به شکل `musste` است."
+      },
+      {
+        "id": "praeteritum-modalverben.e2",
+        "type": "choice",
+        "prompt": "___ ihr früher hier parken? (dürfen, Präteritum)",
+        "options": [
+          "Durftet",
+          "Dürft",
+          "Durften"
+        ],
+        "answer": 0,
+        "explanationFa": "برای `ihr` گذشتهٔ سادهٔ `dürfen` در آغاز سؤال `Durftet` است."
+      },
+      {
+        "id": "praeteritum-modalverben.e3",
+        "type": "choice",
+        "prompt": "Welche Form passt? Wir wollten etwas ___.",
+        "options": [
+          "aßen",
+          "gegessen",
+          "essen"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از فعل وجهی، فعل اصلی به صورت مصدر `essen` می‌آید."
+      },
+      {
+        "id": "praeteritum-modalverben.e4",
+        "type": "choice",
+        "prompt": "Sie ___ Eis, aber keinen Kuchen. (mögen, Präteritum, Singular)",
+        "options": [
+          "mochten",
+          "mochte",
+          "mag"
+        ],
+        "answer": 1,
+        "explanationFa": "گذشتهٔ سادهٔ سوم‌شخص مفردِ `mögen`، واژهٔ `mochte` است."
+      },
+      {
+        "id": "praeteritum-modalverben.e5",
+        "type": "choice",
+        "prompt": "Als Kinder ___ wir noch nicht Fahrrad fahren. (können, Präteritum)",
+        "options": [
+          "konnte",
+          "können",
+          "konnten"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل `wir` شکل جمع `konnten` را می‌گیرد."
+      }
+    ],
+    "futur-eins": [
+      {
+        "id": "futur-eins.e1",
+        "type": "choice",
+        "prompt": "Ergänze im Futur I: Du ___ bald eine Antwort bekommen.",
+        "options": [
+          "werdest",
+          "wird",
+          "wirst"
+        ],
+        "answer": 2,
+        "explanationFa": "با فاعل `du`، شکل صرف‌شدهٔ `werden`، واژهٔ `wirst` است."
+      },
+      {
+        "id": "futur-eins.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Präsens: Nächste Woche ___ wir nach Bonn.",
+        "options": [
+          "fährt",
+          "fahren",
+          "fährst"
+        ],
+        "answer": 1,
+        "explanationFa": "با `wir`، فعل در زمان حال `fahren` است. عبارت `Nächste Woche` زمان آینده را روشن می‌کند."
+      },
+      {
+        "id": "futur-eins.e3",
+        "type": "choice",
+        "prompt": "Ihr werdet morgen früh ___. (losfahren)",
+        "options": [
+          "losfahren",
+          "losgefahren",
+          "fahrt los"
+        ],
+        "answer": 0,
+        "explanationFa": "در ساخت آینده، مصدرِ فعل جداشدنی `losfahren` یک‌تکه در پایان می‌آید."
+      },
+      {
+        "id": "futur-eins.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz steht im Futur I?",
+        "options": [
+          "Ich öffne die Fenster.",
+          "Ich habe die Fenster geöffnet.",
+          "Ich werde die Fenster öffnen."
+        ],
+        "answer": 2,
+        "explanationFa": "ساخت `werde` با مصدر `öffnen` آیندهٔ ساده می‌سازد. جمله یعنی «پنجره‌ها را باز خواهم کرد.»"
+      },
+      {
+        "id": "futur-eins.e5",
+        "type": "choice",
+        "prompt": "Ergänze im Futur I: Es ___ morgen kalt bleiben.",
+        "options": [
+          "wird",
+          "werdet",
+          "werden"
+        ],
+        "answer": 0,
+        "explanationFa": "با فاعل `es`، شکل `wird` می‌آید."
+      }
+    ],
+    "nebensatz-weil-dass": [
+      {
+        "id": "nebensatz-weil-dass.e1",
+        "type": "choice",
+        "prompt": "Warum geht Lea früh ins Bett? Sie geht früh ins Bett, ___ sie müde ist.",
+        "options": [
+          "weil",
+          "dass",
+          "denn"
+        ],
+        "answer": 0,
+        "explanationFa": "پاسخ به «چرا؟» دلیل می‌خواهد. `weil` دلیل را می‌آورد و فعل صرف‌شده در پایان بخش وابسته می‌ماند."
+      },
+      {
+        "id": "nebensatz-weil-dass.e2",
+        "type": "choice",
+        "prompt": "Welches Wort leitet hier den Inhalt des Wissens ein? Ich weiß, ___ du morgen frei hast.",
+        "options": [
+          "denn",
+          "weil",
+          "dass"
+        ],
+        "answer": 2,
+        "explanationFa": "بخش دوم محتوای آنچه می‌دانم را بیان می‌کند، پس `dass` می‌آید."
+      },
+      {
+        "id": "nebensatz-weil-dass.e3",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ist richtig? Ich bleibe hier, weil ___.",
+        "options": [
+          "ich auf den Bus warten",
+          "ich auf den Bus warte",
+          "warte ich auf den Bus"
+        ],
+        "answer": 1,
+        "explanationFa": "در جملهٔ وابسته، شکل صرف‌شدهٔ `warte` در پایان می‌آید."
+      },
+      {
+        "id": "nebensatz-weil-dass.e4",
+        "type": "choice",
+        "prompt": "Weil der Bus nicht kommt, ___ wir zu Fuß.",
+        "options": [
+          "gehen",
+          "zu Fuß gehen",
+          "wir gehen"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از جملهٔ وابستهٔ آغازین، فعل صرف‌شدهٔ بخش اصلی یعنی `gehen` می‌آید."
+      },
+      {
+        "id": "nebensatz-weil-dass.e5",
+        "type": "choice",
+        "prompt": "Ergänze mit „können“: Paul sagt, dass er gut schwimmen ___.",
+        "options": [
+          "können",
+          "kann",
+          "kannst"
+        ],
+        "answer": 1,
+        "explanationFa": "در پایان بخش وابسته، `kann` با فاعل مفرد `er` هماهنگ است."
+      }
+    ],
+    "nebensatz-wenn-als": [
+      {
+        "id": "nebensatz-wenn-als.e1",
+        "type": "choice",
+        "prompt": "___ ich gestern zum ersten Mal in Berlin war, hat es geregnet.",
+        "options": [
+          "Ob",
+          "Als",
+          "Wenn"
+        ],
+        "answer": 1,
+        "explanationFa": "یک موقعیت مشخص در گذشته است، پس `als` می‌آید."
+      },
+      {
+        "id": "nebensatz-wenn-als.e2",
+        "type": "choice",
+        "prompt": "Immer ___ wir früher bei Oma waren, gab es Kuchen.",
+        "options": [
+          "wenn",
+          "als",
+          "dass"
+        ],
+        "answer": 0,
+        "explanationFa": "`immer` اینجا تکرار را نشان می‌دهد. برای تکرار از `wenn` استفاده می‌کنیم."
+      },
+      {
+        "id": "nebensatz-wenn-als.e3",
+        "type": "choice",
+        "prompt": "___ du morgen kommst, kochen wir zusammen.",
+        "options": [
+          "Dass",
+          "Als",
+          "Wenn"
+        ],
+        "answer": 2,
+        "explanationFa": "در موقعیت آینده، `wenn` به معنی «وقتی» یا «اگر» می‌آید."
+      },
+      {
+        "id": "nebensatz-wenn-als.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz passt zu einem einmaligen Ereignis in der Vergangenheit?",
+        "options": [
+          "Wenn der Film anfängt, ist der Saal voll.",
+          "Als der Film anfing, war der Saal voll.",
+          "Immer wenn der Film anfing, war der Saal voll."
+        ],
+        "answer": 1,
+        "explanationFa": "`als` در این جمله به یک رویداد مشخص در گذشته اشاره می‌کند. جمله یعنی «وقتی فیلم شروع شد، سالن پر بود.»"
+      },
+      {
+        "id": "nebensatz-wenn-als.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Ich gehe spazieren, wenn die Sonne ___.",
+        "options": [
+          "schein",
+          "scheinen",
+          "scheint"
+        ],
+        "answer": 2,
+        "explanationFa": "فعل صرف‌شده در پایان بخش وابسته می‌آید. با `die Sonne` شکل `scheint` درست است."
+      }
+    ],
+    "indirekte-fragen": [
+      {
+        "id": "indirekte-fragen.e1",
+        "type": "choice",
+        "prompt": "Mach aus „Ist die Post offen?“ eine indirekte Frage: Weißt du, ___ die Post offen ist?",
+        "options": [
+          "wo",
+          "dass",
+          "ob"
+        ],
+        "answer": 2,
+        "explanationFa": "پرسش مستقیم «آیا ادارهٔ پست باز است؟» بله‌یاخیر است. شکل غیرمستقیم با `ob` شروع می‌شود."
+      },
+      {
+        "id": "indirekte-fragen.e2",
+        "type": "choice",
+        "prompt": "Mach aus „Wann fährt der Bus?“ eine indirekte Frage: Ich weiß nicht, ___ der Bus fährt.",
+        "options": [
+          "wohin",
+          "wann",
+          "ob"
+        ],
+        "answer": 1,
+        "explanationFa": "پرسش اصلی «اتوبوس کِی حرکت می‌کند؟» است، پس `wann` می‌ماند."
+      },
+      {
+        "id": "indirekte-fragen.e3",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ist richtig? Sag mir bitte, ___.",
+        "options": [
+          "wo deine Tasche liegt",
+          "wo liegt deine Tasche",
+          "deine Tasche wo liegt"
+        ],
+        "answer": 0,
+        "explanationFa": "در بخش پرسش غیرمستقیم، فعل `liegt` در پایان می‌آید."
+      },
+      {
+        "id": "indirekte-fragen.e4",
+        "type": "choice",
+        "prompt": "Mach aus „Wer hat den Schlüssel?“ eine indirekte Frage: Frag bitte, ___.",
+        "options": [
+          "ob wer den Schlüssel hat",
+          "wer hat den Schlüssel",
+          "wer den Schlüssel hat"
+        ],
+        "answer": 2,
+        "explanationFa": "`wer` می‌ماند و `hat` در پایان بخش پرسشی می‌آید. پرسش اصلی یعنی «کلید دست چه کسی است؟»"
+      },
+      {
+        "id": "indirekte-fragen.e5",
+        "type": "choice",
+        "prompt": "Welches Satzzeichen schließt diese Frage ohne besondere Betonung ab? Kannst du mir sagen, ob der Kurs heute stattfindet",
+        "options": [
+          "?",
+          "!",
+          "."
+        ],
+        "answer": 0,
+        "explanationFa": "جملهٔ اصلی خودش سؤال است، پس در پایان علامت سؤال می‌آید."
+      }
+    ],
+    "deshalb-trotzdem": [
+      {
+        "id": "deshalb-trotzdem.e1",
+        "type": "choice",
+        "prompt": "Ergänze die Folge: Mein Rad ist kaputt. ___ nehme ich den Bus.",
+        "options": [
+          "Deshalb",
+          "Weil",
+          "Trotzdem"
+        ],
+        "answer": 0,
+        "explanationFa": "اتوبوس گرفتن نتیجهٔ طبیعی خراب بودن دوچرخه است، پس `Deshalb` مناسب است."
+      },
+      {
+        "id": "deshalb-trotzdem.e2",
+        "type": "choice",
+        "prompt": "Ergänze den Gegensatz: Es ist sehr kalt. ___ geht Ali ohne Jacke raus.",
+        "options": [
+          "Deshalb",
+          "Dass",
+          "Trotzdem"
+        ],
+        "answer": 2,
+        "explanationFa": "در سرما بیرون رفتن بدون کاپشن خلاف انتظار است، پس `Trotzdem` مناسب است."
+      },
+      {
+        "id": "deshalb-trotzdem.e3",
+        "type": "choice",
+        "prompt": "Ich habe morgen frei. Deshalb ___ ich länger.",
+        "options": [
+          "schlafen",
+          "schlafe",
+          "ich schlafe"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `Deshalb` در جایگاه اول، فعل صرف‌شدهٔ `schlafe` می‌آید."
+      },
+      {
+        "id": "deshalb-trotzdem.e4",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ist richtig? Der Weg ist weit. Trotzdem ___.",
+        "options": [
+          "gehen wir zu Fuß",
+          "wir gehen zu Fuß",
+          "wir zu Fuß gehen"
+        ],
+        "answer": 0,
+        "explanationFa": "در این جمله، `Trotzdem` جای اول و فعل صرف‌شدهٔ `gehen` جای دوم را دارد."
+      },
+      {
+        "id": "deshalb-trotzdem.e5",
+        "type": "choice",
+        "prompt": "Welches Wort leitet die Folge ein? Ich habe Hunger. ___ mache ich mir ein Brot.",
+        "options": [
+          "Obwohl",
+          "Deshalb",
+          "Trotzdem"
+        ],
+        "answer": 1,
+        "explanationFa": "در جملهٔ دوم نتیجهٔ گرسنه بودن را داریم، پس `Deshalb` درست است."
+      }
+    ],
+    "konjunktiv-hoeflich": [
+      {
+        "id": "konjunktiv-hoeflich.e1",
+        "type": "choice",
+        "prompt": "Ergänze die höfliche Bitte: ___ Sie bitte die Tür schließen?",
+        "options": [
+          "Könntest",
+          "Könnten",
+          "Könnte"
+        ],
+        "answer": 1,
+        "explanationFa": "در خطاب رسمی، `Sie` با `Könnten` می‌آید."
+      },
+      {
+        "id": "konjunktiv-hoeflich.e2",
+        "type": "choice",
+        "prompt": "Ergänze mit „würde“: ___ du mir bitte das Salz geben?",
+        "options": [
+          "Würdest",
+          "Würdet",
+          "Würden"
+        ],
+        "answer": 0,
+        "explanationFa": "با فاعل `du`، شکل درست در آغاز سؤال `Würdest` است."
+      },
+      {
+        "id": "konjunktiv-hoeflich.e3",
+        "type": "choice",
+        "prompt": "Ergänze die Bestellung: Ich ___ gern eine Suppe.",
+        "options": [
+          "hättest",
+          "hätten",
+          "hätte"
+        ],
+        "answer": 2,
+        "explanationFa": "برای سفارش دادن، می‌توانیم بعد از `hätte gern` نام غذا را بیاوریم."
+      },
+      {
+        "id": "konjunktiv-hoeflich.e4",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ist richtig? Könntest du ___?",
+        "options": [
+          "mir leihst morgen dein Rad",
+          "mir morgen dein Rad leihen",
+          "leihen mir morgen dein Rad"
+        ],
+        "answer": 1,
+        "explanationFa": "در این سؤال، فعل اصلی به شکل مصدر `leihen` در پایان می‌آید."
+      },
+      {
+        "id": "konjunktiv-hoeflich.e5",
+        "type": "choice",
+        "prompt": "Ergänze mit „würde“: ___ ihr bitte ein bisschen leiser sein?",
+        "options": [
+          "Würdest",
+          "Würden",
+          "Würdet"
+        ],
+        "answer": 2,
+        "explanationFa": "با فاعل `ihr`، شکل صرف‌شدهٔ `Würdet` می‌آید."
+      }
+    ],
+    "sollte-ratschlag": [
+      {
+        "id": "sollte-ratschlag.e1",
+        "type": "choice",
+        "prompt": "Ergänze den Rat: Du ___ früher ins Bett gehen.",
+        "options": [
+          "solltet",
+          "sollte",
+          "solltest"
+        ],
+        "answer": 2,
+        "explanationFa": "با `du`، شکل توصیه `solltest` است."
+      },
+      {
+        "id": "sollte-ratschlag.e2",
+        "type": "choice",
+        "prompt": "Ergänze den Rat: Wir ___ die Tickets heute kaufen.",
+        "options": [
+          "solltet",
+          "sollten",
+          "sollte"
+        ],
+        "answer": 1,
+        "explanationFa": "با `wir`، شکل درست `sollten` است."
+      },
+      {
+        "id": "sollte-ratschlag.e3",
+        "type": "choice",
+        "prompt": "Ihr solltet die Jacken ___. (mitnehmen)",
+        "options": [
+          "mitnehmen",
+          "nehmt mit",
+          "mitnehmt"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از فعل وجهی، مصدر جداشدنیِ `mitnehmen` یک‌تکه می‌آید."
+      },
+      {
+        "id": "sollte-ratschlag.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz ist ein Rat für heute?",
+        "options": [
+          "Du hast gestern den Arzt angerufen.",
+          "Der Arzt ist heute nicht da.",
+          "Du solltest heute den Arzt anrufen."
+        ],
+        "answer": 2,
+        "explanationFa": "`solltest` در جملهٔ «بهتر است امروز به پزشک زنگ بزنی» توصیه را نشان می‌دهد."
+      },
+      {
+        "id": "sollte-ratschlag.e5",
+        "type": "choice",
+        "prompt": "Ergänze den Rat: Tom ___ mehr schlafen.",
+        "options": [
+          "sollte",
+          "sollten",
+          "solltest"
+        ],
+        "answer": 0,
+        "explanationFa": "فاعل سوم‌شخص مفرد است و شکل `sollte` می‌گیرد."
+      }
+    ],
+    "welcher-dieser": [
+      {
+        "id": "welcher-dieser.e1",
+        "type": "choice",
+        "prompt": "___ Zug kommt zuerst? (welcher)",
+        "options": [
+          "Welcher",
+          "Welchen",
+          "Welches"
+        ],
+        "answer": 0,
+        "explanationFa": "`Zug` مذکر و در این سؤال فاعل است، پس `Welcher` می‌آید."
+      },
+      {
+        "id": "welcher-dieser.e2",
+        "type": "choice",
+        "prompt": "Wir kaufen ___ Tisch. (dieser)",
+        "options": [
+          "dieses",
+          "dieser",
+          "diesen"
+        ],
+        "answer": 2,
+        "explanationFa": "`Tisch` مذکر است و مفعول مستقیم، پس شکل `diesen` را می‌آوریم."
+      },
+      {
+        "id": "welcher-dieser.e3",
+        "type": "choice",
+        "prompt": "___ Heft ist deins? (welcher)",
+        "options": [
+          "Welche",
+          "Welches",
+          "Welchen"
+        ],
+        "answer": 1,
+        "explanationFa": "`Heft` خنثی و در اینجا فاعل است، پس `Welches` می‌آید."
+      },
+      {
+        "id": "welcher-dieser.e4",
+        "type": "choice",
+        "prompt": "Ich fahre mit ___ Bahn. (dieser)",
+        "options": [
+          "dieser",
+          "diesem",
+          "diese"
+        ],
+        "answer": 0,
+        "explanationFa": "`mit` حالت مفعولی غیرمستقیم می‌گیرد و `Bahn` مؤنث است، پس `dieser` می‌آید."
+      },
+      {
+        "id": "welcher-dieser.e5",
+        "type": "choice",
+        "prompt": "___ Äpfel sind süß. (dieser)",
+        "options": [
+          "Dieser",
+          "Diese",
+          "Dieses"
+        ],
+        "answer": 1,
+        "explanationFa": "`Äpfel` جمع و در اینجا فاعل است. شکل درست `Diese` است."
+      }
+    ],
+    "praeteritum": [
+      {
+        "id": "praeteritum.e1",
+        "type": "choice",
+        "prompt": "Ergänze im Präteritum: Nora ___ gestern lange. (arbeiten)",
+        "options": [
+          "arbeitte",
+          "arbeitete",
+          "arbeitet"
+        ],
+        "answer": 1,
+        "explanationFa": "با فاعل سوم‌شخص مفرد، گذشتهٔ سادهٔ `arbeiten` به شکل `arbeitete` می‌آید."
+      },
+      {
+        "id": "praeteritum.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Präteritum: Wir ___ gestern den ganzen Tag zu Hause. (bleiben)",
+        "options": [
+          "blieben",
+          "blieb",
+          "bleiben"
+        ],
+        "answer": 0,
+        "explanationFa": "پایهٔ گذشتهٔ سادهٔ `bleiben`، `blieb-` است. با `wir` شکل `blieben` می‌آید."
+      },
+      {
+        "id": "praeteritum.e3",
+        "type": "choice",
+        "prompt": "Wie heißt das Präteritum? Ich ___ den Schlüssel in meiner Tasche. (finden)",
+        "options": [
+          "findete",
+          "finde",
+          "fand"
+        ],
+        "answer": 2,
+        "explanationFa": "گذشتهٔ سادهٔ `finden` با `ich`، واژهٔ `fand` است."
+      },
+      {
+        "id": "praeteritum.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz steht im Präteritum?",
+        "options": [
+          "Sie liest das Buch.",
+          "Sie las das Buch.",
+          "Sie hat das Buch gelesen."
+        ],
+        "answer": 1,
+        "explanationFa": "`las` گذشتهٔ سادهٔ `lesen` است. جمله یعنی «او کتاب را خواند.»"
+      },
+      {
+        "id": "praeteritum.e5",
+        "type": "choice",
+        "prompt": "Ergänze im Präteritum: Ich ___ oft an dich. (denken)",
+        "options": [
+          "denke",
+          "denkte",
+          "dachte"
+        ],
+        "answer": 2,
+        "explanationFa": "`denken` در گذشتهٔ ساده برای `ich` به شکل `dachte` می‌آید."
+      }
+    ],
+    "plusquamperfekt": [
+      {
+        "id": "plusquamperfekt.e1",
+        "type": "choice",
+        "prompt": "Ergänze im Plusquamperfekt: Ich ___ schon bezahlt, als du kamst.",
+        "options": [
+          "habe",
+          "war",
+          "hatte"
+        ],
+        "answer": 2,
+        "explanationFa": "گذشتهٔ نقلیِ `bezahlen` با `haben` است، پس در گذشتهٔ دور برای `ich` از `hatte` استفاده می‌کنیم."
+      },
+      {
+        "id": "plusquamperfekt.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Plusquamperfekt: Wir ___ schon nach Hause gegangen.",
+        "options": [
+          "sind",
+          "waren",
+          "hatten"
+        ],
+        "answer": 1,
+        "explanationFa": "در این کاربرد `gehen` با `sein` می‌آید. برای `wir` در گذشتهٔ دور `waren` درست است."
+      },
+      {
+        "id": "plusquamperfekt.e3",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ist richtig? Ich hatte Hunger, weil ich ___.",
+        "options": [
+          "nichts gegessen hatte",
+          "nichts gegessen hatten",
+          "nichts hatte gegessen"
+        ],
+        "answer": 0,
+        "explanationFa": "در این جملهٔ وابسته، شکل سومِ `gegessen` پیش از فعل کمکی می‌آید. با فاعل `ich`، شکل درستِ فعل کمکی `hatte` است."
+      },
+      {
+        "id": "plusquamperfekt.e4",
+        "type": "choice",
+        "prompt": "Was geschah zuerst? Als Lea kam, hatten wir schon gekocht.",
+        "options": [
+          "Beides geschah gleichzeitig.",
+          "Lea ist gekommen.",
+          "Wir haben gekocht."
+        ],
+        "answer": 2,
+        "explanationFa": "گذشتهٔ دورِ `hatten gekocht` نشان می‌دهد پیش از آمدن لئا غذا را پخته بودیم."
+      },
+      {
+        "id": "plusquamperfekt.e5",
+        "type": "choice",
+        "prompt": "Welcher Satz steht im Plusquamperfekt?",
+        "options": [
+          "Er war früh aufgestanden.",
+          "Er stand früh auf.",
+          "Er ist früh aufgestanden."
+        ],
+        "answer": 0,
+        "explanationFa": "`war` و شکل سوم `aufgestanden` گذشتهٔ دور می‌سازند. جمله یعنی «او زود از تخت بلند شده بود.»"
+      }
+    ],
+    "passiv": [
+      {
+        "id": "passiv.e1",
+        "type": "choice",
+        "prompt": "Ergänze im Präsens: Die Straße ___ heute gesperrt.",
+        "options": [
+          "wird",
+          "wurde",
+          "werden"
+        ],
+        "answer": 0,
+        "explanationFa": "فاعل `Die Straße` مفرد است و در مجهولِ حال `wird` می‌آید."
+      },
+      {
+        "id": "passiv.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Präteritum: Die Briefe ___ gestern verschickt.",
+        "options": [
+          "wurde",
+          "werden",
+          "wurden"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل `Die Briefe` جمع است و در مجهولِ گذشتهٔ ساده `wurden` می‌آید."
+      },
+      {
+        "id": "passiv.e3",
+        "type": "choice",
+        "prompt": "Welcher Satz steht im Passiv?",
+        "options": [
+          "Wir bereiten das Frühstück vor.",
+          "Das Frühstück wird vorbereitet.",
+          "Das Frühstück ist fertig."
+        ],
+        "answer": 1,
+        "explanationFa": "`wird` و شکل سوم `vorbereitet` مجهول رویدادی می‌سازند. جمله یعنی «دارند صبحانه را آماده می‌کنند.»"
+      },
+      {
+        "id": "passiv.e4",
+        "type": "choice",
+        "prompt": "Der Hund wurde von ___ Nachbarin gefunden.",
+        "options": [
+          "einer",
+          "eine",
+          "einem"
+        ],
+        "answer": 0,
+        "explanationFa": "`von` حالت مفعولی غیرمستقیم می‌گیرد و `Nachbarin` مؤنث است، پس `einer` می‌آید."
+      },
+      {
+        "id": "passiv.e5",
+        "type": "choice",
+        "prompt": "Ergänze das Partizip II: Das Essen wird gerade ___. (kochen)",
+        "options": [
+          "kocht",
+          "gekocht",
+          "kochen"
+        ],
+        "answer": 1,
+        "explanationFa": "شکل سوم `kochen`، واژهٔ `gekocht` است."
+      }
+    ]
+  }
+}

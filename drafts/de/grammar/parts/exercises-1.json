@@ -1,0 +1,1121 @@
+{
+  "version": 1,
+  "exercises": {
+    "ja-nein-fragen": [
+      {
+        "id": "ja-nein-fragen.e1",
+        "type": "choice",
+        "prompt": "Bilde eine Ja/Nein-Frage: ___ ihr morgen frei?",
+        "options": [
+          "Habt",
+          "Hat",
+          "Haben"
+        ],
+        "answer": 0,
+        "explanationFa": "در پرسش بله‌یاخیر، فعل اول می‌آید و شکل درست برای `ihr`، `habt` است."
+      },
+      {
+        "id": "ja-nein-fragen.e2",
+        "type": "choice",
+        "prompt": "Welche neutrale Ja/Nein-Frage ist richtig?",
+        "options": [
+          "Ben heute arbeitet?",
+          "Arbeiten Ben heute?",
+          "Arbeitet Ben heute?"
+        ],
+        "answer": 2,
+        "explanationFa": "برای پرسیدن «بن امروز کار می‌کند؟»، شکل صرف‌شدهٔ `arbeitet` پیش از فاعل می‌آید."
+      },
+      {
+        "id": "ja-nein-fragen.e3",
+        "type": "choice",
+        "prompt": "„Magst du keinen Käse?“ – „___, ich mag Käse.“",
+        "options": [
+          "Nein",
+          "Doch",
+          "Nie"
+        ],
+        "answer": 1,
+        "explanationFa": "گوینده می‌خواهد جواب بدهد «چرا، پنیر دوست دارم». با `doch` بخش منفی پرسش را رد می‌کند."
+      },
+      {
+        "id": "ja-nein-fragen.e4",
+        "type": "choice",
+        "prompt": "„Hast du ein Fahrrad?“ – „___, ich habe eins.“",
+        "options": [
+          "Nie",
+          "Ja",
+          "Nein"
+        ],
+        "answer": 1,
+        "explanationFa": "پرسش مثبت است و پاسخ‌دهنده می‌گوید یک دوچرخه دارد، پس `ja` می‌آید."
+      },
+      {
+        "id": "ja-nein-fragen.e5",
+        "type": "choice",
+        "prompt": "Bilde eine Ja/Nein-Frage mit „mitkommen“: ___ du später ___?",
+        "options": [
+          "Kommst / mit",
+          "Mitkommst / –",
+          "Kommen / mit"
+        ],
+        "answer": 0,
+        "explanationFa": "در «بعداً همراه می‌آیی؟»، بخش صرف‌شدهٔ `kommst` اول و بخش جداشدنیِ `mit` در پایان می‌آید."
+      }
+    ],
+    "w-fragen": [
+      {
+        "id": "w-fragen.e1",
+        "type": "choice",
+        "prompt": "___ beginnt der Film? – Um sieben Uhr.",
+        "options": [
+          "Wohin",
+          "Wann",
+          "Wer"
+        ],
+        "answer": 1,
+        "explanationFa": "جواب یک ساعت مشخص است، پس با `wann` (کی) می‌پرسیم."
+      },
+      {
+        "id": "w-fragen.e2",
+        "type": "choice",
+        "prompt": "___ wohnt Samira? – In Bonn.",
+        "options": [
+          "Wo",
+          "Wer",
+          "Was"
+        ],
+        "answer": 0,
+        "explanationFa": "با `wo` می‌پرسیم سمیرا کجا زندگی می‌کند."
+      },
+      {
+        "id": "w-fragen.e3",
+        "type": "choice",
+        "prompt": "___ kommt der Zug? – Aus Hamburg.",
+        "options": [
+          "Wer",
+          "Wohin",
+          "Woher"
+        ],
+        "answer": 2,
+        "explanationFa": "جواب مبدأ حرکت قطار را می‌گوید. برای مبدأ از `woher` (از کجا) استفاده می‌کنیم."
+      },
+      {
+        "id": "w-fragen.e4",
+        "type": "choice",
+        "prompt": "___ besuchst du? – Meinen Onkel.",
+        "options": [
+          "Wer",
+          "Wann",
+          "Wen"
+        ],
+        "answer": 2,
+        "explanationFa": "جواب شخصی را معرفی می‌کند که به دیدنش می‌رویم. برای مفعول شخصی اینجا `wen` (چه کسی را) می‌آید."
+      },
+      {
+        "id": "w-fragen.e5",
+        "type": "choice",
+        "prompt": "Welche Frage passt zur Antwort „Meine Schwester“?",
+        "options": [
+          "Wie singt sie?",
+          "Wer singt?",
+          "Wer singen?"
+        ],
+        "answer": 1,
+        "explanationFa": "برای یافتن فاعل مفرد، `wer` پیش از فعل صرف‌شدهٔ `singt` می‌آید. سؤال یعنی «چه کسی آواز می‌خواند؟»."
+      }
+    ],
+    "konnektoren-aduso": [
+      {
+        "id": "konnektoren-aduso.e1",
+        "type": "choice",
+        "prompt": "Ergänze einen Grund: Ich nehme den Bus, ___ mein Fahrrad ist kaputt.",
+        "options": [
+          "weil",
+          "sondern",
+          "denn"
+        ],
+        "answer": 2,
+        "explanationFa": "برای دلیل می‌توان `denn` آورد. بعد از آن ترتیب جملهٔ خبری حفظ می‌شود. `weil` در نوشتار معیار فعل صرف‌شده را به آخر جملهٔ وابسته می‌برد."
+      },
+      {
+        "id": "konnektoren-aduso.e2",
+        "type": "choice",
+        "prompt": "Ich esse kein Brot, ___ Reis. Welche Konjunktion korrigiert die erste Angabe?",
+        "options": [
+          "und",
+          "sondern",
+          "denn"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از رد کردن نان، گوینده برنج را جایگزین می‌کند. `sondern` این جایگزینی را نشان می‌دهد."
+      },
+      {
+        "id": "konnektoren-aduso.e3",
+        "type": "choice",
+        "prompt": "Ergänze die Alternative: Möchtest du Wasser ___ Saft? Du kannst nur eins wählen.",
+        "options": [
+          "oder",
+          "denn",
+          "sondern"
+        ],
+        "answer": 0,
+        "explanationFa": "برای انتخاب یکی از دو نوشیدنی `oder` (یا) می‌آید."
+      },
+      {
+        "id": "konnektoren-aduso.e4",
+        "type": "choice",
+        "prompt": "Ergänze den Gegensatz: Es ist kalt, ___ die Sonne scheint.",
+        "options": [
+          "aber",
+          "denn",
+          "sondern"
+        ],
+        "answer": 0,
+        "explanationFa": "برای بیان تضاد میان سرد بودن هوا و تابیدن آفتاب، `aber` (اما) را به کار می‌بریم."
+      },
+      {
+        "id": "konnektoren-aduso.e5",
+        "type": "choice",
+        "prompt": "Welche Wortfolge ist richtig? Tom räumt auf und ___.",
+        "options": [
+          "Mila ab wäscht",
+          "ab Mila wäscht",
+          "Mila wäscht ab"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `und` جملهٔ خبری ترتیب عادی دارد. با فاعل `Mila`، فعل صرف‌شدهٔ `wäscht` بعد از آن می‌آید و `ab` در انتهاست."
+      }
+    ],
+    "akkusativ": [
+      {
+        "id": "akkusativ.e1",
+        "type": "choice",
+        "prompt": "Ergänze den bestimmten Artikel: Nora sucht ___ Schlüssel.",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم `Schlüssel` (کلید) مذکر است و اینجا مفعول مستقیم است، پس `den` می‌آید."
+      },
+      {
+        "id": "akkusativ.e2",
+        "type": "choice",
+        "prompt": "Ergänze die Form von „ein“: Ich kaufe ___ Apfel.",
+        "options": [
+          "einem",
+          "ein",
+          "einen"
+        ],
+        "answer": 2,
+        "explanationFa": "برای اسم مذکر `Apfel` (سیب) در نقش مفعول مستقیم، شکل `einen` درست است."
+      },
+      {
+        "id": "akkusativ.e3",
+        "type": "choice",
+        "prompt": "Ergänze die Form von „kein“: Wir haben ___ Drucker.",
+        "options": [
+          "kein",
+          "keinen",
+          "keinem"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم `Drucker` (چاپگر) مذکر و مفعول مستقیم است. شکل منفی آن `keinen` است."
+      },
+      {
+        "id": "akkusativ.e4",
+        "type": "choice",
+        "prompt": "Ergänze den bestimmten Artikel: Mia öffnet ___ Tür.",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم `Tür` (در) مؤنث است و حرف تعریفش در حالت مفعولی مستقیم `die` می‌ماند."
+      },
+      {
+        "id": "akkusativ.e5",
+        "type": "choice",
+        "prompt": "Ergänze den bestimmten Artikel: Ben trägt ___ Kind.",
+        "options": [
+          "das",
+          "den",
+          "dem"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم `Kind` (بچه) خنثی است. حرف تعریف معین آن در حالت مفعولی مستقیم `das` است."
+      }
+    ],
+    "akkusativ-pronomen": [
+      {
+        "id": "akkusativ-pronomen.e1",
+        "type": "choice",
+        "prompt": "Ich rufe dich später an. Rufst du ___ auch an?",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "answer": 1,
+        "explanationFa": "در جای خالی «مرا» لازم داریم. `anrufen` (زنگ زدن به کسی) شکل مفعولی مستقیم `mich` را می‌گیرد."
+      },
+      {
+        "id": "akkusativ-pronomen.e2",
+        "type": "choice",
+        "prompt": "Wo ist der Mantel? Ich brauche ___.",
+        "options": [
+          "ihn",
+          "er",
+          "ihm"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم `Mantel` (پالتو) مذکر است. به‌جای آن در نقش مفعول مستقیم از `ihn` استفاده می‌کنیم."
+      },
+      {
+        "id": "akkusativ-pronomen.e3",
+        "type": "choice",
+        "prompt": "Da ist das Foto. Möchtest du ___ sehen?",
+        "options": [
+          "ihm",
+          "er",
+          "es"
+        ],
+        "answer": 2,
+        "explanationFa": "اسم `Foto` (عکس) خنثی است. ضمیر مفعولی مستقیم آن `es` است."
+      },
+      {
+        "id": "akkusativ-pronomen.e4",
+        "type": "choice",
+        "prompt": "Wir sind hier! Siehst du ___?",
+        "options": [
+          "ihnen",
+          "wir",
+          "uns"
+        ],
+        "answer": 2,
+        "explanationFa": "برای «ما را» در نقش مفعول مستقیم، `uns` را می‌آوریم."
+      },
+      {
+        "id": "akkusativ-pronomen.e5",
+        "type": "choice",
+        "prompt": "Ich spreche mit zwei Freunden: „Ich hole ___ morgen ab.“",
+        "options": [
+          "ihr",
+          "euch",
+          "du"
+        ],
+        "answer": 1,
+        "explanationFa": "برای خطاب خودمانی به دو نفر، ضمیر مفعول مستقیم `euch` است."
+      }
+    ],
+    "praepositionen-akkusativ": [
+      {
+        "id": "praepositionen-akkusativ.e1",
+        "type": "choice",
+        "prompt": "Die Blumen sind für ___ Lehrer.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `für` حالت مفعولی مستقیم می‌آید. حرف تعریف اسم مذکر `Lehrer` (معلم) در این حالت `den` است."
+      },
+      {
+        "id": "praepositionen-akkusativ.e2",
+        "type": "choice",
+        "prompt": "Ihr könnt anfangen, auch ohne ___ (ich).",
+        "options": [
+          "mir",
+          "mich",
+          "ich"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `ohne`، شکل مفعولی مستقیمِ ضمیر `ich`، یعنی `mich` را می‌آوریم."
+      },
+      {
+        "id": "praepositionen-akkusativ.e3",
+        "type": "choice",
+        "prompt": "Der Bus fährt durch ___ Tunnel.",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `durch`، برای اسم مذکر `Tunnel` (تونل) حرف تعریف `den` می‌آید."
+      },
+      {
+        "id": "praepositionen-akkusativ.e4",
+        "type": "choice",
+        "prompt": "Die Kinder sitzen um ___ Tisch.",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "برای «دور میز»، بعد از `um` شکل `den Tisch` می‌آید."
+      },
+      {
+        "id": "praepositionen-akkusativ.e5",
+        "type": "choice",
+        "prompt": "Unsere Mannschaft spielt gegen ___ Verein aus Bonn. Ergänze die Form von „ein“.",
+        "options": [
+          "ein",
+          "einem",
+          "einen"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `gegen` حالت مفعولی مستقیم لازم است. اسم `Verein` (باشگاه) مذکر است و `einen` می‌گیرد."
+      }
+    ],
+    "dativ": [
+      {
+        "id": "dativ.e1",
+        "type": "choice",
+        "prompt": "Der Arzt hilft ___ Mann. Ergänze den bestimmten Artikel.",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل `helfen` (کمک کردن) حالت مفعولی غیرمستقیم می‌خواهد. برای اسم مذکر `Mann` حرف تعریف `dem` می‌آید."
+      },
+      {
+        "id": "dativ.e2",
+        "type": "choice",
+        "prompt": "Lara gibt ___ Katze Wasser. Ergänze den bestimmten Artikel.",
+        "options": [
+          "dem",
+          "die",
+          "der"
+        ],
+        "answer": 2,
+        "explanationFa": "گربه گیرندهٔ آب است. حرف تعریف اسم مؤنث `Katze` در این حالت `der` است."
+      },
+      {
+        "id": "dativ.e3",
+        "type": "choice",
+        "prompt": "Wir bringen ___ Kind ein Buch. Ergänze die Form von „ein“.",
+        "options": [
+          "ein",
+          "einem",
+          "einen"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم خنثی `Kind` اینجا گیرنده است. شکل حرف تعریف نامعین آن `einem` است."
+      },
+      {
+        "id": "dativ.e4",
+        "type": "choice",
+        "prompt": "Ich zeige den ___ den Garten. Ergänze den Plural von „Freund“.",
+        "options": [
+          "Freundes",
+          "Freunden",
+          "Freunde"
+        ],
+        "answer": 1,
+        "explanationFa": "جمع `Freunde` برای گیرنده بعد از `den` یک `-n` می‌گیرد و به صورت `Freunden` می‌آید."
+      },
+      {
+        "id": "dativ.e5",
+        "type": "choice",
+        "prompt": "Die Mutter spielt mit den ___. Ergänze den Plural von „Baby“.",
+        "options": [
+          "Babys",
+          "Babysn",
+          "Babies"
+        ],
+        "answer": 0,
+        "explanationFa": "جمع `Baby` در آلمانی `Babys` است. بعد از `mit` در این حالت به جمعی که پایانش `-s` است، `-n` اضافه نمی‌کنیم."
+      }
+    ],
+    "dativ-pronomen": [
+      {
+        "id": "dativ-pronomen.e1",
+        "type": "choice",
+        "prompt": "Ich schenke ___ (du) eine Tasse.",
+        "options": [
+          "du",
+          "dir",
+          "dich"
+        ],
+        "answer": 1,
+        "explanationFa": "کسی که فنجان را می‌گیرد با ضمیر مفعولی غیرمستقیم می‌آید. شکل `du` در این نقش `dir` است."
+      },
+      {
+        "id": "dativ-pronomen.e2",
+        "type": "choice",
+        "prompt": "Nora ist krank. Ich bringe ___ eine Suppe. Ergänze das Pronomen für Nora.",
+        "options": [
+          "ihr",
+          "sie",
+          "ihm"
+        ],
+        "answer": 0,
+        "explanationFa": "نورا دریافت‌کنندهٔ سوپ است. ضمیر مفعولی غیرمستقیم برای او `ihr` است."
+      },
+      {
+        "id": "dativ-pronomen.e3",
+        "type": "choice",
+        "prompt": "Das Kind malt gern. Ich gebe ___ einen Stift.",
+        "options": [
+          "es",
+          "ihn",
+          "ihm"
+        ],
+        "answer": 2,
+        "explanationFa": "به‌جای اسم خنثی `das Kind` در نقش گیرنده، `ihm` می‌آید."
+      },
+      {
+        "id": "dativ-pronomen.e4",
+        "type": "choice",
+        "prompt": "Meine Freunde haben viel zu tun. Ich helfe ___.",
+        "options": [
+          "sie",
+          "ihrem",
+          "ihnen"
+        ],
+        "answer": 2,
+        "explanationFa": "با `helfen` حالت مفعولی غیرمستقیم لازم است. ضمیر جمعِ این حالت `ihnen` است."
+      },
+      {
+        "id": "dativ-pronomen.e5",
+        "type": "choice",
+        "prompt": "Du sprichst mit Frau Wolf und sagst „Sie“: „Ich zeige ___ den Weg.“",
+        "options": [
+          "Ihr",
+          "Ihnen",
+          "Sie"
+        ],
+        "answer": 1,
+        "explanationFa": "در خطاب محترمانه، برای کسی که راه را به او نشان می‌دهیم `Ihnen` می‌آوریم."
+      }
+    ],
+    "praepositionen-dativ": [
+      {
+        "id": "praepositionen-dativ.e1",
+        "type": "choice",
+        "prompt": "Wir fahren mit ___ Straßenbahn. Ergänze den bestimmten Artikel.",
+        "options": [
+          "die",
+          "den",
+          "der"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `mit` حالت مفعولی غیرمستقیم می‌آید. شکل حرف تعریف مؤنثِ `Straßenbahn` در این حالت `der` است."
+      },
+      {
+        "id": "praepositionen-dativ.e2",
+        "type": "choice",
+        "prompt": "Mara kommt gerade vom Markt. Wofür steht „vom“?",
+        "options": [
+          "von der",
+          "von dem",
+          "von den"
+        ],
+        "answer": 1,
+        "explanationFa": "شکل کوتاه `vom` از `von dem` ساخته شده است."
+      },
+      {
+        "id": "praepositionen-dativ.e3",
+        "type": "choice",
+        "prompt": "Er wohnt seit ___ Woche hier. Ergänze die Form von „ein“.",
+        "options": [
+          "einer",
+          "eine",
+          "einem"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `seit`، شکل حرف تعریف نامعین برای اسم مؤنث `Woche` برابر `einer` است."
+      },
+      {
+        "id": "praepositionen-dativ.e4",
+        "type": "choice",
+        "prompt": "Nach ___ Frühstück trinke ich Kaffee. Ergänze den bestimmten Artikel.",
+        "options": [
+          "dem",
+          "den",
+          "das"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `nach` حرف تعریف اسم خنثی `Frühstück` در این حالت `dem` است."
+      },
+      {
+        "id": "praepositionen-dativ.e5",
+        "type": "choice",
+        "prompt": "Ich hole die Milch aus ___ Kühlschrank. Ergänze den bestimmten Artikel.",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "answer": 2,
+        "explanationFa": "برای مبدأ با `aus`، حرف تعریف اسم مذکر `Kühlschrank` در این حالت `dem` است."
+      }
+    ],
+    "zeitpraepositionen": [
+      {
+        "id": "zeitpraepositionen.e1",
+        "type": "choice",
+        "prompt": "Der Bus kommt genau ___ sieben Uhr.",
+        "options": [
+          "um",
+          "im",
+          "am"
+        ],
+        "answer": 0,
+        "explanationFa": "برای ساعت دقیق از `um` استفاده می‌کنیم."
+      },
+      {
+        "id": "zeitpraepositionen.e2",
+        "type": "choice",
+        "prompt": "Wir sehen uns ___ Mittwoch.",
+        "options": [
+          "um",
+          "im",
+          "am"
+        ],
+        "answer": 2,
+        "explanationFa": "برای روز هفته از `am` استفاده می‌کنیم. `am Mittwoch` یعنی «چهارشنبه»."
+      },
+      {
+        "id": "zeitpraepositionen.e3",
+        "type": "choice",
+        "prompt": "Meine Schwester hat ___ Januar Geburtstag.",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "answer": 1,
+        "explanationFa": "برای ماه تولد از `im` استفاده می‌کنیم. `im Januar` یعنی «در ماه ژانویه»."
+      },
+      {
+        "id": "zeitpraepositionen.e4",
+        "type": "choice",
+        "prompt": "Der Laden ist von neun ___ zwölf Uhr geöffnet.",
+        "options": [
+          "um",
+          "bis",
+          "am"
+        ],
+        "answer": 1,
+        "explanationFa": "برای نقطهٔ پایان بازه، بعد از آغاز با `von`، از `bis` (تا) استفاده کنید."
+      },
+      {
+        "id": "zeitpraepositionen.e5",
+        "type": "choice",
+        "prompt": "Ich komme ___ ersten Juni.",
+        "options": [
+          "am",
+          "seit",
+          "um"
+        ],
+        "answer": 0,
+        "explanationFa": "برای تاریخ روز و ماه از `am` استفاده می‌کنیم. `am ersten Juni` یعنی «اول ژوئن»."
+      }
+    ],
+    "perfekt-haben": [
+      {
+        "id": "perfekt-haben.e1",
+        "type": "choice",
+        "prompt": "Ben ___ gestern Nudeln gekocht.",
+        "options": [
+          "ist",
+          "hat",
+          "haben"
+        ],
+        "answer": 1,
+        "explanationFa": "گذشتهٔ `kochen` (آشپزی کردن) با `haben` ساخته می‌شود. برای بن، شکل `hat` می‌آید."
+      },
+      {
+        "id": "perfekt-haben.e2",
+        "type": "choice",
+        "prompt": "Ergänze das Partizip II von „spielen“: Wir haben Karten ___.",
+        "options": [
+          "gespielt",
+          "gespielte",
+          "gespielen"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل گذشتهٔ `spielen` (بازی کردن) `gespielt` است."
+      },
+      {
+        "id": "perfekt-haben.e3",
+        "type": "choice",
+        "prompt": "Bilde das Perfekt von „lesen“: Mia hat die E-Mail ___.",
+        "options": [
+          "gelest",
+          "gelesene",
+          "gelesen"
+        ],
+        "answer": 2,
+        "explanationFa": "شکل گذشتهٔ `lesen` (خواندن) `gelesen` است."
+      },
+      {
+        "id": "perfekt-haben.e4",
+        "type": "choice",
+        "prompt": "Welche Wortfolge ist im neutralen Aussagesatz richtig?",
+        "options": [
+          "Heute habe gearbeitet ich viel.",
+          "Heute ich habe viel gearbeitet.",
+          "Heute habe ich viel gearbeitet."
+        ],
+        "answer": 2,
+        "explanationFa": "معنی جمله «امروز زیاد کار کردم» است. با `heute` در جای اول، `habe` در جای دوم و `gearbeitet` در پایان می‌آید."
+      },
+      {
+        "id": "perfekt-haben.e5",
+        "type": "choice",
+        "prompt": "___ ihr das Radio gehört?",
+        "options": [
+          "Hat",
+          "Habt",
+          "Haben"
+        ],
+        "answer": 1,
+        "explanationFa": "با فاعل `ihr`، شکل فعل کمکی `habt` است. در این پرسش بله‌یاخیر فعل اول می‌آید."
+      }
+    ],
+    "perfekt-sein": [
+      {
+        "id": "perfekt-sein.e1",
+        "type": "choice",
+        "prompt": "Mila ___ nach Hause gegangen.",
+        "options": [
+          "sind",
+          "hat",
+          "ist"
+        ],
+        "answer": 2,
+        "explanationFa": "فعل `gehen` (رفتن) با فعل کمکی `sein` می‌آید و برای میلا شکل `ist` را می‌گذاریم."
+      },
+      {
+        "id": "perfekt-sein.e2",
+        "type": "choice",
+        "prompt": "Wir ___ bis Sonntag in Bonn geblieben.",
+        "options": [
+          "haben",
+          "sind",
+          "ist"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `bleiben` (ماندن) با `sein` می‌آید. شکل آن برای `wir`، `sind` است."
+      },
+      {
+        "id": "perfekt-sein.e3",
+        "type": "choice",
+        "prompt": "Bilde das Perfekt von „kommen“: Wann bist du ___?",
+        "options": [
+          "gekommen",
+          "kommst",
+          "gekommt"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل گذشتهٔ `kommen` (آمدن) `gekommen` است."
+      },
+      {
+        "id": "perfekt-sein.e4",
+        "type": "choice",
+        "prompt": "Ich ___ heute um sechs Uhr aufgewacht.",
+        "options": [
+          "bin",
+          "habe",
+          "ist"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل `aufwachen` (بیدار شدن) با `sein` می‌آید. برای `ich` شکل `bin` درست است."
+      },
+      {
+        "id": "perfekt-sein.e5",
+        "type": "choice",
+        "prompt": "Ergänze das Partizip II von „ankommen“: Der Bus ist pünktlich ___.",
+        "options": [
+          "angekommt",
+          "geankommen",
+          "angekommen"
+        ],
+        "answer": 2,
+        "explanationFa": "در شکل گذشتهٔ `ankommen` (رسیدن)، `ge` بعد از بخش جداشدنیِ `an` می‌آید. شکل درست `angekommen` است."
+      }
+    ],
+    "praeteritum-sein-haben": [
+      {
+        "id": "praeteritum-sein-haben.e1",
+        "type": "choice",
+        "prompt": "Gestern ___ ich krank. Ergänze das Präteritum von „sein“.",
+        "options": [
+          "war",
+          "warst",
+          "waren"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل گذشتهٔ سادهٔ `sein` برای `ich`، `war` است."
+      },
+      {
+        "id": "praeteritum-sein-haben.e2",
+        "type": "choice",
+        "prompt": "Du ___ gestern Besuch. Ergänze das Präteritum von „haben“.",
+        "options": [
+          "hattet",
+          "hatte",
+          "hattest"
+        ],
+        "answer": 2,
+        "explanationFa": "برای `du` شکل گذشتهٔ سادهٔ `haben`، `hattest` است."
+      },
+      {
+        "id": "praeteritum-sein-haben.e3",
+        "type": "choice",
+        "prompt": "Wo ___ ihr am Sonntag? Ergänze das Präteritum von „sein“.",
+        "options": [
+          "waren",
+          "wart",
+          "warst"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `ihr` شکل گذشتهٔ سادهٔ `sein`، `wart` است."
+      },
+      {
+        "id": "praeteritum-sein-haben.e4",
+        "type": "choice",
+        "prompt": "Die Kinder ___ Durst. Ergänze das Präteritum von „haben“.",
+        "options": [
+          "hattet",
+          "hatten",
+          "hatte"
+        ],
+        "answer": 1,
+        "explanationFa": "فاعل `die Kinder` جمع است، پس شکل `hatten` می‌آید."
+      },
+      {
+        "id": "praeteritum-sein-haben.e5",
+        "type": "choice",
+        "prompt": "Gestern ___ das Wetter schön. Ergänze das Präteritum von „sein“.",
+        "options": [
+          "war",
+          "ist",
+          "hatte"
+        ],
+        "answer": 0,
+        "explanationFa": "زمان خواسته‌شده گذشتهٔ ساده است. برای فاعل مفرد `das Wetter`، شکل `war` درست است."
+      }
+    ],
+    "wechselpraepositionen": [
+      {
+        "id": "wechselpraepositionen.e1",
+        "type": "choice",
+        "prompt": "Wo liegt die Zeitung? – Auf ___ Sofa.",
+        "options": [
+          "den",
+          "dem",
+          "das"
+        ],
+        "answer": 1,
+        "explanationFa": "روزنامه از قبل روی مبل است و دربارهٔ محلش می‌پرسیم. برای اسم خنثی `Sofa`، `dem` می‌آید."
+      },
+      {
+        "id": "wechselpraepositionen.e2",
+        "type": "choice",
+        "prompt": "Wohin hängt Lea den Mantel? – Hinter ___ Tür.",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "answer": 0,
+        "explanationFa": "پشت در جای تازهٔ پالتو است. بعد از `hinter` برای این مقصد، شکل `die Tür` می‌آید."
+      },
+      {
+        "id": "wechselpraepositionen.e3",
+        "type": "choice",
+        "prompt": "Wo spielen die Kinder? – Vor ___ Schule.",
+        "options": [
+          "dem",
+          "die",
+          "der"
+        ],
+        "answer": 2,
+        "explanationFa": "جلوی مدرسه محل بازی است. بعد از `vor` در این کاربرد حرف تعریف مؤنثِ `Schule`، `der` است."
+      },
+      {
+        "id": "wechselpraepositionen.e4",
+        "type": "choice",
+        "prompt": "Wohin stellt Leo den Rucksack? – Neben ___ Schrank.",
+        "options": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "answer": 2,
+        "explanationFa": "کنار کمد جای تازهٔ کوله‌پشتی است. حرف تعریف اسم مذکر `Schrank` در این حالت `den` است."
+      },
+      {
+        "id": "wechselpraepositionen.e5",
+        "type": "choice",
+        "prompt": "Wo fährt Jule Fahrrad? – In ___ Garten.",
+        "options": [
+          "die",
+          "dem",
+          "den"
+        ],
+        "answer": 1,
+        "explanationFa": "با اینکه یوله حرکت می‌کند، باغ محل دوچرخه‌سواری است. به همین دلیل بعد از `in` شکل `dem Garten` می‌آید."
+      }
+    ],
+    "stellen-stehen-legen-liegen": [
+      {
+        "id": "stellen-stehen-legen-liegen.e1",
+        "type": "choice",
+        "prompt": "Die Tasse ist schon auf dem Tisch. Sie ___ dort.",
+        "options": [
+          "stellt",
+          "legt",
+          "steht"
+        ],
+        "answer": 2,
+        "explanationFa": "فنجان از قبل به حالت ایستاده روی میز است. برای قرار داشتن در این وضعیت `steht` می‌آید."
+      },
+      {
+        "id": "stellen-stehen-legen-liegen.e2",
+        "type": "choice",
+        "prompt": "Ich ___ den Topf aufrecht auf den Herd.",
+        "options": [
+          "liege",
+          "stelle",
+          "stehe"
+        ],
+        "answer": 1,
+        "explanationFa": "قابلمه را در حالت ایستاده روی اجاق می‌گذاریم. فعل مناسب این جابه‌جایی `stellen` است."
+      },
+      {
+        "id": "stellen-stehen-legen-liegen.e3",
+        "type": "choice",
+        "prompt": "Das Blatt ___ flach auf dem Boden.",
+        "options": [
+          "liegt",
+          "legt",
+          "stellt"
+        ],
+        "answer": 0,
+        "explanationFa": "برگه صاف روی زمین قرار دارد. برای توصیف این وضعیت از `liegt` استفاده می‌کنیم."
+      },
+      {
+        "id": "stellen-stehen-legen-liegen.e4",
+        "type": "choice",
+        "prompt": "Noah ___ das Kissen flach aufs Bett.",
+        "options": [
+          "legt",
+          "steht",
+          "liegt"
+        ],
+        "answer": 0,
+        "explanationFa": "نوآ بالش را به حالت خوابیده روی تخت می‌گذارد، پس `legt` مناسب است."
+      },
+      {
+        "id": "stellen-stehen-legen-liegen.e5",
+        "type": "choice",
+        "prompt": "Die Flaschen ___ aufrecht im Regal.",
+        "options": [
+          "stellen",
+          "liegen",
+          "stehen"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل جمع است و بطری‌ها از قبل ایستاده‌اند. شکل درست `stehen` است."
+      }
+    ],
+    "nach-zu-in": [
+      {
+        "id": "nach-zu-in.e1",
+        "type": "choice",
+        "prompt": "Ich fliege morgen ___ Paris.",
+        "options": [
+          "nach",
+          "beim",
+          "zur"
+        ],
+        "answer": 0,
+        "explanationFa": "برای مقصدِ شهرِ بدون حرف تعریف از `nach` استفاده می‌کنیم."
+      },
+      {
+        "id": "nach-zu-in.e2",
+        "type": "choice",
+        "prompt": "Ben fährt ___ seinen Eltern.",
+        "options": [
+          "nach",
+          "in",
+          "zu"
+        ],
+        "answer": 2,
+        "explanationFa": "وقتی مقصد پیش یک نفر یا چند نفر است، `zu` می‌آید. `zu seinen Eltern` یعنی «پیش پدر و مادرش»."
+      },
+      {
+        "id": "nach-zu-in.e3",
+        "type": "choice",
+        "prompt": "Wir fahren ___ Türkei.",
+        "options": [
+          "in der",
+          "in die",
+          "nach die"
+        ],
+        "answer": 1,
+        "explanationFa": "نام `die Türkei` حرف تعریف دارد. برای گفتن مقصد از `in die Türkei` استفاده کنید."
+      },
+      {
+        "id": "nach-zu-in.e4",
+        "type": "choice",
+        "prompt": "Ich bin müde und gehe jetzt ___ Hause.",
+        "options": [
+          "im",
+          "nach",
+          "beim"
+        ],
+        "answer": 1,
+        "explanationFa": "برای حرکت به سمت خانه، عبارت ثابت `nach Hause` را به کار می‌بریم."
+      },
+      {
+        "id": "nach-zu-in.e5",
+        "type": "choice",
+        "prompt": "Lea ist draußen. Jetzt geht sie ___ Schwimmbad. Sie geht hinein.",
+        "options": [
+          "ins",
+          "zum",
+          "im"
+        ],
+        "answer": 0,
+        "explanationFa": "`hinein` نشان می‌دهد لئا به داخل می‌رود. اینجا `ins` کوتاه‌شدهٔ `in das` است."
+      }
+    ],
+    "verben-mit-dativ": [
+      {
+        "id": "verben-mit-dativ.e1",
+        "type": "choice",
+        "prompt": "Ich folge ___ Hund. Ergänze den bestimmten Artikel.",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `folgen` (دنبال کردن) حالت مفعولی غیرمستقیم می‌خواهد. برای اسم مذکر `Hund`، `dem` می‌آید."
+      },
+      {
+        "id": "verben-mit-dativ.e2",
+        "type": "choice",
+        "prompt": "Das Fahrrad gehört ___ (ich).",
+        "options": [
+          "mir",
+          "ich",
+          "mich"
+        ],
+        "answer": 0,
+        "explanationFa": "با `gehören` (متعلق بودن)، مالک در حالت مفعولی غیرمستقیم می‌آید. شکل `ich` در این حالت `mir` است."
+      },
+      {
+        "id": "verben-mit-dativ.e3",
+        "type": "choice",
+        "prompt": "Zum Geburtstag gratulieren wir ___ Nachbarin. Ergänze den bestimmten Artikel.",
+        "options": [
+          "die",
+          "den",
+          "der"
+        ],
+        "answer": 2,
+        "explanationFa": "فعل `gratulieren` (تبریک گفتن) این حالت را می‌خواهد. حرف تعریف معینِ اسم مؤنث `Nachbarin` در این حالت `der` است."
+      },
+      {
+        "id": "verben-mit-dativ.e4",
+        "type": "choice",
+        "prompt": "Der Pullover ___ mir gut. Ergänze „gefallen“.",
+        "options": [
+          "gefällst",
+          "gefallen",
+          "gefällt"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعلِ `gefallen` (خوش آمدن) در این جمله `der Pullover` است. برای فاعل مفرد، `gefällt` می‌آید."
+      },
+      {
+        "id": "verben-mit-dativ.e5",
+        "type": "choice",
+        "prompt": "Welche Frage passt zur Antwort „Meinem Bruder“?",
+        "options": [
+          "Wen siehst du?",
+          "Wem hilfst du?",
+          "Wer hilft dir?"
+        ],
+        "answer": 1,
+        "explanationFa": "پاسخ مربوط به کسی است که کمک دریافت می‌کند. با `wem` دربارهٔ این مفعول می‌پرسیم."
+      }
+    ],
+    "dativ-akkusativ-objekte": [
+      {
+        "id": "dativ-akkusativ-objekte.e1",
+        "type": "choice",
+        "prompt": "Ich schenke ___ einen Schal. Ergänze „die Tante“ als Empfängerin.",
+        "options": [
+          "den Tanten",
+          "die Tante",
+          "der Tante"
+        ],
+        "answer": 2,
+        "explanationFa": "خاله یا عمه دریافت‌کنندهٔ شال و مفرد است. شکل درست `der Tante` است."
+      },
+      {
+        "id": "dativ-akkusativ-objekte.e2",
+        "type": "choice",
+        "prompt": "Lea reicht dem Gast ___. Ergänze „der Teller“.",
+        "options": [
+          "dem Teller",
+          "den Teller",
+          "der Teller"
+        ],
+        "answer": 1,
+        "explanationFa": "مهمان گیرنده است. بشقاب همان چیزی است که به او می‌دهیم، پس شکل `den Teller` می‌آید."
+      },
+      {
+        "id": "dativ-akkusativ-objekte.e3",
+        "type": "choice",
+        "prompt": "Tom bringt ___ die Milch. Ergänze „ich“ als Empfänger.",
+        "options": [
+          "mir",
+          "ich",
+          "mich"
+        ],
+        "answer": 0,
+        "explanationFa": "ضمیر گیرنده در حالت مفعولی غیرمستقیم است. برای `ich` شکل `mir` می‌آید."
+      },
+      {
+        "id": "dativ-akkusativ-objekte.e4",
+        "type": "choice",
+        "prompt": "Die E-Mail ist fertig. Ben schickt ___ seiner Chefin. Ergänze das passende Pronomen für „die E-Mail“.",
+        "options": [
+          "sie",
+          "ihr",
+          "es"
+        ],
+        "answer": 0,
+        "explanationFa": "این ضمیر جای اسم مؤنث `die E-Mail` را می‌گیرد و مفعول مستقیم است. شکل آن `sie` است."
+      },
+      {
+        "id": "dativ-akkusativ-objekte.e5",
+        "type": "choice",
+        "prompt": "Das Foto ist neu. Wie lautet die übliche Reihenfolge mit zwei Personalpronomen? Ich zeige ___.",
+        "options": [
+          "es dich",
+          "dir es",
+          "es dir"
+        ],
+        "answer": 2,
+        "explanationFa": "عکس مفعول مستقیم و کسی که عکس را به او نشان می‌دهیم مفعول غیرمستقیم است. در ترتیب معمول دو ضمیر شخصی، `es` پیش از `dir` می‌آید."
+      }
+    ]
+  }
+}

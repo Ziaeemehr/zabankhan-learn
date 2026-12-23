@@ -1,0 +1,1059 @@
+{
+  "version": 1,
+  "exercises": {
+    "konjunktiv-zwei-irreal": [
+      {
+        "id": "konjunktiv-zwei-irreal.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Wenn Jana weniger arbeiten ___, würde sie mehr lesen.",
+        "options": [
+          "müsste",
+          "müsstest",
+          "müssten"
+        ],
+        "answer": 0,
+        "explanationFa": "با فاعل سوم‌شخص مفرد، شکل `müsste` می‌آید."
+      },
+      {
+        "id": "konjunktiv-zwei-irreal.e2",
+        "type": "choice",
+        "prompt": "Ergänze die irreale Folge: Wenn es heller wäre, ___ ich hier besser lesen.",
+        "options": [
+          "würdet",
+          "würden",
+          "würde"
+        ],
+        "answer": 2,
+        "explanationFa": "شکل فرضی با فاعل `ich` برابر `würde` است."
+      },
+      {
+        "id": "konjunktiv-zwei-irreal.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Wenn ich frei hätte, ___ heute schwimmen gehen.",
+        "options": [
+          "ich würde",
+          "würde ich",
+          "würden ich"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از شرط، فعل صرف‌شدهٔ `würde` پیش از فاعل می‌آید."
+      },
+      {
+        "id": "konjunktiv-zwei-irreal.e4",
+        "type": "choice",
+        "prompt": "Ergänze die irreale Bedingung in der Vergangenheit: Wenn du gestern ___, hätten wir zusammen gegessen.",
+        "options": [
+          "da gewesen hättest",
+          "da gewesen wärst",
+          "da gewesen bist"
+        ],
+        "answer": 1,
+        "explanationFa": "برای فرضی در گذشته با `sein` از `gewesen wärst` استفاده می‌کنیم."
+      },
+      {
+        "id": "konjunktiv-zwei-irreal.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Wir könnten früher gehen, wenn ihr fertig ___.",
+        "options": [
+          "wärt",
+          "wäre",
+          "wärst"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل فرضی `sein` با `ihr` برابر `wärt` است."
+      }
+    ],
+    "verben-mit-praepositionen": [
+      {
+        "id": "verben-mit-praepositionen.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Ich denke oft ___ meinen Urlaub.",
+        "options": [
+          "mit",
+          "an",
+          "für"
+        ],
+        "answer": 1,
+        "explanationFa": "برای «به چیزی فکر کردن» از `denken an` با حالت مفعولی مستقیم استفاده می‌کنیم."
+      },
+      {
+        "id": "verben-mit-praepositionen.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Wir nehmen an ___ Spiel teil.",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "`an` در ترکیب `teilnehmen an` حالت مفعولی غیرمستقیم می‌گیرد. چون `Spiel` خنثی است، شکل درست `dem` است."
+      },
+      {
+        "id": "verben-mit-praepositionen.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Lara interessiert sich ___ Politik.",
+        "options": [
+          "von",
+          "zu",
+          "für"
+        ],
+        "answer": 2,
+        "explanationFa": "حرف اضافهٔ فعل `sich interessieren` در این معنی `für` است."
+      },
+      {
+        "id": "verben-mit-praepositionen.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Er bittet seine Nachbarin ___ Hilfe.",
+        "options": [
+          "um",
+          "aus",
+          "seit"
+        ],
+        "answer": 0,
+        "explanationFa": "برای «درخواست کمک کردن» از `um Hilfe bitten` استفاده می‌کنیم."
+      },
+      {
+        "id": "verben-mit-praepositionen.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Ich danke dir ___ deine Hilfe.",
+        "options": [
+          "zu",
+          "an",
+          "für"
+        ],
+        "answer": 2,
+        "explanationFa": "برای گفتن دلیل تشکر، `danken für` می‌آید."
+      }
+    ],
+    "da-wo-woerter": [
+      {
+        "id": "da-wo-woerter.e1",
+        "type": "choice",
+        "prompt": "Frag nach einer Sache: ___ träumst du? – Von einer Reise.",
+        "options": [
+          "Wovon",
+          "Worvon",
+          "Womit"
+        ],
+        "answer": 0,
+        "explanationFa": "در پاسخ `von` آمده است، پس واژهٔ پرسشی `wovon` است."
+      },
+      {
+        "id": "da-wo-woerter.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Das ist ein neues Thema. Wir reden später ___.",
+        "options": [
+          "darauf",
+          "darüber",
+          "daran"
+        ],
+        "answer": 1,
+        "explanationFa": "برای اشاره به موضوعِ صحبت، `über` به شکل `darüber` درمی‌آید."
+      },
+      {
+        "id": "da-wo-woerter.e3",
+        "type": "choice",
+        "prompt": "Frag nach einer Person: ___ fährst du ins Kino? – Mit Nils.",
+        "options": [
+          "Womit",
+          "Mit wen",
+          "Mit wem"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `mit` برای سؤال دربارهٔ شخص از `wem` استفاده می‌کنیم."
+      },
+      {
+        "id": "da-wo-woerter.e4",
+        "type": "choice",
+        "prompt": "Frag nach einer Sache: ___ bezahlst du? – Mit meiner Karte.",
+        "options": [
+          "Womit",
+          "Womit wem",
+          "Wormit"
+        ],
+        "answer": 0,
+        "explanationFa": "برای ابزار پرداخت از `wo` و `mit` واژهٔ `womit` ساخته می‌شود."
+      },
+      {
+        "id": "da-wo-woerter.e5",
+        "type": "choice",
+        "prompt": "Ersetze „über die Einladung“: Ich freue mich ___.",
+        "options": [
+          "darauf",
+          "damit",
+          "darüber"
+        ],
+        "answer": 2,
+        "explanationFa": "عبارت `über die Einladung` موضوعِ خوشحالی را می‌گوید و با `darüber` جایگزین می‌شود."
+      }
+    ],
+    "werden-funktionen": [
+      {
+        "id": "werden-funktionen.e1",
+        "type": "choice",
+        "prompt": "Ergänze den Satz im Futur I: Ich werde dich später ___.",
+        "options": [
+          "angerufen",
+          "anrufen",
+          "rufe an"
+        ],
+        "answer": 1,
+        "explanationFa": "برای ساخت آینده پس از `werde` در پایان جمله شکل سادهٔ `anrufen` می‌آید."
+      },
+      {
+        "id": "werden-funktionen.e2",
+        "type": "choice",
+        "prompt": "Ergänze den Satz im Passiv: Das Fenster wird ___.",
+        "options": [
+          "schließen",
+          "schließt",
+          "geschlossen"
+        ],
+        "answer": 2,
+        "explanationFa": "مجهول رویدادی با شکل سوم فعل، اینجا `geschlossen`، ساخته می‌شود."
+      },
+      {
+        "id": "werden-funktionen.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Die Tage ___ wieder länger.",
+        "options": [
+          "werden",
+          "wird",
+          "werde"
+        ],
+        "answer": 0,
+        "explanationFa": "برای فاعل جمع `die Tage` شکل `werden` می‌آید و جمله از یک تغییر حرف می‌زند."
+      },
+      {
+        "id": "werden-funktionen.e4",
+        "type": "choice",
+        "prompt": "Welche Funktion hat „werden“? – Die Straße wird gereinigt.",
+        "options": [
+          "Futur I",
+          "Vorgangspassiv",
+          "Veränderung ohne weiteres Verb"
+        ],
+        "answer": 1,
+        "explanationFa": "ترکیب `wird` و `gereinigt` مجهول رویدادی است. یعنی «خیابان را تمیز می‌کنند.»"
+      },
+      {
+        "id": "werden-funktionen.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Du ___ bald Vater.",
+        "options": [
+          "werden",
+          "werdet",
+          "wirst"
+        ],
+        "answer": 2,
+        "explanationFa": "با `du` شکل `wirst` می‌آید. جمله یعنی «به‌زودی پدر می‌شوی.»"
+      }
+    ],
+    "infinitiv-mit-zu": [
+      {
+        "id": "infinitiv-mit-zu.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Wir versuchen, pünktlich ___.",
+        "options": [
+          "ankommen zu",
+          "anzukommen",
+          "zu ankommen"
+        ],
+        "answer": 1,
+        "explanationFa": "در فعل جداشدنی `ankommen`، بخش `zu` بین `an` و `kommen` می‌آید."
+      },
+      {
+        "id": "infinitiv-mit-zu.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Ihr dürft hier ___.",
+        "options": [
+          "zu bleiben",
+          "bleibt",
+          "bleiben"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `dürfen` شکل سادهٔ فعل بدون `zu` می‌آید."
+      },
+      {
+        "id": "infinitiv-mit-zu.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Ich habe vergessen, dir ___.",
+        "options": [
+          "zu antworten",
+          "antworten zu",
+          "zu antwortest"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `vergessen` در این ساخت، `zu` پیش از شکل سادهٔ `antworten` می‌آید."
+      },
+      {
+        "id": "infinitiv-mit-zu.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Wir wollen heute Abend ___.",
+        "options": [
+          "zu fernsehen",
+          "fernsehen",
+          "fernzusehen"
+        ],
+        "answer": 1,
+        "explanationFa": "با `wollen`، فعل جداشدنی `fernsehen` در شکل ساده و بدون `zu` می‌آید."
+      },
+      {
+        "id": "infinitiv-mit-zu.e5",
+        "type": "choice",
+        "prompt": "Ich versuche, mir alle Namen ___. (merken)",
+        "options": [
+          "merken zu",
+          "zu merke",
+          "zu merken"
+        ],
+        "answer": 2,
+        "explanationFa": "در این گروه مصدری، `zu` پیش از `merken` می‌آید."
+      }
+    ],
+    "um-zu-damit": [
+      {
+        "id": "um-zu-damit.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Ich spreche lauter, ___ ihr mich hören könnt.",
+        "options": [
+          "um",
+          "zu",
+          "damit"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل جملهٔ هدف `ihr` است و فعل صرف‌شده دارد، پس `damit` می‌آید."
+      },
+      {
+        "id": "um-zu-damit.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Er geht früher los, ___ den Zug zu erreichen.",
+        "options": [
+          "um",
+          "damit",
+          "weil"
+        ],
+        "answer": 0,
+        "explanationFa": "بخش هدف با `zu erreichen` ساخته شده و به `um` نیاز دارد."
+      },
+      {
+        "id": "um-zu-damit.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Wir sparen, um nächstes Jahr ___.",
+        "options": [
+          "verreisen zu",
+          "zu verreisen",
+          "verreist"
+        ],
+        "answer": 1,
+        "explanationFa": "در این گروه هدف، `zu` پیش از شکل سادهٔ `verreisen` می‌آید."
+      },
+      {
+        "id": "um-zu-damit.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Ich komme vorbei, damit du den schweren Tisch ___.",
+        "options": [
+          "musst nicht allein tragen",
+          "nicht allein musst tragen",
+          "nicht allein tragen musst"
+        ],
+        "answer": 2,
+        "explanationFa": "در بخش `damit`، فعل صرف‌شدهٔ `musst` آخر می‌آید."
+      },
+      {
+        "id": "um-zu-damit.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Pia geht ins Café, um sich ___.",
+        "options": [
+          "auszuruhen",
+          "zu ausruhen",
+          "ausruht"
+        ],
+        "answer": 0,
+        "explanationFa": "در فعل جداشدنیِ `sich ausruhen`، `zu` بعد از `aus-` می‌آید. شکل درست `sich auszuruhen` است."
+      }
+    ],
+    "brauchen-lassen": [
+      {
+        "id": "brauchen-lassen.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Wir lassen die Heizung ___.",
+        "options": [
+          "prüfen",
+          "zu prüfen",
+          "prüft"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `lassen` شکل سادهٔ فعل، اینجا `prüfen`، می‌آید."
+      },
+      {
+        "id": "brauchen-lassen.e2",
+        "type": "choice",
+        "prompt": "Ergänze in der Standardschriftsprache: Du brauchst den Ausweis nicht ___.",
+        "options": [
+          "mitbringen zu",
+          "mitzubringen",
+          "zu mitbringen"
+        ],
+        "answer": 1,
+        "explanationFa": "در نوشتار معیار، `mitbringen` بعد از `brauchen` در این ساخت به شکل `mitzubringen` می‌آید."
+      },
+      {
+        "id": "brauchen-lassen.e3",
+        "type": "choice",
+        "prompt": "Welche Bedeutung hat der Satz? – Du brauchst den Knopf nicht zu drücken.",
+        "options": [
+          "Du musst den Knopf drücken.",
+          "Du darfst den Knopf nicht drücken.",
+          "Du musst den Knopf nicht drücken."
+        ],
+        "answer": 2,
+        "explanationFa": "جمله یعنی «لازم نیست دکمه را فشار بدهی.» یعنی فشار دادن دکمه اختیاری است."
+      },
+      {
+        "id": "brauchen-lassen.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Der Lehrer ___ die Kinder draußen spielen.",
+        "options": [
+          "lasse",
+          "lässt",
+          "lasst"
+        ],
+        "answer": 1,
+        "explanationFa": "با فاعل سوم‌شخص مفرد، شکل `lässt` می‌آید."
+      },
+      {
+        "id": "brauchen-lassen.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Das Formular ist kurz. Ihr braucht es nur ___.",
+        "options": [
+          "auszufüllen",
+          "zu ausfüllen",
+          "ausfüllt"
+        ],
+        "answer": 0,
+        "explanationFa": "در فعل جداشدنی `ausfüllen`، `zu` بعد از `aus` قرار می‌گیرد."
+      }
+    ],
+    "relativsaetze": [
+      {
+        "id": "relativsaetze.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Die Frau, ___ dort an der Kasse sitzt, ist neu hier.",
+        "options": [
+          "der",
+          "die",
+          "den"
+        ],
+        "answer": 1,
+        "explanationFa": "ضمیرِ اسم مؤنث `die Frau` در جملهٔ وصفی فاعل است و شکل `die` دارد."
+      },
+      {
+        "id": "relativsaetze.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Hier ist der Schlüssel, ___ ich verloren habe.",
+        "options": [
+          "den",
+          "dem",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "ضمیرِ اسم مذکر در جملهٔ وصفی مفعول مستقیم است و شکل `den` دارد."
+      },
+      {
+        "id": "relativsaetze.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Das sind die Kinder, ___ der Film gefällt.",
+        "options": [
+          "die",
+          "das",
+          "denen"
+        ],
+        "answer": 2,
+        "explanationFa": "در جملهٔ وصفی، `der Film` فاعل است. فعل `gefallen` برای کسی که از فیلم خوشش می‌آید حالت مفعولی غیرمستقیم می‌خواهد. ضمیر جمع اینجا `denen` است."
+      },
+      {
+        "id": "relativsaetze.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Ich kenne das Mädchen, ___ jeden Morgen hier joggt.",
+        "options": [
+          "den",
+          "das",
+          "dem"
+        ],
+        "answer": 1,
+        "explanationFa": "ضمیرِ اسم خنثی `das Mädchen` در جملهٔ وصفی فاعل است و شکل `das` دارد."
+      },
+      {
+        "id": "relativsaetze.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Kennst du den Mann, ___ ich gestern geholfen habe?",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "answer": 2,
+        "explanationFa": "فعل `helfen` حالت مفعولی غیرمستقیم می‌خواهد. ضمیر مذکر در این حالت `dem` است."
+      }
+    ],
+    "relativsaetze-praeposition": [
+      {
+        "id": "relativsaetze-praeposition.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Dort ist die Frau, ___ ich gesprochen habe.",
+        "options": [
+          "mit die",
+          "mit der",
+          "mit den"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `mit` ضمیرِ اسم مؤنث به صورت `der` می‌آید."
+      },
+      {
+        "id": "relativsaetze-praeposition.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Es gibt nichts, ___ ich ändern möchte.",
+        "options": [
+          "was",
+          "wo",
+          "der"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `nichts`، برای این جملهٔ وصفی از `was` استفاده می‌کنیم."
+      },
+      {
+        "id": "relativsaetze-praeposition.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Hier ist der Platz, ___ wir uns immer treffen.",
+        "options": [
+          "wer",
+          "wem",
+          "wo"
+        ],
+        "answer": 2,
+        "explanationFa": "قید موصولیِ `wo` اینجا به مکانِ دیدار اشاره می‌کند."
+      },
+      {
+        "id": "relativsaetze-praeposition.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Das ist der Kurs, ___ wir teilnehmen.",
+        "options": [
+          "an den",
+          "an dem",
+          "an der"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `teilnehmen an` حالت مفعولی غیرمستقیم می‌خواهد. ضمیر مذکر بعد از `an` در اینجا `dem` است."
+      },
+      {
+        "id": "relativsaetze-praeposition.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Ben hat mir geholfen, ___ mich sehr gefreut hat.",
+        "options": [
+          "was",
+          "wo",
+          "wer"
+        ],
+        "answer": 0,
+        "explanationFa": "با `was` به کل اتفاقی اشاره می‌کنیم که قبل از ویرگول آمده است. جمله یعنی «بن کمکم کرد و این خیلی خوشحالم کرد.»"
+      }
+    ],
+    "obwohl-waehrend": [
+      {
+        "id": "obwohl-waehrend.e1",
+        "type": "choice",
+        "prompt": "Ergänze den Satz mit einem Nebensatz: ___ sie Fieber hat, geht sie zur Arbeit.",
+        "options": [
+          "Trotzdem",
+          "Denn",
+          "Obwohl"
+        ],
+        "answer": 2,
+        "explanationFa": "مانع تب است و برخلاف انتظار به سر کار می‌رود. `obwohl` جملهٔ وابستهٔ مناسب را می‌سازد."
+      },
+      {
+        "id": "obwohl-waehrend.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Ich lese, während du ___.",
+        "options": [
+          "telefonierst",
+          "telefonieren",
+          "telefoniert"
+        ],
+        "answer": 0,
+        "explanationFa": "فاعل `du` است، پس `telefonierst` در آخر جملهٔ وابسته می‌آید."
+      },
+      {
+        "id": "obwohl-waehrend.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Obwohl Paul wenig Zeit hat, ___ uns.",
+        "options": [
+          "er hilft",
+          "hilft er",
+          "er helfen"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از جملهٔ وابستهٔ آغازین، فعل صرف‌شدهٔ `hilft` پیش از فاعل می‌آید."
+      },
+      {
+        "id": "obwohl-waehrend.e4",
+        "type": "choice",
+        "prompt": "Welche Funktion hat „während“? – Während ein Kilo Äpfel hier zwei Euro kostet, kostet es dort drei Euro.",
+        "options": [
+          "Grund",
+          "Zweck",
+          "Gegensatz"
+        ],
+        "answer": 2,
+        "explanationFa": "اینجا قیمت دو جا با هم مقایسه می‌شود. جمله یعنی «در حالی که اینجا یک کیلو سیب دو یورو است، آنجا سه یورو است.»"
+      },
+      {
+        "id": "obwohl-waehrend.e5",
+        "type": "choice",
+        "prompt": "Ergänze mit einer unterordnenden Konjunktion: Sie trägt eine Jacke, ___ es warm ist.",
+        "options": [
+          "obwohl",
+          "trotzdem",
+          "aber"
+        ],
+        "answer": 0,
+        "explanationFa": "برای این جملهٔ وابسته با معنی «با اینکه» از `obwohl` استفاده می‌کنیم."
+      }
+    ],
+    "temporale-nebensaetze": [
+      {
+        "id": "temporale-nebensaetze.e1",
+        "type": "choice",
+        "prompt": "Die Gäste gingen zuerst. Ergänze: ___ die Gäste gegangen waren, machten wir das Licht aus.",
+        "options": [
+          "Bevor",
+          "Nachdem",
+          "Bis"
+        ],
+        "answer": 1,
+        "explanationFa": "اول مهمان‌ها رفتند و بعد چراغ را خاموش کردیم. برای این ترتیب در جملهٔ وابسته `nachdem` می‌آید."
+      },
+      {
+        "id": "temporale-nebensaetze.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Er bleibt hier, bis der Regen ___.",
+        "options": [
+          "hört auf",
+          "aufhört er",
+          "aufhört"
+        ],
+        "answer": 2,
+        "explanationFa": "در جملهٔ وابسته فعل جداشدنی در پایان به شکل `aufhört` می‌آید."
+      },
+      {
+        "id": "temporale-nebensaetze.e3",
+        "type": "choice",
+        "prompt": "Ergänze den Satz im Präsens: Seitdem ich in Köln ___, sehe ich Mira öfter.",
+        "options": [
+          "lebe",
+          "leben",
+          "lebt"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل زمان حال با `ich` به شکل `lebe` در انتهای جملهٔ وابسته می‌آید."
+      },
+      {
+        "id": "temporale-nebensaetze.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Du musst den Ofen vorheizen, ___ du die Pizza hineinschiebst.",
+        "options": [
+          "seitdem",
+          "bevor",
+          "nachdem"
+        ],
+        "answer": 1,
+        "explanationFa": "پیش‌گرم‌کردن فر باید پیش از گذاشتن پیتزا در آن باشد. `bevor` این ترتیب را نشان می‌دهد."
+      },
+      {
+        "id": "temporale-nebensaetze.e5",
+        "type": "choice",
+        "prompt": "Welche Konjunktion bezeichnet hier das Ende der Pause? – Wir bleiben so lange im Café, ___ unsere Kleidung wieder trocken ist.",
+        "options": [
+          "wenn",
+          "seitdem",
+          "bis"
+        ],
+        "answer": 2,
+        "explanationFa": "عبارت `so lange … bis` ادامهٔ کار را تا یک نقطهٔ پایان نشان می‌دهد."
+      }
+    ],
+    "zweiteilige-konnektoren": [
+      {
+        "id": "zweiteilige-konnektoren.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Wir können entweder zu Fuß gehen ___ ein Taxi nehmen.",
+        "options": [
+          "noch",
+          "oder",
+          "als auch"
+        ],
+        "answer": 1,
+        "explanationFa": "نیمهٔ دومِ جفت `entweder`، واژهٔ `oder` است."
+      },
+      {
+        "id": "zweiteilige-konnektoren.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Er isst weder Fleisch ___ Fisch.",
+        "options": [
+          "noch",
+          "sondern auch",
+          "aber"
+        ],
+        "answer": 0,
+        "explanationFa": "برای رد هر دو مورد، جفت `weder … noch` می‌آید."
+      },
+      {
+        "id": "zweiteilige-konnektoren.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Das Hotel ist nicht nur sauber, ___ ruhig.",
+        "options": [
+          "als auch",
+          "oder",
+          "sondern auch"
+        ],
+        "answer": 2,
+        "explanationFa": "نیمهٔ دومِ `nicht nur` در این ساخت `sondern auch` است."
+      },
+      {
+        "id": "zweiteilige-konnektoren.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Sie spricht sowohl Deutsch ___ Spanisch.",
+        "options": [
+          "aber",
+          "als auch",
+          "noch"
+        ],
+        "answer": 1,
+        "explanationFa": "برای آوردن هر دو زبان، جفت `sowohl … als auch` به کار می‌رود."
+      },
+      {
+        "id": "zweiteilige-konnektoren.e5",
+        "type": "choice",
+        "prompt": "Ergänze mit dem passenden Gegenstück zu „zwar“: Der Weg ist zwar lang, ___ schön.",
+        "options": [
+          "aber",
+          "noch",
+          "als auch"
+        ],
+        "answer": 0,
+        "explanationFa": "با جفت `zwar …, aber` اول یک نکته را می‌پذیریم و بعد نکتهٔ مقابل را اضافه می‌کنیم."
+      }
+    ],
+    "je-desto": [
+      {
+        "id": "je-desto.e1",
+        "type": "choice",
+        "prompt": "Ergänze das Paar „je … desto“: ___ höher die Miete ist, desto weniger bleibt vom Gehalt übrig.",
+        "options": [
+          "Je",
+          "Als",
+          "Umso"
+        ],
+        "answer": 0,
+        "explanationFa": "بخش اولِ جفتِ `je … desto` با `je` شروع می‌شود."
+      },
+      {
+        "id": "je-desto.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Je später es wird, desto ___.",
+        "options": [
+          "ich werde müder",
+          "müder ich werde",
+          "müder werde ich"
+        ],
+        "answer": 2,
+        "explanationFa": "پس از عبارت `desto müder`، فعل صرف‌شدهٔ `werde` و بعد فاعل می‌آید."
+      },
+      {
+        "id": "je-desto.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Je mehr wir darüber ___, desto klarer wird der Plan.",
+        "options": [
+          "spricht",
+          "sprechen",
+          "zu sprechen"
+        ],
+        "answer": 1,
+        "explanationFa": "در پایان بخش وابسته با فاعل `wir`، فعل صرف‌شدهٔ `sprechen` می‌آید."
+      },
+      {
+        "id": "je-desto.e4",
+        "type": "choice",
+        "prompt": "Ergänze einen Komparativ: Je kälter es ist, desto ___ ziehe ich mich an.",
+        "options": [
+          "warm",
+          "wärmsten",
+          "wärmer"
+        ],
+        "answer": 2,
+        "explanationFa": "شکل مقایسه‌ای `warm` برابر `wärmer` است."
+      },
+      {
+        "id": "je-desto.e5",
+        "type": "choice",
+        "prompt": "Ergänze die übliche Kurzform: Je einfacher, desto ___.",
+        "options": [
+          "besser",
+          "gut",
+          "am besten"
+        ],
+        "answer": 0,
+        "explanationFa": "در شکل کوتاه هم بعد از `desto` شکل مقایسه‌ای می‌آید. شکل مقایسه‌ای `gut` می‌شود `besser`."
+      }
+    ],
+    "satzklammer-tekamolo": [
+      {
+        "id": "satzklammer-tekamolo.e1",
+        "type": "choice",
+        "prompt": "Welche Reihenfolge ergibt einen Hauptsatz? – Heute / wir / möchten / früher / gehen",
+        "options": [
+          "Heute möchten wir früher gehen.",
+          "Heute wir möchten früher gehen.",
+          "Heute möchten gehen wir früher."
+        ],
+        "answer": 0,
+        "explanationFa": "وقتی `Heute` جای اول را می‌گیرد، `möchten` در جای دوم و `gehen` در انتهای قاب فعل می‌آید."
+      },
+      {
+        "id": "satzklammer-tekamolo.e2",
+        "type": "choice",
+        "prompt": "Welche Angabe nennt den Grund? – Wir sind gestern wegen einer Panne mit der Bahn nach Bonn gefahren.",
+        "options": [
+          "gestern",
+          "mit der Bahn",
+          "wegen einer Panne"
+        ],
+        "answer": 2,
+        "explanationFa": "عبارت `wegen einer Panne` دلیل را می‌گوید، یعنی «به خاطر نقص فنی»."
+      },
+      {
+        "id": "satzklammer-tekamolo.e3",
+        "type": "choice",
+        "prompt": "Welche Abfolge entspricht TeKaMoLo?",
+        "options": [
+          "Zeit → Ort → Grund → Art und Weise",
+          "Zeit → Grund → Art und Weise → Ort",
+          "Grund → Zeit → Ort → Art und Weise"
+        ],
+        "answer": 1,
+        "explanationFa": "ترتیب پایهٔ یادآور `TeKaMoLo` زمان، دلیل، شیوه و مکان است."
+      },
+      {
+        "id": "satzklammer-tekamolo.e4",
+        "type": "choice",
+        "prompt": "Welcher Satz hat die übliche Wortstellung in der Standardsprache?",
+        "options": [
+          "Lena räumt auf nach der Schule ihr Zimmer.",
+          "Lena aufräumt nach der Schule ihr Zimmer.",
+          "Lena räumt nach der Schule ihr Zimmer auf."
+        ],
+        "answer": 2,
+        "explanationFa": "در جملهٔ اصلی، `räumt` در جای دوم و `auf` در پایان قاب می‌آید. جمله یعنی «لنا بعد از مدرسه اتاقش را مرتب می‌کند.»"
+      },
+      {
+        "id": "satzklammer-tekamolo.e5",
+        "type": "choice",
+        "prompt": "Was schließt hier die Satzklammer? – Am Abend hat Amir leise im Wohnzimmer telefoniert.",
+        "options": [
+          "telefoniert",
+          "hat",
+          "im Wohnzimmer"
+        ],
+        "answer": 0,
+        "explanationFa": "شکل سوم فعل، `telefoniert`، قاب را می‌بندد. جمله یعنی «امیر عصر در اتاق نشیمن آهسته با تلفن حرف زد.»"
+      }
+    ],
+    "genitiv": [
+      {
+        "id": "genitiv.e1",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: Die Tür ___ ist offen. (das Zimmer)",
+        "options": [
+          "des Zimmers",
+          "dem Zimmer",
+          "den Zimmer"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم خنثی `Zimmer` در اینجا با `des` و پایانهٔ `-s` می‌آید."
+      },
+      {
+        "id": "genitiv.e2",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: ___ Sturms bleibt der Park geschlossen.",
+        "options": [
+          "Wegen dem",
+          "Wegen des",
+          "Wegen den"
+        ],
+        "answer": 1,
+        "explanationFa": "`Sturm` مذکر است و شکل اضافی آن `des Sturms` است."
+      },
+      {
+        "id": "genitiv.e3",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: Trotz ___ Regens spielen die Kinder draußen. (der Regen)",
+        "options": [
+          "die",
+          "dem",
+          "des"
+        ],
+        "answer": 2,
+        "explanationFa": "`Regen` مذکر است. در حالت اضافی می‌گوییم `trotz des Regens`."
+      },
+      {
+        "id": "genitiv.e4",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: Die Namen ___ stehen auf der Liste. (die Gäste)",
+        "options": [
+          "der Gäste",
+          "den Gästen",
+          "die Gäste"
+        ],
+        "answer": 0,
+        "explanationFa": "برای اسم جمع `die Gäste` در حالت اضافی از `der Gäste` استفاده می‌کنیم."
+      },
+      {
+        "id": "genitiv.e5",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: Wir hören die Stimme ___. (das Baby)",
+        "options": [
+          "des Baby",
+          "des Babys",
+          "dem Baby"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم خنثی `Baby` بعد از `des` در این حالت پایانهٔ `-s` می‌گیرد."
+      }
+    ],
+    "n-deklination": [
+      {
+        "id": "n-deklination.e1",
+        "type": "choice",
+        "prompt": "Ergänze: Ich frage den ___. (der Junge)",
+        "options": [
+          "Junge",
+          "Jungen",
+          "Junges"
+        ],
+        "answer": 1,
+        "explanationFa": "اسم `Junge` در حالت مفعولی مستقیم مفرد، به شکل `Jungen` می‌آید."
+      },
+      {
+        "id": "n-deklination.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Sie arbeitet mit einem ___. (der Praktikant)",
+        "options": [
+          "Praktikanten",
+          "Praktikant",
+          "Praktikants"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `mit`، این اسم مذکرِ ضعیف با پایانهٔ `-en` می‌آید."
+      },
+      {
+        "id": "n-deklination.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Der ___ wartet schon. (der Kunde)",
+        "options": [
+          "Kunden",
+          "Kundes",
+          "Kunde"
+        ],
+        "answer": 2,
+        "explanationFa": "در حالت فاعلی مفرد، شکل پایهٔ `Kunde` می‌آید."
+      },
+      {
+        "id": "n-deklination.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Das ist das Fahrrad des ___. (der Student)",
+        "options": [
+          "Students",
+          "Studenten",
+          "Student"
+        ],
+        "answer": 1,
+        "explanationFa": "شکل اضافی مفرد این اسم `Studenten` است."
+      },
+      {
+        "id": "n-deklination.e5",
+        "type": "choice",
+        "prompt": "Ergänze: Wir besuchen einen ___. (der Patient)",
+        "options": [
+          "Patienten",
+          "Patient",
+          "Patients"
+        ],
+        "answer": 0,
+        "explanationFa": "در حالت مفعولی مستقیم مفرد، `Patient` پایانهٔ `-en` می‌گیرد."
+      }
+    ],
+    "adjektivendungen-ohne-artikel": [
+      {
+        "id": "adjektivendungen-ohne-artikel.e1",
+        "type": "choice",
+        "prompt": "Ergänze: ___ Regen hat das Fest gestört. (der Regen, stark)",
+        "options": [
+          "Starkem",
+          "Starken",
+          "Starker"
+        ],
+        "answer": 2,
+        "explanationFa": "اسمِ مذکر فاعل است و حرف تعریف ندارد، پس صفت `-er` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-ohne-artikel.e2",
+        "type": "choice",
+        "prompt": "Ergänze: Er kauft ___ Eier. (Plural, frisch)",
+        "options": [
+          "frische",
+          "frischen",
+          "frischer"
+        ],
+        "answer": 0,
+        "explanationFa": "مفعول مستقیم جمع است و حرف تعریف ندارد، پس صفت `-e` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-ohne-artikel.e3",
+        "type": "choice",
+        "prompt": "Ergänze: Wir fahren bei ___ Wetter los. (das Wetter, gut)",
+        "options": [
+          "gutes",
+          "gutem",
+          "guter"
+        ],
+        "answer": 1,
+        "explanationFa": "حرف اضافهٔ `bei` حالت مفعولی غیرمستقیم می‌خواهد. صفتِ اسم خنثی بدون حرف تعریف `-em` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-ohne-artikel.e4",
+        "type": "choice",
+        "prompt": "Ergänze: Sie trinkt ___ Kaffee. (der Kaffee, stark)",
+        "options": [
+          "starker",
+          "starkem",
+          "starken"
+        ],
+        "answer": 2,
+        "explanationFa": "اسم مذکر اینجا مفعول مستقیم است، پس صفتِ بدون حرف تعریف `-en` می‌گیرد."
+      },
+      {
+        "id": "adjektivendungen-ohne-artikel.e5",
+        "type": "choice",
+        "prompt": "Ergänze im Genitiv: Der Geruch ___ Milch ist angenehm. (die Milch, warm)",
+        "options": [
+          "warme",
+          "warmer",
+          "warmem"
+        ],
+        "answer": 1,
+        "explanationFa": "در حالت اضافی، صفتِ اسم مؤنث بدون حرف تعریف پایانهٔ `-er` می‌گیرد."
+      }
+    ]
+  }
+}

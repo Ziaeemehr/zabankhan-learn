@@ -1,0 +1,2800 @@
+{
+  "version": 1,
+  "notes": [
+    {
+      "id": "alphabet-aussprache",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Alphabet und Aussprache",
+      "titleFa": "الفبا و تلفظ",
+      "aliasesDe": [
+        "Alphabet",
+        "Aussprache",
+        "Umlaute",
+        "ß"
+      ],
+      "aliasesFa": [
+        "الفبای آلمانی",
+        "تلفظ",
+        "اوملات"
+      ],
+      "related": [
+        "zahlen",
+        "plural"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "الفبای اصلی آلمانی ۲۶ حرف دارد. در نوشتن آلمانی `ä`، `ö`، `ü` (حرف‌های اوملات‌دار، `Umlaute`) و `ß` (به نام `Eszett`) را هم می‌بینید. اسمِ حرف با صدای آن در کلمه فرق دارد."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای هجی کردن نام، اسم حرف‌ها را بگویید. مثلاً `Mia` سه حرف دارد که نامشان `em`، `i` و `a` است."
+            },
+            {
+              "kind": "li",
+              "text": "برای خواندن کلمه‌ها، ترکیب حروف را با هم ببینید. `sch` در `Schule` (مدرسه) صدایی شبیه «ش» دارد."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "A B C D E F G H I J K L M",
+            "N O P Q R S T U V W X Y Z",
+            "Ä ä   ·   Ö ö   ·   Ü ü   ·   ẞ ß",
+            "ei → mein   /   ie → sieben",
+            "sch → Schule   /   sp → Sport   /   st → Stadt",
+            "ch → ich, Buch   /   ß → Straße"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "`ei` معمولاً صدایی شبیه «آی» دارد و `ie` معمولاً «ای» کشیده است. `sp` و `st` در آغاز واژه‌های رایجی مثل `Sport` (ورزش) و `Stadt` (شهر) با صدایی شبیه «ش» شروع می‌شوند. صدای `ch` در `ich` (من) و `Buch` (کتاب) فرق دارد."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Das ist mein Rad.",
+              "fa": "این دوچرخهٔ من است.",
+              "highlights": [
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ich bin sieben.",
+              "fa": "هفت سالم است.",
+              "highlights": [
+                [
+                  9,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Die Schule ist hier.",
+              "fa": "مدرسه اینجاست.",
+              "highlights": [
+                [
+                  4,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Die Straße ist lang.",
+              "fa": "خیابان طولانی است.",
+              "highlights": [
+                [
+                  4,
+                  7
+                ],
+                [
+                  8,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Das Buch ist neu.",
+              "fa": "کتاب نو است.",
+              "highlights": [
+                [
+                  6,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Ich bin müde.",
+              "fa": "خسته‌ام.",
+              "highlights": [
+                [
+                  9,
+                  10
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Die Strase ist breit.",
+          "right": "Die Straße ist breit.",
+          "why": "در املای `Straße` (خیابان) بعد از `a` کشیده، `ß` می‌آید. معنی جمله «خیابان پهن است» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای `ü` زبان را در جای «ای» نگه دارید و لب‌ها را مثل «او» گرد کنید. در فارسی این صدا را جداگانه نداریم."
+            },
+            {
+              "kind": "li",
+              "text": "برای `ö` زبان را در جای «اِ» نگه دارید و لب‌ها را گرد کنید. `ä` در بسیاری از واژه‌ها صدایی شبیه «اِ» دارد، مثل `Bär` (خرس)."
+            },
+            {
+              "kind": "li",
+              "text": "در آلمانی معیار آلمان، پس از واکهٔ کوتاه در واژه‌هایی مثل `Kuss` (بوسه) `ss` می‌بینید. در `Fuß` (پا)، `u` کشیده است و `ß` می‌آید."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zahlen",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Zahlen",
+      "titleFa": "اعداد",
+      "aliasesDe": [
+        "Zahlen",
+        "Grundzahlen",
+        "Kardinalzahlen"
+      ],
+      "aliasesFa": [
+        "عددها",
+        "اعداد اصلی"
+      ],
+      "related": [
+        "uhrzeit-datum",
+        "plural"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "با عددهای اصلی (`Kardinalzahlen`) تعداد و قیمت را می‌گوییم. از ۲۱ تا ۹۹، وقتی عدد یکان دارد، اول یکان و سپس دهگان را می‌گوییم و بینشان `und` می‌آوریم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای شمردن: `drei Äpfel` (سه سیب)."
+            },
+            {
+              "kind": "li",
+              "text": "برای قیمت: `Das kostet acht Euro.` (این هشت یورو قیمت دارد.)"
+            },
+            {
+              "kind": "li",
+              "text": "در شمارهٔ تلفن می‌توانید رقم‌ها را جدا جدا بخوانید."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "0–10: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn",
+            "11–19: elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn",
+            "20–90: zwanzig, dreißig, vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig",
+            "24 = vier + und + zwanzig → vierundzwanzig",
+            "100 = (ein)hundert   ·   1000 = (ein)tausend"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "عددهایی مثل `vierundzwanzig` (۲۴) را یک‌کلمه‌ای بنویسید. هنگام شمردن به‌تنهایی `eins` (یک) می‌گوییم. جلوی اسم شکل‌هایی مثل `ein Apfel` (یک سیب) یا `eine Birne` (یک گلابی) می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Wir brauchen zwölf Eier.",
+              "fa": "دوازده تخم‌مرغ لازم داریم.",
+              "highlights": [
+                [
+                  13,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Das kostet zweiunddreißig Euro.",
+              "fa": "این سی‌ودو یورو قیمت دارد.",
+              "highlights": [
+                [
+                  11,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Ich habe sechzehn Fotos.",
+              "fa": "شانزده عکس دارم.",
+              "highlights": [
+                [
+                  9,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Hier wohnen siebzig Leute.",
+              "fa": "هفتاد نفر اینجا زندگی می‌کنند.",
+              "highlights": [
+                [
+                  12,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Es sind genau hundert Meter.",
+              "fa": "دقیقاً صد متر است.",
+              "highlights": [
+                [
+                  14,
+                  21
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich bin zwanzigundein Jahre alt.",
+          "right": "Ich bin einundzwanzig Jahre alt.",
+          "why": "در ۲۱، `ein` (یک) قبل از `und` و `zwanzig` (بیست) می‌آید. معنی جمله «بیست‌ویک سالم است» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌گوییم «سی‌ودو». در آلمانی ترتیب برعکس است: `zweiunddreißig`، یعنی اول دو، بعد سی."
+            },
+            {
+              "kind": "li",
+              "text": "در `sechzehn` (۱۶) و `sechzig` (۶۰) پایان `sechs` کوتاه می‌شود. در `siebzehn` (۱۷) و `siebzig` (۷۰) هم همین اتفاق برای `sieben` می‌افتد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uhrzeit-datum",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Uhrzeit und Datum",
+      "titleFa": "ساعت و تاریخ",
+      "aliasesDe": [
+        "Uhrzeit",
+        "Datum",
+        "halb",
+        "Ordnungszahlen"
+      ],
+      "aliasesFa": [
+        "ساعت",
+        "تاریخ",
+        "عدد ترتیبی"
+      ],
+      "related": [
+        "zahlen",
+        "zeitpraepositionen",
+        "dativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای ساعتِ یک قرار از `um` و برای روزِ یک قرار از `am` استفاده کنید. در تاریخ، شمارهٔ روز را با عدد ترتیبی (`Ordinalzahl`) می‌خوانیم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای اعلام دقیق ساعت، مثلاً `acht Uhr zehn` (ساعت هشت و ده دقیقه)."
+            },
+            {
+              "kind": "li",
+              "text": "در گفت‌وگو، `halb neun` یعنی هشت‌ونیم. تا ساعت نُه نیم ساعت مانده است."
+            },
+            {
+              "kind": "li",
+              "text": "برای تاریخ یک رویداد، مثلاً `am dritten Mai` (در سوم ماه مه)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Wie spät ist es? → Es ist acht Uhr.",
+            "Um wie viel Uhr? → um halb neun",
+            "Welches Datum ist heute? → der dritte Mai",
+            "Wann? → am dritten Mai / am 3. Mai"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "برای روزهای ۱ تا ۱۹ معمولاً `-te` و از ۲۰ به بعد `-ste` می‌بینید. شکل‌های رایجی مثل `der erste` (اول)، `der dritte` (سوم)، `der siebte` (هفتم) و `der achte` (هشتم) را جدا یاد بگیرید. در این الگو بعد از `am` یک `n` هم به آخر عدد ترتیبی می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Es ist fünf nach neun.",
+              "fa": "ساعت نه و پنج دقیقه است.",
+              "highlights": [
+                [
+                  7,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Der Kurs beginnt um acht Uhr.",
+              "fa": "کلاس ساعت هشت شروع می‌شود.",
+              "highlights": [
+                [
+                  17,
+                  28
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Es ist halb sechs.",
+              "fa": "ساعت پنج‌ونیم است.",
+              "highlights": [
+                [
+                  7,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Heute ist der erste Juni.",
+              "fa": "امروز اول ژوئن است.",
+              "highlights": [
+                [
+                  10,
+                  24
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich komme am zwanzigsten Juli.",
+              "fa": "بیستم ژوئیه می‌آیم.",
+              "highlights": [
+                [
+                  10,
+                  29
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Es ist halb sieben. (= 7:30)",
+          "right": "Es ist halb acht. (= 7:30)",
+          "why": "در آلمانی با `halb` نام ساعت بعدی را می‌گوییم. هفت‌ونیم به آلمانی `halb acht` است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسیِ «هفت‌ونیم»، هفت ساعتی است که گذشته. در آلمانیِ `halb acht`، هشت ساعتی است که هنوز نرسیده."
+            },
+            {
+              "kind": "li",
+              "text": "نقطهٔ بعد از عدد در `am 3. Mai` نشان می‌دهد باید آن را ترتیبی بخوانید: `am dritten Mai` (در سوم ماه مه). برای خود ماه هم می‌توانید بگویید `im Mai` (در ماه مه)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personalpronomen",
+      "group": "pronouns",
+      "level": "A1",
+      "titleDe": "Personalpronomen im Nominativ",
+      "titleFa": "ضمیرهای شخصی در جای فاعل",
+      "aliasesDe": [
+        "Personalpronomen",
+        "Subjektpronomen",
+        "Nominativ",
+        "ich du er sie es"
+      ],
+      "aliasesFa": [
+        "ضمیر شخصی",
+        "ضمیر فاعلی",
+        "حالت فاعلی"
+      ],
+      "related": [
+        "verb-sein",
+        "du-sie",
+        "genus-der-die-das"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "ضمیر شخصی (`Personalpronomen`) می‌تواند جای اسم را بگیرد. وقتی ضمیر فاعل جمله است، شکلِ حالت فاعلی (`Nominativ`) را به کار می‌بریم. شکل فعل هم با فاعل هماهنگ می‌شود."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای خودتان `ich` (من) و برای خودتان همراه دیگران `wir` (ما) بگویید."
+            },
+            {
+              "kind": "li",
+              "text": "برای خطاب دوستانه `du` (تو) یا `ihr` (شما، چند نفر) و برای خطاب محترمانه `Sie` (شما) به کار می‌رود."
+            },
+            {
+              "kind": "li",
+              "text": "برای اشاره به چند نفر یا چند چیز از `sie` (آن‌ها) استفاده کنید."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich → lerne   ·   du → lernst",
+            "er / sie / es → lernt",
+            "wir → lernen   ·   ihr → lernt   ·   sie / Sie → lernen"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "برای اشاره به یک اسم مفرد، جنس دستوری راهنماست. برای `der Bus` (اتوبوس) می‌توان گفت `er`، برای `die Lampe` (چراغ) `sie` و برای `das Handy` (گوشی) `es`."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich wohne hier.",
+              "fa": "من اینجا زندگی می‌کنم.",
+              "highlights": [
+                [
+                  0,
+                  3
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Du singst gut.",
+              "fa": "تو خوب آواز می‌خوانی.",
+              "highlights": [
+                [
+                  0,
+                  2
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Der Bus kommt. Er ist pünktlich.",
+              "fa": "اتوبوس می‌آید. به‌موقع است.",
+              "highlights": [
+                [
+                  15,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Die Lampe ist alt. Sie ist aber hell.",
+              "fa": "چراغ قدیمی است، ولی نورش زیاد است.",
+              "highlights": [
+                [
+                  19,
+                  22
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Das Handy ist neu. Es ist klein.",
+              "fa": "گوشی نو است. کوچک است.",
+              "highlights": [
+                [
+                  19,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Die Kinder sind da. Sie spielen.",
+              "fa": "بچه‌ها اینجا هستند. دارند بازی می‌کنند.",
+              "highlights": [
+                [
+                  20,
+                  23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Mein wohne in Köln.",
+          "right": "Ich wohne in Köln.",
+          "why": "برای گفتن «من در کلن زندگی می‌کنم»، ضمیر فاعلی `ich` را به کار می‌بریم. `mein` یعنی «مال من» و در این جمله جای فاعل را نمی‌گیرد."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌توانیم «می‌روم» بگوییم و «من» را حذف کنیم. در جملهٔ کامل آلمانی معمولاً فاعل را می‌آوریم: `Ich gehe.` (می‌روم.)"
+            },
+            {
+              "kind": "li",
+              "text": "`sie` می‌تواند «او» یا «آن‌ها» باشد. شکل فعل کمک می‌کند: `sie kommt` (او می‌آید)، `sie kommen` (آن‌ها می‌آیند). `Sie` در خطاب محترمانه همیشه با حرف بزرگ نوشته می‌شود."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb-sein",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Das Verb sein",
+      "titleFa": "فعل بودن",
+      "aliasesDe": [
+        "sein",
+        "bin bist ist",
+        "sind seid"
+      ],
+      "aliasesFa": [
+        "بودن",
+        "هستم",
+        "صرف فعل بودن"
+      ],
+      "related": [
+        "personalpronomen",
+        "verb-haben",
+        "praeteritum-sein-haben"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در زمان حال، شکل فعل «بودن» (`sein`) با فاعل عوض می‌شود. شکل‌های آن را همراه ضمیر یاد بگیرید: `ich bin` (من هستم)، `du bist` (تو هستی)، `er ist` (او هست) و شکل‌های جمع."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای معرفی: `Ich bin Sara.` (من سارا هستم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای حال یا ویژگی: `Wir sind müde.` (خسته‌ایم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای مکان: `Er ist zu Hause.` (او در خانه است.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich bin   ·   du bist   ·   er / sie / es ist",
+            "wir sind   ·   ihr seid   ·   sie / Sie sind",
+            "Wo bist du?   ·   Sind Sie bereit?"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "با یک اسم مفرد معمولاً `ist` و با اسم جمع `sind` می‌آید. در پرسش بله‌ـ‌خیر، شکل صرف‌شده را جلو می‌آوریم. `Sind Sie bereit?` یعنی «آماده‌اید؟»"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich bin aus Bonn.",
+              "fa": "من اهل بن هستم.",
+              "highlights": [
+                [
+                  4,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Du bist früh da.",
+              "fa": "تو زود رسیده‌ای.",
+              "highlights": [
+                [
+                  3,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Das Wasser ist kalt.",
+              "fa": "آب سرد است.",
+              "highlights": [
+                [
+                  11,
+                  14
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wir sind im Büro.",
+              "fa": "ما در دفتر هستیم.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr seid leise.",
+              "fa": "شما آرام هستید.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Die Läden sind offen.",
+              "fa": "مغازه‌ها بازند.",
+              "highlights": [
+                [
+                  10,
+                  14
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ihr sind schon da.",
+          "right": "Ihr seid schon da.",
+          "why": "با `ihr` شکل `seid` می‌آید. معنی جمله «شما از قبل اینجا هستید» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی برای سن معمولاً می‌گوییم «هجده سال دارم». در آلمانی برای همین معنی `Ich bin achtzehn Jahre alt.` (هجده سالم است.) می‌گوییم."
+            },
+            {
+              "kind": "li",
+              "text": "برای معرفی شغل معمولاً اسم را بدون حرف تعریف می‌آوریم: `Sie ist Ärztin.` (او پزشک است.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb-haben",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Das Verb haben",
+      "titleFa": "فعل داشتن",
+      "aliasesDe": [
+        "haben",
+        "habe hast hat",
+        "haben habt"
+      ],
+      "aliasesFa": [
+        "داشتن",
+        "صرف فعل داشتن"
+      ],
+      "related": [
+        "verb-sein",
+        "akkusativ",
+        "perfekt-haben"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "فعل «داشتن» (`haben`) برای داشتنِ چیزها و بیان بعضی نیازها و حالت‌ها به کار می‌رود. در زمان حال، برای `du` و `er / sie / es` شکل‌های `hast` و `hat` را یاد بگیرید."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای دارایی: `Wir haben ein Auto.` (ماشین داریم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای نیاز: `Ich habe Durst.` (تشنه‌ام.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای وقت یا برنامه: `Hast du morgen Zeit?` (فردا وقت داری؟)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich habe   ·   du hast   ·   er / sie / es hat",
+            "wir haben   ·   ihr habt   ·   sie / Sie haben",
+            "haben + Akkusativ → einen Hund / eine Katze / ein Rad"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "مفعول `haben` در حالت مفعولی مستقیم (`Akkusativ`) می‌آید. مثلاً برای `der Hund` (سگ) می‌گوییم `Ich habe einen Hund.` (سگ دارم.)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich habe Hunger.",
+              "fa": "گرسنه‌ام.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Hast du einen Stift?",
+              "fa": "خودکار داری؟",
+              "highlights": [
+                [
+                  0,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Mina hat eine Frage.",
+              "fa": "مینا سؤالی دارد.",
+              "highlights": [
+                [
+                  5,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wir haben heute Besuch.",
+              "fa": "امروز مهمان داریم.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr habt Glück.",
+              "fa": "شما خوش‌شانسید.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Haben Sie Zeit?",
+              "fa": "وقت دارید؟",
+              "highlights": [
+                [
+                  0,
+                  5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Du habst recht.",
+          "right": "Du hast recht.",
+          "why": "با `du` شکل درست `hast` است. جمله یعنی «حق با توست»."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای «گرسنه‌ام» در آلمانی هم `Ich habe Hunger.` (گرسنه‌ام.) رایج است و هم `Ich bin hungrig.` (گرسنه‌ام.)"
+            },
+            {
+              "kind": "li",
+              "text": "در جمله‌ای مثل `Ich habe gekocht.` (آشپزی کرده‌ام.)، `haben` نقش فعل کمکی دارد و معنیِ داشتن نمی‌دهد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "du-sie",
+      "group": "pronouns",
+      "level": "A1",
+      "titleDe": "du oder Sie",
+      "titleFa": "خطاب دوستانه و محترمانه",
+      "aliasesDe": [
+        "du oder Sie",
+        "duzen",
+        "siezen",
+        "Anrede",
+        "ihr"
+      ],
+      "aliasesFa": [
+        "تو و شما",
+        "خطاب رسمی",
+        "خطاب دوستانه"
+      ],
+      "related": [
+        "personalpronomen",
+        "verb-sein",
+        "imperativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای خطاب دوستانه به یک نفر `du` و به چند نفر `ihr` می‌گوییم. برای خطاب محترمانه به یک یا چند نفر از `Sie` استفاده می‌کنیم. این دو شیوه را `duzen` (تو خطاب کردن) و `siezen` (شما خطاب کردن) می‌نامند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "با دوست نزدیک یا کودک معمولاً `du` به کار می‌رود."
+            },
+            {
+              "kind": "li",
+              "text": "در برخورد رسمی با بزرگسالی که نمی‌شناسید، `Sie` انتخاب معمولی است. در بعضی گروه‌ها یا محیط‌های کاری، `du` از ابتدا جا افتاده است."
+            },
+            {
+              "kind": "li",
+              "text": "برای چند دوست با هم `ihr` و برای چند مراجعه‌کننده در خطاب رسمی `Sie` به کار می‌رود."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "du kommst   ·   ihr kommt   ·   Sie kommen",
+            "Bist du …?   ·   Seid ihr …?   ·   Sind Sie …?"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "`Sie` در خطاب محترمانه حتی وسط جمله با حرف بزرگ نوشته می‌شود و شکل فعل آن به‌طور معمول همان شکل سوم‌شخص جمع است، مثلاً `Sie kommen` (شما می‌آیید)."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Lena, wohnst du hier?",
+              "fa": "لنا، تو اینجا زندگی می‌کنی؟",
+              "highlights": [
+                [
+                  6,
+                  15
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ben und Mia, kommt ihr morgen?",
+              "fa": "بن و میا، فردا می‌آیید؟",
+              "highlights": [
+                [
+                  13,
+                  22
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Frau Wolf, arbeiten Sie heute?",
+              "fa": "خانم ولف، امروز کار می‌کنید؟",
+              "highlights": [
+                [
+                  11,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Herr Lang, sind Sie bereit?",
+              "fa": "آقای لانگ، آماده هستید؟",
+              "highlights": [
+                [
+                  11,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Papa, hast du kurz Zeit?",
+              "fa": "بابا، یک دقیقه وقت داری؟",
+              "highlights": [
+                [
+                  6,
+                  13
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Herr Koch, kommst Sie aus Berlin?",
+          "right": "Herr Koch, kommen Sie aus Berlin?",
+          "why": "در خطاب محترمانه باید `kommen Sie` بگوییم. معنی سؤال «آقای کخ، اهل برلین هستید؟» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی «شما» هم برای چند نفر و هم برای احترام به یک نفر به کار می‌رود. در آلمانی، `ihr` برای چند نفر در خطاب دوستانه و `Sie` برای خطاب محترمانه است."
+            },
+            {
+              "kind": "li",
+              "text": "در نامه یا پیام شخصی ممکن است `Du` و `Ihr` را با حرف بزرگ ببینید. در متن معمولی شکل‌های `du` و `ihr` رایج‌اند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genus-der-die-das",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Genus: der, die, das",
+      "titleFa": "جنس دستوری اسم‌ها",
+      "aliasesDe": [
+        "Genus",
+        "der die das",
+        "bestimmter Artikel",
+        "Maskulinum Femininum Neutrum"
+      ],
+      "aliasesFa": [
+        "جنس دستوری",
+        "حرف تعریف معین",
+        "مذکر مؤنث خنثی"
+      ],
+      "related": [
+        "unbestimmter-artikel",
+        "plural",
+        "akkusativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "هر اسم مفرد در آلمانی جنس دستوری (`Genus`) دارد. در حالت فاعلی، حرف تعریف معین (`bestimmter Artikel`) برای مذکر `der`، برای مؤنث `die` و برای خنثی `das` است."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "اسم تازه را همراه حرف تعریفش حفظ کنید: `der Tisch` (میز)، `die Tasche` (کیف)، `das Fenster` (پنجره)."
+            },
+            {
+              "kind": "li",
+              "text": "بعضی پایان‌ها راهنما هستند. مثلاً اسم‌های ساخته‌شده با پسوند `-ung` مؤنث‌اند، مانند `die Wohnung` (آپارتمان)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Maskulinum → der Tisch   ·   Femininum → die Tasche",
+            "Neutrum → das Fenster   ·   Plural → die Fenster"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در حالت فاعلی، حرف تعریف معینِ جمع برای هر سه جنس `die` است. شکل حرف تعریف با نقش اسم در جمله تغییر می‌کند، مثلاً `der Tisch` (میز) در حالت مفعولی مستقیم `den Tisch` می‌شود."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Der Tee ist heiß.",
+              "fa": "چای داغ است.",
+              "highlights": [
+                [
+                  0,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Die Tür ist zu.",
+              "fa": "در بسته است.",
+              "highlights": [
+                [
+                  0,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Das Bild ist schön.",
+              "fa": "تصویر زیباست.",
+              "highlights": [
+                [
+                  0,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Die Bücher liegen hier.",
+              "fa": "کتاب‌ها اینجا هستند.",
+              "highlights": [
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Das Mädchen lacht.",
+              "fa": "دختر می‌خندد.",
+              "highlights": [
+                [
+                  0,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Der Fenster ist offen.",
+          "right": "Das Fenster ist offen.",
+          "why": "حرف تعریف فاعلیِ `Fenster` (پنجره) در مفرد `das` است. جمله یعنی «پنجره باز است»."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی اسم‌ها جنس دستوری ندارند. در آلمانی حتی اسم اشیا جنس دارد: `die Tür` (در) مؤنث است و `das Fenster` (پنجره) خنثی است."
+            },
+            {
+              "kind": "li",
+              "text": "جنس دستوری همیشه با جنسیت آدم یکی نیست. پسوند کوچک‌کنندهٔ `-chen` اسم را خنثی می‌کند، مثل `das Mädchen` (دختر)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unbestimmter-artikel",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "ein, eine und Nullartikel",
+      "titleFa": "حرف تعریف نامعین و اسم بدون حرف تعریف",
+      "aliasesDe": [
+        "ein eine",
+        "unbestimmter Artikel",
+        "Nullartikel"
+      ],
+      "aliasesFa": [
+        "حرف تعریف نامعین",
+        "اسم بدون حرف تعریف"
+      ],
+      "related": [
+        "genus-der-die-das",
+        "plural",
+        "negation-kein-nicht",
+        "akkusativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "وقتی از یک نفر یا یک چیزِ نامشخص حرف می‌زنیم، معمولاً حرف تعریف نامعین (`unbestimmter Artikel`) می‌آوریم. در جای فاعل برای اسم مذکر و خنثی `ein` و برای اسم مؤنث `eine` به کار می‌رود."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای معرفی چیزی که هنوز مشخص نیست: `Da ist ein Bus.` (آنجا یک اتوبوس هست.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای جمع نامشخص، مثلاً `Da sind Fahrräder.` (آنجا دوچرخه‌هایی هست.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای مواد بدون مقدار مشخص، مثلاً `Ich trinke Wasser.` (آب می‌نوشم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "der Bus → ein Bus   ·   die Tasche → eine Tasche   ·   das Rad → ein Rad",
+            "Plural → Ø: Fahrräder   ·   Stoff → oft Ø: Wasser",
+            "Ich sehe einen Bus.   ·   Ich sehe eine Tasche.   ·   Ich sehe ein Rad."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "حذفِ حرف تعریف را `Nullartikel` می‌نامند. `ein` و `eine` صورت جمع ندارند. در جای مفعول مستقیم، شکل مذکر `einen` می‌شود و در مثال‌های بالا شکل مؤنث و خنثی تغییر نمی‌کند."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ein Hund bellt.",
+              "fa": "سگی پارس می‌کند.",
+              "highlights": [
+                [
+                  0,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Eine Frau wartet.",
+              "fa": "زنی منتظر است.",
+              "highlights": [
+                [
+                  0,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Ein Kind lacht.",
+              "fa": "بچه‌ای می‌خندد.",
+              "highlights": [
+                [
+                  0,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Da stehen Fahrräder.",
+              "fa": "آنجا چند دوچرخه هست.",
+              "highlights": [
+                [
+                  10,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ich esse gern Reis.",
+              "fa": "دوست دارم برنج بخورم.",
+              "highlights": [
+                [
+                  14,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Wir kaufen einen Tisch.",
+              "fa": "یک میز می‌خریم.",
+              "highlights": [
+                [
+                  11,
+                  22
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Da stehen ein Autos.",
+          "right": "Da stehen Autos.",
+          "why": "`Autos` (ماشین‌ها) جمع است و حرف تعریف نامعین ندارد. جمله یعنی «آنجا چند ماشین هست»."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی برای نامعین بودن می‌گوییم «یک زن» یا «زنی». در آلمانی در همین کاربرد `eine Frau` می‌گوییم و شکل حرف تعریف را با جنس و نقش اسم هماهنگ می‌کنیم."
+            },
+            {
+              "kind": "li",
+              "text": "برای معرفی سادهٔ شغل هم معمولاً حرف تعریف نمی‌آید: `Er ist Koch.` (او آشپز است.) اگر اسم را با صفت توصیف کنید، ممکن است حرف تعریف بیاید: `Er ist ein guter Koch.` (او آشپز خوبی است.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plural",
+      "group": "basics",
+      "level": "A1",
+      "titleDe": "Plural der Nomen",
+      "titleFa": "جمع اسم‌ها",
+      "aliasesDe": [
+        "Plural",
+        "Mehrzahl",
+        "Pluralformen",
+        "Umlaut"
+      ],
+      "aliasesFa": [
+        "جمع اسم‌ها",
+        "پسوند جمع"
+      ],
+      "related": [
+        "genus-der-die-das",
+        "unbestimmter-artikel",
+        "dativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "اسم‌ها در آلمانی چند الگوی جمع (`Plural`) دارند. هنگام یادگیری یک اسم، شکل جمعش را هم یاد بگیرید. در حالت فاعلی و مفعولی مستقیم، حرف تعریف معینِ جمع `die` است."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "بعضی اسم‌ها در جمع پسوند می‌گیرند: `das Bild → die Bilder` (تصویر → تصویرها)."
+            },
+            {
+              "kind": "li",
+              "text": "گاهی صدای داخل اسم هم عوض می‌شود: `der Apfel → die Äpfel` (سیب → سیب‌ها)."
+            },
+            {
+              "kind": "li",
+              "text": "بعضی اسم‌ها در مفرد و جمع هم‌شکل‌اند: `das Fenster → die Fenster` (پنجره → پنجره‌ها)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "-e: der Tag → die Tage   ·   -(e)n: die Tasche → die Taschen",
+            "-er: das Kind → die Kinder   ·   -s: das Auto → die Autos",
+            "Ø: das Fenster → die Fenster   ·   Umlaut + -e: der Stuhl → die Stühle"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "خیلی از اسم‌های مؤنث `-n` یا `-en` می‌گیرند، اما جمع‌هایی مثل `die Hände` (دست‌ها) هم داریم. در جملهٔ کامل، فعل می‌تواند به تشخیص مفرد و جمع کمک کند."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Die Tage sind kurz.",
+              "fa": "روزها کوتاه‌اند.",
+              "highlights": [
+                [
+                  0,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Die Taschen sind schwer.",
+              "fa": "کیف‌ها سنگین‌اند.",
+              "highlights": [
+                [
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Die Kinder spielen draußen.",
+              "fa": "بچه‌ها بیرون بازی می‌کنند.",
+              "highlights": [
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Die Autos sind teuer.",
+              "fa": "ماشین‌ها گران‌اند.",
+              "highlights": [
+                [
+                  0,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Die Äpfel sind süß.",
+              "fa": "سیب‌ها شیرین‌اند.",
+              "highlights": [
+                [
+                  0,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Die Fenster sind sauber.",
+              "fa": "پنجره‌ها تمیزند.",
+              "highlights": [
+                [
+                  0,
+                  11
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich kaufe zwei Apfel.",
+          "right": "Ich kaufe zwei Äpfel.",
+          "why": "جمع `Apfel` با اوملات شروع می‌شود: `Äpfel`. معنی جمله «دو سیب می‌خرم» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی بعد از عدد معمولاً اسم را به شکل مفرد می‌آوریم، مثل «سه کتاب». در آلمانی از دو به بالا معمولاً شکل جمع می‌آید: `drei Bücher` (سه کتاب). بعضی واحدها شکل مفرد را نگه می‌دارند، مثل `drei Kilo` (سه کیلو)."
+            },
+            {
+              "kind": "li",
+              "text": "در حالت مفعول غیرمستقیم (`Dativ`) حرف تعریف معینِ جمع `den` است. خیلی از اسم‌های جمع هم در این حالت `-n` می‌گیرند، مثل `mit den Kindern` (با بچه‌ها)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negation-kein-nicht",
+      "group": "structures",
+      "level": "A1",
+      "titleDe": "kein und nicht",
+      "titleFa": "منفی کردن اسم و جمله",
+      "aliasesDe": [
+        "kein nicht",
+        "Negation",
+        "kein keine keinen"
+      ],
+      "aliasesFa": [
+        "منفی کردن",
+        "نفی اسم",
+        "نفی جمله"
+      ],
+      "related": [
+        "unbestimmter-artikel",
+        "akkusativ",
+        "satzbau-verb-zweite-stelle"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای منفی کردن اسمی که با `ein` یا `eine` می‌آید، یا در جملهٔ مثبت حرف تعریف ندارد، معمولاً از `kein` استفاده می‌کنیم. برای منفی کردن صفت، فعل یا بخش دیگری از جمله معمولاً `nicht` می‌آید. به این کار نفی (`Negation`) می‌گوییم."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای گفتن اینکه چیزی ندارید: `Ich habe kein Geld.` (پول ندارم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای منفی کردن صفت: `Das ist nicht teuer.` (این گران نیست.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای رد کردن یک گزینهٔ مشخص: `Ich nehme nicht den Bus.` (با اتوبوس نمی‌روم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ein Hund → kein Hund   ·   eine Katze → keine Katze   ·   ein Kind → kein Kind",
+            "einen Hund → keinen Hund   ·   Bücher → keine Bücher",
+            "müde → nicht müde   ·   Ich komme. → Ich komme nicht."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "پایان `kein` با جنس، شمار و نقش اسم عوض می‌شود. برای منفی کردن کل یک جملهٔ ساده، `nicht` اغلب نزدیک آخر می‌آید. اگر خودِ صفت یا عبارت خاصی را منفی کنید، معمولاً `nicht` پیش از همان بخش می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Das ist kein Hotel.",
+              "fa": "این هتل نیست.",
+              "highlights": [
+                [
+                  8,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Ich habe keine Zeit.",
+              "fa": "وقت ندارم.",
+              "highlights": [
+                [
+                  9,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Wir haben keinen Garten.",
+              "fa": "باغچه نداریم.",
+              "highlights": [
+                [
+                  10,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Er kauft keine Eier.",
+              "fa": "او تخم‌مرغ نمی‌خرد.",
+              "highlights": [
+                [
+                  9,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Der Kaffee ist nicht heiß.",
+              "fa": "قهوه داغ نیست.",
+              "highlights": [
+                [
+                  15,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Ich arbeite heute nicht.",
+              "fa": "امروز کار نمی‌کنم.",
+              "highlights": [
+                [
+                  18,
+                  23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich habe nicht Auto.",
+          "right": "Ich habe kein Auto.",
+          "why": "در جملهٔ مثبت `ein Auto` (یک ماشین) می‌آید. برای گفتن «ماشین ندارم»، شکل `kein Auto` را به کار می‌بریم."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی معمولاً خودِ فعل را منفی می‌کنیم، مثل «پول ندارم». در `Ich habe kein Geld.` (پول ندارم.)، `habe` همان شکل مثبت را دارد و `kein` قبل از اسم می‌آید."
+            },
+            {
+              "kind": "li",
+              "text": "اگر بخواهید فقط عدد یک را در برابر عدد دیگری رد کنید، `nicht ein` ممکن است: `Ich kaufe nicht ein Brot, sondern zwei.` (یک نان نمی‌خرم، دو تا می‌خرم.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessivartikel",
+      "group": "pronouns",
+      "level": "A1",
+      "titleDe": "Possessivartikel",
+      "titleFa": "واژه‌های ملکی پیش از اسم",
+      "aliasesDe": [
+        "Possessivartikel",
+        "mein dein sein ihr",
+        "unser euer Ihr"
+      ],
+      "aliasesFa": [
+        "واژهٔ ملکی",
+        "صفت ملکی",
+        "مالکیت"
+      ],
+      "related": [
+        "personalpronomen",
+        "unbestimmter-artikel",
+        "akkusativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "واژهٔ ملکی (`Possessivartikel`) پیش از اسم می‌آید و نشان می‌دهد آن چیز یا شخص به چه کسی مربوط است. مثلاً `mein` یعنی «مال من» و در `mein Name` یعنی «اسم من»."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای وسایل یا آدم‌های نزدیک: `meine Tasche` (کیفم)، `mein Bruder` (برادرم)."
+            },
+            {
+              "kind": "li",
+              "text": "برای مخاطبِ محترمانه `Ihr` را با حرف بزرگ بنویسید: `Ihre Adresse` (نشانی شما)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich → mein   ·   du → dein   ·   er / es → sein   ·   sie (Singular) → ihr",
+            "wir → unser   ·   ihr → euer   ·   sie (Plural) → ihr   ·   Sie → Ihr",
+            "Nominativ: mein Bus / meine Tasche / mein Rad / meine Bücher",
+            "Akkusativ: meinen Bus / meine Tasche / mein Rad / meine Bücher"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "اول پایه را از روی صاحب انتخاب کنید. بعد پایان را با جنس، شمار و نقشِ اسم هماهنگ کنید. مثلاً برای صاحبِ زن یا دختر `ihr` می‌آید، چه اسم مذکر باشد، مثل `ihr Bruder` (برادرش)، چه مؤنث، مثل `ihre Schwester` (خواهرش)."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Mein Bruder kocht.",
+              "fa": "برادرم آشپزی می‌کند.",
+              "highlights": [
+                [
+                  0,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Wo ist deine Tasche?",
+              "fa": "کیفت کجاست؟",
+              "highlights": [
+                [
+                  7,
+                  19
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Lea sucht ihren Schlüssel.",
+              "fa": "لئا دنبال کلیدش می‌گردد.",
+              "highlights": [
+                [
+                  10,
+                  25
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Unser Auto ist alt.",
+              "fa": "ماشینمان قدیمی است.",
+              "highlights": [
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Sind das eure Bücher?",
+              "fa": "این‌ها کتاب‌های شما هستند؟",
+              "highlights": [
+                [
+                  9,
+                  20
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Wie ist Ihre E-Mail-Adresse?",
+              "fa": "نشانی ایمیلتان چیست؟",
+              "highlights": [
+                [
+                  8,
+                  27
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Wo ist euer Tasche?",
+          "right": "Wo ist eure Tasche?",
+          "why": "`Tasche` (کیف) مؤنث است و شکل درست `eure` است. سؤال یعنی «کیفتان کجاست؟»"
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌گوییم «کتابم» و نشانهٔ مالکیت به آخر اسم می‌چسبد. در آلمانی `mein Buch` (کتابم) با واژهٔ ملکی شروع می‌شود."
+            },
+            {
+              "kind": "li",
+              "text": "`ihr` می‌تواند «مال او» برای صاحبِ مؤنث یا «مال آن‌ها» باشد. از جمله‌های اطراف می‌فهمیم منظور کدام است."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praesens-regelmaessig",
+      "group": "tenses",
+      "level": "A1",
+      "titleDe": "Präsens: regelmäßige Verben",
+      "titleFa": "زمان حالِ فعل‌های باقاعده",
+      "aliasesDe": [
+        "Präsens",
+        "regelmäßige Verben",
+        "Konjugation",
+        "Verbendungen"
+      ],
+      "aliasesFa": [
+        "زمان حال",
+        "فعل باقاعده",
+        "صرف فعل"
+      ],
+      "related": [
+        "personalpronomen",
+        "praesens-vokalwechsel",
+        "satzbau-verb-zweite-stelle"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "فعل‌های باقاعده (`regelmäßige Verben`) در زمان حال (`Präsens`) معمولاً ریشهٔ یکسانی دارند و پایانشان با فاعل عوض می‌شود. در `lernen` (یاد گرفتن)، ریشه `lern-` است."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای کاری که همین حالا انجام می‌شود: `Ich lerne Deutsch.` (دارم آلمانی یاد می‌گیرم.)"
+            },
+            {
+              "kind": "li",
+              "text": "برای کار همیشگی: `Wir kochen oft.` (ما اغلب آشپزی می‌کنیم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "lern- + -e / -st / -t / -en / -t / -en",
+            "ich lerne   ·   du lernst   ·   er / sie / es lernt",
+            "wir lernen   ·   ihr lernt   ·   sie / Sie lernen"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "برای به دست آوردن ریشهٔ بیشتر مصدرها، `-en` را بردارید. اگر ریشه به `-t` یا `-d` ختم شود، معمولاً برای تلفظ یک `e` اضافه می‌آید، مثل `du wartest` (تو منتظر می‌مانی) و `ihr redet` (شما حرف می‌زنید)."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich koche heute.",
+              "fa": "امروز آشپزی می‌کنم.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Du kaufst Brot.",
+              "fa": "تو نان می‌خری.",
+              "highlights": [
+                [
+                  3,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Mara malt ein Bild.",
+              "fa": "مارا تصویری می‌کشد.",
+              "highlights": [
+                [
+                  5,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wir spielen Karten.",
+              "fa": "ورق بازی می‌کنیم.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr arbeitet viel.",
+              "fa": "شما زیاد کار می‌کنید.",
+              "highlights": [
+                [
+                  4,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Die Kinder tanzen gern.",
+              "fa": "بچه‌ها رقصیدن را دوست دارند.",
+              "highlights": [
+                [
+                  11,
+                  17
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Du lern Deutsch.",
+          "right": "Du lernst Deutsch.",
+          "why": "در جملهٔ خبری با `du`، ریشهٔ `lern-` پایان `-st` می‌گیرد. معنی جمله «تو آلمانی یاد می‌گیری» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی فرق «کار می‌کنم» و «دارم کار می‌کنم» را در خود عبارت فعل نشان می‌دهیم. `Ich arbeite.` بسته به موقعیت می‌تواند هر دو معنی را بدهد."
+            },
+            {
+              "kind": "li",
+              "text": "اگر ریشه به صدای `s` ختم شود، پایان `du` معمولاً فقط `-t` است، مثل `du reist` (تو سفر می‌کنی) از `reisen` (سفر کردن)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "praesens-vokalwechsel",
+      "group": "tenses",
+      "level": "A1",
+      "titleDe": "Präsens: Verben mit Vokalwechsel",
+      "titleFa": "تغییر واکهٔ ریشه در زمان حال",
+      "aliasesDe": [
+        "Vokalwechsel",
+        "Stammvokalwechsel",
+        "fahren lesen sprechen"
+      ],
+      "aliasesFa": [
+        "تغییر صدای ریشه",
+        "فعل‌های تغییر واکه"
+      ],
+      "related": [
+        "praesens-regelmaessig",
+        "personalpronomen",
+        "imperativ"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در بعضی فعل‌ها، واکهٔ ریشه در زمان حال عوض می‌شود. این تغییر (`Vokalwechsel`) در شکل‌های `du` و `er / sie / es` دیده می‌شود. شکل‌های دیگرِ زمان حال در الگوهای این درس واکهٔ مصدر را دارند."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای رفت‌وآمد: `fahren` (رفتن با وسیله) در شکل `du fährst` (تو با وسیله می‌روی)."
+            },
+            {
+              "kind": "li",
+              "text": "برای کارهای روزمره: `lesen` (خواندن) در شکل `sie liest` (او می‌خواند) و `essen` (خوردن) در شکل `er isst` (او می‌خورد)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "a → ä: fahren → du fährst / er fährt",
+            "e → i: sprechen → du sprichst / er spricht",
+            "e → ie: lesen → du liest / er liest",
+            "ich fahre   ·   wir fahren   ·   ihr fahrt   ·   sie / Sie fahren"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "هر فعلِ دارای `a` یا `e` این تغییر را ندارد. مثلاً `du machst` (تو انجام می‌دهی) واکهٔ مصدر `machen` را نگه می‌دارد. شکل `er fährt` را همراه مصدر `fahren` یاد بگیرید."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Du fährst zu Oma.",
+              "fa": "با وسیله پیش مادربزرگ می‌روی.",
+              "highlights": [
+                [
+                  3,
+                  9
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Nina liest ein Buch.",
+              "fa": "نینا کتابی می‌خواند.",
+              "highlights": [
+                [
+                  5,
+                  10
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Ben spricht Deutsch.",
+              "fa": "بن آلمانی حرف می‌زند.",
+              "highlights": [
+                [
+                  4,
+                  11
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Er isst eine Suppe.",
+              "fa": "او سوپ می‌خورد.",
+              "highlights": [
+                [
+                  3,
+                  7
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr lest sehr schnell.",
+              "fa": "شما خیلی تند می‌خوانید.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Wir fahren nach Hause.",
+              "fa": "با وسیله به خانه می‌رویم.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Du lesst viel.",
+          "right": "Du liest viel.",
+          "why": "در `lesen` (خواندن)، واکهٔ ریشه با `du` به `ie` تبدیل می‌شود. جمله یعنی «زیاد می‌خوانی»."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هم گاهی ریشه عوض می‌شود، مثلاً «می‌روم» و «رفتم». اینجا در آلمانی تغییر را در شکل‌های مختلفِ همان زمان حال می‌بینید: `ich fahre` (من با وسیله می‌روم)، `du fährst` (تو با وسیله می‌روی)."
+            },
+            {
+              "kind": "li",
+              "text": "برای بعضی فعل‌ها با `au` هم تغییر داریم: `laufen → er läuft` (دویدن → او می‌دود)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trennbare-verben",
+      "group": "structures",
+      "level": "A1",
+      "titleDe": "Trennbare Verben",
+      "titleFa": "فعل‌های جداشدنی",
+      "aliasesDe": [
+        "Trennbare Verben",
+        "Verbzusatz",
+        "aufstehen",
+        "anrufen"
+      ],
+      "aliasesFa": [
+        "فعل جداشدنی",
+        "پیشوند جداشدنی"
+      ],
+      "related": [
+        "satzbau-verb-zweite-stelle",
+        "modalverben",
+        "partizip-zwei-besonderheiten"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "فعل جداشدنی (`trennbares Verb`) مثل `aufstehen` (بلند شدن از خواب) یک بخش جداشدنی دارد. در جملهٔ خبریِ اصلی فعلِ صرف‌شده در جای دوم و بخش جداشدنی در پایان می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "برای کارهای روزمره: `einkaufen` (خرید کردن)، `anrufen` (زنگ زدن)."
+            },
+            {
+              "kind": "li",
+              "text": "برای حرکت و زمان: `abfahren` (راه افتادنِ وسیلهٔ نقلیه)، `ankommen` (رسیدن)."
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "aufstehen → Ich stehe früh auf.",
+            "anrufen → Wann rufst du an?",
+            "einkaufen → Wir wollen einkaufen."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در سؤال بله‌ـ‌خیر، شکل صرف‌شده اول می‌آید و بخش جداشدنی آخر می‌ماند: `Rufst du an?` (زنگ می‌زنی؟) اگر فعل به شکل مصدر بیاید، مثلاً بعد از فعل کمکی وجهی، دو بخش به هم چسبیده می‌مانند."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich stehe um sieben auf.",
+              "fa": "ساعت هفت از خواب بلند می‌شوم.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ],
+                [
+                  20,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Wir kaufen heute ein.",
+              "fa": "امروز خرید می‌کنیم.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ],
+                [
+                  17,
+                  20
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Der Zug fährt gleich ab.",
+              "fa": "قطار تا چند لحظهٔ دیگر راه می‌افتد.",
+              "highlights": [
+                [
+                  8,
+                  13
+                ],
+                [
+                  21,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wann kommst du an?",
+              "fa": "کی می‌رسی؟",
+              "highlights": [
+                [
+                  5,
+                  11
+                ],
+                [
+                  15,
+                  17
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Rufst du mich morgen an?",
+              "fa": "فردا به من زنگ می‌زنی؟",
+              "highlights": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  21,
+                  23
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Ich muss früh aufstehen.",
+              "fa": "باید زود از خواب بلند شوم.",
+              "highlights": [
+                [
+                  14,
+                  23
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Ich aufstehe jeden Tag früh.",
+          "right": "Ich stehe jeden Tag früh auf.",
+          "why": "در جملهٔ خبری ساده، `stehe` در جای دوم است و `auf` در پایان می‌آید. جمله یعنی «هر روز زود از خواب بلند می‌شوم»."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌گوییم «زنگ می‌زنم» و دو بخش فعل کنار هم‌اند. در آلمانی بخش جداشدنی می‌تواند از فعل فاصله بگیرد: `Ich rufe dich heute an.` (امروز به تو زنگ می‌زنم.)"
+            },
+            {
+              "kind": "li",
+              "text": "جداشدنی بودن را با خود فعل یاد بگیرید. مثلاً `anrufen` (زنگ زدن) جدا می‌شود و `besuchen` (به دیدن کسی رفتن) در جملهٔ خبری ساده یک‌تکه می‌ماند."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modalverben",
+      "group": "tenses",
+      "level": "A1",
+      "titleDe": "Modalverben im Präsens",
+      "titleFa": "فعل‌های کمکی وجهی در زمان حال",
+      "aliasesDe": [
+        "Modalverben",
+        "können müssen dürfen sollen wollen mögen"
+      ],
+      "aliasesFa": [
+        "فعل وجهی",
+        "توانستن باید اجازه داشتن"
+      ],
+      "related": [
+        "praesens-regelmaessig",
+        "satzbau-verb-zweite-stelle",
+        "infinitiv-mit-zu"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "فعل کمکی وجهی (`Modalverb`) نشان می‌دهد کاری ممکن، لازم، مجاز یا خواستهٔ کسی است. در جملهٔ خبری ساده، فعل وجهی را صرف می‌کنیم و فعل اصلی معمولاً به شکل مصدر و بدون `zu` در پایان می‌آید."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "توانایی با `können` و ضرورت با `müssen`."
+            },
+            {
+              "kind": "li",
+              "text": "اجازه با `dürfen` و وظیفه یا خواستهٔ دیگران با `sollen`."
+            },
+            {
+              "kind": "li",
+              "text": "خواستن با `wollen` و دوست داشتن با `mögen`، که در کاربرد ساده اغلب با اسم می‌آید: `Ich mag Tee.` (چای دوست دارم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "ich / er: kann · muss · darf · soll · will · mag",
+            "du: kannst · musst · darfst · sollst · willst · magst",
+            "wir / sie / Sie: können · müssen · dürfen · sollen · wollen · mögen",
+            "ihr: könnt · müsst · dürft · sollt · wollt · mögt",
+            "Ich + kann + gut + schwimmen."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در شکل‌های مفردِ این فعل‌ها، شکل `ich` و `er / sie / es` یکی است. با `du` شکل‌هایی مثل `kannst` (می‌توانی) و `musst` (باید) داریم."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Ich kann gut schwimmen.",
+              "fa": "می‌توانم خوب شنا کنم.",
+              "highlights": [
+                [
+                  4,
+                  8
+                ],
+                [
+                  13,
+                  22
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Du musst jetzt gehen.",
+              "fa": "باید الان بروی.",
+              "highlights": [
+                [
+                  3,
+                  8
+                ],
+                [
+                  15,
+                  20
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Darf ich hier sitzen?",
+              "fa": "اجازه دارم اینجا بنشینم؟",
+              "highlights": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  14,
+                  20
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Wir sollen leise sein.",
+              "fa": "از ما خواسته‌اند ساکت باشیم.",
+              "highlights": [
+                [
+                  4,
+                  10
+                ],
+                [
+                  17,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ihr wollt Pizza essen.",
+              "fa": "شما می‌خواهید پیتزا بخورید.",
+              "highlights": [
+                [
+                  4,
+                  9
+                ],
+                [
+                  16,
+                  21
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Lena mag Schokolade.",
+              "fa": "لنا شکلات دوست دارد.",
+              "highlights": [
+                [
+                  5,
+                  8
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Er kann gut schwimmt.",
+          "right": "Er kann gut schwimmen.",
+          "why": "در این جمله فقط `kann` صرف می‌شود. فعل اصلی به صورت مصدر `schwimmen` می‌آید. معنی جمله «او می‌تواند خوب شنا کند» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی می‌گوییم «می‌توانم شنا کنم» و «کنم» هم با فاعل هماهنگ است. در `Ich kann schwimmen.` (می‌توانم شنا کنم.)، `schwimmen` به شکل مصدر می‌ماند."
+            },
+            {
+              "kind": "li",
+              "text": "`Du musst nicht kommen.` (لازم نیست بیایی.) با `Du darfst nicht kommen.` (اجازه نداری بیایی.) فرق دارد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperativ",
+      "group": "structures",
+      "level": "A1",
+      "titleDe": "Imperativ",
+      "titleFa": "فعل امری",
+      "aliasesDe": [
+        "Imperativ",
+        "Aufforderung",
+        "Befehlsform",
+        "du ihr Sie"
+      ],
+      "aliasesFa": [
+        "فعل امری",
+        "دستور",
+        "درخواست"
+      ],
+      "related": [
+        "du-sie",
+        "praesens-vokalwechsel",
+        "trennbare-verben"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "برای درخواست، راهنمایی یا دستور می‌توانید از فعل امری (`Imperativ`) استفاده کنید. شکل فعل به این بستگی دارد که با یک نفر، چند نفر یا به‌شیوهٔ محترمانه حرف می‌زنید."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "درخواست دوستانه از یک نفر: `Komm bitte rein.` (لطفاً بیا داخل.)"
+            },
+            {
+              "kind": "li",
+              "text": "درخواست از چند نفر که با آن‌ها خودمانی هستید: `Kommt bitte rein.` (لطفاً بیایید داخل.)"
+            },
+            {
+              "kind": "li",
+              "text": "درخواست محترمانه: `Kommen Sie bitte rein.` (لطفاً بفرمایید داخل.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "du → Komm! / Warte!   ·   ihr → Kommt! / Wartet!",
+            "Sie → Kommen Sie! / Warten Sie!",
+            "sein → Sei ruhig! / Seid ruhig! / Seien Sie ruhig!"
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "در حالت دوستانه معمولاً `du` و `ihr` را حذف می‌کنیم. در خطاب محترمانه `Sie` بعد از فعل می‌آید. در شکل مفردِ دوستانه، بعضی فعل‌ها مثل `warten` به `-e` نیاز دارند. برای برخی فعل‌ها هم دو شکل رایج است، مثل `komm` و `komme`."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Warte bitte hier.",
+              "fa": "لطفاً اینجا منتظر بمان.",
+              "highlights": [
+                [
+                  0,
+                  5
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Nimm bitte den Bus.",
+              "fa": "لطفاً با اتوبوس برو.",
+              "highlights": [
+                [
+                  0,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Hört bitte zu.",
+              "fa": "لطفاً گوش بدهید.",
+              "highlights": [
+                [
+                  0,
+                  4
+                ],
+                [
+                  11,
+                  13
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "Warten Sie bitte draußen.",
+              "fa": "لطفاً بیرون منتظر بمانید.",
+              "highlights": [
+                [
+                  0,
+                  10
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Ruf mich morgen an.",
+              "fa": "فردا به من زنگ بزن.",
+              "highlights": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  16,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Seid bitte leise.",
+              "fa": "لطفاً ساکت باشید.",
+              "highlights": [
+                [
+                  0,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Nehm bitte Platz.",
+          "right": "Nimm bitte Platz.",
+          "why": "امر مفردِ دوستانهٔ `nehmen` (گرفتن) `nimm` است. معنی جمله «لطفاً بنشین» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی هم معمولاً فاعل را در دستور نمی‌گوییم، مثل «بیا». در آلمانی هنگام خطاب محترمانه `Sie` می‌آید: `Kommen Sie bitte.` (لطفاً بیایید.)"
+            },
+            {
+              "kind": "li",
+              "text": "در امر مفرد، تغییر `e → i/ie` در فعل‌هایی مثل `nimm` (بگیر) و `lies` (بخوان) می‌ماند. تغییر `a → ä` در نمونه‌ای مانند `Fahr langsam.` (آهسته بران.) نمی‌آید."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satzbau-verb-zweite-stelle",
+      "group": "structures",
+      "level": "A1",
+      "titleDe": "Aussagesatz: Verb auf Position 2",
+      "titleFa": "جای دوم فعل در جملهٔ خبری",
+      "aliasesDe": [
+        "Aussagesatz",
+        "Verbzweitstellung",
+        "V2",
+        "Satzbau"
+      ],
+      "aliasesFa": [
+        "جای فعل",
+        "فعل در جای دوم",
+        "جملهٔ خبری"
+      ],
+      "related": [
+        "praesens-regelmaessig",
+        "trennbare-verben",
+        "ja-nein-fragen",
+        "w-fragen"
+      ],
+      "blocks": [
+        {
+          "type": "summary",
+          "markdown": [
+            {
+              "kind": "p",
+              "text": "در جملهٔ خبریِ اصلی (`Aussagesatz`) فعل صرف‌شده در جای دوم می‌آید (`Verbzweitstellung`). جای اول می‌تواند فاعل یا عبارت دیگری، مثلاً زمان، باشد."
+            }
+          ]
+        },
+        {
+          "type": "usage",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "با فاعل در آغاز: `Wir kochen heute.` (امروز آشپزی می‌کنیم.)"
+            },
+            {
+              "kind": "li",
+              "text": "با زمان در آغاز: `Heute kochen wir.` (امروز آشپزی می‌کنیم.)"
+            },
+            {
+              "kind": "li",
+              "text": "یک عبارت چندکلمه‌ای هم یک جایگاه است: `Am Montag kochen wir.` (دوشنبه آشپزی می‌کنیم.)"
+            }
+          ]
+        },
+        {
+          "type": "structure",
+          "patterns": [
+            "Subjekt | finites Verb | Rest",
+            "Zeitangabe | finites Verb | Subjekt | Rest",
+            "Am Montag | kaufe | ich | ein."
+          ],
+          "text": [
+            {
+              "kind": "p",
+              "text": "وقتی زمان یا مکان را جلو می‌آورید، در جمله‌های سادهٔ این درس فاعل بعد از فعل می‌آید. اگر فعل جداشدنی یا همراه مصدر باشد، فقط بخش صرف‌شده در جای دوم است."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "id": "ex1",
+              "de": "Mia arbeitet heute.",
+              "fa": "میا امروز کار می‌کند.",
+              "highlights": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  4,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "ex2",
+              "de": "Heute arbeitet Mia.",
+              "fa": "میا امروز کار می‌کند.",
+              "highlights": [
+                [
+                  0,
+                  5
+                ],
+                [
+                  6,
+                  14
+                ]
+              ]
+            },
+            {
+              "id": "ex3",
+              "de": "Am Montag trinke ich Tee.",
+              "fa": "دوشنبه چای می‌نوشم.",
+              "highlights": [
+                [
+                  0,
+                  9
+                ],
+                [
+                  10,
+                  16
+                ]
+              ]
+            },
+            {
+              "id": "ex4",
+              "de": "In der Küche steht ein Tisch.",
+              "fa": "در آشپزخانه یک میز هست.",
+              "highlights": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  13,
+                  18
+                ]
+              ]
+            },
+            {
+              "id": "ex5",
+              "de": "Morgen kaufe ich ein.",
+              "fa": "فردا خرید می‌کنم.",
+              "highlights": [
+                [
+                  0,
+                  6
+                ],
+                [
+                  7,
+                  12
+                ]
+              ]
+            },
+            {
+              "id": "ex6",
+              "de": "Nach dem Kurs kann ich bleiben.",
+              "fa": "بعد از کلاس می‌توانم بمانم.",
+              "highlights": [
+                [
+                  0,
+                  13
+                ],
+                [
+                  14,
+                  18
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "mistake",
+          "wrong": "Morgen ich arbeite zu Hause.",
+          "right": "Morgen arbeite ich zu Hause.",
+          "why": "`Morgen` جای اول را گرفته است. بعد از آن `arbeite` و سپس `ich` می‌آید. معنی جمله «فردا در خانه کار می‌کنم» است."
+        },
+        {
+          "type": "more",
+          "markdown": [
+            {
+              "kind": "li",
+              "text": "در فارسی معمولاً می‌گوییم «امروز مینا در خانه کار می‌کند» و فعل نزدیک پایان می‌آید. در آلمانی می‌گوییم `Heute arbeitet Mina zu Hause.` (امروز مینا در خانه کار می‌کند.)"
+            },
+            {
+              "kind": "li",
+              "text": "الگوی جای دوم مخصوص جملهٔ خبریِ اصلی است. در سؤال بله‌ـ‌خیر مثل `Arbeitet Mina heute?` (مینا امروز کار می‌کند؟)، فعل در جای اول می‌آید."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

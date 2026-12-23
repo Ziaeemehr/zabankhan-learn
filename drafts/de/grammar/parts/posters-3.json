@@ -1,0 +1,876 @@
+[
+  {
+    "id": "konjunktiv-zwei-irreal",
+    "level": "B1",
+    "titleDe": "Konjunktiv II: irreale Bedingungen",
+    "titleFa": "شرط فرضی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "شرط و نتیجه",
+          "parts": [
+            {
+              "t": "Wenn ich Zeit hätte,",
+              "r": "d",
+              "w": 10
+            },
+            {
+              "t": "würde",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "ich kommen.",
+              "r": "n",
+              "w": 7
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{d|Wenn … hätte}, {b|würde} … kommen.",
+    "examples": [
+      {
+        "de": "Wenn ich mehr Zeit {d|hätte}, {b|würde} ich öfter {b|kochen}.",
+        "fa": "اگر وقت بیشتری داشتم، بیشتر اوقات آشپزی می‌کردم."
+      },
+      {
+        "de": "Wenn der Bus pünktlich {d|wäre}, {b|kämen} wir früher an.",
+        "fa": "اگر اتوبوس سر وقت بود، زودتر می‌رسیدیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در این مثال‌ها فعلِ شرط و فعلِ نتیجه هر دو به شکل فرضی آمده‌اند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verben-mit-praepositionen",
+    "level": "B1",
+    "titleDe": "Verben mit Präpositionen",
+    "titleFa": "فعل و حرف اضافهٔ همراه آن",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "warten",
+          "f": "auf + Akk.",
+          "r": "a"
+        },
+        {
+          "p": "teilnehmen",
+          "f": "an + Dat.",
+          "r": "b"
+        },
+        {
+          "p": "sich interessieren",
+          "f": "für + Akk.",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Verb + {a|Präposition} + Kasus",
+    "examples": [
+      {
+        "de": "Wir {a|warten} {a|auf den Bus}.",
+        "fa": "منتظر اتوبوس هستیم."
+      },
+      {
+        "de": "Mina {b|nimmt} {b|an einem Kurs} {b|teil}.",
+        "fa": "مینا در یک دوره شرکت می‌کند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "فعل، حرف اضافه و حالت اسم را با هم یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "da-wo-woerter",
+    "level": "B1",
+    "titleDe": "darauf, worauf: Pronominaladverbien",
+    "titleFa": "واژه‌های اشاره و پرسش با حرف اضافه",
+    "diagram": {
+      "type": "tree",
+      "q": "Worauf? / Auf wen?",
+      "branches": [
+        {
+          "cond": "چیز یا موضوع",
+          "ans": "worauf / darauf",
+          "r": "a"
+        },
+        {
+          "cond": "شخص",
+          "ans": "auf wen / auf ihn",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|wo(r)- / da(r)-} + Präposition",
+    "examples": [
+      {
+        "de": "{a|Worauf} wartest du?",
+        "fa": "منتظر چه چیزی هستی؟"
+      },
+      {
+        "de": "Der Termin steht fest. Ich freue mich {a|darauf}.",
+        "fa": "وقت قرار مشخص شده. مشتاقم که آن روز برسد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پیش از `auf` و `über` در این ترکیب‌ها `r` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "werden-funktionen",
+    "level": "B1",
+    "titleDe": "werden: drei Funktionen",
+    "titleFa": "سه کاربرد فعل `werden`",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "Veränderung",
+          "f": "wird kalt",
+          "r": "a"
+        },
+        {
+          "p": "Futur I",
+          "f": "wird kommen",
+          "r": "c"
+        },
+        {
+          "p": "Passiv",
+          "f": "wird abgeholt",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "werden + {a|Adjektiv / Nomen} / {c|Infinitiv} / {b|Partizip II}",
+    "examples": [
+      {
+        "de": "Es {a|wird dunkel}.",
+        "fa": "هوا دارد تاریک می‌شود."
+      },
+      {
+        "de": "Die Tür {b|wird geöffnet}.",
+        "fa": "در دارد باز می‌شود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "واژهٔ همراه `werden` به تشخیص کاربردش کمک می‌کند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "infinitiv-mit-zu",
+    "level": "B1",
+    "titleDe": "Infinitiv mit und ohne zu",
+    "titleFa": "شکل سادهٔ فعل با و بدون `zu`",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "versuchen zu lesen",
+          "fa": "با `zu`",
+          "r": "a"
+        },
+        {
+          "head": "können lesen",
+          "fa": "بدون `zu`",
+          "r": "b"
+        }
+      ],
+      "mid": "↔"
+    },
+    "formula": "lesen → {a|zu lesen} · aufstehen → {a|aufzustehen}",
+    "examples": [
+      {
+        "de": "Ich versuche, früher {a|aufzustehen}.",
+        "fa": "سعی می‌کنم زودتر از تخت بلند شوم."
+      },
+      {
+        "de": "Wir {b|müssen} heute {b|arbeiten}.",
+        "fa": "باید امروز کار کنیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در فعل جداشدنی، `zu` بعد از پیشوند می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "um-zu-damit",
+    "level": "B1",
+    "titleDe": "um … zu und damit",
+    "titleFa": "بیان هدف با `um … zu` و `damit`",
+    "diagram": {
+      "type": "tree",
+      "q": "Wer handelt in den beiden Satzteilen?",
+      "branches": [
+        {
+          "cond": "همان فاعل",
+          "ans": "um … zu",
+          "r": "a"
+        },
+        {
+          "cond": "فاعل دیگر",
+          "ans": "damit",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|um} … {a|zu} + Infinitiv / {b|damit} + Nebensatz",
+    "examples": [
+      {
+        "de": "Ich gehe früh ins Bett, {a|um} morgen fit {a|zu sein}.",
+        "fa": "زود به رختخواب می‌روم تا فردا سرحال باشم."
+      },
+      {
+        "de": "Ich mache die Tür leise zu, {b|damit} das Baby {b|weiterschläft}.",
+        "fa": "در را بی‌سروصدا می‌بندم تا بچه بیدار نشود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با فاعل یکسان، ساخت `damit` هم ممکن است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "brauchen-lassen",
+    "level": "B1",
+    "titleDe": "lassen und nicht brauchen zu",
+    "titleFa": "سپردن کار، اجازه دادن و لازم نبودن",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "lassen + Infinitiv",
+          "fa": "سپردن کار یا اجازه دادن",
+          "r": "a"
+        },
+        {
+          "head": "nicht brauchen + zu",
+          "fa": "لازم نبودن",
+          "r": "b"
+        }
+      ],
+      "mid": "↔"
+    },
+    "formula": "reparieren lassen / nicht zu kommen brauchen",
+    "examples": [
+      {
+        "de": "Ich {a|lasse} mein Fahrrad {a|reparieren}.",
+        "fa": "دوچرخه‌ام را می‌دهم تعمیرش کنند."
+      },
+      {
+        "de": "Du {b|brauchst} morgen {b|nicht zu kommen}.",
+        "fa": "لازم نیست فردا بیایی."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در نوشتار معیار با `nicht brauchen`، بخش `zu` را بیاورید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "relativsaetze",
+    "level": "B1",
+    "titleDe": "Relativsätze: der, die, das",
+    "titleFa": "جملهٔ وصفی با `der`، `die` و `das`",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Nom. Mask.",
+          "f": "der",
+          "r": "a"
+        },
+        {
+          "p": "Nom. Fem.",
+          "f": "die",
+          "r": "d"
+        },
+        {
+          "p": "Nom. Neutr.",
+          "f": "das",
+          "r": "c"
+        },
+        {
+          "p": "Nom. Plural",
+          "f": "die",
+          "r": "b"
+        },
+        {
+          "p": "Akk. Mask.",
+          "f": "den",
+          "r": "a"
+        },
+        {
+          "p": "Akk. Fem.",
+          "f": "die",
+          "r": "d"
+        },
+        {
+          "p": "Akk. Neutr.",
+          "f": "das",
+          "r": "c"
+        },
+        {
+          "p": "Akk. Plural",
+          "f": "die",
+          "r": "b"
+        },
+        {
+          "p": "Dat. Mask.",
+          "f": "dem",
+          "r": "a"
+        },
+        {
+          "p": "Dat. Fem.",
+          "f": "der",
+          "r": "d"
+        },
+        {
+          "p": "Dat. Neutr.",
+          "f": "dem",
+          "r": "c"
+        },
+        {
+          "p": "Dat. Plural",
+          "f": "denen",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Nominativ → Akkusativ → Dativ",
+    "examples": [
+      {
+        "de": "Der Mann, {a|der dort wartet}, ist mein Nachbar.",
+        "fa": "مردی که آنجا منتظر است، همسایهٔ من است."
+      },
+      {
+        "de": "Die Jacke, {d|die du suchst}, liegt hier.",
+        "fa": "کاپشنی که دنبالش می‌گردی، اینجاست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل ضمیر به جنس، شمار و نقشش در جملهٔ وصفی بستگی دارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "relativsaetze-praeposition",
+    "level": "B1",
+    "titleDe": "Relativsätze mit Präposition, wo und was",
+    "titleFa": "جملهٔ وصفی با حرف اضافه، `wo` و `was`",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "mit + Kollege",
+          "f": "mit dem",
+          "r": "a"
+        },
+        {
+          "p": "dort",
+          "f": "wo",
+          "r": "b"
+        },
+        {
+          "p": "alles / nichts",
+          "f": "was",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Präposition + Pronomen} / {b|wo} / {c|was}",
+    "examples": [
+      {
+        "de": "Das ist der Kollege, {a|mit dem} ich arbeite.",
+        "fa": "این همان همکاری است که با او کار می‌کنم."
+      },
+      {
+        "de": "Dort, {b|wo} die Straße endet, beginnt der Wald.",
+        "fa": "آنجا که خیابان به پایان می‌رسد، جنگل شروع می‌شود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "حرف اضافه پیش از ضمیر می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "obwohl-waehrend",
+    "level": "B1",
+    "titleDe": "obwohl und während",
+    "titleFa": "بیان خلاف انتظار یا تقابل با `obwohl` و `während`",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "obwohl",
+          "fa": "خلاف انتظار",
+          "r": "d"
+        },
+        {
+          "head": "während",
+          "fa": "هم‌زمانی یا تقابل",
+          "r": "a"
+        }
+      ],
+      "mid": "↔"
+    },
+    "formula": "{d|obwohl} / {a|während} + … + finites Verb",
+    "examples": [
+      {
+        "de": "{d|Obwohl} es {d|regnet}, gehen wir spazieren.",
+        "fa": "با اینکه باران می‌بارد، برای قدم‌زدن بیرون می‌رویم."
+      },
+      {
+        "de": "{a|Während} ich {a|koche}, deckt Tom den Tisch.",
+        "fa": "وقتی من آشپزی می‌کنم، تام میز را می‌چیند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اگر جملهٔ وابسته اول بیاید، پس از ویرگول فعل جملهٔ اصلی می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "temporale-nebensaetze",
+    "level": "B1",
+    "titleDe": "bevor, nachdem, seitdem, bis",
+    "titleFa": "جمله‌های زمانی با «پیش از»، «پس از»، «از وقتی که» و «تا»",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "label": "nachdem",
+          "fa": "رویداد اول",
+          "r": "a",
+          "w": 1
+        },
+        {
+          "k": "point",
+          "label": "dann",
+          "fa": "رویداد بعدی",
+          "r": "b",
+          "w": 1
+        }
+      ]
+    },
+    "formula": "{a|Nachdem} wir gegessen hatten, {b|gingen} wir.",
+    "examples": [
+      {
+        "de": "{b|Bevor} du {b|gehst}, ruf mich bitte an.",
+        "fa": "قبل از رفتن لطفاً به من زنگ بزن."
+      },
+      {
+        "de": "{a|Nachdem} wir {a|gegessen hatten}, gingen wir nach Hause.",
+        "fa": "بعد از اینکه غذا خوردیم، به خانه رفتیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای «از وقتی که» از `seitdem` و برای نشان دادن پایان از `bis` استفاده کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "zweiteilige-konnektoren",
+    "level": "B1",
+    "titleDe": "Zweiteilige Konnektoren",
+    "titleFa": "پیوندهای دوتکه",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "Auswahl",
+          "f": "entweder … oder",
+          "r": "a"
+        },
+        {
+          "p": "Verneinung",
+          "f": "weder … noch",
+          "r": "d"
+        },
+        {
+          "p": "beides",
+          "f": "sowohl … als auch",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|entweder} A {a|oder} B · {d|weder} A {d|noch} B",
+    "examples": [
+      {
+        "de": "Wir fahren {a|entweder} heute {a|oder} morgen.",
+        "fa": "یا امروز می‌رویم یا فردا."
+      },
+      {
+        "de": "Sie mag {d|weder} Tee {d|noch} Kaffee.",
+        "fa": "نه چای دوست دارد و نه قهوه."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "هر نیمهٔ پیوند را کنار بخش مربوط به خودش بیاورید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "je-desto",
+    "level": "B1",
+    "titleDe": "je … desto",
+    "titleFa": "«هرچه …، …تر» با `je … desto`",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "بخش اول",
+          "parts": [
+            {
+              "t": "Je länger",
+              "r": "a",
+              "w": 5
+            },
+            {
+              "t": "wir warten,",
+              "r": "n",
+              "w": 7
+            }
+          ]
+        },
+        {
+          "label": "بخش دوم",
+          "parts": [
+            {
+              "t": "desto später",
+              "r": "b",
+              "w": 7
+            },
+            {
+              "t": "kommen",
+              "r": "b",
+              "w": 5
+            },
+            {
+              "t": "wir an.",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Je} + Komparativ …, {b|desto} + Komparativ …",
+    "examples": [
+      {
+        "de": "{a|Je mehr} du übst, {b|desto sicherer} sprichst du.",
+        "fa": "هرچه بیشتر تمرین کنی، با اطمینان بیشتری حرف می‌زنی."
+      },
+      {
+        "de": "{a|Je länger} wir warten, {b|desto weniger Zeit} haben wir.",
+        "fa": "هرچه بیشتر صبر کنیم، وقت کمتری داریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل مقایسه‌ای در هر دو بخش می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "satzklammer-tekamolo",
+    "level": "B1",
+    "titleDe": "Satzklammer und Angaben im Mittelfeld",
+    "titleFa": "قاب فعل و جای عبارت‌های میانی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "عبارت‌های میانی در قاب فعل",
+          "parts": [
+            {
+              "t": "sind",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "gestern",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "wegen des|Regens",
+              "r": "b",
+              "w": 6
+            },
+            {
+              "t": "mit dem|Bus",
+              "r": "b",
+              "w": 5
+            },
+            {
+              "t": "nach|Hause",
+              "r": "b",
+              "w": 4
+            },
+            {
+              "t": "gefahren",
+              "r": "a",
+              "w": 5
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Verbteil 1 → Zeit → Grund → Art und Weise → Ort → Verbteil 2",
+    "examples": [
+      {
+        "de": "Mara {a|muss} {b|heute} {b|länger} {b|im Büro} {a|bleiben}.",
+        "fa": "مارا امروز باید مدت بیشتری در محل کارش بماند."
+      },
+      {
+        "de": "Am Montag {a|fängt} der Kurs um acht Uhr {a|an}.",
+        "fa": "دوشنبه کلاس ساعت هشت شروع می‌شود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این ترتیب رایج است و با تأکید جمله می‌تواند عوض شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "genitiv",
+    "level": "B1",
+    "titleDe": "Genitiv und wegen, trotz",
+    "titleFa": "حالت اضافی و کاربرد `wegen` و `trotz`",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Mask.",
+          "f": "des Mannes",
+          "r": "a"
+        },
+        {
+          "p": "Fem.",
+          "f": "der Frau",
+          "r": "d"
+        },
+        {
+          "p": "Neutr.",
+          "f": "des Kindes",
+          "r": "c"
+        },
+        {
+          "p": "Plural",
+          "f": "der Kinder",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Nomen + Genitiv / {n|wegen} oder {n|trotz} + Genitiv",
+    "examples": [
+      {
+        "de": "Das Fahrrad {a|des Mannes} steht vor der Tür.",
+        "fa": "دوچرخهٔ مرد جلوی در است."
+      },
+      {
+        "de": "Ich habe die Nummer {d|der Ärztin}.",
+        "fa": "شمارهٔ پزشک را دارم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در مفردِ مذکر و خنثی، اسم در حالت اضافی معمولاً پایانهٔ `-s` یا `-es` می‌گیرد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "n-deklination",
+    "level": "B1",
+    "titleDe": "n-Deklination",
+    "titleFa": "اسم‌های مذکر با پایان `-n` یا `-en`",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Nom.",
+          "f": "der Student",
+          "r": "a"
+        },
+        {
+          "p": "Akk.",
+          "f": "den Studenten",
+          "r": "a"
+        },
+        {
+          "p": "Dat.",
+          "f": "dem Studenten",
+          "r": "a"
+        },
+        {
+          "p": "Gen.",
+          "f": "des Studenten",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "{a|der Student} → {a|den / dem / des Studenten}",
+    "examples": [
+      {
+        "de": "Ich sehe {a|den Studenten} jeden Morgen.",
+        "fa": "هر صبح آن دانشجو را می‌بینم."
+      },
+      {
+        "de": "Sie spricht mit {a|einem Kollegen}.",
+        "fa": "با یکی از همکاران صحبت می‌کند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این الگو برای بعضی اسم‌های مذکر است. نگاه کنید که خود اسم هم تغییر می‌کند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "adjektivendungen-ohne-artikel",
+    "level": "B1",
+    "titleDe": "Adjektive ohne Artikel",
+    "titleFa": "پایان صفت بدون حرف تعریف",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Mask.",
+          "f": "kalter Wind",
+          "r": "a"
+        },
+        {
+          "p": "Fem.",
+          "f": "frische Milch",
+          "r": "d"
+        },
+        {
+          "p": "Neutr.",
+          "f": "kaltes Wasser",
+          "r": "c"
+        },
+        {
+          "p": "Plural",
+          "f": "kleine Kinder",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Nominativ: {a|-er} / {d|-e} / {c|-es} / {b|-e}",
+    "examples": [
+      {
+        "de": "{a|Kalter} Wind kommt vom Meer.",
+        "fa": "باد سردی از سمت دریا می‌وزد."
+      },
+      {
+        "de": "{d|Frische} Milch steht im Kühlschrank.",
+        "fa": "شیر تازه در یخچال است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پایان صفت را با جنس، شمار و حالت اسم هماهنگ کنید."
+        }
+      ]
+    }
+  }
+]

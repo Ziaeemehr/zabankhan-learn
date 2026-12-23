@@ -1,0 +1,999 @@
+[
+  {
+    "id": "reflexive-verben",
+    "level": "A2",
+    "titleDe": "Reflexive Verben",
+    "titleFa": "فعل‌های بازتابی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "mich",
+          "r": "a"
+        },
+        {
+          "p": "du",
+          "f": "dich",
+          "r": "a"
+        },
+        {
+          "p": "er / sie / es",
+          "f": "sich",
+          "r": "a"
+        },
+        {
+          "p": "wir",
+          "f": "uns",
+          "r": "b"
+        },
+        {
+          "p": "ihr",
+          "f": "euch",
+          "r": "b"
+        },
+        {
+          "p": "sie (Pl.) / Sie",
+          "f": "sich",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Subjekt + Verb + {a|Reflexivpronomen}",
+    "examples": [
+      {
+        "de": "Ich beeile {a|mich}.",
+        "fa": "عجله می‌کنم."
+      },
+      {
+        "de": "Setzt ihr {b|euch} hierhin?",
+        "fa": "اینجا می‌نشینید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این جدول شکل‌های مفعول مستقیم را نشان می‌دهد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "adjektivendungen-bestimmt",
+    "level": "A2",
+    "titleDe": "Adjektive nach der, die, das",
+    "titleFa": "پایان صفت بعد از حرف تعریف معیّن",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Mask. · Nom.",
+          "f": "der alte",
+          "r": "a"
+        },
+        {
+          "p": "Fem. · Nom.",
+          "f": "die alte",
+          "r": "d"
+        },
+        {
+          "p": "Neutr. · Nom.",
+          "f": "das alte",
+          "r": "c"
+        },
+        {
+          "p": "Plural · Nom.",
+          "f": "die alten",
+          "r": "b"
+        },
+        {
+          "p": "Mask. · Akk.",
+          "f": "den alten",
+          "r": "a"
+        },
+        {
+          "p": "Fem. · Akk.",
+          "f": "die alte",
+          "r": "d"
+        },
+        {
+          "p": "Neutr. · Akk.",
+          "f": "das alte",
+          "r": "c"
+        },
+        {
+          "p": "Plural · Akk.",
+          "f": "die alten",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Artikel + Adjektiv mit -e / -en + Nomen",
+    "examples": [
+      {
+        "de": "{a|Der alte Bus} kommt gleich.",
+        "fa": "اتوبوس قدیمی تا چند لحظهٔ دیگر می‌رسد."
+      },
+      {
+        "de": "Ich nehme {c|das kleine Glas}.",
+        "fa": "لیوان کوچک را برمی‌دارم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در حالت مفعولی غیرمستقیم، صفت همیشه در این الگو پایان `-en` می‌گیرد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "adjektivendungen-unbestimmt",
+    "level": "A2",
+    "titleDe": "Adjektive nach ein, kein, mein",
+    "titleFa": "پایان صفت بعد از واژه‌هایی مثل `ein`، `kein` و `mein`",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Mask. · Nom.",
+          "f": "ein guter",
+          "r": "a"
+        },
+        {
+          "p": "Fem. · Nom.",
+          "f": "eine gute",
+          "r": "d"
+        },
+        {
+          "p": "Neutr. · Nom.",
+          "f": "ein gutes",
+          "r": "c"
+        },
+        {
+          "p": "Plural · Nom.",
+          "f": "meine guten",
+          "r": "b"
+        },
+        {
+          "p": "Mask. · Akk.",
+          "f": "einen guten",
+          "r": "a"
+        },
+        {
+          "p": "Fem. · Akk.",
+          "f": "eine gute",
+          "r": "d"
+        },
+        {
+          "p": "Neutr. · Akk.",
+          "f": "ein gutes",
+          "r": "c"
+        },
+        {
+          "p": "Plural · Akk.",
+          "f": "meine guten",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "ein / kein / mein + Adjektiv + Nomen",
+    "examples": [
+      {
+        "de": "{a|Ein alter Freund} kommt heute.",
+        "fa": "یک دوست قدیمی امروز می‌آید."
+      },
+      {
+        "de": "Ich suche {d|eine ruhige Wohnung}.",
+        "fa": "دنبال یک خانهٔ آرام می‌گردم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در حالت مفعولی غیرمستقیم، پایان صفت در این الگو `-en` است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "komparativ-superlativ",
+    "level": "A2",
+    "titleDe": "Komparativ und Superlativ",
+    "titleFa": "صفت تفضیلی و عالی",
+    "diagram": {
+      "type": "scale",
+      "steps": [
+        {
+          "t": "schnell",
+          "fa": "سریع",
+          "r": "n"
+        },
+        {
+          "t": "schneller",
+          "fa": "سریع‌تر",
+          "r": "a"
+        },
+        {
+          "t": "am schnellsten",
+          "fa": "از همه سریع‌تر",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "schnell → {a|schneller} → {c|am schnellsten}",
+    "examples": [
+      {
+        "de": "Heute ist es {a|wärmer}.",
+        "fa": "امروز هوا گرم‌تر است."
+      },
+      {
+        "de": "Hier ist es {c|am lautesten}.",
+        "fa": "اینجا از همه‌جا پرصداتر است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل ویژهٔ `gut` را یاد بگیرید. `gut → besser → am besten`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vergleiche-als-wie",
+    "level": "A2",
+    "titleDe": "Vergleiche mit als und wie",
+    "titleFa": "مقایسه با «از» و «به‌اندازهٔ»",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "als",
+          "ex": "schneller als",
+          "fa": "سریع‌تر از",
+          "r": "a"
+        },
+        {
+          "head": "wie",
+          "ex": "so schnell wie",
+          "fa": "به‌اندازهٔ … سریع",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Komparativ + als} · {c|so + Grundform + wie}",
+    "examples": [
+      {
+        "de": "Der Zug ist {a|schneller als} der Bus.",
+        "fa": "قطار از اتوبوس سریع‌تر است."
+      },
+      {
+        "de": "Nora ist {c|genauso alt wie} Amir.",
+        "fa": "نورا هم‌سن امیر است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در الگوی `nicht so … wie` هم شکل پایهٔ صفت به کار می‌رود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "partizip-zwei-besonderheiten",
+    "level": "A2",
+    "titleDe": "Partizip II: trennbar, untrennbar, -ieren",
+    "titleFa": "ساخت شکل سوم فعل با پیشوند و پایان‌های خاص",
+    "diagram": {
+      "type": "tree",
+      "q": "Wie bildet man das Partizip II?",
+      "branches": [
+        {
+          "cond": "جداشدنی",
+          "ans": "aufgemacht",
+          "r": "a"
+        },
+        {
+          "cond": "جدانشدنی",
+          "ans": "besucht",
+          "r": "c"
+        },
+        {
+          "cond": "پسوندِ `-ieren`",
+          "ans": "studiert",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "{a|auf + ge + macht} · {c|besucht} · {d|studiert}",
+    "examples": [
+      {
+        "de": "Der Zug ist {a|angekommen}.",
+        "fa": "قطار رسید."
+      },
+      {
+        "de": "Er hat das Radio {d|repariert}.",
+        "fa": "او رادیو را تعمیر کرد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل‌های بی‌قاعده را با خود فعل یاد بگیرید. `verstehen → verstanden`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praeteritum-modalverben",
+    "level": "A2",
+    "titleDe": "Präteritum der Modalverben",
+    "titleFa": "گذشتهٔ سادهٔ فعل‌های وجهی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "können",
+          "f": "konnte",
+          "r": "a"
+        },
+        {
+          "p": "müssen",
+          "f": "musste",
+          "r": "a"
+        },
+        {
+          "p": "dürfen",
+          "f": "durfte",
+          "r": "a"
+        },
+        {
+          "p": "wollen",
+          "f": "wollte",
+          "r": "c"
+        },
+        {
+          "p": "sollen",
+          "f": "sollte",
+          "r": "c"
+        },
+        {
+          "p": "mögen",
+          "f": "mochte",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Subjekt + {a|Modalverb} + … + Infinitiv",
+    "examples": [
+      {
+        "de": "Ich {a|musste} gestern arbeiten.",
+        "fa": "دیروز مجبور بودم کار کنم."
+      },
+      {
+        "de": "Er {c|wollte} früh aufstehen.",
+        "fa": "می‌خواست زود از تخت بلند شود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "جدول، شکل‌های `ich` و سوم‌شخص مفرد را نشان می‌دهد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "futur-eins",
+    "level": "A2",
+    "titleDe": "Zukunft: Präsens und Futur I",
+    "titleFa": "آینده با زمان حال و ساخت آیندهٔ ساده",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Präsens",
+          "ex": "Morgen lerne ich.",
+          "fa": "فردا درس می‌خوانم.",
+          "r": "a"
+        },
+        {
+          "head": "Futur I",
+          "ex": "Ich werde lernen.",
+          "fa": "درس خواهم خواند.",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Zeitangabe + {a|Präsens} · {c|werden + Infinitiv}",
+    "examples": [
+      {
+        "de": "{a|Morgen beginnt} der Kurs um neun.",
+        "fa": "فردا کلاس ساعت نه شروع می‌شود."
+      },
+      {
+        "de": "Es {c|wird} später {c|schneien}.",
+        "fa": "بعداً برف خواهد بارید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "وقتی زمان از جمله پیداست، زمان حال برای برنامهٔ آینده رایج است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "nebensatz-weil-dass",
+    "level": "A2",
+    "titleDe": "Nebensätze mit weil und dass",
+    "titleFa": "جملهٔ وابسته با «چون» و «که»",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "جملهٔ اصلی",
+          "parts": [
+            {
+              "t": "Ich",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "bleibe",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "zu Hause,",
+              "r": "n",
+              "w": 4
+            }
+          ]
+        },
+        {
+          "label": "جملهٔ وابسته",
+          "parts": [
+            {
+              "t": "weil",
+              "r": "c",
+              "w": 2
+            },
+            {
+              "t": "ich krank",
+              "r": "n",
+              "w": 4
+            },
+            {
+              "t": "bin.",
+              "r": "a",
+              "w": 2
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{c|weil / dass} + Subjekt + … + {a|finites Verb}",
+    "examples": [
+      {
+        "de": "Ich bleibe zu Hause, {c|weil} ich krank {a|bin}.",
+        "fa": "خانه می‌مانم چون بیمارم."
+      },
+      {
+        "de": "Sie sagt, {c|dass} sie morgen {a|kommt}.",
+        "fa": "می‌گوید که فردا می‌آید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "بین دو بخش جمله ویرگول می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "nebensatz-wenn-als",
+    "level": "A2",
+    "titleDe": "wenn oder als",
+    "titleFa": "«وقتی که» در گذشته، حال و آینده",
+    "diagram": {
+      "type": "tree",
+      "q": "Wann?",
+      "branches": [
+        {
+          "cond": "یک بار یا یک دوره در گذشته",
+          "ans": "als",
+          "r": "a"
+        },
+        {
+          "cond": "تکرار، حال یا آینده",
+          "ans": "wenn",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|als} / {c|wenn} + Subjekt + … + finites Verb",
+    "examples": [
+      {
+        "de": "{a|Als} ich klein war, wohnte ich in Bonn.",
+        "fa": "وقتی بچه بودم، در بن زندگی می‌کردم."
+      },
+      {
+        "de": "{c|Wenn} ich müde bin, trinke ich Tee.",
+        "fa": "وقتی خسته‌ام، چای می‌نوشم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`wenn` برای شرط هم به کار می‌رود و می‌تواند «اگر» معنی بدهد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "indirekte-fragen",
+    "level": "A2",
+    "titleDe": "Indirekte Fragen mit ob und W-Wort",
+    "titleFa": "پرسش غیرمستقیم",
+    "diagram": {
+      "type": "tree",
+      "q": "Welche Frage?",
+      "branches": [
+        {
+          "cond": "پرسش بله‌یاخیر",
+          "ans": "ob",
+          "r": "a"
+        },
+        {
+          "cond": "با واژهٔ پرسشی",
+          "ans": "wo / wann …",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|ob} / {c|W-Wort} + … + finites Verb",
+    "examples": [
+      {
+        "de": "Ich weiß nicht, {a|ob} der Laden offen {a|ist}.",
+        "fa": "نمی‌دانم آیا مغازه باز است یا نه."
+      },
+      {
+        "de": "Weißt du, {c|wann} der Film {c|beginnt}?",
+        "fa": "می‌دانی فیلم کِی شروع می‌شود؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "قبل از بخش پرسشی ویرگول بگذارید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "deshalb-trotzdem",
+    "level": "A2",
+    "titleDe": "deshalb und trotzdem",
+    "titleFa": "بیان نتیجه و اتفاقِ خلاف انتظار",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "deshalb",
+          "ex": "Es regnet → drinnen bleiben",
+          "fa": "نتیجهٔ مورد انتظار",
+          "r": "a"
+        },
+        {
+          "head": "trotzdem",
+          "ex": "Es regnet → rausgehen",
+          "fa": "خلاف انتظار",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Deshalb} / {c|Trotzdem} + finites Verb + Subjekt",
+    "examples": [
+      {
+        "de": "Es regnet. {a|Deshalb bleiben} wir zu Hause.",
+        "fa": "باران می‌بارد. برای همین خانه می‌مانیم."
+      },
+      {
+        "de": "Es regnet. {c|Trotzdem gehen} wir raus.",
+        "fa": "باران می‌بارد. با این حال بیرون می‌رویم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "وقتی قید در آغاز جمله است، فعل صرف‌شده بعد از آن می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "konjunktiv-hoeflich",
+    "level": "A2",
+    "titleDe": "könnte, würde, hätte gern",
+    "titleFa": "درخواست و بیان خواسته به‌شکل مؤدبانه",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "Bitte",
+          "f": "Könnten Sie …?",
+          "r": "a"
+        },
+        {
+          "p": "Bitte",
+          "f": "Würdest du …?",
+          "r": "c"
+        },
+        {
+          "p": "Wunsch",
+          "f": "Ich hätte gern …",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "{a|Könnten Sie} / {c|Würdest du} + … + Infinitiv?",
+    "examples": [
+      {
+        "de": "{a|Könnten} Sie mir bitte helfen?",
+        "fa": "ممکن است لطفاً کمکم کنید؟"
+      },
+      {
+        "de": "Ich {d|hätte gern} ein Wasser.",
+        "fa": "لطفاً یک لیوان آب."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای سفارش می‌توانید بعد از `hätte gern` نام چیزی را که می‌خواهید بگویید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "sollte-ratschlag",
+    "level": "A2",
+    "titleDe": "Ratschläge mit sollte",
+    "titleFa": "پیشنهاد و توصیه با «بهتر است»",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "توصیه",
+          "parts": [
+            {
+              "t": "Du",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "solltest",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "mehr Wasser",
+              "r": "n",
+              "w": 4
+            },
+            {
+              "t": "trinken.",
+              "r": "c",
+              "w": 3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Subjekt + {a|sollte / solltest / …} + … + {c|Infinitiv}",
+    "examples": [
+      {
+        "de": "Du {a|solltest} mehr Wasser {c|trinken}.",
+        "fa": "بهتر است آب بیشتری بنوشی."
+      },
+      {
+        "de": "Wir {a|sollten} früher {c|losgehen}.",
+        "fa": "بهتر است زودتر راه بیفتیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در بافت توصیه، `sollte` اغلب یعنی «بهتر است»."
+        }
+      ]
+    }
+  },
+  {
+    "id": "welcher-dieser",
+    "level": "A2",
+    "titleDe": "welcher und dieser",
+    "titleFa": "پرسیدن «کدام» و اشاره با «این»",
+    "diagram": {
+      "type": "grid",
+      "cols": 4,
+      "cells": [
+        {
+          "p": "Mask.",
+          "f": "welcher",
+          "r": "a"
+        },
+        {
+          "p": "Fem.",
+          "f": "welche",
+          "r": "d"
+        },
+        {
+          "p": "Neutr.",
+          "f": "welches",
+          "r": "c"
+        },
+        {
+          "p": "Plural",
+          "f": "welche",
+          "r": "b"
+        },
+        {
+          "p": "Mask.",
+          "f": "dieser",
+          "r": "a"
+        },
+        {
+          "p": "Fem.",
+          "f": "diese",
+          "r": "d"
+        },
+        {
+          "p": "Neutr.",
+          "f": "dieses",
+          "r": "c"
+        },
+        {
+          "p": "Plural",
+          "f": "diese",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "welcher …? → dieser …",
+    "examples": [
+      {
+        "de": "{a|Welcher Bus} fährt zum Bahnhof?",
+        "fa": "کدام اتوبوس به ایستگاه قطار می‌رود؟"
+      },
+      {
+        "de": "{c|Dieses Buch} gehört mir.",
+        "fa": "این کتاب مال من است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "جدول شکل فاعلی را نشان می‌دهد. در مفعول مستقیم مذکر، `welchen` و `diesen` می‌آیند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praeteritum",
+    "level": "B1",
+    "titleDe": "Präteritum",
+    "titleFa": "گذشتهٔ ساده",
+    "diagram": {
+      "type": "split",
+      "panels": [
+        {
+          "head": "regelmäßig",
+          "ex": "machen → machte",
+          "fa": "با پایانِ گذشته",
+          "r": "a"
+        },
+        {
+          "head": "unregelmäßig",
+          "ex": "gehen → ging",
+          "fa": "با تغییر پایه",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|machen → machte} · {c|gehen → ging}",
+    "examples": [
+      {
+        "de": "Oma {a|erzählte} uns eine Geschichte.",
+        "fa": "مادربزرگ برایمان قصه‌ای تعریف کرد."
+      },
+      {
+        "de": "Nach dem Essen {c|gingen} wir nach Hause.",
+        "fa": "بعد از غذا به خانه رفتیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل‌های بی‌قاعده را با مصدر یاد بگیرید. `finden → fand`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plusquamperfekt",
+    "level": "B1",
+    "titleDe": "Plusquamperfekt",
+    "titleFa": "گذشتهٔ دور",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "label": "Filmstart",
+          "fa": "اول",
+          "r": "a",
+          "w": 1
+        },
+        {
+          "k": "point",
+          "label": "Wir kamen an",
+          "fa": "بعد",
+          "r": "c",
+          "w": 1
+        },
+        {
+          "k": "now",
+          "label": "",
+          "fa": "حالا",
+          "r": "n",
+          "w": 90
+        }
+      ]
+    },
+    "formula": "{a|hatte / war} + … + {a|Partizip II}",
+    "examples": [
+      {
+        "de": "Als wir ankamen, {a|hatte} der Film schon {a|angefangen}.",
+        "fa": "وقتی رسیدیم، فیلم شروع شده بود."
+      },
+      {
+        "de": "Der Zug {a|war} schon {a|abgefahren}.",
+        "fa": "قطار تا آن موقع حرکت کرده بود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "همان فعل کمکیِ گذشتهٔ نقلی را در شکلِ گذشتهٔ ساده به کار ببرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "passiv",
+    "level": "B1",
+    "titleDe": "Passiv im Präsens und Präteritum",
+    "titleFa": "مجهول در حال و گذشتهٔ ساده",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "حال",
+          "parts": [
+            {
+              "t": "Die Tür",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "wird",
+              "r": "a",
+              "w": 2
+            },
+            {
+              "t": "heute",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "geöffnet.",
+              "r": "c",
+              "w": 3
+            }
+          ]
+        },
+        {
+          "label": "گذشتهٔ ساده",
+          "parts": [
+            {
+              "t": "Die Tür",
+              "r": "n",
+              "w": 3
+            },
+            {
+              "t": "wurde",
+              "r": "a",
+              "w": 2
+            },
+            {
+              "t": "gestern",
+              "r": "n",
+              "w": 2
+            },
+            {
+              "t": "geöffnet.",
+              "r": "c",
+              "w": 3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|wird / wurde} + … + {c|Partizip II}",
+    "examples": [
+      {
+        "de": "Die Tür {a|wird} {c|geöffnet}.",
+        "fa": "در را باز می‌کنند."
+      },
+      {
+        "de": "Das Paket {a|wurde} gestern {c|geliefert}.",
+        "fa": "بسته را دیروز تحویل دادند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در زمان حال جمع `werden` و در گذشتهٔ سادهٔ جمع `wurden` می‌آید."
+        }
+      ]
+    }
+  }
+]

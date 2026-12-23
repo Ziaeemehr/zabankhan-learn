@@ -1,0 +1,971 @@
+[
+  {
+    "id": "alphabet-aussprache",
+    "level": "A1",
+    "titleDe": "Alphabet und Aussprache",
+    "titleFa": "الفبا و تلفظ",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "ei",
+          "fa": "صدایی شبیه «آی»",
+          "r": "a"
+        },
+        {
+          "head": "ie",
+          "fa": "معمولاً «ای» کشیده",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|ei}: mein   ·   {c|ie}: sieben",
+    "examples": [
+      {
+        "de": "Das ist m{a|ei}n Rad.",
+        "fa": "این دوچرخهٔ من است."
+      },
+      {
+        "de": "Ich bin s{c|ie}ben.",
+        "fa": "هفت سالم است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ترکیب حروف را با هم بخوانید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "zahlen",
+    "level": "A1",
+    "titleDe": "Zahlen",
+    "titleFa": "اعداد",
+    "diagram": {
+      "type": "strip",
+      "parts": [
+        {
+          "t": "zwei",
+          "fa": "یکان",
+          "r": "a"
+        },
+        {
+          "t": "und",
+          "fa": "واوِ ربط",
+          "r": "n"
+        },
+        {
+          "t": "dreißig",
+          "fa": "دهگان",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "32 = {a|zwei}und{c|dreißig}",
+    "examples": [
+      {
+        "de": "Wir brauchen {a|zwölf} Eier.",
+        "fa": "دوازده تخم‌مرغ لازم داریم."
+      },
+      {
+        "de": "Das kostet {a|zwei}und{c|dreißig} Euro.",
+        "fa": "این سی‌ودو یورو قیمت دارد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در عددهای دورقمیِ غیردَه‌تایی از ۲۱ به بالا، یکان قبل از دهگان می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "uhrzeit-datum",
+    "level": "A1",
+    "titleDe": "Uhrzeit und Datum",
+    "titleFa": "ساعت و تاریخ",
+    "diagram": {
+      "type": "timeline",
+      "track": "n",
+      "items": [
+        {
+          "label": "5:00",
+          "fa": "پنج",
+          "r": "a",
+          "k": "point"
+        },
+        {
+          "label": "5:30",
+          "fa": "پنج‌ونیم",
+          "r": "b",
+          "k": "point"
+        },
+        {
+          "label": "6:00",
+          "fa": "شش",
+          "r": "c",
+          "k": "point"
+        }
+      ]
+    },
+    "formula": "{b|halb sechs} = 5:30",
+    "examples": [
+      {
+        "de": "Es ist {b|halb sechs}.",
+        "fa": "ساعت پنج‌ونیم است."
+      },
+      {
+        "de": "Ich komme {a|am zwanzigsten Juli}.",
+        "fa": "بیستم ژوئیه می‌آیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ساعت با `um` و تاریخِ یک روز با `am` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "personalpronomen",
+    "level": "A1",
+    "titleDe": "Personalpronomen im Nominativ",
+    "titleFa": "ضمیرهای شخصی در جای فاعل",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "من",
+          "f": "ich",
+          "r": "n"
+        },
+        {
+          "p": "تو",
+          "f": "du",
+          "r": "n"
+        },
+        {
+          "p": "مذکر",
+          "f": "er",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث",
+          "f": "sie",
+          "r": "d"
+        },
+        {
+          "p": "خنثی",
+          "f": "es",
+          "r": "c"
+        },
+        {
+          "p": "ما",
+          "f": "wir",
+          "r": "n"
+        },
+        {
+          "p": "شما، دوستانه",
+          "f": "ihr",
+          "r": "n"
+        },
+        {
+          "p": "آن‌ها",
+          "f": "sie",
+          "r": "b"
+        },
+        {
+          "p": "شما، محترمانه",
+          "f": "Sie",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "Subjekt + Verb",
+    "examples": [
+      {
+        "de": "{a|Der Bus} kommt. {a|Er} ist pünktlich.",
+        "fa": "اتوبوس می‌آید. به‌موقع است."
+      },
+      {
+        "de": "{c|Das Handy} ist neu. {c|Es} ist klein.",
+        "fa": "گوشی نو است. کوچک است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای اشاره به یک اسم مفرد، جنس دستوری آن را در نظر بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verb-sein",
+    "level": "A1",
+    "titleDe": "Das Verb sein",
+    "titleFa": "فعل بودن",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "bin",
+          "r": "a"
+        },
+        {
+          "p": "du",
+          "f": "bist",
+          "r": "a"
+        },
+        {
+          "p": "er / sie / es",
+          "f": "ist",
+          "r": "n"
+        },
+        {
+          "p": "wir",
+          "f": "sind",
+          "r": "b"
+        },
+        {
+          "p": "ihr",
+          "f": "seid",
+          "r": "b"
+        },
+        {
+          "p": "sie / Sie",
+          "f": "sind",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "Subjekt + {a|Form von sein}",
+    "examples": [
+      {
+        "de": "Ich {a|bin} aus Bonn.",
+        "fa": "من اهل بن هستم."
+      },
+      {
+        "de": "Ihr {b|seid} leise.",
+        "fa": "شما آرام هستید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در بیان سن هم فعل `sein` را به کار ببرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verb-haben",
+    "level": "A1",
+    "titleDe": "Das Verb haben",
+    "titleFa": "فعل داشتن",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "habe",
+          "r": "n"
+        },
+        {
+          "p": "du",
+          "f": "hast",
+          "r": "a"
+        },
+        {
+          "p": "er / sie / es",
+          "f": "hat",
+          "r": "a"
+        },
+        {
+          "p": "wir",
+          "f": "haben",
+          "r": "b"
+        },
+        {
+          "p": "ihr",
+          "f": "habt",
+          "r": "b"
+        },
+        {
+          "p": "sie / Sie",
+          "f": "haben",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "Subjekt + {a|Form von haben}",
+    "examples": [
+      {
+        "de": "Ich {a|habe} Hunger.",
+        "fa": "گرسنه‌ام."
+      },
+      {
+        "de": "Wir {b|haben} heute Besuch.",
+        "fa": "امروز مهمان داریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با `du` شکل `hast` و با `er`، `sie` یا `es` مفرد شکل `hat` می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "du-sie",
+    "level": "A1",
+    "titleDe": "du oder Sie",
+    "titleFa": "خطاب دوستانه و محترمانه",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "du / ihr",
+          "fa": "دوستانه",
+          "r": "a"
+        },
+        {
+          "head": "Sie",
+          "fa": "محترمانه",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|du} / {a|ihr}   ↔   {c|Sie}",
+    "examples": [
+      {
+        "de": "Lena, {a|wohnst du} hier?",
+        "fa": "لنا، تو اینجا زندگی می‌کنی؟"
+      },
+      {
+        "de": "Frau Wolf, {c|arbeiten Sie} heute?",
+        "fa": "خانم ولف، امروز کار می‌کنید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در خطاب محترمانه `Sie` را همیشه با حرف بزرگ بنویسید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "genus-der-die-das",
+    "level": "A1",
+    "titleDe": "Genus: der, die, das",
+    "titleFa": "جنس دستوری اسم‌ها",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر",
+          "f": "der Tee",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث",
+          "f": "die Tür",
+          "r": "d"
+        },
+        {
+          "p": "خنثی",
+          "f": "das Bild",
+          "r": "c"
+        },
+        {
+          "p": "جمع",
+          "f": "die Bücher",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|der} / {d|die} / {c|das}  ·  Plural: {b|die}",
+    "examples": [
+      {
+        "de": "{a|Der Tee} ist heiß.",
+        "fa": "چای داغ است."
+      },
+      {
+        "de": "{b|Die Bücher} liegen hier.",
+        "fa": "کتاب‌ها اینجا هستند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اسم مفرد را با حرف تعریفش یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "unbestimmter-artikel",
+    "level": "A1",
+    "titleDe": "ein, eine und Nullartikel",
+    "titleFa": "حرف تعریف نامعین و اسم بدون حرف تعریف",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر",
+          "f": "ein Hund",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث",
+          "f": "eine Frau",
+          "r": "d"
+        },
+        {
+          "p": "خنثی",
+          "f": "ein Kind",
+          "r": "c"
+        },
+        {
+          "p": "جمع نامشخص",
+          "f": "Ø Fahrräder",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Unbestimmt: Singular mit Artikel, Plural ohne",
+    "examples": [
+      {
+        "de": "{d|Eine Frau} wartet.",
+        "fa": "زنی منتظر است."
+      },
+      {
+        "de": "Da stehen {b|Fahrräder}.",
+        "fa": "آنجا چند دوچرخه هست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "این شکل‌های مفرد برای جای فاعل‌اند. در جای مفعول مستقیم، شکل مذکر `einen` است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plural",
+    "level": "A1",
+    "titleDe": "Plural der Nomen",
+    "titleFa": "جمع اسم‌ها",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "-e",
+          "f": "die Tage",
+          "r": "b"
+        },
+        {
+          "p": "-(e)n",
+          "f": "die Taschen",
+          "r": "b"
+        },
+        {
+          "p": "-er",
+          "f": "die Kinder",
+          "r": "b"
+        },
+        {
+          "p": "-s",
+          "f": "die Autos",
+          "r": "b"
+        },
+        {
+          "p": "بدون پسوند",
+          "f": "die Fenster",
+          "r": "b"
+        },
+        {
+          "p": "اوملات",
+          "f": "die Äpfel",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Nominativ Plural: {b|die} + Pluralform",
+    "examples": [
+      {
+        "de": "{b|Die Äpfel} sind süß.",
+        "fa": "سیب‌ها شیرین‌اند."
+      },
+      {
+        "de": "{b|Die Fenster} sind sauber.",
+        "fa": "پنجره‌ها تمیزند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل جمع را همراه اسم مفرد یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "negation-kein-nicht",
+    "level": "A1",
+    "titleDe": "kein und nicht",
+    "titleFa": "منفی کردن اسم و جمله",
+    "diagram": {
+      "type": "tree",
+      "q": "Was wird verneint?",
+      "branches": [
+        {
+          "cond": "اسم نامعین",
+          "ans": "kein",
+          "r": "a"
+        },
+        {
+          "cond": "صفت یا فعل",
+          "ans": "nicht",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "{a|kein} + Nomen  ·  {d|nicht} + Adjektiv",
+    "examples": [
+      {
+        "de": "Wir haben {a|keinen Garten}.",
+        "fa": "باغچه نداریم."
+      },
+      {
+        "de": "Der Kaffee ist {d|nicht heiß}.",
+        "fa": "قهوه داغ نیست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "شکل `kein` با اسم عوض می‌شود. جای `nicht` به بخشی بستگی دارد که منفی می‌کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "possessivartikel",
+    "level": "A1",
+    "titleDe": "Possessivartikel",
+    "titleFa": "واژه‌های ملکی پیش از اسم",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر",
+          "f": "mein Bruder",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث",
+          "f": "meine Tasche",
+          "r": "d"
+        },
+        {
+          "p": "خنثی",
+          "f": "mein Auto",
+          "r": "c"
+        },
+        {
+          "p": "جمع",
+          "f": "meine Bücher",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Besitzer → Grundform   ·   Nomen → Endung",
+    "examples": [
+      {
+        "de": "{a|Mein Bruder} kocht.",
+        "fa": "برادرم آشپزی می‌کند."
+      },
+      {
+        "de": "Sind das {b|eure Bücher}?",
+        "fa": "این‌ها کتاب‌های شما هستند؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "جدول، شکل‌های فاعلی را نشان می‌دهد. برای نمونه `mein` یعنی «مال من»."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praesens-regelmaessig",
+    "level": "A1",
+    "titleDe": "Präsens: regelmäßige Verben",
+    "titleFa": "زمان حالِ فعل‌های باقاعده",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "ich",
+          "f": "lerne",
+          "r": "a"
+        },
+        {
+          "p": "du",
+          "f": "lernst",
+          "r": "a"
+        },
+        {
+          "p": "er / sie / es",
+          "f": "lernt",
+          "r": "n"
+        },
+        {
+          "p": "wir",
+          "f": "lernen",
+          "r": "b"
+        },
+        {
+          "p": "ihr",
+          "f": "lernt",
+          "r": "b"
+        },
+        {
+          "p": "sie / Sie",
+          "f": "lernen",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "Verbstamm + Personalendung",
+    "examples": [
+      {
+        "de": "Du {a|kaufst} Brot.",
+        "fa": "تو نان می‌خری."
+      },
+      {
+        "de": "Ihr {b|arbeitet} viel.",
+        "fa": "شما زیاد کار می‌کنید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در `arbeitet` یک `e` بین ریشه و پایان می‌آید تا تلفظ آسان شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "praesens-vokalwechsel",
+    "level": "A1",
+    "titleDe": "Präsens: Verben mit Vokalwechsel",
+    "titleFa": "تغییر واکهٔ ریشه در زمان حال",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "a → ä",
+          "f": "fährt",
+          "r": "a"
+        },
+        {
+          "p": "e → i",
+          "f": "spricht",
+          "r": "b"
+        },
+        {
+          "p": "e → ie",
+          "f": "liest",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|du} / {a|er, sie, es} → Vokalwechsel",
+    "examples": [
+      {
+        "de": "Du {a|fährst} zu Oma.",
+        "fa": "با وسیله پیش مادربزرگ می‌روی."
+      },
+      {
+        "de": "Nina {c|liest} ein Buch.",
+        "fa": "نینا کتابی می‌خواند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "تغییر واکه فقط در بعضی فعل‌ها رخ می‌دهد. شکل سوم‌شخص مفرد را با مصدر یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "trennbare-verben",
+    "level": "A1",
+    "titleDe": "Trennbare Verben",
+    "titleFa": "فعل‌های جداشدنی",
+    "diagram": {
+      "type": "strip",
+      "parts": [
+        {
+          "t": "Ich",
+          "fa": "فاعل",
+          "r": "n"
+        },
+        {
+          "t": "stehe",
+          "fa": "فعل صرف‌شده",
+          "r": "a"
+        },
+        {
+          "t": "um sieben",
+          "fa": "زمان",
+          "r": "n"
+        },
+        {
+          "t": "auf",
+          "fa": "بخش جداشدنی",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|stehe} … {b|auf}  ←  aufstehen",
+    "examples": [
+      {
+        "de": "Ich {a|stehe} um sieben {b|auf}.",
+        "fa": "ساعت هفت از خواب بلند می‌شوم."
+      },
+      {
+        "de": "Der Zug {a|fährt} gleich {b|ab}.",
+        "fa": "قطار همین حالا راه می‌افتد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "وقتی فعل به صورت مصدر می‌آید، بخش جداشدنی به آن می‌چسبد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "modalverben",
+    "level": "A1",
+    "titleDe": "Modalverben im Präsens",
+    "titleFa": "فعل‌های کمکی وجهی در زمان حال",
+    "diagram": {
+      "type": "strip",
+      "parts": [
+        {
+          "t": "Ich",
+          "fa": "فاعل",
+          "r": "n"
+        },
+        {
+          "t": "kann",
+          "fa": "فعل وجهی",
+          "r": "a"
+        },
+        {
+          "t": "gut",
+          "fa": "توضیح",
+          "r": "n"
+        },
+        {
+          "t": "schwimmen",
+          "fa": "مصدر",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|Modalverb}  …  {c|Infinitiv}",
+    "examples": [
+      {
+        "de": "Ich {a|kann} gut {c|schwimmen}.",
+        "fa": "می‌توانم خوب شنا کنم."
+      },
+      {
+        "de": "Du {a|musst} jetzt {c|gehen}.",
+        "fa": "باید الان بروی."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در جملهٔ خبری ساده، فعل وجهی را صرف کنید و مصدر را در پایان بگذارید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "imperativ",
+    "level": "A1",
+    "titleDe": "Imperativ",
+    "titleFa": "فعل امری",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "du",
+          "f": "Warte!",
+          "r": "a"
+        },
+        {
+          "p": "ihr",
+          "f": "Wartet!",
+          "r": "b"
+        },
+        {
+          "p": "Sie",
+          "f": "Warten Sie!",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Imperativ: {a|Verb} am Anfang",
+    "examples": [
+      {
+        "de": "{a|Warte} bitte hier.",
+        "fa": "لطفاً اینجا منتظر بمان."
+      },
+      {
+        "de": "{c|Warten Sie} bitte draußen.",
+        "fa": "لطفاً بیرون منتظر بمانید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای خطاب محترمانه، `Sie` را بعد از فعل بیاورید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "satzbau-verb-zweite-stelle",
+    "level": "A1",
+    "titleDe": "Aussagesatz: Verb auf Position 2",
+    "titleFa": "جای دوم فعل در جملهٔ خبری",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "فاعل در آغاز",
+          "parts": [
+            {
+              "t": "Mia",
+              "fa": "جای اول",
+              "r": "a"
+            },
+            {
+              "t": "arbeitet",
+              "fa": "جای دوم",
+              "r": "c"
+            },
+            {
+              "t": "heute",
+              "r": "n"
+            }
+          ]
+        },
+        {
+          "label": "زمان در آغاز",
+          "parts": [
+            {
+              "t": "Am Montag",
+              "fa": "جای اول",
+              "r": "a",
+              "w": 1.5
+            },
+            {
+              "t": "trinke",
+              "fa": "جای دوم",
+              "r": "c"
+            },
+            {
+              "t": "ich Tee",
+              "r": "n"
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Position 1} + {c|finites Verb} + Rest",
+    "examples": [
+      {
+        "de": "{a|Heute} {c|arbeitet} Mia.",
+        "fa": "میا امروز کار می‌کند."
+      },
+      {
+        "de": "{a|Am Montag} {c|trinke} ich Tee.",
+        "fa": "دوشنبه چای می‌نوشم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "یک عبارت چندکلمه‌ای مثل `am Montag` (دوشنبه) هم می‌تواند یک جایگاه را بگیرد."
+        }
+      ]
+    }
+  }
+]
