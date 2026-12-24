@@ -1,0 +1,879 @@
+[
+ {
+  "id": "alfabeto-y-pronunciacion",
+  "level": "A1",
+  "titleEs": "El alfabeto y la pronunciación",
+  "titleFa": "حرف‌ها و صداها",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "c + a, o, u",
+     "f": "copa",
+     "r": "a"
+    },
+    {
+     "p": "c + e, i",
+     "f": "cena",
+     "r": "b"
+    },
+    {
+     "p": "qu + e, i",
+     "f": "quince",
+     "r": "a"
+    },
+    {
+     "p": "gu + e, i",
+     "f": "guerra",
+     "r": "a"
+    },
+    {
+     "p": "gü + e, i",
+     "f": "vergüenza",
+     "r": "c"
+    },
+    {
+     "p": "h",
+     "f": "hola",
+     "r": "n"
+    }
+   ]
+  },
+  "formula": "{a|que, qui, gue, gui} → u muda",
+  "examples": [
+   {
+    "es": "El autobús {a|qu}ince es amarillo.",
+    "fa": "اتوبوس شمارهٔ پانزده زرد است."
+   },
+   {
+    "es": "La ci{c|güe}ña es blanca.",
+    "fa": "لک‌لک سفید است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در `güe` و `güi`، حرف `u` هم تلفظ می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "acento-y-tilde",
+  "level": "A1",
+  "titleEs": "El acento prosódico y las reglas de la tilde",
+  "titleFa": "علامت تکیه",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Dónde va el acento?",
+   "branches": [
+    {
+     "cond": "هجای آخر",
+     "ans": "café",
+     "r": "a"
+    },
+    {
+     "cond": "یکی‌مانده‌به‌آخر",
+     "ans": "lápiz",
+     "r": "b"
+    },
+    {
+     "cond": "سوم از آخر",
+     "ans": "música",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "ca-{a|fé} · {b|lá}-piz · {c|mú}-si-ca",
+  "examples": [
+   {
+    "es": "Hay un so{a|fá} en el salón.",
+    "fa": "در پذیرایی یک مبل هست."
+   },
+   {
+    "es": "El {b|mó}vil está aquí.",
+    "fa": "گوشی اینجاست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "واژه‌ای که تکیه‌اش روی سومین هجا از آخر باشد، همیشه علامت تکیه می‌گیرد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "numeros",
+  "level": "A1",
+  "titleEs": "Los números cardinales",
+  "titleFa": "عددهای اصلی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "16",
+     "f": "dieciséis",
+     "r": "a"
+    },
+    {
+     "p": "23",
+     "f": "veintitrés",
+     "r": "a"
+    },
+    {
+     "p": "34",
+     "f": "treinta y cuatro",
+     "r": "b"
+    },
+    {
+     "p": "100",
+     "f": "cien",
+     "r": "a"
+    },
+    {
+     "p": "108",
+     "f": "ciento ocho",
+     "r": "b"
+    },
+    {
+     "p": "1000",
+     "f": "mil",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "treinta + {b|y} + cuatro",
+  "examples": [
+   {
+    "es": "Necesito {a|veintitrés} platos.",
+    "fa": "بیست‌وسه بشقاب لازم دارم."
+   },
+   {
+    "es": "El hotel tiene {b|ciento ocho} camas.",
+    "fa": "هتل صد و هشت تخت دارد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیش از اسم، «یک» معمولاً به‌شکل `un` یا `una` می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "hora-y-fecha",
+  "level": "A1",
+  "titleEs": "La hora y la fecha",
+  "titleFa": "ساعت و تاریخ",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "La hora",
+     "fa": "ساعت چند است؟",
+     "r": "a",
+     "ex": "Es la una. / Son las dos."
+    },
+    {
+     "head": "La fecha",
+     "fa": "امروز چندم است؟",
+     "r": "b",
+     "ex": "Hoy es cinco de abril."
+    }
+   ]
+  },
+  "formula": "{a|la una} · {a|las dos} · {b|día + de + mes}",
+  "examples": [
+   {
+    "es": "El tren sale {a|a las siete y cuarto}.",
+    "fa": "قطار ساعت هفت و ربع حرکت می‌کند."
+   },
+   {
+    "es": "La fiesta es {b|el tres de junio}.",
+    "fa": "جشن سوم ژوئن است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای ساعت شروع، `a la una` یا `a las dos` بگویید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronombres-de-sujeto",
+  "level": "A1",
+  "titleEs": "Los pronombres de sujeto y su omisión",
+  "titleFa": "ضمیرهای فاعلی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "1.ª singular",
+     "f": "yo",
+     "r": "a"
+    },
+    {
+     "p": "2.ª singular",
+     "f": "tú",
+     "r": "b"
+    },
+    {
+     "p": "3.ª singular",
+     "f": "él / ella",
+     "r": "c"
+    },
+    {
+     "p": "1.ª plural",
+     "f": "nosotros/as",
+     "r": "a"
+    },
+    {
+     "p": "2.ª plural",
+     "f": "vosotros/as",
+     "r": "b"
+    },
+    {
+     "p": "3.ª plural",
+     "f": "ellos/as",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|(Yo)} trabajo aquí.",
+  "examples": [
+   {
+    "es": "{a|Estudiamos} en casa.",
+    "fa": "در خانه درس می‌خوانیم."
+   },
+   {
+    "es": "{a|Yo} leo y {c|él} escribe.",
+    "fa": "من می‌خوانم و او می‌نویسد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وقتی شخص از فعل معلوم است، معمولاً ضمیر را نمی‌گوییم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "vosotros-y-ustedes",
+  "level": "A1",
+  "titleEs": "Las formas de tratamiento tú, usted, vosotros y ustedes",
+  "titleFa": "شیوهٔ خطاب",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Confianza · singular",
+     "f": "tú hablas",
+     "r": "a"
+    },
+    {
+     "p": "Respeto · singular",
+     "f": "usted habla",
+     "r": "b"
+    },
+    {
+     "p": "Confianza · plural",
+     "f": "vosotros habláis",
+     "r": "a"
+    },
+    {
+     "p": "Respeto · plural",
+     "f": "ustedes hablan",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|tú hablas} · {b|usted habla}",
+  "examples": [
+   {
+    "es": "Marta, ¿{a|vienes} en bici?",
+    "fa": "مارتا، با دوچرخه می‌آیی؟"
+   },
+   {
+    "es": "Señor Díaz, ¿{b|habla usted} inglés?",
+    "fa": "آقای دیاس، انگلیسی صحبت می‌کنید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "این الگو در بیشترِ اسپانیا رایج است. در الگوی معیار، فعل با `usted` مثل `él` و با `ustedes` مثل `ellos` صرف می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbo-ser",
+  "level": "A1",
+  "titleEs": "El verbo ser",
+  "titleFa": "بودن برای معرفی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "ser",
+   "cells": [
+    {
+     "p": "yo",
+     "f": "soy",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "eres",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "es",
+     "r": "a"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "somos",
+     "r": "a"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "sois",
+     "r": "a"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "son",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "{a|ser de} + lugar / material / persona",
+  "examples": [
+   {
+    "es": "Mis abuelos {a|son de} Burgos.",
+    "fa": "پدربزرگ و مادربزرگم اهل بورگوس هستند."
+   },
+   {
+    "es": "El reloj {a|es de} Julia.",
+    "fa": "ساعت مال خولیاست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای گفتن شغل به‌صورت ساده، معمولاً حرف تعریف نمی‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbo-estar",
+  "level": "A1",
+  "titleEs": "El verbo estar",
+  "titleFa": "بودن برای مکان و حالت",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "estar",
+   "cells": [
+    {
+     "p": "yo",
+     "f": "estoy",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "estás",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "está",
+     "r": "a"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "estamos",
+     "r": "a"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "estáis",
+     "r": "a"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "están",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "{a|estar} + lugar / estado",
+  "examples": [
+   {
+    "es": "La sopa {a|está} caliente.",
+    "fa": "سوپ داغ است."
+   },
+   {
+    "es": "Mis llaves {a|están} en el bolso.",
+    "fa": "کلیدهایم در کیف‌اند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای مکان یک شهر هم از `estar` استفاده می‌کنیم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ser-y-estar",
+  "level": "A1",
+  "titleEs": "Los usos básicos de ser y estar",
+  "titleFa": "کدام فعل «بودن»؟",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "ser",
+     "fa": "هویت، خاستگاه و ویژگی",
+     "r": "a",
+     "ex": "Es de Cádiz."
+    },
+    {
+     "head": "estar",
+     "fa": "مکان و حالت",
+     "r": "b",
+     "ex": "Está en Cádiz."
+    }
+   ]
+  },
+  "formula": "{a|ser de} un lugar · {b|estar en} un lugar",
+  "examples": [
+   {
+    "es": "El despacho {b|está en} la segunda planta.",
+    "fa": "دفتر در طبقهٔ دوم است."
+   },
+   {
+    "es": "La charla {a|es en} la biblioteca.",
+    "fa": "سخنرانی در کتابخانه برگزار می‌شود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای محل برگزاری یک رویداد، معمولاً `ser` می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "genero-del-sustantivo",
+  "level": "A1",
+  "titleEs": "El género del sustantivo",
+  "titleFa": "جنس دستوری اسم",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "el",
+     "fa": "مذکر",
+     "r": "a",
+     "ex": "libro · coche · mapa"
+    },
+    {
+     "head": "la",
+     "fa": "مؤنث",
+     "r": "b",
+     "ex": "mesa · noche · mano"
+    }
+   ]
+  },
+  "formula": "{a|el mapa} · {b|la mano}",
+  "examples": [
+   {
+    "es": "{a|El día} es corto.",
+    "fa": "روز کوتاه است."
+   },
+   {
+    "es": "{b|La estación} está lejos.",
+    "fa": "ایستگاه دور است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "هر اسم را با حرف تعریفش یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "plural-del-sustantivo",
+  "level": "A1",
+  "titleEs": "El plural del sustantivo",
+  "titleFa": "جمع اسم‌ها",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Cómo termina el singular?",
+   "branches": [
+    {
+     "cond": "بیشترِ واکه‌ها",
+     "ans": "+ s",
+     "r": "a"
+    },
+    {
+     "cond": "همخوان‌های `l, r, n, d, j`",
+     "ans": "+ es",
+     "r": "b"
+    },
+    {
+     "cond": "حرف `z`",
+     "ans": "z → ces",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "casa → casa{a|s} · luz → lu{c|ces}",
+  "examples": [
+   {
+    "es": "Las pared{b|es} son blancas.",
+    "fa": "دیوارها سفیدند."
+   },
+   {
+    "es": "Hay tres lu{c|ces} en el pasillo.",
+    "fa": "در راهرو سه چراغ هست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعضی اسم‌ها ثابت می‌مانند، مثل `el lunes → los lunes`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "articulos",
+  "level": "A1",
+  "titleEs": "Los artículos determinados e indeterminados",
+  "titleFa": "حرف‌های تعریف",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Determinado · singular",
+     "f": "el / la",
+     "r": "a"
+    },
+    {
+     "p": "Indeterminado · singular",
+     "f": "un / una",
+     "r": "b"
+    },
+    {
+     "p": "Determinado · plural",
+     "f": "los / las",
+     "r": "a"
+    },
+    {
+     "p": "Indeterminado · plural",
+     "f": "unos / unas",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{b|un perro} → {a|el perro}",
+  "examples": [
+   {
+    "es": "Hay {b|una} bici en el patio. {a|La} bici es roja.",
+    "fa": "یک دوچرخه در حیاط است. آن دوچرخه قرمز است."
+   },
+   {
+    "es": "{a|Los} vasos están limpios.",
+    "fa": "لیوان‌ها تمیزند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "حرف تعریف را با جنس و شمار اسم هماهنگ کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "contracciones-al-del",
+  "level": "A1",
+  "titleEs": "Las contracciones al y del",
+  "titleFa": "ادغام با حرف تعریف",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "با حرف اضافهٔ `a`",
+     "parts": [
+      {
+       "t": "a",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "el",
+       "r": "b",
+       "w": 1
+      },
+      {
+       "t": "→ al",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    },
+    {
+     "label": "با حرف اضافهٔ `de`",
+     "parts": [
+      {
+       "t": "de",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "el",
+       "r": "b",
+       "w": 1
+      },
+      {
+       "t": "→ del",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|al} cine · {a|del} cine",
+  "examples": [
+   {
+    "es": "La niña va {a|al} colegio.",
+    "fa": "دختر به مدرسه می‌رود."
+   },
+   {
+    "es": "El jardín {a|del} museo es grande.",
+    "fa": "باغ موزه بزرگ است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در `a él`، ضمیر جدا می‌ماند و علامت تکیه دارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "concordancia-del-adjetivo",
+  "level": "A1",
+  "titleEs": "La concordancia del adjetivo",
+  "titleFa": "هماهنگی اسم و صفت",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Masculino singular",
+     "f": "coche rojo",
+     "r": "a"
+    },
+    {
+     "p": "Femenino singular",
+     "f": "bici roja",
+     "r": "b"
+    },
+    {
+     "p": "Masculino plural",
+     "f": "coches rojos",
+     "r": "a"
+    },
+    {
+     "p": "Femenino plural",
+     "f": "bicis rojas",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "nombre ↔ adjetivo",
+  "examples": [
+   {
+    "es": "La falda es {b|amarilla}.",
+    "fa": "دامن زرد است."
+   },
+   {
+    "es": "Los zapatos son {a|negros}.",
+    "fa": "کفش‌ها سیاه‌اند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صفت `grande` برای هر دو جنس یک شکل دارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "posesivos",
+  "level": "A1",
+  "titleEs": "Los posesivos átonos",
+  "titleFa": "صفت‌های ملکی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "mi / mis",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "tu / tus",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "su / sus",
+     "r": "b"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "nuestro/a/os/as",
+     "r": "c"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "vuestro/a/os/as",
+     "r": "c"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "su / sus",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|mi} libro · {a|mis} libros",
+  "examples": [
+   {
+    "es": "{c|Nuestros} vecinos son de Soria.",
+    "fa": "همسایه‌هایمان اهل سوریا هستند."
+   },
+   {
+    "es": "¿Dónde está {a|tu} chaqueta?",
+    "fa": "کاپشنت کجاست؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "شکل ملکی را با اسمِ بعدش هماهنگ کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "demostrativos",
+  "level": "A1",
+  "titleEs": "Los demostrativos",
+  "titleFa": "واژه‌های اشاره",
+  "diagram": {
+   "type": "scale",
+   "steps": [
+    {
+     "t": "este",
+     "fa": "نزدیک به من",
+     "r": "a"
+    },
+    {
+     "t": "ese",
+     "fa": "دورتر یا نزدیک تو",
+     "r": "b"
+    },
+    {
+     "t": "aquel",
+     "fa": "دور از هر دو",
+     "r": "c"
+    }
+   ],
+   "ends": [
+    "نزدیک",
+    "دور"
+   ]
+  },
+  "formula": "{a|este} · {b|ese} · {c|aquel}",
+  "examples": [
+   {
+    "es": "{a|Estas} botas de aquí son cómodas.",
+    "fa": "این چکمه‌ها راحت‌اند."
+   },
+   {
+    "es": "¿Ves {c|aquel} edificio de allí?",
+    "fa": "آن ساختمان دوردست را می‌بینی؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "شکل‌های خنثی `esto`، `eso` و `aquello` پیش از اسم نمی‌آیند."
+    }
+   ]
+  }
+ }
+]

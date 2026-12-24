@@ -1,0 +1,2227 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "id": "estar-gerundio",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "Estar + gerundio para acciones en curso",
+   "titleFa": "ساخت استمراری",
+   "aliasesEs": [
+    "Acciones en curso",
+    "Perífrasis progresiva"
+   ],
+   "aliasesFa": [
+    "کار در حال انجام",
+    "ساخت استمراری"
+   ],
+   "related": [
+    "verbo-estar",
+    "presente-regular",
+    "perifrases-con-gerundio"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ساخت «فعل کمکی + صورت استمراری»، یعنی `estar + gerundio`، کاری را نشان می‌دهد که در لحظهٔ موردنظر در جریان است. در فارسی اغلب می‌گوییم «دارم کاری می‌کنم»."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر وسط کاری هستید، مثلاً وقتی کسی زنگ می‌زند، با این ساخت می‌گویید همان موقع مشغول چه کاری هستید."
+      },
+      {
+       "kind": "li",
+       "text": "برای عادت، حال ساده (`presente de indicativo`) معمولاً طبیعی‌تر است. `Trabajo los lunes` یعنی «دوشنبه‌ها کار می‌کنم»."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "estar conjugado + gerundio",
+      "hablar → hablando · comer → comiendo · vivir → viviendo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "فقط `estar` با فاعل صرف می‌شود. در شکل‌های باقاعده، پایانِ مصدر را برمی‌داریم. به‌جای `-ar`، پسوندِ `-ando` می‌گذاریم و به‌جای `-er` و `-ir`، پسوندِ `-iendo`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Ahora estoy preparando la cena.",
+       "fa": "الان دارم شام درست می‌کنم.",
+       "highlights": [
+        [
+         6,
+         22
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Estás esperando el autobús?",
+       "fa": "منتظر اتوبوسی؟",
+       "highlights": [
+        [
+         1,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El perro está durmiendo en el sofá.",
+       "fa": "سگ روی مبل خواب است.",
+       "highlights": [
+        [
+         9,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Estamos buscando un piso en Cádiz.",
+       "fa": "داریم در کادیس دنبال خانه می‌گردیم.",
+       "highlights": [
+        [
+         0,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Estáis leyendo el menú?",
+       "fa": "دارید فهرست غذاها را می‌خوانید؟",
+       "highlights": [
+        [
+         1,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mis vecinas están pintando el portal.",
+       "fa": "همسایه‌هایم دارند ورودی ساختمان را رنگ می‌کنند.",
+       "highlights": [
+        [
+         12,
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Estoy preparo el desayuno.",
+     "right": "Estoy preparando el desayuno.",
+     "why": "بعد از `estoy` در این ساخت، صورت استمراری `preparando` می‌آید. `Preparo` خودش فعل صرف‌شده است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "چند شکل پرکاربرد را جدا یاد بگیرید. از `leer` شکل `leyendo`، از `dormir` شکل `durmiendo` و از `pedir` شکل `pidiendo` ساخته می‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "کار ممکن است مدتی ادامه داشته باشد. `Este mes estamos trabajando desde casa` یعنی «این ماه داریم از خانه کار می‌کنیم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tener-que-y-hay-que",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Tener que y hay que + infinitivo",
+   "titleFa": "الزام شخصی و ضرورت عمومی",
+   "aliasesEs": [
+    "Obligación personal e impersonal",
+    "Tener que frente a hay que"
+   ],
+   "aliasesFa": [
+    "باید و لازم است",
+    "الزام و ضرورت"
+   ],
+   "related": [
+    "hay-y-estar",
+    "ir-a-infinitivo",
+    "perifrases-con-infinitivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای الزام شخصی با `tener que` می‌گوییم چه کسی باید کاری کند. در ساخت غیرشخصی (`construcción impersonal`) با `hay que` می‌گوییم کاری لازم است، بی‌آنکه در خودِ ساخت فاعلی بیاوریم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای گفتن اینکه خودتان یا شخص دیگری باید کاری انجام بدهد، می‌توانید از `tener que` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای بیان یک دستور عمومی یا کاری که در موقعیت فعلی باید انجام شود، `hay que` مناسب است. موقعیت می‌تواند روشن کند چه کسی آن کار را انجام می‌دهد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "tener conjugado + que + infinitivo",
+      "hay que + infinitivo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "بعد از `que` در هر دو ساخت، مصدر (`infinitivo`) می‌آید. در زمان حال `hay` ثابت است، اما `tener` با فاعل عوض می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Tengo que llamar al médico.",
+       "fa": "باید به پزشک زنگ بزنم.",
+       "highlights": [
+        [
+         0,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Tenéis que llevar el libro mañana?",
+       "fa": "باید فردا کتاب را ببرید؟",
+       "highlights": [
+        [
+         1,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Inés tiene que renovar el abono de transporte.",
+       "fa": "اینس باید کارت حمل‌ونقلش را تمدید کند.",
+       "highlights": [
+        [
+         5,
+         22
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Para entrar, hay que enseñar la entrada.",
+       "fa": "برای ورود باید بلیت را نشان داد.",
+       "highlights": [
+        [
+         13,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Hay que guardar silencio en la biblioteca.",
+       "fa": "در کتابخانه باید سکوت را رعایت کرد.",
+       "highlights": [
+        [
+         0,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "No tenemos que pagar ahora.",
+       "fa": "لازم نیست الان پول بدهیم.",
+       "highlights": [
+        [
+         3,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo hay que reservar mesa.",
+     "right": "Yo tengo que reservar mesa.",
+     "why": "اگر مشخصاً می‌گویید «من باید میز رزرو کنم»، `tengo que` با فاعل `yo` می‌آید. `Hay que` در این کاربرد فاعل ندارد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`No tienes que venir` معمولاً یعنی «لازم نیست بیایی». برای رساندن معنای ممنوعیت می‌توانید بگویید `No puedes venir`، اگر منظور این است که آمدن مجاز نیست."
+      },
+      {
+       "kind": "li",
+       "text": "برای زمان گذشته می‌توانید بگویید `tenía que esperar` یا `había que esperar`. در گزینهٔ دوم، فعل همچنان غیرشخصی است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acabar-de-infinitivo",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "Acabar de + infinitivo para el pasado reciente",
+   "titleFa": "گذشتهٔ بسیار نزدیک",
+   "aliasesEs": [
+    "Pasado inmediato",
+    "Acabar de hacer algo"
+   ],
+   "aliasesFa": [
+    "همین الان انجام دادن",
+    "گذشتهٔ نزدیک"
+   ],
+   "related": [
+    "preterito-perfecto",
+    "preterito-imperfecto",
+    "perifrases-con-infinitivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ساخت گذشتهٔ بسیار نزدیک (`pasado reciente`) با `acabar de + infinitivo` می‌گوید کاری به‌تازگی انجام شده است."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "وقتی کاری تازه رخ داده، مثل رسیدن مهمان یا تمام شدن فیلم، `acabar` را در زمان حال صرف کنید."
+      },
+      {
+       "kind": "li",
+       "text": "در روایت گذشته، شکل‌هایی مثل `acababa de` نشان می‌دهند کاری کمی پیش از لحظه‌ای در گذشته رخ داده بود."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "acabo / acabas / acaba / acabamos / acabáis / acaban + de + infinitivo",
+      "acababa de + infinitivo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فارسی معمولاً کار انجام‌شده را با فعل گذشته و عبارتی مثل «تازه» می‌گوییم. در ساخت اسپانیایی، زمان و شخص را از صورتِ `acabar` می‌فهمیم و فعل اصلی به صورت مصدر (`infinitivo`) می‌ماند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Acabo de salir de casa.",
+       "fa": "همین الان از خانه بیرون آمدم.",
+       "highlights": [
+        [
+         0,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Acabas de oír ese ruido?",
+       "fa": "همین الان آن صدا را شنیدی؟",
+       "highlights": [
+        [
+         1,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El tren acaba de llegar a León.",
+       "fa": "قطار تازه به لئون رسیده است.",
+       "highlights": [
+        [
+         8,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Acabamos de elegir una mesa junto a la ventana.",
+       "fa": "همین الان یک میز کنار پنجره انتخاب کردیم.",
+       "highlights": [
+        [
+         0,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Acabáis de terminar el partido?",
+       "fa": "تازه مسابقه را تمام کردید؟",
+       "highlights": [
+        [
+         1,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Cuando llamaste, mis padres acababan de cenar.",
+       "fa": "وقتی زنگ زدی، پدر و مادرم تازه شام خورده بودند.",
+       "highlights": [
+        [
+         28,
+         45
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Acabo llegué a la estación.",
+     "right": "Acabo de llegar a la estación.",
+     "why": "بعد از `acabo`، حرف اضافهٔ `de` و بعد مصدرِ `llegar` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "همین ترکیب در بعضی جمله‌ها معنی «تمام کردن» می‌دهد. `Acabé de pintar la pared a las seis` یعنی «ساعت شش رنگ کردن دیوار را تمام کردم»."
+      },
+      {
+       "kind": "li",
+       "text": "عبارت منفیِ `No acabo de entenderlo` معمولاً یعنی «درست متوجهش نمی‌شوم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-personal",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "La a personal con el complemento directo",
+   "titleFa": "حرف اضافهٔ مفعول شخصی",
+   "aliasesEs": [
+    "A de persona",
+    "A ante el complemento directo"
+   ],
+   "aliasesFa": [
+    "نشانهٔ مفعولِ شخص",
+    "مفعول مستقیمِ انسان"
+   ],
+   "related": [
+    "pronombres-de-objeto-directo",
+    "pronombres-de-objeto-indirecto",
+    "contracciones-al-del"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در اسپانیایی معمولاً پیش از مفعول مستقیم (`complemento directo`) که شخصی مشخص را نشان می‌دهد، `a` می‌آوریم. به این کاربرد می‌گویند حرف اضافهٔ مفعول شخصی (`a personal`)."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با اسم شخص یا گروهی مشخص، مثلاً «همسایه‌هایم»، معمولاً `a` می‌آید. برای مفعول بی‌جان معمولاً این حرف اضافه را نمی‌آوریم."
+      },
+      {
+       "kind": "li",
+       "text": "در فارسی «را» بعد از مفعول می‌آید و برای اشیای مشخص هم به کار می‌رود. مثلاً در `Veo la torre`، برای «برج را می‌بینم» در اسپانیایی پیش از برج `a` نمی‌گذاریم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "ver + a + María",
+      "visitar + a + el médico → visitar al médico",
+      "ver + la torre"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پیش از حرف تعریفِ `el`، ترکیب `a + el` در حالت عادی به `al` تبدیل می‌شود. `A` در عبارت `Veo al médico` مفعول را به گیرنده یا مقصد تبدیل نمی‌کند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Veo a Nuria desde aquí.",
+       "fa": "نوریا را از اینجا می‌بینم.",
+       "highlights": [
+        [
+         4,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Llevamos al abuelo al médico.",
+       "fa": "پدربزرگ را پیش پزشک می‌بریم.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "¿Conocéis a mis hermanas?",
+       "fa": "خواهرهایم را می‌شناسید؟",
+       "highlights": [
+        [
+         10,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "El niño abraza a su perro.",
+       "fa": "پسربچه سگش را بغل می‌کند.",
+       "highlights": [
+        [
+         15,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Mañana entrevistan a la directora.",
+       "fa": "فردا با مدیر مصاحبه می‌کنند.",
+       "highlights": [
+        [
+         19,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "No veo a nadie en el patio.",
+       "fa": "کسی را در حیاط نمی‌بینم.",
+       "highlights": [
+        [
+         7,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Conozco Elena a desde hace años.",
+     "right": "Conozco a Elena desde hace años.",
+     "why": "در فارسی «را» بعد از اسم می‌آید، اما `a` را پیش از اسمِ شخص می‌گذاریم. اینجا می‌گوییم `a Elena`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای حیوان خانگیِ مشخص هم `a` رایج است. با ضمیرهایی مثل `nadie` در نقش مفعول مستقیم، `a` می‌آید، حتی اگر شخص مشخصی در کار نباشد."
+      },
+      {
+       "kind": "li",
+       "text": "با `tener` به معنی داشتن معمولاً `a` نمی‌آید، مثل `Tengo dos hermanas`. با بعضی فعل‌ها مثل `buscar`، اگر منظورمان فرد خاصی نباشد، می‌توانیم `a` را نیاوریم، مثل `Busco un profesor de piano`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronombres-de-objeto-directo",
+   "group": "pronouns",
+   "level": "A2",
+   "titleEs": "Los pronombres de complemento directo",
+   "titleFa": "ضمیرهای مفعول مستقیم",
+   "aliasesEs": [
+    "Pronombres acusativos",
+    "Lo, la, los y las"
+   ],
+   "aliasesFa": [
+    "ضمیر مفعولی مستقیم",
+    "جایگزین مفعول مستقیم"
+   ],
+   "related": [
+    "a-personal",
+    "pronombres-de-objeto-indirecto",
+    "combinacion-de-pronombres"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ضمیر مفعول مستقیم (`pronombre de complemento directo`) جای مفعول را می‌گیرد تا اسم را دوباره نگوییم. مثلاً در جواب «کلید را داری؟» می‌توانیم بگوییم `Sí, la tengo`، یعنی «بله، دارمش»."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای «مرا» و «ما را» به‌ترتیب `me` و `nos` می‌آید. در خطاب خودمانی با `tú` و `vosotros` هم به‌ترتیب `te` و `os` را به کار می‌بریم."
+      },
+      {
+       "kind": "li",
+       "text": "در سوم‌شخص، `lo, la, los, las` را با توجه به جنس دستوری و شمارِ اسم انتخاب کنید. در فارسی ضمیر مفعولی چنین تفاوتی ندارد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "me / te / lo / la / nos / os / los / las + verbo conjugado",
+      "Lo quiero comprar. / Quiero comprarlo."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ضمیر همراه فعل ساده معمولاً پیش از فعل می‌آید، مثل `La veo`. در ساخت‌هایی مثل `querer + infinitivo` می‌تواند پیش از فعل صرف‌شده یا چسبیده به آخرِ مصدر بیاید. در امر مثبت به آخر فعل می‌چسبد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "¿El casco? Lo llevo en la mochila.",
+       "fa": "کلاه ایمنی؟ توی کوله‌ام همراهم است.",
+       "highlights": [
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Dónde están las llaves? No las encuentro.",
+       "fa": "کلیدها کجایند؟ پیدایشان نمی‌کنم.",
+       "highlights": [
+        [
+         28,
+         31
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "La tortilla está lista. ¿Quieres probarla?",
+       "fa": "املت آماده است. می‌خواهی بچشی؟",
+       "highlights": [
+        [
+         39,
+         41
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Papá, ¿me ves desde la ventana?",
+       "fa": "بابا، از پنجره من را می‌بینی؟",
+       "highlights": [
+        [
+         7,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Estos zapatos son cómodos. Los uso a diario.",
+       "fa": "این کفش‌ها راحت‌اند. هر روز آن‌ها را می‌پوشم.",
+       "highlights": [
+        [
+         27,
+         30
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Chicos, os esperamos junto al quiosco.",
+       "fa": "بچه‌ها، کنار دکه منتظرتان هستیم.",
+       "highlights": [
+        [
+         8,
+         10
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La maleta, la llevo la al hotel.",
+     "right": "La maleta, la llevo al hotel.",
+     "why": "وقتی `la maleta` را این‌طور اول جمله می‌آوریم، ضمیرِ `la` پیش از `llevo` به همان چمدان اشاره می‌کند. مفعول را با یک `la` دیگر تکرار نمی‌کنیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بخش‌هایی از اسپانیا، برای اشاره به یک مرد یا پسر در نقش مفعول مستقیم `le` هم به کار می‌رود. این کاربرد، که نوعی `leísmo` است، در زبان معیار پذیرفته است. مثلاً برای «دیروز پابلو را دیدم» هم `Lo vi ayer` و هم `Le vi ayer` به کار می‌رود."
+      },
+      {
+       "kind": "li",
+       "text": "در `No lo sé`، ضمیر `lo` می‌تواند به یک موضوع یا یک جملهٔ کامل اشاره کند. در این کاربرد جنسِ اسم مطرح نیست."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronombres-de-objeto-indirecto",
+   "group": "pronouns",
+   "level": "A2",
+   "titleEs": "Los pronombres de complemento indirecto",
+   "titleFa": "ضمیرهای مفعول غیرمستقیم",
+   "aliasesEs": [
+    "Pronombres dativos",
+    "Le y les"
+   ],
+   "aliasesFa": [
+    "ضمیر گیرنده",
+    "مفعول غیرمستقیم"
+   ],
+   "related": [
+    "gustar",
+    "a-personal",
+    "pronombres-de-objeto-directo",
+    "combinacion-de-pronombres"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ضمیر مفعول غیرمستقیم (`pronombre de complemento indirecto`) اغلب نشان می‌دهد چیزی را به چه کسی می‌دهیم یا حرفی را به چه کسی می‌گوییم. در فارسی معمولاً در این موقعیت از «به من»، «به تو» یا «به او» استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با فعل‌هایی مثل `dar`، `enviar` و `contar`، چیزی که می‌دهیم، می‌فرستیم یا تعریف می‌کنیم مفعول مستقیم است و گیرنده مفعول غیرمستقیم."
+      },
+      {
+       "kind": "li",
+       "text": "با `gustar` ضمیر نشان می‌دهد چه کسی چیزی را دوست دارد. در `A Eva le gusta el jazz`، موسیقی جَز فاعل جمله است."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "me / te / le / nos / os / les + verbo",
+      "A Eva le doy el libro. · Les doy el libro a los niños."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`Le` برای سوم‌شخص مفرد و `les` برای سوم‌شخص جمع است. جنسِ گیرنده در انتخاب ضمیر اثری ندارد. با عبارت‌هایی مثل `a mí` ضمیر هم لازم است. اگر مفعول غیرمستقیم را پیش از فعل بیاوریم، ضمیر را هم به کار می‌بریم، مثل `A Eva le doy el libro`. بعد از فعل، آوردن ضمیر با اسم هم رایج است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Mi tía me manda fotos de Huesca.",
+       "fa": "خاله‌ام برایم عکس‌هایی از اوئسکا می‌فرستد.",
+       "highlights": [
+        [
+         7,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Te paso la sal?",
+       "fa": "نمک را بدهم؟",
+       "highlights": [
+        [
+         1,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "A Sara le dejamos una nota en la mesa.",
+       "fa": "برای سارا روی میز یادداشت می‌گذاریم.",
+       "highlights": [
+        [
+         7,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "El camarero nos trae la cuenta.",
+       "fa": "پیشخدمت صورت‌حساب را برایمان می‌آورد.",
+       "highlights": [
+        [
+         12,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Chicas, ¿os cuento un secreto?",
+       "fa": "بچه‌ها، رازی برایتان بگویم؟",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mañana voy a llevarles pan a mis abuelos.",
+       "fa": "فردا برای پدربزرگ و مادربزرگم نان می‌برم.",
+       "highlights": [
+        [
+         19,
+         22
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "A mí gusta la sopa.",
+     "right": "A mí me gusta la sopa.",
+     "why": "با `a mí` ضمیرِ `me` هم لازم است. این ضمیر نشان می‌دهد سوپ به مذاق چه کسی خوش می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر پس از `le` یا `les` یکی از ضمیرهای `lo, la, los, las` بیاید، `le` و `les` به `se` تبدیل می‌شوند."
+      },
+      {
+       "kind": "li",
+       "text": "چون `le` جنس را نشان نمی‌دهد، می‌توان با `a Ana` یا `a Pablo` روشن کرد گیرنده کیست."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "combinacion-de-pronombres",
+   "group": "pronouns",
+   "level": "A2",
+   "titleEs": "La combinación de pronombres de objeto con se lo, se la, se los y se las",
+   "titleFa": "ترکیب ضمیرهای مفعولی",
+   "aliasesEs": [
+    "Se lo, se la, se los y se las",
+    "Dos pronombres juntos"
+   ],
+   "aliasesFa": [
+    "دو ضمیر مفعولی",
+    "ضمیرِ گیرنده پیش از مفعول مستقیم"
+   ],
+   "related": [
+    "pronombres-de-objeto-directo",
+    "pronombres-de-objeto-indirecto",
+    "imperativo-con-pronombres"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "وقتی ضمیر مفعول غیرمستقیم (`pronombre de complemento indirecto`) و ضمیر مفعول مستقیم (`pronombre de complemento directo`) کنار هم می‌آیند، اول ضمیر غیرمستقیم را می‌گذاریم. در این ساخت، `le` و `les` پیش از `lo, la, los, las` به `se` تبدیل می‌شوند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `Te lo doy`، `te` گیرنده («به تو») و `lo` چیزی است که می‌دهم («آن را»)."
+      },
+      {
+       "kind": "li",
+       "text": "در `Se la mando`، `la` چیزِ فرستاده‌شده را نشان می‌دهد. از خودِ `se` نمی‌فهمیم گیرنده یک نفر است یا چند نفر."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "indirecto + directo + verbo",
+      "le / les + lo / la / los / las → se lo / se la / se los / se las",
+      "Se lo voy a dar. / Voy a dárselo."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "هر دو ضمیر کنار هم می‌مانند. با فعل صرف‌شده در جملهٔ خبری معمولاً پیش از فعل می‌آیند. با ساختی مثل `ir a + infinitivo` می‌توان هر دو را به آخرِ مصدر چسباند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "¿Mi número? Te lo escribo aquí.",
+       "fa": "شماره‌ام؟ همین‌جا برایت می‌نویسمش.",
+       "highlights": [
+        [
+         12,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "La receta, se la paso a Irene esta noche.",
+       "fa": "دستور غذا را امشب برای ایرنه می‌فرستم.",
+       "highlights": [
+        [
+         11,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Los libros, se los devolvemos mañana a Julia.",
+       "fa": "کتاب‌ها را فردا به خولیا پس می‌دهیم.",
+       "highlights": [
+        [
+         12,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "¿Las cajas? Voy a llevárselas a los vecinos.",
+       "fa": "جعبه‌ها؟ قرار است آن‌ها را برای همسایه‌ها ببرم.",
+       "highlights": [
+        [
+         24,
+         29
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Chicos, ¿os lo repito más despacio?",
+       "fa": "بچه‌ها، آهسته‌تر برایتان تکرار کنم؟",
+       "highlights": [
+        [
+         9,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿La bici? Mi hermano me la presta hasta el viernes.",
+       "fa": "دوچرخه؟ برادرم تا جمعه آن را به من قرض می‌دهد.",
+       "highlights": [
+        [
+         21,
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Le la entrego esta tarde.",
+     "right": "Se la entrego esta tarde.",
+     "why": "پیش از `la`، ضمیر گیرندهٔ `le` به `se` تبدیل می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "ضمیر مفعول مستقیم را با خودِ مفعول هماهنگ کنید. برای یک نامه به چند نفر می‌گوییم `Se la envío a todos`. برای چند نامه می‌گوییم `Se las envío a todos`."
+      },
+      {
+       "kind": "li",
+       "text": "وقتی به مصدر ضمیر می‌چسبانیم، تکیه روی همان هجای فعل می‌ماند. طبق قواعد املای کلمهٔ تازه ممکن است نشانهٔ تکیه (`tilde`) لازم شود، مثل `dar → dárselo`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preposiciones-de-lugar-y-tiempo",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Las preposiciones básicas de lugar, dirección y tiempo",
+   "titleFa": "حروف اضافهٔ مکان، جهت و زمان",
+   "aliasesEs": [
+    "En, a, de, desde y hasta",
+    "Lugar, destino y hora"
+   ],
+   "aliasesFa": [
+    "حرف اضافهٔ مکان",
+    "حرف اضافهٔ زمان"
+   ],
+   "related": [
+    "contracciones-al-del",
+    "por-y-para",
+    "hora-y-fecha"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "حرف اضافه (`preposición`) کمک می‌کند بگوییم چیزی کجاست، حرکت از کجا به کجاست یا اتفاقی چه وقت می‌افتد. برای نمونه، `en` مکان، `a` مقصد و `de` مبدأ را نشان می‌دهد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "مکان و مقصد را جدا کنید. `Estoy en casa` یعنی «در خانه‌ام» و `Voy a casa` یعنی «دارم به خانه می‌روم»."
+      },
+      {
+       "kind": "li",
+       "text": "برای گفتن ساعتِ وقوع یک رویداد معمولاً `a`، و برای ماه یا سال معمولاً `en` می‌آید. برای دو سرِ بازه، `de … a` یا `desde … hasta` را به کار می‌بریم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "estar en + lugar · ir a + destino · venir de + origen",
+      "a las ocho · en mayo · de lunes a viernes",
+      "desde + inicio · hasta + límite"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "برای بیان موقعیت مکانی، ترکیب‌هایی مثل `delante de` (جلویِ) و `al lado de` (کنارِ) داریم. `a + el` به `al` و `de + el` به `del` تبدیل می‌شود، مگر اینکه `El` جزئی از یک نام خاص باشد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El botiquín está en el baño.",
+       "fa": "جعبهٔ کمک‌های اولیه در حمام است.",
+       "highlights": [
+        [
+         17,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "El sábado vamos al museo.",
+       "fa": "شنبه به موزه می‌رویم.",
+       "highlights": [
+        [
+         16,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Vengo de Zaragoza.",
+       "fa": "از ساراگوسا می‌آیم.",
+       "highlights": [
+        [
+         6,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La clase empieza a las nueve.",
+       "fa": "کلاس ساعت نُه شروع می‌شود.",
+       "highlights": [
+        [
+         17,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "La feria es en octubre.",
+       "fa": "نمایشگاه در ماه اکتبر است.",
+       "highlights": [
+        [
+         12,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "El centro está abierto desde las ocho hasta las dos.",
+       "fa": "مرکز از ساعت هشت تا دو باز است.",
+       "highlights": [
+        [
+         23,
+         28
+        ],
+        [
+         38,
+         43
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La reunión empieza en las ocho en punto.",
+     "right": "La reunión empieza a las ocho en punto.",
+     "why": "برای گفتن ساعت دقیقِ شروع، `a las ocho` می‌گوییم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `El lunes trabajo` قبل از نام روز حرف اضافه نمی‌آید. برای تکرار هفتگی می‌گوییم `Los lunes trabajo`، یعنی «دوشنبه‌ها کار می‌کنم»."
+      },
+      {
+       "kind": "li",
+       "text": "حرکت همیشه به معنی رفتن به مقصد نیست. در `Paseamos en el parque`، پارک جایی است که قدم می‌زنیم."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-y-para",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Por y para",
+   "titleFa": "کاربردهای `por` و `para`",
+   "aliasesEs": [
+    "Usos de por y para",
+    "Causa y finalidad"
+   ],
+   "aliasesFa": [
+    "علت و هدف",
+    "فرق دو حرف اضافهٔ پرکاربرد"
+   ],
+   "related": [
+    "preposiciones-de-lugar-y-tiempo",
+    "finalidad-con-para-que",
+    "conectores-basicos"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "هر دو حرف اضافه (`preposición`) ممکن است در فارسی «برای» ترجمه شوند. `Por` اغلب دلیل، مسیر یا وسیله را نشان می‌دهد. `Para` اغلب هدف، گیرنده یا مهلت را نشان می‌دهد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای دلیلِ کاری می‌توان گفت `por miedo` (از ترس) و برای مسیری که از آن عبور می‌کنیم `por el túnel` (از تونل)."
+      },
+      {
+       "kind": "li",
+       "text": "برای بیان هدفِ یک کار می‌توان از `para + infinitivo` استفاده کرد، مثل `para descansar` (برای استراحت). برای گیرنده می‌توان گفت `para ti` (برای تو)."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "por + causa / recorrido / medio",
+      "para + finalidad / destinatario / plazo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "به تفاوتِ «چرا این کار را می‌کنی؟» و «می‌خواهی با این کار به چه چیزی برسی؟» دقت کنید. در `Lo hago por necesidad` نیاز دلیلِ کار است. در `Lo hago para ahorrar` پس‌انداز هدفِ کار است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "No salimos por el mal tiempo.",
+       "fa": "به‌خاطر هوای بد بیرون نمی‌رویم.",
+       "highlights": [
+        [
+         11,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Paseamos por el casco antiguo de Toledo.",
+       "fa": "در بافت قدیمی تولدو قدم می‌زنیم.",
+       "highlights": [
+        [
+         9,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Te mando el plano por correo electrónico.",
+       "fa": "نقشه را با ایمیل برایت می‌فرستم.",
+       "highlights": [
+        [
+         18,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Uso gafas para leer.",
+       "fa": "برای خواندن عینک می‌زنم.",
+       "highlights": [
+        [
+         10,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Este bizcocho es para vosotros.",
+       "fa": "این کیک برای شماست.",
+       "highlights": [
+        [
+         17,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Necesito las cifras para el jueves.",
+       "fa": "تا پنجشنبه به ارقام نیاز دارم.",
+       "highlights": [
+        [
+         20,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Este regalo es por tú.",
+     "right": "Este regalo es para ti.",
+     "why": "برای کسی که هدیه را می‌گیرد از `para` استفاده می‌کنیم. ضمیرِ «تو» بعد از این حرف اضافه `ti` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای قیمت پرداخت‌شده `por` رایج است، مثل `Compré la bici por cien euros`. در عبارت ثابتِ `por la mañana` هم `por` می‌آید."
+      },
+      {
+       "kind": "li",
+       "text": "در `Trabajo por ti` ممکن است منظور «به‌خاطر تو» یا «به‌جای تو» باشد. `Trabajo para ti` معمولاً یعنی «برای تو کار می‌کنم» و تو از کار من بهره می‌بری یا کارفرمای من هستی."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posicion-del-adjetivo",
+   "group": "basics",
+   "level": "A2",
+   "titleEs": "La posición del adjetivo",
+   "titleFa": "جای صفت",
+   "aliasesEs": [
+    "Adjetivo antes o después del nombre",
+    "Orden del sustantivo y el adjetivo"
+   ],
+   "aliasesFa": [
+    "صفت پیش از اسم",
+    "صفت پس از اسم"
+   ],
+   "related": [
+    "concordancia-del-adjetivo",
+    "genero-del-sustantivo",
+    "comparativos"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "صفت (`adjetivo`) در اسپانیایی اغلب بعد از اسم (`sustantivo`) می‌آید. بعضی صفت‌ها پیش از اسم هم می‌آیند و جابه‌جایی گاهی معنی یا تأکید جمله را عوض می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای مشخص کردن رنگ، ملیت یا نوع، معمولاً صفت را بعد از اسم می‌آوریم، مثل `una camisa azul` و `un escritor chileno`."
+      },
+      {
+       "kind": "li",
+       "text": "پیش از اسم، صفت گاهی بیشتر نظر گوینده را می‌رساند. `Una gran ciudad` معمولاً شهر مهم یا فوق‌العاده‌ای است و `una ciudad grande` بر بزرگیِ اندازهٔ شهر تأکید می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "nombre + adjetivo: una casa blanca",
+      "adjetivo + nombre: un buen día",
+      "un viejo amigo (amistad de hace años) / un amigo viejo (edad avanzada)"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فارسی صفت معمولاً با کسرهٔ اضافه بعد از اسم می‌آید، مثل «شهرِ بزرگ». در اسپانیایی برای پیوند اسم و صفت کسره‌ای نداریم و خودِ صفت معمولاً از نظر جنس و شمار با اسم هماهنگ می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Llevo una bufanda verde.",
+       "fa": "یک شال‌گردن سبز به گردن دارم.",
+       "highlights": [
+        [
+         10,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Viven en una casa pequeña.",
+       "fa": "در خانه‌ای کوچک زندگی می‌کنند.",
+       "highlights": [
+        [
+         13,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Es un buen momento para hablar.",
+       "fa": "وقت خوبی برای صحبت کردن است.",
+       "highlights": [
+        [
+         6,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Cenamos con un viejo amigo de mi padre.",
+       "fa": "با یکی از دوستان قدیمی پدرم شام می‌خوریم.",
+       "highlights": [
+        [
+         15,
+         26
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Es mi primera visita a Bilbao.",
+       "fa": "این اولین بار است که به بیلبائو می‌آیم.",
+       "highlights": [
+        [
+         6,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Elsa es una gran médica.",
+       "fa": "السا پزشک فوق‌العاده‌ای است.",
+       "highlights": [
+        [
+         12,
+         23
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Es un bueno profesor.",
+     "right": "Es un buen profesor.",
+     "why": "پیش از اسم مذکر مفرد، `bueno` کوتاه می‌شود و به شکل `buen` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "کوتاه‌شدن صفت پیش از اسم را حذف آخرِ واژه (`apócope`) می‌نامند. `Bueno` و `malo` پیش از اسم مذکر مفرد `buen` و `mal` می‌شوند. `Grande` در جای معمولِ پیش از اسم مفرد، چه مذکر چه مؤنث، `gran` می‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "در `un pobre hombre` معمولاً دلمان برای آن مرد می‌سوزد. `Un hombre pobre` معمولاً مردی است که پول کافی ندارد. این تغییر معنا در همهٔ صفت‌ها رخ نمی‌دهد."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comparativos",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Los comparativos de superioridad, igualdad e inferioridad",
+   "titleFa": "ساخت‌های مقایسه‌ای",
+   "aliasesEs": [
+    "Más, menos y tan",
+    "Comparación de grado y cantidad"
+   ],
+   "aliasesFa": [
+    "صفت تفضیلی",
+    "مقایسهٔ برابری"
+   ],
+   "related": [
+    "superlativos",
+    "muy-y-mucho",
+    "concordancia-del-adjetivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با ساخت مقایسه‌ای (`comparativo`) می‌گوییم کسی یا چیزی در یک ویژگی از دیگری بالاتر یا پایین‌تر است یا با آن برابری می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای صفت از `más … que` (بیشتر از)، `menos … que` (کمتر از) و `tan … como` (به‌اندازهٔ) استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای برابریِ مقدارِ یک اسم، `tanto … como` می‌آید و `tanto` با اسم هماهنگ می‌شود. اگر خودِ کار را مقایسه کنیم، می‌گوییم `trabaja tanto como yo`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "más / menos + adjetivo + que",
+      "tan + adjetivo o adverbio + como",
+      "tanto / tanta / tantos / tantas + nombre + como",
+      "bueno → mejor · malo → peor"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فارسی برای ساخت صفت تفضیلی معمولاً «ـتر» و «از» می‌آوریم. در الگوی اسپانیاییِ `más rápido que`، `más` پیش از صفت و `que` پیش از طرف دوم مقایسه است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El tren es más rápido que el autobús.",
+       "fa": "قطار از اتوبوس سریع‌تر است.",
+       "highlights": [
+        [
+         11,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Mi mochila pesa menos que la tuya.",
+       "fa": "کوله‌ام از کوله‌ات سبک‌تر است.",
+       "highlights": [
+        [
+         16,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "La sala de arriba es tan grande como esta.",
+       "fa": "سالن طبقهٔ بالا به‌اندازهٔ این سالن بزرگ است.",
+       "highlights": [
+        [
+         21,
+         36
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Hoy hay tantas bicis como coches en la plaza.",
+       "fa": "امروز در میدان به تعداد ماشین‌ها دوچرخه هست.",
+       "highlights": [
+        [
+         8,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Este café está mejor que el de ayer.",
+       "fa": "طعم این قهوه از قهوهٔ دیروز بهتر است.",
+       "highlights": [
+        [
+         15,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Por la autovía se tarda menos tiempo que por la carretera vieja.",
+       "fa": "از مسیر بزرگراه زودتر می‌رسیم تا از جادهٔ قدیمی.",
+       "highlights": [
+        [
+         24,
+         40
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Esta ruta es tan corta que la otra.",
+     "right": "Esta ruta es tan corta como la otra.",
+     "why": "برای برابریِ دو مسیر، الگو `tan … como` است. `Tan … que` برای بیان نتیجه به کار می‌رود و پس از `que` جمله‌ای می‌آید که آن نتیجه را بیان کند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "پیش از عددی که حدّ مقدار را نشان می‌دهد، معمولاً `de` می‌آید. `Más de diez euros` یعنی «بیش از ۱۰ یورو»."
+      },
+      {
+       "kind": "li",
+       "text": "برای مقایسهٔ معمولِ خوبی یا بدی از `mejor` و `peor` استفاده کنید. در مقایسهٔ سن هم `mayor` و `menor` رایج‌اند."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "superlativos",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Los superlativos relativos y absolutos",
+   "titleFa": "صفت عالی نسبی و مطلق",
+   "aliasesEs": [
+    "Superlativo relativo y absoluto",
+    "El más, el menos y -ísimo"
+   ],
+   "aliasesFa": [
+    "صفت عالی",
+    "شدت زیاد صفت"
+   ],
+   "related": [
+    "comparativos",
+    "muy-y-mucho",
+    "concordancia-del-adjetivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "عالیِ نسبی (`superlativo relativo`) بالاترین یا پایین‌ترین درجهٔ یک ویژگی را در یک گروه نشان می‌دهد. عالیِ مطلق (`superlativo absoluto`) شدت زیاد را می‌رساند، بدون اینکه گروهی برای مقایسه لازم باشد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای نشان دادن رتبه در یک گروه، می‌توانیم از حرف تعریف معین (`artículo determinado`) همراه `más` یا `menos` استفاده کنیم. در `la más alta del equipo`، تیم گروه مقایسه است."
+      },
+      {
+       "kind": "li",
+       "text": "برای شدت زیاد می‌توان `muy` پیش از صفت یا پسوند `-ísimo` را به کار برد. مثلاً `muy caro` و `carísimo` هر دو یعنی «خیلی گران»."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "el / la / los / las + (nombre) + más / menos + adjetivo (+ de + grupo)",
+      "el coche más barato del barrio",
+      "muy rápido / rapidísimo · muy rápida / rapidísima"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "اگر معلوم باشد به چه کسی یا چه چیزی اشاره می‌کنیم، می‌توانیم اسم را حذف کنیم، مثل `la más rápida`. در بسیاری از صفت‌ها، برای ساخت `-ísimo` واکهٔ پایانی حذف می‌شود، مثل `clara → clarísima`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Lola es la más joven del equipo.",
+       "fa": "لولا جوان‌ترین عضو تیم است.",
+       "highlights": [
+        [
+         8,
+         31
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Estos son los tomates más baratos del mercado.",
+       "fa": "این‌ها ارزان‌ترین گوجه‌های بازارند.",
+       "highlights": [
+        [
+         10,
+         45
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Es la calle menos ruidosa del barrio.",
+       "fa": "این کم‌سروصداترین خیابان محله است.",
+       "highlights": [
+        [
+         3,
+         36
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La sopa está calentísima.",
+       "fa": "سوپ حسابی داغ است.",
+       "highlights": [
+        [
+         13,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Las mochilas son muy ligeras.",
+       "fa": "کوله‌ها خیلی سبک‌اند.",
+       "highlights": [
+        [
+         17,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Son las mejores croquetas del pueblo.",
+       "fa": "این‌ها بهترین کروکت‌های این شهرک‌اند.",
+       "highlights": [
+        [
+         4,
+         36
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Es la mesa el más grande de la tienda.",
+     "right": "Es la mesa más grande de la tienda.",
+     "why": "وقتی اسمِ `mesa` را می‌آوریم، حرف تعریفِ `la` پیش از اسم کافی است. عبارت `más grande` پس از اسم می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با `mejor` و `peor` برای گفتن «بهترین» و «بدترین» کافی است حرف تعریف بیاوریم، مثل `el mejor` یا `las peores`."
+      },
+      {
+       "kind": "li",
+       "text": "گاهی املای بن عوض می‌شود تا صدا حفظ شود، مثل `rico → riquísimo`. بعضی صفت‌ها هم صورت ویژه دارند، مثل `amable → amabilísimo`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperativo-afirmativo",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "El imperativo afirmativo",
+   "titleFa": "امر مثبت",
+   "aliasesEs": [
+    "Órdenes afirmativas",
+    "Formas de tú y vosotros"
+   ],
+   "aliasesFa": [
+    "امر مثبت",
+    "دستور و درخواست"
+   ],
+   "related": [
+    "imperativo-con-pronombres",
+    "imperativo-negativo",
+    "vosotros-y-ustedes"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "وجه امریِ مثبت (`imperativo afirmativo`) برای دستور، راهنمایی یا دعوت به انجام کاری به کار می‌رود. در خطاب خودمانی، برای یک نفر شکلِ `tú` و در بیشترِ اسپانیا برای چند نفر شکلِ `vosotros` را به کار می‌بریم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای دستور و راهنمایی ساده، مثل باز کردن پنجره یا رفتن به سمت راست، می‌توان فعل امری آورد."
+      },
+      {
+       "kind": "li",
+       "text": "امر همیشه تند یا آمرانه نیست. با لحن مناسب و `por favor` می‌تواند درخواست دوستانه باشد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "tú: habla / come / abre",
+      "vosotros: hablad / comed / abrid",
+      "usted / ustedes: hable / hablen · coma / coman"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شکلِ باقاعدهٔ `tú` مثل سوم‌شخص مفردِ حالِ اخباری (`presente de indicativo`) است. برای شکلِ `vosotros`، به‌جای `-r` آخر مصدر `-d` بگذارید. برای `usted` و `ustedes` از صورت‌های حال التزامی (`presente de subjuntivo`) استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Abre la ventana, por favor.",
+       "fa": "لطفاً پنجره را باز کن.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Ven a la cocina un momento.",
+       "fa": "یک لحظه بیا آشپزخانه.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Elegid un color, chicos.",
+       "fa": "بچه‌ها، یک رنگ انتخاب کنید.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Leed el cartel antes de entrar.",
+       "fa": "قبل از ورود تابلو را بخوانید.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Haz una copia de la llave.",
+       "fa": "یک کلید یدک درست کن.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Ponga su nombre aquí, señora.",
+       "fa": "خانم، اسمتان را اینجا بنویسید.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Vosotros, habladéis más alto.",
+     "right": "Vosotros, hablad más alto.",
+     "why": "برای امرِ مثبتِ `vosotros`، `hablar` به `hablad` تبدیل می‌شود. به آخر این شکل پایان دیگری اضافه نمی‌کنیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شکل‌های بی‌قاعدهٔ پرکاربرد برای `tú` عبارت‌اند از `di, haz, ve, pon, sal, sé, ten, ven`."
+      },
+      {
+       "kind": "li",
+       "text": "در بیشترِ آمریکای لاتین، برای خطاب به چند نفر از `ustedes` و شکل‌هایی مثل `hablen` استفاده می‌کنند، حتی در موقعیت خودمانی."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperativo-con-pronombres",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "El imperativo afirmativo con pronombres y su acentuación",
+   "titleFa": "ضمیر در امر مثبت",
+   "aliasesEs": [
+    "Pronombres enclíticos en el imperativo",
+    "Dímelo, siéntate y sentaos"
+   ],
+   "aliasesFa": [
+    "ضمیر چسبیده به فعل امر",
+    "تکیه در امر مثبت"
+   ],
+   "related": [
+    "imperativo-afirmativo",
+    "combinacion-de-pronombres",
+    "acento-y-tilde",
+    "imperativo-negativo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در وجه امریِ مثبت (`imperativo afirmativo`)، ضمیرِ پی‌بستی (`pronombre enclítico`) به آخر فعل می‌چسبد و با آن یک کلمه می‌سازد. اگر دو ضمیر باشد، ضمیر مفعول غیرمستقیم قبل از ضمیر مفعول مستقیم می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای کوتاه کردن دستور، مثلاً وقتی معلوم است دربارهٔ کدام کتاب حرف می‌زنیم، `Lee el libro` را به `Léelo` تبدیل می‌کنیم."
+      },
+      {
+       "kind": "li",
+       "text": "در امر مثبتِ فعل‌های بازتابی (`verbos reflexivos`) هم ضمیرِ بازتابی به آخر فعل می‌چسبد، مثل `siéntate` (بنشین)."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "imperativo + pronombre → pon + lo → ponlo",
+      "imperativo + indirecto + directo → da + me + lo → dámelo",
+      "sentad + os → sentaos"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "تکیه (`acento prosódico`) روی همان هجا از فعل می‌ماند. بعد از چسباندن ضمیر، طبق قواعد املای کلمهٔ تازه گاهی نشانهٔ تکیه (`tilde`) لازم است. مثلاً `dámelo` روی هجای سوم از آخر تکیه دارد، ولی `ponlo` روی هجای یکی‌مانده‌به‌آخر."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El paraguas está ahí. Cógelo, que llueve.",
+       "fa": "چتر آنجاست. بردارش، چون باران می‌بارد.",
+       "highlights": [
+        [
+         22,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Tienes el recibo? Guárdalo en la carpeta.",
+       "fa": "رسید را داری؟ در پوشه نگهش دار.",
+       "highlights": [
+        [
+         19,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Esa anécdota es genial. Cuéntanosla otra vez.",
+       "fa": "آن خاطره خیلی جالب است. یک بار دیگر برایمان تعریفش کن.",
+       "highlights": [
+        [
+         24,
+         35
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Chicos, sentaos aquí un momento.",
+       "fa": "بچه‌ها، یک لحظه اینجا بنشینید.",
+       "highlights": [
+        [
+         8,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Ya tienes la dirección? Mándamela por mensaje.",
+       "fa": "نشانی را گرفته‌ای؟ با پیام برایم بفرست.",
+       "highlights": [
+        [
+         25,
+         34
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Si ya tenéis las entradas, enseñádselas al portero.",
+       "fa": "اگر بلیت‌ها را دارید، به مسئول ورودی نشانشان دهید.",
+       "highlights": [
+        [
+         27,
+         39
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Da me lo ahora.",
+     "right": "Dámelo ahora.",
+     "why": "در امرِ مثبت، `me` و `lo` به فعل می‌چسبند. تکیه روی `da` می‌ماند و در کلمهٔ `dámelo` باید آن را بنویسیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در امر مثبتِ `vosotros` معمولاً پیش از `os`، `d` پایانی حذف می‌شود، مثل `sentaos`. برای `irse`، صورت سنتیِ معیار `idos` است. صورت رایجِ `iros` هم پذیرفته است."
+      },
+      {
+       "kind": "li",
+       "text": "در امر منفی ضمیر پیش از فعل می‌آید و جدا نوشته می‌شود، مثل `No lo abras`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conectores-basicos",
+   "group": "structures",
+   "level": "A2",
+   "titleEs": "Conectores básicos de adición, contraste, causa y consecuencia",
+   "titleFa": "پیوند جمله‌ها",
+   "aliasesEs": [
+    "Y, pero, porque y así que",
+    "Adición, contraste, causa y consecuencia"
+   ],
+   "aliasesFa": [
+    "ربط جمله‌ها",
+    "علت و نتیجه"
+   ],
+   "related": [
+    "negacion",
+    "relativas-con-que",
+    "conectores-argumentativos"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "واژه‌ها و عبارت‌های ربط (`conectores`) رابطهٔ بین دو بخش را روشن می‌کنند. `Y` چیزی اضافه می‌کند، `pero` تفاوت یا تقابل می‌آورد، `porque` علت را می‌گوید و `así que` نتیجه را معرفی می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با `y` دو خبر یا دو چیز را به هم وصل کنید. با `pero` نکته‌ای بیاورید که با انتظارِ حاصل از بخش اول فرق دارد."
+      },
+      {
+       "kind": "li",
+       "text": "اگر اول نتیجه را گفتید، برای آوردن دلیل می‌توانید از `porque` استفاده کنید. اگر اول دلیل را گفتید، با `así que` یا `por eso` نتیجه را بیاورید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "A + y + B",
+      "A, pero B",
+      "resultado + porque + causa",
+      "causa, así que + resultado"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پیش از `pero` و `así que` وقتی دو جمله را به هم وصل می‌کنند، معمولاً ویرگول می‌آید. `Por eso` می‌تواند جملهٔ تازه‌ای را شروع کند، مثل `No tengo coche. Por eso voy en metro`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Lucía compra pan y Diego prepara el café.",
+       "fa": "لوسیا نان می‌خرد و دیه‌گو قهوه درست می‌کند.",
+       "highlights": [
+        [
+         17,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "El abrigo es bonito, pero me queda grande.",
+       "fa": "پالتو قشنگ است، اما برایم گشاد است.",
+       "highlights": [
+        [
+         21,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Llevo botas porque hay barro en el camino.",
+       "fa": "پوتین پوشیده‌ام چون مسیر گِلی است.",
+       "highlights": [
+        [
+         12,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "No quedan entradas, así que volvemos a casa.",
+       "fa": "دیگر بلیتی نیست، پس برمی‌گردیم خانه.",
+       "highlights": [
+        [
+         20,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Mañana es festivo. Por eso no hay clase.",
+       "fa": "فردا تعطیل است. برای همین کلاس نداریم.",
+       "highlights": [
+        [
+         19,
+         26
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "En el mercadillo venden libros e historietas.",
+       "fa": "در بازارچه کتاب و داستان مصور می‌فروشند.",
+       "highlights": [
+        [
+         31,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Voy a pie porqué no hay autobús.",
+     "right": "Voy a pie porque no hay autobús.",
+     "why": "برای آوردن علت، `porque` را یک‌کلمه و بدون نشانهٔ تکیه می‌نویسیم. `El porqué` اسم است و معنی «دلیل» می‌دهد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`Y` پیش از صدای «ای» معمولاً به `e` تبدیل می‌شود، مثل `pan e higos`. پیش از واژه‌هایی مثل `hielo` که با صدایی شبیه «یـ» آغاز می‌شوند، `y` می‌ماند، مثل `agua y hielo`."
+      },
+      {
+       "kind": "li",
+       "text": "برای رد یک گزینه و آوردن جایگزین از `sino` استفاده می‌کنیم، مثل `No quiero té, sino café`. `Pero` معمولاً نکتهٔ قبلی را رد نمی‌کند."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

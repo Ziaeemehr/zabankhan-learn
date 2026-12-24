@@ -1,0 +1,997 @@
+{
+ "version": 1,
+ "exercises": {
+  "alfabeto-y-pronunciacion": [
+   {
+    "id": "alfabeto-y-pronunciacion.e1",
+    "type": "choice",
+    "prompt": "¿Qué grupo tiene una u que se pronuncia?",
+    "options": [
+     "güe",
+     "gue",
+     "que"
+    ],
+    "answer": 0,
+    "explanationFa": "دو نقطهٔ روی `u` در `güe` نشان می‌دهد این حرف خوانده می‌شود."
+   },
+   {
+    "id": "alfabeto-y-pronunciacion.e2",
+    "type": "choice",
+    "prompt": "¿En qué palabra la c suena como la k de «kilo»?",
+    "options": [
+     "cena",
+     "copa",
+     "cita"
+    ],
+    "answer": 1,
+    "explanationFa": "در `copa` بعد از `c` حرف `o` آمده و `c` صدای «ک» دارد."
+   },
+   {
+    "id": "alfabeto-y-pronunciacion.e3",
+    "type": "choice",
+    "prompt": "Completa el saludo: ¡__ola, Ana!",
+    "options": [
+     "J",
+     "G",
+     "H"
+    ],
+    "answer": 2,
+    "explanationFa": "سلام را `hola` می‌نویسیم. `h` در این واژه خوانده نمی‌شود."
+   },
+   {
+    "id": "alfabeto-y-pronunciacion.e4",
+    "type": "choice",
+    "prompt": "¿Qué palabra tiene una h muda fuera del grupo «ch»?",
+    "options": [
+     "hielo",
+     "chico",
+     "churro"
+    ],
+    "answer": 0,
+    "explanationFa": "در `hielo` حرف `h` خوانده نمی‌شود. در دو گزینهٔ دیگر، ترکیبِ `ch` صدای «چ» دارد."
+   },
+   {
+    "id": "alfabeto-y-pronunciacion.e5",
+    "type": "choice",
+    "prompt": "Completa el nombre del país: Espa__a.",
+    "options": [
+     "n",
+     "ñ",
+     "ll"
+    ],
+    "answer": 1,
+    "explanationFa": "نام کشور `España` است و با حرف `ñ` نوشته می‌شود."
+   }
+  ],
+  "acento-y-tilde": [
+   {
+    "id": "acento-y-tilde.e1",
+    "type": "choice",
+    "prompt": "¿Cómo se escribe la bebida? Quiero un ___.",
+    "options": [
+     "cafe",
+     "cáfe",
+     "café"
+    ],
+    "answer": 2,
+    "explanationFa": "تکیهٔ `café` روی هجای آخر است و واژه به حرف صدادار ختم می‌شود."
+   },
+   {
+    "id": "acento-y-tilde.e2",
+    "type": "choice",
+    "prompt": "¿Qué sílaba se pronuncia con más fuerza en «teléfono»?",
+    "options": [
+     "lé",
+     "te",
+     "fo"
+    ],
+    "answer": 0,
+    "explanationFa": "علامت تکیه در `teléfono` روی `é` است، پس هجای `lé` برجسته‌تر است."
+   },
+   {
+    "id": "acento-y-tilde.e3",
+    "type": "choice",
+    "prompt": "¿Qué palabra está bien escrita?",
+    "options": [
+     "facíl",
+     "fácil",
+     "facil"
+    ],
+    "answer": 1,
+    "explanationFa": "تکیهٔ `fácil` روی هجای اول است و واژه به `l` ختم می‌شود."
+   },
+   {
+    "id": "acento-y-tilde.e4",
+    "type": "choice",
+    "prompt": "¿Qué palabra tiene el acento en la última sílaba?",
+    "options": [
+     "libro",
+     "médico",
+     "papel"
+    ],
+    "answer": 2,
+    "explanationFa": "در `papel` تکیه روی `pel` است. واژه به `l` ختم می‌شود و برای این جای تکیه علامت لازم نیست."
+   },
+   {
+    "id": "acento-y-tilde.e5",
+    "type": "choice",
+    "prompt": "Completa con la palabra bien escrita: España es un ___.",
+    "options": [
+     "país",
+     "pais",
+     "páis"
+    ],
+    "answer": 0,
+    "explanationFa": "در `país` حرف `í` تکیه دارد و با `a` در دو هجای جداست."
+   }
+  ],
+  "numeros": [
+   {
+    "id": "numeros.e1",
+    "type": "choice",
+    "prompt": "Completa con el número 21: La caja tiene ___ velas.",
+    "options": [
+     "veintiuno",
+     "veintiuna",
+     "veintiún"
+    ],
+    "answer": 1,
+    "explanationFa": "پیش از اسم مؤنث `velas`، عدد ۲۱ به شکل `veintiuna` می‌آید."
+   },
+   {
+    "id": "numeros.e2",
+    "type": "choice",
+    "prompt": "Completa con el número 100: Hay ___ personas.",
+    "options": [
+     "ciento",
+     "cientos",
+     "cien"
+    ],
+    "answer": 2,
+    "explanationFa": "برای عدد دقیقِ ۱۰۰ پیش از اسم از `cien` استفاده می‌کنیم."
+   },
+   {
+    "id": "numeros.e3",
+    "type": "choice",
+    "prompt": "¿Cómo se escribe 104?",
+    "options": [
+     "ciento cuatro",
+     "cien cuatro",
+     "ciento y cuatro"
+    ],
+    "answer": 0,
+    "explanationFa": "برای ۱۰۴ می‌گوییم `ciento cuatro`. بین صدگان و یکان `y` نمی‌آید."
+   },
+   {
+    "id": "numeros.e4",
+    "type": "choice",
+    "prompt": "Completa con el número 32: Son ___ euros.",
+    "options": [
+     "treinta y doce",
+     "treinta y dos",
+     "treinta dos"
+    ],
+    "answer": 1,
+    "explanationFa": "در شکل رایجِ ۳۲، دهگان و یکان با `y` به هم وصل می‌شوند."
+   },
+   {
+    "id": "numeros.e5",
+    "type": "choice",
+    "prompt": "Completa con el número 300: La biblioteca tiene ___ revistas.",
+    "options": [
+     "trescientos",
+     "tres cientos",
+     "trescientas"
+    ],
+    "answer": 2,
+    "explanationFa": "چون `revistas` مؤنث است، شکل درستِ ۳۰۰ در این جمله `trescientas` است."
+   }
+  ],
+  "hora-y-fecha": [
+   {
+    "id": "hora-y-fecha.e1",
+    "type": "choice",
+    "prompt": "¿Qué hora es? El reloj marca la 1:15.",
+    "options": [
+     "Es la una y cuarto.",
+     "Son la una y cuarto.",
+     "Es las una y cuarto."
+    ],
+    "answer": 0,
+    "explanationFa": "برای یک و ربع، ساعت مفرد است و می‌گوییم `Es la una y cuarto`."
+   },
+   {
+    "id": "hora-y-fecha.e2",
+    "type": "choice",
+    "prompt": "¿Qué hora es? El reloj marca las 8:45.",
+    "options": [
+     "Son las ocho menos cuarto.",
+     "Son las nueve menos cuarto.",
+     "Son las nueve y cuarto."
+    ],
+    "answer": 1,
+    "explanationFa": "از ساعت نُه یک ربع کم کنید تا به ۸:۴۵ برسید."
+   },
+   {
+    "id": "hora-y-fecha.e3",
+    "type": "choice",
+    "prompt": "La película empieza ___ una.",
+    "options": [
+     "a las",
+     "al",
+     "a la"
+    ],
+    "answer": 2,
+    "explanationFa": "برای گفتن زمانِ شروع در ساعت یک، شکل درست `a la una` است."
+   },
+   {
+    "id": "hora-y-fecha.e4",
+    "type": "choice",
+    "prompt": "¿Qué fecha es el 14/02?",
+    "options": [
+     "El catorce de febrero.",
+     "El catorce de abril.",
+     "El dos de febrero."
+    ],
+    "answer": 0,
+    "explanationFa": "در این ترتیب، ۱۴ شمارهٔ روز و ۰۲ شمارهٔ ماه فوریه است."
+   },
+   {
+    "id": "hora-y-fecha.e5",
+    "type": "choice",
+    "prompt": "Completa: Hoy es 7 ___ septiembre.",
+    "options": [
+     "del",
+     "de",
+     "en"
+    ],
+    "answer": 1,
+    "explanationFa": "بین شمارهٔ روز و نام ماه از `de` استفاده می‌کنیم."
+   }
+  ],
+  "pronombres-de-sujeto": [
+   {
+    "id": "pronombres-de-sujeto.e1",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «Ana y Marta»: ___ viven juntas.",
+    "options": [
+     "Nosotras",
+     "Vosotras",
+     "Ellas"
+    ],
+    "answer": 2,
+    "explanationFa": "گوینده دربارهٔ دو زن حرف می‌زند، پس ضمیر سوم‌شخص جمعِ مؤنث `ellas` درست است."
+   },
+   {
+    "id": "pronombres-de-sujeto.e2",
+    "type": "choice",
+    "prompt": "¿Qué pronombre puede ser el sujeto de «Vivo en León»?",
+    "options": [
+     "Yo",
+     "Tú",
+     "Él"
+    ],
+    "answer": 0,
+    "explanationFa": "شناسهٔ `vivo` اول‌شخص مفرد است و فاعل آن `yo` است."
+   },
+   {
+    "id": "pronombres-de-sujeto.e3",
+    "type": "choice",
+    "prompt": "Nuria dice: «Mi hermana y yo somos de Almería. ___ vivimos aquí».",
+    "options": [
+     "Ellas",
+     "Nosotras",
+     "Vosotras"
+    ],
+    "answer": 1,
+    "explanationFa": "نوریا خودش و خواهرش را در نظر دارد، پس `nosotras` می‌آید."
+   },
+   {
+    "id": "pronombres-de-sujeto.e4",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «Pablo»: ___ estudia japonés.",
+    "options": [
+     "El",
+     "Tú",
+     "Él"
+    ],
+    "answer": 2,
+    "explanationFa": "ضمیر «او» برای پابلو `él` است و علامت تکیه دارد."
+   },
+   {
+    "id": "pronombres-de-sujeto.e5",
+    "type": "choice",
+    "prompt": "¿Qué frase mantiene el sentido de «Tú comes aquí» sin el pronombre?",
+    "options": [
+     "Comes aquí.",
+     "Como aquí.",
+     "Comen aquí."
+    ],
+    "answer": 0,
+    "explanationFa": "شکل `comes` به‌تنهایی نشان می‌دهد فاعل `tú` است."
+   }
+  ],
+  "vosotros-y-ustedes": [
+   {
+    "id": "vosotros-y-ustedes.e1",
+    "type": "choice",
+    "prompt": "Completa con «tú»: ¿___ en casa, Alba?",
+    "options": [
+     "Estudia",
+     "Estudias",
+     "Estudiáis"
+    ],
+    "answer": 1,
+    "explanationFa": "با `tú` شکل `estudias` می‌آید."
+   },
+   {
+    "id": "vosotros-y-ustedes.e2",
+    "type": "choice",
+    "prompt": "Completa con «usted»: Señora Gil, ¿___ usted aquí?",
+    "options": [
+     "Vives",
+     "Vivís",
+     "Vive"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `usted` فعل را به شکل سوم‌شخص مفرد می‌آوریم."
+   },
+   {
+    "id": "vosotros-y-ustedes.e3",
+    "type": "choice",
+    "prompt": "Completa con «vosotros»: ¿___ vosotros al baloncesto?",
+    "options": [
+     "Jugáis",
+     "Juegas",
+     "Juegan"
+    ],
+    "answer": 0,
+    "explanationFa": "با `vosotros` فعل `jugar` به شکل `jugáis` صرف می‌شود."
+   },
+   {
+    "id": "vosotros-y-ustedes.e4",
+    "type": "choice",
+    "prompt": "Completa con «ustedes» y el verbo en tercera persona del plural: Señoras, ¿___ ustedes una mesa?",
+    "options": [
+     "Queréis",
+     "Quieren",
+     "Quiere"
+    ],
+    "answer": 1,
+    "explanationFa": "در الگوی معیار، فعل با `ustedes` به‌شکل سوم‌شخص جمع می‌آید: `quieren`."
+   },
+   {
+    "id": "vosotros-y-ustedes.e5",
+    "type": "choice",
+    "prompt": "Elige el pronombre que corresponde a «vosotros» si todas son chicas.",
+    "options": [
+     "Nosotras",
+     "Tú",
+     "Vosotras"
+    ],
+    "answer": 2,
+    "explanationFa": "برای خطاب خودمانی به گروهی که همه دخترند، شکل مؤنث جمع `vosotras` است."
+   }
+  ],
+  "verbo-ser": [
+   {
+    "id": "verbo-ser.e1",
+    "type": "choice",
+    "prompt": "Completa con «ser»: Yo ___ de Cáceres.",
+    "options": [
+     "soy",
+     "eres",
+     "es"
+    ],
+    "answer": 0,
+    "explanationFa": "شکل زمان حالِ `ser` برای `yo`، `soy` است."
+   },
+   {
+    "id": "verbo-ser.e2",
+    "type": "choice",
+    "prompt": "Completa con «ser»: Tú ___ mi vecino.",
+    "options": [
+     "es",
+     "eres",
+     "soy"
+    ],
+    "answer": 1,
+    "explanationFa": "برای فاعل `tú` شکل `eres` می‌آید."
+   },
+   {
+    "id": "verbo-ser.e3",
+    "type": "choice",
+    "prompt": "Completa con «ser»: Vosotras ___ de Oviedo.",
+    "options": [
+     "somos",
+     "son",
+     "sois"
+    ],
+    "answer": 2,
+    "explanationFa": "صرف `ser` برای `vosotras`، `sois` است."
+   },
+   {
+    "id": "verbo-ser.e4",
+    "type": "choice",
+    "prompt": "Completa con «ser»: Nosotros ___ músicos.",
+    "options": [
+     "somos",
+     "sois",
+     "son"
+    ],
+    "answer": 0,
+    "explanationFa": "شناسهٔ `somos` برای `nosotros` است."
+   },
+   {
+    "id": "verbo-ser.e5",
+    "type": "choice",
+    "prompt": "Completa con «ser»: Los vasos ___ de cristal.",
+    "options": [
+     "es",
+     "son",
+     "sois"
+    ],
+    "answer": 1,
+    "explanationFa": "فاعل `los vasos` سوم‌شخص جمع است، پس `son` درست است."
+   }
+  ],
+  "verbo-estar": [
+   {
+    "id": "verbo-estar.e1",
+    "type": "choice",
+    "prompt": "Completa con «estar»: Yo ___ en mi habitación.",
+    "options": [
+     "está",
+     "estás",
+     "estoy"
+    ],
+    "answer": 2,
+    "explanationFa": "در زمان حال، شکل `estar` برای `yo`، `estoy` است."
+   },
+   {
+    "id": "verbo-estar.e2",
+    "type": "choice",
+    "prompt": "Completa con «estar»: ¿Dónde ___ tú ahora?",
+    "options": [
+     "estás",
+     "está",
+     "estáis"
+    ],
+    "answer": 0,
+    "explanationFa": "با `tú` از `estás` استفاده می‌کنیم و روی `á` علامت تکیه می‌گذاریم."
+   },
+   {
+    "id": "verbo-estar.e3",
+    "type": "choice",
+    "prompt": "Completa con «estar»: La puerta ___ abierta.",
+    "options": [
+     "esta",
+     "está",
+     "están"
+    ],
+    "answer": 1,
+    "explanationFa": "فاعل `la puerta` مفرد است و شکل فعل `está` علامت تکیه دارد."
+   },
+   {
+    "id": "verbo-estar.e4",
+    "type": "choice",
+    "prompt": "Completa con «estar»: Nosotros ___ en la plaza.",
+    "options": [
+     "estáis",
+     "están",
+     "estamos"
+    ],
+    "answer": 2,
+    "explanationFa": "شکل `estar` با `nosotros`، `estamos` است."
+   },
+   {
+    "id": "verbo-estar.e5",
+    "type": "choice",
+    "prompt": "Completa con «estar»: ¿Vosotras ___ listas?",
+    "options": [
+     "estáis",
+     "están",
+     "estamos"
+    ],
+    "answer": 0,
+    "explanationFa": "با `vosotras` باید `estáis` بیاوریم."
+   }
+  ],
+  "ser-y-estar": [
+   {
+    "id": "ser-y-estar.e1",
+    "type": "choice",
+    "prompt": "Completa con «ser» o «estar»: Lucía ___ de Huelva. Nació allí.",
+    "options": [
+     "está",
+     "es",
+     "eres"
+    ],
+    "answer": 1,
+    "explanationFa": "برای گفتن زادگاهِ لوسیا، `ser de` را به صورت سوم‌شخص مفرد، یعنی `es de`، می‌آوریم."
+   },
+   {
+    "id": "ser-y-estar.e2",
+    "type": "choice",
+    "prompt": "¿Dónde están los platos? Los platos ___ en el armario.",
+    "options": [
+     "son",
+     "está",
+     "están"
+    ],
+    "answer": 2,
+    "explanationFa": "جمله جای بشقاب‌ها را می‌گوید و `los platos` جمع است، پس `están` می‌آید."
+   },
+   {
+    "id": "ser-y-estar.e3",
+    "type": "choice",
+    "prompt": "Completa con «ser» para indicar dónde se celebra la reunión: La reunión ___ en la sala dos.",
+    "options": [
+     "es",
+     "son",
+     "eres"
+    ],
+    "answer": 0,
+    "explanationFa": "برای گفتن محل برگزاری جلسه، شکل مفردِ `ser` یعنی `es` را می‌آوریم."
+   },
+   {
+    "id": "ser-y-estar.e4",
+    "type": "choice",
+    "prompt": "¿Cómo se encuentra Ana hoy? Ana ___ bien, gracias.",
+    "options": [
+     "es",
+     "está",
+     "están"
+    ],
+    "answer": 1,
+    "explanationFa": "برای گفتن حال آنا از شکل مفردِ `estar` استفاده می‌کنیم: `está bien`."
+   },
+   {
+    "id": "ser-y-estar.e5",
+    "type": "choice",
+    "prompt": "Completa con «ser» o «estar»: Ana y Eva ___ dentistas. Es su profesión.",
+    "options": [
+     "están",
+     "es",
+     "son"
+    ],
+    "answer": 2,
+    "explanationFa": "برای گفتن شغل دو نفر، `ser` را به شکل جمع، یعنی `son`، می‌آوریم."
+   }
+  ],
+  "genero-del-sustantivo": [
+   {
+    "id": "genero-del-sustantivo.e1",
+    "type": "choice",
+    "prompt": "Completa: Madrid es ___ capital de España.",
+    "options": [
+     "la",
+     "el",
+     "los"
+    ],
+    "answer": 0,
+    "explanationFa": "در معنیِ «پایتخت»، `capital` مؤنث است، بنابراین `la capital` می‌گوییم."
+   },
+   {
+    "id": "genero-del-sustantivo.e2",
+    "type": "choice",
+    "prompt": "Elige la forma correcta para hablar de una parte del cuerpo.",
+    "options": [
+     "el mano",
+     "la mano",
+     "los mano"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `mano` مؤنث است، با اینکه به `-o` ختم می‌شود."
+   },
+   {
+    "id": "genero-del-sustantivo.e3",
+    "type": "choice",
+    "prompt": "Completa: Busco ___ mapa de la ciudad.",
+    "options": [
+     "una",
+     "unas",
+     "un"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `mapa` مذکر است و در مفرد با `un` می‌آید."
+   },
+   {
+    "id": "genero-del-sustantivo.e4",
+    "type": "choice",
+    "prompt": "Completa: Laura es ___ nueva estudiante del grupo.",
+    "options": [
+     "la",
+     "el",
+     "los"
+    ],
+    "answer": 0,
+    "explanationFa": "خودِ `estudiante` برای زن و مرد یکسان است. اینجا دربارهٔ لائورا صحبت می‌کنیم و `la nueva` می‌آید."
+   },
+   {
+    "id": "genero-del-sustantivo.e5",
+    "type": "choice",
+    "prompt": "Completa: El agua está muy ___.",
+    "options": [
+     "frío",
+     "fría",
+     "frías"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `agua` مفرد و مؤنث است، هرچند در شکل `el agua` با `el` می‌آید."
+   }
+  ],
+  "plural-del-sustantivo": [
+   {
+    "id": "plural-del-sustantivo.e1",
+    "type": "choice",
+    "prompt": "Completa con el plural de «mesa»: Tenemos cuatro ___.",
+    "options": [
+     "mesaes",
+     "mesases",
+     "mesas"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `mesa` با حرف صدادار تمام می‌شود و در جمع `-s` می‌گیرد."
+   },
+   {
+    "id": "plural-del-sustantivo.e2",
+    "type": "choice",
+    "prompt": "Completa con el plural de «reloj»: Hay dos ___.",
+    "options": [
+     "relojes",
+     "relojs",
+     "relojeses"
+    ],
+    "answer": 0,
+    "explanationFa": "شکل جمعِ `reloj` با افزودن `-es` ساخته می‌شود."
+   },
+   {
+    "id": "plural-del-sustantivo.e3",
+    "type": "choice",
+    "prompt": "Completa con el plural de «pez»: Veo tres ___.",
+    "options": [
+     "pezes",
+     "peces",
+     "pezs"
+    ],
+    "answer": 1,
+    "explanationFa": "در جمعِ `pez`، حرف `z` پیش از `-es` به `c` تبدیل می‌شود."
+   },
+   {
+    "id": "plural-del-sustantivo.e4",
+    "type": "choice",
+    "prompt": "Completa con el plural de «lunes»: Trabajo todos los ___.",
+    "options": [
+     "luness",
+     "luneses",
+     "lunes"
+    ],
+    "answer": 2,
+    "explanationFa": "در جمع، شکلِ `lunes` ثابت می‌ماند و `los` نشان می‌دهد منظور چند دوشنبه است."
+   },
+   {
+    "id": "plural-del-sustantivo.e5",
+    "type": "choice",
+    "prompt": "Completa con el plural de «camión»: Aquí hay cinco ___.",
+    "options": [
+     "camiones",
+     "camiónes",
+     "camións"
+    ],
+    "answer": 0,
+    "explanationFa": "در `camiones` تکیه روی هجای یکی‌مانده‌به‌آخر است و واژه به `s` ختم می‌شود، پس علامت نمی‌خواهد."
+   }
+  ],
+  "articulos": [
+   {
+    "id": "articulos.e1",
+    "type": "choice",
+    "prompt": "Completa con un artículo determinado: ¿Dónde están ___ llaves del coche?",
+    "options": [
+     "la",
+     "las",
+     "los"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `llaves` مؤنث و جمع است، پس حرف تعریف معیّنِ آن `las` است."
+   },
+   {
+    "id": "articulos.e2",
+    "type": "choice",
+    "prompt": "Completa con un artículo indeterminado: Quiero ___ bocadillo.",
+    "options": [
+     "una",
+     "unos",
+     "un"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `bocadillo` مذکر و مفرد است، پس `un` می‌آید."
+   },
+   {
+    "id": "articulos.e3",
+    "type": "choice",
+    "prompt": "Completa con un artículo determinado: ___ agua del grifo está fría.",
+    "options": [
+     "El",
+     "Los",
+     "Un"
+    ],
+    "answer": 0,
+    "explanationFa": "حرف تعریف معیّن بلافاصله پیش از `agua` در مفرد `el` است، چون اسم با «آ»ی تکیه‌دار شروع می‌شود."
+   },
+   {
+    "id": "articulos.e4",
+    "type": "choice",
+    "prompt": "Completa con un artículo indeterminado: Hay ___ revistas en la mesa.",
+    "options": [
+     "unos",
+     "unas",
+     "una"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `revistas` مؤنث و جمع است و حرف تعریف نامعیّنِ آن `unas` است."
+   },
+   {
+    "id": "articulos.e5",
+    "type": "choice",
+    "prompt": "Completa con un artículo determinado: ___ zapatos de Nico están sucios.",
+    "options": [
+     "Las",
+     "El",
+     "Los"
+    ],
+    "answer": 2,
+    "explanationFa": "برای اسم مذکر و جمعِ `zapatos`، حرف تعریف معیّن `los` است."
+   }
+  ],
+  "contracciones-al-del": [
+   {
+    "id": "contracciones-al-del.e1",
+    "type": "choice",
+    "prompt": "Completa con «a» y el artículo: Vamos ___ museo.",
+    "options": [
+     "al",
+     "a el",
+     "a la"
+    ],
+    "answer": 0,
+    "explanationFa": "پیش از `museo`، حرف تعریف `el` با `a` ادغام می‌شود و `al` می‌سازد."
+   },
+   {
+    "id": "contracciones-al-del.e2",
+    "type": "choice",
+    "prompt": "Completa con «de» y el artículo: La dirección ___ hotel está aquí.",
+    "options": [
+     "de el",
+     "del",
+     "de la"
+    ],
+    "answer": 1,
+    "explanationFa": "ترکیب `de + el` در `del hotel` یک کلمه است."
+   },
+   {
+    "id": "contracciones-al-del.e3",
+    "type": "choice",
+    "prompt": "Completa con «a» y el artículo: Voy ___ biblioteca.",
+    "options": [
+     "al",
+     "a el",
+     "a la"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `biblioteca` مؤنث است و `a` و `la` جدا می‌مانند."
+   },
+   {
+    "id": "contracciones-al-del.e4",
+    "type": "choice",
+    "prompt": "Sustituye «Pablo» por un pronombre: Este regalo es de Pablo.",
+    "options": [
+     "Este regalo es de él.",
+     "Este regalo es del.",
+     "Este regalo es de el."
+    ],
+    "answer": 0,
+    "explanationFa": "اینجا `él` ضمیر است، پس با `de` ادغام نمی‌شود و علامت تکیه دارد."
+   },
+   {
+    "id": "contracciones-al-del.e5",
+    "type": "choice",
+    "prompt": "Añade «a» al nombre oficial «El Escorial» sin cambiar su escritura: Mañana vamos ___ Escorial.",
+    "options": [
+     "al",
+     "a El",
+     "a la"
+    ],
+    "answer": 1,
+    "explanationFa": "در `El Escorial`، واژهٔ `El` جزئی از نام است. بنابراین فقط `a` را قبل از نام اضافه می‌کنیم."
+   }
+  ],
+  "concordancia-del-adjetivo": [
+   {
+    "id": "concordancia-del-adjetivo.e1",
+    "type": "choice",
+    "prompt": "Completa con «blanco»: La camisa es ___.",
+    "options": [
+     "blanco",
+     "blancas",
+     "blanca"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `camisa` مؤنث و مفرد است، پس `blanca` می‌آید."
+   },
+   {
+    "id": "concordancia-del-adjetivo.e2",
+    "type": "choice",
+    "prompt": "Completa con «pequeño»: Los vasos son ___.",
+    "options": [
+     "pequeños",
+     "pequeñas",
+     "pequeño"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `vasos` مذکر و جمع است و صفت به شکل `pequeños` می‌آید."
+   },
+   {
+    "id": "concordancia-del-adjetivo.e3",
+    "type": "choice",
+    "prompt": "Completa con «grande»: Las maletas son ___.",
+    "options": [
+     "grande",
+     "grandes",
+     "grandas"
+    ],
+    "answer": 1,
+    "explanationFa": "صفت `grande` برای مذکر و مؤنث همین شکل را دارد و برای جمع `-s` می‌گیرد."
+   },
+   {
+    "id": "concordancia-del-adjetivo.e4",
+    "type": "choice",
+    "prompt": "Completa con «nuevo»: El mapa es ___.",
+    "options": [
+     "nueva",
+     "nuevos",
+     "nuevo"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `mapa` مذکر و مفرد است، پس صفت را به شکل `nuevo` می‌آوریم."
+   },
+   {
+    "id": "concordancia-del-adjetivo.e5",
+    "type": "choice",
+    "prompt": "Completa con «español»: Julia y Elena son ___.",
+    "options": [
+     "españolas",
+     "españoles",
+     "española"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعل جمله شامل دو زن است و صفت باید مؤنث و جمع باشد: `españolas`."
+   }
+  ],
+  "posesivos": [
+   {
+    "id": "posesivos.e1",
+    "type": "choice",
+    "prompt": "Completa con el posesivo de «yo»: ___ padres viven en Córdoba.",
+    "options": [
+     "Mi",
+     "Mis",
+     "Tus"
+    ],
+    "answer": 1,
+    "explanationFa": "صفت ملکیِ `yo` پیش از اسم جمعِ `padres` به شکل `mis` است."
+   },
+   {
+    "id": "posesivos.e2",
+    "type": "choice",
+    "prompt": "Completa con el posesivo de «tú»: ¿Es este ___ móvil?",
+    "options": [
+     "tú",
+     "tus",
+     "tu"
+    ],
+    "answer": 2,
+    "explanationFa": "در نقش ملکی پیش از اسم مفردِ `móvil`، `tu` بدون علامت تکیه می‌آید."
+   },
+   {
+    "id": "posesivos.e3",
+    "type": "choice",
+    "prompt": "Completa con el posesivo de «ella»: Elena tiene dos hijos. ___ hijos están aquí.",
+    "options": [
+     "Sus",
+     "Su",
+     "Tus"
+    ],
+    "answer": 0,
+    "explanationFa": "صفت ملکیِ `ella` پیش از اسم جمعِ `hijos` به شکل `sus` می‌آید."
+   },
+   {
+    "id": "posesivos.e4",
+    "type": "choice",
+    "prompt": "Completa con el posesivo de «nosotros»: ___ aula es grande.",
+    "options": [
+     "Nuestro",
+     "Nuestra",
+     "Nuestros"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `aula` مؤنث و مفرد است و صفت ملکیِ آن `nuestra` می‌شود."
+   },
+   {
+    "id": "posesivos.e5",
+    "type": "choice",
+    "prompt": "Completa con el posesivo de «vosotras»: ¿Son estas ___ llaves?",
+    "options": [
+     "vuestros",
+     "vuestra",
+     "vuestras"
+    ],
+    "answer": 2,
+    "explanationFa": "صفت ملکیِ `vosotras` با اسم مؤنث و جمعِ `llaves` به شکل `vuestras` می‌آید."
+   }
+  ],
+  "demostrativos": [
+   {
+    "id": "demostrativos.e1",
+    "type": "choice",
+    "prompt": "Completa con una forma de «este»: ___ fotos de aquí son mías.",
+    "options": [
+     "Estas",
+     "Estos",
+     "Esta"
+    ],
+    "answer": 0,
+    "explanationFa": "چون `fotos` مؤنث و جمع است، شکل درستِ خانوادهٔ `este`، `estas` است."
+   },
+   {
+    "id": "demostrativos.e2",
+    "type": "choice",
+    "prompt": "Completa con una forma de «ese»: ¿Es tuyo ___ reloj de ahí?",
+    "options": [
+     "esa",
+     "ese",
+     "eso"
+    ],
+    "answer": 1,
+    "explanationFa": "برای اسم مذکر و مفردِ `reloj`، شکل `ese` درست است."
+   },
+   {
+    "id": "demostrativos.e3",
+    "type": "choice",
+    "prompt": "Completa con una forma de «aquel»: ___ niñas de allí juegan al fútbol.",
+    "options": [
+     "Aquellos",
+     "Aquella",
+     "Aquellas"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `niñas` مؤنث و جمع است و شکل هماهنگ با آن `aquellas` است."
+   },
+   {
+    "id": "demostrativos.e4",
+    "type": "choice",
+    "prompt": "Elige el demostrativo neutro para algo que tienes en la mano: ¿Qué es ___?",
+    "options": [
+     "esto",
+     "este",
+     "esta"
+    ],
+    "answer": 0,
+    "explanationFa": "گوینده چیزی را در دست دارد و شکل خنثیِ اشاره به چیز نزدیک `esto` است."
+   },
+   {
+    "id": "demostrativos.e5",
+    "type": "choice",
+    "prompt": "Completa con una forma de «este»: Me gusta ___ canción.",
+    "options": [
+     "este",
+     "esta",
+     "esto"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `canción` مؤنث و مفرد است و `esta` با آن هماهنگ می‌شود."
+   }
+  ]
+ }
+}

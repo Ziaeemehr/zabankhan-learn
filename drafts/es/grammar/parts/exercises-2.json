@@ -1,0 +1,935 @@
+{
+ "version": 1,
+ "exercises": {
+  "estar-gerundio": [
+   {
+    "id": "estar-gerundio.e1",
+    "type": "choice",
+    "prompt": "Completa con el gerundio de «hacer»: Estoy ___ la compra.",
+    "options": [
+     "hago",
+     "haciendo",
+     "hecho"
+    ],
+    "answer": 1,
+    "explanationFa": "بعد از `estoy` برای گفتن کاری که در جریان است، صورت استمراریِ `hacer`، یعنی `haciendo`، می‌آید."
+   },
+   {
+    "id": "estar-gerundio.e2",
+    "type": "choice",
+    "prompt": "Vosotros ___ poniendo la mesa ahora mismo.",
+    "options": [
+     "están",
+     "estamos",
+     "estáis"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل `vosotros` است و شکل هماهنگ با آن `estáis` است."
+   },
+   {
+    "id": "estar-gerundio.e3",
+    "type": "choice",
+    "prompt": "Completa con el gerundio de «leer»: Silvia está ___ un cuento.",
+    "options": [
+     "leiendo",
+     "leyendo",
+     "lee"
+    ],
+    "answer": 1,
+    "explanationFa": "صورت استمراریِ `leer` با `y` نوشته می‌شود، یعنی `leyendo`."
+   },
+   {
+    "id": "estar-gerundio.e4",
+    "type": "choice",
+    "prompt": "Mis hijos ___ jugando en el patio.",
+    "options": [
+     "están",
+     "está",
+     "estás"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعل `mis hijos` سوم‌شخص جمع است، پس `están` می‌آید."
+   },
+   {
+    "id": "estar-gerundio.e5",
+    "type": "choice",
+    "prompt": "Completa con el gerundio de «pedir»: Estamos ___ ayuda.",
+    "options": [
+     "pidiendo",
+     "pediendo",
+     "pedimos"
+    ],
+    "answer": 0,
+    "explanationFa": "در صورت استمراریِ `pedir`، واکهٔ `e` در بن به `i` تبدیل می‌شود و شکل `pidiendo` را می‌سازد."
+   }
+  ],
+  "tener-que-y-hay-que": [
+   {
+    "id": "tener-que-y-hay-que.e1",
+    "type": "choice",
+    "prompt": "Me toca a mí: yo ___ limpiar la cocina.",
+    "options": [
+     "hay que",
+     "tengo que",
+     "tiene que"
+    ],
+    "answer": 1,
+    "explanationFa": "با فاعل `yo`، شکل `tengo que` می‌آید و وظیفه به عهدهٔ گوینده است."
+   },
+   {
+    "id": "tener-que-y-hay-que.e2",
+    "type": "choice",
+    "prompt": "Completa la norma con una expresión impersonal: Para usar el ordenador, ___ pedir permiso.",
+    "options": [
+     "hay que",
+     "tienes que",
+     "se hay que"
+    ],
+    "answer": 0,
+    "explanationFa": "صورت غیرشخصیِ `hay que` برای بیان این قاعده بدون فاعل به کار می‌رود."
+   },
+   {
+    "id": "tener-que-y-hay-que.e3",
+    "type": "choice",
+    "prompt": "Vosotros ___ llegar antes de las nueve.",
+    "options": [
+     "tenéis que",
+     "tenemos que",
+     "tienen que"
+    ],
+    "answer": 0,
+    "explanationFa": "شکل `tenéis` با فاعل `vosotros` هماهنگ است."
+   },
+   {
+    "id": "tener-que-y-hay-que.e4",
+    "type": "choice",
+    "prompt": "Tenemos que ___ agua antes de salir.",
+    "options": [
+     "compramos",
+     "compran",
+     "comprar"
+    ],
+    "answer": 2,
+    "explanationFa": "بعد از `tenemos que`، مصدرِ `comprar` لازم است."
+   },
+   {
+    "id": "tener-que-y-hay-que.e5",
+    "type": "choice",
+    "prompt": "Completa con la forma impersonal en pasado: Antes, para cruzar el río, ___ coger una barca.",
+    "options": [
+     "teníamos que",
+     "habían que",
+     "había que"
+    ],
+    "answer": 2,
+    "explanationFa": "در گذشتهٔ ناتمام (`pretérito imperfecto`)، ساخت غیرشخصی به شکل مفردِ `había que` می‌آید."
+   }
+  ],
+  "acabar-de-infinitivo": [
+   {
+    "id": "acabar-de-infinitivo.e1",
+    "type": "choice",
+    "prompt": "Quiero decir que he llegado hace un momento: Acabo ___ llegar.",
+    "options": [
+     "a",
+     "de",
+     "por"
+    ],
+    "answer": 1,
+    "explanationFa": "در ساخت گذشتهٔ بسیار نزدیک، `de` بین فعل صرف‌شده و مصدر می‌آید."
+   },
+   {
+    "id": "acabar-de-infinitivo.e2",
+    "type": "choice",
+    "prompt": "Completa con «acabar de» en presente: Vosotros ___ abrir el regalo.",
+    "options": [
+     "acaban de",
+     "acabaste de",
+     "acabáis de"
+    ],
+    "answer": 2,
+    "explanationFa": "صورت حالِ `acabar` با فاعل `vosotros` به شکل `acabáis` صرف می‌شود."
+   },
+   {
+    "id": "acabar-de-infinitivo.e3",
+    "type": "choice",
+    "prompt": "Acaban de ___ los billetes.",
+    "options": [
+     "comprar",
+     "compraron",
+     "compran"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `acaban de`، مصدرِ `comprar` می‌آید."
+   },
+   {
+    "id": "acabar-de-infinitivo.e4",
+    "type": "choice",
+    "prompt": "Completa con el imperfecto de «acabar»: Cuando entró Ana, yo ___ de apagar la luz.",
+    "options": [
+     "acabo",
+     "acababan",
+     "acababa"
+    ],
+    "answer": 2,
+    "explanationFa": "با `yo`، صورت گذشتهٔ ناتمام `acababa` می‌آید. گوینده کمی پیش از ورود آنا چراغ را خاموش کرده بود."
+   },
+   {
+    "id": "acabar-de-infinitivo.e5",
+    "type": "choice",
+    "prompt": "Completa con «acabar» en presente: Mi hermana y yo ___ de volver del mercado.",
+    "options": [
+     "acaban",
+     "acabamos",
+     "acabáis"
+    ],
+    "answer": 1,
+    "explanationFa": "`Mi hermana y yo` یعنی «ما»، پس صورت حالِ فعل `acabamos` است."
+   }
+  ],
+  "a-personal": [
+   {
+    "id": "a-personal.e1",
+    "type": "choice",
+    "prompt": "¿Conocéis ___ Laura, mi nueva compañera?",
+    "options": [
+     "de",
+     "a",
+     "al"
+    ],
+    "answer": 1,
+    "explanationFa": "اسمِ مشخصِ `Laura` مفعول مستقیم است، پس `a` لازم است. شکل `al` فقط از ترکیب `a` و حرف تعریفِ `el` ساخته می‌شود."
+   },
+   {
+    "id": "a-personal.e2",
+    "type": "choice",
+    "prompt": "Completa con «a» y el artículo: Hemos visto ___ camarero que nos atendió ayer.",
+    "options": [
+     "al",
+     "a el",
+     "a la"
+    ],
+    "answer": 0,
+    "explanationFa": "اینجا حرف تعریفِ `camarero`، `el` است و ترکیبِ `a + el` به `al` تبدیل می‌شود."
+   },
+   {
+    "id": "a-personal.e3",
+    "type": "choice",
+    "prompt": "Desde el balcón veo ___ fachada del teatro.",
+    "options": [
+     "a la",
+     "la",
+     "al"
+    ],
+    "answer": 1,
+    "explanationFa": "نمای ساختمان در این جمله مفعول بی‌جان است و فقط حرف تعریفِ `la` می‌گیرد."
+   },
+   {
+    "id": "a-personal.e4",
+    "type": "choice",
+    "prompt": "No conozco ___ nadie de ese grupo.",
+    "options": [
+     "en",
+     "por",
+     "a"
+    ],
+    "answer": 2,
+    "explanationFa": "`Nadie` این‌جا مفعول مستقیمِ شخصی است و پیش از آن `a` می‌آید."
+   },
+   {
+    "id": "a-personal.e5",
+    "type": "choice",
+    "prompt": "¿Qué frase dice que Clara es la persona visitada?",
+    "options": [
+     "Visitamos a Clara.",
+     "Visitamos con Clara.",
+     "Visitamos para Clara."
+    ],
+    "answer": 0,
+    "explanationFa": "در `Visitamos a Clara` خودِ کلارا مفعول مستقیم است، یعنی به دیدنش می‌رویم."
+   }
+  ],
+  "pronombres-de-objeto-directo": [
+   {
+    "id": "pronombres-de-objeto-directo.e1",
+    "type": "choice",
+    "prompt": "¿Tienes las gafas? —Sí, ___ tengo.",
+    "options": [
+     "los",
+     "la",
+     "las"
+    ],
+    "answer": 2,
+    "explanationFa": "`Gafas` مؤنث جمع است، پس ضمیر آن `las` است."
+   },
+   {
+    "id": "pronombres-de-objeto-directo.e2",
+    "type": "choice",
+    "prompt": "Quiero comprar el billete. Sustituye «el billete» y conserva el infinitivo: Quiero ___.",
+    "options": [
+     "comprarla",
+     "comprarlo",
+     "comprarlos"
+    ],
+    "answer": 1,
+    "explanationFa": "`Billete` مذکر مفرد است. `Lo` به آخر مصدرِ `comprar` می‌چسبد."
+   },
+   {
+    "id": "pronombres-de-objeto-directo.e3",
+    "type": "choice",
+    "prompt": "Hablas con una amiga: «Desde ahí, ¿___ ves a mí o a mi hermana?».",
+    "options": [
+     "te",
+     "nos",
+     "me"
+    ],
+    "answer": 2,
+    "explanationFa": "`A mí` به گوینده اشاره دارد، پس در کنار فعل ضمیر `me` لازم است."
+   },
+   {
+    "id": "pronombres-de-objeto-directo.e4",
+    "type": "choice",
+    "prompt": "Hablo con dos amigos y uso «vosotros»: «___ veo mañana».",
+    "options": [
+     "Os",
+     "Nos",
+     "Te"
+    ],
+    "answer": 0,
+    "explanationFa": "در خطاب به `vosotros`، ضمیر مفعول مستقیم `os` است."
+   },
+   {
+    "id": "pronombres-de-objeto-directo.e5",
+    "type": "choice",
+    "prompt": "Sustituye «los tomates»: No ___ compro aquí.",
+    "options": [
+     "los",
+     "lo",
+     "las"
+    ],
+    "answer": 0,
+    "explanationFa": "`Tomates` مذکر جمع است و `los` پیش از فعل می‌آید."
+   }
+  ],
+  "pronombres-de-objeto-indirecto": [
+   {
+    "id": "pronombres-de-objeto-indirecto.e1",
+    "type": "choice",
+    "prompt": "A mis vecinas ___ envío la invitación esta tarde.",
+    "options": [
+     "les",
+     "los",
+     "las"
+    ],
+    "answer": 0,
+    "explanationFa": "گیرنده `mis vecinas` و جمع است. برای گیرندهٔ سوم‌شخص جمع `les` می‌آید."
+   },
+   {
+    "id": "pronombres-de-objeto-indirecto.e2",
+    "type": "choice",
+    "prompt": "A mí ___ encantan las fresas.",
+    "options": [
+     "te",
+     "me",
+     "nos"
+    ],
+    "answer": 1,
+    "explanationFa": "`A mí` شخصی را مشخص می‌کند که توت‌فرنگی دوست دارد. ضمیر هماهنگ با آن `me` است."
+   },
+   {
+    "id": "pronombres-de-objeto-indirecto.e3",
+    "type": "choice",
+    "prompt": "Me dirijo a dos amigos y uso «vosotros»: «___ traigo café».",
+    "options": [
+     "Les",
+     "Nos",
+     "Os"
+    ],
+    "answer": 2,
+    "explanationFa": "`Os` ضمیر مفعول غیرمستقیم برای خطابِ `vosotros` است."
+   },
+   {
+    "id": "pronombres-de-objeto-indirecto.e4",
+    "type": "choice",
+    "prompt": "A Daniel ___ explico el horario de la biblioteca.",
+    "options": [
+     "les",
+     "nos",
+     "le"
+    ],
+    "answer": 2,
+    "explanationFa": "دانیل دریافت‌کنندهٔ توضیح و مفرد است، پس `le` می‌آید."
+   },
+   {
+    "id": "pronombres-de-objeto-indirecto.e5",
+    "type": "choice",
+    "prompt": "Hablas con una persona a la que tuteas. ¿Qué pronombre significa «a ti»? «___ enseño mi dibujo».",
+    "options": [
+     "Me",
+     "Te",
+     "Se"
+    ],
+    "answer": 1,
+    "explanationFa": "گوینده نقاشی‌اش را به کسی نشان می‌دهد که او را «تو» خطاب می‌کند. در این جمله، `te` یعنی «به تو»."
+   }
+  ],
+  "combinacion-de-pronombres": [
+   {
+    "id": "combinacion-de-pronombres.e1",
+    "type": "choice",
+    "prompt": "Doy el paquete a Luis. Sustituye los dos complementos: ___ doy.",
+    "options": [
+     "Le lo",
+     "Se lo",
+     "Lo se"
+    ],
+    "answer": 1,
+    "explanationFa": "`El paquete` با `lo` جایگزین می‌شود. ضمیرِ گیرنده پیش از آن `se` است."
+   },
+   {
+    "id": "combinacion-de-pronombres.e2",
+    "type": "choice",
+    "prompt": "Devuelvo las herramientas a mis vecinos. Sustituye los dos complementos: ___ devuelvo.",
+    "options": [
+     "Se las",
+     "Se los",
+     "Les las"
+    ],
+    "answer": 0,
+    "explanationFa": "`Herramientas` مؤنث جمع است و `las` می‌گیرد. `Les` پیش از `las` به `se` تبدیل می‌شود."
+   },
+   {
+    "id": "combinacion-de-pronombres.e3",
+    "type": "choice",
+    "prompt": "Te presto la bici. Sustituye «la bici»: ___ presto.",
+    "options": [
+     "La te",
+     "Te lo",
+     "Te la"
+    ],
+    "answer": 2,
+    "explanationFa": "دوچرخه مؤنث مفرد است، پس `la` می‌آید. ضمیر گیرندهٔ `te` پیش از آن قرار می‌گیرد."
+   },
+   {
+    "id": "combinacion-de-pronombres.e4",
+    "type": "choice",
+    "prompt": "Voy a contar el final a Pedro. Sustituye los dos complementos y únelos al infinitivo: Voy a ___.",
+    "options": [
+     "contárselo",
+     "contárlelo",
+     "contárlose"
+    ],
+    "answer": 0,
+    "explanationFa": "در آخر مصدر، اول `se` و بعد `lo` می‌آید. نشانهٔ تکیه در `contárselo` تکیهٔ مصدر را حفظ می‌کند."
+   },
+   {
+    "id": "combinacion-de-pronombres.e5",
+    "type": "choice",
+    "prompt": "Mi madre nos sirve el té. Sustituye «el té»: Mi madre ___ sirve.",
+    "options": [
+     "lo nos",
+     "nos lo",
+     "nos la"
+    ],
+    "answer": 1,
+    "explanationFa": "چای در اسپانیایی مذکر مفرد است و `lo` می‌گیرد. اول ضمیر گیرندهٔ `nos` را می‌آوریم."
+   }
+  ],
+  "preposiciones-de-lugar-y-tiempo": [
+   {
+    "id": "preposiciones-de-lugar-y-tiempo.e1",
+    "type": "choice",
+    "prompt": "Completa con la preposición de lugar: El paraguas está ___ el armario.",
+    "options": [
+     "en",
+     "a",
+     "del"
+    ],
+    "answer": 0,
+    "explanationFa": "چتر داخل کمد است. `En` در این‌جا محل آن را نشان می‌دهد."
+   },
+   {
+    "id": "preposiciones-de-lugar-y-tiempo.e2",
+    "type": "choice",
+    "prompt": "Completa con «a» y el artículo: Vamos ___ cine esta noche.",
+    "options": [
+     "a el",
+     "del",
+     "al"
+    ],
+    "answer": 2,
+    "explanationFa": "`Cine` با `el` می‌آید و ترکیبِ `a + el` به `al` تبدیل می‌شود."
+   },
+   {
+    "id": "preposiciones-de-lugar-y-tiempo.e3",
+    "type": "choice",
+    "prompt": "Indica solo la hora exacta de salida: El tren sale ___ las seis y media.",
+    "options": [
+     "en",
+     "de",
+     "a"
+    ],
+    "answer": 2,
+    "explanationFa": "برای ساعت حرکت قطار، `a` پیش از عبارت ساعت می‌آید."
+   },
+   {
+    "id": "preposiciones-de-lugar-y-tiempo.e4",
+    "type": "choice",
+    "prompt": "Completa el intervalo con «desde … hasta»: Trabajo desde el martes ___ el viernes.",
+    "options": [
+     "desde",
+     "hasta",
+     "de"
+    ],
+    "answer": 1,
+    "explanationFa": "`Desde` ابتدای بازه را می‌گوید و `hasta` انتهای آن را مشخص می‌کند."
+   },
+   {
+    "id": "preposiciones-de-lugar-y-tiempo.e5",
+    "type": "choice",
+    "prompt": "Indica el mes: El curso termina ___ junio.",
+    "options": [
+     "en",
+     "a",
+     "del"
+    ],
+    "answer": 0,
+    "explanationFa": "برای گفتن اینکه پایان دوره در ماه ژوئن است، `en junio` می‌گوییم."
+   }
+  ],
+  "por-y-para": [
+   {
+    "id": "por-y-para.e1",
+    "type": "choice",
+    "prompt": "Indica la finalidad: Necesito un trapo ___ limpiar la mesa.",
+    "options": [
+     "por",
+     "para",
+     "desde"
+    ],
+    "answer": 1,
+    "explanationFa": "تمیز کردن میز هدف است. هدف را با `para` و مصدر بیان می‌کنیم."
+   },
+   {
+    "id": "por-y-para.e2",
+    "type": "choice",
+    "prompt": "Indica la causa: El vuelo se cancela ___ la niebla.",
+    "options": [
+     "por",
+     "para",
+     "hasta"
+    ],
+    "answer": 0,
+    "explanationFa": "مه علت لغو پرواز است. برای نشان دادن این علت `por` می‌آید."
+   },
+   {
+    "id": "por-y-para.e3",
+    "type": "choice",
+    "prompt": "Indica el medio de envío: Te paso el contacto ___ mensaje de texto.",
+    "options": [
+     "para",
+     "por",
+     "hacia"
+    ],
+    "answer": 1,
+    "explanationFa": "پیامک وسیلهٔ فرستادن اطلاعات است، پس `por` به کار می‌رود."
+   },
+   {
+    "id": "por-y-para.e4",
+    "type": "choice",
+    "prompt": "Indica quién recibe el regalo: Estas flores son ___ vuestra abuela.",
+    "options": [
+     "desde",
+     "ante",
+     "para"
+    ],
+    "answer": 2,
+    "explanationFa": "مادربزرگ گیرندهٔ گل‌هاست. پیش از گیرنده `para` می‌آید."
+   },
+   {
+    "id": "por-y-para.e5",
+    "type": "choice",
+    "prompt": "Indica el precio pagado: Compré el reloj ___ veinte euros.",
+    "options": [
+     "hasta",
+     "desde",
+     "por"
+    ],
+    "answer": 2,
+    "explanationFa": "قیمت پرداخت‌شده برای ساعت ۲۰ یوروست. اینجا مبلغ را با `por` بیان می‌کنیم."
+   }
+  ],
+  "posicion-del-adjetivo": [
+   {
+    "id": "posicion-del-adjetivo.e1",
+    "type": "choice",
+    "prompt": "Completa con «bueno» delante del nombre: Es un ___ sitio para merendar.",
+    "options": [
+     "bueno",
+     "buena",
+     "buen"
+    ],
+    "answer": 2,
+    "explanationFa": "`Sitio` مذکر مفرد است و صفت قبل از آن قرار دارد، پس `bueno` به `buen` تبدیل می‌شود."
+   },
+   {
+    "id": "posicion-del-adjetivo.e2",
+    "type": "choice",
+    "prompt": "¿Qué expresión significa «un amigo de hace muchos años»?",
+    "options": [
+     "un amigo mayor",
+     "un viejo amigo",
+     "un amigo anciano"
+    ],
+    "answer": 1,
+    "explanationFa": "در `un viejo amigo`، صفت قبل از اسم می‌آید و قدیمی بودنِ دوستی را می‌رساند."
+   },
+   {
+    "id": "posicion-del-adjetivo.e3",
+    "type": "choice",
+    "prompt": "Elige el orden habitual para indicar el color: Me llevo las ___.",
+    "options": [
+     "negras botas",
+     "botas negras",
+     "negro botas"
+    ],
+    "answer": 1,
+    "explanationFa": "در ترتیب معمول و خنثی، صفت رنگ پس از اسم می‌آید و با `botas` به شکل مؤنث جمع هماهنگ است."
+   },
+   {
+    "id": "posicion-del-adjetivo.e4",
+    "type": "choice",
+    "prompt": "Completa con la forma corta de «grande»: Ha sido una ___ oportunidad.",
+    "options": [
+     "gran",
+     "grande",
+     "grandes"
+    ],
+    "answer": 0,
+    "explanationFa": "در این ترکیب، پیش از اسم مفردِ `oportunidad` صورت کوتاه `gran` می‌آید."
+   },
+   {
+    "id": "posicion-del-adjetivo.e5",
+    "type": "choice",
+    "prompt": "¿Qué expresión indica de forma habitual que el hombre tiene poco dinero?",
+    "options": [
+     "un hombre pobre",
+     "un hombre triste",
+     "un hombre cansado"
+    ],
+    "answer": 0,
+    "explanationFa": "در `un hombre pobre`، صفتِ بعد از اسم معمولاً وضعیت مالی را توصیف می‌کند."
+   }
+  ],
+  "comparativos": [
+   {
+    "id": "comparativos.e1",
+    "type": "choice",
+    "prompt": "Compara la longitud de los dos caminos: El de hoy es más corto ___ el de ayer.",
+    "options": [
+     "de",
+     "como",
+     "que"
+    ],
+    "answer": 2,
+    "explanationFa": "برای مقایسهٔ دو مسیر با `más corto`، طرف دوم را با `que` می‌آوریم."
+   },
+   {
+    "id": "comparativos.e2",
+    "type": "choice",
+    "prompt": "Los dos pisos son igual de luminosos. Este es tan luminoso ___ el otro.",
+    "options": [
+     "como",
+     "que",
+     "de"
+    ],
+    "answer": 0,
+    "explanationFa": "وقتی میزان روشنایی برابر است، الگوی `tan … como` را به کار می‌بریم."
+   },
+   {
+    "id": "comparativos.e3",
+    "type": "choice",
+    "prompt": "Hay doce sillas y doce mesas. Hay ___ sillas como mesas.",
+    "options": [
+     "tantos",
+     "tantas",
+     "tan"
+    ],
+    "answer": 1,
+    "explanationFa": "صندلی‌ها مؤنث جمع‌اند، پس برای برابریِ تعداد از `tantas` استفاده می‌کنیم."
+   },
+   {
+    "id": "comparativos.e4",
+    "type": "choice",
+    "prompt": "Completa con el comparativo irregular de «bueno»: Este resultado es ___ que el anterior.",
+    "options": [
+     "peor",
+     "mayor",
+     "mejor"
+    ],
+    "answer": 2,
+    "explanationFa": "صورت مقایسه‌ایِ بی‌قاعدهٔ `bueno`، `mejor` است."
+   },
+   {
+    "id": "comparativos.e5",
+    "type": "choice",
+    "prompt": "El precio supera los quince euros. Cuesta más ___ quince euros.",
+    "options": [
+     "de",
+     "a",
+     "como"
+    ],
+    "answer": 0,
+    "explanationFa": "۱۵ یورو حدی است که قیمت از آن بالاتر می‌رود. برای این حد عددی `más de` می‌گوییم."
+   }
+  ],
+  "superlativos": [
+   {
+    "id": "superlativos.e1",
+    "type": "choice",
+    "prompt": "Ada corre más rápido que el resto del equipo. Ada es ___ rápida del equipo.",
+    "options": [
+     "la más",
+     "el más",
+     "la menos"
+    ],
+    "answer": 0,
+    "explanationFa": "آدا در میان اعضای تیم از همه سریع‌تر است، پس `la más rápida` می‌آید."
+   },
+   {
+    "id": "superlativos.e2",
+    "type": "choice",
+    "prompt": "Usa el superlativo absoluto en «-ísimo» de «frío»: Las bebidas están ___.",
+    "options": [
+     "friísimos",
+     "friísimas",
+     "fríasísimas"
+    ],
+    "answer": 1,
+    "explanationFa": "صورت مؤنث جمع `friísimas` است و با `las bebidas` هماهنگ می‌شود."
+   },
+   {
+    "id": "superlativos.e3",
+    "type": "choice",
+    "prompt": "Todos los demás hoteles del pueblo son más caros. Completa con «de» y el artículo: Este es el hotel más barato ___ pueblo.",
+    "options": [
+     "que el",
+     "en el de",
+     "del"
+    ],
+    "answer": 2,
+    "explanationFa": "روستا گروه مقایسه را مشخص می‌کند. `De` و `el` با هم به `del` تبدیل می‌شوند."
+   },
+   {
+    "id": "superlativos.e4",
+    "type": "choice",
+    "prompt": "Completa con el superlativo absoluto en «-ísimo» de «rico»: El postre está ___.",
+    "options": [
+     "ricísimo",
+     "riquísima",
+     "riquísimo"
+    ],
+    "answer": 2,
+    "explanationFa": "پیش از `i` برای حفظ صدای «ک»، `qu` می‌آید. `Postre` هم مذکر مفرد است."
+   },
+   {
+    "id": "superlativos.e5",
+    "type": "choice",
+    "prompt": "Queremos decir que esta película supera en calidad a todas las demás. Esta es ___ de la lista.",
+    "options": [
+     "la peor",
+     "la mejor",
+     "la más nueva"
+    ],
+    "answer": 1,
+    "explanationFa": "`La mejor` با `película` هماهنگ است و رتبهٔ اول را در فهرست می‌رساند."
+   }
+  ],
+  "imperativo-afirmativo": [
+   {
+    "id": "imperativo-afirmativo.e1",
+    "type": "choice",
+    "prompt": "Dale una instrucción a un amigo al que tuteas: ___ recto hasta el puente. Usa «seguir».",
+    "options": [
+     "Sigue",
+     "Seguid",
+     "Sigan"
+    ],
+    "answer": 0,
+    "explanationFa": "شکل امر مستقیمِ `seguir` برای یک مخاطب خودمانی `sigue` است."
+   },
+   {
+    "id": "imperativo-afirmativo.e2",
+    "type": "choice",
+    "prompt": "Hablas con dos compañeros y usas «vosotros»: ___ aquí, por favor. Usa «esperar».",
+    "options": [
+     "Esperad",
+     "Espera",
+     "Esperen"
+    ],
+    "answer": 0,
+    "explanationFa": "برای امر مثبتِ `vosotros`، `-r` آخرِ `esperar` با `-d` عوض می‌شود."
+   },
+   {
+    "id": "imperativo-afirmativo.e3",
+    "type": "choice",
+    "prompt": "Dale una orden a Leo, a quien tuteas. Usa «poner»: ___ la leche en la nevera.",
+    "options": [
+     "Pone",
+     "Pon",
+     "Poned"
+    ],
+    "answer": 1,
+    "explanationFa": "امرِ `poner` برای `tú` بی‌قاعده است و به شکل `pon` می‌آید."
+   },
+   {
+    "id": "imperativo-afirmativo.e4",
+    "type": "choice",
+    "prompt": "Te diriges a un cliente de usted: Señor, ___ por esta puerta. Usa «pasar».",
+    "options": [
+     "pasa",
+     "pase",
+     "pasad"
+    ],
+    "answer": 1,
+    "explanationFa": "`Señor` این‌جا با خطابِ محترمانهٔ `usted` همراه است و شکل امر `pase` می‌آید."
+   },
+   {
+    "id": "imperativo-afirmativo.e5",
+    "type": "choice",
+    "prompt": "Da una orden con «hacer» a un solo amigo al que tuteas: ___ la cama, por favor.",
+    "options": [
+     "Haga",
+     "Haced",
+     "Haz"
+    ],
+    "answer": 2,
+    "explanationFa": "امرِ مثبتِ `hacer` برای یک مخاطبِ خودمانی `haz` است."
+   }
+  ],
+  "imperativo-con-pronombres": [
+   {
+    "id": "imperativo-con-pronombres.e1",
+    "type": "choice",
+    "prompt": "Sustituye «el vaso» por un pronombre: Lava el vaso. → ___.",
+    "options": [
+     "Lavalo",
+     "Lávalo",
+     "Lo lava"
+    ],
+    "answer": 1,
+    "explanationFa": "`Lo` به آخرِ `lava` می‌چسبد. تکیه روی هجای `la` می‌ماند که حالا سومین هجا از آخر است."
+   },
+   {
+    "id": "imperativo-con-pronombres.e2",
+    "type": "choice",
+    "prompt": "Junta «di», «me» y «lo» para dar una orden a un amigo al que tuteas: ___.",
+    "options": [
+     "Dímelo",
+     "Dímole",
+     "Dámelo"
+    ],
+    "answer": 0,
+    "explanationFa": "امرِ `decir` برای `tú` به شکل `di` است. پس از آن `me` و `lo` می‌آید و تکیه روی هجای `di` نوشته می‌شود."
+   },
+   {
+    "id": "imperativo-con-pronombres.e3",
+    "type": "choice",
+    "prompt": "Da una orden con «levantarse» a dos amigos. Usa el imperativo de «vosotros»: ___.",
+    "options": [
+     "Levantaos",
+     "Levantados",
+     "Levántate"
+    ],
+    "answer": 0,
+    "explanationFa": "در امرِ `vosotros`، پیش از `os`، حرفِ `d` انتهای `levantad` حذف می‌شود."
+   },
+   {
+    "id": "imperativo-con-pronombres.e4",
+    "type": "choice",
+    "prompt": "Sustituye «la jarra» en «Pon la jarra en la mesa»: ___ en la mesa.",
+    "options": [
+     "Pónla",
+     "Ponlo",
+     "Ponla"
+    ],
+    "answer": 2,
+    "explanationFa": "`Jarra` مؤنث است و `la` می‌گیرد. `Ponla` روی هجای یکی‌مانده‌به‌آخر تکیه دارد و چون به واکه ختم می‌شود، نشانهٔ تکیه نمی‌گیرد."
+   },
+   {
+    "id": "imperativo-con-pronombres.e5",
+    "type": "choice",
+    "prompt": "Completa con el imperativo de «dar» para vosotros y los pronombres que sustituyen «el papel» y «a Marta»: ___ ahora.",
+    "options": [
+     "Dádsela",
+     "Dadle lo",
+     "Dádselo"
+    ],
+    "answer": 2,
+    "explanationFa": "در `dádselo`، اول شکل امرِ `dad`، بعد ضمیرِ گیرندهٔ `se` و سپس `lo` برای کاغذ می‌آید."
+   }
+  ],
+  "conectores-basicos": [
+   {
+    "id": "conectores-basicos.e1",
+    "type": "choice",
+    "prompt": "Indica la causa: No abro la ventana ___ hace frío.",
+    "options": [
+     "pero",
+     "así que",
+     "porque"
+    ],
+    "answer": 2,
+    "explanationFa": "سردی هوا دلیل باز نکردن پنجره است و `porque` این دلیل را معرفی می‌کند."
+   },
+   {
+    "id": "conectores-basicos.e2",
+    "type": "choice",
+    "prompt": "Indica el contraste: La maleta es pequeña, ___ pesa mucho.",
+    "options": [
+     "pero",
+     "porque",
+     "así que"
+    ],
+    "answer": 0,
+    "explanationFa": "انتظار نداریم چمدانی کوچک این‌قدر سنگین باشد. `Pero` این تقابل را نشان می‌دهد."
+   },
+   {
+    "id": "conectores-basicos.e3",
+    "type": "choice",
+    "prompt": "Indica la consecuencia: El ascensor no funciona, ___ subimos por las escaleras.",
+    "options": [
+     "porque",
+     "pero",
+     "así que"
+    ],
+    "answer": 2,
+    "explanationFa": "بالا رفتن از پله‌ها نتیجهٔ خرابی آسانسور است و با `así que` معرفی می‌شود."
+   },
+   {
+    "id": "conectores-basicos.e4",
+    "type": "choice",
+    "prompt": "Une los dos idiomas respetando la ortografía: En este curso hablamos español ___ inglés.",
+    "options": [
+     "y",
+     "e",
+     "pero"
+    ],
+    "answer": 1,
+    "explanationFa": "پیش از صدای «ای» در ابتدای `inglés`، حرف ربط `y` به `e` تبدیل می‌شود."
+   },
+   {
+    "id": "conectores-basicos.e5",
+    "type": "choice",
+    "prompt": "Corrige el primer dato: No vivimos en Málaga, ___ en Granada.",
+    "options": [
+     "así que",
+     "sino",
+     "porque"
+    ],
+    "answer": 1,
+    "explanationFa": "گوینده مالاگا را رد می‌کند و گرانادا را جایگزینش می‌کند. بعد از نفی، برای این کار `sino` می‌آید."
+   }
+  ]
+ }
+}

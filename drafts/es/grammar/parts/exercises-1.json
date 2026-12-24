@@ -1,0 +1,997 @@
+{
+ "version": 1,
+ "exercises": {
+  "presente-regular": [
+   {
+    "id": "presente-regular.e1",
+    "type": "choice",
+    "prompt": "Completa en presente con «cantar»: Yo ___ en un coro.",
+    "options": [
+     "canto",
+     "cantas",
+     "canta"
+    ],
+    "answer": 0,
+    "explanationFa": "برای `yo`، ریشهٔ `cant-` با `-o` می‌آید."
+   },
+   {
+    "id": "presente-regular.e2",
+    "type": "choice",
+    "prompt": "Completa en presente con «comer»: Tú ___ en la terraza.",
+    "options": [
+     "coméis",
+     "comes",
+     "come"
+    ],
+    "answer": 1,
+    "explanationFa": "فاعل `tú` است و شناسهٔ حالِ فعل‌های `-er` برای آن `-es` است."
+   },
+   {
+    "id": "presente-regular.e3",
+    "type": "choice",
+    "prompt": "Completa en presente con «vivir»: Ada ___ en Murcia.",
+    "options": [
+     "viven",
+     "vivo",
+     "vive"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعلِ جمله، `Ada`، سوم‌شخص مفرد است. صورتِ `vivir` برای او `vive` است."
+   },
+   {
+    "id": "presente-regular.e4",
+    "type": "choice",
+    "prompt": "Completa en presente con «escribir»: Nosotros ___ a Sara cada semana.",
+    "options": [
+     "escribimos",
+     "escribís",
+     "escriben"
+    ],
+    "answer": 0,
+    "explanationFa": "برای `nosotros`، فعل‌های `-ir` در زمان حال شناسهٔ `-imos` دارند."
+   },
+   {
+    "id": "presente-regular.e5",
+    "type": "choice",
+    "prompt": "Completa en presente con «aprender»: Vosotros ___ español en clase.",
+    "options": [
+     "aprendemos",
+     "aprendéis",
+     "aprenden"
+    ],
+    "answer": 1,
+    "explanationFa": "در حال اخباری، شناسهٔ فعلِ `aprender` برای `vosotros`، `-éis` است."
+   }
+  ],
+  "presente-cambio-vocalico": [
+   {
+    "id": "presente-cambio-vocalico.e1",
+    "type": "choice",
+    "prompt": "Completa en presente con «querer»: Yo ___ una manzana.",
+    "options": [
+     "quero",
+     "quieren",
+     "quiero"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `yo`، واکهٔ `e` در ریشهٔ `querer` به `ie` تبدیل می‌شود: `quiero`."
+   },
+   {
+    "id": "presente-cambio-vocalico.e2",
+    "type": "choice",
+    "prompt": "Completa en presente con «poder»: Nosotros ___ pagar con tarjeta.",
+    "options": [
+     "podemos",
+     "puedemos",
+     "pueden"
+    ],
+    "answer": 0,
+    "explanationFa": "در صورتِ `nosotros`، واکهٔ ریشهٔ `poder` عوض نمی‌شود."
+   },
+   {
+    "id": "presente-cambio-vocalico.e3",
+    "type": "choice",
+    "prompt": "Completa en presente con «pedir»: Tu hijo ___ un vaso de agua.",
+    "options": [
+     "pede",
+     "pide",
+     "piden"
+    ],
+    "answer": 1,
+    "explanationFa": "`tu hijo` سوم‌شخص مفرد است و در این صورتِ `pedir`، واکهٔ `e` به `i` تبدیل می‌شود."
+   },
+   {
+    "id": "presente-cambio-vocalico.e4",
+    "type": "choice",
+    "prompt": "Completa en presente con «dormir»: Vosotros ___ poco.",
+    "options": [
+     "duermís",
+     "duermen",
+     "dormís"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `vosotros`، ریشهٔ `dorm-` می‌ماند و `-ís` به آن اضافه می‌شود."
+   },
+   {
+    "id": "presente-cambio-vocalico.e5",
+    "type": "choice",
+    "prompt": "Completa en presente con «jugar»: Mis sobrinas ___ al tenis.",
+    "options": [
+     "juegan",
+     "jugan",
+     "juega"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعل سوم‌شخص جمع است و در این صورت از `jugar`، واکهٔ `u` به `ue` تغییر می‌کند: `juegan`."
+   }
+  ],
+  "presente-yo-irregular": [
+   {
+    "id": "presente-yo-irregular.e1",
+    "type": "choice",
+    "prompt": "Completa en presente con «hacer»: Yo ___ los deberes en la biblioteca.",
+    "options": [
+     "haco",
+     "hago",
+     "haces"
+    ],
+    "answer": 1,
+    "explanationFa": "صورتِ اول‌شخص مفردِ `hacer` در حال، `hago` است."
+   },
+   {
+    "id": "presente-yo-irregular.e2",
+    "type": "choice",
+    "prompt": "Completa en presente con «salir»: Tú ___ de clase a las dos.",
+    "options": [
+     "salgo",
+     "salgues",
+     "sales"
+    ],
+    "answer": 2,
+    "explanationFa": "صورت بی‌قاعدهٔ `salgo` برای `yo` است. برای `tú` از `sales` استفاده می‌کنیم."
+   },
+   {
+    "id": "presente-yo-irregular.e3",
+    "type": "choice",
+    "prompt": "Completa en presente con «poner»: Yo ___ flores en la mesa.",
+    "options": [
+     "pongo",
+     "pono",
+     "pones"
+    ],
+    "answer": 0,
+    "explanationFa": "`poner` برای `yo` در زمان حال به صورتِ `pongo` صرف می‌شود."
+   },
+   {
+    "id": "presente-yo-irregular.e4",
+    "type": "choice",
+    "prompt": "Completa en presente con «saber»: Yo ___ tu dirección.",
+    "options": [
+     "sabo",
+     "sé",
+     "sabe"
+    ],
+    "answer": 1,
+    "explanationFa": "صورتِ `yo` از `saber` در زمان حال، `sé` است."
+   },
+   {
+    "id": "presente-yo-irregular.e5",
+    "type": "choice",
+    "prompt": "Completa en presente con «conocer»: Yo ___ bien Zaragoza.",
+    "options": [
+     "conoce",
+     "conozo",
+     "conozco"
+    ],
+    "answer": 2,
+    "explanationFa": "`conocer` در صورتِ `yo` با پایانِ `-zco` می‌آید."
+   }
+  ],
+  "verbos-reflexivos": [
+   {
+    "id": "verbos-reflexivos.e1",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «levantarse»: Yo ___ levanto temprano.",
+    "options": [
+     "me",
+     "te",
+     "se"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعل `yo` است و ضمیر بازتابیِ آن `me` است."
+   },
+   {
+    "id": "verbos-reflexivos.e2",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «peinarse»: Tú ___ peinas antes de salir.",
+    "options": [
+     "os",
+     "te",
+     "me"
+    ],
+    "answer": 1,
+    "explanationFa": "در `peinarse` برای فاعلِ `tú` از `te` استفاده می‌کنیم."
+   },
+   {
+    "id": "verbos-reflexivos.e3",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «acostarse»: Nosotros ___ acostamos a las diez.",
+    "options": [
+     "me",
+     "os",
+     "nos"
+    ],
+    "answer": 2,
+    "explanationFa": "`nos` با فاعلِ `nosotros` هماهنگ است."
+   },
+   {
+    "id": "verbos-reflexivos.e4",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «vestirse»: Vosotros ___ vestís en cinco minutos.",
+    "options": [
+     "os",
+     "te",
+     "nos"
+    ],
+    "answer": 0,
+    "explanationFa": "ضمیر بازتابیِ `vosotros`، `os` است."
+   },
+   {
+    "id": "verbos-reflexivos.e5",
+    "type": "choice",
+    "prompt": "Completa con el pronombre de «ducharse»: Las chicas ___ duchan después del entrenamiento.",
+    "options": [
+     "me",
+     "se",
+     "nos"
+    ],
+    "answer": 1,
+    "explanationFa": "`las chicas` سوم‌شخص جمع است و ضمیر بازتابیِ آن `se` است."
+   }
+  ],
+  "gustar": [
+   {
+    "id": "gustar.e1",
+    "type": "choice",
+    "prompt": "Completa en presente: A Irene le ___ las uvas.",
+    "options": [
+     "gusta",
+     "gustáis",
+     "gustan"
+    ],
+    "answer": 2,
+    "explanationFa": "`las uvas` فاعل جمع است، پس فعل `gustan` می‌آید."
+   },
+   {
+    "id": "gustar.e2",
+    "type": "choice",
+    "prompt": "Completa en presente: A mí me ___ bailar.",
+    "options": [
+     "gusta",
+     "gustan",
+     "gusto"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعلِ جمله مصدرِ `bailar` است و با فعلِ مفردِ `gusta` می‌آید."
+   },
+   {
+    "id": "gustar.e3",
+    "type": "choice",
+    "prompt": "Completa: A tus abuelos ___ gusta este barrio.",
+    "options": [
+     "me",
+     "les",
+     "os"
+    ],
+    "answer": 1,
+    "explanationFa": "عبارتِ `a tus abuelos` مفعول غیرمستقیمِ سوم‌شخص جمع است، پس ضمیرِ `les` می‌آید."
+   },
+   {
+    "id": "gustar.e4",
+    "type": "choice",
+    "prompt": "Completa: A vosotros ___ gustan las películas de aventuras.",
+    "options": [
+     "nos",
+     "les",
+     "os"
+    ],
+    "answer": 2,
+    "explanationFa": "کسی که فیلم‌ها را دوست دارد با `a vosotros` مشخص می‌شود و ضمیر مربوط به آن `os` است."
+   },
+   {
+    "id": "gustar.e5",
+    "type": "choice",
+    "prompt": "Completa en presente: A Lola y a mí nos ___ la montaña.",
+    "options": [
+     "gusta",
+     "gustan",
+     "gustamos"
+    ],
+    "answer": 0,
+    "explanationFa": "فاعلِ `gustar`، `la montaña` است و مفرد است. `nos` فقط نشان می‌دهد چه کسانی آن را دوست دارند."
+   }
+  ],
+  "hay-y-estar": [
+   {
+    "id": "hay-y-estar.e1",
+    "type": "choice",
+    "prompt": "Completa con «haber» en presente: En este edificio ___ dos ascensores.",
+    "options": [
+     "han",
+     "hay",
+     "ha"
+    ],
+    "answer": 1,
+    "explanationFa": "برای بیان وجود، `hay` با مفرد و جمع تغییر نمی‌کند."
+   },
+   {
+    "id": "hay-y-estar.e2",
+    "type": "choice",
+    "prompt": "Completa con «estar» en presente: Los ascensores ___ al fondo.",
+    "options": [
+     "está",
+     "estáis",
+     "están"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل `los ascensores` سوم‌شخص جمع است، پس `están` می‌آید."
+   },
+   {
+    "id": "hay-y-estar.e3",
+    "type": "choice",
+    "prompt": "No sabes si hay alguna panadería en esta calle. ¿Qué preguntas para averiguarlo?",
+    "options": [
+     "¿Hay una panadería en esta calle?",
+     "¿A qué hora cierra la panadería?",
+     "¿Cuánto cuesta el pan?"
+    ],
+    "answer": 0,
+    "explanationFa": "سؤال دربارهٔ این است که اصلاً نانوایی‌ای در خیابان هست یا نه. برای پرسیدن از وجود آن، `hay` مناسب است."
+   },
+   {
+    "id": "hay-y-estar.e4",
+    "type": "choice",
+    "prompt": "Quieres saber el lugar exacto de la oficina de correos. ¿Qué preguntas?",
+    "options": [
+     "¿Hay una oficina de correos cerca?",
+     "¿Dónde está la oficina de correos?",
+     "¿Hay mucha gente en correos?"
+    ],
+    "answer": 1,
+    "explanationFa": "جای یک ادارهٔ پست مشخص را می‌خواهیم، پس پرسش با `dónde está` مناسب است."
+   },
+   {
+    "id": "hay-y-estar.e5",
+    "type": "choice",
+    "prompt": "Completa con «estar» en presente: Vosotros ___ en la segunda planta.",
+    "options": [
+     "están",
+     "estamos",
+     "estáis"
+    ],
+    "answer": 2,
+    "explanationFa": "برای بیان مکانِ فاعلِ `vosotros`، صورت درستِ `estar`، `estáis` است."
+   }
+  ],
+  "preguntas": [
+   {
+    "id": "preguntas.e1",
+    "type": "choice",
+    "prompt": "¿Qué pregunta encaja con «A las seis»?",
+    "options": [
+     "¿A qué hora sale el tren?",
+     "¿De dónde sale el tren?",
+     "¿Cuánto cuesta el billete?"
+    ],
+    "answer": 0,
+    "explanationFa": "پاسخ ساعت را می‌گوید، پس `a qué hora` پرسش مناسب است."
+   },
+   {
+    "id": "preguntas.e2",
+    "type": "choice",
+    "prompt": "Elige la pregunta bien escrita.",
+    "options": [
+     "¿Donde vives?",
+     "¿Dónde vives?",
+     "¿Dónde vives."
+    ],
+    "answer": 1,
+    "explanationFa": "`dónde` در کاربرد پرسشی علامت تکیه دارد و پرسش مستقیم به `?` ختم می‌شود."
+   },
+   {
+    "id": "preguntas.e3",
+    "type": "choice",
+    "prompt": "¿Qué pregunta encaja con «Con mi hermana»?",
+    "options": [
+     "¿Dónde comes hoy?",
+     "¿Qué comes hoy?",
+     "¿Con quién comes hoy?"
+    ],
+    "answer": 2,
+    "explanationFa": "«با خواهرم» همراه را مشخص می‌کند. برای پرسیدن دربارهٔ همراه از `con quién` استفاده می‌کنیم."
+   },
+   {
+    "id": "preguntas.e4",
+    "type": "choice",
+    "prompt": "¿Qué pregunta encaja con «Porque está cerca»?",
+    "options": [
+     "¿Por qué vas a esta biblioteca?",
+     "¿Con quién vas a esta biblioteca?",
+     "¿Cuándo vas a esta biblioteca?"
+    ],
+    "answer": 0,
+    "explanationFa": "جواب دلیل را بیان می‌کند. در سؤال دربارهٔ دلیل، `por qué` می‌آید."
+   },
+   {
+    "id": "preguntas.e5",
+    "type": "choice",
+    "prompt": "Elige una pregunta que se pueda contestar con «sí» o «no».",
+    "options": [
+     "¿Dónde tenéis clase hoy?",
+     "¿Tenéis clase hoy?",
+     "¿A qué hora tenéis clase hoy?"
+    ],
+    "answer": 1,
+    "explanationFa": "پرسشِ `¿Tenéis clase hoy?` فقط تأیید یا رد می‌خواهد."
+   }
+  ],
+  "negacion": [
+   {
+    "id": "negacion.e1",
+    "type": "choice",
+    "prompt": "Completa sin cambiar el sentido de «Nunca ceno tarde»: ___ ceno tarde nunca.",
+    "options": [
+     "Sí",
+     "Ya",
+     "No"
+    ],
+    "answer": 2,
+    "explanationFa": "`nunca` پس از فعل آمده است، پس در این جمله پیش از فعل `no` می‌آوریم."
+   },
+   {
+    "id": "negacion.e2",
+    "type": "choice",
+    "prompt": "Completa con el sentido de «No viene ninguna persona»: No viene ___.",
+    "options": [
+     "nadie",
+     "nada",
+     "nunca"
+    ],
+    "answer": 0,
+    "explanationFa": "`nadie` دربارهٔ شخص است و در این جمله یعنی «هیچ‌کس نمی‌آید»."
+   },
+   {
+    "id": "negacion.e3",
+    "type": "choice",
+    "prompt": "Completa con el sentido de «No compro ninguna cosa»: No compro ___.",
+    "options": [
+     "nadie",
+     "nada",
+     "nunca"
+    ],
+    "answer": 1,
+    "explanationFa": "چون منظور «هیچ‌چیز» است، `nada` می‌آید."
+   },
+   {
+    "id": "negacion.e4",
+    "type": "choice",
+    "prompt": "Elige la frase negativa correcta.",
+    "options": [
+     "Ninguna persona no trabajan aquí los domingos.",
+     "Nadie no trabajan aquí los domingos.",
+     "Nadie trabaja aquí los domingos."
+    ],
+    "answer": 2,
+    "explanationFa": "`nadie` پیش از فعل جمله را منفی می‌کند و با فعلِ مفردِ `trabaja` می‌آید."
+   },
+   {
+    "id": "negacion.e5",
+    "type": "choice",
+    "prompt": "Niega «Lo entiendo» sin cambiar el pronombre.",
+    "options": [
+     "No lo entiendo.",
+     "Lo no entiendo.",
+     "No entiendo lo."
+    ],
+    "answer": 0,
+    "explanationFa": "در این جمله `no` پیش از ضمیرِ `lo` می‌آید و ضمیر پیش از فعل می‌ماند."
+   }
+  ],
+  "muy-y-mucho": [
+   {
+    "id": "muy-y-mucho.e1",
+    "type": "choice",
+    "prompt": "Completa: El baño está ___ limpio.",
+    "options": [
+     "mucho",
+     "muy",
+     "mucha"
+    ],
+    "answer": 1,
+    "explanationFa": "`limpio` صفت است و برای بیان شدتِ آن، `muy` پیش از صفت می‌آید."
+   },
+   {
+    "id": "muy-y-mucho.e2",
+    "type": "choice",
+    "prompt": "Completa: En agosto hace ___ calor.",
+    "options": [
+     "muy",
+     "mucha",
+     "mucho"
+    ],
+    "answer": 2,
+    "explanationFa": "`calor` اسمِ مذکر مفرد است، پس `mucho` می‌آید."
+   },
+   {
+    "id": "muy-y-mucho.e3",
+    "type": "choice",
+    "prompt": "Completa: Ana y Rosa estudian ___ para el examen.",
+    "options": [
+     "mucho",
+     "muchos",
+     "muy"
+    ],
+    "answer": 0,
+    "explanationFa": "`mucho` مقدارِ درس خواندن را بیان می‌کند و با فاعل جمع نمی‌شود."
+   },
+   {
+    "id": "muy-y-mucho.e4",
+    "type": "choice",
+    "prompt": "Completa: En septiembre hay ___ fiestas en mi pueblo.",
+    "options": [
+     "mucha",
+     "muchas",
+     "muchos"
+    ],
+    "answer": 1,
+    "explanationFa": "`fiestas` مؤنث جمع است و صورتِ هماهنگ با آن `muchas` است."
+   },
+   {
+    "id": "muy-y-mucho.e5",
+    "type": "choice",
+    "prompt": "Completa: Hoy estoy ___ mejor, gracias.",
+    "options": [
+     "muy",
+     "mucha",
+     "mucho"
+    ],
+    "answer": 2,
+    "explanationFa": "برای گفتن «خیلی بهتر»، پیش از `mejor` از `mucho` استفاده می‌کنیم."
+   }
+  ],
+  "ir-a-infinitivo": [
+   {
+    "id": "ir-a-infinitivo.e1",
+    "type": "choice",
+    "prompt": "Completa el plan con «ir a + infinitivo»: Yo ___ cenar con Eva mañana.",
+    "options": [
+     "voy a",
+     "va a",
+     "voy de"
+    ],
+    "answer": 0,
+    "explanationFa": "صورتِ `ir` برای `yo`، `voy` است و پیش از مصدرِ `cenar` باید `a` بیاید."
+   },
+   {
+    "id": "ir-a-infinitivo.e2",
+    "type": "choice",
+    "prompt": "Completa con «ir a + infinitivo»: Tú ___ un curso en enero.",
+    "options": [
+     "vas empezar",
+     "vas a empezar",
+     "vas a empiezas"
+    ],
+    "answer": 1,
+    "explanationFa": "`vas` صرف می‌شود و بعد از `a`، فعلِ دوم به صورتِ مصدرِ `empezar` می‌آید."
+   },
+   {
+    "id": "ir-a-infinitivo.e3",
+    "type": "choice",
+    "prompt": "Completa con «ir a + infinitivo»: Nosotros ___ el salón el sábado.",
+    "options": [
+     "vais a pintar",
+     "vamos a pintamos",
+     "vamos a pintar"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `nosotros`، `vamos` می‌آید و `pintar` به شکل مصدر می‌ماند."
+   },
+   {
+    "id": "ir-a-infinitivo.e4",
+    "type": "choice",
+    "prompt": "Completa con «ir a + infinitivo»: ¿Vosotros ___ en tren?",
+    "options": [
+     "vais a viajar",
+     "vais viajar",
+     "van a viajar"
+    ],
+    "answer": 0,
+    "explanationFa": "صورتِ `ir` برای `vosotros`، `vais` است و `a` آن را به مصدر وصل می‌کند."
+   },
+   {
+    "id": "ir-a-infinitivo.e5",
+    "type": "choice",
+    "prompt": "¿Qué frase anuncia un plan con «ir a + infinitivo»?",
+    "options": [
+     "Vamos al mercado el lunes.",
+     "Vamos a hacer la compra el lunes.",
+     "Hacemos la compra los lunes."
+    ],
+    "answer": 1,
+    "explanationFa": "در `vamos a hacer`، بعد از `a` مصدرِ `hacer` می‌آید و جمله یک برنامه را بیان می‌کند."
+   }
+  ],
+  "preterito-perfecto": [
+   {
+    "id": "preterito-perfecto.e1",
+    "type": "choice",
+    "prompt": "Completa en pretérito perfecto compuesto: Yo ya ___ la factura.",
+    "options": [
+     "has pagado",
+     "ha pagado",
+     "he pagado"
+    ],
+    "answer": 2,
+    "explanationFa": "فعل کمکیِ اول‌شخص مفرد `he` است و با `pagado` می‌آید."
+   },
+   {
+    "id": "preterito-perfecto.e2",
+    "type": "choice",
+    "prompt": "Completa con el participio de «hacer»: ¿Habéis ___ la maleta?",
+    "options": [
+     "hecho",
+     "hacido",
+     "haciendo"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم مفعولِ `hacer` صورتِ بی‌قاعدهٔ `hecho` دارد."
+   },
+   {
+    "id": "preterito-perfecto.e3",
+    "type": "choice",
+    "prompt": "Completa en pretérito perfecto compuesto: Los alumnos ___ el correo.",
+    "options": [
+     "ha leído",
+     "han leído",
+     "han leídos"
+    ],
+    "answer": 1,
+    "explanationFa": "فاعل جمع است، پس فعل کمکی `han` می‌آید. `leído` در این ساخت تغییر نمی‌کند."
+   },
+   {
+    "id": "preterito-perfecto.e4",
+    "type": "choice",
+    "prompt": "Completa con el participio de «abrir»: Ya hemos ___ las puertas.",
+    "options": [
+     "abiertas",
+     "abrido",
+     "abierto"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم مفعولِ `abrir`، `abierto` است و بعد از `hemos` با `las puertas` هماهنگ نمی‌شود."
+   },
+   {
+    "id": "preterito-perfecto.e5",
+    "type": "choice",
+    "prompt": "Reescribe «No he visto el cartel» sustituyendo «el cartel» por «lo».",
+    "options": [
+     "No lo he visto.",
+     "No he lo visto.",
+     "No he visto lo."
+    ],
+    "answer": 0,
+    "explanationFa": "ضمیرِ `lo` پیش از فعل کمکیِ `he` و پس از `no` می‌آید."
+   }
+  ],
+  "indefinido-regular": [
+   {
+    "id": "indefinido-regular.e1",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Yo ___ a casa a medianoche. (regresar)",
+    "options": [
+     "regresó",
+     "regresé",
+     "regresaba"
+    ],
+    "answer": 1,
+    "explanationFa": "برای `yo`، فعلِ `regresar` در گذشتهٔ ساده شناسهٔ `-é` می‌گیرد."
+   },
+   {
+    "id": "indefinido-regular.e2",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Tú ___ las escaleras deprisa. (subir)",
+    "options": [
+     "subió",
+     "subías",
+     "subiste"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل `tú` است و فعلِ `subir` در گذشتهٔ ساده برای آن پایانِ `-iste` دارد."
+   },
+   {
+    "id": "indefinido-regular.e3",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: El abuelo ___ el periódico ayer. (comprar)",
+    "options": [
+     "compró",
+     "compro",
+     "compré"
+    ],
+    "answer": 0,
+    "explanationFa": "در سوم‌شخص مفردِ گذشتهٔ ساده، پایانِ فعلِ `comprar`، `-ó` است."
+   },
+   {
+    "id": "indefinido-regular.e4",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Vosotros ___ en la plaza. (comer)",
+    "options": [
+     "coméis",
+     "comisteis",
+     "comieron"
+    ],
+    "answer": 1,
+    "explanationFa": "برای `vosotros` در گذشتهٔ ساده، `comer` با پایانِ `-isteis` صرف می‌شود."
+   },
+   {
+    "id": "indefinido-regular.e5",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Las niñas ___ una carta. (escribir)",
+    "options": [
+     "escriben",
+     "escribisteis",
+     "escribieron"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل سوم‌شخص جمع است و شناسهٔ گذشتهٔ سادهٔ `escribir` برای آن `-ieron` است."
+   }
+  ],
+  "indefinido-irregular": [
+   {
+    "id": "indefinido-irregular.e1",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Yo ___ fiebre el lunes. (tener)",
+    "options": [
+     "tuve",
+     "tení",
+     "tuvo"
+    ],
+    "answer": 0,
+    "explanationFa": "`tener` در این زمان ریشهٔ `tuv-` دارد و برای `yo` شناسهٔ `-e` می‌گیرد."
+   },
+   {
+    "id": "indefinido-irregular.e2",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: ¿Vosotros ___ al concierto? (ir)",
+    "options": [
+     "fuimos",
+     "fuisteis",
+     "ibais"
+    ],
+    "answer": 1,
+    "explanationFa": "صورتِ گذشتهٔ سادهٔ `ir` برای `vosotros`، `fuisteis` است."
+   },
+   {
+    "id": "indefinido-irregular.e3",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Dani ___ un dibujo ayer. (hacer)",
+    "options": [
+     "hico",
+     "hice",
+     "hizo"
+    ],
+    "answer": 2,
+    "explanationFa": "صورتِ سوم‌شخص مفردِ `hacer` در این زمان `hizo` است و با `z` نوشته می‌شود."
+   },
+   {
+    "id": "indefinido-irregular.e4",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Las guías ___ la verdad. (decir)",
+    "options": [
+     "dijeron",
+     "dijieron",
+     "dijisteis"
+    ],
+    "answer": 0,
+    "explanationFa": "در سوم‌شخص جمع، پس از ریشهٔ پایان‌یافته به `j`، شناسهٔ `-eron` می‌آید."
+   },
+   {
+    "id": "indefinido-irregular.e5",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido: Tú ___ el partido en casa. (ver)",
+    "options": [
+     "vistes",
+     "viste",
+     "veías"
+    ],
+    "answer": 1,
+    "explanationFa": "صورتِ گذشتهٔ سادهٔ `ver` برای `tú`، `viste` است و `s` پایانی ندارد."
+   }
+  ],
+  "perfecto-e-indefinido": [
+   {
+    "id": "perfecto-e-indefinido.e1",
+    "type": "choice",
+    "prompt": "Completa con el pretérito perfecto compuesto: Hoy ___ a la jefa. (ver, yo)",
+    "options": [
+     "vi",
+     "veía",
+     "he visto"
+    ],
+    "answer": 2,
+    "explanationFa": "صورتِ گذشتهٔ نقلیِ `ver` برای `yo`، `he visto` است. در بخش بزرگی از اسپانیا، این زمان برای رخدادهای امروز رایج است."
+   },
+   {
+    "id": "perfecto-e-indefinido.e2",
+    "type": "choice",
+    "prompt": "Completa en pretérito indefinido para hablar de aquel día ya terminado: Ayer Nora ___ el paquete. (recibir)",
+    "options": [
+     "recibió",
+     "ha recibido",
+     "recibía"
+    ],
+    "answer": 0,
+    "explanationFa": "رخداد در بازهٔ تمام‌شدهٔ `ayer` قرار دارد و `recibió` گذشتهٔ سادهٔ سوم‌شخص مفرد است."
+   },
+   {
+    "id": "perfecto-e-indefinido.e3",
+    "type": "choice",
+    "prompt": "¿Qué frase sitúa la visita en un mes ya terminado y usa el pretérito indefinido?",
+    "options": [
+     "Este mes hemos visitado Segovia.",
+     "El mes pasado visitamos Segovia.",
+     "El mes pasado visitábamos Segovia."
+    ],
+    "answer": 1,
+    "explanationFa": "`el mes pasado` بازهٔ تمام‌شده را مشخص می‌کند و `visitamos` در این بافت گذشتهٔ ساده است."
+   },
+   {
+    "id": "perfecto-e-indefinido.e4",
+    "type": "choice",
+    "prompt": "Completa con el pretérito perfecto compuesto para preguntar por una experiencia hasta hoy: ¿___ alguna vez en un albergue? (dormir, tú)",
+    "options": [
+     "Dormiste",
+     "Dormías",
+     "Has dormido"
+    ],
+    "answer": 2,
+    "explanationFa": "سؤال دربارهٔ تجربه تا امروز است و صورتِ گذشتهٔ نقلیِ `tú`، `has dormido` است."
+   },
+   {
+    "id": "perfecto-e-indefinido.e5",
+    "type": "choice",
+    "prompt": "¿Qué frase usa el pretérito perfecto compuesto dentro de una semana que sigue abierta?",
+    "options": [
+     "Esta semana hemos vendido tres cuadros.",
+     "La semana pasada vendimos tres cuadros.",
+     "Esta semana vendimos tres cuadros."
+    ],
+    "answer": 0,
+    "explanationFa": "`esta semana` بازهٔ جاری را مشخص می‌کند و `hemos vendido` از فعل کمکی و اسم مفعول ساخته شده است."
+   }
+  ],
+  "preterito-imperfecto": [
+   {
+    "id": "preterito-imperfecto.e1",
+    "type": "choice",
+    "prompt": "Completa en imperfecto: En aquel piso yo ___ en una habitación muy pequeña. (dormir)",
+    "options": [
+     "dormí",
+     "dormía",
+     "dormaba"
+    ],
+    "answer": 1,
+    "explanationFa": "`dormir` برای `yo` در گذشتهٔ ناتمام پایانِ `-ía` دارد و اینجا وضع زندگی در آن خانه را توصیف می‌کند."
+   },
+   {
+    "id": "preterito-imperfecto.e2",
+    "type": "choice",
+    "prompt": "Completa en imperfecto: De niña tú ___ en un coro. (cantar)",
+    "options": [
+     "cantaste",
+     "cantabais",
+     "cantabas"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `tú` و فعلِ `cantar`، شناسهٔ گذشتهٔ ناتمام `-abas` است."
+   },
+   {
+    "id": "preterito-imperfecto.e3",
+    "type": "choice",
+    "prompt": "Completa en imperfecto: El pueblo ___ muy tranquilo. (ser)",
+    "options": [
+     "era",
+     "fue",
+     "eras"
+    ],
+    "answer": 0,
+    "explanationFa": "`ser` در گذشتهٔ ناتمام بی‌قاعده است و برای فاعلِ مفردِ `el pueblo`، صورتِ `era` دارد."
+   },
+   {
+    "id": "preterito-imperfecto.e4",
+    "type": "choice",
+    "prompt": "Completa en imperfecto: Nosotros ___ a pie al colegio todos los días. (ir)",
+    "options": [
+     "ibamos",
+     "íbamos",
+     "fuimos"
+    ],
+    "answer": 1,
+    "explanationFa": "برای `nosotros`، گذشتهٔ ناتمامِ `ir` به صورتِ `íbamos` و با علامت تکیه روی `í` نوشته می‌شود."
+   },
+   {
+    "id": "preterito-imperfecto.e5",
+    "type": "choice",
+    "prompt": "Completa en imperfecto: Vosotros ___ las montañas desde la cocina. (ver)",
+    "options": [
+     "veíamos",
+     "visteis",
+     "veíais"
+    ],
+    "answer": 2,
+    "explanationFa": "صورتِ گذشتهٔ ناتمامِ `ver` برای `vosotros`، `veíais` است."
+   }
+  ],
+  "imperfecto-e-indefinido": [
+   {
+    "id": "imperfecto-e-indefinido.e1",
+    "type": "choice",
+    "prompt": "Elige el imperfecto para la acción de fondo y el indefinido para el suceso puntual: Mientras Leo ___, alguien ___ el timbre.",
+    "options": [
+     "leía / tocó",
+     "leyó / tocaba",
+     "leía / tocaba"
+    ],
+    "answer": 0,
+    "explanationFa": "خواندن با `leía` زمینه است و زدن زنگ با `tocó` به‌صورت یک رخداد بیان می‌شود."
+   },
+   {
+    "id": "imperfecto-e-indefinido.e2",
+    "type": "choice",
+    "prompt": "¿Qué frase presenta primero el estado de la puerta en imperfecto y luego la entrada en indefinido?",
+    "options": [
+     "La puerta estuvo abierta y el gato entró.",
+     "La puerta estaba abierta y el gato entró.",
+     "La puerta estaba abierta y el gato entraba."
+    ],
+    "answer": 1,
+    "explanationFa": "`estaba` حالتِ در را توصیف می‌کند و `entró` ورود گربه را به‌عنوان رخدادی کامل بیان می‌کند."
+   },
+   {
+    "id": "imperfecto-e-indefinido.e3",
+    "type": "choice",
+    "prompt": "Completa con el hábito en imperfecto y el cambio en indefinido: Antes Julia ___ en bici, pero el lunes pasado ___ el coche por primera vez.",
+    "options": [
+     "fue / cogía",
+     "iba / cogía",
+     "iba / cogió"
+    ],
+    "answer": 2,
+    "explanationFa": "`iba` عادت قبلی را نشان می‌دهد و `cogió` رخداد مشخصِ دوشنبهٔ پیش را بیان می‌کند."
+   },
+   {
+    "id": "imperfecto-e-indefinido.e4",
+    "type": "choice",
+    "prompt": "¿Qué frase describe el tiempo en imperfecto antes de contar la salida en indefinido?",
+    "options": [
+     "Hacía frío cuando salimos del hotel.",
+     "Hizo frío cuando salíamos del hotel.",
+     "Hizo frío cuando salimos del hotel."
+    ],
+    "answer": 0,
+    "explanationFa": "`hacía frío` هوا را توصیف می‌کند و `salimos` در این بافت به رخدادِ خروج اشاره دارد."
+   },
+   {
+    "id": "imperfecto-e-indefinido.e5",
+    "type": "choice",
+    "prompt": "Elige el imperfecto para la edad y el indefinido para la mudanza: Cuando Elena ___ diez años, se ___ a León.",
+    "options": [
+     "tuvo / mudaba",
+     "tenía / mudó",
+     "tenía / mudaba"
+    ],
+    "answer": 1,
+    "explanationFa": "`tenía` سن النا را در آن زمان نشان می‌دهد و `mudó` جابه‌جایی را یک رخداد کامل نشان می‌دهد."
+   }
+  ]
+ }
+}

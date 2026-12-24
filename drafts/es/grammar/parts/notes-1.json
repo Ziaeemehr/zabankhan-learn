@@ -1,0 +1,2408 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "id": "presente-regular",
+   "group": "tenses",
+   "level": "A1",
+   "titleEs": "El presente de indicativo de los verbos regulares",
+   "titleFa": "حال اخباریِ باقاعده",
+   "aliasesEs": [
+    "Presente regular",
+    "Conjugación en presente"
+   ],
+   "aliasesFa": [
+    "زمان حال ساده",
+    "صرف فعل‌های باقاعده"
+   ],
+   "related": [
+    "pronombres-de-sujeto",
+    "presente-cambio-vocalico",
+    "presente-yo-irregular"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با حال اخباری (`presente de indicativo`) از عادت‌ها، وضعیت فعلی و واقعیت‌های کلی حرف می‌زنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای گفتن اینکه هر روز چه می‌کنید، از این زمان استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای گفتن اینکه کجا زندگی می‌کنید یا چه زبانی بلد هستید هم این زمان کاربرد دارد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "-ar → -o, -as, -a, -amos, -áis, -an",
+      "-er → -o, -es, -e, -emos, -éis, -en",
+      "-ir → -o, -es, -e, -imos, -ís, -en"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانِ مصدر (`infinitivo`) را بردارید و شناسهٔ صرفی (`desinencia`) را به ریشهٔ فعل (`raíz`) اضافه کنید. ترتیب شناسه‌ها در الگو چنین است: `yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Trabajo en un hotel.",
+       "fa": "در یک هتل کار می‌کنم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Tú bebes agua con la comida.",
+       "fa": "تو سر غذا آب می‌نوشی.",
+       "highlights": [
+        [
+         3,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Inés vive en Oviedo.",
+       "fa": "اینس در اویه‌دو زندگی می‌کند.",
+       "highlights": [
+        [
+         5,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Comemos en casa los lunes.",
+       "fa": "دوشنبه‌ها در خانه غذا می‌خوریم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Abrís la tienda a las nueve?",
+       "fa": "مغازه را ساعت نه باز می‌کنید؟",
+       "highlights": [
+        [
+         1,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mis vecinos escuchan la radio por la mañana.",
+       "fa": "همسایه‌هایم صبح‌ها به رادیو گوش می‌دهند.",
+       "highlights": [
+        [
+         12,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo trabajar en un hotel.",
+     "right": "Yo trabajo en un hotel.",
+     "why": "برای گفتن «کار می‌کنم» باید فعل را برای `yo` صرف کنید. مصدرِ `trabajar` به‌تنهایی این نقش را ندارد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در فارسی هم از شناسهٔ فعل اغلب می‌فهمیم چه کسی کاری را انجام می‌دهد. در اسپانیایی هم وقتی فاعل معلوم است، معمولاً ضمیر فاعلی را می‌شود حذف کرد."
+      },
+      {
+       "kind": "li",
+       "text": "فعل‌هایی مانند `querer` و `hacer` در بعضی صورت‌ها از الگوی باقاعده پیروی نمی‌کنند."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-cambio-vocalico",
+   "group": "tenses",
+   "level": "A1",
+   "titleEs": "El presente con cambio vocálico en la raíz",
+   "titleFa": "تغییر واکهٔ ریشه",
+   "aliasesEs": [
+    "Cambio vocálico",
+    "Verbos con diptongación en presente"
+   ],
+   "aliasesFa": [
+    "تغییر واکهٔ ریشه",
+    "صرف فعل‌های با تغییر ریشه"
+   ],
+   "related": [
+    "presente-regular",
+    "presente-yo-irregular",
+    "indefinido-irregular"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در حال اخباری، بعضی فعل‌ها تغییر واکهٔ ریشه (`cambio vocálico`) دارند. مثلاً در `querer`، واکهٔ `e` در بعضی صورت‌ها به `ie` تبدیل می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در فعل‌هایی مثل `querer` و `poder` به‌ترتیب تغییر `e → ie` و `o → ue` داریم."
+      },
+      {
+       "kind": "li",
+       "text": "در بعضی فعل‌های پایان‌یافته به `-ir`، مثل `pedir`، تغییر `e → i` دیده می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "querer → quiero / queremos",
+      "poder → puedo / podemos",
+      "pedir → pido / pedimos"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در این الگوها ریشه در صورت‌های `yo, tú, él/ella/usted, ellos/ellas/ustedes` تغییر می‌کند. در صورت‌های `nosotros` و `vosotros`، تکیه روی شناسه است و واکهٔ ریشه تغییر نمی‌کند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Quiero un bocadillo de queso.",
+       "fa": "یک ساندویچ پنیر می‌خواهم.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Puedes abrir la ventana?",
+       "fa": "می‌توانی پنجره را باز کنی؟",
+       "highlights": [
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Mi padre duerme ocho horas.",
+       "fa": "پدرم هشت ساعت می‌خوابد.",
+       "highlights": [
+        [
+         9,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "En este bar siempre pedimos café.",
+       "fa": "در این کافه همیشه قهوه سفارش می‌دهیم.",
+       "highlights": [
+        [
+         20,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿A qué hora volvéis a casa?",
+       "fa": "چه ساعتی به خانه برمی‌گردید؟",
+       "highlights": [
+        [
+         12,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Los niños juegan en el parque.",
+       "fa": "بچه‌ها در پارک بازی می‌کنند.",
+       "highlights": [
+        [
+         10,
+         16
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Nosotros puedemos entrar.",
+     "right": "Nosotros podemos entrar.",
+     "why": "در صورتِ `nosotros`، واکهٔ ریشهٔ `poder` همان `o` می‌ماند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "از روی مصدر به‌تنهایی نمی‌شود فهمید کدام فعل‌ها تغییر واکه دارند. مثلاً `comer` و `poder` هر دو در ریشه `o` دارند، اما صورتِ اول‌شخص مفردشان `como` و `puedo` است."
+      },
+      {
+       "kind": "li",
+       "text": "`jugar` نمونهٔ پرکاربردِ تغییر `u → ue` است. صورتِ `yo` می‌شود `juego` و صورتِ `nosotros` می‌شود `jugamos`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-yo-irregular",
+   "group": "tenses",
+   "level": "A1",
+   "titleEs": "El presente con primera persona irregular",
+   "titleFa": "اول‌شخص مفردِ بی‌قاعده",
+   "aliasesEs": [
+    "Yo irregular",
+    "Primera persona irregular en presente"
+   ],
+   "aliasesFa": [
+    "اول‌شخص مفرد بی‌قاعده",
+    "صرف حال بی‌قاعده"
+   ],
+   "related": [
+    "presente-regular",
+    "presente-cambio-vocalico",
+    "pronombres-de-sujeto"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "بعضی فعل‌ها در حال اخباری برای اول‌شخص مفرد (`primera persona del singular`)، یعنی `yo`، صورت ویژه‌ای دارند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در فعل‌هایی مثل `hacer`، `poner` و `salir` فقط صورتِ `yo` در حال اخباری بی‌قاعده است."
+      },
+      {
+       "kind": "li",
+       "text": "صورت‌هایی مثل `sé` از `saber` و `doy` از `dar` را جداگانه یاد بگیرید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "hacer → hago / haces",
+      "poner → pongo / pones",
+      "salir → salgo / sales",
+      "saber → sé / sabes",
+      "dar → doy / das"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "صورتِ `yo` را کنار صورتِ `tú` یاد بگیرید تا بدانید تغییر تا کجا ادامه دارد. مثلاً در `hacer` فقط `hago` ریشهٔ متفاوتی دارد و `haces` طبق الگوی معمول ساخته می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hago la compra los viernes.",
+       "fa": "جمعه‌ها برای خانه خرید می‌کنم.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Pongo el libro en la mesa.",
+       "fa": "کتاب را روی میز می‌گذارم.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Salgo de casa a las siete.",
+       "fa": "ساعت هفت از خانه بیرون می‌روم.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "No sé su nombre.",
+       "fa": "اسمش را نمی‌دانم.",
+       "highlights": [
+        [
+         3,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Doy clases de inglés en el centro.",
+       "fa": "در مرکز شهر انگلیسی درس می‌دهم.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Conozco a tu hermana.",
+       "fa": "خواهرت را می‌شناسم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo haco la cena.",
+     "right": "Yo hago la cena.",
+     "why": "صورتِ `yo` از `hacer`، `hago` است. برای ساختنش نمی‌شود فقط `-er` را با `-o` عوض کرد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `tener` و `venir` علاوه بر صورت‌های ویژهٔ `tengo` و `vengo`، در بعضی صورت‌های دیگر هم واکهٔ ریشه تغییر می‌کند؛ مثل `tienes` و `vienes`."
+      },
+      {
+       "kind": "li",
+       "text": "بسیاری از فعل‌های پایان‌یافته به `-cer` یا `-cir` بعد از واکه، در صورتِ `yo` پایانِ `-zco` دارند؛ مثل `conozco`. `decir` از این الگو پیروی نمی‌کند و صورتِ `yo` آن `digo` است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbos-reflexivos",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Los verbos reflexivos de la rutina diaria",
+   "titleFa": "فعل‌های بازتابی",
+   "aliasesEs": [
+    "Verbos reflexivos",
+    "Pronombres reflexivos"
+   ],
+   "aliasesFa": [
+    "فعل بازتابی",
+    "ضمیر بازتابی"
+   ],
+   "related": [
+    "presente-regular",
+    "presente-cambio-vocalico",
+    "pronombres-de-objeto-directo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با فعل بازتابی (`verbo reflexivo`) کار به خودِ فاعل برمی‌گردد؛ مثلاً کسی خودش را می‌شوید. فعل‌هایی مانند `levantarse` هم برای بیان کارهای روزمره با همین الگوی ضمیر به کار می‌روند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `lavarse` ضمیر نشان می‌دهد چه کسی خودش را می‌شوید. اگر کس دیگری را بشویید، از شکل سادهٔ `lavar` استفاده می‌کنید."
+      },
+      {
+       "kind": "li",
+       "text": "در فارسی برای «لباس می‌پوشم» معمولاً نمی‌گوییم «خودم را». در اسپانیایی برای همین معنی، `me visto` می‌گوییم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "yo me · tú te · él/ella/usted se",
+      "nosotros nos · vosotros os · ellos/ellas/ustedes se"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ضمیر بازتابی (`pronombre reflexivo`) با فاعل هماهنگ است و در جملهٔ سادهٔ زمان حال پیش از فعل صرف‌شده می‌آید. در صورتِ مصدریِ واژه‌نامه، ضمیر `se` به آخر فعل می‌چسبد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Me levanto a las seis.",
+       "fa": "ساعت شش از خواب بلند می‌شوم.",
+       "highlights": [
+        [
+         0,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Te duchas por la noche?",
+       "fa": "شب دوش می‌گیری؟",
+       "highlights": [
+        [
+         1,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Nuria se peina delante del espejo.",
+       "fa": "نوریا جلوی آینه موهایش را شانه می‌کند.",
+       "highlights": [
+        [
+         6,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Nos acostamos pronto los domingos.",
+       "fa": "یکشنبه‌ها زود می‌خوابیم.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Os vestís antes del desayuno?",
+       "fa": "قبل از صبحانه لباس می‌پوشید؟",
+       "highlights": [
+        [
+         1,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Los niños se lavan las manos en el baño.",
+       "fa": "بچه‌ها در دستشویی دست‌هایشان را می‌شویند.",
+       "highlights": [
+        [
+         10,
+         18
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo me duchamos por la mañana.",
+     "right": "Yo me ducho por la mañana.",
+     "why": "فاعل `yo` است؛ هم ضمیر `me` و هم صورتِ فعلیِ `ducho` باید با آن هماهنگ باشند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای اعضای بدن معمولاً حرف تعریف می‌آوریم. در `me lavo las manos`، خودِ ضمیر `me` نشان می‌دهد که دارم دست‌های خودم را می‌شویم."
+      },
+      {
+       "kind": "li",
+       "text": "بعضی فعل‌ها ضمیری‌اند، ولی معنی بازتابیِ روشن ندارند. مثلاً `irse` یعنی «رفتن از جایی»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gustar",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Gustar y sus pronombres",
+   "titleFa": "بیان سلیقه",
+   "aliasesEs": [
+    "Gustar",
+    "Me gusta y me gustan"
+   ],
+   "aliasesFa": [
+    "دوست داشتن",
+    "ضمیرهای فعل پسندیدن"
+   ],
+   "related": [
+    "pronombres-de-objeto-indirecto",
+    "presente-regular",
+    "negacion"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای گفتن «از چیزی خوشم می‌آید» معمولاً از `gustar` استفاده می‌کنیم. چیزی که از آن خوشمان می‌آید فاعل (`sujeto`) است. ضمیر مفعول غیرمستقیم (`pronombre de objeto indirecto`) نشان می‌دهد چه کسی از آن خوشش می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اسم مفرد یا یک مصدر معمولاً با `gusta` می‌آید؛ اسم جمع با `gustan`."
+      },
+      {
+       "kind": "li",
+       "text": "ضمیر را بر اساس کسی انتخاب کنید که چیزی را می‌پسندد: `me, te, le, nos, os, les`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Me gusta + nombre singular / infinitivo",
+      "Me gustan + nombre plural",
+      "A Marta le gusta…"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "برای مشخص کردن یا تأکید بر شخص، عبارت‌هایی مثل `a mí` و `a Marta` را اضافه کنید. ضمیر کوتاه همچنان لازم است. در فارسی هم می‌گوییم «از این آهنگ خوشم می‌آید». این تعبیر به الگوی اسپانیایی نزدیک‌تر است تا «این آهنگ را دوست دارم»."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Me gusta el pan de aquí.",
+       "fa": "از نان اینجا خوشم می‌آید.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Te gustan las naranjas?",
+       "fa": "از پرتقال خوشت می‌آید؟",
+       "highlights": [
+        [
+         1,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "A Diego le gusta nadar.",
+       "fa": "دیه‌گو شنا کردن را دوست دارد.",
+       "highlights": [
+        [
+         8,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Nos gustan los mercados de barrio.",
+       "fa": "از بازارهای محلی خوشمان می‌آید.",
+       "highlights": [
+        [
+         0,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Os gusta esta canción?",
+       "fa": "از این آهنگ خوشتان می‌آید؟",
+       "highlights": [
+        [
+         1,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "A mis hermanas no les gustan los gatos.",
+       "fa": "خواهرهایم از گربه‌ها خوششان نمی‌آید.",
+       "highlights": [
+        [
+         18,
+         28
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "A Marta gusta los tomates.",
+     "right": "A Marta le gustan los tomates.",
+     "why": "عبارتِ `a Marta` جای `le` را نمی‌گیرد و چون فاعل `los tomates` جمع است، فعل به صورتِ `gustan` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "فعل با فاعل‌های دیگری هم صرف می‌شود. در `me gustas`، معنی «از تو خوشم می‌آید» است و فعل با `tú` هماهنگ می‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "برای سلیقهٔ کلی، پیش از اسم معمولاً حرف تعریف می‌آید، مثل `me gusta el café`. با اشاره به یک چیز مشخص، می‌شود از عبارتی مانند `este café` استفاده کرد."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hay-y-estar",
+   "group": "structures",
+   "level": "A1",
+   "titleEs": "Hay y estar para hablar de existencia y ubicación",
+   "titleFa": "بیان وجود و مکان",
+   "aliasesEs": [
+    "Hay y estar",
+    "Existencia y ubicación"
+   ],
+   "aliasesFa": [
+    "وجود داشتن",
+    "گفتن جای چیزی"
+   ],
+   "related": [
+    "verbo-estar",
+    "articulos",
+    "preposiciones-de-lugar-y-tiempo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با `hay` از وجود کسی یا چیزی حرف می‌زنیم. با `estar` معمولاً می‌گوییم شخص یا چیزِ مشخصی کجاست."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای پرسیدن اینکه مثلاً در یک محله داروخانه‌ای هست یا نه، از `hay` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "اگر دربارهٔ یک داروخانهٔ مشخص حرف می‌زنید و می‌خواهید جایش را بگویید، از `está` استفاده کنید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Hay + un banco / dos bancos",
+      "El banco está… / Los bancos están…"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`hay` صورتِ بی‌شخص (`forma impersonal`) فعلِ `haber` است و با مفرد و جمع تغییر نمی‌کند. برای بیان مکان (`ubicación`) با `estar`، فعل را با فاعل هماهنگ کنید."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hay una farmacia en esta calle.",
+       "fa": "در این خیابان یک داروخانه هست.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "En el aula hay veinte sillas.",
+       "fa": "در کلاس بیست صندلی هست.",
+       "highlights": [
+        [
+         11,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "¿Hay leche en la nevera?",
+       "fa": "در یخچال شیر هست؟",
+       "highlights": [
+        [
+         1,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La farmacia está al lado del cine.",
+       "fa": "داروخانه کنار سینماست.",
+       "highlights": [
+        [
+         12,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Tus gafas están sobre la mesa.",
+       "fa": "عینکت روی میز است.",
+       "highlights": [
+        [
+         10,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Dónde estáis ahora?",
+       "fa": "حالا کجایید؟",
+       "highlights": [
+        [
+         7,
+         13
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Hayen dos baños en esta planta.",
+     "right": "Hay dos baños en esta planta.",
+     "why": "برای گفتن اینکه دو دستشویی در این طبقه وجود دارد، از `hay` استفاده می‌کنیم. برای اسم جمع هم `hay` تغییری نمی‌کند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در فارسی «هست» هم برای وجود و هم برای مکان به کار می‌رود. در اسپانیایی اول ببینید از وجود چیزی حرف می‌زنید یا از جای آن."
+      },
+      {
+       "kind": "li",
+       "text": "برای محل برگزاری یک رویداد معمولاً `ser` می‌آید. مثلاً `El concierto es en el teatro` یعنی «کنسرت در سالن تئاتر برگزار می‌شود»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preguntas",
+   "group": "structures",
+   "level": "A1",
+   "titleEs": "Preguntas de sí o no y palabras interrogativas",
+   "titleFa": "جمله‌های پرسشی",
+   "aliasesEs": [
+    "Preguntas directas",
+    "Interrogativos"
+   ],
+   "aliasesFa": [
+    "سؤال بله یا خیر",
+    "کلمه‌های پرسشی"
+   ],
+   "related": [
+    "acento-y-tilde",
+    "pronombres-de-sujeto",
+    "negacion"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "پرسشی که جوابش «بله» یا «خیر» است (`pregunta de sí o no`) می‌تواند همان ترتیب جملهٔ خبری را داشته باشد. برای گرفتن اطلاعات مشخص، از واژهٔ پرسشی (`palabra interrogativa`) مانند `dónde` یا `qué` استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای پرسیدن مکان `dónde`، زمان `cuándo`، هویت یک نفر `quién` و چگونگی `cómo` را به کار ببرید. اگر می‌دانید دربارهٔ چند نفر می‌پرسید، از `quiénes` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "`por qué` برای سؤال دربارهٔ دلیل است. `porque` را معمولاً در جواب می‌آوریم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "¿Tienes tiempo?",
+      "¿Dónde + verbo + …?",
+      "¿Por qué + verbo + …?"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در نوشتار، پرسش مستقیم (`pregunta directa`) را با `¿` شروع کنید و با `?` ببندید. واژه‌هایی مثل `qué`، `cómo` و `cuánto` در کاربرد پرسشی تکیهٔ نوشتاری دارند و معمولاً در ابتدای بخش پرسشی می‌آیند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "¿Tienes un minuto?",
+       "fa": "یک دقیقه وقت داری؟",
+       "highlights": [
+        [
+         0,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Dónde compráis el pan?",
+       "fa": "نان را از کجا می‌خرید؟",
+       "highlights": [
+        [
+         1,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "¿Cuándo abre el museo?",
+       "fa": "موزه کی باز می‌شود؟",
+       "highlights": [
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "¿Quién es esa chica?",
+       "fa": "آن دختر کیست؟",
+       "highlights": [
+        [
+         1,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Cuánto cuesta esta mochila?",
+       "fa": "این کوله‌پشتی چقدر قیمت دارد؟",
+       "highlights": [
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Por qué estudias español?",
+       "fa": "چرا اسپانیایی می‌خوانی؟",
+       "highlights": [
+        [
+         1,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "¿Porqué no tienes clase hoy?",
+     "right": "¿Por qué no tienes clase hoy?",
+     "why": "برای سؤال دربارهٔ دلیل، `por qué` را جدا می‌نویسیم و روی `qué` علامت تکیه می‌گذاریم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "حرف اضافه می‌تواند پیش از واژهٔ پرسشی بیاید؛ مثلاً `de dónde` برای مبدأ و `con quién` برای همراه."
+      },
+      {
+       "kind": "li",
+       "text": "واژه‌های پرسشی در پرسش غیرمستقیم هم تکیهٔ نوشتاری دارند؛ مثل `No sé dónde vive`. چون کل جمله خبری است، علامت سؤال نمی‌گیرد."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negacion",
+   "group": "structures",
+   "level": "A1",
+   "titleEs": "La negación con no, nunca, nada y nadie",
+   "titleFa": "نفی در جمله",
+   "aliasesEs": [
+    "Negación",
+    "No, nunca, nada y nadie"
+   ],
+   "aliasesFa": [
+    "منفی کردن جمله",
+    "جای واژه‌های منفی"
+   ],
+   "related": [
+    "presente-regular",
+    "preguntas",
+    "pronombres-de-objeto-directo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای نفی (`negación`)، معمولاً `no` را پیش از فعل می‌آوریم. جای `nunca`، `nada` و `nadie` تعیین می‌کند که در یک جملهٔ منفی ساده به `no` هم نیاز داریم یا نه."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در جملهٔ خبریِ منفی، اگر واژه‌ای مثل `nunca`، `nada` یا `nadie` بعد از فعل بیاید، پیش از فعل هم باید نشانه‌ای از نفی باشد؛ معمولاً `no`."
+      },
+      {
+       "kind": "li",
+       "text": "اگر خودِ واژهٔ منفی پیش از فعل بیاید، `no` اضافه نمی‌کنیم. `nunca` یعنی «هرگز»، `nada` یعنی «هیچ‌چیز» و `nadie` یعنی «هیچ‌کس»."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "No + verbo + nunca / nada / nadie",
+      "Nunca / Nada / Nadie + verbo",
+      "No + pronombre + verbo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "همراهی این واژه‌ها را هماهنگی در نفی (`concordancia negativa`) می‌نامند. مثل «هیچ‌کس را ندیدم» در فارسی، این ساخت یک معنی منفی دارد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "No tengo hermanos.",
+       "fa": "خواهر و برادر ندارم.",
+       "highlights": [
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Nunca desayuno en la oficina.",
+       "fa": "هیچ‌وقت در اداره صبحانه نمی‌خورم.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "No compro nada en esa tienda.",
+       "fa": "از آن مغازه چیزی نمی‌خرم.",
+       "highlights": [
+        [
+         0,
+         2
+        ],
+        [
+         10,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Nadie vive en ese piso.",
+       "fa": "کسی در آن آپارتمان زندگی نمی‌کند.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "No veo a nadie en la plaza.",
+       "fa": "در میدان کسی را نمی‌بینم.",
+       "highlights": [
+        [
+         0,
+         2
+        ],
+        [
+         9,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Clara no llega tarde nunca.",
+       "fa": "کلارا هیچ‌وقت دیر نمی‌رسد.",
+       "highlights": [
+        [
+         6,
+         8
+        ],
+        [
+         21,
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "No nadie vive aquí.",
+     "right": "Nadie vive aquí.",
+     "why": "چون `nadie` پیش از فعل آمده، خودش جمله را منفی می‌کند و پیش از آن `no` نمی‌آوریم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر ضمیر کوتاهی مثل `lo` پیش از فعل باشد، `no` پیش از ضمیر می‌آید؛ مثل `No lo veo`."
+      },
+      {
+       "kind": "li",
+       "text": "گاهی به‌جای `no`، واژهٔ منفی دیگری پیش از فعل می‌آید؛ مثل `Nunca veo a nadie en ese parque`، یعنی «هیچ‌وقت کسی را در آن پارک نمی‌بینم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muy-y-mucho",
+   "group": "structures",
+   "level": "A1",
+   "titleEs": "Muy y mucho",
+   "titleFa": "خیلی و زیاد",
+   "aliasesEs": [
+    "Muy y mucho",
+    "Intensidad y cantidad"
+   ],
+   "aliasesFa": [
+    "خیلی و زیاد",
+    "شدت و مقدار"
+   ],
+   "related": [
+    "concordancia-del-adjetivo",
+    "presente-regular",
+    "comparativos"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در فارسی «خیلی» هم در «خیلی گرم» می‌آید و هم در «خیلی کار می‌کنم». در اسپانیایی در اولی `muy` و در دومی `mucho` به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای شدت (`intensidad`)، معمولاً `muy` را پیش از صفت یا قید می‌آوریم."
+      },
+      {
+       "kind": "li",
+       "text": "برای مقدار (`cantidad`)، شکلی از `mucho` را پیش از اسم قرار می‌دهیم. اگر بگوییم کاری را چقدر انجام می‌دهیم، `mucho` معمولاً پس از فعل می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "muy + adjetivo / adverbio",
+      "verbo + mucho",
+      "mucho / mucha / muchos / muchas + nombre"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پیش از اسم، `mucho` با جنس و شمارِ اسم هماهنگ می‌شود؛ مثل `mucha agua` و `muchos libros`. وقتی قیدِ فعل است، تغییر نمی‌کند، حتی اگر فاعل جمع باشد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El té está muy caliente.",
+       "fa": "چای خیلی داغ است.",
+       "highlights": [
+        [
+         11,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Vives muy cerca de la estación.",
+       "fa": "خیلی نزدیک ایستگاه زندگی می‌کنی.",
+       "highlights": [
+        [
+         6,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Mi hermano viaja mucho por trabajo.",
+       "fa": "برادرم برای کار زیاد سفر می‌کند.",
+       "highlights": [
+        [
+         17,
+         22
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Tenemos mucha suerte.",
+       "fa": "خیلی خوش‌شانسیم.",
+       "highlights": [
+        [
+         8,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "En verano llegan muchos turistas.",
+       "fa": "تابستان گردشگران زیادی می‌آیند.",
+       "highlights": [
+        [
+         17,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Compráis muchas revistas?",
+       "fa": "مجلهٔ زیادی می‌خرید؟",
+       "highlights": [
+        [
+         10,
+         16
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La sopa está mucho caliente.",
+     "right": "La sopa está muy caliente.",
+     "why": "اینجا «داغ» صفت است و درجهٔ آن را با `muy` بیان می‌کنیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در مقایسه (`comparación`)، پیش از `más`، `menos`، `mejor` و `peor` از `mucho` استفاده می‌کنیم؛ مثل `mucho mejor`، یعنی «خیلی بهتر»."
+      },
+      {
+       "kind": "li",
+       "text": "در جواب کوتاه هم ممکن است `mucho` به‌تنهایی بیاید؛ مثلاً `¿Te gusta? — Mucho`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ir-a-infinitivo",
+   "group": "tenses",
+   "level": "A1",
+   "titleEs": "Ir a + infinitivo para hablar de planes",
+   "titleFa": "برنامه‌های آینده",
+   "aliasesEs": [
+    "Ir a + infinitivo",
+    "Planes con ir a"
+   ],
+   "aliasesFa": [
+    "برنامهٔ آینده",
+    "فعل رفتن با مصدر"
+   ],
+   "related": [
+    "presente-regular",
+    "futuro-simple",
+    "perifrases-con-infinitivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای گفتن اینکه قصد دارید کاری انجام دهید، از ساخت فعلیِ `ir a + infinitivo` استفاده کنید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای برنامه‌ها و تصمیم‌ها این ساخت بسیار رایج است؛ مثلاً برای گفتن اینکه فردا چه کار می‌کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای پیش‌بینی بر اساس چیزی که همین حالا می‌بینید هم می‌شود از همین ساخت استفاده کرد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "voy / vas / va / vamos / vais / van + a + infinitivo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در این ساخت فعلی (`perífrasis verbal`)، فقط `ir` با فاعل صرف می‌شود. حرف اضافهٔ `a` سر جای خودش می‌ماند و فعل دوم به شکل مصدر می‌آید. در فارسی این ساخت اغلب با «می‌خواهم» یا «قرار است» بیان می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Voy a llamar a mi madre después de comer.",
+       "fa": "بعد از غذا به مادرم زنگ می‌زنم.",
+       "highlights": [
+        [
+         0,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Vas a estudiar esta tarde?",
+       "fa": "امروز بعدازظهر می‌خواهی درس بخوانی؟",
+       "highlights": [
+        [
+         1,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Elena va a comprar un billete.",
+       "fa": "النا می‌خواهد یک بلیت بخرد.",
+       "highlights": [
+        [
+         6,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Vamos a preparar la cena juntos.",
+       "fa": "قرار است شام را با هم آماده کنیم.",
+       "highlights": [
+        [
+         0,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Vais a pasar agosto en Cádiz?",
+       "fa": "قرار است ماه اوت را در کادیس بگذرانید؟",
+       "highlights": [
+        [
+         1,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mis amigos van a visitar el acuario mañana.",
+       "fa": "دوستانم قرار است فردا به آکواریوم بروند.",
+       "highlights": [
+        [
+         11,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Voy estudiar en casa mañana.",
+     "right": "Voy a estudiar en casa mañana.",
+     "why": "برای بیان برنامه با `ir` باید بین صورت صرف‌شدهٔ `voy` و مصدرِ `estudiar`، حرف اضافهٔ `a` بیاید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "این ساخت فقط برای آیندهٔ خیلی نزدیک نیست. مثلاً می‌توان برای برنامه‌ای در سال بعد هم از آن استفاده کرد."
+      },
+      {
+       "kind": "li",
+       "text": "در `Voy al mercado`، `ir` به معنی رفتن به یک مکان است. در `Voy a cocinar`، پس از `a` مصدر می‌آید و جمله از یک برنامه خبر می‌دهد."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preterito-perfecto",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "El pretérito perfecto compuesto, el participio y sus usos",
+   "titleFa": "گذشتهٔ نقلی",
+   "aliasesEs": [
+    "Pretérito perfecto compuesto",
+    "Haber y participio"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ نقلی",
+    "ساخت اسم مفعول"
+   ],
+   "related": [
+    "indefinido-regular",
+    "perfecto-e-indefinido",
+    "pluscuamperfecto-de-indicativo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "گذشتهٔ نقلی (`pretérito perfecto compuesto`) از فعل کمکی (`verbo auxiliar`) `haber` و اسم مفعول (`participio`) ساخته می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بخش بزرگی از اسپانیا، برای کاری که در بازه‌ای مثل «امروز» یا «این هفته» رخ داده و آن بازه هنوز ادامه دارد، این زمان رایج است."
+      },
+      {
+       "kind": "li",
+       "text": "برای تجربه‌ای تا زمان حال بدون ذکر تاریخ دقیق، یا برای خبری که نتیجه‌اش همین حالا مهم است هم می‌توان از این زمان استفاده کرد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "he / has / ha / hemos / habéis / han + participio",
+      "-ar → -ado · -er / -ir → -ido",
+      "abrir → abierto · hacer → hecho · ver → visto"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "برای صورت باقاعده، پایانِ مصدر را بردارید و به ریشه `-ado` یا `-ido` اضافه کنید. در این ساخت، اسم مفعول از نظر جنس و شمار تغییر نمی‌کند. اگر ضمیر کوتاهی مثل `lo` بیاید، پیش از فعل کمکی قرار می‌گیرد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hoy he desayunado en el bar de la esquina.",
+       "fa": "امروز در کافهٔ سر کوچه صبحانه خورده‌ام.",
+       "highlights": [
+        [
+         4,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Has probado alguna vez el gazpacho?",
+       "fa": "تابه‌حال گاسپاچو را امتحان کرده‌ای؟",
+       "highlights": [
+        [
+         1,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Marta ya ha abierto las ventanas.",
+       "fa": "مارتا پنجره‌ها را باز کرده است.",
+       "highlights": [
+        [
+         9,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Esta semana hemos recibido tres pedidos.",
+       "fa": "این هفته سه سفارش دریافت کرده‌ایم.",
+       "highlights": [
+        [
+         12,
+         26
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Habéis hecho la reserva?",
+       "fa": "رزرو کرده‌اید؟",
+       "highlights": [
+        [
+         1,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mis padres todavía no han visto las fotos.",
+       "fa": "پدر و مادرم هنوز عکس‌ها را ندیده‌اند.",
+       "highlights": [
+        [
+         22,
+         31
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Hemos escribido dos correos.",
+     "right": "Hemos escrito dos correos.",
+     "why": "اسم مفعولِ `escribir` بی‌قاعده است و به صورت `escrito` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در اسم مفعولِ فعل‌هایی مثل `leer` و `oír` روی `í` علامت تکیه می‌آید: `leído` و `oído`."
+      },
+      {
+       "kind": "li",
+       "text": "معادل فارسی همیشه گذشتهٔ نقلی نیست. برای مثال، در جواب «امروز چه کار کردی؟» در فارسی گذشتهٔ ساده هم طبیعی است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indefinido-regular",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "El pretérito indefinido regular",
+   "titleFa": "گذشتهٔ سادهٔ باقاعده",
+   "aliasesEs": [
+    "Pretérito indefinido regular",
+    "Pretérito perfecto simple"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ ساده",
+    "صرف باقاعده در گذشته"
+   ],
+   "related": [
+    "indefinido-irregular",
+    "perfecto-e-indefinido",
+    "imperfecto-e-indefinido"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با گذشتهٔ ساده (`pretérito indefinido` یا `pretérito perfecto simple`) رویدادی را در گذشته به‌صورت یک رخدادِ کامل می‌بینیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای اتفاقی در یک بازهٔ تمام‌شده، مثل دیروز، هفتهٔ پیش یا سال گذشته، این زمان رایج است."
+      },
+      {
+       "kind": "li",
+       "text": "رویداد می‌تواند طولانی باشد. مثلاً اگر دورهٔ سه‌سالهٔ زندگی در شهری تمام شده، می‌توان آن را با همین زمان گفت."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "-ar → -é, -aste, -ó, -amos, -asteis, -aron",
+      "-er / -ir → -í, -iste, -ió, -imos, -isteis, -ieron"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانِ مصدر را بردارید و شناسه‌ها را به ترتیبِ `yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes` اضافه کنید. شناسهٔ اول‌شخص و سوم‌شخص مفرد در این الگوها علامت تکیه دارد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Ayer compré una bufanda roja.",
+       "fa": "دیروز یک شال‌گردن قرمز خریدم.",
+       "highlights": [
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Bebiste agua después del partido?",
+       "fa": "بعد از مسابقه آب نوشیدی؟",
+       "highlights": [
+        [
+         1,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El viernes pasado Pablo vendió su bicicleta.",
+       "fa": "پابلو جمعهٔ پیش دوچرخه‌اش را فروخت.",
+       "highlights": [
+        [
+         24,
+         30
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "El verano pasado visitamos Granada.",
+       "fa": "تابستان گذشته از گرانادا دیدن کردیم.",
+       "highlights": [
+        [
+         17,
+         26
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Escribisteis a la directora el lunes pasado?",
+       "fa": "دوشنبهٔ پیش به مدیر نامه نوشتید؟",
+       "highlights": [
+        [
+         1,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mis abuelos vivieron diez años en Toledo.",
+       "fa": "پدربزرگ و مادربزرگم ده سال در تولدو زندگی کردند.",
+       "highlights": [
+        [
+         12,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo comprió el billete ayer.",
+     "right": "Yo compré el billete ayer.",
+     "why": "برای `yo` و فعلِ `comprar`، شناسهٔ گذشتهٔ ساده `-é` است. شناسهٔ `-ió` برای سوم‌شخص مفردِ فعل‌های باقاعدهٔ `-er` و `-ir` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "صورتِ `nosotros` در فعل‌های باقاعدهٔ `-ar` و `-ir` در حال اخباری و گذشتهٔ ساده یکی است؛ مثلاً `cantamos` و `vivimos`. از بافت یا قید زمان می‌فهمیم کدام زمان منظور است."
+      },
+      {
+       "kind": "li",
+       "text": "در بعضی فعل‌ها املا برای حفظ تلفظ عوض می‌شود؛ مثلاً در صورتِ `yo`، `buscar → busqué` و `llegar → llegué`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indefinido-irregular",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "El pretérito indefinido irregular",
+   "titleFa": "گذشتهٔ سادهٔ بی‌قاعده",
+   "aliasesEs": [
+    "Pretérito indefinido irregular",
+    "Raíces irregulares en pasado"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ سادهٔ بی‌قاعده",
+    "ریشه‌های بی‌قاعده در گذشته"
+   ],
+   "related": [
+    "indefinido-regular",
+    "presente-yo-irregular",
+    "imperfecto-e-indefinido"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در گذشتهٔ ساده، بسیاری از فعل‌های پرکاربرد ریشهٔ بی‌قاعده (`raíz irregular`) و مجموعه‌ای مشترک از شناسه‌ها دارند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "ریشه‌های رایج را همراه با فعل یاد بگیرید؛ مثل `tuv-` برای `tener`، `pud-` برای `poder` و `estuv-` برای `estar`."
+      },
+      {
+       "kind": "li",
+       "text": "`ir` و `ser` در این زمان صرف یکسانی دارند. بافت نشان می‌دهد منظور رفتن است یا بودن."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "tuv- / pud- / estuv- + -e, -iste, -o, -imos, -isteis, -ieron",
+      "ser / ir → fui, fuiste, fue, fuimos, fuisteis, fueron",
+      "dar → di, diste, dio, dimos, disteis, dieron",
+      "ver → vi, viste, vio, vimos, visteis, vieron"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شناسه‌های گروهِ `tuv-` علامت تکیه ندارند. در ریشه‌هایی که به `j` ختم می‌شوند، سوم‌شخص جمع پایانِ `-eron` می‌گیرد؛ مثل `dijeron`. فعلِ `hacer` ریشهٔ `hic-` دارد، ولی سوم‌شخص مفرد آن `hizo` است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El martes tuve una cita con el dentista.",
+       "fa": "سه‌شنبه وقت دندان‌پزشکی داشتم.",
+       "highlights": [
+        [
+         10,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Pudiste abrir la puerta?",
+       "fa": "توانستی در را باز کنی؟",
+       "highlights": [
+        [
+         1,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Leo hizo una tortilla para todos.",
+       "fa": "لئو برای همه یک املت اسپانیایی درست کرد.",
+       "highlights": [
+        [
+         4,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Fuimos al cine anoche.",
+       "fa": "دیشب به سینما رفتیم.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Les disteis las llaves a los vecinos?",
+       "fa": "کلیدها را به همسایه‌ها دادید؟",
+       "highlights": [
+        [
+         5,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Ellas trajeron fruta de la huerta.",
+       "fa": "آن‌ها از باغ میوه آوردند.",
+       "highlights": [
+        [
+         6,
+         14
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ayer yo tení una cita.",
+     "right": "Ayer yo tuve una cita.",
+     "why": "صورتِ اول‌شخص مفردِ `tener` در گذشتهٔ ساده، `tuve` است. این فعل در گذشتهٔ ساده ریشهٔ `tuv-` دارد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بی‌قاعدگی تنها یک الگو ندارد. بعضی فعل‌های `-ir` مثل `pedir` و `dormir` فقط در سوم‌شخص مفرد و جمع واکهٔ ریشه را عوض می‌کنند؛ مثل `pidió` و `durmieron`."
+      },
+      {
+       "kind": "li",
+       "text": "صورتِ `fue` می‌تواند هم از `ir` باشد و هم از `ser`. در `Fue al banco` از رفتن و در `Fue fácil` از آسان بودن حرف می‌زنیم."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perfecto-e-indefinido",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "Pretérito perfecto e indefinido con hoy y otros marcos temporales en España y América",
+   "titleFa": "گذشتهٔ نقلی و ساده",
+   "aliasesEs": [
+    "Perfecto o indefinido",
+    "Hoy y ayer con los pasados"
+   ],
+   "aliasesFa": [
+    "فرق گذشتهٔ نقلی و ساده",
+    "بازهٔ باز و بسته در گذشته"
+   ],
+   "related": [
+    "preterito-perfecto",
+    "indefinido-regular",
+    "indefinido-irregular",
+    "imperfecto-e-indefinido"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای انتخاب بین گذشتهٔ نقلی و ساده، به بازهٔ زمانی (`marco temporal`) توجه کنید. در بخش بزرگی از اسپانیا، رخدادِ امروز معمولاً با گذشتهٔ نقلی و رخدادِ دیروز با گذشتهٔ ساده بیان می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در همان الگو، اگر بازه هنوز ادامه دارد، مثل «این هفته»، گذشتهٔ نقلی رایج است."
+      },
+      {
+       "kind": "li",
+       "text": "با بازه‌ای که تمام شده، مثل «هفتهٔ پیش» یا «سال گذشته»، معمولاً گذشتهٔ ساده می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Hoy / esta semana → he hablado",
+      "Ayer / la semana pasada → hablé"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ببینید گوینده بازه را چگونه در نظر می‌گیرد. مثلاً «امروز صبح» می‌تواند بخشی از روزی که هنوز تمام نشده باشد یا دوره‌ای که گوینده آن را تمام‌شده می‌بیند. قید زمان سرنخ است و انتخاب را به‌تنهایی تعیین نمی‌کند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hoy he hablado con la tutora.",
+       "fa": "امروز با معلم راهنما صحبت کرده‌ام.",
+       "highlights": [
+        [
+         4,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Ayer hablé con el médico.",
+       "fa": "دیروز با پزشک صحبت کردم.",
+       "highlights": [
+        [
+         5,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Esta semana hemos tenido dos reuniones.",
+       "fa": "این هفته دو جلسه داشته‌ایم.",
+       "highlights": [
+        [
+         12,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La semana pasada tuvimos un examen.",
+       "fa": "هفتهٔ پیش امتحان داشتیم.",
+       "highlights": [
+        [
+         17,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Este mes Clara ha ido tres veces a la piscina.",
+       "fa": "کلارا این ماه سه بار به استخر رفته است.",
+       "highlights": [
+        [
+         15,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "El mes pasado Clara fue una vez a la piscina.",
+       "fa": "کلارا ماه پیش یک بار به استخر رفت.",
+       "highlights": [
+        [
+         20,
+         23
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ayer he llegué tarde.",
+     "right": "Ayer llegué tarde.",
+     "why": "در الگوی رایجِ بخش بزرگی از اسپانیا، برای رخدادی در بازهٔ تمام‌شدهٔ `ayer` از گذشتهٔ ساده استفاده می‌کنیم: `llegué`. اگر گذشتهٔ نقلی بخواهیم، فعل کمکیِ `he` با اسم مفعولِ `llegado` می‌آید؛ مثلاً `Hoy he llegado tarde`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بسیاری از مناطق آمریکای لاتین و بخش‌هایی از اسپانیا، مثل جزایر قناری، گذشتهٔ ساده برای رخدادِ تمام‌شدهٔ امروز هم رایج است؛ مثلاً `Hoy llegué tarde`. کاربرد گذشتهٔ نقلی در همهٔ این مناطق یکسان نیست."
+      },
+      {
+       "kind": "li",
+       "text": "برای تجربه تا امروز، بدون مشخص کردن تاریخ رخداد، گذشتهٔ نقلی در الگوی رایج اسپانیا طبیعی است؛ مثل `Nunca he estado en Perú`. اگر زمان رویداد را در بازه‌ای تمام‌شده بگذارید، گذشتهٔ ساده معمول‌تر است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preterito-imperfecto",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "El pretérito imperfecto de indicativo",
+   "titleFa": "گذشتهٔ ناتمام",
+   "aliasesEs": [
+    "Pretérito imperfecto",
+    "Imperfecto de indicativo"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ ناتمام",
+    "صرف گذشتهٔ توصیفی"
+   ],
+   "related": [
+    "imperfecto-e-indefinido",
+    "indefinido-regular",
+    "estar-gerundio"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با گذشتهٔ ناتمام اخباری (`pretérito imperfecto de indicativo`) عادت، وضعیت یا کاری در جریان را در گذشته بیان می‌کنیم، بدون اینکه شروع یا پایانش را در کانون توجه بگذاریم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای کارهای تکراری گذشته، مثل مسیر همیشگی مدرسه، این زمان معمول است."
+      },
+      {
+       "kind": "li",
+       "text": "برای سن، ساعت، هوا و وضعیت افراد یا جاها در گذشته هم از این زمان زیاد استفاده می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "-ar → -aba, -abas, -aba, -ábamos, -abais, -aban",
+      "-er / -ir → -ía, -ías, -ía, -íamos, -íais, -ían",
+      "ser → era · ir → iba · ver → veía"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شناسه‌ها به ترتیبِ `yo, tú, él/ella/usted, nosotros, vosotros, ellos/ellas/ustedes` آمده‌اند. صورتِ اول‌شخص و سوم‌شخص مفرد یکسان است. اگر از بافت معلوم نباشد دربارهٔ چه کسی حرف می‌زنید، فاعل را ذکر کنید."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "De niño jugaba al ajedrez con mi abuelo.",
+       "fa": "بچه که بودم، با پدربزرگم شطرنج بازی می‌کردم.",
+       "highlights": [
+        [
+         8,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Antes comías en casa de tu abuela los jueves.",
+       "fa": "قبلاً پنجشنبه‌ها خانهٔ مادربزرگت غذا می‌خوردی.",
+       "highlights": [
+        [
+         6,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El piso tenía un balcón pequeño.",
+       "fa": "آپارتمان بالکن کوچکی داشت.",
+       "highlights": [
+        [
+         8,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Íbamos al río todos los veranos.",
+       "fa": "هر تابستان به کنار رودخانه می‌رفتیم.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Veíais dibujos animados después del colegio?",
+       "fa": "بعد از مدرسه کارتون می‌دیدید؟",
+       "highlights": [
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "A esa hora los niños aún dormían.",
+       "fa": "آن ساعت بچه‌ها هنوز خواب بودند.",
+       "highlights": [
+        [
+         25,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "De niño yo comaba con mis abuelos.",
+     "right": "De niño yo comía con mis abuelos.",
+     "why": "مصدرِ `comer` به `-er` ختم می‌شود، پس شناسهٔ اول‌شخص مفردِ آن `-ía` است. شناسهٔ `-aba` به فعل‌های `-ar` تعلق دارد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای عادت‌های گذشته، «می‌ـ» در فارسی اغلب معادل خوبی است. برای توصیف، ممکن است «بود» یا «داشت» طبیعی‌تر باشد."
+      },
+      {
+       "kind": "li",
+       "text": "فعل‌های بی‌قاعدهٔ این زمان `ser`، `ir` و `ver` هستند. صورت‌های پرکاربردِ آن‌ها را با تکیهٔ درست یاد بگیرید؛ مثل `éramos`، `íbamos` و `veíamos`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperfecto-e-indefinido",
+   "group": "tenses",
+   "level": "A2",
+   "titleEs": "Imperfecto e indefinido en la narración",
+   "titleFa": "گذشتهٔ ناتمام و ساده در روایت",
+   "aliasesEs": [
+    "Imperfecto o indefinido",
+    "Descripción y sucesos en el pasado"
+   ],
+   "aliasesFa": [
+    "زمینه و رویداد در روایت",
+    "فرق گذشتهٔ ناتمام و ساده"
+   ],
+   "related": [
+    "preterito-imperfecto",
+    "indefinido-regular",
+    "indefinido-irregular",
+    "perfecto-e-indefinido"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در روایت (`narración`)، گذشتهٔ ناتمام معمولاً زمینه و وضعیت را می‌سازد و گذشتهٔ ساده اتفاق‌ها را به‌صورت کامل بیان می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای اینکه بگویید اوضاع چطور بود یا در آن لحظه چه کاری جریان داشت، معمولاً گذشتهٔ ناتمام می‌آید."
+      },
+      {
+       "kind": "li",
+       "text": "برای اینکه بگویید چه اتفاقی افتاد یا بعد چه شد، معمولاً از گذشتهٔ ساده استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Imperfecto → fondo, hábito, acción en curso",
+      "Indefinido → suceso visto como un todo",
+      "Mientras leía, sonó el teléfono."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "این دو زمان دو جور نگاه به رویداد می‌دهند. مثلاً با `vivía` زندگی در یک جا را به‌عنوان زمینه بیان می‌کنیم و با `viví allí tres años` آن دوره را یک بازهٔ کامل می‌بینیم."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Llovía cuando salimos del teatro.",
+       "fa": "وقتی از سالن تئاتر بیرون آمدیم، باران می‌بارید.",
+       "highlights": [
+        [
+         0,
+         6
+        ],
+        [
+         14,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Mientras Julia cocinaba, alguien llamó a la puerta.",
+       "fa": "جولیا داشت غذا می‌پخت که کسی در زد.",
+       "highlights": [
+        [
+         15,
+         23
+        ],
+        [
+         33,
+         38
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "La calle estaba vacía y el taxi llegó enseguida.",
+       "fa": "خیابان خلوت بود و تاکسی بلافاصله رسید.",
+       "highlights": [
+        [
+         9,
+         15
+        ],
+        [
+         32,
+         37
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Antes iba en tren al trabajo, pero en abril compré una moto.",
+       "fa": "قبلاً با قطار سر کار می‌رفتم، اما در آوریل یک موتور خریدم.",
+       "highlights": [
+        [
+         6,
+         9
+        ],
+        [
+         44,
+         50
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Eran las ocho cuando cerrasteis la cafetería.",
+       "fa": "ساعت هشت بود که کافه را بستید.",
+       "highlights": [
+        [
+         0,
+         4
+        ],
+        [
+         21,
+         31
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "De pequeña vivía en Lugo. A los doce años me mudé a Vigo.",
+       "fa": "وقتی بچه بودم، در لوگو زندگی می‌کردم. دوازده‌ساله بودم که به ویگو نقل مکان کردم.",
+       "highlights": [
+        [
+         11,
+         16
+        ],
+        [
+         45,
+         49
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Mientras yo leía un cuento, los niños se dormió.",
+     "right": "Mientras yo leía un cuento, los niños se durmieron.",
+     "why": "خواندن در جریان بود و با `leía` بیان می‌شود. به خواب رفتن یک رخداد است. فاعلِ این رخداد `los niños` است، پس فعل به صورتِ جمعِ `se durmieron` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "کوتاه یا طولانی بودن به‌تنهایی ملاک نیست. `Llovió toda la noche` یک شب کامل را به‌صورت یک رخداد بیان می‌کند."
+      },
+      {
+       "kind": "li",
+       "text": "خودِ `cuando` زمان فعل را تعیین نمی‌کند. مثلاً در `Cuando era pequeño, iba al río`، بخش اول زمینه را می‌سازد و بخش دوم عادتی را در همان دوره بیان می‌کند."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

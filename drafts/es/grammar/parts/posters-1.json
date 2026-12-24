@@ -1,0 +1,920 @@
+[
+ {
+  "id": "presente-regular",
+  "level": "A1",
+  "titleEs": "Presente regular",
+  "titleFa": "حال اخباریِ باقاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo · hablar",
+     "f": "habl{a|o}",
+     "r": "a"
+    },
+    {
+     "p": "yo · comer",
+     "f": "com{b|o}",
+     "r": "b"
+    },
+    {
+     "p": "yo · vivir",
+     "f": "viv{c|o}",
+     "r": "c"
+    },
+    {
+     "p": "nosotros",
+     "f": "habl{a|amos}",
+     "r": "a"
+    },
+    {
+     "p": "nosotros",
+     "f": "com{b|emos}",
+     "r": "b"
+    },
+    {
+     "p": "nosotros",
+     "f": "viv{c|imos}",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "Raíz + {a|terminación}",
+  "examples": [
+   {
+    "es": "Yo {a|dibujo} en mi cuaderno.",
+    "fa": "در دفترم نقاشی می‌کشم."
+   },
+   {
+    "es": "Nosotros {c|escribimos} cuentos.",
+    "fa": "ما داستان می‌نویسیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در هر سه گروهِ باقاعده، شناسهٔ `yo` برابر با `-o` است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-cambio-vocalico",
+  "level": "A1",
+  "titleEs": "Cambios vocálicos en presente",
+  "titleFa": "تغییر واکهٔ ریشه",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo · querer",
+     "f": "qu{a|ie}ro",
+     "r": "a"
+    },
+    {
+     "p": "yo · poder",
+     "f": "p{b|ue}do",
+     "r": "b"
+    },
+    {
+     "p": "yo · pedir",
+     "f": "p{c|i}do",
+     "r": "c"
+    },
+    {
+     "p": "nosotros",
+     "f": "queremos",
+     "r": "n"
+    },
+    {
+     "p": "nosotros",
+     "f": "podemos",
+     "r": "n"
+    },
+    {
+     "p": "nosotros",
+     "f": "pedimos",
+     "r": "n"
+    }
+   ]
+  },
+  "formula": "{a|e → ie} · {b|o → ue} · {c|e → i}",
+  "examples": [
+   {
+    "es": "Joel {a|cierra} la puerta.",
+    "fa": "خوئل در را می‌بندد."
+   },
+   {
+    "es": "Vosotras {n|contáis} cuentos.",
+    "fa": "شما قصه می‌گویید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در این الگو، ریشه برای `nosotros` و `vosotros` تغییر نمی‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-yo-irregular",
+  "level": "A1",
+  "titleEs": "Yo irregular",
+  "titleFa": "اول‌شخص مفردِ بی‌قاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "hacer",
+     "f": "hago",
+     "r": "b"
+    },
+    {
+     "p": "salir",
+     "f": "salgo",
+     "r": "b"
+    },
+    {
+     "p": "conocer",
+     "f": "conozco",
+     "r": "c"
+    },
+    {
+     "p": "tú",
+     "f": "haces",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "sales",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "conoces",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "hacer → yo {b|hago}",
+  "examples": [
+   {
+    "es": "{b|Pongo} la radio por la mañana.",
+    "fa": "صبح رادیو را روشن می‌کنم."
+   },
+   {
+    "es": "{c|Sé} la respuesta.",
+    "fa": "جواب را می‌دانم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صورتِ فعل با `yo` و `tú` را کنار هم یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbos-reflexivos",
+  "level": "A1",
+  "titleEs": "Verbos reflexivos",
+  "titleFa": "ضمیرهای بازتابی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "me",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "te",
+     "r": "a"
+    },
+    {
+     "p": "él / ella",
+     "f": "se",
+     "r": "a"
+    },
+    {
+     "p": "nosotros",
+     "f": "nos",
+     "r": "c"
+    },
+    {
+     "p": "vosotros",
+     "f": "os",
+     "r": "c"
+    },
+    {
+     "p": "ellos / ellas",
+     "f": "se",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|Pronombre} + verbo",
+  "examples": [
+   {
+    "es": "{a|Me lavo} la cara con agua fría.",
+    "fa": "صورتم را با آب سرد می‌شویم."
+   },
+   {
+    "es": "¿{c|Os levantáis} temprano el sábado?",
+    "fa": "شنبه زود بلند می‌شوید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در حال ساده، ضمیر پیش از فعل می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gustar",
+  "level": "A1",
+  "titleEs": "Gusta o gustan",
+  "titleFa": "دوست داشتن",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "gusta",
+     "fa": "اسم مفرد یا مصدر",
+     "r": "a",
+     "ex": "la música · cantar"
+    },
+    {
+     "head": "gustan",
+     "fa": "اسم جمع",
+     "r": "b",
+     "ex": "las fresas"
+    }
+   ]
+  },
+  "formula": "Me {a|gusta} el té · Me {b|gustan} las peras",
+  "examples": [
+   {
+    "es": "A Luis {a|le gusta} el chocolate negro.",
+    "fa": "لوئیس شکلات تلخ را دوست دارد."
+   },
+   {
+    "es": "¿{b|Os gustan} los juegos de mesa?",
+    "fa": "بازی‌های رومیزی را دوست دارید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "ضمیر نشان می‌دهد چه کسی چیزی را می‌پسندد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "hay-y-estar",
+  "level": "A1",
+  "titleEs": "Hay o estar",
+  "titleFa": "وجود یا مکان",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "hay",
+     "fa": "چه چیزی هست؟",
+     "r": "a",
+     "ex": "un parque · dos parques"
+    },
+    {
+     "head": "está / están",
+     "fa": "چیز مشخص کجاست؟",
+     "r": "b",
+     "ex": "el parque · los parques"
+    }
+   ]
+  },
+  "formula": "{a|Hay} un cine · El cine {b|está} aquí",
+  "examples": [
+   {
+    "es": "En mi calle {a|hay} una frutería.",
+    "fa": "در خیابان ما یک میوه‌فروشی هست."
+   },
+   {
+    "es": "Las entradas {b|están} en mi bolso.",
+    "fa": "بلیت‌ها توی کیفم هستند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صورتِ `hay` برای مفرد و جمع یکی است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preguntas",
+  "level": "A1",
+  "titleEs": "Preguntas directas",
+  "titleFa": "پرسش مستقیم",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "پرسش با جواب بله یا خیر",
+     "parts": [
+      {
+       "t": "¿Comes",
+       "r": "a",
+       "w": 5
+      },
+      {
+       "t": "aquí?",
+       "r": "n",
+       "w": 5
+      }
+     ]
+    },
+    {
+     "label": "پرسش دربارهٔ مکان",
+     "parts": [
+      {
+       "t": "¿Dónde",
+       "r": "b",
+       "w": 5
+      },
+      {
+       "t": "comes?",
+       "r": "n",
+       "w": 5
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "¿{a|Verbo}…? · ¿{b|Interrogativo}…?",
+  "examples": [
+   {
+    "es": "{a|¿Vais al mercado?}",
+    "fa": "به بازار می‌روید؟"
+   },
+   {
+    "es": "¿{b|Cómo} se llama tu perro?",
+    "fa": "اسم سگت چیست؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پرسش مستقیم هم نشانهٔ آغاز دارد، هم نشانهٔ پایان."
+    }
+   ]
+  }
+ },
+ {
+  "id": "negacion",
+  "level": "A1",
+  "titleEs": "La negación",
+  "titleFa": "نفی در جمله",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "واژهٔ منفی پیش از فعل",
+     "parts": [
+      {
+       "t": "Nunca",
+       "r": "d",
+       "w": 4
+      },
+      {
+       "t": "fumo.",
+       "r": "n",
+       "w": 6
+      }
+     ]
+    },
+    {
+     "label": "واژهٔ منفی پس از فعل",
+     "parts": [
+      {
+       "t": "No",
+       "r": "d",
+       "w": 2
+      },
+      {
+       "t": "fumo",
+       "r": "n",
+       "w": 4
+      },
+      {
+       "t": "nunca.",
+       "r": "d",
+       "w": 4
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{d|Nunca} voy = {d|No} voy {d|nunca}",
+  "examples": [
+   {
+    "es": "{d|Nadie} come aquí los lunes.",
+    "fa": "دوشنبه‌ها کسی اینجا غذا نمی‌خورد."
+   },
+   {
+    "es": "Eva {d|no} dice {d|nada}.",
+    "fa": "اوا چیزی نمی‌گوید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وقتی `nunca` پیش از فعل است، `no` اضافه نمی‌کنیم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "muy-y-mucho",
+  "level": "A1",
+  "titleEs": "Muy o mucho",
+  "titleFa": "خیلی و زیاد",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Con qué?",
+   "branches": [
+    {
+     "cond": "صفت یا قید، معمولاً",
+     "ans": "muy lento",
+     "r": "a"
+    },
+    {
+     "cond": "فعل",
+     "ans": "lee mucho",
+     "r": "b"
+    },
+    {
+     "cond": "اسم",
+     "ans": "mucha luz",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|muy} fácil · {b|mucho} frío",
+  "examples": [
+   {
+    "es": "Tu habitación es {a|muy} grande.",
+    "fa": "اتاقت خیلی بزرگ است."
+   },
+   {
+    "es": "Los niños corren {b|mucho} en el patio.",
+    "fa": "بچه‌ها در حیاط زیاد می‌دوند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیش از اسم، `mucho` با جنس و شمارِ اسم هماهنگ می‌شود. در مقایسه هم می‌گوییم `mucho mejor` یا `mucho más`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ir-a-infinitivo",
+  "level": "A1",
+  "titleEs": "Ir a + infinitivo",
+  "titleFa": "بیان برنامه",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "برنامهٔ فردا",
+     "parts": [
+      {
+       "t": "Voy",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "a",
+       "r": "n",
+       "w": 2
+      },
+      {
+       "t": "estudiar",
+       "r": "c",
+       "w": 5
+      }
+     ]
+    },
+    {
+     "label": "برنامهٔ آخر هفته",
+     "parts": [
+      {
+       "t": "Vamos",
+       "r": "a",
+       "w": 4
+      },
+      {
+       "t": "a",
+       "r": "n",
+       "w": 2
+      },
+      {
+       "t": "bailar",
+       "r": "c",
+       "w": 4
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Ir} + a + {c|infinitivo}",
+  "examples": [
+   {
+    "es": "Julia {a|va} a {c|descansar} esta tarde.",
+    "fa": "جولیا قرار است امروز بعدازظهر استراحت کند."
+   },
+   {
+    "es": "¿{a|Vais} a {c|cocinar} el domingo?",
+    "fa": "یکشنبه قرار است آشپزی کنید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فقط `ir` را صرف کنید. فعل دوم به شکل مصدر می‌ماند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preterito-perfecto",
+  "level": "A2",
+  "titleEs": "Perfecto compuesto",
+  "titleFa": "گذشتهٔ نقلی",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "اسم مفعولِ باقاعده",
+     "parts": [
+      {
+       "t": "he",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "cantado",
+       "r": "b",
+       "w": 7
+      }
+     ]
+    },
+    {
+     "label": "اسم مفعولِ بی‌قاعده",
+     "parts": [
+      {
+       "t": "he",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "dicho",
+       "r": "b",
+       "w": 7
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Haber} + {b|participio}",
+  "examples": [
+   {
+    "es": "Hoy {a|hemos} {b|comido} muy pronto.",
+    "fa": "امروز خیلی زود غذا خوردیم."
+   },
+   {
+    "es": "¿Ya {a|has} {b|leído} la noticia?",
+    "fa": "خبر را خوانده‌ای؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اسم مفعول بعد از `haber` تغییر نمی‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "indefinido-regular",
+  "level": "A2",
+  "titleEs": "Indefinido regular",
+  "titleFa": "گذشتهٔ سادهٔ باقاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "cant{a|é}",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "cant{a|aste}",
+     "r": "a"
+    },
+    {
+     "p": "ella",
+     "f": "cant{a|ó}",
+     "r": "a"
+    },
+    {
+     "p": "yo",
+     "f": "viv{b|í}",
+     "r": "b"
+    },
+    {
+     "p": "tú",
+     "f": "viv{b|iste}",
+     "r": "b"
+    },
+    {
+     "p": "ella",
+     "f": "viv{b|ió}",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|-é / -ó} · {b|-í / -ió}",
+  "examples": [
+   {
+    "es": "Anoche {a|cené} con Laura.",
+    "fa": "دیشب با لائورا شام خوردم."
+   },
+   {
+    "es": "El martes pasado {b|perdiste} el autobús.",
+    "fa": "سه‌شنبهٔ پیش به اتوبوس نرسیدی."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعل‌های باقاعدهٔ `-er` و `-ir` شناسه‌های یکسانی دارند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "indefinido-irregular",
+  "level": "A2",
+  "titleEs": "Indefinido irregular",
+  "titleFa": "گذشتهٔ سادهٔ بی‌قاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "tener",
+     "f": "tuve",
+     "r": "a"
+    },
+    {
+     "p": "poder",
+     "f": "pude",
+     "r": "a"
+    },
+    {
+     "p": "estar",
+     "f": "estuve",
+     "r": "a"
+    },
+    {
+     "p": "hacer",
+     "f": "hice",
+     "r": "b"
+    },
+    {
+     "p": "decir",
+     "f": "dije",
+     "r": "b"
+    },
+    {
+     "p": "ir / ser",
+     "f": "fui",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "tener → {a|tuve} · decir → {b|dije}",
+  "examples": [
+   {
+    "es": "Ayer {a|estuvimos} en el campo.",
+    "fa": "دیروز بیرون شهر بودیم."
+   },
+   {
+    "es": "Mis padres {c|fueron} al teatro el sábado.",
+    "fa": "پدر و مادرم شنبه به تئاتر رفتند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در الگوی `tuve` و `dije`، روی شناسه علامت تکیه نمی‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "perfecto-e-indefinido",
+  "level": "A2",
+  "titleEs": "Hoy y ayer",
+  "titleFa": "گذشتهٔ نقلی و ساده",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "span",
+     "label": "ayer",
+     "fa": "بازهٔ تمام‌شده",
+     "r": "b",
+     "w": 1
+    },
+    {
+     "k": "span",
+     "label": "hoy",
+     "fa": "بازهٔ جاری",
+     "r": "a",
+     "w": 1
+    }
+   ]
+  },
+  "formula": "Ayer {b|salí} · Hoy {a|he salido}",
+  "examples": [
+   {
+    "es": "Hoy {a|he perdido} las llaves.",
+    "fa": "امروز کلیدهایم را گم کرده‌ام."
+   },
+   {
+    "es": "Ayer {b|encontré} tu reloj.",
+    "fa": "دیروز ساعتت را پیدا کردم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "این الگو در بخش بزرگی از اسپانیا رایج است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preterito-imperfecto",
+  "level": "A2",
+  "titleEs": "El imperfecto",
+  "titleFa": "گذشتهٔ ناتمام",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "cant{a|aba}",
+     "r": "a"
+    },
+    {
+     "p": "yo",
+     "f": "com{b|ía}",
+     "r": "b"
+    },
+    {
+     "p": "yo",
+     "f": "viv{c|ía}",
+     "r": "c"
+    },
+    {
+     "p": "ser",
+     "f": "era",
+     "r": "a"
+    },
+    {
+     "p": "ir",
+     "f": "iba",
+     "r": "b"
+    },
+    {
+     "p": "ver",
+     "f": "veía",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|-ar → -aba} · {b|-er / -ir → -ía}",
+  "examples": [
+   {
+    "es": "Antes {a|paseábamos} por la playa cada tarde.",
+    "fa": "قبلاً هر بعدازظهر کنار ساحل قدم می‌زدیم."
+   },
+   {
+    "es": "Su hijo {b|tenía} seis años.",
+    "fa": "پسرش شش‌ساله بود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای عادت و توصیف در گذشته به کار می‌رود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperfecto-e-indefinido",
+  "level": "A2",
+  "titleEs": "Contar en pasado",
+  "titleFa": "زمینه و رویداد در گذشته",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "span",
+     "label": "estudiaba",
+     "fa": "کار در جریان",
+     "r": "a",
+     "w": 3
+    },
+    {
+     "k": "point",
+     "label": "entró Ana",
+     "fa": "رخداد",
+     "r": "b",
+     "w": 2
+    }
+   ]
+  },
+  "formula": "{a|Imperfecto} + {b|indefinido}",
+  "examples": [
+   {
+    "es": "El sol {a|brillaba} cuando {b|llegó} el tren.",
+    "fa": "وقتی قطار رسید، آفتاب می‌تابید."
+   },
+   {
+    "es": "Mientras {a|cenábamos}, {b|sonó} el móvil.",
+    "fa": "داشتیم شام می‌خوردیم که گوشی زنگ زد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در روایت، برای زمینه معمولاً گذشتهٔ ناتمام و برای رخدادها گذشتهٔ ساده می‌آید."
+    }
+   ]
+  }
+ }
+]

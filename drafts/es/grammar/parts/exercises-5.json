@@ -1,0 +1,935 @@
+{
+  "version": 1,
+  "exercises": {
+    "condicionales-hipoteticas": [
+      {
+        "id": "condicionales-hipoteticas.e1",
+        "type": "choice",
+        "prompt": "Completa con el imperfecto de subjuntivo: Si yo ___ un balcón, plantaría tomates.",
+        "options": [
+          "tuvieras",
+          "tengáis",
+          "tuviera"
+        ],
+        "answer": 2,
+        "explanationFa": "در شرط فرضی، برای `yo` صورت التزامی `tuviera` می‌آید."
+      },
+      {
+        "id": "condicionales-hipoteticas.e2",
+        "type": "choice",
+        "prompt": "Si pudierais elegir, ¿qué barrio ___ vosotros?",
+        "options": [
+          "elegiríais",
+          "elegirían",
+          "elegirías"
+        ],
+        "answer": 0,
+        "explanationFa": "نتیجه با `vosotros` به شکل `elegiríais` صرف می‌شود."
+      },
+      {
+        "id": "condicionales-hipoteticas.e3",
+        "type": "choice",
+        "prompt": "¿En qué opción aparece el imperfecto de subjuntivo?",
+        "options": [
+          "compraría",
+          "comprase",
+          "compro"
+        ],
+        "answer": 1,
+        "explanationFa": "صورت `comprase` یکی از دو شکل گذشتهٔ التزامیِ ساده است."
+      },
+      {
+        "id": "condicionales-hipoteticas.e4",
+        "type": "choice",
+        "prompt": "Si Clara no ___ vértigo, subiría al campanario.",
+        "options": [
+          "tuvieses",
+          "tuviesen",
+          "tuviese"
+        ],
+        "answer": 2,
+        "explanationFa": "`tuviese` شرط فرضی را می‌سازد و با فاعل مفرد `Clara` سازگار است."
+      },
+      {
+        "id": "condicionales-hipoteticas.e5",
+        "type": "choice",
+        "prompt": "Completa con el condicional simple: Si nos dejaran, nosotros ___ el acceso al patio.",
+        "options": [
+          "abriríamos",
+          "abrirían",
+          "abriéramos"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل بخش نتیجه برای `nosotros` در شرطی ساده `abriríamos` است."
+      }
+    ],
+    "condicionales-irreales-del-pasado": [
+      {
+        "id": "condicionales-irreales-del-pasado.e1",
+        "type": "choice",
+        "prompt": "Si vosotros ___ el aviso antes de salir, no habríais ido al puerto.",
+        "options": [
+          "hubiéramos leído",
+          "hubierais leído",
+          "hubiesen leído"
+        ],
+        "answer": 1,
+        "explanationFa": "بخش شرط به صورت التزامیِ `vosotros` نیاز دارد."
+      },
+      {
+        "id": "condicionales-irreales-del-pasado.e2",
+        "type": "choice",
+        "prompt": "Completa el resultado con el condicional compuesto: Si la grúa hubiera llegado antes, yo ___ a tiempo.",
+        "options": [
+          "hubiera llegado",
+          "habré llegado",
+          "habría llegado"
+        ],
+        "answer": 2,
+        "explanationFa": "`habría llegado` شرطی مرکب است. `hubiera llegado` هم می‌تواند نتیجه را برساند، اما زمان خواسته‌شده را ندارد."
+      },
+      {
+        "id": "condicionales-irreales-del-pasado.e3",
+        "type": "choice",
+        "prompt": "Si el cristal no se ___ anoche, no habría entrado agua.",
+        "options": [
+          "hubiese roto",
+          "hubiesen roto",
+          "hubiera rompido"
+        ],
+        "answer": 0,
+        "explanationFa": "شرط با `hubiese` ساخته می‌شود و اسم مفعولِ معیارِ `romper`، `roto` است."
+      },
+      {
+        "id": "condicionales-irreales-del-pasado.e4",
+        "type": "choice",
+        "prompt": "Completa el resultado en condicional compuesto, con «ellas» como sujeto: Si el hotel hubiera tenido plazas, ellas se ___ allí.",
+        "options": [
+          "habríamos alojado",
+          "habrían alojado",
+          "hubieran alojado"
+        ],
+        "answer": 1,
+        "explanationFa": "صورت شرطی مرکب برای `ellas`، `habrían alojado` است."
+      },
+      {
+        "id": "condicionales-irreales-del-pasado.e5",
+        "type": "choice",
+        "prompt": "¿Cuál es una condición contraria a lo que pasó? Ayer Leo no llamó y nadie pudo ir a buscarlo.",
+        "options": [
+          "Si Leo llama, alguien irá a buscarlo.",
+          "Si Leo llamará, alguien habría ido a buscarlo.",
+          "Si Leo hubiera llamado, alguien habría ido a buscarlo."
+        ],
+        "answer": 2,
+        "explanationFa": "`hubiera llamado` تماسِ انجام‌نشده را فرض می‌گیرد و `habría ido` نتیجهٔ آن را می‌گوید."
+      }
+    ],
+    "como-si": [
+      {
+        "id": "como-si.e1",
+        "type": "choice",
+        "prompt": "Actúas como si tú ___ el dueño del bar.",
+        "options": [
+          "fueras",
+          "eres",
+          "serías"
+        ],
+        "answer": 0,
+        "explanationFa": "برای وضع خیالیِ هم‌زمان با رفتار، `fueras` به کار می‌رود."
+      },
+      {
+        "id": "como-si.e2",
+        "type": "choice",
+        "prompt": "Completa con el pluscuamperfecto de subjuntivo: Olía como si los vecinos ___ pescado.",
+        "options": [
+          "habían frito",
+          "hubieran frito",
+          "friéramos"
+        ],
+        "answer": 1,
+        "explanationFa": "`hubieran frito` هم زمانِ خواسته‌شده را دارد، هم با `los vecinos` هماهنگ است."
+      },
+      {
+        "id": "como-si.e3",
+        "type": "choice",
+        "prompt": "Vosotros corréis como si os ___ un toro ahora mismo.",
+        "options": [
+          "persigue",
+          "persigáis",
+          "persiguiera"
+        ],
+        "answer": 2,
+        "explanationFa": "`un toro` فاعل مفردِ فعل `persiguiera` است و تعقیب هم‌زمان با دویدن تصور می‌شود."
+      },
+      {
+        "id": "como-si.e4",
+        "type": "choice",
+        "prompt": "Me saludó como si ya me ___ en otra ocasión. Usa el pluscuamperfecto de subjuntivo.",
+        "options": [
+          "hubiese visto",
+          "vería",
+          "había visto"
+        ],
+        "answer": 0,
+        "explanationFa": "دیدار فرضی پیش از سلام بوده و `hubiese visto` شکل خواسته‌شده است."
+      },
+      {
+        "id": "como-si.e5",
+        "type": "choice",
+        "prompt": "¿Cuál es la forma normativa?",
+        "options": [
+          "Llevas la bandeja como si no pesa nada.",
+          "Llevas la bandeja como si no pesara nada.",
+          "Llevas la bandeja como si no pesaría nada."
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از `como si`، برای وزن فرضی در همان لحظه `pesara` می‌آید."
+      }
+    ],
+    "aunque-con-indicativo-y-subjuntivo": [
+      {
+        "id": "aunque-con-indicativo-y-subjuntivo.e1",
+        "type": "choice",
+        "prompt": "Completa con el presente de subjuntivo: Aunque mañana ___ niebla, saldremos al amanecer.",
+        "options": [
+          "hay",
+          "habrá",
+          "haya"
+        ],
+        "answer": 2,
+        "explanationFa": "برای مانع احتمالی، `haya` صورت وجه التزامیِ خواسته‌شده است."
+      },
+      {
+        "id": "aunque-con-indicativo-y-subjuntivo.e2",
+        "type": "choice",
+        "prompt": "Completa con el presente de indicativo: Aunque vosotros ___ lejos, os vemos a menudo.",
+        "options": [
+          "vivís",
+          "viváis",
+          "viven"
+        ],
+        "answer": 0,
+        "explanationFa": "`vivís` شکل حال اخباری برای `vosotros` است."
+      },
+      {
+        "id": "aunque-con-indicativo-y-subjuntivo.e3",
+        "type": "choice",
+        "prompt": "¿Qué frase dice expresamente que la tienda ya está cerrada?",
+        "options": [
+          "Aunque la tienda cierre pronto, seguiremos atendiendo por teléfono.",
+          "Aunque la tienda ya está cerrada, seguimos atendiendo por teléfono.",
+          "Aunque la tienda cerrara mañana, atenderíamos por teléfono."
+        ],
+        "answer": 1,
+        "explanationFa": "فقط `ya está cerrada` بسته‌بودنِ مغازه را در همین لحظه به‌عنوان واقعیت مطرح می‌کند."
+      },
+      {
+        "id": "aunque-con-indicativo-y-subjuntivo.e4",
+        "type": "choice",
+        "prompt": "«Sé que el piso es pequeño y eso no cambia mi decisión». ¿En qué opción se concede ese hecho en subjuntivo?",
+        "options": [
+          "Aunque es pequeño, lo alquilo.",
+          "Aunque será pequeño, lo alquilo.",
+          "Aunque sea pequeño, lo alquilo."
+        ],
+        "answer": 2,
+        "explanationFa": "`sea` وجه التزامی است و اینجا کوچک‌بودنِ خانه، هرچند معلوم است، تصمیم را عوض نمی‌کند."
+      },
+      {
+        "id": "aunque-con-indicativo-y-subjuntivo.e5",
+        "type": "choice",
+        "prompt": "Completa con el imperfecto de subjuntivo: Aunque tú me lo ___ mil veces, no te creería.",
+        "options": [
+          "repitieras",
+          "repetirías",
+          "repitierais"
+        ],
+        "answer": 0,
+        "explanationFa": "`repitieras` گذشتهٔ التزامیِ ساده برای `tú` است."
+      }
+    ],
+    "concesivas-avanzadas": [
+      {
+        "id": "concesivas-avanzadas.e1",
+        "type": "choice",
+        "prompt": "___ que habíais madrugado, llegasteis tarde.",
+        "options": [
+          "A pesar",
+          "A pesar de",
+          "A pesar por"
+        ],
+        "answer": 1,
+        "explanationFa": "پیش از جمله‌ای که با `que` آغاز می‌شود، `a pesar de` را کامل می‌آوریم."
+      },
+      {
+        "id": "concesivas-avanzadas.e2",
+        "type": "choice",
+        "prompt": "Por ___ mensajes que me mandes, no voy a cambiar de idea.",
+        "options": [
+          "mucho",
+          "muchas",
+          "muchos"
+        ],
+        "answer": 2,
+        "explanationFa": "`mensajes` مذکر جمع است و `muchos` با آن هماهنگ می‌شود."
+      },
+      {
+        "id": "concesivas-avanzadas.e3",
+        "type": "choice",
+        "prompt": "A pesar ___ retraso del autobús, llegamos a tiempo.",
+        "options": [
+          "del",
+          "de el",
+          "al"
+        ],
+        "answer": 0,
+        "explanationFa": "`de` و حرف تعریف `el` در `del retraso` به هم می‌پیوندند."
+      },
+      {
+        "id": "concesivas-avanzadas.e4",
+        "type": "choice",
+        "prompt": "Completa con el presente de subjuntivo: Por más que tú ___ la puerta, no se abrirá sin la llave.",
+        "options": [
+          "empujas",
+          "empujes",
+          "empujarás"
+        ],
+        "answer": 1,
+        "explanationFa": "صورت التزامیِ زمان حال برای `tú`، `empujes` است."
+      },
+      {
+        "id": "concesivas-avanzadas.e5",
+        "type": "choice",
+        "prompt": "A pesar de ___ dormido poco, salí a correr.",
+        "options": [
+          "había",
+          "habría",
+          "haber"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `a pesar de`، اینجا مصدر مرکبِ `haber dormido` می‌آید و نشان می‌دهد کم‌خوابی پیش از بیرون رفتن بوده است."
+      }
+    ],
+    "pasiva-con-ser": [
+      {
+        "id": "pasiva-con-ser.e1",
+        "type": "choice",
+        "prompt": "Las actas fueron ___ por la secretaria.",
+        "options": [
+          "firmadas",
+          "firmado",
+          "firmada"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم مفعول با `las actas`، یعنی مؤنث جمع، هماهنگ می‌شود."
+      },
+      {
+        "id": "pasiva-con-ser.e2",
+        "type": "choice",
+        "prompt": "Los cuadros serán ___ mañana.",
+        "options": [
+          "trasladadas",
+          "trasladados",
+          "trasladado"
+        ],
+        "answer": 1,
+        "explanationFa": "`los cuadros` مذکر جمع است، پس `trasladados` می‌آید."
+      },
+      {
+        "id": "pasiva-con-ser.e3",
+        "type": "choice",
+        "prompt": "¿Qué frase expresa el acto de cerrar en pasiva con «ser»?",
+        "options": [
+          "La verja estaba cerrada a las ocho.",
+          "El conserje cerró la verja a las ocho.",
+          "La verja fue cerrada a las ocho."
+        ],
+        "answer": 2,
+        "explanationFa": "`fue cerrada` مجهول با `ser` است و به عملِ بستن اشاره دارد."
+      },
+      {
+        "id": "pasiva-con-ser.e4",
+        "type": "choice",
+        "prompt": "En «La novela fue traducida por Ana», ¿quién realizó la traducción?",
+        "options": [
+          "Ana",
+          "La novela",
+          "El lector"
+        ],
+        "answer": 0,
+        "explanationFa": "در این مجهول، عبارتِ `por Ana` انجام‌دهندهٔ ترجمه را معرفی می‌کند."
+      },
+      {
+        "id": "pasiva-con-ser.e5",
+        "type": "choice",
+        "prompt": "Pasiva con «ser»: El martes nosotras ___ entrevistadas por la radio.",
+        "options": [
+          "fueron",
+          "fuimos",
+          "fue"
+        ],
+        "answer": 1,
+        "explanationFa": "با فاعلِ `nosotras`، فعل کمکی در گذشته به صورت `fuimos` صرف می‌شود."
+      }
+    ],
+    "verbos-de-cambio": [
+      {
+        "id": "verbos-de-cambio.e1",
+        "type": "choice",
+        "prompt": "Tras el apagón, todo el edificio se ___ sin luz. Usa «quedarse».",
+        "options": [
+          "quedaron",
+          "quedasteis",
+          "quedó"
+        ],
+        "answer": 2,
+        "explanationFa": "فعلِ `quedarse` با فاعل مفردِ `todo el edificio` به شکل `se quedó` می‌آید."
+      },
+      {
+        "id": "verbos-de-cambio.e2",
+        "type": "choice",
+        "prompt": "¿Cuál describe un cambio de profesión?",
+        "options": [
+          "Clara se hizo abogada.",
+          "Clara se puso roja.",
+          "Clara se quedó sola."
+        ],
+        "answer": 0,
+        "explanationFa": "`se hizo abogada` یعنی کلارا وکیل شد و تغییر حرفه را می‌رساند."
+      },
+      {
+        "id": "verbos-de-cambio.e3",
+        "type": "choice",
+        "prompt": "Cuando empezó el examen, vosotras ___ nerviosas. Completa con «ponerse».",
+        "options": [
+          "se pusisteis",
+          "os pusisteis",
+          "os pusieron"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `vosotras`، ضمیر `os` و فعل `pusisteis` هر دو لازم‌اند."
+      },
+      {
+        "id": "verbos-de-cambio.e4",
+        "type": "choice",
+        "prompt": "¿Qué frase describe un cambio de carácter?",
+        "options": [
+          "Desde entonces, Luis se ha quedado sin coche.",
+          "Desde entonces, Luis se ha hecho socio del club.",
+          "Desde entonces, Luis se ha vuelto desconfiado."
+        ],
+        "answer": 2,
+        "explanationFa": "`se ha vuelto desconfiado` یعنی لوئیس بدگمان شده و از تغییر منش او خبر می‌دهد."
+      },
+      {
+        "id": "verbos-de-cambio.e5",
+        "type": "choice",
+        "prompt": "Tras la travesía, ellas se quedaron ___.",
+        "options": [
+          "agotadas",
+          "agotada",
+          "agotados"
+        ],
+        "answer": 0,
+        "explanationFa": "صفتِ `agotadas` با فاعلِ مؤنث جمعِ `ellas` هماهنگ است."
+      }
+    ],
+    "usos-del-gerundio": [
+      {
+        "id": "usos-del-gerundio.e1",
+        "type": "choice",
+        "prompt": "¿Cómo abrió la lata? La abrió ___ la anilla.",
+        "options": [
+          "tirado de",
+          "tirando de",
+          "tiraba de"
+        ],
+        "answer": 1,
+        "explanationFa": "`tirando de` شیوهٔ بازکردن قوطی را بیان می‌کند."
+      },
+      {
+        "id": "usos-del-gerundio.e2",
+        "type": "choice",
+        "prompt": "¿Qué opción contiene un gerundio compuesto?",
+        "options": [
+          "había hecho",
+          "haciendo",
+          "habiendo hecho"
+        ],
+        "answer": 2,
+        "explanationFa": "وجه وصفی مرکب با `habiendo` و اسم مفعولِ `hecho` ساخته می‌شود."
+      },
+      {
+        "id": "usos-del-gerundio.e3",
+        "type": "choice",
+        "prompt": "___ los grifos, cerramos el local y nos fuimos.",
+        "options": [
+          "Habiendo cerrado",
+          "Habiendo cerrados",
+          "Habiendo cerrar"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم مفعولِ `cerrado` بعد از `habiendo` ثابت می‌ماند."
+      },
+      {
+        "id": "usos-del-gerundio.e4",
+        "type": "choice",
+        "prompt": "¿Qué frase expresa dos acciones simultáneas?",
+        "options": [
+          "Contó las monedas y luego encendió la radio.",
+          "Contó las monedas escuchando la radio.",
+          "Habiendo contado las monedas, encendió la radio."
+        ],
+        "answer": 1,
+        "explanationFa": "`escuchando` کاری را می‌گوید که هم‌زمان با شمردن سکه‌ها در جریان است."
+      },
+      {
+        "id": "usos-del-gerundio.e5",
+        "type": "choice",
+        "prompt": "Completa con el gerundio simple de «leer»: Aprendió mucho ___ los diarios de su abuelo.",
+        "options": [
+          "leído",
+          "habiendo leído",
+          "leyendo"
+        ],
+        "answer": 2,
+        "explanationFa": "صورت سادهٔ `leer`، `leyendo` است و اینجا شیوهٔ یادگرفتن را می‌رساند."
+      }
+    ],
+    "verbos-con-preposicion": [
+      {
+        "id": "verbos-con-preposicion.e1",
+        "type": "choice",
+        "prompt": "El precio del abono depende ___ vuestra edad.",
+        "options": [
+          "de",
+          "en",
+          "a"
+        ],
+        "answer": 0,
+        "explanationFa": "برای بیان وابستگی، ساخت `depender de` به کار می‌رود."
+      },
+      {
+        "id": "verbos-con-preposicion.e2",
+        "type": "choice",
+        "prompt": "Siempre me acuerdo ___ vuestro primer concierto.",
+        "options": [
+          "en",
+          "de",
+          "a"
+        ],
+        "answer": 1,
+        "explanationFa": "متمم فعل `acordarse` با `de` می‌آید."
+      },
+      {
+        "id": "verbos-con-preposicion.e3",
+        "type": "choice",
+        "prompt": "La aseguradora se negó ___ cubrir los daños.",
+        "options": [
+          "de",
+          "en",
+          "a"
+        ],
+        "answer": 2,
+        "explanationFa": "پس از `negarse` برای آوردن کاری که کسی حاضر نیست انجام دهد، `a` می‌آید."
+      },
+      {
+        "id": "verbos-con-preposicion.e4",
+        "type": "choice",
+        "prompt": "Su éxito consiste ___ resolver problemas con pocos recursos.",
+        "options": [
+          "en",
+          "de",
+          "por"
+        ],
+        "answer": 0,
+        "explanationFa": "برای بیان اینکه اصلِ موفقیتش در چیست، از `consistir en` استفاده می‌کنیم."
+      },
+      {
+        "id": "verbos-con-preposicion.e5",
+        "type": "choice",
+        "prompt": "¿Os habéis acostumbrado ___ madrugar?",
+        "options": [
+          "de",
+          "a",
+          "en"
+        ],
+        "answer": 1,
+        "explanationFa": "ساخت `acostumbrarse a` با مصدر، عادت‌کردن به انجام یک کار را بیان می‌کند."
+      }
+    ],
+    "mandatos-en-estilo-indirecto": [
+      {
+        "id": "mandatos-en-estilo-indirecto.e1",
+        "type": "choice",
+        "prompt": "«No toquéis el cuadro». La guía os pide que no ___ el cuadro.",
+        "options": [
+          "tocáis",
+          "tocad",
+          "toquéis"
+        ],
+        "answer": 2,
+        "explanationFa": "پس از `os pide que no`، صورت التزامیِ حال برای `vosotros`، یعنی `toquéis`، می‌آید."
+      },
+      {
+        "id": "mandatos-en-estilo-indirecto.e2",
+        "type": "choice",
+        "prompt": "La profesora nos dio a nosotros la orden «Volved al aula». Completa en imperfecto de subjuntivo: Nos dijo que nosotros ___ al aula.",
+        "options": [
+          "volviéramos",
+          "volvíamos",
+          "volvierais"
+        ],
+        "answer": 0,
+        "explanationFa": "گوینده از طرف گروهی حرف می‌زند که دستور را شنیده است. برای `nosotros`، شکل التزامیِ درست `volviéramos` است."
+      },
+      {
+        "id": "mandatos-en-estilo-indirecto.e3",
+        "type": "choice",
+        "prompt": "¿Cuál transmite una orden de Vera a Pablo?",
+        "options": [
+          "Vera le confirmó a Pablo que el grifo estaba cerrado.",
+          "Vera le ordenó a Pablo que cerrara el grifo.",
+          "Vera le contó a Pablo que cerró el grifo."
+        ],
+        "answer": 1,
+        "explanationFa": "`ordenó que cerrara` دستور بستن شیر را نقل می‌کند."
+      },
+      {
+        "id": "mandatos-en-estilo-indirecto.e4",
+        "type": "choice",
+        "prompt": "«Bebe más agua», me dice el médico. Completa con el presente de subjuntivo: El médico me pide que yo ___ más agua.",
+        "options": [
+          "bebas",
+          "bebo",
+          "beba"
+        ],
+        "answer": 2,
+        "explanationFa": "درخواست از گوینده است، پس پس از `me pide que` از `beba` استفاده می‌کنیم."
+      },
+      {
+        "id": "mandatos-en-estilo-indirecto.e5",
+        "type": "choice",
+        "prompt": "«Dejad las bolsas aquí», les pidió ayer el revisor a Inés y a Alba. Cuenta la petición en pasado: Les pidió que ellas ___ las bolsas allí.",
+        "options": [
+          "dejaran",
+          "dejaban",
+          "dejaríamos"
+        ],
+        "answer": 0,
+        "explanationFa": "`dejaran` برای نقل درخواست گذشته از چند نفر به کار می‌رود."
+      }
+    ],
+    "lo-con-adjetivo": [
+      {
+        "id": "lo-con-adjetivo.e1",
+        "type": "choice",
+        "prompt": "Elige el adjetivo que concuerda con «estas cajas»: No te imaginas lo ___ que son estas cajas.",
+        "options": [
+          "pesado",
+          "pesadas",
+          "pesados"
+        ],
+        "answer": 1,
+        "explanationFa": "در ساخت تأکیدی، صفت با `estas cajas`، یعنی مؤنث جمع، هماهنگ می‌شود."
+      },
+      {
+        "id": "lo-con-adjetivo.e2",
+        "type": "choice",
+        "prompt": "___ bueno de la excursión fue la compañía. Completa con el artículo neutro.",
+        "options": [
+          "El",
+          "La",
+          "Lo"
+        ],
+        "answer": 2,
+        "explanationFa": "با `lo bueno` به جنبهٔ خوبِ گردش اشاره می‌کنیم."
+      },
+      {
+        "id": "lo-con-adjetivo.e3",
+        "type": "choice",
+        "prompt": "¿En cuál se destaca el grado de rapidez de un servicio?",
+        "options": [
+          "Me sorprendió lo rápido que fue el servicio.",
+          "Me sorprendió lo que costó el servicio.",
+          "Me sorprendió lo del servicio."
+        ],
+        "answer": 0,
+        "explanationFa": "`lo rápido que fue` مشخصاً درجهٔ سرعت را برجسته می‌کند."
+      },
+      {
+        "id": "lo-con-adjetivo.e4",
+        "type": "choice",
+        "prompt": "Elige el adjetivo que concuerda con «las aceras»: ¡Fijaos en lo ___ que están las aceras después de la helada!",
+        "options": [
+          "resbaladizo",
+          "resbaladizas",
+          "resbaladizos"
+        ],
+        "answer": 1,
+        "explanationFa": "صفتِ مؤنث جمعِ `resbaladizas` به `las aceras` برمی‌گردد."
+      },
+      {
+        "id": "lo-con-adjetivo.e5",
+        "type": "choice",
+        "prompt": "Lo ___ de estas sillas es que se pueden plegar. Usa «cómodo» para nombrar una ventaja.",
+        "options": [
+          "cómodas",
+          "cómodos",
+          "cómodo"
+        ],
+        "answer": 2,
+        "explanationFa": "اینجا `lo cómodo` یک جنبه را نام می‌برد و صفت به صورت پایه می‌آید."
+      }
+    ],
+    "nominalizacion": [
+      {
+        "id": "nominalizacion.e1",
+        "type": "choice",
+        "prompt": "¿Qué sustantivo nombra la acción de traducir un texto?",
+        "options": [
+          "traducción",
+          "traductor",
+          "traducible"
+        ],
+        "answer": 0,
+        "explanationFa": "`traducción` نامِ کارِ ترجمه است. `traductor` معمولاً به مترجم و `traducible` به امکان ترجمه اشاره دارد."
+      },
+      {
+        "id": "nominalizacion.e2",
+        "type": "choice",
+        "prompt": "Sustituye «el tren salió» por un grupo nominal que nombre el mismo hecho.",
+        "options": [
+          "el billete del tren",
+          "la salida del tren",
+          "la llegada del tren"
+        ],
+        "answer": 1,
+        "explanationFa": "`la salida` همان رویدادِ حرکت قطار را نام می‌برد."
+      },
+      {
+        "id": "nominalizacion.e3",
+        "type": "choice",
+        "prompt": "¿Qué sustantivo se forma a partir del adjetivo «bello»?",
+        "options": [
+          "bellamente",
+          "embellecer",
+          "belleza"
+        ],
+        "answer": 2,
+        "explanationFa": "`belleza` اسمِ ویژگی «زیبایی» است."
+      },
+      {
+        "id": "nominalizacion.e4",
+        "type": "choice",
+        "prompt": "«El técnico instaló la antena». ¿Qué grupo nominal nombra esa acción y dice quién la hizo?",
+        "options": [
+          "la instalación de la antena por parte del técnico",
+          "la avería de la antena durante la instalación",
+          "la antena al lado del técnico"
+        ],
+        "answer": 0,
+        "explanationFa": "`instalación` عملِ نصب را نام می‌برد و بخشِ `por parte del técnico` نصاب را معرفی می‌کند."
+      },
+      {
+        "id": "nominalizacion.e5",
+        "type": "choice",
+        "prompt": "La ___ del barrio depende en parte de sus zonas verdes. Usa el sustantivo que expresa la cualidad de «tranquilo».",
+        "options": [
+          "tranquilizar",
+          "tranquilidad",
+          "tranquilo"
+        ],
+        "answer": 1,
+        "explanationFa": "`tranquilidad` اسمِ ویژگیِ «آرام‌بودن» است."
+      }
+    ],
+    "relativos-formales": [
+      {
+        "id": "relativos-formales.e1",
+        "type": "choice",
+        "prompt": "La escultora ___ obras visteis vive en Vigo.",
+        "options": [
+          "cuya",
+          "cuyos",
+          "cuyas"
+        ],
+        "answer": 2,
+        "explanationFa": "`obras` مؤنث جمع است، پس `cuyas` لازم است."
+      },
+      {
+        "id": "relativos-formales.e2",
+        "type": "choice",
+        "prompt": "El vecino ___ perro ladra vive arriba.",
+        "options": [
+          "cuyo",
+          "cuya",
+          "cuyos"
+        ],
+        "answer": 0,
+        "explanationFa": "`cuyo` با `perro`، یعنی اسمِ مذکر مفرد پس از خودش، هماهنگ می‌شود."
+      },
+      {
+        "id": "relativos-formales.e3",
+        "type": "choice",
+        "prompt": "Ayer hablé con la arquitecta. Conserva el sentido: La arquitecta ___ hablé ayer presentó el plano.",
+        "options": [
+          "de quien",
+          "con quien",
+          "para quien"
+        ],
+        "answer": 1,
+        "explanationFa": "حرف اضافهٔ `con` همان رابطهٔ «با کسی حرف‌زدن» را نگه می‌دارد."
+      },
+      {
+        "id": "relativos-formales.e4",
+        "type": "choice",
+        "prompt": "Subimos hasta la cima por este camino. Completa: Este es el camino ___ subimos hasta la cima.",
+        "options": [
+          "por la que",
+          "con quienes",
+          "por el que"
+        ],
+        "answer": 2,
+        "explanationFa": "برای مسیر `por` را حفظ می‌کنیم و `el que` با `el camino` هماهنگ است."
+      },
+      {
+        "id": "relativos-formales.e5",
+        "type": "choice",
+        "prompt": "La científica ___ laboratorio trabajáis dará una charla. Queremos decir que trabajáis dentro de su laboratorio.",
+        "options": [
+          "en cuyo",
+          "en cuya",
+          "cuyo"
+        ],
+        "answer": 0,
+        "explanationFa": "برای محل کار `en` لازم است. `cuyo` هم با اسمِ مذکر مفردِ `laboratorio` هماهنگ می‌شود."
+      }
+    ],
+    "conectores-argumentativos": [
+      {
+        "id": "conectores-argumentativos.e1",
+        "type": "choice",
+        "prompt": "Elige el conector de contraste: El ascensor es nuevo. ___, ya se ha averiado dos veces.",
+        "options": [
+          "Por tanto",
+          "Sin embargo",
+          "En otras palabras"
+        ],
+        "answer": 1,
+        "explanationFa": "دو خرابی برخلاف انتظاری است که از آسانسور نو داریم، پس `sin embargo` می‌آید."
+      },
+      {
+        "id": "conectores-argumentativos.e2",
+        "type": "choice",
+        "prompt": "Elige el conector de consecuencia: La carretera está cortada. ___, el autobús tendrá que desviarse por el pueblo.",
+        "options": [
+          "En cambio",
+          "Es decir",
+          "Por tanto"
+        ],
+        "answer": 2,
+        "explanationFa": "تغییر مسیر نتیجهٔ بسته‌بودنِ جاده است. `por tanto` این رابطه را نشان می‌دهد."
+      },
+      {
+        "id": "conectores-argumentativos.e3",
+        "type": "choice",
+        "prompt": "Elige el reformulador: El abono es intransferible. ___, no se lo podéis prestar a otra persona.",
+        "options": [
+          "Es decir",
+          "En primer lugar",
+          "No obstante"
+        ],
+        "answer": 0,
+        "explanationFa": "جملهٔ دوم معنیِ `intransferible` را روشن می‌کند، پس `es decir` مناسب است."
+      },
+      {
+        "id": "conectores-argumentativos.e4",
+        "type": "choice",
+        "prompt": "¿Qué conector contrasta los horarios de las dos sedes? La sede norte abre de noche; la sede sur, ___, solo por la mañana.",
+        "options": [
+          "por consiguiente",
+          "en cambio",
+          "en otras palabras"
+        ],
+        "answer": 1,
+        "explanationFa": "`en cambio` ساعت‌های متفاوتِ کارِ دو شعبه را در برابر هم می‌گذارد."
+      },
+      {
+        "id": "conectores-argumentativos.e5",
+        "type": "choice",
+        "prompt": "Vence hoy el plazo, así ___ tenéis que enviarlo antes de medianoche.",
+        "options": [
+          "de",
+          "por",
+          "que"
+        ],
+        "answer": 2,
+        "explanationFa": "`así que` پیوند کاملی است که جملهٔ نتیجه را معرفی می‌کند."
+      }
+    ],
+    "marcadores-de-organizacion": [
+      {
+        "id": "marcadores-de-organizacion.e1",
+        "type": "choice",
+        "prompt": "¿Qué marcador presenta explícitamente el primero de tres puntos?",
+        "options": [
+          "En primer lugar",
+          "Por cierto",
+          "En resumen"
+        ],
+        "answer": 0,
+        "explanationFa": "`en primer lugar` به مخاطب می‌گوید با نکتهٔ اولِ فهرست روبه‌روست."
+      },
+      {
+        "id": "marcadores-de-organizacion.e2",
+        "type": "choice",
+        "prompt": "Estás hablando de la cena con un amigo y quieres añadir un comentario al margen: «___, me crucé con tu primo en el metro».",
+        "options": [
+          "A continuación",
+          "Por cierto",
+          "En definitiva"
+        ],
+        "answer": 1,
+        "explanationFa": "`por cierto` مانند «راستی» نکته‌ای فرعی را وارد گفت‌وگو می‌کند."
+      },
+      {
+        "id": "marcadores-de-organizacion.e3",
+        "type": "choice",
+        "prompt": "¿Qué marcador indica un regreso al asunto anterior?",
+        "options": [
+          "Por cierto",
+          "Por último",
+          "Volviendo al tema"
+        ],
+        "answer": 2,
+        "explanationFa": "`volviendo al tema` نشان می‌دهد گوینده پس از نکته‌ای فرعی به مطلب قبلی برمی‌گردد."
+      },
+      {
+        "id": "marcadores-de-organizacion.e4",
+        "type": "choice",
+        "prompt": "Ya has explicado todas las razones. Elige el marcador que anuncia una síntesis: «___, es una medida barata y rápida».",
+        "options": [
+          "En resumen",
+          "En primer lugar",
+          "A continuación"
+        ],
+        "answer": 0,
+        "explanationFa": "`en resumen` می‌گوید جملهٔ بعدی خلاصهٔ نکته‌هایی است که پیش‌تر مطرح شده‌اند."
+      },
+      {
+        "id": "marcadores-de-organizacion.e5",
+        "type": "choice",
+        "prompt": "Elige el marcador que anuncia el último paso: «Ya hemos comprobado la luz y el sonido. ___, cerraremos el teatro».",
+        "options": [
+          "Por cierto",
+          "Por último",
+          "En primer lugar"
+        ],
+        "answer": 1,
+        "explanationFa": "`por último` آخرین مرحله را معرفی می‌کند."
+      }
+    ]
+  }
+}

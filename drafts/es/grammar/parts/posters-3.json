@@ -1,0 +1,760 @@
+[
+  {
+    "id": "relativas-con-que",
+    "level": "A2",
+    "titleEs": "Relativas con que",
+    "titleFa": "جملهٔ موصولی با `que`",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "اسم و توضیح",
+          "parts": [
+            {
+              "t": "la tienda",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "que",
+              "r": "c",
+              "w": 1.6
+            },
+            {
+              "t": "abre hoy",
+              "r": "b",
+              "w": 3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "Nombre + {c|que} + verbo",
+    "examples": [
+      {
+        "es": "El perro {c|que} ladra es de Eva.",
+        "fa": "سگی که پارس می‌کند مال اواست."
+      },
+      {
+        "es": "¿Te gusta el bolso {c|que} llevo?",
+        "fa": "از کیفی که همراهم است خوشت می‌آید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "شکل ثابت",
+          "items": "`Que` برای آدم و چیز یکسان است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pluscuamperfecto-de-indicativo",
+    "level": "B1",
+    "titleEs": "Pluscuamperfecto",
+    "titleFa": "ماضی بعید",
+    "diagram": {
+      "type": "timeline",
+      "items": [
+        {
+          "k": "point",
+          "label": "había salido",
+          "fa": "اتفاقِ قبلی",
+          "r": "a",
+          "w": 1
+        },
+        {
+          "k": "point",
+          "label": "llamaste",
+          "fa": "نقطهٔ مرجع",
+          "r": "b",
+          "w": 1
+        }
+      ]
+    },
+    "formula": "{a|Había} + participio",
+    "examples": [
+      {
+        "es": "Ya {a|había cenado} cuando sonó el timbre.",
+        "fa": "وقتی زنگ به صدا درآمد، دیگر شامم را خورده بودم."
+      },
+      {
+        "es": "No {a|habíamos reservado} mesa.",
+        "fa": "میز رزرو نکرده بودیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "اسم مفعول",
+          "items": "بعد از `haber`، شکلش ثابت می‌ماند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "futuro-simple",
+    "level": "B1",
+    "titleEs": "Futuro simple",
+    "titleFa": "پیش‌بینی، قول و برنامه",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "verb": "viajar",
+      "cells": [
+        {
+          "p": "yo",
+          "f": "viajar{c|é}",
+          "r": "c"
+        },
+        {
+          "p": "tú",
+          "f": "viajar{c|ás}",
+          "r": "c"
+        },
+        {
+          "p": "él / ella",
+          "f": "viajar{c|á}",
+          "r": "c"
+        },
+        {
+          "p": "nosotros",
+          "f": "viajar{c|emos}",
+          "r": "c"
+        },
+        {
+          "p": "vosotros",
+          "f": "viajar{c|éis}",
+          "r": "c"
+        },
+        {
+          "p": "ellos / ellas",
+          "f": "viajar{c|án}",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "Verbos regulares: infinitivo + {c|terminación}",
+    "examples": [
+      {
+        "es": "Te lo {c|diré} mañana.",
+        "fa": "فردا بهت می‌گویم."
+      },
+      {
+        "es": "Los talleres {c|empezarán} en abril.",
+        "fa": "کارگاه‌ها در ماه آوریل شروع می‌شوند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "بنِ بی‌قاعده",
+          "items": "decir → dir- · hacer → har-"
+        }
+      ]
+    }
+  },
+  {
+    "id": "condicional-simple",
+    "level": "B1",
+    "titleEs": "Condicional simple",
+    "titleFa": "درخواست و موقعیت فرضی",
+    "diagram": {
+      "type": "tree",
+      "q": "¿Para qué?",
+      "branches": [
+        {
+          "cond": "درخواست",
+          "ans": "¿Podrías…?",
+          "r": "a"
+        },
+        {
+          "cond": "توصیه",
+          "ans": "Yo en tu lugar hablaría",
+          "r": "b"
+        },
+        {
+          "cond": "فرض",
+          "ans": "Tendría más",
+          "r": "d"
+        }
+      ]
+    },
+    "formula": "Verbos regulares: infinitivo + {b|ía, ías, ía, íamos, íais, ían}",
+    "examples": [
+      {
+        "es": "¿{a|Podrías} abrir la ventana?",
+        "fa": "می‌شود پنجره را باز کنی؟"
+      },
+      {
+        "es": "Sin ascensor, {d|subiríamos} a pie.",
+        "fa": "اگر آسانسور نبود، از پله‌ها بالا می‌رفتیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "بنِ بی‌قاعده",
+          "items": "همان بنِ آینده، مثل `podr-`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "condicionales-reales",
+    "level": "B1",
+    "titleEs": "Condiciones reales",
+    "titleFa": "شرط شدنی و نتیجهٔ آن",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "شرط و نتیجه",
+          "parts": [
+            {
+              "t": "si",
+              "r": "n",
+              "w": 1
+            },
+            {
+              "t": "hay sol",
+              "r": "a",
+              "w": 3
+            },
+            {
+              "t": "iremos",
+              "r": "b",
+              "w": 3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{a|Si + presente de indicativo}, {b|resultado}",
+    "examples": [
+      {
+        "es": "{a|Si nieva}, {b|cerraremos} el refugio.",
+        "fa": "اگر برف ببارد، پناهگاه را می‌بندیم."
+      },
+      {
+        "es": "{a|Si os perdéis}, {b|llamadme}.",
+        "fa": "اگر راه را گم کردید، به من زنگ بزنید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "بخش نتیجه",
+          "items": "بسته به منظور، در بخش نتیجه حال، آینده یا امر می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "probabilidad-con-futuro-y-condicional",
+    "level": "B1",
+    "titleEs": "Futuro y condicional de conjetura",
+    "titleFa": "حدس دربارهٔ حال و گذشته",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Futuro",
+          "fa": "حدس دربارهٔ حال",
+          "r": "c",
+          "ex": "Estará aquí"
+        },
+        {
+          "head": "Condicional",
+          "fa": "حدس دربارهٔ گذشته",
+          "r": "d",
+          "ex": "Estaría allí"
+        }
+      ]
+    },
+    "formula": "Conjetura: ahora → {c|futuro} · antes → {d|condicional}",
+    "examples": [
+      {
+        "es": "¿Dónde {c|estará} mi móvil ahora?",
+        "fa": "گوشی‌ام الان کجا ممکن است باشد؟"
+      },
+      {
+        "es": "Cuando salimos, {d|serían} las nueve.",
+        "fa": "وقتی بیرون آمدیم، حدود ساعت نه بود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "معنی مشترک",
+          "items": "در فارسی معمولاً می‌گوییم «احتمالاً» یا «حدوداً»."
+        }
+      ]
+    }
+  },
+  {
+    "id": "perifrases-con-infinitivo",
+    "level": "B1",
+    "titleEs": "Dejar de, volver a y empezar a",
+    "titleFa": "توقف، تکرار و شروع",
+    "diagram": {
+      "type": "tree",
+      "q": "¿Qué cambia?",
+      "branches": [
+        {
+          "cond": "توقف",
+          "ans": "dejar de",
+          "r": "d"
+        },
+        {
+          "cond": "تکرار",
+          "ans": "volver a",
+          "r": "b"
+        },
+        {
+          "cond": "شروع",
+          "ans": "empezar a",
+          "r": "a"
+        }
+      ]
+    },
+    "formula": "Verbo + {b|a / de} + infinitivo",
+    "examples": [
+      {
+        "es": "El bebé {a|empezó a andar}.",
+        "fa": "بچه شروع کرد به راه رفتن."
+      },
+      {
+        "es": "El viento {d|dejó de soplar}.",
+        "fa": "باد از وزیدن افتاد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "تکرار",
+          "items": "`Volver a` یعنی دوباره انجام دادن."
+        }
+      ]
+    }
+  },
+  {
+    "id": "perifrases-con-gerundio",
+    "level": "B1",
+    "titleEs": "Llevar y seguir + gerundio",
+    "titleFa": "مدت یا ادامهٔ کار",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Llevar",
+          "fa": "چه مدتی است؟",
+          "r": "a",
+          "ex": "Llevo un año ensayando"
+        },
+        {
+          "head": "Seguir",
+          "fa": "هنوز ادامه دارد؟",
+          "r": "b",
+          "ex": "Sigo ensayando"
+        }
+      ]
+    },
+    "formula": "{a|Llevar + duración + gerundio} / {b|seguir + gerundio}",
+    "examples": [
+      {
+        "es": "{a|Llevo} un mes {a|ensayando}.",
+        "fa": "یک ماه است که تمرین می‌کنم."
+      },
+      {
+        "es": "¿{b|Seguís trabajando} juntos?",
+        "fa": "هنوز با هم کار می‌کنید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "مدتِ بدون انجام کار",
+          "items": "`Llevo un mes sin fumar`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "presente-de-subjuntivo-regular",
+    "level": "B1",
+    "titleEs": "Subjuntivo regular",
+    "titleFa": "شناسه‌های حال التزامی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "verb": "hablar · comer · vivir",
+      "cells": [
+        {
+          "p": "yo · hablar",
+          "f": "habl{c|e}",
+          "r": "c"
+        },
+        {
+          "p": "tú · comer",
+          "f": "com{c|as}",
+          "r": "c"
+        },
+        {
+          "p": "ella · vivir",
+          "f": "viv{c|a}",
+          "r": "c"
+        },
+        {
+          "p": "nosotros · hablar",
+          "f": "habl{c|emos}",
+          "r": "c"
+        },
+        {
+          "p": "vosotros · comer",
+          "f": "com{c|áis}",
+          "r": "c"
+        },
+        {
+          "p": "ellas · vivir",
+          "f": "viv{c|an}",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|-ar → e} · {c|-er / -ir → a}",
+    "examples": [
+      {
+        "es": "Espero que {c|escribáis} pronto.",
+        "fa": "امیدوارم زود بنویسید."
+      },
+      {
+        "es": "Ojalá {c|funcione} el ascensor.",
+        "fa": "کاش آسانسور کار کند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "من و او",
+          "items": "در حال التزامی، صورتِ `yo` و `él / ella` یکی است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "presente-de-subjuntivo-irregular",
+    "level": "B1",
+    "titleEs": "Subjuntivo irregular",
+    "titleFa": "بی‌قاعدگی در حال التزامی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "verb": "poder · dormir · ir",
+      "cells": [
+        {
+          "p": "yo · poder",
+          "f": "pueda",
+          "r": "c"
+        },
+        {
+          "p": "yo · dormir",
+          "f": "duerma",
+          "r": "c"
+        },
+        {
+          "p": "yo · ir",
+          "f": "vaya",
+          "r": "c"
+        },
+        {
+          "p": "nosotros · poder",
+          "f": "podamos",
+          "r": "a"
+        },
+        {
+          "p": "nosotros · dormir",
+          "f": "durmamos",
+          "r": "b"
+        },
+        {
+          "p": "nosotros · ir",
+          "f": "vayamos",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "tengo → {c|tenga} · hago → {c|haga}",
+    "examples": [
+      {
+        "es": "Espero que {c|sepáis} el camino.",
+        "fa": "امیدوارم راه را بلد باشید."
+      },
+      {
+        "es": "Ojalá el viento no nos {c|impida} salir.",
+        "fa": "کاش باد مانع بیرون رفتنمان نشود."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "صورت‌های بی‌قاعده",
+          "items": "sea · esté · vaya · sepa · dé · haya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "imperativo-negativo",
+    "level": "B1",
+    "titleEs": "Imperativo negativo",
+    "titleFa": "جای ضمیر در امر منفی",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "دستور مثبت",
+          "parts": [
+            {
+              "t": "míralo",
+              "r": "a",
+              "w": 5
+            }
+          ]
+        },
+        {
+          "label": "دستور منفی",
+          "parts": [
+            {
+              "t": "no",
+              "r": "d",
+              "w": 1.5
+            },
+            {
+              "t": "lo",
+              "r": "n",
+              "w": 1.5
+            },
+            {
+              "t": "mires",
+              "r": "c",
+              "w": 3
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{d|No} + (pronombres) + {c|presente de subjuntivo}",
+    "examples": [
+      {
+        "es": "{d|No} os {c|levantéis} aún.",
+        "fa": "هنوز بلند نشوید."
+      },
+      {
+        "es": "{d|No} se lo {c|cuentes} a Luis.",
+        "fa": "آن را به لوئیس نگو."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "بدون ضمیر",
+          "items": "فقط `no` و فعل می‌آید، مثل `No salgas`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "subjuntivo-de-deseo",
+    "level": "B1",
+    "titleEs": "Deseo, petición e influencia",
+    "titleFa": "خواسته، درخواست و توصیه",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Infinitivo",
+          "fa": "می‌خواهم بیرون بروم",
+          "r": "a",
+          "ex": "Quiero salir"
+        },
+        {
+          "head": "Subjuntivo",
+          "fa": "می‌خواهم بیرون بروی",
+          "r": "c",
+          "ex": "Quiero que salgas"
+        }
+      ]
+    },
+    "formula": "Quiero / pido + {c|que + subjuntivo}",
+    "examples": [
+      {
+        "es": "Quiero que me {c|escuches}.",
+        "fa": "می‌خواهم به حرفم گوش بدهی."
+      },
+      {
+        "es": "Os pido que {c|esperéis} fuera.",
+        "fa": "از شما می‌خواهم بیرون صبر کنید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "توصیه و اجازه",
+          "items": "Te recomiendo que… · Dejo que…"
+        }
+      ]
+    }
+  },
+  {
+    "id": "subjuntivo-de-duda",
+    "level": "B1",
+    "titleEs": "Duda y posibilidad",
+    "titleFa": "تردید و احتمال",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Creo que",
+          "fa": "بیان نظر",
+          "r": "a",
+          "ex": "funciona"
+        },
+        {
+          "head": "No creo que",
+          "fa": "تأیید نکردن",
+          "r": "c",
+          "ex": "funcione"
+        }
+      ]
+    },
+    "formula": "Puede que + {c|subjuntivo}",
+    "examples": [
+      {
+        "es": "Dudo que {c|acepten} el cambio.",
+        "fa": "بعید می‌دانم تغییر را بپذیرند."
+      },
+      {
+        "es": "Puede que Eva {c|sepa} la respuesta.",
+        "fa": "ممکن است اوا جواب را بداند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "احتمال",
+          "items": "بعد از `Es posible que` هم التزامی می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "subjuntivo-de-emocion",
+    "level": "B1",
+    "titleEs": "Emoción y reacción",
+    "titleFa": "احساس و واکنش",
+    "diagram": {
+      "type": "tree",
+      "q": "¿Qué siento?",
+      "branches": [
+        {
+          "cond": "خوشحالی",
+          "ans": "Me alegra",
+          "r": "a"
+        },
+        {
+          "cond": "ناراحتی",
+          "ans": "Me da pena",
+          "r": "d"
+        },
+        {
+          "cond": "تعجب",
+          "ans": "Me sorprende",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "Reacción + {c|que + subjuntivo}",
+    "examples": [
+      {
+        "es": "Me alegra que {c|vengas} hoy.",
+        "fa": "خوشحالم که امروز می‌آیی."
+      },
+      {
+        "es": "Me da pena que os {c|vayáis}.",
+        "fa": "از رفتنتان ناراحتم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "با فعل ضمیری",
+          "items": "`Me alegro de que…`"
+        }
+      ]
+    }
+  },
+  {
+    "id": "subjuntivo-con-impersonales",
+    "level": "B1",
+    "titleEs": "Valoración y necesidad",
+    "titleFa": "التزامی در عبارت‌های غیرشخصی",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Infinitivo",
+          "fa": "توصیهٔ کلی",
+          "r": "a",
+          "ex": "Conviene descansar"
+        },
+        {
+          "head": "Subjuntivo",
+          "fa": "توصیه به مخاطب",
+          "r": "c",
+          "ex": "Conviene que descanses"
+        }
+      ]
+    },
+    "formula": "Es necesario + {c|que + subjuntivo}",
+    "examples": [
+      {
+        "es": "Es importante que {c|ventiléis} la sala.",
+        "fa": "مهم است هوای سالن را عوض کنید."
+      },
+      {
+        "es": "Hace falta que {c|compremos} jabón.",
+        "fa": "لازم است صابون بخریم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "اعلام واقعیت",
+          "items": "در `Es cierto que abre a las diez`، فعلِ `abre` اخباری است."
+        }
+      ]
+    }
+  }
+]

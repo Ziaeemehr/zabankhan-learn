@@ -1,0 +1,2374 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "id": "alfabeto-y-pronunciacion",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El alfabeto y la pronunciación",
+   "titleFa": "الفبا و تلفظ",
+   "aliasesEs": [
+    "Abecedario",
+    "Letras y sonidos"
+   ],
+   "aliasesFa": [
+    "حروف اسپانیایی",
+    "خواندن کلمه‌ها"
+   ],
+   "related": [
+    "acento-y-tilde",
+    "voseo-y-espanol-de-america"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "الفبای اسپانیایی (`alfabeto`) ۲۷ حرف دارد. برای خواندن، هم خود حرف مهم است، هم حرفی که بعد از آن می‌آید. مثلاً `c` در `casa` و `cine` یک صدا ندارد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "پنج حرفِ صدادار (`vocales`) عبارت‌اند از `a, e, i, o, u`. معمولاً هرکدام صدای مشخصی دارند. در واژه‌هایی مثل `hola`، حرف `h` خوانده نمی‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "در تلفظِ رایجِ بخش بزرگی از اسپانیا، `c` پیش از `e, i` و حرف `z` صدایی مانند آغاز واژهٔ انگلیسیِ `thin` دارند. `c` پیش از `a, o, u` مثل «ک» است."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "ca · co · cu / que · qui",
+      "ce · ci / za · zo · zu",
+      "ga · go · gu / gue · gui / güe · güi"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در `que, qui, gue, gui` حرف `u` خوانده نمی‌شود. دو نقطهٔ روی `u` در `güe, güi` نشان می‌دهد که باید آن را هم خواند. `g` پیش از `e, i` معمولاً مثل `j` و نزدیک به «خ» است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "La casa es pequeña.",
+       "fa": "خانه کوچک است.",
+       "highlights": [
+        [
+         3,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "El cine está cerca.",
+       "fa": "سینما نزدیک است.",
+       "highlights": [
+        [
+         3,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El queso es de aquí.",
+       "fa": "پنیر محصول همین‌جاست.",
+       "highlights": [
+        [
+         3,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Me gusta la guitarra.",
+       "fa": "گیتار را دوست دارم.",
+       "highlights": [
+        [
+         12,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "El pingüino nada.",
+       "fa": "پنگوئن شنا می‌کند.",
+       "highlights": [
+        [
+         6,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Hoy tenemos clase.",
+       "fa": "امروز کلاس داریم.",
+       "highlights": [
+        [
+         0,
+         1
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Me gusta el qeso.",
+     "right": "Me gusta el queso.",
+     "why": "برای نوشتن صدای «ک» پیش از `e` در این کلمه، باید `qu` بنویسید. `u` نوشته می‌شود ولی خوانده نمی‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "ترتیب الفبا این است: `a, b, c, d, e, f, g, h, i, j, k, l, m, n, ñ, o, p, q, r, s, t, u, v, w, x, y, z`."
+      },
+      {
+       "kind": "li",
+       "text": "`ñ` یک حرف است و تلفظش به «نی» نزدیک است. `ch`، `ll` و `rr` هرکدام دو حرف‌اند. `ch` مثل «چ» است و بیشتر گویشوران `ll` و `y` را یکسان تلفظ می‌کنند."
+      },
+      {
+       "kind": "li",
+       "text": "`b` و `v` در تلفظ معمول یک صدا دارند. میان دو حرف صدادار، `rr` با چند ضربهٔ زبان و `r` با یک ضربه تلفظ می‌شود، مثل `perro` و `pero`."
+      },
+      {
+       "kind": "li",
+       "text": "در بیشترِ آمریکای لاتین و در بخش‌هایی از اسپانیا، از جمله جزایر قناری، `c` پیش از `e, i` و `z` مثل `s` تلفظ می‌شوند."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acento-y-tilde",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El acento prosódico y las reglas de la tilde",
+   "titleFa": "تکیه و علامت تکیه",
+   "aliasesEs": [
+    "Acentuación",
+    "Agudas, llanas y esdrújulas"
+   ],
+   "aliasesFa": [
+    "جای تکیه",
+    "علامت تکیه در نوشتار"
+   ],
+   "related": [
+    "alfabeto-y-pronunciacion",
+    "plural-del-sustantivo",
+    "preguntas"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "تکیهٔ گفتاری (`acento prosódico`) روی هجایی (`sílaba`) است که برجسته‌تر می‌گوییم. علامت تکیه (`tilde`)، مثل خط بالای `é`، فقط در موارد معینی نوشته می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر تکیه روی هجای آخر باشد، واژه را پایانی (`aguda`) می‌نامیم. در الگوی رایج، اگر واژه به حرف صدادار یا به `n` یا `s` بعد از حرف صدادار ختم شود، علامت تکیه را می‌نویسیم."
+      },
+      {
+       "kind": "li",
+       "text": "اگر تکیه روی هجای ماقبل آخر باشد، واژه را `llana` می‌نامیم. در الگوی رایج، وقتی واژه به حرف صدادار یا به `n` یا `s` پس از حرف صدادار ختم شود، علامت نمی‌گذاریم. واژه‌ای که تکیه‌اش روی سومین هجا از آخر باشد (`esdrújula`)، همیشه علامت تکیه می‌گیرد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Aguda → tilde si acaba en vocal, o en n o s tras vocal: café, camión, inglés",
+      "Llana → tilde en las demás terminaciones: lápiz, bíceps",
+      "Esdrújula → siempre lleva tilde: música"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در واژه‌های چندهجاییِ بدون علامت تکیه، اگر واژه به حرف صدادار یا به `n` یا `s` پس از حرف صدادار ختم شود، معمولاً روی هجای ماقبل آخر تکیه می‌کنیم. در پایان‌های دیگر، از جمله `y`، تکیه معمولاً روی هجای آخر است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Quiero café.",
+       "fa": "قهوه می‌خواهم.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "El camión es azul.",
+       "fa": "کامیون آبی است.",
+       "highlights": [
+        [
+         5,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Tengo un lápiz.",
+       "fa": "یک مداد دارم.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Escucho música.",
+       "fa": "به موسیقی گوش می‌دهم.",
+       "highlights": [
+        [
+         8,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "La mesa es redonda.",
+       "fa": "میز گرد است.",
+       "highlights": [
+        [
+         3,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mi reloj es negro.",
+       "fa": "ساعتم سیاه است.",
+       "highlights": [
+        [
+         5,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "El lapíz es rojo.",
+     "right": "El lápiz es rojo.",
+     "why": "تکیهٔ `lápiz` روی هجای اول است. چون واژه به `z` ختم می‌شود، علامت را روی `á` می‌گذاریم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر آخر واژه دو همخوان پشت سر هم باشد و دومی `s`، به آن مثل پایانِ سادهٔ `s` نگاه نکنید. مثلاً در `robots` تکیه روی هجای آخر است و علامت نمی‌خواهد."
+      },
+      {
+       "kind": "li",
+       "text": "وقتی `i` یا `u` تکیه‌دار کنار `a, e, o` بیاید و هرکدام در هجایی جدا باشد، روی واکهٔ تکیه‌دار علامت می‌گذاریم، مثل `país` و `día`. علامت تکیه گاهی نقش واژه را هم مشخص می‌کند، مثل ضمیرِ `tú` در برابر صفت ملکیِ `tu` در `tu casa` («خانه‌ات»)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "numeros",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "Los números cardinales",
+   "titleFa": "عددهای اصلی",
+   "aliasesEs": [
+    "Cardinales",
+    "Contar del cero al mil"
+   ],
+   "aliasesFa": [
+    "شمارش",
+    "عددهای اسپانیایی"
+   ],
+   "related": [
+    "hora-y-fecha",
+    "acento-y-tilde",
+    "genero-del-sustantivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "عددهای اصلی (`números cardinales`) برای شمارش و بیان مقدار به کار می‌روند. پیش از اسم، شکل «یک» و بعضی عددهای دیگر با جنس دستوریِ اسم هماهنگ می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "از ۱۶ تا ۱۹ و از ۲۱ تا ۲۹ شکل رایج را یک‌کلمه‌ای بنویسید، مثل `diecisiete` و `veintidós`. از ۳۱ تا ۹۹، وقتی عدد هم دهگان دارد هم یکان، در شکل رایج بین آن دو `y` می‌آید، مثل `treinta y dos`."
+      },
+      {
+       "kind": "li",
+       "text": "برای ۱۰۰ دقیق از `cien` استفاده کنید. در `cien mil` و `cien millones` هم همین شکل می‌آید. در ۱۰۱ تا ۱۹۹، `ciento` می‌آید، مثل `ciento cinco`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "uno → un libro / una silla",
+      "veintiuno → veintiún libros / veintiuna sillas",
+      "100 → cien / 105 → ciento cinco"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شکل مستقلِ «یک» `uno` است. پیش از اسم معمولاً `un` یا `una` می‌آید. همین تغییر در عددهایی که به `uno` ختم می‌شوند هم دیده می‌شود: `treinta y un días`، `treinta y una noches`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Tengo un cuaderno.",
+       "fa": "یک دفتر دارم.",
+       "highlights": [
+        [
+         6,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Hay una silla libre.",
+       "fa": "یک صندلی خالی هست.",
+       "highlights": [
+        [
+         4,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "El billete cuesta veintidós euros.",
+       "fa": "قیمت بلیت بیست‌ودو یوروست.",
+       "highlights": [
+        [
+         18,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Hay treinta y un alumnos.",
+       "fa": "سی‌ویک دانش‌آموز هست.",
+       "highlights": [
+        [
+         4,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "El libro tiene cien páginas.",
+       "fa": "کتاب صد صفحه دارد.",
+       "highlights": [
+        [
+         15,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "La sala tiene doscientas sillas.",
+       "fa": "سالن دویست صندلی دارد.",
+       "highlights": [
+        [
+         14,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Tengo veintiuno monedas.",
+     "right": "Tengo veintiuna monedas.",
+     "why": "اسم `monedas` مؤنث است و عدد ۲۱ پیش از آن به شکل `veintiuna` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "عددهای ۰ تا ۱۵ را جدا یاد بگیرید: `cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez, once, doce, trece, catorce, quince`."
+      },
+      {
+       "kind": "li",
+       "text": "عددهای ده‌تایی از ۲۰ تا ۹۰ به‌ترتیب این‌ها هستند: `veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta, noventa`."
+      },
+      {
+       "kind": "li",
+       "text": "شکل صدگان از ۲۰۰ تا ۹۰۰ با جنسِ اسم هماهنگ می‌شود، مثل `trescientos libros` و `trescientas páginas`. شکل‌های `quinientos`، `setecientos` و `novecientos` را جدا یاد بگیرید."
+      },
+      {
+       "kind": "li",
+       "text": "عدد هزار `mil` است. برای یک میلیون می‌گوییم `un millón` و اگر بلافاصله اسم بیاید، `de` لازم است، مثل `un millón de euros`. پیش از اسم مؤنثی که با صدای «آ»ی تکیه‌دار شروع شود، `un` رایج‌تر است، ولی `una` هم درست است؛ مثل `un águila` و `una águila`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hora-y-fecha",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "La hora y la fecha",
+   "titleFa": "ساعت و تاریخ",
+   "aliasesEs": [
+    "Decir la hora",
+    "Fechas y meses"
+   ],
+   "aliasesFa": [
+    "گفتن ساعت",
+    "گفتن تاریخ"
+   ],
+   "related": [
+    "numeros",
+    "verbo-ser",
+    "preposiciones-de-lugar-y-tiempo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای گفتن ساعت (`hora`) معمولاً از `ser` استفاده می‌کنیم: `Es la una`، ولی `Son las dos`. در تاریخ (`fecha`)، اول روز، بعد ماه و سپس سال می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای دقیقه‌های بعد از ساعت، `y` به کار می‌رود. در خواندن محاوره‌ای، برای دقیقه‌های باقی‌مانده تا ساعت بعد، از `menos` استفاده می‌کنیم."
+      },
+      {
+       "kind": "li",
+       "text": "برای گفتن زمانِ یک کار، قبل از عبارت ساعت `a` می‌آید. برای تاریخ، بین شمارهٔ روز و نام ماه و معمولاً پیش از سال `de` می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Es la una / Son las dos",
+      "a la una / a las dos",
+      "día + de + mes + de + año"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ربع ساعت را `cuarto` و نیم‌ساعت را `media` می‌گوییم. مثلاً `las cinco menos cuarto` یعنی یک ربع مانده به پنج."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Es la una en punto.",
+       "fa": "ساعت دقیقاً یک است.",
+       "highlights": [
+        [
+         0,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Son las cuatro y media.",
+       "fa": "ساعت چهار و نیم است.",
+       "highlights": [
+        [
+         0,
+         22
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Son las seis menos cuarto.",
+       "fa": "یک ربع به شش است.",
+       "highlights": [
+        [
+         0,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La clase empieza a las nueve.",
+       "fa": "کلاس ساعت نُه شروع می‌شود.",
+       "highlights": [
+        [
+         17,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Hoy es ocho de mayo.",
+       "fa": "امروز هشتم مه است.",
+       "highlights": [
+        [
+         7,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Mi cumpleaños es el doce de julio.",
+       "fa": "تولدم دوازدهم ژوئیه است.",
+       "highlights": [
+        [
+         17,
+         33
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Son la una y media.",
+     "right": "Es la una y media.",
+     "why": "چون ساعت `la una` مفرد است، حتی با اضافه کردن `y media` فعل `es` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "نام ماه‌ها و روزهای هفته معمولاً با حرف کوچک نوشته می‌شود. ماه‌ها به‌ترتیب این‌ها هستند: `enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre`. در اسپانیا برای روز اول ماه بیشتر `uno de mayo` می‌شنوید. `primero de mayo` هم درست است."
+      },
+      {
+       "kind": "li",
+       "text": "در برنامه‌های رسمی، ساعت ۲۴ساعته رایج است. مثلاً `18:40` را می‌توان `las dieciocho y cuarenta` و در گفت‌وگو `las siete menos veinte de la tarde` خواند."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronombres-de-sujeto",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Los pronombres de sujeto y su omisión",
+   "titleFa": "ضمیر فاعلی و حذف آن",
+   "aliasesEs": [
+    "Pronombres personales de sujeto",
+    "Sujeto omitido"
+   ],
+   "aliasesFa": [
+    "ضمیر فاعل",
+    "فاعل حذف‌شده"
+   ],
+   "related": [
+    "vosotros-y-ustedes",
+    "presente-regular",
+    "verbo-ser"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ضمیر فاعلی (`pronombre de sujeto`) نشان می‌دهد چه کسی کار را انجام می‌دهد یا جمله دربارهٔ چه کسی است. وقتی شخص از شکل فعل یا جمله‌های قبل معلوم است، معمولاً ضمیر را نمی‌گوییم. در فارسی هم می‌گوییم «می‌روم»، بی‌آنکه لازم باشد «من» را بگوییم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای اشاره به خودتان `yo`، برای خطاب خودمانی به یک نفر `tú` و برای خطاب محترمانه به او `usted` به کار می‌رود. `él` و `ella` یعنی «او». برای چند نفر، شکل‌هایی مثل `nosotros`، `vosotras` و `ellas` داریم."
+      },
+      {
+       "kind": "li",
+       "text": "وقتی دو نفر یا دو گروه را مقایسه می‌کنید، آوردن ضمیر روشن می‌کند دربارهٔ کدام حرف می‌زنید. با ضمیر می‌توانید موضوع جمله را هم عوض کنید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "yo · tú · él / ella / usted",
+      "nosotros/as · vosotros/as · ellos / ellas / ustedes",
+      "Yo vivo aquí. → Vivo aquí."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در جمع، برای گروهی که همهٔ افرادش زن یا دخترند، از `nosotras`، `vosotras` و `ellas` استفاده می‌کنیم. برای گروه مردان یا گروه مختلط، شکل‌های `nosotros`، `vosotros` و `ellos` رایج‌اند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Vivo en Toledo.",
+       "fa": "در تولدو زندگی می‌کنم.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Trabajas aquí?",
+       "fa": "اینجا کار می‌کنی؟",
+       "highlights": [
+        [
+         1,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Yo estudio y ella trabaja.",
+       "fa": "من درس می‌خوانم و او کار می‌کند.",
+       "highlights": [
+        [
+         0,
+         2
+        ],
+        [
+         13,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Nosotras somos hermanas.",
+       "fa": "ما خواهر هستیم.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Vosotros jugáis al tenis?",
+       "fa": "شما تنیس بازی می‌کنید؟",
+       "highlights": [
+        [
+         1,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Ellos viven en Bilbao.",
+       "fa": "آن‌ها در بیلبائو زندگی می‌کنند.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo vives en Toledo.",
+     "right": "Yo vivo en Toledo.",
+     "why": "اگر `yo` را می‌آورید، فعل باید اول‌شخص مفرد باشد. `vives` برای `tú` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در جملهٔ خبریِ `Habla español` ممکن است فاعل «او» یا «شما»ی محترمانه باشد. اگر معلوم نیست، مثلاً بگویید `Ella habla español`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vosotros-y-ustedes",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Las formas de tratamiento tú, usted, vosotros y ustedes",
+   "titleFa": "خطاب خودمانی و محترمانه",
+   "aliasesEs": [
+    "Formas de tratamiento",
+    "Tú, usted, vosotros y ustedes"
+   ],
+   "aliasesFa": [
+    "تو و شما",
+    "خطاب مفرد و جمع"
+   ],
+   "related": [
+    "pronombres-de-sujeto",
+    "presente-regular",
+    "voseo-y-espanol-de-america"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "شکل خطاب (`forma de tratamiento`) به تعداد مخاطبان و رابطهٔ شما با آن‌ها بستگی دارد. در بیشتر مناطق اسپانیا، برای خطاب خودمانی `tú` و `vosotros` و برای خطاب محترمانه `usted` و `ustedes` به کار می‌روند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با یک دوست معمولاً `tú` و با چند دوست `vosotros` می‌گوییم. اگر مخاطبان همه زن یا دخترند، شکل خودمانی جمع `vosotras` است."
+      },
+      {
+       "kind": "li",
+       "text": "برای خطاب به یک نفر با `usted`، فعل را مثل `él` یا `ella` صرف کنید. در کاربرد معیار با `ustedes`، همان شکلی را به کار ببرید که با `ellos` یا `ellas` می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "tú hablas / usted habla",
+      "vosotros habláis / ustedes hablan"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فارسی «شما» هم برای چند نفر و هم برای خطاب محترمانه به یک نفر به کار می‌رود. در اسپانیایی تعداد مخاطبان و شکل فعل را جدا در نظر بگیرید. ضمیر را هم می‌توان حذف کرد."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Leo, ¿tienes mi lápiz?",
+       "fa": "لئو، مدادم پیش توست؟",
+       "highlights": [
+        [
+         6,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Señora Vega, ¿tiene usted cita?",
+       "fa": "خانم بگا، وقت ملاقات دارید؟",
+       "highlights": [
+        [
+         14,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Chicos, ¿queréis agua?",
+       "fa": "بچه‌ها، آب می‌خواهید؟",
+       "highlights": [
+        [
+         9,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "¿Vosotras sois de Gijón?",
+       "fa": "شما اهل خیخونید؟",
+       "highlights": [
+        [
+         1,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Señores, ¿de dónde son ustedes?",
+       "fa": "آقایان، اهل کجا هستید؟",
+       "highlights": [
+        [
+         19,
+         30
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Tú estudias aquí?",
+       "fa": "تو اینجا درس می‌خوانی؟",
+       "highlights": [
+        [
+         1,
+         3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "¿Usted tienen cita?",
+     "right": "¿Usted tiene cita?",
+     "why": "برای یک مخاطب با `usted`، فعل سوم‌شخص مفرد است. شکل `tienen` با `ustedes` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بیشتر کشورهای آمریکای لاتین و در جزایر قناری، `ustedes` خطاب جمع معمول است، چه صمیمی چه محترمانه. در بخش‌هایی از اندلس هم `ustedes` برای خطاب صمیمی رایج است."
+      },
+      {
+       "kind": "li",
+       "text": "این‌که در برخورد اول `tú` بگویند یا `usted`، به موقعیت، رابطه و رسم محل بستگی دارد. اگر طرف مقابل به شما `tú` می‌گوید، در بسیاری از موقعیت‌ها می‌توانید شما هم همان را به کار ببرید."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbo-ser",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El verbo ser",
+   "titleFa": "بودن برای معرفی",
+   "aliasesEs": [
+    "Presente de ser",
+    "Identidad y origen"
+   ],
+   "aliasesFa": [
+    "صرف فعل بودن",
+    "معرفی با فعل بودن"
+   ],
+   "related": [
+    "verbo-estar",
+    "ser-y-estar",
+    "pronombres-de-sujeto"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "فعل «بودن» (`ser`) برای گفتن هویت، شغل، اهل کجا بودن و جنسِ یک چیز به کار می‌رود. صرف آن در زمان حال را جداگانه یاد بگیرید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای معرفی می‌توانید بگویید `Soy Sara`. برای گفتن اهل کجا بودن، `ser de` را با نام شهر یا کشور به کار ببرید."
+      },
+      {
+       "kind": "li",
+       "text": "برای گفتن جنس یا مالکیت هم `ser de` می‌آید. معنیِ «از»، «ساخته‌شده از» یا «مالِ» را از ادامهٔ جمله می‌فهمیم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "yo soy · tú eres · él / ella / usted es",
+      "nosotros somos · vosotros sois · ellos / ustedes son",
+      "ser de + lugar / material / persona"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "برای گفتن شغل به شکل ساده، معمولاً حرف تعریف نمی‌آید، مثل `Soy médico`. اگر شغل را با صفت یا توضیح مشخص کنید، ممکن است حرف تعریف بیاید، مثل `Es una buena médica`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Yo soy Ana.",
+       "fa": "من آنا هستم.",
+       "highlights": [
+        [
+         3,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Eres de Málaga?",
+       "fa": "اهل مالاگا هستی؟",
+       "highlights": [
+        [
+         1,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Mi madre es enfermera.",
+       "fa": "مادرم پرستار است.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Somos estudiantes de español.",
+       "fa": "ما زبان اسپانیایی می‌آموزیم.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Sois amigos de Lucas?",
+       "fa": "شما دوستان لوکاس هستید؟",
+       "highlights": [
+        [
+         1,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Las tazas son de barro.",
+       "fa": "فنجان‌ها سفالی‌اند.",
+       "highlights": [
+        [
+         10,
+         16
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Yo es profesora.",
+     "right": "Yo soy profesora.",
+     "why": "با `yo` شکل `soy` می‌آید. برای `él`، `ella` یا `usted` از `es` استفاده می‌کنیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای گفتن محل یک رویداد هم `ser` می‌آید، مثل `La fiesta es en mi casa`. برای محل یک شخص یا یک چیز معمولاً `estar` می‌آید."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbo-estar",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El verbo estar",
+   "titleFa": "بودن برای مکان و حالت",
+   "aliasesEs": [
+    "Presente de estar",
+    "Ubicación y estado"
+   ],
+   "aliasesFa": [
+    "صرف فعل مکان و حالت",
+    "گفتن مکان و حال"
+   ],
+   "related": [
+    "verbo-ser",
+    "ser-y-estar",
+    "hay-y-estar"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای گفتن جای یک شخص یا چیز، یا برای توصیف حال و وضعیتش، معمولاً از فعل «بودن» (`estar`) استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای مکان می‌توانید بعد از فعل عبارتی مثل `en casa` یا `cerca de aquí` بیاورید."
+      },
+      {
+       "kind": "li",
+       "text": "برای حال و وضعیت می‌توانید صفتی مثل `cansado` بیاورید. صفت با فاعل هماهنگ می‌شود، مثل `Eva está cansada` و `Eva y Luis están cansados`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "yo estoy · tú estás · él / ella / usted está",
+      "nosotros estamos · vosotros estáis · ellos / ustedes están",
+      "estar + lugar / adjetivo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "برای پرسیدن حال یک دوست بگویید `¿Cómo estás?` و برای پرسیدن جایش بگویید `¿Dónde estás?`. شکل فعل در هر دو یکی است. واژهٔ پرسشی مشخص می‌کند چه چیزی می‌خواهید بدانید."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Estoy en la cocina.",
+       "fa": "در آشپزخانه‌ام.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Estás bien, Raúl?",
+       "fa": "رائول، حالت خوب است؟",
+       "highlights": [
+        [
+         1,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "La farmacia está al lado del banco.",
+       "fa": "داروخانه کنار بانک است.",
+       "highlights": [
+        [
+         12,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Estamos contentas.",
+       "fa": "خوشحالیم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Estáis en el parque?",
+       "fa": "در پارک هستید؟",
+       "highlights": [
+        [
+         1,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Los niños están cansados.",
+       "fa": "بچه‌ها خسته‌اند.",
+       "highlights": [
+        [
+         10,
+         15
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "¿Vosotros están cerca?",
+     "right": "¿Vosotros estáis cerca?",
+     "why": "با `vosotros` باید `estáis` بگویید. `están` برای سوم‌شخص جمع یا `ustedes` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "محل می‌تواند ثابت باشد و باز هم با `estar` بیاید، مثل `Granada está en Andalucía`. برای محل یک رویداد معمولاً از `ser` استفاده می‌کنیم."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ser-y-estar",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "Los usos básicos de ser y estar",
+   "titleFa": "تفاوت دو فعل «بودن»",
+   "aliasesEs": [
+    "Ser frente a estar",
+    "Identidad, lugar y estado"
+   ],
+   "aliasesFa": [
+    "فرق دو فعل بودن",
+    "هویت و حالت"
+   ],
+   "related": [
+    "verbo-ser",
+    "verbo-estar",
+    "hay-y-estar",
+    "concordancia-del-adjetivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در فارسی «است» هم در «اهل مادرید است» می‌آید و هم در «در مادرید است». در اسپانیایی، برای معرفی و توصیف ویژگی معمولاً `ser` و برای مکان و بیان حالت معمولاً `estar` به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای هویت، خاستگاه یا ویژگی‌ای که با آن چیزی را توصیف می‌کنید، از `ser` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای جای یک شخص یا چیز و برای وضعیتش در یک موقعیت مشخص، از `estar` استفاده کنید. برای محل برگزاری رویداد، معمولاً `ser` می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "ser de Madrid / estar en Madrid",
+      "ser tranquilo / estar tranquilo",
+      "La clase es en el aula dos."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "گاهی یک صفت با هر دو فعل می‌آید و معنا فرق می‌کند. `Es listo` یعنی «باهوش است» و `Está listo` یعنی «آماده است»."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Víctor es de Madrid.",
+       "fa": "بیکتور اهل مادرید است.",
+       "highlights": [
+        [
+         7,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Hoy Víctor está en Madrid.",
+       "fa": "بیکتور امروز در مادرید است.",
+       "highlights": [
+        [
+         11,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Este barrio es tranquilo.",
+       "fa": "این محله آرام است.",
+       "highlights": [
+        [
+         12,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Hoy el barrio está tranquilo.",
+       "fa": "محله امروز آرام است.",
+       "highlights": [
+        [
+         14,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "El concierto es en el teatro.",
+       "fa": "کنسرت در سالن تئاتر برگزار می‌شود.",
+       "highlights": [
+        [
+         13,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Las entradas están en mi mochila.",
+       "fa": "بلیت‌ها در کوله‌پشتی‌ام هستند.",
+       "highlights": [
+        [
+         13,
+         21
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Mi hermana está de Granada. Es su ciudad natal.",
+     "right": "Mi hermana es de Granada. Es su ciudad natal.",
+     "why": "اینجا `de Granada` می‌گوید خواهرم اهل کجاست. برای بیان خاستگاه می‌گوییم `es de Granada`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "«همیشگی یا موقتی» معیار مطمئنی نیست. شغل می‌تواند عوض شود، ولی می‌گوییم `Es camarera`. جای یک شهر هم معمولاً تغییر نمی‌کند، ولی می‌گوییم `Jaén está en Andalucía`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genero-del-sustantivo",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El género del sustantivo",
+   "titleFa": "جنس دستوری اسم",
+   "aliasesEs": [
+    "Género gramatical",
+    "Masculino y femenino"
+   ],
+   "aliasesFa": [
+    "اسم مذکر و مؤنث",
+    "جنسیت اسم"
+   ],
+   "related": [
+    "articulos",
+    "plural-del-sustantivo",
+    "concordancia-del-adjetivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "اسم (`sustantivo`) در اسپانیایی جنس دستوری (`género gramatical`) دارد و مذکر (`masculino`) یا مؤنث (`femenino`) است. در فارسی این تفاوت دستوری را نداریم. بهتر است هر اسم اسپانیایی را همراه حرف تعریفش یاد بگیرید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بسیاری از اسم‌های پایان‌یافته به `-o` مذکر و بسیاری از اسم‌های پایان‌یافته به `-a` مؤنث‌اند. استثناهای رایج شامل `la mano`، `el día` و `el mapa` است."
+      },
+      {
+       "kind": "li",
+       "text": "در اسم‌های افراد، گاهی شکل اسم عوض می‌شود، مثل `el alumno / la alumna`. گاهی خود اسم ثابت است و حرف تعریف فرق می‌کند، مثل `el estudiante / la estudiante`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "el libro / la revista",
+      "el vecino / la vecina",
+      "el artista / la artista"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانِ `-ción` یا `-dad` اغلب نشانهٔ مؤنث بودن است، مثل `la estación` و `la ciudad`. در اسم‌هایی که به `-e` ختم می‌شوند، از پایان واژه به‌تنهایی نمی‌شود جنس را فهمید: `el coche`، `la noche`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El libro es nuevo.",
+       "fa": "کتاب نو است.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "La revista es interesante.",
+       "fa": "مجله جالب است.",
+       "highlights": [
+        [
+         0,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "La mano está fría.",
+       "fa": "دست سرد است.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "El mapa está en la pared.",
+       "fa": "نقشه روی دیوار است.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "La profesora es de Ávila.",
+       "fa": "معلم اهل آبیلاست.",
+       "highlights": [
+        [
+         0,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "El estudiante vive cerca.",
+       "fa": "دانش‌آموز نزدیک اینجا زندگی می‌کند.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La mano derecho está fría.",
+     "right": "La mano derecha está fría.",
+     "why": "با اینکه `mano` به `-o` ختم می‌شود، مؤنث است و باید `derecha` بگوییم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بلافاصله پیش از بیشترِ اسم‌های مؤنث مفردی که با صدای «آ»ی تکیه‌دار شروع می‌شوند، `el` می‌آید، مثل `el agua fría`. مؤنث بودن اسم را در `fría` و در جمعِ `las aguas` می‌بینید."
+      },
+      {
+       "kind": "li",
+       "text": "در بعضی اسم‌ها معنی عوض می‌شود، مثل `el capital` به معنی «سرمایه» و `la capital` به معنی «پایتخت»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plural-del-sustantivo",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "El plural del sustantivo",
+   "titleFa": "جمع اسم",
+   "aliasesEs": [
+    "Plural de los nombres",
+    "Formación del plural"
+   ],
+   "aliasesFa": [
+    "جمع بستن اسم",
+    "مفرد و جمع"
+   ],
+   "related": [
+    "genero-del-sustantivo",
+    "articulos",
+    "acento-y-tilde"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای ساختن جمعِ اسم (`plural del sustantivo`)، معمولاً `-s` یا `-es` اضافه می‌کنیم. حرف تعریف هم به شکل جمع می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بیشترِ اسم‌هایی که به حرف صدادار ختم می‌شوند، `-s` می‌گیرند. اسم‌هایی که به `l, r, n, d, j` ختم می‌شوند، معمولاً `-es` می‌گیرند."
+      },
+      {
+       "kind": "li",
+       "text": "اگر اسم به `z` ختم شود، معمولاً در جمع `z` به `c` تبدیل می‌شود و بعد `-es` می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "libro → libros",
+      "reloj → relojes",
+      "lápiz → lápices",
+      "lunes → lunes"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "بعد از جمع بستن، قواعد تکیه را دوباره بررسی کنید. مثلاً در `camión → camiones` تکیه روی همان بخشِ واژه می‌ماند، ولی در شکل جمع علامت لازم نیست."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hay dos libros en la mesa.",
+       "fa": "دو کتاب روی میز است.",
+       "highlights": [
+        [
+         13,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Los relojes son caros.",
+       "fa": "ساعت‌ها گران‌اند.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Necesito tres lápices.",
+       "fa": "سه مداد لازم دارم.",
+       "highlights": [
+        [
+         18,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Los lunes tengo clase.",
+       "fa": "دوشنبه‌ها کلاس دارم.",
+       "highlights": [
+        [
+         4,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Aquí hay dos camiones.",
+       "fa": "اینجا دو کامیون هست.",
+       "highlights": [
+        [
+         19,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Las canciones son cortas.",
+       "fa": "ترانه‌ها کوتاه‌اند.",
+       "highlights": [
+        [
+         11,
+         13
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Tengo dos lápizes.",
+     "right": "Tengo dos lápices.",
+     "why": "در جمعِ `lápiz` پیش از `-es` به جای `z` حرف `c` می‌نویسیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اسم‌های چندهجایی مثل `lunes` و `crisis`، که به `s` ختم می‌شوند و تکیه‌شان روی هجای آخر نیست، در جمع تغییر نمی‌کنند. در مقابل، `mes` به `meses` تبدیل می‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "برخی واژه‌های وام‌گرفته، مثل `robot → robots`، با همخوان آخر هم `-s` می‌گیرند. برای بعضی واژه‌های پایان‌یافته به `í` یا `ú` تکیه‌دار بیش از یک جمع درست است، مثل `bambús` و `bambúes`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "articulos",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "Los artículos determinados e indeterminados",
+   "titleFa": "حرف تعریف",
+   "aliasesEs": [
+    "Artículos definidos e indefinidos",
+    "El, la, un y una"
+   ],
+   "aliasesFa": [
+    "حرف تعریف",
+    "اسم معیّن و نامعیّن"
+   ],
+   "related": [
+    "genero-del-sustantivo",
+    "plural-del-sustantivo",
+    "contracciones-al-del"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "با حرف تعریف معیّن (`artículo determinado`)، شنونده می‌تواند بفهمد کدام شخص یا چیز را می‌گوییم. حرف تعریف نامعیّن (`artículo indeterminado`) اغلب برای معرفی یک نفر یا یک چیز به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "حرف تعریف با جنس و شمارِ اسم هماهنگ می‌شود. شکل‌های معیّن `el, la, los, las` و شکل‌های نامعیّن `un, una, unos, unas` هستند."
+      },
+      {
+       "kind": "li",
+       "text": "وقتی چیزی را برای اولین بار معرفی می‌کنید، معمولاً از شکل نامعیّن استفاده می‌کنید. بعد که معلوم است همان چیز را می‌گویید، شکل معیّن می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "el libro / la mesa / los libros / las mesas",
+      "un libro / una mesa / unos libros / unas mesas"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فارسی برای معرفی یک چیز گاهی «یک» یا «ـی» می‌آوریم. نشانهٔ «را» در فارسی برای مفعول است. در اسپانیایی حرف تعریف معیّن کنار اسم می‌آید، چه اسم فاعل باشد چه مفعول."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Hay un gato en el jardín. El gato es blanco.",
+       "fa": "گربه‌ای در باغ است. آن گربه سفید است.",
+       "highlights": [
+        [
+         4,
+         6
+        ],
+        [
+         26,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Dónde está la salida?",
+       "fa": "خروجی کجاست؟",
+       "highlights": [
+        [
+         12,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Quiero una botella de agua.",
+       "fa": "یک بطری آب می‌خواهم.",
+       "highlights": [
+        [
+         7,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Los baños están arriba.",
+       "fa": "سرویس‌های بهداشتی طبقهٔ بالا هستند.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Compro unas manzanas.",
+       "fa": "چند سیب می‌خرم.",
+       "highlights": [
+        [
+         7,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Las ventanas están abiertas.",
+       "fa": "پنجره‌ها بازند.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La libros están aquí.",
+     "right": "Los libros están aquí.",
+     "why": "اسم `libros` مذکر و جمع است. حرف تعریف معیّنِ هماهنگ با آن `los` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بیان کلی هم گاهی حرف تعریف معیّن می‌آید، مثل `Me gusta el pan`. در بعضی کاربردها، مثلاً گفتن شغل به شکل ساده، حرف تعریف نمی‌آید: `Soy periodista`."
+      },
+      {
+       "kind": "li",
+       "text": "پیش از اسم مؤنث مفردی که با «آ»ی تکیه‌دار شروع می‌شود، معمولاً `el` یا `un` می‌آید، مثل `el águila` و `un águila`. شکل `una águila` هم درست است. در جمع می‌گوییم `las águilas` یا `unas águilas`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contracciones-al-del",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "Las contracciones al y del",
+   "titleFa": "ادغام حرف تعریف",
+   "aliasesEs": [
+    "Contracción de a y de con el",
+    "Al y del"
+   ],
+   "aliasesFa": [
+    "ترکیب حرف اضافه و حرف تعریف",
+    "شکل ادغام‌شده"
+   ],
+   "related": [
+    "articulos",
+    "preposiciones-de-lugar-y-tiempo",
+    "pronombres-de-sujeto"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "وقتی حرف اضافهٔ `a` یا `de` درست قبل از حرف تعریف `el` بیاید، در کاربرد عادی این دو کلمه یکی می‌شوند. به این شکل کوتاه‌شده ادغام (`contracción`) می‌گوییم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`a + el` به `al` تبدیل می‌شود. مثلاً برای رفتن به پارک می‌گوییم `al parque`."
+      },
+      {
+       "kind": "li",
+       "text": "`de + el` به `del` تبدیل می‌شود. می‌توانید آن را برای گفتن مبدأ یا برای وصل کردن دو اسم ببینید، مثل `del centro` یا `la puerta del hotel`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "a + el → al",
+      "de + el → del",
+      "a la · a los · a las / de la · de los · de las"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "فقط `el` با این دو حرف اضافه ادغام می‌شود. در `a la tienda` و `de los vecinos` کلمه‌ها جدا می‌مانند. ضمیر `él`، یعنی «او»، هم جدا می‌ماند و علامت تکیه‌اش را حفظ می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Voy al supermercado.",
+       "fa": "به سوپرمارکت می‌روم.",
+       "highlights": [
+        [
+         4,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "El autobús va al centro.",
+       "fa": "اتوبوس به مرکز شهر می‌رود.",
+       "highlights": [
+        [
+         14,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Vengo del trabajo.",
+       "fa": "از سر کار می‌آیم.",
+       "highlights": [
+        [
+         6,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "La puerta del baño está cerrada.",
+       "fa": "درِ حمام بسته است.",
+       "highlights": [
+        [
+         10,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Vamos a la playa.",
+       "fa": "به ساحل می‌رویم.",
+       "highlights": [
+        [
+         6,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "El nombre de la calle es corto.",
+       "fa": "اسم خیابان کوتاه است.",
+       "highlights": [
+        [
+         10,
+         15
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Vamos a el banco.",
+     "right": "Vamos al banco.",
+     "why": "در `el banco`، واژهٔ `el` حرف تعریف است. پس ترکیب `a + el` باید به شکل `al` نوشته شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر `El` جزئی از نام رسمی باشد، جدا می‌ماند، مثل `Voy a El Escorial` یا `un artículo de El País`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concordancia-del-adjetivo",
+   "group": "basics",
+   "level": "A1",
+   "titleEs": "La concordancia del adjetivo",
+   "titleFa": "هماهنگی صفت با اسم",
+   "aliasesEs": [
+    "Concordancia nominal",
+    "Género y número del adjetivo"
+   ],
+   "aliasesFa": [
+    "هماهنگی اسم و صفت",
+    "مفرد و جمع صفت"
+   ],
+   "related": [
+    "genero-del-sustantivo",
+    "plural-del-sustantivo",
+    "posicion-del-adjetivo",
+    "ser-y-estar"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "صفت (`adjetivo`) معمولاً از نظر جنس و شمار با اسمی که توصیف می‌کند هماهنگ می‌شود. به این هماهنگی تطابق (`concordancia`) می‌گوییم. در فارسی، در «کتابِ تازه» و «کتاب‌های تازه» صفت تغییر نمی‌کند، ولی در اسپانیایی تغییر می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بسیاری از صفت‌ها چهار شکل دارند، مثل `rojo, roja, rojos, rojas`. در صفتی مثل `grande` یا `azul`، شکل مذکر و مؤنث یکی است، اما برای جمع شکل دیگری داریم."
+      },
+      {
+       "kind": "li",
+       "text": "صفت کنار اسم یا بعد از فعل‌هایی مثل `ser` و `estar` می‌آید. در هر دو حالت، صفت را با اسمی که توصیف می‌کند هماهنگ کنید."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "libro nuevo / revista nueva",
+      "libros nuevos / revistas nuevas",
+      "coche azul / puerta azul / puertas azules"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "به آخرِ اسم نگاه نکنید و جنس دستوریِ خود اسم را در نظر بگیرید. مثلاً می‌گوییم `el mapa nuevo` و `la mano derecha`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "El bolso es negro.",
+       "fa": "کیف سیاه است.",
+       "highlights": [
+        [
+         12,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "Llevo una camiseta blanca.",
+       "fa": "یک تی‌شرت سفید پوشیده‌ام.",
+       "highlights": [
+        [
+         19,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Los platos están limpios.",
+       "fa": "بشقاب‌ها تمیزند.",
+       "highlights": [
+        [
+         17,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Las sillas son cómodas.",
+       "fa": "صندلی‌ها راحت‌اند.",
+       "highlights": [
+        [
+         15,
+         22
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Compramos dos mochilas grandes.",
+       "fa": "دو کوله‌پشتی بزرگ می‌خریم.",
+       "highlights": [
+        [
+         23,
+         30
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "Las paredes son azules.",
+       "fa": "دیوارها آبی‌اند.",
+       "highlights": [
+        [
+         16,
+         22
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Las gafas nuevo están aquí.",
+     "right": "Las gafas nuevas están aquí.",
+     "why": "اسم `gafas` مؤنث و جمع است. صفتِ `nuevo` باید به شکل `nuevas` بیاید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بعضی صفت‌هایی که به همخوان ختم می‌شوند شکل مؤنث جدا دارند، مثل `español / española` و `trabajador / trabajadora`. بعضی صفت‌های رنگ هم می‌توانند ثابت بمانند، مثل `camisas rosa`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posesivos",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Los posesivos átonos",
+   "titleFa": "صفت‌های ملکی",
+   "aliasesEs": [
+    "Posesivos antepuestos",
+    "Mi, tu, su, nuestro y vuestro"
+   ],
+   "aliasesFa": [
+    "مالکیت",
+    "صفت ملکی"
+   ],
+   "related": [
+    "pronombres-de-sujeto",
+    "concordancia-del-adjetivo",
+    "articulos"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "صفت ملکیِ بی‌تکیه (`posesivo átono`) پیش از اسم می‌آید و نشان می‌دهد آن چیز یا شخص به چه کسی مربوط است. مثلاً `mi libro` یعنی «کتابم» یا «کتابِ من»."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شکل‌های `mi, tu, su` برای اسم مفرد و `mis, tus, sus` برای اسم جمع‌اند. شمارِ اسم مهم است، نه شمارِ کسانی که چیزی به آن‌ها تعلق دارد."
+      },
+      {
+       "kind": "li",
+       "text": "با `nuestro` و `vuestro` هم شمار و هم جنس دستوریِ اسم را در نظر بگیرید، مثل `nuestro piso` و `nuestras llaves`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "mi / mis · tu / tus · su / sus",
+      "nuestro / nuestra / nuestros / nuestras",
+      "vuestro / vuestra / vuestros / vuestras"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "کنار شکل‌های ملکیِ پیش از اسم در کاربرد معمول حرف تعریف نمی‌آید. می‌گوییم `mi casa` و `nuestra casa`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Mi hermana vive en Lugo.",
+       "fa": "خواهرم در لوگو زندگی می‌کند.",
+       "highlights": [
+        [
+         0,
+         2
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Dónde están tus gafas?",
+       "fa": "عینکت کجاست؟",
+       "highlights": [
+        [
+         13,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Sara busca su abrigo.",
+       "fa": "سارا دنبال پالتویش می‌گردد.",
+       "highlights": [
+        [
+         11,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Nuestro perro es pequeño.",
+       "fa": "سگ ما کوچک است.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "Nuestras bicicletas están fuera.",
+       "fa": "دوچرخه‌هایمان بیرون‌اند.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Es esta vuestra mesa?",
+       "fa": "این میز شماست؟",
+       "highlights": [
+        [
+         9,
+         16
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Nuestra libros son nuevos.",
+     "right": "Nuestros libros son nuevos.",
+     "why": "شکل «مالِ ما» باید با `libros`، یعنی اسم مذکر و جمع، هماهنگ شود: `nuestros`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با `su` همیشه معلوم نیست منظور «مال او»، «مال آن‌ها» یا «مال شما»ست. اگر لازم است روشن کنید، مثلاً به جای `su mochila` بگویید `la mochila de Sara`."
+      },
+      {
+       "kind": "li",
+       "text": "برای اعضای بدن معمولاً از حرف تعریف استفاده می‌کنیم، مثل `Me lavo las manos`، یعنی «دست‌هایم را می‌شویم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "demostrativos",
+   "group": "pronouns",
+   "level": "A1",
+   "titleEs": "Los demostrativos",
+   "titleFa": "واژه‌های اشاره",
+   "aliasesEs": [
+    "Demostrativos de cercanía y distancia",
+    "Este, ese y aquel"
+   ],
+   "aliasesFa": [
+    "اسم اشاره",
+    "این و آن"
+   ],
+   "related": [
+    "articulos",
+    "concordancia-del-adjetivo",
+    "pronombres-de-sujeto"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "واژهٔ اشاره (`demostrativo`) مشخص می‌کند کدام چیز یا شخص را می‌گوییم. در اسپانیایی معمولاً سه درجهٔ فاصله داریم: `este` برای چیزی نزدیک به گوینده، `ese` برای چیزی دورتر یا نزدیک به مخاطب، و `aquel` برای چیزی دور از هر دو."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "پیش از اسم، واژهٔ اشاره با جنس و شمارِ اسم هماهنگ می‌شود، مثل `este libro`، `esa silla` و `aquellas casas`."
+      },
+      {
+       "kind": "li",
+       "text": "اگر اسم از صحبت معلوم باشد، می‌توان واژهٔ اشاره را به‌تنهایی آورد. از شکل‌های خنثیِ `esto, eso, aquello` برای چیزی که نمی‌شناسیم یا برای اشاره به یک ماجرا استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "este / esta / estos / estas",
+      "ese / esa / esos / esas",
+      "aquel / aquella / aquellos / aquellas",
+      "esto / eso / aquello"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شکل‌های خنثی جنس و جمع ندارند و بلافاصله پیش از اسم نمی‌آیند. اگر ندانیم چیزی که کنارمان است چیست، می‌پرسیم `¿Qué es esto?`. اگر بدانیم مداد است و بخواهیم به آن اشاره کنیم، می‌گوییم `este lápiz`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "es": "Este bolígrafo de aquí escribe bien.",
+       "fa": "این خودکار خوب می‌نویسد.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "es": "¿Cuánto cuesta esa chaqueta de ahí?",
+       "fa": "آن کاپشن چقدر قیمت دارد؟",
+       "highlights": [
+        [
+         15,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "es": "Aquellas montañas de allí tienen nieve.",
+       "fa": "آن کوه‌های دوردست برف دارند.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "es": "Estas naranjas de aquí son dulces.",
+       "fa": "این پرتقال‌ها شیرین‌اند.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "es": "¿Qué vaso quieres? Prefiero ese.",
+       "fa": "کدام لیوان را می‌خواهی؟ آن یکی را ترجیح می‌دهم.",
+       "highlights": [
+        [
+         28,
+         31
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "es": "¿Qué es esto?",
+       "fa": "این چیست؟",
+       "highlights": [
+        [
+         8,
+         12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "¿Cuánto cuesta esto libro?",
+     "right": "¿Cuánto cuesta este libro?",
+     "why": "پیش از اسم مذکر و مفردِ `libro` از `este` استفاده می‌کنیم. شکل خنثیِ `esto` پیش از اسم نمی‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای فهمیدنِ فاصله به موقعیت نگاه کنید. `ese` همیشه به معنیِ «کنار مخاطب» نیست. در تمرین‌های ساده، `aquí, ahí, allí` اغلب به‌ترتیب با `este, ese, aquel` همراه‌اند."
+      },
+      {
+       "kind": "li",
+       "text": "در نوشتار معمول، `este`، `ese` و `aquel` حتی وقتی اسم را حذف می‌کنیم، علامت تکیه نمی‌گیرند. در خوانش واقعاً مبهم، گذاشتن علامت روی شکل ضمیری اختیاری است. شکل‌های خنثی همیشه بدون علامت‌اند."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

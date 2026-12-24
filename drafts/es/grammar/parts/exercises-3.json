@@ -1,0 +1,935 @@
+{
+  "version": 1,
+  "exercises": {
+    "relativas-con-que": [
+      {
+        "id": "relativas-con-que.e1",
+        "type": "choice",
+        "prompt": "La silla ___ compré es azul.",
+        "options": [
+          "que",
+          "qué",
+          "quienes"
+        ],
+        "answer": 0,
+        "explanationFa": "`La silla` مرجعِ `que` است. در جملهٔ موصولی، `que` مفعولِ `compré` است."
+      },
+      {
+        "id": "relativas-con-que.e2",
+        "type": "choice",
+        "prompt": "Las personas que ___ en este edificio pagan el agua cada mes.",
+        "options": [
+          "vivo",
+          "viven",
+          "vive"
+        ],
+        "answer": 1,
+        "explanationFa": "`Que` جای `las personas` را گرفته است، پس فعل سوم‌شخص جمع می‌آید."
+      },
+      {
+        "id": "relativas-con-que.e3",
+        "type": "choice",
+        "prompt": "El documental que vosotros ___ ayer dura una hora.",
+        "options": [
+          "vieron",
+          "vi",
+          "visteis"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعلِ «دیدن» `vosotros` است، پس شکل درست `visteis` است."
+      },
+      {
+        "id": "relativas-con-que.e4",
+        "type": "choice",
+        "prompt": "Une las frases «Tengo una mochila» y «La mochila pesa mucho» para indicar qué tipo de mochila tienes.",
+        "options": [
+          "Tengo una mochila que pesa mucho.",
+          "Tengo una mochila quienes pesa mucho.",
+          "Tengo una mochila qué pesa mucho."
+        ],
+        "answer": 0,
+        "explanationFa": "`Que` به کوله‌پشتی برمی‌گردد و فاعلِ `pesa` است."
+      },
+      {
+        "id": "relativas-con-que.e5",
+        "type": "choice",
+        "prompt": "Elige la frase en la que el relativo «que» funciona como sujeto de «caduca».",
+        "options": [
+          "El bono que compró Marta caduca hoy.",
+          "El bono que caduca hoy es el mío.",
+          "Ya sé que el bono caduca hoy."
+        ],
+        "answer": 1,
+        "explanationFa": "در جملهٔ درست، `que` به `el bono` برمی‌گردد و فاعلِ `caduca` است. در جملهٔ مربوط به مارتا، `que` مفعولِ `compró` است. بعد از `sé`، `que` حرف ربط است."
+      }
+    ],
+    "pluscuamperfecto-de-indicativo": [
+      {
+        "id": "pluscuamperfecto-de-indicativo.e1",
+        "type": "choice",
+        "prompt": "Completa en pluscuamperfecto: Cuando llamó la jefa, vosotros ya ___ (enviar) los informes.",
+        "options": [
+          "habéis enviado",
+          "habían enviado",
+          "habíais enviado"
+        ],
+        "answer": 2,
+        "explanationFa": "در ماضی بعید، فعل کمکی برای `vosotros` به شکل `habíais` می‌آید."
+      },
+      {
+        "id": "pluscuamperfecto-de-indicativo.e2",
+        "type": "choice",
+        "prompt": "Completa en pluscuamperfecto: Yo no ___ (ver) aquella foto antes de la reunión.",
+        "options": [
+          "había visto",
+          "había veído",
+          "he visto"
+        ],
+        "answer": 0,
+        "explanationFa": "برای «من»، `había` می‌آید و اسم مفعولِ بی‌قاعدهٔ `ver`، `visto` است."
+      },
+      {
+        "id": "pluscuamperfecto-de-indicativo.e3",
+        "type": "choice",
+        "prompt": "Al entrar, vimos que los técnicos ya ___ (poner, en pluscuamperfecto) las sillas en fila.",
+        "options": [
+          "había puesto",
+          "habían puesto",
+          "habían puestas"
+        ],
+        "answer": 1,
+        "explanationFa": "فاعل جمع است و `habían` می‌گیرد. اسم مفعولِ `poner` به شکل ثابتِ `puesto` می‌آید."
+      },
+      {
+        "id": "pluscuamperfecto-de-indicativo.e4",
+        "type": "choice",
+        "prompt": "Lee: «Cuando salió el sol, la niebla ya se había levantado». ¿Qué ocurrió primero?",
+        "options": [
+          "Salió el sol.",
+          "Las dos cosas ocurrieron al mismo tiempo.",
+          "Se levantó la niebla."
+        ],
+        "answer": 2,
+        "explanationFa": "`Ya se había levantado` یعنی مه پیش از طلوع آفتاب از بین رفته بود."
+      },
+      {
+        "id": "pluscuamperfecto-de-indicativo.e5",
+        "type": "choice",
+        "prompt": "Completa en pluscuamperfecto: Hasta aquel día, tú nunca ___ (escribir) a Teresa.",
+        "options": [
+          "habías escrito",
+          "habías escribido",
+          "había escrito"
+        ],
+        "answer": 0,
+        "explanationFa": "برای `tú`، `habías` می‌آید و اسم مفعولِ `escribir`، `escrito` است."
+      }
+    ],
+    "futuro-simple": [
+      {
+        "id": "futuro-simple.e1",
+        "type": "choice",
+        "prompt": "Completa en futuro simple: El lunes nosotros ___ (visitar) el museo.",
+        "options": [
+          "visitáremos",
+          "visitaremos",
+          "visitarán"
+        ],
+        "answer": 1,
+        "explanationFa": "در آیندهٔ ساده، برای `nosotros` به مصدرِ `visitar` شناسهٔ `-emos` را اضافه می‌کنیم."
+      },
+      {
+        "id": "futuro-simple.e2",
+        "type": "choice",
+        "prompt": "¿Cuál es la forma de «hacer» en futuro simple para «yo»?",
+        "options": [
+          "hací",
+          "haceré",
+          "haré"
+        ],
+        "answer": 2,
+        "explanationFa": "بنِ آیندهٔ `hacer`، `har-` است و برای «من» شناسهٔ `-é` می‌گیرد."
+      },
+      {
+        "id": "futuro-simple.e3",
+        "type": "choice",
+        "prompt": "Completa en futuro simple: Vosotras ___ (poner) la mesa dentro de un rato.",
+        "options": [
+          "pondréis",
+          "ponéis",
+          "pondrán"
+        ],
+        "answer": 0,
+        "explanationFa": "در آیندهٔ ساده، بنِ `pondr-` با شناسهٔ `-éis` صرف می‌شود."
+      },
+      {
+        "id": "futuro-simple.e4",
+        "type": "choice",
+        "prompt": "Completa en futuro simple: ¿Tú ___ (venir) a la feria el mes que viene?",
+        "options": [
+          "vendrá",
+          "vendrás",
+          "venirás"
+        ],
+        "answer": 1,
+        "explanationFa": "آیندهٔ `venir` با `vendr-` ساخته می‌شود و شناسهٔ `tú`، `-ás` است."
+      },
+      {
+        "id": "futuro-simple.e5",
+        "type": "choice",
+        "prompt": "Completa en futuro simple: Las entradas ___ (costar) diez euros.",
+        "options": [
+          "costará",
+          "cuestarán",
+          "costarán"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل سوم‌شخص جمع است. در آینده، به مصدرِ `costar` شناسهٔ `-án` را اضافه می‌کنیم."
+      }
+    ],
+    "condicional-simple": [
+      {
+        "id": "condicional-simple.e1",
+        "type": "choice",
+        "prompt": "Completa la petición en condicional: ¿Tú me ___ (pasar) la jarra, por favor?",
+        "options": [
+          "pasarías",
+          "pasarás",
+          "pasaría"
+        ],
+        "answer": 0,
+        "explanationFa": "برای درخواست به صورت شرطی، با فاعلِ `tú` شناسهٔ `-ías` می‌آید."
+      },
+      {
+        "id": "condicional-simple.e2",
+        "type": "choice",
+        "prompt": "Completa en condicional: Yo en tu lugar ___ (hacer) una copia.",
+        "options": [
+          "hacía",
+          "haría",
+          "hacería"
+        ],
+        "answer": 1,
+        "explanationFa": "شرطیِ `hacer` از بنِ `har-` و شناسهٔ `-ía` ساخته می‌شود."
+      },
+      {
+        "id": "condicional-simple.e3",
+        "type": "choice",
+        "prompt": "Completa en condicional: Con otro autobús, vosotros ___ (llegar) antes.",
+        "options": [
+          "llegarían",
+          "llegaréis",
+          "llegaríais"
+        ],
+        "answer": 2,
+        "explanationFa": "نتیجهٔ فرضی را برای `vosotros` با شناسهٔ `-íais` می‌سازیم."
+      },
+      {
+        "id": "condicional-simple.e4",
+        "type": "choice",
+        "prompt": "Completa en condicional: Con más dinero, los vecinos ___ (poder) arreglar el patio.",
+        "options": [
+          "podrían",
+          "poderían",
+          "podríamos"
+        ],
+        "answer": 0,
+        "explanationFa": "بنِ `podr-` با شناسهٔ سوم‌شخص جمع، یعنی `-ían`، می‌آید."
+      },
+      {
+        "id": "condicional-simple.e5",
+        "type": "choice",
+        "prompt": "¿Cuál de estas peticiones usa el condicional simple?",
+        "options": [
+          "¿Me puedes dejar pasar?",
+          "¿Me dejarías pasar?",
+          "¿Me dejas pasar?"
+        ],
+        "answer": 1,
+        "explanationFa": "`Dejarías` شرطی ساده است. دو درخواست دیگر با شکل‌های زمان حال ساخته شده‌اند."
+      }
+    ],
+    "condicionales-reales": [
+      {
+        "id": "condicionales-reales.e1",
+        "type": "choice",
+        "prompt": "Completa la condición real para mañana: Si ___ tarde, cenaremos sin vosotros.",
+        "options": [
+          "lleguéis",
+          "llegaréis",
+          "llegáis"
+        ],
+        "answer": 2,
+        "explanationFa": "در بخش شرطِ واقعی، فعل در حال اخباری می‌آید. در این جمله شکلِ `vosotros`، `llegáis` است."
+      },
+      {
+        "id": "condicionales-reales.e2",
+        "type": "choice",
+        "prompt": "Completa con un imperativo para «tú»: Si ves humo, ___ al 112.",
+        "options": [
+          "llama",
+          "llamad",
+          "llamarás"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از شرط می‌توان دستور داد. امر برای خطاب به یک نفر در اینجا `llama` است."
+      },
+      {
+        "id": "condicionales-reales.e3",
+        "type": "choice",
+        "prompt": "¿En qué frase «si» introduce una condición?",
+        "options": [
+          "No sé si tienes prisa.",
+          "Si tienes prisa, coge un taxi.",
+          "Pregúntale si tiene prisa."
+        ],
+        "answer": 1,
+        "explanationFa": "فقط در جملهٔ درست، تاکسی گرفتن به داشتن عجله وابسته است. در دو جملهٔ دیگر، `si` سؤال غیرمستقیم می‌سازد."
+      },
+      {
+        "id": "condicionales-reales.e4",
+        "type": "choice",
+        "prompt": "Completa la condición real: Te llevaré el paquete si ___ por tu barrio mañana.",
+        "options": [
+          "pase",
+          "pasaré",
+          "paso"
+        ],
+        "answer": 2,
+        "explanationFa": "با اینکه گذشتن از محله فرداست، فعلِ بخش شرط در این الگو حالِ اخباری است."
+      },
+      {
+        "id": "condicionales-reales.e5",
+        "type": "choice",
+        "prompt": "Completa la consecuencia con futuro simple: Si todo va bien, nosotros ___ (firmar) el viernes.",
+        "options": [
+          "firmaremos",
+          "firmamos",
+          "firmarán"
+        ],
+        "answer": 0,
+        "explanationFa": "در بخش نتیجه، آینده برای `nosotros` با `-emos` ساخته می‌شود."
+      }
+    ],
+    "probabilidad-con-futuro-y-condicional": [
+      {
+        "id": "probabilidad-con-futuro-y-condicional.e1",
+        "type": "choice",
+        "prompt": "¿En qué frase el futuro expresa una conjetura sobre el presente?",
+        "options": [
+          "La clínica abrirá el próximo lunes.",
+          "No sé dónde está ahora mismo. Estará en su despacho.",
+          "Mañana estará de viaje."
+        ],
+        "answer": 1,
+        "explanationFa": "`Ahora mismo` روشن می‌کند که گوینده دربارهٔ جای شخص در همین لحظه حدس می‌زند."
+      },
+      {
+        "id": "probabilidad-con-futuro-y-condicional.e2",
+        "type": "choice",
+        "prompt": "Completa con el condicional de probabilidad: Cuando la conociste, Alicia ___ unos veinte años.",
+        "options": [
+          "tendrá",
+          "tiene",
+          "tendría"
+        ],
+        "answer": 2,
+        "explanationFa": "سن آلیسیا در زمان آشنایی تقریبی است. با `tendría`، دربارهٔ وضعیتِ آن موقع حدس می‌زنیم."
+      },
+      {
+        "id": "probabilidad-con-futuro-y-condicional.e3",
+        "type": "choice",
+        "prompt": "Elige el futuro de probabilidad: No los vemos, pero tus gatos ___ ahora mismo debajo de la cama.",
+        "options": [
+          "dormirán",
+          "dormían",
+          "dormirían"
+        ],
+        "answer": 0,
+        "explanationFa": "`Dormirán` آیندهٔ ساده است و `ahora mismo` نشان می‌دهد اینجا حدس دربارهٔ حال است."
+      },
+      {
+        "id": "probabilidad-con-futuro-y-condicional.e4",
+        "type": "choice",
+        "prompt": "¿En qué frase se calcula una cantidad para un momento pasado que se menciona expresamente?",
+        "options": [
+          "Habría más personas si hiciera sol.",
+          "Habría unas treinta personas en el andén cuando salí.",
+          "Habrá unas treinta personas aquí ahora."
+        ],
+        "answer": 1,
+        "explanationFa": "عبارت `cuando salí` گذشته را مشخص می‌کند و `habría` تعداد تقریبیِ افراد را می‌رساند."
+      },
+      {
+        "id": "probabilidad-con-futuro-y-condicional.e5",
+        "type": "choice",
+        "prompt": "Completa con el futuro de probabilidad de «ser»: No veo bien el reloj. ___ ahora las diez, más o menos.",
+        "options": [
+          "Fueron",
+          "Serías",
+          "Serán"
+        ],
+        "answer": 2,
+        "explanationFa": "برای ساعت ده، فعل جمع می‌آید. `Serán` با `ahora` حدس دربارهٔ ساعت فعلی را می‌رساند."
+      }
+    ],
+    "perifrases-con-infinitivo": [
+      {
+        "id": "perifrases-con-infinitivo.e1",
+        "type": "choice",
+        "prompt": "Completa con «dejar de»: Desde que cambió de turno, Marta dejó ___ trabajar los sábados.",
+        "options": [
+          "de",
+          "a",
+          "por"
+        ],
+        "answer": 0,
+        "explanationFa": "ساخت توقف یا ترکِ کار با `dejar de` و مصدر ساخته می‌شود."
+      },
+      {
+        "id": "perifrases-con-infinitivo.e2",
+        "type": "choice",
+        "prompt": "La luz se apagó, se encendió durante un minuto y se apagó otra vez. ¿Qué frase expresa que se apagó del todo una segunda vez?",
+        "options": [
+          "Dejó de apagarse.",
+          "Volvió a apagarse.",
+          "Empezó a apagarse."
+        ],
+        "answer": 1,
+        "explanationFa": "`Volvió a apagarse` می‌گوید خاموش شدن دوباره اتفاق افتاد."
+      },
+      {
+        "id": "perifrases-con-infinitivo.e3",
+        "type": "choice",
+        "prompt": "Completa la perífrasis de inicio: A las ocho los músicos empezaron ___ tocar.",
+        "options": [
+          "de",
+          "con",
+          "a"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `empezar` برای گفتنِ شروع یک کار، `a` و مصدر می‌آید."
+      },
+      {
+        "id": "perifrases-con-infinitivo.e4",
+        "type": "choice",
+        "prompt": "¿Cuál dice que ahora ya no fuma?",
+        "options": [
+          "Ha dejado de fumar.",
+          "Ha empezado a fumar.",
+          "Ha vuelto a fumar."
+        ],
+        "answer": 0,
+        "explanationFa": "`Dejar de fumar` یعنی سیگار کشیدن را کنار گذاشتن."
+      },
+      {
+        "id": "perifrases-con-infinitivo.e5",
+        "type": "choice",
+        "prompt": "Completa con la forma exigida por «volver a»: Después del descanso, volvimos a ___ (correr).",
+        "options": [
+          "corriendo",
+          "correr",
+          "corrimos"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل اول، `volvimos`، صرف شده است. بعد از `a`، مصدرِ `correr` می‌آید."
+      }
+    ],
+    "perifrases-con-gerundio": [
+      {
+        "id": "perifrases-con-gerundio.e1",
+        "type": "choice",
+        "prompt": "Completa la perífrasis de duración: Llevo media hora ___ (esperar) el autobús.",
+        "options": [
+          "esperar",
+          "espero",
+          "esperando"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `llevo` و عبارتِ مدت، `esperando` نشان می‌دهد انتظار همچنان ادامه دارد."
+      },
+      {
+        "id": "perifrases-con-gerundio.e2",
+        "type": "choice",
+        "prompt": "Han pasado dos horas desde que empezasteis a hablar y aún no habéis terminado. ¿Cómo se expresa la duración con «llevar»?",
+        "options": [
+          "Lleváis dos horas hablando.",
+          "Llevan dos horas hablando.",
+          "Lleváis dos horas habláis."
+        ],
+        "answer": 0,
+        "explanationFa": "در خطاب به `vosotros` از `lleváis` استفاده می‌کنیم و فعل دوم به صورت `hablando` می‌آید."
+      },
+      {
+        "id": "perifrases-con-gerundio.e3",
+        "type": "choice",
+        "prompt": "Completa con el gerundio: A pesar del calor, los obreros siguen ___ (construir) el muro.",
+        "options": [
+          "construir",
+          "construyendo",
+          "construidos"
+        ],
+        "answer": 1,
+        "explanationFa": "برای نشان دادن ادامهٔ ساختن، بعد از `siguen` صورت استمراریِ `construyendo` می‌آید."
+      },
+      {
+        "id": "perifrases-con-gerundio.e4",
+        "type": "choice",
+        "prompt": "¿Qué frase indica que Ana todavía prepara la cena?",
+        "options": [
+          "Ana ha dejado de preparar la cena.",
+          "Ana ya ha preparado la cena.",
+          "Ana sigue preparando la cena."
+        ],
+        "answer": 2,
+        "explanationFa": "`Sigue preparando` یعنی آماده کردن شام هنوز در جریان است."
+      },
+      {
+        "id": "perifrases-con-gerundio.e5",
+        "type": "choice",
+        "prompt": "Completa con «llevar» en imperfecto: Cuando entró el profesor, nosotros ya ___ diez minutos trabajando.",
+        "options": [
+          "llevábamos",
+          "llevamos",
+          "llevabais"
+        ],
+        "answer": 0,
+        "explanationFa": "مدت را تا لحظهٔ ورود معلم می‌سنجیم. شکل گذشتهٔ ناتمام برای `nosotros`، `llevábamos` است."
+      }
+    ],
+    "presente-de-subjuntivo-regular": [
+      {
+        "id": "presente-de-subjuntivo-regular.e1",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Ojalá vosotros ___ (aprobar) el examen.",
+        "options": [
+          "aprobáis",
+          "aprobéis",
+          "aprueben"
+        ],
+        "answer": 1,
+        "explanationFa": "در `vosotros`، بنِ `aprob-` می‌ماند و شناسهٔ التزامیِ گروهِ `-ar`، `-éis`، به آن اضافه می‌شود."
+      },
+      {
+        "id": "presente-de-subjuntivo-regular.e2",
+        "type": "choice",
+        "prompt": "Espero que tú ___ (beber) suficiente agua durante la carrera.",
+        "options": [
+          "beba",
+          "bebes",
+          "bebas"
+        ],
+        "answer": 2,
+        "explanationFa": "پس از `espero que`، برای `tú` و فعلِ گروهِ `-er`، شناسهٔ التزامیِ `-as` می‌آید."
+      },
+      {
+        "id": "presente-de-subjuntivo-regular.e3",
+        "type": "choice",
+        "prompt": "Es necesario que nosotros ___ (cumplir) las normas del centro.",
+        "options": [
+          "cumplamos",
+          "cumplimos",
+          "cumpláis"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از بیان ضرورت، برای `nosotros` در گروهِ `-ir` شکل `cumplamos` می‌آید."
+      },
+      {
+        "id": "presente-de-subjuntivo-regular.e4",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Laura prefiere que yo ___ (llamar) al médico.",
+        "options": [
+          "llames",
+          "llame",
+          "llamo"
+        ],
+        "answer": 1,
+        "explanationFa": "فاعل `yo` است و گروهِ `-ar` در این شخص شناسهٔ `-e` می‌گیرد."
+      },
+      {
+        "id": "presente-de-subjuntivo-regular.e5",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Ojalá las tiendas ___ (abrir) pronto.",
+        "options": [
+          "abren",
+          "abra",
+          "abran"
+        ],
+        "answer": 2,
+        "explanationFa": "با `ojalá` در این جمله التزامی می‌آید. فاعل جمع است و `abrir` شناسهٔ `-an` می‌گیرد."
+      }
+    ],
+    "presente-de-subjuntivo-irregular": [
+      {
+        "id": "presente-de-subjuntivo-irregular.e1",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Es posible que vosotros ___ (dormir) en el albergue.",
+        "options": [
+          "durmáis",
+          "dormís",
+          "duermáis"
+        ],
+        "answer": 0,
+        "explanationFa": "در `dormir`، صورتِ التزامیِ `vosotros` با بنِ `durm-` و شناسهٔ `-áis` ساخته می‌شود."
+      },
+      {
+        "id": "presente-de-subjuntivo-irregular.e2",
+        "type": "choice",
+        "prompt": "Dudo que mis amigos ___ (saber) la respuesta.",
+        "options": [
+          "saben",
+          "sepan",
+          "sepa"
+        ],
+        "answer": 1,
+        "explanationFa": "بعد از بیان تردید، حال التزامی می‌آید. صورتِ جمعِ `saber`، `sepan` است."
+      },
+      {
+        "id": "presente-de-subjuntivo-irregular.e3",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: La directora quiere que tú ___ (hacer) el cartel.",
+        "options": [
+          "haza",
+          "haces",
+          "hagas"
+        ],
+        "answer": 2,
+        "explanationFa": "در اخباریِ «من» می‌گوییم `hago`. بنِ `hag-` در التزامی با شناسهٔ `-as` به `hagas` می‌رسد."
+      },
+      {
+        "id": "presente-de-subjuntivo-irregular.e4",
+        "type": "choice",
+        "prompt": "Es importante que nosotros ___ (pedir) permiso.",
+        "options": [
+          "pidamos",
+          "pedimos",
+          "pedamos"
+        ],
+        "answer": 0,
+        "explanationFa": "در التزامیِ `pedir`، «ما» هم تغییر واکه دارد و `pidamos` می‌شود."
+      },
+      {
+        "id": "presente-de-subjuntivo-irregular.e5",
+        "type": "choice",
+        "prompt": "Ojalá vosotras ___ (ir) con el equipo mañana.",
+        "options": [
+          "vayan",
+          "vayáis",
+          "vais"
+        ],
+        "answer": 1,
+        "explanationFa": "`Ir` در حال التزامی بنِ `vay-` دارد و با `vosotras` شناسهٔ `-áis` می‌گیرد."
+      }
+    ],
+    "imperativo-negativo": [
+      {
+        "id": "imperativo-negativo.e1",
+        "type": "choice",
+        "prompt": "Pon «cierra la puerta» en imperativo negativo para «tú».",
+        "options": [
+          "No cierra la puerta.",
+          "No cerréis la puerta.",
+          "No cierres la puerta."
+        ],
+        "answer": 2,
+        "explanationFa": "برای دستور منفیِ `tú`، شکل التزامیِ `cierres` را بعد از `no` می‌آوریم."
+      },
+      {
+        "id": "imperativo-negativo.e2",
+        "type": "choice",
+        "prompt": "Da la orden negativa a dos amigos, usando «vosotros» y el pronombre «os»: No ___ todavía.",
+        "options": [
+          "os marchéis",
+          "se marchen",
+          "marchaos"
+        ],
+        "answer": 0,
+        "explanationFa": "برای `vosotros`، ضمیرِ `os` بعد از `no` و پیش از `marchéis` می‌آید."
+      },
+      {
+        "id": "imperativo-negativo.e3",
+        "type": "choice",
+        "prompt": "Convierte «dámelo» en una orden negativa para «tú».",
+        "options": [
+          "No me lo da.",
+          "No me lo des.",
+          "No desmelo."
+        ],
+        "answer": 1,
+        "explanationFa": "در دستور منفی، `me lo` پیش از فعل می‌آید و شکل التزامیِ `dar` برای `tú`، `des` است."
+      },
+      {
+        "id": "imperativo-negativo.e4",
+        "type": "choice",
+        "prompt": "Completa la orden negativa para «tú»: No ___ (poner) los vasos ahí.",
+        "options": [
+          "pongáis",
+          "pon",
+          "pongas"
+        ],
+        "answer": 2,
+        "explanationFa": "حال التزامیِ `poner` برای `tú`، `pongas` است."
+      },
+      {
+        "id": "imperativo-negativo.e5",
+        "type": "choice",
+        "prompt": "Sustituye «el secreto» por «lo» sin cambiar el destinatario: «No contéis el secreto».",
+        "options": [
+          "No lo contéis.",
+          "No contéislo.",
+          "No lo cuentes."
+        ],
+        "answer": 0,
+        "explanationFa": "مخاطب همچنان `vosotros` است. در جملهٔ منفی، `lo` پیش از `contéis` می‌آید."
+      }
+    ],
+    "subjuntivo-de-deseo": [
+      {
+        "id": "subjuntivo-de-deseo.e1",
+        "type": "choice",
+        "prompt": "Quiero que tú ___ (venir) al ensayo de mañana.",
+        "options": [
+          "venga",
+          "vengas",
+          "vienes"
+        ],
+        "answer": 1,
+        "explanationFa": "گوینده می‌خواهد مخاطب بیاید. پس بعد از `quiero que`، برای `tú` شکلِ `vengas` درست است."
+      },
+      {
+        "id": "subjuntivo-de-deseo.e2",
+        "type": "choice",
+        "prompt": "La bibliotecaria nos pide que nosotros ___ (apagar) el móvil.",
+        "options": [
+          "apagamos",
+          "apaguéis",
+          "apaguemos"
+        ],
+        "answer": 2,
+        "explanationFa": "درخواست با `pide que` می‌آید و فاعلِ جملهٔ دوم «ما»ست. در `apaguemos`، تغییر املا صدای «گ» را نگه می‌دارد."
+      },
+      {
+        "id": "subjuntivo-de-deseo.e3",
+        "type": "choice",
+        "prompt": "Elige la frase en la que quien habla quiere recoger personalmente el paquete.",
+        "options": [
+          "Quiero recoger el paquete.",
+          "Quiero que Eva recoja el paquete.",
+          "Quiero que tú recojas el paquete."
+        ],
+        "answer": 0,
+        "explanationFa": "مصدرِ `recoger` بعد از `quiero` یعنی خودِ گوینده می‌خواهد بسته را بگیرد."
+      },
+      {
+        "id": "subjuntivo-de-deseo.e4",
+        "type": "choice",
+        "prompt": "El entrenador os recomienda que vosotras ___ (descansar) hoy.",
+        "options": [
+          "descansáis",
+          "descanséis",
+          "descansen"
+        ],
+        "answer": 1,
+        "explanationFa": "توصیه دربارهٔ کارِ مخاطبان است. برای `vosotras`، شکل التزامیِ `descanséis` می‌آید."
+      },
+      {
+        "id": "subjuntivo-de-deseo.e5",
+        "type": "choice",
+        "prompt": "La encargada permite que los clientes ___ (entrar) con su perro.",
+        "options": [
+          "entre",
+          "entran",
+          "entren"
+        ],
+        "answer": 2,
+        "explanationFa": "پس از `permite que`، فعل التزامی می‌آید. چون فاعل `los clientes` است، شکل جمعِ `entren` درست است."
+      }
+    ],
+    "subjuntivo-de-duda": [
+      {
+        "id": "subjuntivo-de-duda.e1",
+        "type": "choice",
+        "prompt": "Puede que vosotros ___ (perder) el último autobús si salís tan tarde.",
+        "options": [
+          "perdáis",
+          "perdéis",
+          "pierdan"
+        ],
+        "answer": 0,
+        "explanationFa": "بعد از `puede que`، حال التزامی می‌آید. شکل آن برای `vosotros`، `perdáis` است."
+      },
+      {
+        "id": "subjuntivo-de-duda.e2",
+        "type": "choice",
+        "prompt": "Completa con el presente de subjuntivo: No creo que el café ___ (estar) frío.",
+        "options": [
+          "estés",
+          "esté",
+          "está"
+        ],
+        "answer": 1,
+        "explanationFa": "گوینده سرد بودن قهوه را تأیید نمی‌کند. برای `el café` صورتِ سوم‌شخصِ `esté` می‌آید."
+      },
+      {
+        "id": "subjuntivo-de-duda.e3",
+        "type": "choice",
+        "prompt": "Es posible que las dos entradas ___ (costar) lo mismo.",
+        "options": [
+          "cuestan",
+          "cueste",
+          "cuesten"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `es posible que`، فاعل جمع با `cuesten` می‌آید. واکهٔ بن هم از `o` به `ue` تغییر می‌کند."
+      },
+      {
+        "id": "subjuntivo-de-duda.e4",
+        "type": "choice",
+        "prompt": "Elige la frase que expresa duda con el verbo «dudar».",
+        "options": [
+          "Dudo que ese tren pare aquí.",
+          "Creo que ese tren para aquí.",
+          "Sé que ese tren para aquí."
+        ],
+        "answer": 0,
+        "explanationFa": "گوینده در جملهٔ درست دربارهٔ توقف قطار تردید دارد و بعد از `dudo que`، `pare` را می‌آورد."
+      },
+      {
+        "id": "subjuntivo-de-duda.e5",
+        "type": "choice",
+        "prompt": "Completa con el presente de subjuntivo: No me parece que tú ___ (tener) razón.",
+        "options": [
+          "tienes",
+          "tengas",
+          "tenga"
+        ],
+        "answer": 1,
+        "explanationFa": "با `no me parece que` و فاعلِ `tú`، شکلِ التزامیِ `tengas` به کار می‌رود."
+      }
+    ],
+    "subjuntivo-de-emocion": [
+      {
+        "id": "subjuntivo-de-emocion.e1",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Me alegra que tú ___ (estar) mejor.",
+        "options": [
+          "esté",
+          "estás",
+          "estés"
+        ],
+        "answer": 2,
+        "explanationFa": "بعد از `me alegra que`، فعلی که علتِ خوشحالی را می‌گوید در وجه التزامی می‌آید. برای `tú`، `estés` را به کار می‌بریم."
+      },
+      {
+        "id": "subjuntivo-de-emocion.e2",
+        "type": "choice",
+        "prompt": "Completa con el presente de subjuntivo: Me sorprende que los niños ___ (conocer) esa canción.",
+        "options": [
+          "conozcan",
+          "conocen",
+          "conozca"
+        ],
+        "answer": 0,
+        "explanationFa": "برای واکنشِ تعجب، `conozcan` می‌آید. بنِ `conozc-` با شناسهٔ جمعِ `-an` صرف شده است."
+      },
+      {
+        "id": "subjuntivo-de-emocion.e3",
+        "type": "choice",
+        "prompt": "Completa la frase con «alegrarse»: Nos alegramos ___ podáis venir.",
+        "options": [
+          "con que",
+          "de que",
+          "a que"
+        ],
+        "answer": 1,
+        "explanationFa": "فعلِ `alegrarse` با حرف اضافهٔ `de` می‌آید. پس قبل از `podáis`، `de que` می‌گذاریم."
+      },
+      {
+        "id": "subjuntivo-de-emocion.e4",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Me molesta que tú ___ (dejar) la luz encendida cada noche.",
+        "options": [
+          "dejas",
+          "deje",
+          "dejes"
+        ],
+        "answer": 2,
+        "explanationFa": "گوینده به یک عادت واکنش نشان می‌دهد. بعد از `me molesta que` و با `tú`، `dejes` می‌آید."
+      },
+      {
+        "id": "subjuntivo-de-emocion.e5",
+        "type": "choice",
+        "prompt": "Elige la frase que expresa tristeza por el cierre de la biblioteca.",
+        "options": [
+          "Me da pena que cierre la biblioteca.",
+          "Sé que la biblioteca cierra.",
+          "Dudo que cierre la biblioteca."
+        ],
+        "answer": 0,
+        "explanationFa": "عبارتِ `me da pena` احساس ناراحتی را می‌رساند و بعد از آن، `cierre` التزامی است."
+      }
+    ],
+    "subjuntivo-con-impersonales": [
+      {
+        "id": "subjuntivo-con-impersonales.e1",
+        "type": "choice",
+        "prompt": "Es necesario que vosotros ___ (traer) el carné.",
+        "options": [
+          "traéis",
+          "traigáis",
+          "traigan"
+        ],
+        "answer": 1,
+        "explanationFa": "پس از بیان ضرورت با `es necesario que`، صورتِ التزامیِ `vosotros` از `traer`، `traigáis` است."
+      },
+      {
+        "id": "subjuntivo-con-impersonales.e2",
+        "type": "choice",
+        "prompt": "Elige la recomendación general que utiliza un infinitivo.",
+        "options": [
+          "Es cierto que bebéis agua durante la ruta.",
+          "Conviene que bebáis agua durante la ruta.",
+          "Conviene beber agua durante la ruta."
+        ],
+        "answer": 2,
+        "explanationFa": "در جملهٔ درست `beber` مصدر است و توصیه به صورت کلی بیان شده است."
+      },
+      {
+        "id": "subjuntivo-con-impersonales.e3",
+        "type": "choice",
+        "prompt": "Hace falta que nosotros ___ (firmar) antes de las seis.",
+        "options": [
+          "firmemos",
+          "firmamos",
+          "firméis"
+        ],
+        "answer": 0,
+        "explanationFa": "پس از `hace falta que`، برای `nosotros`، فعلِ گروه `-ar` شناسهٔ `-emos` می‌گیرد."
+      },
+      {
+        "id": "subjuntivo-con-impersonales.e4",
+        "type": "choice",
+        "prompt": "¿Qué frase presenta como un hecho la apertura de la tienda a las nueve?",
+        "options": [
+          "Es posible que la tienda abra a las nueve.",
+          "Es cierto que la tienda abre a las nueve.",
+          "Es mejor que la tienda abra a las nueve."
+        ],
+        "answer": 1,
+        "explanationFa": "با `es cierto que`، ساعت باز شدن را به عنوان واقعیت اعلام می‌کنیم و `abre` اخباری است."
+      },
+      {
+        "id": "subjuntivo-con-impersonales.e5",
+        "type": "choice",
+        "prompt": "Completa en presente de subjuntivo: Es una pena que tus amigos no ___ (poder) venir hoy.",
+        "options": [
+          "pueden",
+          "pueda",
+          "puedan"
+        ],
+        "answer": 2,
+        "explanationFa": "گوینده از وضع موجود ابراز تأسف می‌کند. بعد از `es una pena que`، شکل التزامیِ سوم‌شخص جمع، `puedan`، می‌آید."
+      }
+    ]
+  }
+}
