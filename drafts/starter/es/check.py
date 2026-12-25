@@ -54,7 +54,7 @@ def check_reading(stories, deck):
         paragraphs = story["body"].split("\n\n")
         require(len(paragraphs) > 1 and all(p.strip() and "\n" not in p for p in paragraphs),
                 f"{story['key']}: separate paragraphs with blank lines")
-    require(all(re.fullmatch(r"[^:\n]+: .+", line) for line in stories[1]["body"].splitlines()),
+    require(all(re.fullmatch(r"[^:\n]+: .+", line) for line in stories[1]["body"].split("\n\n")),
             "expected one Name: line per dialogue turn")
 
     require(len(deck) == 20, "expected twenty deck items")

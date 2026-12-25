@@ -159,7 +159,7 @@ def check_readings(stories, deck, prompts, lessons):
         check_text(story["title"], key)
         body = story["body"]
         if index == 1:
-            lines = body.split("\n")
+            lines = body.split("\n\n")
             require(all(re.fullmatch(r"[^:\n]+: \S.*", line) for line in lines), key, "expected named dialogue turns")
             body = " ".join(line.split(": ", 1)[1] for line in lines)
         else:
