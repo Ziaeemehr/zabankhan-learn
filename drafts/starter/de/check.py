@@ -36,7 +36,7 @@ def fields(obj, names, where):
 
 def check_text(obj, where):
     if isinstance(obj, str):
-        require(bool(obj.strip()), where, "empty text")
+        require(bool(obj.strip()) or where.endswith(".l"), where, "empty text")
     elif isinstance(obj, dict):
         for key, value in obj.items():
             check_text(value, f"{where}.{key}")
@@ -193,7 +193,7 @@ def check_readings(stories, deck, prompts, lessons):
         entries.add(headword)
         if headword in reading_words:
             overlap.add(headword)
-        require(card["l"] == ("01" if i < 10 else "02"), word, "incorrect deck level")
+        require(card["l"] == "", word, "incorrect deck level")
     require(len(overlap) >= 6, "deck", f"only {len(overlap)} headwords appear in the readings")
     fields(prompts, "stories deck lessons", "image-prompts")
     for section, keys in (("stories", set(story_images)), ("deck", {c["w"] for c in deck}), ("lessons", lessons)):

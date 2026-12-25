@@ -65,7 +65,7 @@ def check_reading(stories, deck):
     for i, item in enumerate(deck):
         check_fields(item, {"w", "m", "s", "l", "st"}, "deck item")
         check_fields(item["st"], {"fa"}, item["w"])
-        require(item["l"] == ("01" if i < 10 else "02"), f"{item['w']}: wrong deck level")
+        require(item["l"] == "", f"{item['w']}: wrong deck level")
         meanings = item["m"].split("\n")
         require(len(meanings) == 2 and meanings[0].strip() and re.search(r"[آ-ی]", meanings[1]),
                 f"{item['w']}: expected meanings in English and Persian")
