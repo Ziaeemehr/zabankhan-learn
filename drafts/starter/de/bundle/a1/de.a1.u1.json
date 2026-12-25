@@ -1,0 +1,660 @@
+{
+  "lessons": [
+    {
+      "id": "de.a1.greeting",
+      "targetLanguage": "de",
+      "titleFr": "Hallo, ich bin Anna!",
+      "objectiveFr": "Begrüße jemanden, frage nach dem Namen und stell dich vor.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Anna",
+          "french": "Hallo! Bist du auch im Deutschkurs?",
+          "persian": "سلام! تو هم در کلاس آلمانی هستی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Jonas",
+          "french": "Ja. Heute ist mein erster Tag hier.",
+          "persian": "بله. امروز اولین روزم در اینجاست."
+        },
+        {
+          "id": "t3",
+          "speaker": "Anna",
+          "french": "Ich bin Anna. Wie heißt du?",
+          "persian": "من آنا هستم. اسمت چیست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Jonas",
+          "french": "Ich heiße Jonas. Freut mich!",
+          "persian": "اسمم یوناس است. خوشوقتم!"
+        },
+        {
+          "id": "t5",
+          "speaker": "Anna",
+          "french": "Freut mich auch! Woher kommst du?",
+          "persian": "من هم از آشنایی با تو خوشحالم! اهل کجایی؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Jonas",
+          "french": "Ich komme aus Bremen. Und du?",
+          "persian": "من اهل برمن هستم. تو چطور؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Anna",
+          "french": "Ich komme aus Bonn.",
+          "persian": "من اهل بن هستم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Jonas",
+          "french": "Ah, schön! Komm, der Kurs fängt an.",
+          "persian": "چه خوب! بیا، کلاس دارد شروع می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Hallo!",
+          "persian": "سلام!"
+        },
+        {
+          "french": "der Deutschkurs",
+          "persian": "کلاس زبان آلمانی"
+        },
+        {
+          "french": "heißen",
+          "persian": "نام داشتن"
+        },
+        {
+          "french": "Freut mich!",
+          "persian": "از آشنایی با شما خوشحالم!"
+        },
+        {
+          "french": "Woher?",
+          "persian": "از کجا؟"
+        }
+      ],
+      "usageNoteFa": "آنا و یوناس هم‌کلاسی‌اند و همدیگر را با du خطاب می‌کنند. در موقعیت رسمی می‌توانید از پرسش Woher kommen Sie? استفاده کنید.",
+      "questions": [
+        {
+          "id": "de.a1.greeting.q1",
+          "exercise": {
+            "id": "de.a1.greeting.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نوع کلاس"
+            },
+            "stimulus": "Anna: Hallo! Bist du auch im Deutschkurs?\nJonas: Ja. Heute ist mein erster Tag hier.",
+            "prompt": {
+              "fr": "In welchem Kurs sind Anna und Jonas?",
+              "fa": "آنا و یوناس در چه کلاسی هستند؟"
+            },
+            "options": {
+              "a": "Im Deutschkurs",
+              "b": "Im Englischkurs",
+              "c": "Im Kochkurs"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Bist du auch im Deutschkurs?",
+            "feedback": {
+              "fa": "آنا دربارهٔ کلاس آلمانی می‌پرسد و یوناس جواب مثبت می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "آنا می‌گوید Deutschkurs، یعنی کلاس آلمانی.",
+              "c": "آنا از کلاس آشپزی حرف نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q2",
+          "exercise": {
+            "id": "de.a1.greeting.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه یوناس تازه‌وارد است"
+            },
+            "stimulus": "Jonas: Ja. Heute ist mein erster Tag hier.",
+            "prompt": {
+              "fr": "Ist Jonas heute zum ersten Mal hier?",
+              "fa": "آیا یوناس امروز برای اولین بار به این کلاس آمده است؟"
+            },
+            "options": {
+              "a": "Nein, er ist schon lange hier.",
+              "b": "Ja, heute ist sein erster Tag."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Heute ist mein erster Tag hier.",
+            "feedback": {
+              "fa": "یوناس می‌گوید امروز اولین روزش در کلاس است."
+            },
+            "distractorFeedback": {
+              "a": "یوناس می‌گوید امروز اولین روزش است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q3",
+          "exercise": {
+            "id": "de.a1.greeting.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نام گوینده"
+            },
+            "stimulus": "Anna: Ich bin Anna. Wie heißt du?\nJonas: Ich heiße Jonas. Freut mich!",
+            "prompt": {
+              "fr": "Wie heißt der Mann?",
+              "fa": "اسم مرد چیست؟"
+            },
+            "options": {
+              "a": "Paul",
+              "b": "Ben",
+              "c": "Jonas"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Ich heiße Jonas.",
+            "feedback": {
+              "fa": "مرد خودش را یوناس معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "او می‌گوید اسمش یوناس است.",
+              "b": "نامی که می‌گوید یوناس است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q4",
+          "exercise": {
+            "id": "de.a1.greeting.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه یوناس اهل کجاست"
+            },
+            "stimulus": "Anna: Freut mich auch! Woher kommst du?\nJonas: Ich komme aus Bremen. Und du?",
+            "prompt": {
+              "fr": "Woher kommt Jonas?",
+              "fa": "یوناس اهل کجاست؟"
+            },
+            "options": {
+              "a": "Aus Bremen",
+              "b": "Aus Bonn",
+              "c": "Aus Köln"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Ich komme aus Bremen.",
+            "feedback": {
+              "fa": "یوناس می‌گوید اهل برمن است."
+            },
+            "distractorFeedback": {
+              "b": "بن شهری است که آنا در ادامه نام می‌برد.",
+              "c": "یوناس می‌گوید اهل برمن است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q5",
+          "exercise": {
+            "id": "de.a1.greeting.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص شهر آنا"
+            },
+            "stimulus": "Jonas: Ich komme aus Bremen. Und du?\nAnna: Ich komme aus Bonn.",
+            "prompt": {
+              "fr": "Woher kommt Anna?",
+              "fa": "آنا اهل کجاست؟"
+            },
+            "options": {
+              "a": "Aus Köln",
+              "b": "Aus Bonn",
+              "c": "Aus Bremen"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Ich komme aus Bonn.",
+            "feedback": {
+              "fa": "آنا می‌گوید اهل بن است."
+            },
+            "distractorFeedback": {
+              "a": "آنا بن را نام می‌برد.",
+              "c": "یوناس است که از برمن می‌آید."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q6",
+          "reorder": {
+            "id": "de.a1.greeting.q6",
+            "sentence": "Ich komme aus Bonn.",
+            "tokens": [
+              "Bonn.",
+              "komme",
+              "Ich",
+              "aus"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.greeting.webp",
+      "grammarNoteIds": [
+        "du-sie",
+        "w-fragen"
+      ],
+      "unitId": "de.a1.u1",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای خطاب دوستانه از du و برای خطاب رسمی از Sie استفاده می‌کنید. شکل فعل هم تغییر می‌کند. در دو نمونهٔ زیر به kommst و kommen دقت کنید.",
+          "examplesFr": [
+            "Woher kommst du?",
+            "Woher kommen Sie?"
+          ],
+          "noteId": "du-sie"
+        },
+        {
+          "tipFa": "برای پرسیدن نام کسی از Wie استفاده می‌کنید. برای پرسیدن اینکه اهل کجاست، از Woher استفاده می‌کنید. در هر دو پرسش، فعل بلافاصله بعد از واژهٔ پرسشی می‌آید.",
+          "examplesFr": [
+            "Wie heißt du?",
+            "Woher kommst du?"
+          ],
+          "noteId": "w-fragen"
+        }
+      ],
+      "resourceTags": [
+        "greetings",
+        "introductions"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann jemanden begrüßen und meinen Namen sagen.",
+          "Ich kann sagen, woher ich komme."
+        ],
+        "goals": [
+          "greet_someone",
+          "give_your_name",
+          "say_where_you_are_from"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Sag Hallo. Nenne deinen Namen und deine Stadt. Frag die andere Person, woher sie kommt.",
+          "promptFa": "سلام کنید، نام و شهرتان را بگویید و از طرف مقابل بپرسید اهل کجاست.",
+          "sampleAnswer": "Hallo! Ich heiße Anna. Ich komme aus Bonn. Woher kommst du?",
+          "checklistFr": [
+            "Sag Hallo.",
+            "Nenne deinen Namen und deine Stadt.",
+            "Frag die andere Person, woher sie kommt."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Wer kommt aus Bonn?",
+          "options": {
+            "a": "Anna",
+            "b": "Jonas"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "de.a1.cafe",
+      "targetLanguage": "de",
+      "titleFr": "Ein Kaffee und ein Stück Kuchen",
+      "objectiveFr": "Bestell etwas im Café und frag, was es kostet.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Martin",
+          "french": "Guten Tag! Was darf es sein?",
+          "persian": "سلام! چه چیزی میل دارید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Clara",
+          "french": "Ich hätte gern einen Kaffee.",
+          "persian": "یک قهوه می‌خواهم، لطفاً."
+        },
+        {
+          "id": "t3",
+          "speaker": "Martin",
+          "french": "Mit Milch oder schwarz?",
+          "persian": "با شیر یا بدون شیر؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Clara",
+          "french": "Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+          "persian": "با شیر، لطفاً. یک تکه کیک سیب هم می‌خواهم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Martin",
+          "french": "Gerne. Zum Mitnehmen?",
+          "persian": "حتماً. بیرون‌بر می‌خواهید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Clara",
+          "french": "Nein, ich bleibe hier. Was macht das zusammen?",
+          "persian": "نه، همین‌جا می‌مانم. روی هم چقدر می‌شود؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Martin",
+          "french": "Das macht sechs Euro.",
+          "persian": "می‌شود شش یورو."
+        },
+        {
+          "id": "t8",
+          "speaker": "Clara",
+          "french": "Hier sind sechs Euro. Danke!",
+          "persian": "بفرمایید، شش یورو. ممنون!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "der Kaffee",
+          "persian": "قهوه"
+        },
+        {
+          "french": "die Milch",
+          "persian": "شیر"
+        },
+        {
+          "french": "schwarz",
+          "persian": "بدون شیر (برای قهوه)"
+        },
+        {
+          "french": "der Apfelkuchen",
+          "persian": "کیک سیب"
+        },
+        {
+          "french": "zum Mitnehmen",
+          "persian": "بیرون‌بر"
+        }
+      ],
+      "usageNoteFa": "برای سفارش مؤدبانه در کافه می‌توانید بگویید Ich hätte gern و بعد نام چیزی را که می‌خواهید بگویید.",
+      "questions": [
+        {
+          "id": "de.a1.cafe.q1",
+          "exercise": {
+            "id": "de.a1.cafe.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نوشیدنی سفارش‌داده‌شده"
+            },
+            "stimulus": "Clara: Ich hätte gern einen Kaffee.",
+            "prompt": {
+              "fr": "Was bestellt Clara zu trinken?",
+              "fa": "کلارا چه نوشیدنی‌ای سفارش می‌دهد؟"
+            },
+            "options": {
+              "a": "Einen Tee",
+              "b": "Einen Kaffee",
+              "c": "Ein Glas Wasser"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Ich hätte gern einen Kaffee.",
+            "feedback": {
+              "fa": "کلارا یک قهوه سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا قهوه می‌خواهد.",
+              "c": "کلارا آب سفارش نمی‌دهد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q2",
+          "exercise": {
+            "id": "de.a1.cafe.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه مشتری قهوه را با شیر می‌خواهد"
+            },
+            "stimulus": "Martin: Mit Milch oder schwarz?\nClara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+            "prompt": {
+              "fr": "Wie möchte Clara ihren Kaffee?",
+              "fa": "کلارا قهوه‌اش را چطور می‌خواهد؟"
+            },
+            "options": {
+              "a": "Schwarz",
+              "b": "Mit Milch"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Mit Milch, bitte.",
+            "feedback": {
+              "fa": "کلارا قهوه‌اش را با شیر می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "Schwarz یعنی بدون شیر. کلارا می‌گوید Mit Milch."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q3",
+          "exercise": {
+            "id": "de.a1.cafe.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص خوراکی سفارش‌داده‌شده"
+            },
+            "stimulus": "Clara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+            "prompt": {
+              "fr": "Was möchte Clara zum Kaffee?",
+              "fa": "کلارا همراه قهوه چه می‌خواهد؟"
+            },
+            "options": {
+              "a": "Ein Käsebrot",
+              "b": "Einen Keks",
+              "c": "Ein Stück Apfelkuchen"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Und ein Stück Apfelkuchen, bitte.",
+            "feedback": {
+              "fa": "کلارا یک تکه کیک سیب می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا نان و پنیر سفارش نمی‌دهد.",
+              "b": "کلارا می‌گوید Apfelkuchen، یعنی کیک سیب."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q4",
+          "exercise": {
+            "id": "de.a1.cafe.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن انتخاب مشتری برای ماندن در کافه"
+            },
+            "stimulus": "Martin: Gerne. Zum Mitnehmen?\nClara: Nein, ich bleibe hier. Was macht das zusammen?",
+            "prompt": {
+              "fr": "Bleibt Clara im Café?",
+              "fa": "آیا کلارا در کافه می‌ماند؟"
+            },
+            "options": {
+              "a": "Ja, sie bleibt im Café.",
+              "b": "Nein, sie nimmt die Bestellung mit."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nein, ich bleibe hier.",
+            "feedback": {
+              "fa": "کلارا می‌گوید در کافه می‌ماند."
+            },
+            "distractorFeedback": {
+              "b": "کلارا به پیشنهاد سفارش بیرون‌بر جواب منفی می‌دهد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q5",
+          "exercise": {
+            "id": "de.a1.cafe.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن مبلغ سفارش"
+            },
+            "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.",
+            "prompt": {
+              "fr": "Was kostet alles zusammen?",
+              "fa": "قیمت کل سفارش چقدر است؟"
+            },
+            "options": {
+              "a": "Vier Euro",
+              "b": "Fünf Euro",
+              "c": "Sechs Euro"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Das macht sechs Euro.",
+            "feedback": {
+              "fa": "مارتین می‌گوید کل سفارش شش یورو می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "مارتین می‌گوید sechs، یعنی شش.",
+              "b": "مارتین می‌گوید سفارش شش یورو می‌شود."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q6",
+          "reorder": {
+            "id": "de.a1.cafe.q6",
+            "sentence": "Ich hätte gern einen Kaffee.",
+            "tokens": [
+              "Kaffee.",
+              "gern",
+              "Ich",
+              "einen",
+              "hätte"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.cafe.webp",
+      "grammarNoteIds": [
+        "akkusativ",
+        "unbestimmter-artikel"
+      ],
+      "unitId": "de.a1.u1",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای سفارش یک قهوه می‌گویید einen Kaffee. Kaffee اسم مذکر است و اینجا مفعول مستقیم است، پس ein به einen تبدیل می‌شود.",
+          "examplesFr": [
+            "Ich hätte gern einen Kaffee."
+          ],
+          "noteId": "akkusativ"
+        },
+        {
+          "tipFa": "Stück اسم خنثی است. برای گفتن «یک تکه کیک سیب» از ein Stück Apfelkuchen استفاده می‌کنید.",
+          "examplesFr": [
+            "Ein Stück Apfelkuchen, bitte."
+          ],
+          "noteId": "unbestimmter-artikel"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "cafe"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann im Café etwas bestellen.",
+          "Ich kann nach dem Preis fragen."
+        ],
+        "goals": [
+          "order_food_and_drink",
+          "ask_for_the_total"
+        ],
+        "reviewOf": [
+          "de.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Bestell einen Kaffee und ein Stück Kuchen. Frag nach dem Preis.",
+          "promptFa": "یک قهوه و یک تکه کیک سفارش دهید و قیمت کل سفارش را بپرسید.",
+          "sampleAnswer": "Guten Tag! Ich hätte gern einen Kaffee und ein Stück Apfelkuchen. Was macht das zusammen?",
+          "checklistFr": [
+            "Bestell ein Getränk.",
+            "Bestell ein Stück Kuchen.",
+            "Frag nach dem Preis."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Was kommt in den Kaffee?",
+          "options": {
+            "a": "Milch",
+            "b": "Zucker",
+            "c": "Wasser"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "lessons": [
+    {
+      "id": "es.a1.directions",
+      "targetLanguage": "es",
+      "titleFr": "¿Dónde está la biblioteca?",
+      "objectiveFr": "Pregunta por un lugar y sigue indicaciones sencillas.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Elena",
+          "french": "Perdona, ¿dónde está la biblioteca?",
+          "persian": "ببخشید، کتابخانه کجاست؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Javier",
+          "french": "Sigue todo recto hasta el semáforo.",
+          "persian": "مستقیم تا چراغ راهنمایی بروید."
+        },
+        {
+          "id": "t3",
+          "speaker": "Elena",
+          "french": "¿Y en el semáforo?",
+          "persian": "وقتی به چراغ رسیدم، چه کار کنم؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Javier",
+          "french": "Gira a la derecha. La biblioteca está al lado del banco.",
+          "persian": "به راست بپیچید. کتابخانه کنار بانک است."
+        },
+        {
+          "id": "t5",
+          "speaker": "Elena",
+          "french": "¿Está lejos?",
+          "persian": "دور است؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Javier",
+          "french": "No. Está a cinco minutos a pie.",
+          "persian": "نه. پیاده پنج دقیقه راه است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Elena",
+          "french": "Muchas gracias.",
+          "persian": "خیلی ممنون."
+        },
+        {
+          "id": "t8",
+          "speaker": "Javier",
+          "french": "De nada.",
+          "persian": "خواهش می‌کنم."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "la biblioteca",
+          "persian": "کتابخانه"
+        },
+        {
+          "french": "todo recto",
+          "persian": "مستقیم"
+        },
+        {
+          "french": "el semáforo",
+          "persian": "چراغ راهنمایی"
+        },
+        {
+          "french": "a la derecha",
+          "persian": "به سمت راست"
+        },
+        {
+          "french": "a pie",
+          "persian": "پیاده"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن آدرس می‌توانید با «Perdona» توجه طرف مقابل را جلب کنید. اگر با «usted» خطابش می‌کنید، بگویید «Perdone».",
+      "questions": [
+        {
+          "id": "es.a1.directions.q1",
+          "exercise": {
+            "id": "es.a1.directions.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "تشخیص مقصد النا"
+            },
+            "stimulus": "Elena: Perdona, ¿dónde está la biblioteca?",
+            "prompt": {
+              "fr": "¿Qué busca Elena?",
+              "fa": "النا دنبال چه جایی می‌گردد؟"
+            },
+            "options": {
+              "a": "Una farmacia",
+              "b": "Un hotel",
+              "c": "Una biblioteca"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Perdona, ¿dónde está la biblioteca?",
+            "feedback": {
+              "fa": "النا می‌پرسد کتابخانه کجاست."
+            },
+            "distractorFeedback": {
+              "a": "النا نام داروخانه را نمی‌آورد.",
+              "b": "النا دنبال کتابخانه می‌گردد."
+            }
+          }
+        },
+        {
+          "id": "es.a1.directions.q2",
+          "exercise": {
+            "id": "es.a1.directions.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "پیدا کردن نشانهٔ مسیر"
+            },
+            "stimulus": "Javier: Sigue todo recto hasta el semáforo.",
+            "prompt": {
+              "fr": "¿Hasta dónde tiene que seguir recto Elena?",
+              "fa": "النا تا کجا باید مستقیم برود؟"
+            },
+            "options": {
+              "a": "Hasta el semáforo",
+              "b": "Hasta el parque",
+              "c": "Hasta la plaza"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Sigue todo recto hasta el semáforo.",
+            "feedback": {
+              "fa": "خاویر می‌گوید تا چراغ راهنمایی مستقیم برود."
+            },
+            "distractorFeedback": {
+              "b": "خاویر می‌گوید تا چراغ راهنمایی ادامه بدهد.",
+              "c": "نشانه‌ای که خاویر می‌دهد چراغ راهنمایی است."
+            }
+          }
+        },
+        {
+          "id": "es.a1.directions.q3",
+          "exercise": {
+            "id": "es.a1.directions.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "تشخیص محل کتابخانه"
+            },
+            "stimulus": "Elena: ¿Y en el semáforo?\nJavier: Gira a la derecha. La biblioteca está al lado del banco.",
+            "prompt": {
+              "fr": "¿Qué hay al lado de la biblioteca?",
+              "fa": "کنار کتابخانه چه جایی است؟"
+            },
+            "options": {
+              "a": "Una panadería",
+              "b": "Un banco",
+              "c": "Un colegio"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Gira a la derecha. La biblioteca está al lado del banco.",
+            "feedback": {
+              "fa": "کتابخانه کنار بانک است."
+            },
+            "distractorFeedback": {
+              "a": "خاویر می‌گوید کتابخانه کنار بانک است.",
+              "c": "ساختمانی که خاویر نام می‌برد بانک است."
+            }
+          }
+        },
+        {
+          "id": "es.a1.directions.q4",
+          "exercise": {
+            "id": "es.a1.directions.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "فهمیدن مدت پیاده‌روی"
+            },
+            "stimulus": "Elena: ¿Está lejos?\nJavier: No. Está a cinco minutos a pie.",
+            "prompt": {
+              "fr": "¿Cuántos minutos son a pie?",
+              "fa": "پیاده چند دقیقه راه است؟"
+            },
+            "options": {
+              "a": "Dos minutos",
+              "b": "Diez minutos",
+              "c": "Cinco minutos"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "No. Está a cinco minutos a pie.",
+            "feedback": {
+              "fa": "خاویر می‌گوید پیاده پنج دقیقه راه است."
+            },
+            "distractorFeedback": {
+              "a": "خاویر پنج دقیقه می‌گوید.",
+              "b": "در جواب خاویر «cinco» آمده است، یعنی پنج."
+            }
+          }
+        },
+        {
+          "id": "es.a1.directions.q5",
+          "exercise": {
+            "id": "es.a1.directions.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "بازسازی نشانی کتابخانه"
+            },
+            "stimulus": "Gira a la derecha. La biblioteca está al lado ___ banco.",
+            "prompt": {
+              "fr": "Completa la frase.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "del",
+              "b": "de el"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "banco.",
+            "feedback": {
+              "fa": "در نشانی خاویر «del banco» آمده است."
+            },
+            "distractorFeedback": {
+              "b": "«de» و «el» در اینجا به هم می‌پیوندند و «del» می‌شوند."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "es.a1.directions.q6",
+          "reorder": {
+            "id": "es.a1.directions.q6",
+            "sentence": "Sigue todo recto hasta el semáforo.",
+            "tokens": [
+              "recto",
+              "hasta",
+              "el",
+              "semáforo.",
+              "Sigue",
+              "todo"
+            ],
+            "prompt": {
+              "fr": "Ordena las palabras.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/es/a1/es.a1.directions.webp",
+      "grammarNoteIds": [
+        "verbo-estar",
+        "contracciones-al-del"
+      ],
+      "unitId": "es.a1.u2",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای گفتن اینکه جایی مثل کتابخانه کجاست، از فعل «estar» استفاده کنید.",
+          "examplesFr": [
+            "La biblioteca está al lado del banco."
+          ],
+          "noteId": "verbo-estar"
+        },
+        {
+          "tipFa": "«de» و «el» در اینجا به هم می‌پیوندند و «del» می‌شوند. برای گفتن «کنار بانک» می‌گویید «al lado del banco».",
+          "examplesFr": [
+            "La biblioteca está al lado del banco."
+          ],
+          "noteId": "contracciones-al-del"
+        }
+      ],
+      "resourceTags": [
+        "places",
+        "directions"
+      ],
+      "study": {
+        "canDoFr": [
+          "Puedo preguntar dónde está un lugar.",
+          "Puedo entender indicaciones para llegar a un lugar."
+        ],
+        "goals": [
+          "ask_where_a_place_is",
+          "follow_directions"
+        ],
+        "reviewOf": [
+          "es.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Pregunta dónde está la farmacia y si está lejos.",
+          "promptFa": "بپرسید داروخانه کجاست و آیا دور است.",
+          "sampleAnswer": "Perdona, ¿dónde está la farmacia? ¿Está lejos?",
+          "checklistFr": [
+            "Empieza con Perdona.",
+            "Pregunta dónde está la farmacia.",
+            "Pregunta si está lejos."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "¿Qué tiene que hacer Elena en el semáforo?",
+          "options": {
+            "a": "Girar a la izquierda",
+            "b": "Girar a la derecha",
+            "c": "Seguir recto"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "es.a1.morning",
+      "targetLanguage": "es",
+      "titleFr": "Antes de ir al trabajo",
+      "objectiveFr": "Habla de tu rutina de la mañana y di a qué hora haces cada cosa.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nuria",
+          "french": "Sergio, ¿a qué hora te levantas?",
+          "persian": "سرخیو، چه ساعتی از رختخواب بلند می‌شوی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Sergio",
+          "french": "Me levanto a las siete. ¿Y tú?",
+          "persian": "ساعت هفت بلند می‌شوم. تو چطور؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nuria",
+          "french": "Me levanto a las seis y desayuno en casa.",
+          "persian": "ساعت شش بلند می‌شوم و در خانه صبحانه می‌خورم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Sergio",
+          "french": "Yo también desayuno en casa. Tomo pan y fruta.",
+          "persian": "من هم در خانه صبحانه می‌خورم. نان و میوه می‌خورم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Nuria",
+          "french": "Yo tomo un café. Después voy al trabajo en metro.",
+          "persian": "من قهوه می‌خورم. بعد با مترو به محل کار می‌روم."
+        },
+        {
+          "id": "t6",
+          "speaker": "Sergio",
+          "french": "Yo voy en autobús. Empiezo a trabajar a las nueve.",
+          "persian": "من با اتوبوس می‌روم. ساعت نه کارم را شروع می‌کنم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nuria",
+          "french": "Yo empiezo a las ocho.",
+          "persian": "من ساعت هشت شروع می‌کنم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Sergio",
+          "french": "¡Qué pronto!",
+          "persian": "چه زود!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "levantarse",
+          "persian": "از رختخواب بلند شدن"
+        },
+        {
+          "french": "desayunar",
+          "persian": "صبحانه خوردن"
+        },
+        {
+          "french": "la fruta",
+          "persian": "میوه"
+        },
+        {
+          "french": "después",
+          "persian": "بعد"
+        },
+        {
+          "french": "empezar a trabajar",
+          "persian": "کار را شروع کردن"
+        }
+      ],
+      "usageNoteFa": "با «¿A qué hora ...?» می‌پرسید کاری چه ساعتی انجام می‌شود. در جواب می‌توانید فقط ساعت را بگویید، مثلاً «A las seis».",
+      "questions": [
+        {
+          "id": "es.a1.morning.q1",
+          "exercise": {
+            "id": "es.a1.morning.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "تشخیص ساعت بلند شدن سرخیو"
+            },
+            "stimulus": "Nuria: Sergio, ¿a qué hora te levantas?\nSergio: Me levanto a las siete. ¿Y tú?",
+            "prompt": {
+              "fr": "¿A qué hora se levanta Sergio?",
+              "fa": "سرخیو چه ساعتی از رختخواب بلند می‌شود؟"
+            },
+            "options": {
+              "a": "A las siete",
+              "b": "A las nueve",
+              "c": "A las ocho"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Me levanto a las siete. ¿Y tú?",
+            "feedback": {
+              "fa": "سرخیو ساعت هفت از رختخواب بلند می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "ساعت نه سرخیو کارش را شروع می‌کند.",
+              "c": "سرخیو در جواب می‌گوید ساعت هفت از رختخواب بلند می‌شود."
+            }
+          }
+        },
+        {
+          "id": "es.a1.morning.q2",
+          "exercise": {
+            "id": "es.a1.morning.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "فهمیدن اینکه نوریا کجا صبحانه می‌خورد"
+            },
+            "stimulus": "Sergio: Me levanto a las siete. ¿Y tú?\nNuria: Me levanto a las seis y desayuno en casa.",
+            "prompt": {
+              "fr": "¿Dónde desayuna Nuria?",
+              "fa": "نوریا کجا صبحانه می‌خورد؟"
+            },
+            "options": {
+              "a": "En el trabajo",
+              "b": "En una cafetería",
+              "c": "En casa"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "desayuno en casa.",
+            "feedback": {
+              "fa": "نوریا می‌گوید در خانه صبحانه می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "نوریا می‌گوید در خانه صبحانه می‌خورد.",
+              "b": "در جملهٔ نوریا «en casa» آمده است، یعنی در خانه."
+            }
+          }
+        },
+        {
+          "id": "es.a1.morning.q3",
+          "exercise": {
+            "id": "es.a1.morning.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "تشخیص وسیلهٔ رفت‌وآمد نوریا"
+            },
+            "stimulus": "Nuria: Yo tomo un café. Después voy al trabajo en metro.",
+            "prompt": {
+              "fr": "¿Cómo va Nuria al trabajo?",
+              "fa": "نوریا چطور به محل کار می‌رود؟"
+            },
+            "options": {
+              "a": "En autobús",
+              "b": "En metro",
+              "c": "En coche"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Yo tomo un café. Después voy al trabajo en metro.",
+            "feedback": {
+              "fa": "نوریا با مترو به محل کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "نوریا می‌گوید که با مترو می‌رود.",
+              "c": "نوریا برای رفتن به محل کار سوار مترو می‌شود."
+            }
+          }
+        },
+        {
+          "id": "es.a1.morning.q4",
+          "exercise": {
+            "id": "es.a1.morning.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "تشخیص ساعت شروع کار نوریا"
+            },
+            "stimulus": "Sergio: Yo voy en autobús. Empiezo a trabajar a las nueve.\nNuria: Yo empiezo a las ocho.",
+            "prompt": {
+              "fr": "¿A qué hora empieza a trabajar Nuria?",
+              "fa": "نوریا چه ساعتی کارش را شروع می‌کند؟"
+            },
+            "options": {
+              "a": "A las nueve",
+              "b": "A las siete",
+              "c": "A las ocho"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Yo empiezo a las ocho.",
+            "feedback": {
+              "fa": "نوریا می‌گوید ساعت هشت کارش را شروع می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "سرخیو ساعت نه کارش را شروع می‌کند.",
+              "b": "نوریا می‌گوید «a las ocho»، یعنی ساعت هشت."
+            }
+          }
+        },
+        {
+          "id": "es.a1.morning.q5",
+          "exercise": {
+            "id": "es.a1.morning.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "گفتن ساعت شروع کار"
+            },
+            "stimulus": "Yo empiezo ___ ocho.",
+            "prompt": {
+              "fr": "Completa la frase.",
+              "fa": "جای خالی را پر کنید."
+            },
+            "options": {
+              "a": "a las",
+              "b": "en las"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Yo empiezo",
+            "feedback": {
+              "fa": "برای گفتن «ساعت هشت» از «a las ocho» استفاده می‌کنیم. برای ساعت یک می‌گوییم «a la una»."
+            },
+            "distractorFeedback": {
+              "b": "در اسپانیایی پیش از ساعت «a» می‌آید، نه «en»."
+            }
+          },
+          "skill": "grammar"
+        },
+        {
+          "id": "es.a1.morning.q6",
+          "reorder": {
+            "id": "es.a1.morning.q6",
+            "sentence": "Yo empiezo a las ocho.",
+            "tokens": [
+              "las",
+              "empiezo",
+              "ocho.",
+              "Yo",
+              "a"
+            ],
+            "prompt": {
+              "fr": "Ordena las palabras.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          }
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/es/a1/es.a1.morning.webp",
+      "grammarNoteIds": [
+        "verbos-reflexivos",
+        "hora-y-fecha"
+      ],
+      "unitId": "es.a1.u2",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "در زمان حال، وقتی دربارهٔ بلند شدن خودتان از تخت حرف می‌زنید، می‌گویید «me levanto». برای پرسیدن از کسی که با «tú» خطابش می‌کنید، از «te levantas» استفاده کنید.",
+          "examplesFr": [
+            "Me levanto a las siete.",
+            "¿A qué hora te levantas?"
+          ],
+          "noteId": "verbos-reflexivos"
+        },
+        {
+          "tipFa": "برای گفتن اینکه کاری چه ساعتی انجام می‌شود، مثلاً می‌گوییم «a las ocho». برای ساعت یک، شکل آن «a la una» است.",
+          "examplesFr": [
+            "Yo empiezo a las ocho."
+          ],
+          "noteId": "hora-y-fecha"
+        }
+      ],
+      "resourceTags": [
+        "daily-routine",
+        "morning",
+        "time"
+      ],
+      "study": {
+        "canDoFr": [
+          "Puedo decir a qué hora me levanto.",
+          "Puedo hablar de mi desayuno y de cómo voy al trabajo."
+        ],
+        "goals": [
+          "talk_about_daily_routine",
+          "say_when_i_do_routine_activities"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Di a qué hora te levantas, qué desayunas y cómo vas al trabajo.",
+          "promptFa": "بگویید چه ساعتی از رختخواب بلند می‌شوید، برای صبحانه چه می‌خورید و چطور به محل کار می‌روید.",
+          "sampleAnswer": "Me levanto a las ocho. Desayuno pan y queso. Voy al trabajo en autobús.",
+          "checklistFr": [
+            "Di la hora.",
+            "Habla de tu desayuno.",
+            "Di cómo vas al trabajo."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "¿Qué desayuna Sergio?",
+          "options": {
+            "a": "Pan y queso",
+            "b": "Fruta y yogur",
+            "c": "Pan y fruta"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

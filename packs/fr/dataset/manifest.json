@@ -1,6 +1,22 @@
 {
- "version": 13,
+ "version": 17,
  "decks": [
+  {
+   "id": "starter-fr-words",
+   "name": "Premiers mots A1",
+   "level": "A1",
+   "kind": "words",
+   "file": "decks/starter-fr-words.json",
+   "count": 20,
+   "starter": true,
+   "sizeBytes": 3537,
+   "imageFile": "images/starter-fr-words.zip",
+   "imageBytes": 452818,
+   "imageSha256": "4feec78a7ea03e60bbdcacc35f9bc01b62b2308b4d220c7fbd93dbde80804e7a",
+   "audioFile": "audio/starter-fr-words.zip",
+   "audioBytes": 526838,
+   "audioSha256": "b997eb0eed87752c6e5ac4e9dffc0a7543b1d4995161d69d857b22fe83401bcd"
+  },
   {
    "id": "gram-dial-a1-vocab",
    "name": "Grammaire en dialogues A1 · Mots",
@@ -153,6 +169,16 @@
   }
  ],
  "stories": [
+  {
+   "id": "starter-fr-texts",
+   "name": "Premiers textes A1",
+   "level": "A1",
+   "source": "Zabankhan",
+   "file": "stories/starter-fr-texts.json",
+   "count": 3,
+   "starter": true,
+   "sizeBytes": 2936
+  },
   {
    "id": "stories-fabulang-a1",
    "name": "Fabulang A1",

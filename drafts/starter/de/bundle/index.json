@@ -1,0 +1,164 @@
+{
+  "units": [
+    {
+      "id": "de.a1.u1",
+      "level": "A1",
+      "titleFr": "Erste Gespräche",
+      "titleFa": "اولین گفت‌وگوها",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/de.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "de.a1.u1.review.application",
+          "exercise": {
+            "id": "de.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص پاسخ به ابراز خوشوقتی"
+            },
+            "stimulus": "Jonas: Ich heiße Jonas. Freut mich!\nAnna: Freut mich auch! Woher kommst du?",
+            "prompt": {
+              "fr": "Was antwortet Anna?",
+              "fa": "آنا بعد از معرفی یوناس چه می‌گوید؟"
+            },
+            "options": {
+              "a": "Freut mich auch!",
+              "b": "Gute Nacht!",
+              "c": "Bis morgen!"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Freut mich auch!",
+            "feedback": {
+              "fa": "آنا می‌گوید او هم از آشنایی با یوناس خوشحال است."
+            },
+            "distractorFeedback": {
+              "b": "Gute Nacht یعنی شب‌بخیر. آنا از آشنایی ابراز خوشحالی می‌کند.",
+              "c": "Bis morgen یعنی تا فردا. آنا از آشنایی ابراز خوشحالی می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "de.a1.u1.assessment.application",
+          "exercise": {
+            "id": "de.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص مبلغی که مشتری می‌پردازد"
+            },
+            "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.\nClara: Hier sind sechs Euro. Danke!",
+            "prompt": {
+              "fr": "Wie viel Geld gibt Clara Martin?",
+              "fa": "کلارا چقدر پول به مارتین می‌دهد؟"
+            },
+            "options": {
+              "a": "Acht Euro",
+              "b": "Sechs Euro",
+              "c": "Zehn Euro"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Hier sind sechs Euro.",
+            "feedback": {
+              "fa": "کلارا هنگام پرداخت می‌گوید شش یورو می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا می‌گوید sechs، یعنی شش.",
+              "c": "کلارا شش یورو می‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "de.a1.u2",
+      "level": "A1",
+      "titleFr": "Unterwegs und im Alltag",
+      "titleFa": "در راه و زندگی روزمره",
+      "order": 2,
+      "cover": "directions",
+      "file": "a1/de.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "de.a1.u2.review.application",
+          "exercise": {
+            "id": "de.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن فاصله از روی توضیح مسیر"
+            },
+            "stimulus": "Thomas: Nein, nach rechts. Der Bahnhof ist neben der Post.\nEva: Ist es weit?\nThomas: Nein, zu Fuß sind es fünf Minuten.",
+            "prompt": {
+              "fr": "Ist der Bahnhof weit weg?",
+              "fa": "آیا ایستگاه قطار دور است؟"
+            },
+            "options": {
+              "a": "Ja, zu Fuß sind es zwanzig Minuten.",
+              "b": "Nein, zu Fuß sind es fünf Minuten."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Nein, zu Fuß sind es fünf Minuten.",
+            "feedback": {
+              "fa": "توماس می‌گوید ایستگاه دور نیست و پیاده پنج دقیقه راه است."
+            },
+            "distractorFeedback": {
+              "a": "توماس می‌گوید پیاده پنج دقیقه راه است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "de.a1.u2.assessment.application",
+          "exercise": {
+            "id": "de.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن ترتیب کارهای صبح نینا"
+            },
+            "stimulus": "Felix: Ich stehe um sechs Uhr auf. Und du?\nNina: Um sieben. Dann frühstücke ich.",
+            "prompt": {
+              "fr": "Was macht Nina nach dem Aufstehen?",
+              "fa": "نینا بعد از بلند شدن از رختخواب چه‌کار می‌کند؟"
+            },
+            "options": {
+              "a": "Sie fährt zur Arbeit.",
+              "b": "Sie geht wieder ins Bett.",
+              "c": "Sie frühstückt."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Dann frühstücke ich.",
+            "feedback": {
+              "fa": "نینا می‌گوید وقتی از رختخواب بلند می‌شود، صبحانه می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "کار بعدی که نینا به آن اشاره می‌کند صبحانه خوردن است.",
+              "b": "نینا بعد از بلند شدن، صبحانه می‌خورد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1479 @@
+{
+  "units": [
+    {
+      "id": "de.a1.u1",
+      "level": "A1",
+      "titleFr": "Erste Gespräche",
+      "titleFa": "اولین گفت‌وگوها",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/de.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "de.a1.u1.review.application",
+          "exercise": {
+            "id": "de.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص پاسخ به ابراز خوشوقتی"
+            },
+            "stimulus": "Jonas: Ich heiße Jonas. Freut mich!\nAnna: Freut mich auch! Woher kommst du?",
+            "prompt": {
+              "fr": "Was antwortet Anna?",
+              "fa": "آنا بعد از معرفی یوناس چه می‌گوید؟"
+            },
+            "options": {
+              "a": "Freut mich auch!",
+              "b": "Gute Nacht!",
+              "c": "Bis morgen!"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Freut mich auch!",
+            "feedback": {
+              "fa": "آنا می‌گوید او هم از آشنایی با یوناس خوشحال است."
+            },
+            "distractorFeedback": {
+              "b": "Gute Nacht یعنی شب‌بخیر. آنا از آشنایی ابراز خوشحالی می‌کند.",
+              "c": "Bis morgen یعنی تا فردا. آنا از آشنایی ابراز خوشحالی می‌کند."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "de.a1.u1.assessment.application",
+          "exercise": {
+            "id": "de.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص مبلغی که مشتری می‌پردازد"
+            },
+            "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.\nClara: Hier sind sechs Euro. Danke!",
+            "prompt": {
+              "fr": "Wie viel Geld gibt Clara Martin?",
+              "fa": "کلارا چقدر پول به مارتین می‌دهد؟"
+            },
+            "options": {
+              "a": "Acht Euro",
+              "b": "Sechs Euro",
+              "c": "Zehn Euro"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Hier sind sechs Euro.",
+            "feedback": {
+              "fa": "کلارا هنگام پرداخت می‌گوید شش یورو می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا می‌گوید sechs، یعنی شش.",
+              "c": "کلارا شش یورو می‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "de.a1.u2",
+      "level": "A1",
+      "titleFr": "Unterwegs und im Alltag",
+      "titleFa": "در راه و زندگی روزمره",
+      "order": 2,
+      "cover": "directions",
+      "file": "a1/de.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "de.a1.u2.review.application",
+          "exercise": {
+            "id": "de.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن فاصله از روی توضیح مسیر"
+            },
+            "stimulus": "Thomas: Nein, nach rechts. Der Bahnhof ist neben der Post.\nEva: Ist es weit?\nThomas: Nein, zu Fuß sind es fünf Minuten.",
+            "prompt": {
+              "fr": "Ist der Bahnhof weit weg?",
+              "fa": "آیا ایستگاه قطار دور است؟"
+            },
+            "options": {
+              "a": "Ja, zu Fuß sind es zwanzig Minuten.",
+              "b": "Nein, zu Fuß sind es fünf Minuten."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Nein, zu Fuß sind es fünf Minuten.",
+            "feedback": {
+              "fa": "توماس می‌گوید ایستگاه دور نیست و پیاده پنج دقیقه راه است."
+            },
+            "distractorFeedback": {
+              "a": "توماس می‌گوید پیاده پنج دقیقه راه است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "de.a1.u2.assessment.application",
+          "exercise": {
+            "id": "de.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن ترتیب کارهای صبح نینا"
+            },
+            "stimulus": "Felix: Ich stehe um sechs Uhr auf. Und du?\nNina: Um sieben. Dann frühstücke ich.",
+            "prompt": {
+              "fr": "Was macht Nina nach dem Aufstehen?",
+              "fa": "نینا بعد از بلند شدن از رختخواب چه‌کار می‌کند؟"
+            },
+            "options": {
+              "a": "Sie fährt zur Arbeit.",
+              "b": "Sie geht wieder ins Bett.",
+              "c": "Sie frühstückt."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Dann frühstücke ich.",
+            "feedback": {
+              "fa": "نینا می‌گوید وقتی از رختخواب بلند می‌شود، صبحانه می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "کار بعدی که نینا به آن اشاره می‌کند صبحانه خوردن است.",
+              "b": "نینا بعد از بلند شدن، صبحانه می‌خورد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "de.a1.greeting",
+      "targetLanguage": "de",
+      "titleFr": "Hallo, ich bin Anna!",
+      "objectiveFr": "Begrüße jemanden, frage nach dem Namen und stell dich vor.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Anna",
+          "french": "Hallo! Bist du auch im Deutschkurs?",
+          "persian": "سلام! تو هم در کلاس آلمانی هستی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Jonas",
+          "french": "Ja. Heute ist mein erster Tag hier.",
+          "persian": "بله. امروز اولین روزم در اینجاست."
+        },
+        {
+          "id": "t3",
+          "speaker": "Anna",
+          "french": "Ich bin Anna. Wie heißt du?",
+          "persian": "من آنا هستم. اسمت چیست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Jonas",
+          "french": "Ich heiße Jonas. Freut mich!",
+          "persian": "اسمم یوناس است. خوشوقتم!"
+        },
+        {
+          "id": "t5",
+          "speaker": "Anna",
+          "french": "Freut mich auch! Woher kommst du?",
+          "persian": "من هم از آشنایی با تو خوشحالم! اهل کجایی؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Jonas",
+          "french": "Ich komme aus Bremen. Und du?",
+          "persian": "من اهل برمن هستم. تو چطور؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Anna",
+          "french": "Ich komme aus Bonn.",
+          "persian": "من اهل بن هستم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Jonas",
+          "french": "Ah, schön! Komm, der Kurs fängt an.",
+          "persian": "چه خوب! بیا، کلاس دارد شروع می‌شود."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "Hallo!",
+          "persian": "سلام!"
+        },
+        {
+          "french": "der Deutschkurs",
+          "persian": "کلاس زبان آلمانی"
+        },
+        {
+          "french": "heißen",
+          "persian": "نام داشتن"
+        },
+        {
+          "french": "Freut mich!",
+          "persian": "از آشنایی با شما خوشحالم!"
+        },
+        {
+          "french": "Woher?",
+          "persian": "از کجا؟"
+        }
+      ],
+      "usageNoteFa": "آنا و یوناس هم‌کلاسی‌اند و همدیگر را با du خطاب می‌کنند. در موقعیت رسمی می‌توانید از پرسش Woher kommen Sie? استفاده کنید.",
+      "questions": [
+        {
+          "id": "de.a1.greeting.q1",
+          "exercise": {
+            "id": "de.a1.greeting.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نوع کلاس"
+            },
+            "stimulus": "Anna: Hallo! Bist du auch im Deutschkurs?\nJonas: Ja. Heute ist mein erster Tag hier.",
+            "prompt": {
+              "fr": "In welchem Kurs sind Anna und Jonas?",
+              "fa": "آنا و یوناس در چه کلاسی هستند؟"
+            },
+            "options": {
+              "a": "Im Deutschkurs",
+              "b": "Im Englischkurs",
+              "c": "Im Kochkurs"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Bist du auch im Deutschkurs?",
+            "feedback": {
+              "fa": "آنا دربارهٔ کلاس آلمانی می‌پرسد و یوناس جواب مثبت می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "آنا می‌گوید Deutschkurs، یعنی کلاس آلمانی.",
+              "c": "آنا از کلاس آشپزی حرف نمی‌زند."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q2",
+          "exercise": {
+            "id": "de.a1.greeting.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه یوناس تازه‌وارد است"
+            },
+            "stimulus": "Jonas: Ja. Heute ist mein erster Tag hier.",
+            "prompt": {
+              "fr": "Ist Jonas heute zum ersten Mal hier?",
+              "fa": "آیا یوناس امروز برای اولین بار به این کلاس آمده است؟"
+            },
+            "options": {
+              "a": "Nein, er ist schon lange hier.",
+              "b": "Ja, heute ist sein erster Tag."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Heute ist mein erster Tag hier.",
+            "feedback": {
+              "fa": "یوناس می‌گوید امروز اولین روزش در کلاس است."
+            },
+            "distractorFeedback": {
+              "a": "یوناس می‌گوید امروز اولین روزش است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q3",
+          "exercise": {
+            "id": "de.a1.greeting.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نام گوینده"
+            },
+            "stimulus": "Anna: Ich bin Anna. Wie heißt du?\nJonas: Ich heiße Jonas. Freut mich!",
+            "prompt": {
+              "fr": "Wie heißt der Mann?",
+              "fa": "اسم مرد چیست؟"
+            },
+            "options": {
+              "a": "Paul",
+              "b": "Ben",
+              "c": "Jonas"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Ich heiße Jonas.",
+            "feedback": {
+              "fa": "مرد خودش را یوناس معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "او می‌گوید اسمش یوناس است.",
+              "b": "نامی که می‌گوید یوناس است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q4",
+          "exercise": {
+            "id": "de.a1.greeting.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه یوناس اهل کجاست"
+            },
+            "stimulus": "Anna: Freut mich auch! Woher kommst du?\nJonas: Ich komme aus Bremen. Und du?",
+            "prompt": {
+              "fr": "Woher kommt Jonas?",
+              "fa": "یوناس اهل کجاست؟"
+            },
+            "options": {
+              "a": "Aus Bremen",
+              "b": "Aus Bonn",
+              "c": "Aus Köln"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Ich komme aus Bremen.",
+            "feedback": {
+              "fa": "یوناس می‌گوید اهل برمن است."
+            },
+            "distractorFeedback": {
+              "b": "بن شهری است که آنا در ادامه نام می‌برد.",
+              "c": "یوناس می‌گوید اهل برمن است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q5",
+          "exercise": {
+            "id": "de.a1.greeting.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص شهر آنا"
+            },
+            "stimulus": "Jonas: Ich komme aus Bremen. Und du?\nAnna: Ich komme aus Bonn.",
+            "prompt": {
+              "fr": "Woher kommt Anna?",
+              "fa": "آنا اهل کجاست؟"
+            },
+            "options": {
+              "a": "Aus Köln",
+              "b": "Aus Bonn",
+              "c": "Aus Bremen"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Ich komme aus Bonn.",
+            "feedback": {
+              "fa": "آنا می‌گوید اهل بن است."
+            },
+            "distractorFeedback": {
+              "a": "آنا بن را نام می‌برد.",
+              "c": "یوناس است که از برمن می‌آید."
+            }
+          }
+        },
+        {
+          "id": "de.a1.greeting.q6",
+          "reorder": {
+            "id": "de.a1.greeting.q6",
+            "sentence": "Ich komme aus Bonn.",
+            "tokens": [
+              "Bonn.",
+              "komme",
+              "Ich",
+              "aus"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.greeting.webp",
+      "grammarNoteIds": [
+        "du-sie",
+        "w-fragen"
+      ],
+      "unitId": "de.a1.u1",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای خطاب دوستانه از du و برای خطاب رسمی از Sie استفاده می‌کنید. شکل فعل هم تغییر می‌کند. در دو نمونهٔ زیر به kommst و kommen دقت کنید.",
+          "examplesFr": [
+            "Woher kommst du?",
+            "Woher kommen Sie?"
+          ],
+          "noteId": "du-sie"
+        },
+        {
+          "tipFa": "برای پرسیدن نام کسی از Wie استفاده می‌کنید. برای پرسیدن اینکه اهل کجاست، از Woher استفاده می‌کنید. در هر دو پرسش، فعل بلافاصله بعد از واژهٔ پرسشی می‌آید.",
+          "examplesFr": [
+            "Wie heißt du?",
+            "Woher kommst du?"
+          ],
+          "noteId": "w-fragen"
+        }
+      ],
+      "resourceTags": [
+        "greetings",
+        "introductions"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann jemanden begrüßen und meinen Namen sagen.",
+          "Ich kann sagen, woher ich komme."
+        ],
+        "goals": [
+          "greet_someone",
+          "give_your_name",
+          "say_where_you_are_from"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Sag Hallo. Nenne deinen Namen und deine Stadt. Frag die andere Person, woher sie kommt.",
+          "promptFa": "سلام کنید، نام و شهرتان را بگویید و از طرف مقابل بپرسید اهل کجاست.",
+          "sampleAnswer": "Hallo! Ich heiße Anna. Ich komme aus Bonn. Woher kommst du?",
+          "checklistFr": [
+            "Sag Hallo.",
+            "Nenne deinen Namen und deine Stadt.",
+            "Frag die andere Person, woher sie kommt."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Wer kommt aus Bonn?",
+          "options": {
+            "a": "Anna",
+            "b": "Jonas"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "de.a1.cafe",
+      "targetLanguage": "de",
+      "titleFr": "Ein Kaffee und ein Stück Kuchen",
+      "objectiveFr": "Bestell etwas im Café und frag, was es kostet.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Martin",
+          "french": "Guten Tag! Was darf es sein?",
+          "persian": "سلام! چه چیزی میل دارید؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Clara",
+          "french": "Ich hätte gern einen Kaffee.",
+          "persian": "یک قهوه می‌خواهم، لطفاً."
+        },
+        {
+          "id": "t3",
+          "speaker": "Martin",
+          "french": "Mit Milch oder schwarz?",
+          "persian": "با شیر یا بدون شیر؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Clara",
+          "french": "Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+          "persian": "با شیر، لطفاً. یک تکه کیک سیب هم می‌خواهم."
+        },
+        {
+          "id": "t5",
+          "speaker": "Martin",
+          "french": "Gerne. Zum Mitnehmen?",
+          "persian": "حتماً. بیرون‌بر می‌خواهید؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Clara",
+          "french": "Nein, ich bleibe hier. Was macht das zusammen?",
+          "persian": "نه، همین‌جا می‌مانم. روی هم چقدر می‌شود؟"
+        },
+        {
+          "id": "t7",
+          "speaker": "Martin",
+          "french": "Das macht sechs Euro.",
+          "persian": "می‌شود شش یورو."
+        },
+        {
+          "id": "t8",
+          "speaker": "Clara",
+          "french": "Hier sind sechs Euro. Danke!",
+          "persian": "بفرمایید، شش یورو. ممنون!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "der Kaffee",
+          "persian": "قهوه"
+        },
+        {
+          "french": "die Milch",
+          "persian": "شیر"
+        },
+        {
+          "french": "schwarz",
+          "persian": "بدون شیر (برای قهوه)"
+        },
+        {
+          "french": "der Apfelkuchen",
+          "persian": "کیک سیب"
+        },
+        {
+          "french": "zum Mitnehmen",
+          "persian": "بیرون‌بر"
+        }
+      ],
+      "usageNoteFa": "برای سفارش مؤدبانه در کافه می‌توانید بگویید Ich hätte gern و بعد نام چیزی را که می‌خواهید بگویید.",
+      "questions": [
+        {
+          "id": "de.a1.cafe.q1",
+          "exercise": {
+            "id": "de.a1.cafe.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص نوشیدنی سفارش‌داده‌شده"
+            },
+            "stimulus": "Clara: Ich hätte gern einen Kaffee.",
+            "prompt": {
+              "fr": "Was bestellt Clara zu trinken?",
+              "fa": "کلارا چه نوشیدنی‌ای سفارش می‌دهد؟"
+            },
+            "options": {
+              "a": "Einen Tee",
+              "b": "Einen Kaffee",
+              "c": "Ein Glas Wasser"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Ich hätte gern einen Kaffee.",
+            "feedback": {
+              "fa": "کلارا یک قهوه سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا قهوه می‌خواهد.",
+              "c": "کلارا آب سفارش نمی‌دهد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q2",
+          "exercise": {
+            "id": "de.a1.cafe.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه مشتری قهوه را با شیر می‌خواهد"
+            },
+            "stimulus": "Martin: Mit Milch oder schwarz?\nClara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+            "prompt": {
+              "fr": "Wie möchte Clara ihren Kaffee?",
+              "fa": "کلارا قهوه‌اش را چطور می‌خواهد؟"
+            },
+            "options": {
+              "a": "Schwarz",
+              "b": "Mit Milch"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Mit Milch, bitte.",
+            "feedback": {
+              "fa": "کلارا قهوه‌اش را با شیر می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "Schwarz یعنی بدون شیر. کلارا می‌گوید Mit Milch."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q3",
+          "exercise": {
+            "id": "de.a1.cafe.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص خوراکی سفارش‌داده‌شده"
+            },
+            "stimulus": "Clara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+            "prompt": {
+              "fr": "Was möchte Clara zum Kaffee?",
+              "fa": "کلارا همراه قهوه چه می‌خواهد؟"
+            },
+            "options": {
+              "a": "Ein Käsebrot",
+              "b": "Einen Keks",
+              "c": "Ein Stück Apfelkuchen"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Und ein Stück Apfelkuchen, bitte.",
+            "feedback": {
+              "fa": "کلارا یک تکه کیک سیب می‌خواهد."
+            },
+            "distractorFeedback": {
+              "a": "کلارا نان و پنیر سفارش نمی‌دهد.",
+              "b": "کلارا می‌گوید Apfelkuchen، یعنی کیک سیب."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q4",
+          "exercise": {
+            "id": "de.a1.cafe.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن انتخاب مشتری برای ماندن در کافه"
+            },
+            "stimulus": "Martin: Gerne. Zum Mitnehmen?\nClara: Nein, ich bleibe hier. Was macht das zusammen?",
+            "prompt": {
+              "fr": "Bleibt Clara im Café?",
+              "fa": "آیا کلارا در کافه می‌ماند؟"
+            },
+            "options": {
+              "a": "Ja, sie bleibt im Café.",
+              "b": "Nein, sie nimmt die Bestellung mit."
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nein, ich bleibe hier.",
+            "feedback": {
+              "fa": "کلارا می‌گوید در کافه می‌ماند."
+            },
+            "distractorFeedback": {
+              "b": "کلارا به پیشنهاد سفارش بیرون‌بر جواب منفی می‌دهد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q5",
+          "exercise": {
+            "id": "de.a1.cafe.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن مبلغ سفارش"
+            },
+            "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.",
+            "prompt": {
+              "fr": "Was kostet alles zusammen?",
+              "fa": "قیمت کل سفارش چقدر است؟"
+            },
+            "options": {
+              "a": "Vier Euro",
+              "b": "Fünf Euro",
+              "c": "Sechs Euro"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Das macht sechs Euro.",
+            "feedback": {
+              "fa": "مارتین می‌گوید کل سفارش شش یورو می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "مارتین می‌گوید sechs، یعنی شش.",
+              "b": "مارتین می‌گوید سفارش شش یورو می‌شود."
+            }
+          }
+        },
+        {
+          "id": "de.a1.cafe.q6",
+          "reorder": {
+            "id": "de.a1.cafe.q6",
+            "sentence": "Ich hätte gern einen Kaffee.",
+            "tokens": [
+              "Kaffee.",
+              "gern",
+              "Ich",
+              "einen",
+              "hätte"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.cafe.webp",
+      "grammarNoteIds": [
+        "akkusativ",
+        "unbestimmter-artikel"
+      ],
+      "unitId": "de.a1.u1",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "برای سفارش یک قهوه می‌گویید einen Kaffee. Kaffee اسم مذکر است و اینجا مفعول مستقیم است، پس ein به einen تبدیل می‌شود.",
+          "examplesFr": [
+            "Ich hätte gern einen Kaffee."
+          ],
+          "noteId": "akkusativ"
+        },
+        {
+          "tipFa": "Stück اسم خنثی است. برای گفتن «یک تکه کیک سیب» از ein Stück Apfelkuchen استفاده می‌کنید.",
+          "examplesFr": [
+            "Ein Stück Apfelkuchen, bitte."
+          ],
+          "noteId": "unbestimmter-artikel"
+        }
+      ],
+      "resourceTags": [
+        "food",
+        "cafe"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann im Café etwas bestellen.",
+          "Ich kann nach dem Preis fragen."
+        ],
+        "goals": [
+          "order_food_and_drink",
+          "ask_for_the_total"
+        ],
+        "reviewOf": [
+          "de.a1.greeting"
+        ],
+        "production": {
+          "promptFr": "Bestell einen Kaffee und ein Stück Kuchen. Frag nach dem Preis.",
+          "promptFa": "یک قهوه و یک تکه کیک سفارش دهید و قیمت کل سفارش را بپرسید.",
+          "sampleAnswer": "Guten Tag! Ich hätte gern einen Kaffee und ein Stück Apfelkuchen. Was macht das zusammen?",
+          "checklistFr": [
+            "Bestell ein Getränk.",
+            "Bestell ein Stück Kuchen.",
+            "Frag nach dem Preis."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t3",
+            "t4"
+          ],
+          "promptFr": "Was kommt in den Kaffee?",
+          "options": {
+            "a": "Milch",
+            "b": "Zucker",
+            "c": "Wasser"
+          },
+          "correctOptionId": "a"
+        }
+      }
+    },
+    {
+      "id": "de.a1.directions",
+      "targetLanguage": "de",
+      "titleFr": "Wo ist der Bahnhof?",
+      "objectiveFr": "Frag nach dem Weg und versteh eine kurze Wegbeschreibung.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Eva",
+          "french": "Entschuldigung!",
+          "persian": "ببخشید!"
+        },
+        {
+          "id": "t2",
+          "speaker": "Thomas",
+          "french": "Ja, bitte?",
+          "persian": "بله، بفرمایید؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Eva",
+          "french": "Wo ist der Bahnhof?",
+          "persian": "ایستگاه قطار کجاست؟"
+        },
+        {
+          "id": "t4",
+          "speaker": "Thomas",
+          "french": "Gehen Sie hier geradeaus bis zur Bäckerei.",
+          "persian": "از همین‌جا مستقیم بروید تا به نانوایی برسید."
+        },
+        {
+          "id": "t5",
+          "speaker": "Eva",
+          "french": "Und dann nach links?",
+          "persian": "بعد به چپ بپیچم؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Thomas",
+          "french": "Nein, nach rechts. Der Bahnhof ist neben der Post.",
+          "persian": "نه، به راست. ایستگاه قطار کنار ادارهٔ پست است."
+        },
+        {
+          "id": "t7",
+          "speaker": "Eva",
+          "french": "Ist es weit?",
+          "persian": "دور است؟"
+        },
+        {
+          "id": "t8",
+          "speaker": "Thomas",
+          "french": "Nein, zu Fuß sind es fünf Minuten.",
+          "persian": "نه، پیاده پنج دقیقه راه است."
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "der Bahnhof",
+          "persian": "ایستگاه قطار"
+        },
+        {
+          "french": "geradeaus",
+          "persian": "مستقیم"
+        },
+        {
+          "french": "die Bäckerei",
+          "persian": "نانوایی"
+        },
+        {
+          "french": "nach rechts",
+          "persian": "به سمت راست"
+        },
+        {
+          "french": "zu Fuß",
+          "persian": "پیاده"
+        }
+      ],
+      "usageNoteFa": "برای پرسیدن مسیر از کسی که نمی‌شناسید، می‌توانید اول بگویید Entschuldigung و بعد بپرسید Wo ist …?",
+      "questions": [
+        {
+          "id": "de.a1.directions.q1",
+          "exercise": {
+            "id": "de.a1.directions.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص مقصد"
+            },
+            "stimulus": "Eva: Wo ist der Bahnhof?",
+            "prompt": {
+              "fr": "Was sucht Eva?",
+              "fa": "اِوا دنبال چه جایی می‌گردد؟"
+            },
+            "options": {
+              "a": "Die Post",
+              "b": "Den Bahnhof",
+              "c": "Die Bäckerei"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Wo ist der Bahnhof?",
+            "feedback": {
+              "fa": "اِوا می‌پرسد ایستگاه قطار کجاست."
+            },
+            "distractorFeedback": {
+              "a": "ادارهٔ پست نشانه‌ای نزدیک ایستگاه است.",
+              "c": "نانوایی نشانه‌ای در مسیر است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.directions.q2",
+          "exercise": {
+            "id": "de.a1.directions.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص اولین نشانه در مسیر"
+            },
+            "stimulus": "Thomas: Gehen Sie hier geradeaus bis zur Bäckerei.",
+            "prompt": {
+              "fr": "Bis wohin geht Eva geradeaus?",
+              "fa": "اِوا تا کجا مستقیم می‌رود؟"
+            },
+            "options": {
+              "a": "Bis zur Post",
+              "b": "Bis zum Bahnhof",
+              "c": "Bis zur Bäckerei"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Gehen Sie hier geradeaus bis zur Bäckerei.",
+            "feedback": {
+              "fa": "اِوا باید تا نانوایی مستقیم برود."
+            },
+            "distractorFeedback": {
+              "a": "توماس می‌گوید تا نانوایی مستقیم برود.",
+              "b": "اِوا باید کنار نانوایی بپیچد و بعد به ایستگاه می‌رسد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.directions.q3",
+          "exercise": {
+            "id": "de.a1.directions.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص جهت درست"
+            },
+            "stimulus": "Thomas: Gehen Sie hier geradeaus bis zur Bäckerei.\nEva: Und dann nach links?\nThomas: Nein, nach rechts. Der Bahnhof ist neben der Post.",
+            "prompt": {
+              "fr": "In welche Richtung geht Eva an der Bäckerei?",
+              "fa": "اِوا کنار نانوایی به کدام طرف می‌پیچد؟"
+            },
+            "options": {
+              "a": "Nach rechts",
+              "b": "Nach links",
+              "c": "Weiter geradeaus"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Nein, nach rechts.",
+            "feedback": {
+              "fa": "توماس می‌گوید کنار نانوایی به راست بپیچد."
+            },
+            "distractorFeedback": {
+              "b": "اِوا می‌پرسد آیا باید به چپ بپیچد و توماس می‌گوید به راست بپیچد.",
+              "c": "اِوا تا نانوایی مستقیم می‌رود و بعد می‌پیچد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.directions.q4",
+          "exercise": {
+            "id": "de.a1.directions.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص جای ایستگاه"
+            },
+            "stimulus": "Thomas: Nein, nach rechts. Der Bahnhof ist neben der Post.",
+            "prompt": {
+              "fr": "Was ist neben dem Bahnhof?",
+              "fa": "کنار ایستگاه قطار چیست؟"
+            },
+            "options": {
+              "a": "Die Bäckerei",
+              "b": "Die Post",
+              "c": "Das Kino"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Der Bahnhof ist neben der Post.",
+            "feedback": {
+              "fa": "توماس می‌گوید ایستگاه کنار ادارهٔ پست است."
+            },
+            "distractorFeedback": {
+              "a": "اِوا سر نانوایی می‌پیچد. ادارهٔ پست کنار ایستگاه است.",
+              "c": "توماس می‌گوید ادارهٔ پست کنار ایستگاه است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.directions.q5",
+          "exercise": {
+            "id": "de.a1.directions.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن مدت پیاده‌روی"
+            },
+            "stimulus": "Eva: Ist es weit?\nThomas: Nein, zu Fuß sind es fünf Minuten.",
+            "prompt": {
+              "fr": "Wie lange dauert der Weg zu Fuß?",
+              "fa": "پیاده چقدر طول می‌کشد؟"
+            },
+            "options": {
+              "a": "Zehn Minuten",
+              "b": "Zwanzig Minuten",
+              "c": "Fünf Minuten"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "zu Fuß sind es fünf Minuten.",
+            "feedback": {
+              "fa": "پیاده پنج دقیقه راه است."
+            },
+            "distractorFeedback": {
+              "a": "توماس می‌گوید fünf، یعنی پنج.",
+              "b": "توماس از پنج دقیقه پیاده‌روی حرف می‌زند."
+            }
+          }
+        },
+        {
+          "id": "de.a1.directions.q6",
+          "reorder": {
+            "id": "de.a1.directions.q6",
+            "sentence": "Wo ist der Bahnhof?",
+            "tokens": [
+              "Bahnhof?",
+              "der",
+              "Wo",
+              "ist"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.directions.webp",
+      "grammarNoteIds": [
+        "imperativ",
+        "ja-nein-fragen"
+      ],
+      "unitId": "de.a1.u2",
+      "order": 1,
+      "grammarTips": [
+        {
+          "tipFa": "برای راهنماییِ مؤدبانه می‌توانید از جمله‌ای مثل Gehen Sie … استفاده کنید. در این جمله، فعل اول می‌آید و Sie بلافاصله بعد از آن قرار می‌گیرد.",
+          "examplesFr": [
+            "Gehen Sie hier geradeaus bis zur Bäckerei."
+          ],
+          "noteId": "imperativ"
+        },
+        {
+          "tipFa": "در پرسش‌هایی که جوابشان بله یا نه است، معمولاً فعل صرف‌شده در ابتدای جمله می‌آید.",
+          "examplesFr": [
+            "Ist es weit?"
+          ],
+          "noteId": "ja-nein-fragen"
+        }
+      ],
+      "resourceTags": [
+        "places",
+        "directions"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann nach dem Bahnhof fragen.",
+          "Ich kann eine kurze Wegbeschreibung verstehen."
+        ],
+        "goals": [
+          "ask_for_directions",
+          "follow_simple_directions"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Frag höflich nach dem Bahnhof. Frag auch, ob der Weg weit ist.",
+          "promptFa": "مؤدبانه بپرسید ایستگاه قطار کجاست و آیا راه دور است.",
+          "sampleAnswer": "Entschuldigung, wo ist der Bahnhof? Ist es weit?",
+          "checklistFr": [
+            "Sag Entschuldigung.",
+            "Frag nach dem Bahnhof.",
+            "Frag, ob es weit ist."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t5",
+            "t6"
+          ],
+          "promptFr": "Welche Richtung ist richtig?",
+          "options": {
+            "a": "Nach links",
+            "b": "Nach rechts"
+          },
+          "correctOptionId": "b"
+        }
+      }
+    },
+    {
+      "id": "de.a1.morning",
+      "targetLanguage": "de",
+      "titleFr": "Morgens vor der Arbeit",
+      "objectiveFr": "Sprich über deinen Morgen. Sag, wann du aufstehst und wann du aus dem Haus gehst.",
+      "turns": [
+        {
+          "id": "t1",
+          "speaker": "Nina",
+          "french": "Wann stehst du auf?",
+          "persian": "چه ساعتی از رختخواب بلند می‌شوی؟"
+        },
+        {
+          "id": "t2",
+          "speaker": "Felix",
+          "french": "Ich stehe um sechs Uhr auf. Und du?",
+          "persian": "ساعت شش از رختخواب بلند می‌شوم. تو چطور؟"
+        },
+        {
+          "id": "t3",
+          "speaker": "Nina",
+          "french": "Um sieben. Dann frühstücke ich.",
+          "persian": "ساعت هفت. بعد صبحانه می‌خورم."
+        },
+        {
+          "id": "t4",
+          "speaker": "Felix",
+          "french": "Was isst du zum Frühstück?",
+          "persian": "برای صبحانه چه می‌خوری؟"
+        },
+        {
+          "id": "t5",
+          "speaker": "Nina",
+          "french": "Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?",
+          "persian": "معمولاً نان و پنیر می‌خورم. تو هم در خانه صبحانه می‌خوری؟"
+        },
+        {
+          "id": "t6",
+          "speaker": "Felix",
+          "french": "Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+          "persian": "نه، در دفتر کار صبحانه می‌خورم. ساعت شش‌ونیم راه می‌افتم."
+        },
+        {
+          "id": "t7",
+          "speaker": "Nina",
+          "french": "Ich gehe erst um acht aus dem Haus.",
+          "persian": "من تازه ساعت هشت از خانه بیرون می‌روم."
+        },
+        {
+          "id": "t8",
+          "speaker": "Felix",
+          "french": "Alles klar. Einen schönen Tag noch!",
+          "persian": "بسیار خوب. روز خوبی داشته باشی!"
+        }
+      ],
+      "vocabulary": [
+        {
+          "french": "aufstehen",
+          "persian": "از رختخواب بلند شدن"
+        },
+        {
+          "french": "frühstücken",
+          "persian": "صبحانه خوردن"
+        },
+        {
+          "french": "zu Hause",
+          "persian": "در خانه"
+        },
+        {
+          "french": "das Büro",
+          "persian": "دفتر کار"
+        },
+        {
+          "french": "losfahren",
+          "persian": "راه افتادن با وسیلهٔ نقلیه"
+        }
+      ],
+      "usageNoteFa": "در گفت‌وگوهای روزمره، halb sieben یعنی ساعت شش‌ونیم. در این عبارت، ساعتِ پیشِ رو را نام می‌برند.",
+      "questions": [
+        {
+          "id": "de.a1.morning.q1",
+          "exercise": {
+            "id": "de.a1.morning.q1",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه فلیکس چه ساعتی از رختخواب بلند می‌شود"
+            },
+            "stimulus": "Nina: Wann stehst du auf?\nFelix: Ich stehe um sechs Uhr auf. Und du?",
+            "prompt": {
+              "fr": "Wann steht Felix auf?",
+              "fa": "فِلیکس چه ساعتی از رختخواب بلند می‌شود؟"
+            },
+            "options": {
+              "a": "Um sechs Uhr",
+              "b": "Um sieben Uhr",
+              "c": "Um acht Uhr"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Ich stehe um sechs Uhr auf.",
+            "feedback": {
+              "fa": "فلیکس می‌گوید ساعت شش از رختخواب بلند می‌شود."
+            },
+            "distractorFeedback": {
+              "b": "نینا ساعت هفت از رختخواب بلند می‌شود.",
+              "c": "فلیکس ساعت شش را می‌گوید."
+            }
+          }
+        },
+        {
+          "id": "de.a1.morning.q2",
+          "exercise": {
+            "id": "de.a1.morning.q2",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه نینا چه ساعتی از رختخواب بلند می‌شود"
+            },
+            "stimulus": "Felix: Ich stehe um sechs Uhr auf. Und du?\nNina: Um sieben. Dann frühstücke ich.",
+            "prompt": {
+              "fr": "Wann steht Nina auf?",
+              "fa": "نینا چه ساعتی از رختخواب بلند می‌شود؟"
+            },
+            "options": {
+              "a": "Um sechs Uhr",
+              "b": "Um sieben Uhr",
+              "c": "Um halb sieben"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Um sieben.",
+            "feedback": {
+              "fa": "نینا می‌گوید ساعت هفت از رختخواب بلند می‌شود."
+            },
+            "distractorFeedback": {
+              "a": "فلیکس ساعت شش از رختخواب بلند می‌شود.",
+              "c": "شش‌ونیم ساعت راه افتادن فلیکس است."
+            }
+          }
+        },
+        {
+          "id": "de.a1.morning.q3",
+          "exercise": {
+            "id": "de.a1.morning.q3",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن اینکه نینا معمولاً برای صبحانه چه می‌خورد"
+            },
+            "stimulus": "Felix: Was isst du zum Frühstück?\nNina: Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?",
+            "prompt": {
+              "fr": "Was isst Nina meistens zum Frühstück?",
+              "fa": "نینا معمولاً برای صبحانه چه می‌خورد؟"
+            },
+            "options": {
+              "a": "Brot mit Marmelade",
+              "b": "Joghurt",
+              "c": "Brot mit Käse"
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Meistens esse ich Brot mit Käse.",
+            "feedback": {
+              "fa": "نینا معمولاً نان و پنیر می‌خورد."
+            },
+            "distractorFeedback": {
+              "a": "نینا پنیر را نام می‌برد.",
+              "b": "نینا می‌گوید نان و پنیر می‌خورد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.morning.q4",
+          "exercise": {
+            "id": "de.a1.morning.q4",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "تشخیص محل صبحانه خوردن"
+            },
+            "stimulus": "Nina: Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?\nFelix: Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+            "prompt": {
+              "fr": "Wo frühstückt Felix?",
+              "fa": "فلیکس کجا صبحانه می‌خورد؟"
+            },
+            "options": {
+              "a": "Im Büro",
+              "b": "Zu Hause",
+              "c": "Im Café"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "ich frühstücke im Büro.",
+            "feedback": {
+              "fa": "فلیکس در دفتر کار صبحانه می‌خورد."
+            },
+            "distractorFeedback": {
+              "b": "فلیکس می‌گوید در خانه صبحانه نمی‌خورد.",
+              "c": "فلیکس می‌گوید در دفتر کار صبحانه می‌خورد."
+            }
+          }
+        },
+        {
+          "id": "de.a1.morning.q5",
+          "exercise": {
+            "id": "de.a1.morning.q5",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "de",
+            "objective": {
+              "fa": "فهمیدن ساعت راه افتادن"
+            },
+            "stimulus": "Felix: Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+            "prompt": {
+              "fr": "Wann fährt Felix los?",
+              "fa": "فلیکس چه ساعتی راه می‌افتد؟"
+            },
+            "options": {
+              "a": "Um sechs Uhr",
+              "b": "Um sechs Uhr dreißig",
+              "c": "Um sieben Uhr dreißig"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Ich fahre um halb sieben los.",
+            "feedback": {
+              "fa": "فلیکس می‌گوید ساعت شش‌ونیم راه می‌افتد."
+            },
+            "distractorFeedback": {
+              "a": "فلیکس ساعت شش از رختخواب بلند می‌شود.",
+              "c": "Halb sieben یعنی شش‌ونیم."
+            }
+          }
+        },
+        {
+          "id": "de.a1.morning.q6",
+          "reorder": {
+            "id": "de.a1.morning.q6",
+            "sentence": "Wann stehst du auf?",
+            "tokens": [
+              "du",
+              "auf?",
+              "Wann",
+              "stehst"
+            ],
+            "prompt": {
+              "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+              "fa": "واژه‌ها را به ترتیب درست بچینید."
+            }
+          },
+          "skill": "grammar"
+        }
+      ],
+      "generation": "llm",
+      "status": "draft",
+      "level": "A1",
+      "cover": "images/de/a1/de.a1.morning.webp",
+      "grammarNoteIds": [
+        "trennbare-verben",
+        "satzbau-verb-zweite-stelle"
+      ],
+      "unitId": "de.a1.u2",
+      "order": 2,
+      "grammarTips": [
+        {
+          "tipFa": "aufstehen فعل جداشدنی است. در این جمله، stehe بعد از فاعل و auf در پایان جمله می‌آید.",
+          "examplesFr": [
+            "Ich stehe um sechs Uhr auf."
+          ],
+          "noteId": "trennbare-verben"
+        },
+        {
+          "tipFa": "اگر جملهٔ خبری را با Dann شروع کنید، فعل بلافاصله بعد از آن و فاعل بعد از فعل می‌آید.",
+          "examplesFr": [
+            "Dann frühstücke ich."
+          ],
+          "noteId": "satzbau-verb-zweite-stelle"
+        }
+      ],
+      "resourceTags": [
+        "daily-routine",
+        "morning",
+        "time"
+      ],
+      "study": {
+        "canDoFr": [
+          "Ich kann sagen, wann ich aufstehe.",
+          "Ich kann erzählen, wo ich frühstücke und wann ich losgehe."
+        ],
+        "goals": [
+          "tell_your_wake_up_time",
+          "describe_breakfast",
+          "tell_your_departure_time"
+        ],
+        "reviewOf": [],
+        "production": {
+          "promptFr": "Sag, wann du aufstehst, wo du frühstückst und wann du aus dem Haus gehst.",
+          "promptFa": "بگویید چه ساعتی از رختخواب بلند می‌شوید، کجا صبحانه می‌خورید و چه ساعتی از خانه بیرون می‌روید.",
+          "sampleAnswer": "Ich stehe um sieben Uhr auf. Ich frühstücke zu Hause. Um acht Uhr gehe ich aus dem Haus.",
+          "checklistFr": [
+            "Nenne die Uhrzeit, zu der du aufstehst.",
+            "Sag, wo du frühstückst.",
+            "Sag, wann du aus dem Haus gehst."
+          ]
+        },
+        "listening": {
+          "turnIds": [
+            "t6",
+            "t7"
+          ],
+          "promptFr": "Wann geht Nina aus dem Haus?",
+          "options": {
+            "a": "Um halb sieben",
+            "b": "Um sieben Uhr",
+            "c": "Um acht Uhr"
+          },
+          "correctOptionId": "c"
+        }
+      }
+    }
+  ]
+}

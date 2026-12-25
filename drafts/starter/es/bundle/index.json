@@ -1,0 +1,166 @@
+{
+  "units": [
+    {
+      "id": "es.a1.u1",
+      "level": "A1",
+      "titleFr": "Presentaciones y pedidos en la cafetería",
+      "titleFa": "آشنایی و سفارش در کافه",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/es.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "es.a1.u1.review.application",
+          "exercise": {
+            "id": "es.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "فهمیدن اینکه چه کسی خودش را معرفی می‌کند"
+            },
+            "stimulus": "Lucía: Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?\nÁlvaro: Soy Álvaro. Soy de León. ¿De dónde eres?",
+            "prompt": {
+              "fr": "¿Quién dice su nombre primero?",
+              "fa": "کدام نفر اول اسمش را می‌گوید؟"
+            },
+            "options": {
+              "a": "Lucía",
+              "b": "Álvaro",
+              "c": "Nadie"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Lucía: Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?\nÁlvaro: Soy Álvaro. Soy de León. ¿De dónde eres?",
+            "feedback": {
+              "fa": "لوسیا اول اسمش را می‌گوید. بعد آلوارو خودش را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "b": "پیش از آلوارو، لوسیا خودش را معرفی می‌کند.",
+              "c": "هر دو نفر اسمشان را می‌گویند و لوسیا اول است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "es.a1.u1.assessment.application",
+          "exercise": {
+            "id": "es.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "درک سفارش کامل در کافه"
+            },
+            "stimulus": "Carmen: Buenos días. ¿Me pone un café con leche, por favor?\nDiego: Claro. ¿Algo de comer?\nCarmen: Sí, una tostada con tomate.",
+            "prompt": {
+              "fr": "¿Qué pide Carmen en total?",
+              "fa": "سفارش کامل کارمن چیست؟"
+            },
+            "options": {
+              "a": "Un té y una tostada con tomate",
+              "b": "Un café con leche y una tostada con tomate",
+              "c": "Un café con leche y un bocadillo"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Carmen: Buenos días. ¿Me pone un café con leche, por favor?\nDiego: Claro. ¿Algo de comer?\nCarmen: Sí, una tostada con tomate.",
+            "feedback": {
+              "fa": "کارمن ابتدا قهوه با شیر و بعد نان برشته با گوجه‌فرنگی سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "a": "نوشیدنی کارمن قهوه با شیر است.",
+              "c": "کارمن همراه قهوه‌اش نان برشته با گوجه‌فرنگی می‌خواهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.u2",
+      "level": "A1",
+      "titleFr": "La ciudad y la rutina diaria",
+      "titleFa": "مسیریابی در شهر و برنامهٔ روزانه",
+      "order": 2,
+      "cover": "directions",
+      "file": "a1/es.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "es.a1.u2.review.application",
+          "exercise": {
+            "id": "es.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "درک ترتیب راهنمایی‌های مسیر"
+            },
+            "stimulus": "Javier: Sigue todo recto hasta el semáforo.\nElena: ¿Y en el semáforo?\nJavier: Gira a la derecha. La biblioteca está al lado del banco.",
+            "prompt": {
+              "fr": "¿Qué camino indica Javier?",
+              "fa": "خاویر چه مسیری را نشان می‌دهد؟"
+            },
+            "options": {
+              "a": "Todo recto hasta el semáforo y luego a la izquierda.",
+              "b": "Todo recto hasta la plaza y luego a la derecha.",
+              "c": "Todo recto hasta el semáforo y luego a la derecha."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Javier: Sigue todo recto hasta el semáforo.\nElena: ¿Y en el semáforo?\nJavier: Gira a la derecha. La biblioteca está al lado del banco.",
+            "feedback": {
+              "fa": "خاویر می‌گوید تا چراغ راهنمایی مستقیم بروید و بعد به راست بپیچید."
+            },
+            "distractorFeedback": {
+              "a": "کنار چراغ راهنمایی باید به راست بپیچید.",
+              "b": "خاویر می‌گوید تا چراغ راهنمایی مستقیم بروید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "es.a1.u2.assessment.application",
+          "exercise": {
+            "id": "es.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "es",
+            "objective": {
+              "fa": "درک زمان شروع کار و وسیلهٔ رفت‌وآمد"
+            },
+            "stimulus": "Nuria: Yo tomo un café. Después voy al trabajo en metro.\nSergio: Yo voy en autobús. Empiezo a trabajar a las nueve.\nNuria: Yo empiezo a las ocho.",
+            "prompt": {
+              "fr": "¿Cómo va Sergio al trabajo y a qué hora empieza?",
+              "fa": "سرخیو چطور به محل کار می‌رود و چه ساعتی کارش را شروع می‌کند؟"
+            },
+            "options": {
+              "a": "En autobús, a las ocho",
+              "b": "En autobús, a las nueve",
+              "c": "En metro, a las nueve"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Nuria: Yo tomo un café. Después voy al trabajo en metro.\nSergio: Yo voy en autobús. Empiezo a trabajar a las nueve.\nNuria: Yo empiezo a las ocho.",
+            "feedback": {
+              "fa": "سرخیو با اتوبوس به محل کار می‌رود و ساعت نه کارش را شروع می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "سرخیو ساعت نه شروع می‌کند. نوریا ساعت هشت شروع می‌کند.",
+              "c": "سرخیو با اتوبوس می‌رود. نوریا با مترو می‌رود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}
