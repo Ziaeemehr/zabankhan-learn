@@ -1,0 +1,111 @@
+{
+ "unit": "es.a1.u3",
+ "round": 2,
+ "findings": [
+  {
+   "id": "es.a1.foto",
+   "severity": "blocker",
+   "problem": "The turn used a full image path. The requested marker conflicts with the checker, which requires that path.",
+   "fix": "Set the existing turning point to image 2 as requested. The checker still requires the expanded path.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos",
+   "severity": "blocker",
+   "problem": "The vocabulary gloss restricted primos to boys, while the usage note correctly included mixed groups.",
+   "fix": "Included mixed groups in the gloss.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos",
+   "severity": "blocker",
+   "problem": "The turn used a full image path. The requested marker conflicts with the checker, which requires that path.",
+   "fix": "Set the existing turning point to image 2 as requested. The checker still requires the expanded path.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.t2",
+   "severity": "minor",
+   "problem": "The Persian used a generic word for clothing where the dress identifies the girl.",
+   "fix": "Used the same word for dress as in the vocabulary and color question.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q1",
+   "severity": "minor",
+   "problem": "The feedback called the girl a woman while the question and dialogue call her a girl.",
+   "fix": "Matched the wording of the question.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q5",
+   "severity": "minor",
+   "problem": "The explanation of tuyo could be read as a rule that it always follows a noun.",
+   "fix": "Specified the position of tu and gave a possible use of tuyo with a masculine noun.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t3",
+   "severity": "major",
+   "problem": "The Persian said there were two boys and omitted the idea of having two cousins. Primos can include a girl.",
+   "fix": "Restored the count in reply to the preceding question and left gender unspecified.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos",
+   "severity": "major",
+   "problem": "The vocabulary gloss restricted primos to boys, while the usage note correctly included mixed groups.",
+   "fix": "Included mixed groups in the gloss.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q1",
+   "severity": "minor",
+   "problem": "What Inés wants to know could include the number of cousins as part of the count.",
+   "fix": "Asked what she actually asks, in both languages.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q4",
+   "severity": "major",
+   "problem": "The feedback assumed both of the cousins were boys.",
+   "fix": "Explained that the two cousins had already been counted.",
+   "open": false
+  },
+  {
+   "id": "es.a1.u3.assessment.application",
+   "severity": "major",
+   "problem": "The explanation assigned a gender to both of the first two children without evidence.",
+   "fix": "Explained the total as four children plus the two speakers.",
+   "open": false
+  },
+  {
+   "id": "es.a1.u3.review.application",
+   "severity": "minor",
+   "problem": "The Persian sentence lacked the construction needed to introduce someone as a relative.",
+   "fix": "Used the natural Persian construction for introducing Ana as her sister.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.q4",
+   "severity": "minor",
+   "problem": "The question assumed a sibling relationship established only in earlier turns outside the stimulus.",
+   "fix": "Named the three people in the question and aligned the Persian objective.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.q5",
+   "severity": "minor",
+   "problem": "The feedback on vives omitted the form of address.",
+   "fix": "Specified tú for vives.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos",
+   "severity": "minor",
+   "problem": "The vocabulary gloss restricted primos to boys, while the usage note correctly included mixed groups.",
+   "fix": "Included mixed groups in the gloss.",
+   "open": false
+  }
+ ]
+}

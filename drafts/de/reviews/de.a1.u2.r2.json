@@ -1,0 +1,27 @@
+{
+  "unit": "de.a1.u2",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.directions.q4",
+      "severity": "major",
+      "problem": "The question asked what was beside the station, but the dialogue says the station is beside the post; the symmetric relation made both places defensible.",
+      "fix": "Changed the prompt to ask where the station is, so only the post answers the question.",
+      "open": false
+    },
+    {
+      "id": "de.a1.hausnummer.t2",
+      "severity": "minor",
+      "problem": "The Persian rendering of schon meant right now rather than that Sara had already been waiting.",
+      "fix": "Changed the Persian to از قبل کنار پنجره منتظرت هستم.",
+      "open": false
+    },
+    {
+      "id": "de.a1.morning.t8",
+      "severity": "minor",
+      "problem": "The Persian reply was overly formal for Felix and Nina’s familiar address.",
+      "fix": "Changed it to the natural informal باشه. روز خوبی داشته باشی!",
+      "open": false
+    }
+  ]
+}

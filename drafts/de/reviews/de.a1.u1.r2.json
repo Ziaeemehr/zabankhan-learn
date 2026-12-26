@@ -1,0 +1,76 @@
+{
+  "unit": "de.a1.u1",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.greeting.q2",
+      "severity": "minor",
+      "problem": "The Persian prompt and feedback refer to the class, but the isolated reply only says hier.",
+      "fix": "Included Anna’s preceding question to establish the setting.",
+      "open": false
+    },
+    {
+      "id": "de.a1.greeting.q5",
+      "severity": "minor",
+      "problem": "The Persian explanation can suggest travel from Bremen instead of hometown.",
+      "fix": "Used اهل for both speakers and identified Anna’s hometown.",
+      "open": false
+    },
+    {
+      "id": "de.a1.cafe.q1",
+      "severity": "minor",
+      "problem": "The first two café questions both keyed the middle option.",
+      "fix": "Moved einen to the first position and moved the feedback for ein with it.",
+      "open": false
+    },
+    {
+      "id": "de.a1.cafe.q6",
+      "severity": "major",
+      "problem": "Ich hätte einen Kaffee gern. is also possible with contrastive stress on gern.",
+      "fix": "Used the question about the total from turn 6, which has one natural order with the supplied tokens.",
+      "open": false
+    },
+    {
+      "id": "de.a1.cafe",
+      "severity": "minor",
+      "problem": "The listening prompt asks what goes into the coffee, leaving room for additions such as sugar that the exchange never addresses.",
+      "fix": "Asked how Clara wants her coffee, matching the choice she makes.",
+      "open": false
+    },
+    {
+      "id": "de.a1.buchstabieren.t5",
+      "severity": "minor",
+      "problem": "The Persian word order and unmarked Latin spelling make the correction awkward to read.",
+      "fix": "Placed the written form after the verb and marked it with Persian quotation marks.",
+      "open": false
+    },
+    {
+      "id": "de.a1.buchstabieren.t7",
+      "severity": "minor",
+      "problem": "The Persian sentence ends with a displaced name after the passive verb.",
+      "fix": "Put the name before the complete passive verb.",
+      "open": false
+    },
+    {
+      "id": "de.a1.buchstabieren",
+      "severity": "minor",
+      "problem": "کارت نام is a literal and stiff rendering of Namensschild in this exchange.",
+      "fix": "Used کارت اسم in the vocabulary and the corresponding question.",
+      "open": false
+    },
+    {
+      "id": "de.a1.buchstabieren.q4",
+      "severity": "minor",
+      "problem": "از روی هجی is an awkward Persian expression for identifying a letter as a name is spelled.",
+      "fix": "Used هنگام هجی کردن آن in the objective.",
+      "open": false
+    },
+    {
+      "id": "de.a1.buchstabieren",
+      "severity": "major",
+      "problem": "The listening prompt printed Leila, giving away the correct spelling before playback.",
+      "fix": "Asked how the name is spelled without displaying it in the prompt.",
+      "open": false
+    }
+  ]
+}

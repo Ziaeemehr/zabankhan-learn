@@ -1,0 +1,118 @@
+{
+ "unit": "de.a1.u3",
+ "round": 1,
+ "findings": [
+  {
+   "id": "de.a1.foto.t2",
+   "severity": "minor",
+   "problem": "The Persian credits Nina and others with taking the photo. The German only identifies the location.",
+   "fix": "Use a passive construction for the photo taken in Bonn.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.t7",
+   "severity": "minor",
+   "problem": "The Persian compares Greta’s hair to Nina herself.",
+   "fix": "Compare the two women’s hair in natural spoken Persian.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto",
+   "severity": "minor",
+   "problem": "The can-do describes pointing out family members. The production prompts differ on whether to give relationships or identify people.",
+   "fix": "Make the can-do about identifying people aloud and align the Persian prompt with the German task.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q1",
+   "severity": "minor",
+   "problem": "The objective assumes Mia found the photo.",
+   "fix": "Describe what she shows her mother.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q2",
+   "severity": "major",
+   "problem": "The excerpt gives no way to tell that Mia is speaking to her mother.",
+   "fix": "Include the opening turns with Mama so the addressee is clear.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q4",
+   "severity": "minor",
+   "problem": "The question does not specify which grandmother. The distractor explanation only calls Mia a girl’s name.",
+   "fix": "Ask about the grandmother in the photo and identify Mia by her role.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q5",
+   "severity": "minor",
+   "problem": "The explanation could suggest that masculine nouns always take dein.",
+   "fix": "Limit the masculine example to this sentence pattern.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister.t1",
+   "severity": "minor",
+   "problem": "The opening refers to a generic game and leaves the family activity implicit.",
+   "fix": "Name the family game and match the Persian line, vocabulary and first exercise to it.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister",
+   "severity": "minor",
+   "problem": "The usage note does not make clear that one sibling suffices to answer the question affirmatively.",
+   "fix": "Explain the use of Geschwister in the actual question with a single sibling.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister.q2",
+   "severity": "minor",
+   "problem": "The feedback presents capitalized Hat without a sentence context.",
+   "fix": "Specify the question pattern for er and sie.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister.q5",
+   "severity": "minor",
+   "problem": "The objective asks for a headcount, but the options identify participants.",
+   "fix": "Align the objective with the question about who plays.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen.t5",
+   "severity": "minor",
+   "problem": "The Persian interjection آخ suggests pain or distress here.",
+   "fix": "Use an idiomatic expression of gratitude.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen",
+   "severity": "major",
+   "problem": "The word-order tip extends verb-second placement to all simple sentences, including yes-no questions.",
+   "fix": "Restrict the rule to the lesson’s statements.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen.q1",
+   "severity": "minor",
+   "problem": "The objective asks why Felix leaves, while the exercise tests his destination.",
+   "fix": "State the destination task in Persian.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen.q3",
+   "severity": "minor",
+   "problem": "The plural explanation alone does not distinguish ihnen from the plural use of sie.",
+   "fix": "Explain the dative meaning of ihnen and the object needed for Mia.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen",
+   "severity": "minor",
+   "problem": "The Persian production prompt asks for the time Mia is taken away from school, while the German asks for pickup time.",
+   "fix": "Ask for the person and the pickup time in Persian.",
+   "open": false
+  }
+ ]
+}

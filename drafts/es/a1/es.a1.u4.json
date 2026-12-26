@@ -1,0 +1,1126 @@
+{
+ "unit": {
+  "id": "es.a1.u4",
+  "level": "A1",
+  "titleFr": "De compras",
+  "titleFa": "خرید",
+  "order": 4,
+  "cover": "shopping",
+  "file": "a1/es.a1.u4.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u4.review.application",
+    "exercise": {
+     "id": "es.a1.u4.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص تعداد و رنگ وسایل خریداری‌شده"
+     },
+     "stimulus": "Inés: Hola, necesito dos cuadernos azules para el cole.\nInés: ¡Qué bien! ¿Tienes un lápiz rojo?\nTeresa: Sí, aquí tienes el lápiz.\nInés: Gracias. Me llevo los dos cuadernos y el lápiz.",
+     "prompt": {
+      "fr": "¿Qué se lleva Inés?",
+      "fa": "اینِس چه چیزهایی با خودش می‌برد؟"
+     },
+     "options": {
+      "a": "Dos cuadernos rojos y un lápiz azul",
+      "b": "Un cuaderno azul y dos lápices rojos",
+      "c": "Dos cuadernos azules y un lápiz rojo"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Inés: Hola, necesito dos cuadernos azules para el cole.\nInés: ¡Qué bien! ¿Tienes un lápiz rojo?\nTeresa: Sí, aquí tienes el lápiz.\nInés: Gracias. Me llevo los dos cuadernos y el lápiz.",
+     "feedback": {
+      "fa": "اینِس دو دفتر آبی و یک مداد قرمز می‌برد."
+     },
+     "distractorFeedback": {
+      "a": "دفترها آبی‌اند و مداد قرمز است.",
+      "b": "اینِس دو دفتر و یک مداد می‌برد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u4.assessment.application",
+    "exercise": {
+     "id": "es.a1.u4.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "فهمیدن نحوهٔ پرداخت پول روزنامه"
+     },
+     "stimulus": "Teresa: Dos euros, Manuel.\nManuel: Solo tengo un billete de veinte euros. ¿Tiene cambio?\nTeresa: No, lo siento. No tengo cambio.\nManuel: Un momento... ¡Tengo monedas en el bolsillo!\nTeresa: ¿Le llega para el periódico?\nManuel: Sí, dos monedas de un euro. Aquí tiene.",
+     "prompt": {
+      "fr": "¿Cómo paga Manuel el periódico?",
+      "fa": "مانوئل پول روزنامه را چطور می‌دهد؟"
+     },
+     "options": {
+      "a": "Con un billete de veinte euros",
+      "b": "Con dos monedas de un euro",
+      "c": "Con una moneda de dos euros"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Teresa: Dos euros, Manuel.\nManuel: Solo tengo un billete de veinte euros. ¿Tiene cambio?\nTeresa: No, lo siento. No tengo cambio.\nManuel: Un momento... ¡Tengo monedas en el bolsillo!\nTeresa: ¿Le llega para el periódico?\nManuel: Sí, dos monedas de un euro. Aquí tiene.",
+     "feedback": {
+      "fa": "مانوئل دو سکهٔ یک‌یورویی از جیبش درمی‌آورد و پول روزنامه را می‌دهد."
+     },
+     "distractorFeedback": {
+      "a": "ترِسا پول خرد ندارد و مانوئل با سکه پرداخت می‌کند.",
+      "c": "مانوئل دو سکهٔ یک‌یورویی می‌دهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.cuadernos",
+   "targetLanguage": "es",
+   "titleFr": "Dos cuadernos azules",
+   "objectiveFr": "Pide material escolar e indica la cantidad y el color.",
+   "speakers": {
+    "Inés": {
+     "gender": "female",
+     "age": "child",
+     "look": "Dark twin braids, short and sturdy, yellow overalls and white tee"
+    },
+    "Teresa": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark curly bob, full build, red blouse and black skirt"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Inés",
+     "french": "Hola, necesito dos cuadernos azules para el cole.",
+     "persian": "سلام، برای مدرسه دو تا دفتر آبی می‌خوام."
+    },
+    {
+     "id": "t2",
+     "speaker": "Teresa",
+     "french": "¿Azules? Aquí solo veo uno.",
+     "persian": "آبی؟ اینجا فقط یکی می‌بینم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Inés",
+     "french": "¿Y los de arriba?",
+     "persian": "اون بالایی‌ها چی؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Teresa",
+     "french": "Esos son verdes, Inés. A ver...",
+     "persian": "اونا سبزن، اینِس. بذار ببینم..."
+    },
+    {
+     "id": "t5",
+     "speaker": "Teresa",
+     "french": "¡Mira! Detrás de los rojos hay dos azules iguales.",
+     "persian": "نگاه کن! پشت دفترهای قرمز دو تا دفتر آبی مثل هم هست.",
+     "image": "images/es/a1/es.a1.cuadernos-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Inés",
+     "french": "¡Qué bien! ¿Tienes un lápiz rojo?",
+     "persian": "چه خوب! یه مداد قرمز داری؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Teresa",
+     "french": "Sí, aquí tienes el lápiz.",
+     "persian": "آره، بفرما، اینم مداد."
+    },
+    {
+     "id": "t8",
+     "speaker": "Inés",
+     "french": "Gracias. Me llevo los dos cuadernos y el lápiz.",
+     "persian": "ممنون. هر دو دفتر و مداد رو می‌برم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "necesito",
+     "persian": "لازم دارم"
+    },
+    {
+     "french": "los dos cuadernos",
+     "persian": "هر دو دفتر"
+    },
+    {
+     "french": "para el cole",
+     "persian": "برای مدرسه"
+    },
+    {
+     "french": "detrás de",
+     "persian": "پشتِ"
+    },
+    {
+     "french": "un lápiz rojo",
+     "persian": "یک مداد قرمز"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا بچه‌ها در گفت‌وگوی روزمره به مدرسه «el cole» می‌گویند. این واژه شکل کوتاه «el colegio» است.",
+   "questions": [
+    {
+     "id": "es.a1.cuadernos.q1",
+     "exercise": {
+      "id": "es.a1.cuadernos.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تعداد دفترهای درخواستی"
+      },
+      "stimulus": "Inés: Hola, necesito dos cuadernos azules para el cole.",
+      "prompt": {
+       "fr": "¿Cuántos cuadernos necesita Inés?",
+       "fa": "اینِس چند دفتر لازم دارد؟"
+      },
+      "options": {
+       "a": "Uno",
+       "b": "Dos",
+       "c": "Tres"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Hola, necesito dos cuadernos azules para el cole.",
+      "feedback": {
+       "fa": "اینِس دو دفتر می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "اینِس می‌گوید دو دفتر لازم دارد.",
+       "c": "اینِس می‌گوید «dos cuadernos»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cuadernos.q2",
+     "exercise": {
+      "id": "es.a1.cuadernos.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن مشکل پیدا کردن دفترهای آبی"
+      },
+      "stimulus": "Inés: Hola, necesito dos cuadernos azules para el cole.\nTeresa: ¿Azules? Aquí solo veo uno.",
+      "prompt": {
+       "fr": "¿Qué problema hay al principio?",
+       "fa": "اول چه مشکلی پیش می‌آید؟"
+      },
+      "options": {
+       "a": "Teresa solo ve un cuaderno azul.",
+       "b": "Inés quiere un cuaderno verde.",
+       "c": "Teresa solo ve un lápiz rojo."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Inés: Hola, necesito dos cuadernos azules para el cole.\nTeresa: ¿Azules? Aquí solo veo uno.",
+      "feedback": {
+       "fa": "ترِسا اول فقط یک دفتر آبی می‌بیند."
+      },
+      "distractorFeedback": {
+       "b": "اینِس دفتر آبی می‌خواهد.",
+       "c": "ترِسا دربارهٔ دفتر آبی حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cuadernos.q3",
+     "exercise": {
+      "id": "es.a1.cuadernos.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص جای دفترهای آبی"
+      },
+      "stimulus": "Teresa: ¡Mira! Detrás de los rojos hay dos azules iguales.",
+      "prompt": {
+       "fr": "¿Dónde están los dos cuadernos azules iguales?",
+       "fa": "دو دفتر آبی یکسان کجا هستند؟"
+      },
+      "options": {
+       "a": "Delante de los rojos",
+       "b": "Arriba",
+       "c": "Detrás de los rojos"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¡Mira! Detrás de los rojos hay dos azules iguales.",
+      "feedback": {
+       "fa": "دو دفتر آبی پشت دفترهای قرمز هستند."
+      },
+      "distractorFeedback": {
+       "a": "«Detrás de» یعنی پشتِ.",
+       "b": "ترِسا می‌گوید پشت دفترهای قرمز هستند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cuadernos.q4",
+     "exercise": {
+      "id": "es.a1.cuadernos.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن درخواست دوم اینِس"
+      },
+      "stimulus": "Inés: ¡Qué bien! ¿Tienes un lápiz rojo?",
+      "prompt": {
+       "fr": "¿Qué más pide Inés?",
+       "fa": "اینِس دیگر چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Un lápiz azul",
+       "b": "Un lápiz rojo",
+       "c": "Un cuaderno rojo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Qué bien! ¿Tienes un lápiz rojo?",
+      "feedback": {
+       "fa": "اینِس یک مداد قرمز هم می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "اینِس می‌گوید «un lápiz rojo»، یعنی یک مداد قرمز.",
+       "c": "اینِس این بار مداد می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cuadernos.q5",
+     "exercise": {
+      "id": "es.a1.cuadernos.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست واژه در جمله"
+      },
+      "stimulus": "Hola, necesito dos cuadernos ___ para el cole.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "azul",
+       "b": "azulas",
+       "c": "azules"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Hola, necesito dos cuadernos ___ para el cole.",
+      "feedback": {
+       "fa": "صفت «azul» در کنار «cuadernos» به شکل جمع «azules» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«azul» مفرد است و اینجا دو دفتر داریم.",
+       "b": "جمع «azul» با افزودن «es» ساخته می‌شود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.cuadernos.q6",
+     "reorder": {
+      "id": "es.a1.cuadernos.q6",
+      "sentence": "¿Tienes un lápiz rojo?",
+      "tokens": [
+       "¿Tienes",
+       "rojo?",
+       "lápiz",
+       "un"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.cuadernos.webp",
+   "grammarNoteIds": [
+    "genero-del-sustantivo",
+    "plural-del-sustantivo",
+    "concordancia-del-adjetivo"
+   ],
+   "unitId": "es.a1.u4",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "«cuaderno» و «lápiz» هر دو مذکرند. برای اشاره به یک دفتر یا یک مداد از «un» استفاده می‌کنیم.",
+     "examplesFr": [
+      "un cuaderno",
+      "un lápiz"
+     ],
+     "noteId": "genero-del-sustantivo"
+    },
+    {
+     "tipFa": "برای جمع بستن «cuaderno» به آخر آن «s» اضافه می‌کنیم. در جمع «lápiz» حرف «z» به «c» تبدیل می‌شود و «es» می‌آید.",
+     "examplesFr": [
+      "dos cuadernos",
+      "dos lápices"
+     ],
+     "noteId": "plural-del-sustantivo"
+    },
+    {
+     "tipFa": "وقتی از چند دفتر آبی حرف می‌زنیم، هم اسم و هم صفت رنگ را جمع می‌بندیم.",
+     "examplesFr": [
+      "un cuaderno azul",
+      "dos cuadernos azules"
+     ],
+     "noteId": "concordancia-del-adjetivo"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo pedir material escolar y decir cuántas cosas quiero y de qué color."
+    ],
+    "goals": [
+     "request_school_supplies",
+     "specify_quantity",
+     "describe_color"
+    ],
+    "reviewOf": [
+     "es.a1.primos"
+    ],
+    "production": {
+     "promptFr": "Pide tres lápices verdes y un cuaderno rojo en una papelería.",
+     "promptFa": "در یک مغازهٔ لوازم‌التحریر سه مداد سبز و یک دفتر قرمز بخواهید.",
+     "sampleAnswer": "Hola, necesito tres lápices verdes y un cuaderno rojo, por favor.",
+     "checklistFr": [
+      "Pide los dos productos.",
+      "Indica la cantidad de cada uno.",
+      "Di el color de cada producto."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿De qué color son los cuadernos de arriba?",
+     "options": {
+      "a": "Azules",
+      "b": "Verdes",
+      "c": "Rojos"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "es.a1.talla",
+   "targetLanguage": "es",
+   "titleFr": "Esta falda",
+   "objectiveFr": "Señala una prenda y pide otra talla.",
+   "speakers": {
+    "Lucía": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark curls, slim build, mustard cardigan and jeans"
+    },
+    "Marta": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length blonde waves, athletic build, blue shirt and black slacks"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Lucía",
+     "french": "Me gusta esta falda del escaparate.",
+     "persian": "از این دامن توی ویترین خوشم میاد."
+    },
+    {
+     "id": "t2",
+     "speaker": "Marta",
+     "french": "¿La azul? Aquí la tienes.",
+     "persian": "آبیه؟ بفرما، این هم دامن."
+    },
+    {
+     "id": "t3",
+     "speaker": "Lucía",
+     "french": "Uy, me queda muy estrecha. ¿Tienes otra talla?",
+     "persian": "اوه، خیلی برام تنگه. سایز دیگه‌ای داری؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Marta",
+     "french": "¿Una talla más grande?",
+     "persian": "یه سایز بزرگ‌تر؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Lucía",
+     "french": "Sí, por favor. La cuarenta.",
+     "persian": "بله، لطفاً. سایز چهل."
+    },
+    {
+     "id": "t6",
+     "speaker": "Marta",
+     "french": "Aquí tienes el mismo modelo en la talla cuarenta.",
+     "persian": "بفرما، اینم همون مدل، سایز چهل.",
+     "image": "images/es/a1/es.a1.talla-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Lucía",
+     "french": "¡Ahora sí! Esta me queda bien. Me la llevo.",
+     "persian": "حالا شد! این یکی اندازه‌مه. همین رو می‌برم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Marta",
+     "french": "¡Perfecto! Te la pongo en una bolsa.",
+     "persian": "عالیه! برات می‌ذارمش توی یه کیسه."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "esta falda",
+     "persian": "این دامن"
+    },
+    {
+     "french": "el escaparate",
+     "persian": "ویترین"
+    },
+    {
+     "french": "me queda muy estrecha",
+     "persian": "خیلی برایم تنگ است"
+    },
+    {
+     "french": "otra talla",
+     "persian": "یک سایز دیگر"
+    },
+    {
+     "french": "me queda bien",
+     "persian": "اندازه‌ام است"
+    }
+   ],
+   "usageNoteFa": "در لباس‌فروشی وقتی لباس را پرو می‌کنید، با «Me queda bien» می‌توانید بگویید که لباس اندازه‌تان است.",
+   "questions": [
+    {
+     "id": "es.a1.talla.q1",
+     "exercise": {
+      "id": "es.a1.talla.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل نمایش دامن"
+      },
+      "stimulus": "Lucía: Me gusta esta falda del escaparate.",
+      "prompt": {
+       "fr": "¿Dónde ve Lucía la falda?",
+       "fa": "لوسیا دامن را کجا می‌بیند؟"
+      },
+      "options": {
+       "a": "En el escaparate",
+       "b": "En una mesa",
+       "c": "En una caja"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Me gusta esta falda del escaparate.",
+      "feedback": {
+       "fa": "لوسیا دامن را در ویترین می‌بیند."
+      },
+      "distractorFeedback": {
+       "b": "«Escaparate» یعنی ویترین.",
+       "c": "لوسیا از ویترین حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.talla.q2",
+     "exercise": {
+      "id": "es.a1.talla.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن دلیل درخواست سایز دیگر"
+      },
+      "stimulus": "Lucía: Uy, me queda muy estrecha. ¿Tienes otra talla?",
+      "prompt": {
+       "fr": "¿Por qué pide Lucía otra talla?",
+       "fa": "چرا لوسیا سایز دیگری می‌خواهد؟"
+      },
+      "options": {
+       "a": "La falda es muy larga.",
+       "b": "La falda es muy ancha.",
+       "c": "La falda es muy estrecha."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Uy, me queda muy estrecha. ¿Tienes otra talla?",
+      "feedback": {
+       "fa": "دامن برای لوسیا خیلی تنگ است."
+      },
+      "distractorFeedback": {
+       "a": "«Estrecha» به تنگی لباس اشاره دارد.",
+       "b": "«Estrecha» یعنی تنگ."
+      }
+     }
+    },
+    {
+     "id": "es.a1.talla.q3",
+     "exercise": {
+      "id": "es.a1.talla.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص سایز مورد نیاز"
+      },
+      "stimulus": "Marta: ¿Una talla más grande?\nLucía: Sí, por favor. La cuarenta.",
+      "prompt": {
+       "fr": "¿Qué quiere Lucía?",
+       "fa": "لوسیا چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Una talla más pequeña",
+       "b": "Una talla más grande",
+       "c": "La misma talla"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Marta: ¿Una talla más grande?\nLucía: Sí, por favor. La cuarenta.",
+      "feedback": {
+       "fa": "لوسیا یک سایز بزرگ‌تر می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "لوسیا با پیشنهاد سایز بزرگ‌تر موافقت می‌کند.",
+       "c": "لوسیا با پیشنهاد مارتا برای یک سایز بزرگ‌تر موافقت می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.talla.q4",
+     "exercise": {
+      "id": "es.a1.talla.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن پیشنهاد فروشنده"
+      },
+      "stimulus": "Marta: Aquí tienes el mismo modelo en la talla cuarenta.",
+      "prompt": {
+       "fr": "¿Qué le da Marta a Lucía?",
+       "fa": "مارتا چه چیزی به لوسیا می‌دهد؟"
+      },
+      "options": {
+       "a": "El mismo modelo en la talla cuarenta",
+       "b": "Otro modelo en la talla cuarenta",
+       "c": "El mismo modelo en la talla treinta y ocho"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Aquí tienes el mismo modelo en la talla cuarenta.",
+      "feedback": {
+       "fa": "مارتا همان مدل را در سایز چهل به لوسیا می‌دهد."
+      },
+      "distractorFeedback": {
+       "b": "«El mismo modelo» یعنی همان مدل.",
+       "c": "مارتا می‌گوید سایز چهل است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.talla.q5",
+     "exercise": {
+      "id": "es.a1.talla.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست واژه در جمله"
+      },
+      "stimulus": "Me gusta ___ falda del escaparate.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "este",
+       "b": "esta",
+       "c": "estos"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Me gusta ___ falda del escaparate.",
+      "feedback": {
+       "fa": "«Falda» مؤنث و مفرد است، پس «esta» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«Este» برای اسم مذکر مفرد است.",
+       "c": "«Estos» برای اسم مذکر جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.talla.q6",
+     "reorder": {
+      "id": "es.a1.talla.q6",
+      "sentence": "¿Tienes otra talla?",
+      "tokens": [
+       "¿Tienes",
+       "talla?",
+       "otra"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.talla.webp",
+   "grammarNoteIds": [
+    "demostrativos",
+    "concordancia-del-adjetivo"
+   ],
+   "unitId": "es.a1.u4",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای اشاره به چیزی نزدیک خودتان، پیش از اسم مؤنث مفرد «esta» و پیش از اسم مذکر مفرد «este» می‌آید.",
+     "examplesFr": [
+      "esta falda",
+      "este modelo"
+     ],
+     "noteId": "demostrativos"
+    },
+    {
+     "tipFa": "«falda» مؤنث و مفرد است. صفت «estrecha» هم با آن از نظر جنس و شمار هماهنگ می‌شود.",
+     "examplesFr": [
+      "La falda es estrecha.",
+      "Los pantalones son estrechos."
+     ],
+     "noteId": "concordancia-del-adjetivo"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "clothes"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo señalar una prenda y pedir otra talla."
+    ],
+    "goals": [
+     "point_out_clothing",
+     "ask_for_another_size"
+    ],
+    "reviewOf": [
+     "es.a1.cuadernos"
+    ],
+    "production": {
+     "promptFr": "Señala una falda. Di que te queda estrecha y pide una talla más grande.",
+     "promptFa": "به یک دامن اشاره کنید، بگویید برایتان تنگ است و یک سایز بزرگ‌تر بخواهید.",
+     "sampleAnswer": "Me gusta esta falda, pero me queda estrecha. ¿Tienes una talla más grande?",
+     "checklistFr": [
+      "Usa esta para señalar la falda.",
+      "Di cómo te queda.",
+      "Pide una talla más grande."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "¿Qué talla pide Lucía?",
+     "options": {
+      "a": "La treinta y ocho",
+      "b": "La cuarenta y dos",
+      "c": "La cuarenta"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  },
+  {
+   "id": "es.a1.cambio",
+   "targetLanguage": "es",
+   "titleFr": "¿Tiene cambio?",
+   "objectiveFr": "Pide cambio y di qué dinero llevas.",
+   "speakers": {
+    "Manuel": {
+     "gender": "male",
+     "age": "senior",
+     "look": "Bald crown with grey sides, broad build, brown vest and pale shirt"
+    },
+    "Teresa": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark curly bob, full build, red blouse and black skirt"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Manuel",
+     "french": "Buenos días. ¿Cuánto cuesta el periódico?",
+     "persian": "صبح بخیر. روزنامه چند یوروست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Teresa",
+     "french": "Dos euros, Manuel.",
+     "persian": "دو یورو، مانوئل."
+    },
+    {
+     "id": "t3",
+     "speaker": "Manuel",
+     "french": "Solo tengo un billete de veinte euros. ¿Tiene cambio?",
+     "persian": "فقط یک اسکناس بیست‌یورویی دارم. پول خرد دارید؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Teresa",
+     "french": "No, lo siento. No tengo cambio.",
+     "persian": "نه، متأسفم. پول خرد ندارم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Manuel",
+     "french": "Un momento... ¡Tengo monedas en el bolsillo!",
+     "persian": "یک لحظه... توی جیبم سکه دارم!",
+     "image": "images/es/a1/es.a1.cambio-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Teresa",
+     "french": "¿Le llega para el periódico?",
+     "persian": "پولتون برای روزنامه می‌رسه؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Manuel",
+     "french": "Sí, dos monedas de un euro. Aquí tiene.",
+     "persian": "بله، دو تا سکهٔ یک‌یورویی دارم. بفرمایید."
+    },
+    {
+     "id": "t8",
+     "speaker": "Teresa",
+     "french": "Muchas gracias. Aquí tiene el periódico.",
+     "persian": "خیلی ممنون. بفرمایید، این هم روزنامه."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "el periódico",
+     "persian": "روزنامه"
+    },
+    {
+     "french": "un billete de veinte euros",
+     "persian": "یک اسکناس بیست‌یورویی"
+    },
+    {
+     "french": "¿Tiene cambio?",
+     "persian": "پول خرد دارید؟"
+    },
+    {
+     "french": "el bolsillo",
+     "persian": "جیب"
+    },
+    {
+     "french": "dos monedas de un euro",
+     "persian": "دو سکهٔ یک‌یورویی"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا وقتی می‌خواهید با اسکناس درشت خرید کنید، با «¿Tiene cambio?» می‌پرسید که فروشنده برای برگرداندن بقیهٔ پول خرد دارد یا نه.",
+   "questions": [
+    {
+     "id": "es.a1.cambio.q1",
+     "exercise": {
+      "id": "es.a1.cambio.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن قیمت روزنامه"
+      },
+      "stimulus": "Manuel: Buenos días. ¿Cuánto cuesta el periódico?\nTeresa: Dos euros, Manuel.",
+      "prompt": {
+       "fr": "¿Cuánto cuesta el periódico?",
+       "fa": "روزنامه چند یوروست؟"
+      },
+      "options": {
+       "a": "Un euro",
+       "b": "Veinte euros",
+       "c": "Dos euros"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Manuel: Buenos días. ¿Cuánto cuesta el periódico?\nTeresa: Dos euros, Manuel.",
+      "feedback": {
+       "fa": "روزنامه دو یوروست."
+      },
+      "distractorFeedback": {
+       "a": "ترِسا می‌گوید قیمت روزنامه دو یوروست.",
+       "b": "ترِسا می‌گوید «Dos euros»، یعنی دو یورو."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cambio.q2",
+     "exercise": {
+      "id": "es.a1.cambio.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ارزش اسکناس"
+      },
+      "stimulus": "Manuel: Solo tengo un billete de veinte euros. ¿Tiene cambio?",
+      "prompt": {
+       "fr": "¿De cuánto es el billete de Manuel?",
+       "fa": "ارزش اسکناس مانوئل چند یوروست؟"
+      },
+      "options": {
+       "a": "De diez euros",
+       "b": "De veinte euros",
+       "c": "De cinco euros"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Solo tengo un billete de veinte euros. ¿Tiene cambio?",
+      "feedback": {
+       "fa": "مانوئل اسکناس بیست‌یورویی دارد."
+      },
+      "distractorFeedback": {
+       "a": "«Veinte» یعنی بیست.",
+       "c": "پنج به اسپانیایی «cinco» است. مانوئل می‌گوید «veinte»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cambio.q3",
+     "exercise": {
+      "id": "es.a1.cambio.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن پاسخ فروشنده به درخواست پول خرد"
+      },
+      "stimulus": "Manuel: Solo tengo un billete de veinte euros. ¿Tiene cambio?\nTeresa: No, lo siento. No tengo cambio.",
+      "prompt": {
+       "fr": "¿Qué dice Teresa sobre el cambio?",
+       "fa": "ترِسا دربارهٔ پول خرد چه می‌گوید؟"
+      },
+      "options": {
+       "a": "No tiene cambio.",
+       "b": "Tiene cambio.",
+       "c": "Necesita cambio."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Manuel: Solo tengo un billete de veinte euros. ¿Tiene cambio?\nTeresa: No, lo siento. No tengo cambio.",
+      "feedback": {
+       "fa": "ترِسا می‌گوید پول خرد ندارد."
+      },
+      "distractorFeedback": {
+       "b": "ترِسا می‌گوید «No tengo cambio».",
+       "c": "مانوئل از ترِسا پول خرد می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cambio.q4",
+     "exercise": {
+      "id": "es.a1.cambio.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ارزش هر سکه"
+      },
+      "stimulus": "Manuel: Sí, dos monedas de un euro. Aquí tiene.",
+      "prompt": {
+       "fr": "¿Cuánto vale cada moneda?",
+       "fa": "ارزش هر سکه چقدر است؟"
+      },
+      "options": {
+       "a": "Dos euros",
+       "b": "Un euro",
+       "c": "Cincuenta céntimos"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sí, dos monedas de un euro. Aquí tiene.",
+      "feedback": {
+       "fa": "هر سکه یک یورو می‌ارزد."
+      },
+      "distractorFeedback": {
+       "a": "دو تعداد سکه‌هاست و هر سکه یک یورو می‌ارزد.",
+       "c": "مانوئل می‌گوید «de un euro»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cambio.q5",
+     "exercise": {
+      "id": "es.a1.cambio.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست واژه در جمله"
+      },
+      "stimulus": "Sí, dos monedas de ___ euro. Aquí tiene.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "uno",
+       "b": "una",
+       "c": "un"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Sí, dos monedas de ___ euro. Aquí tiene.",
+      "feedback": {
+       "fa": "پیش از «euro» از «un» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "پیش از اسم مذکر مفرد «uno» به «un» تبدیل می‌شود.",
+       "b": "«Euro» مذکر است و «una» برای اسم مؤنث می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.cambio.q6",
+     "reorder": {
+      "id": "es.a1.cambio.q6",
+      "sentence": "No tengo cambio.",
+      "tokens": [
+       "No",
+       "cambio.",
+       "tengo"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.cambio.webp",
+   "grammarNoteIds": [
+    "negacion",
+    "numeros"
+   ],
+   "unitId": "es.a1.u4",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای منفی کردن جمله، «no» را پیش از فعل می‌آوریم. در پاسخ کوتاه می‌توانید اول «No» بگویید و بعد جملهٔ منفی را بیاورید.",
+     "examplesFr": [
+      "No tengo cambio.",
+      "No, no tengo monedas."
+     ],
+     "noteId": "negacion"
+    },
+    {
+     "tipFa": "پیش از اسم مذکر «euro» عدد یک به صورت «un» می‌آید. برای دو یورو هم اسم را جمع می‌بندیم.",
+     "examplesFr": [
+      "un euro",
+      "dos euros",
+      "veinte euros"
+     ],
+     "noteId": "numeros"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "prices"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo pedir cambio y decir qué dinero llevo."
+    ],
+    "goals": [
+     "ask_for_change",
+     "state_cash_on_hand"
+    ],
+    "reviewOf": [
+     "es.a1.cafe",
+     "es.a1.primos"
+    ],
+    "production": {
+     "promptFr": "El periódico cuesta dos euros. Di que solo tienes un billete de diez y pide cambio a la vendedora.",
+     "promptFa": "روزنامه دو یوروست. به فروشنده بگویید فقط یک اسکناس ده‌یورویی دارید و بپرسید پول خرد دارد یا نه.",
+     "sampleAnswer": "Solo tengo un billete de diez euros. ¿Tiene cambio?",
+     "checklistFr": [
+      "Di qué billete tienes.",
+      "Pide cambio usando usted."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Dónde tiene Manuel las monedas?",
+     "options": {
+      "a": "En el bolsillo",
+      "b": "En la bolsa",
+      "c": "En la mano"
+     },
+     "correctOptionId": "a"
+    }
+   }
+  }
+ ]
+}

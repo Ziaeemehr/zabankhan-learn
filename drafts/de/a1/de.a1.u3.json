@@ -1,0 +1,1124 @@
+{
+ "unit": {
+  "id": "de.a1.u3",
+  "level": "A1",
+  "titleFr": "Meine Familie",
+  "titleFa": "خانوادهٔ من",
+  "order": 3,
+  "cover": "family",
+  "file": "a1/de.a1.u3.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u3.review.application",
+    "exercise": {
+     "id": "de.a1.u3.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص نسبت گرتا با میا"
+     },
+     "stimulus": "Mia: Das bist doch du, oder?\nNina: Nein! Das ist deine Oma.\nMia: Oma Greta? So jung?",
+     "prompt": {
+      "fr": "Wer ist Greta für Mia?",
+      "fa": "گرتا چه نسبتی با میا دارد؟"
+     },
+     "options": {
+      "a": "Sie ist ihre Schwester.",
+      "b": "Sie ist ihre Oma.",
+      "c": "Sie ist ihre Mama."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Das ist deine Oma.",
+     "feedback": {
+      "fa": "نینا به میا می‌گوید زن توی عکس مادربزرگ اوست."
+     },
+     "distractorFeedback": {
+      "a": "Schwester یعنی خواهر. نینا می‌گوید Oma.",
+      "c": "میا اول فکر می‌کند این زن مادرش است. نینا می‌گوید او مادربزرگ میا است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u3.assessment.application",
+    "exercise": {
+     "id": "de.a1.u3.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "محاسبهٔ تعداد جاهای لازم برای بازی"
+     },
+     "stimulus": "Lotte: Ich habe zwei Brüder. Und du?\nEmil: Ich habe zwei Schwestern.\nLotte: Dann sind wir sechs!\nEmil: Ich reserviere sechs Plätze für uns.",
+     "prompt": {
+      "fr": "Emil und Lotte spielen mit ihren Geschwistern. Wie viele Plätze brauchen sie?",
+      "fa": "امیل و لوته با خواهر و برادرهایشان بازی می‌کنند. چند جا لازم دارند؟"
+     },
+     "options": {
+      "a": "Vier Plätze",
+      "b": "Fünf Plätze",
+      "c": "Sechs Plätze"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Ich reserviere sechs Plätze für uns.",
+     "feedback": {
+      "fa": "دو برادر لوته و دو خواهر امیل با خود امیل و لوته شش نفر می‌شوند."
+     },
+     "distractorFeedback": {
+      "a": "چهار نفر فقط خواهرها و برادرها هستند. خود امیل و لوته را هم بشمارید.",
+      "b": "لوته و امیل هر کدام دو خواهر یا برادر دارند. با خودشان می‌شوند شش نفر."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.foto",
+   "targetLanguage": "de",
+   "titleFr": "Wer ist das auf dem Foto?",
+   "objectiveFr": "Sag, wer auf einem Familienfoto zu sehen ist.",
+   "speakers": {
+    "Mia": {
+     "gender": "female",
+     "age": "child",
+     "look": "Blond pigtails, small and wiry, yellow sweatshirt and striped leggings"
+    },
+    "Nina": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Shoulder-length blond waves, medium build, teal sweater and black trousers"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Mia",
+     "french": "Mama, schau mal! Ein altes Foto!",
+     "persian": "مامان، نگاه کن! یه عکس قدیمی!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Nina",
+     "french": "Ja, das ist hier in Bonn.",
+     "persian": "آره، این عکس همین‌جا توی بُن گرفته شده."
+    },
+    {
+     "id": "t3",
+     "speaker": "Mia",
+     "french": "Das bist doch du, oder?",
+     "persian": "این تویی، مگه نه؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Nina",
+     "french": "Nein! Das ist deine Oma.",
+     "persian": "نه، این مامان‌بزرگته.",
+     "image": "images/de/a1/de.a1.foto-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Mia",
+     "french": "Oma Greta? So jung?",
+     "persian": "مامان‌بزرگ گرتا؟ این‌قدر جوون؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Nina",
+     "french": "Ja, da ist sie erst zwanzig.",
+     "persian": "آره، توی این عکس فقط بیست سالشه."
+    },
+    {
+     "id": "t7",
+     "speaker": "Mia",
+     "french": "Sie hat Locken, genau wie du!",
+     "persian": "موهاش درست مثل موهای تو فره!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Nina",
+     "french": "Ja, die habe ich von ihr.",
+     "persian": "آره، فرِ موهام رو از اون به ارث بردم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "das Foto",
+     "persian": "عکس"
+    },
+    {
+     "french": "Schau mal!",
+     "persian": "نگاه کن!"
+    },
+    {
+     "french": "die Oma",
+     "persian": "مامان‌بزرگ"
+    },
+    {
+     "french": "so jung",
+     "persian": "این‌قدر جوان"
+    },
+    {
+     "french": "die Locken",
+     "persian": "موهای فر"
+    }
+   ],
+   "usageNoteFa": "در گفت‌وگوی خانوادگی، بچه‌ها معمولاً به مادرشان Mama و به مادربزرگشان Oma می‌گویند.",
+   "questions": [
+    {
+     "id": "de.a1.foto.q1",
+     "exercise": {
+      "id": "de.a1.foto.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص چیزی که میا به مادرش نشان می‌دهد"
+      },
+      "stimulus": "Mia: Mama, schau mal! Ein altes Foto!\nNina: Ja, das ist hier in Bonn.",
+      "prompt": {
+       "fr": "Was zeigt Mia ihrer Mama?",
+       "fa": "میا چه چیزی به مادرش نشان می‌دهد؟"
+      },
+      "options": {
+       "a": "Ein neues Foto",
+       "b": "Ein altes Foto",
+       "c": "Ein altes Buch"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ein altes Foto!",
+      "feedback": {
+       "fa": "میا به مادرش یک عکس قدیمی نشان می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "میا از واژهٔ altes به معنی قدیمی استفاده می‌کند.",
+       "c": "میا می‌گوید Foto، یعنی عکس."
+      }
+     }
+    },
+    {
+     "id": "de.a1.foto.q2",
+     "exercise": {
+      "id": "de.a1.foto.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "درک برداشت اولیهٔ میا"
+      },
+      "stimulus": "Mia: Mama, schau mal! Ein altes Foto!\nNina: Ja, das ist hier in Bonn.\nMia: Das bist doch du, oder?\nNina: Nein! Das ist deine Oma.",
+      "prompt": {
+       "fr": "Was denkt Mia zuerst? Wer ist auf dem Foto?",
+       "fa": "میا اول فکر می‌کند چه کسی در عکس است؟"
+      },
+      "options": {
+       "a": "Ihre Mama",
+       "b": "Ihre Oma",
+       "c": "Ihre Schwester"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Das bist doch du, oder?",
+      "feedback": {
+       "fa": "میا رو به مادرش می‌گوید «این تویی، مگه نه؟»"
+      },
+      "distractorFeedback": {
+       "b": "نینا بعداً توضیح می‌دهد که این زن مادربزرگ میا است.",
+       "c": "میا با مادرش حرف می‌زند و به او می‌گوید du."
+      }
+     }
+    },
+    {
+     "id": "de.a1.foto.q3",
+     "exercise": {
+      "id": "de.a1.foto.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل فعل sein برای du"
+      },
+      "stimulus": "Das ___ doch du, oder?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "bin",
+       "b": "ist",
+       "c": "bist"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Das ___ doch du, oder?",
+      "feedback": {
+       "fa": "با du شکل فعل sein می‌شود bist."
+      },
+      "distractorFeedback": {
+       "a": "با ich از bin استفاده می‌کنیم.",
+       "b": "با sie یا er از ist استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.foto.q4",
+     "exercise": {
+      "id": "de.a1.foto.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص نام مادربزرگ"
+      },
+      "stimulus": "Nina: Nein! Das ist deine Oma.\nMia: Oma Greta? So jung?",
+      "prompt": {
+       "fr": "Wie heißt die Oma auf dem Foto?",
+       "fa": "اسم مادربزرگی که در عکس است چیست؟"
+      },
+      "options": {
+       "a": "Mia",
+       "b": "Nina",
+       "c": "Greta"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Oma Greta?",
+      "feedback": {
+       "fa": "میا می‌گوید Oma Greta، یعنی مامان‌بزرگ گرتا."
+      },
+      "distractorFeedback": {
+       "a": "میا اسم دختری است که عکس را به مادرش نشان می‌دهد.",
+       "b": "نینا مادر میا است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.foto.q5",
+     "exercise": {
+      "id": "de.a1.foto.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب صفت ملکی برای Oma"
+      },
+      "stimulus": "Nein! Das ist ___ Oma.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "deine",
+       "b": "dein",
+       "c": "deinen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nein! Das ist ___ Oma.",
+      "feedback": {
+       "fa": "برای اسم مؤنث Oma در این جمله از deine استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "b": "در این جمله برای اسم مذکر مثل Opa می‌گوییم dein Opa.",
+       "c": "در این جمله Oma مؤنث است و به شکل deine نیاز دارد."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.foto.q6",
+     "reorder": {
+      "id": "de.a1.foto.q6",
+      "sentence": "Das ist deine Oma.",
+      "tokens": [
+       "deine",
+       "Oma.",
+       "ist",
+       "Das"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.foto.webp",
+   "grammarNoteIds": [
+    "possessivartikel",
+    "verb-sein"
+   ],
+   "unitId": "de.a1.u3",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن «مادربزرگ من» و «مادربزرگ تو» از meine و deine استفاده می‌کنیم، چون Oma مؤنث است.",
+     "examplesFr": [
+      "Das ist meine Oma.",
+      "Das ist deine Oma."
+     ],
+     "noteId": "possessivartikel"
+    },
+    {
+     "tipFa": "وقتی به کسی در عکس اشاره می‌کنید، برای «این تویی» از bist و برای «این مادربزرگ توست» از ist استفاده می‌کنید.",
+     "examplesFr": [
+      "Das bist du.",
+      "Das ist deine Oma."
+     ],
+     "noteId": "verb-sein"
+    }
+   ],
+   "resourceTags": [
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, wer auf einem Familienfoto zu sehen ist."
+    ],
+    "goals": [
+     "identify_relatives_in_a_photo"
+    ],
+    "reviewOf": [
+     "de.a1.greeting",
+     "de.a1.buchstabieren"
+    ],
+    "production": {
+     "promptFr": "Zeig ein Familienfoto. Sag, wer die beiden Personen auf dem Foto sind.",
+     "promptFa": "یک عکس خانوادگی نشان بدهید و بگویید دو نفری که در عکس هستند چه کسانی‌اند.",
+     "sampleAnswer": "Das ist meine Mama. Das ist mein Bruder.",
+     "checklistFr": [
+      "Zeig das Foto.",
+      "Nenne zwei Personen aus deiner Familie.",
+      "Benutze mein oder meine."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Wie alt ist Greta auf dem Foto?",
+     "options": {
+      "a": "Zehn Jahre",
+      "b": "Zwanzig Jahre",
+      "c": "Dreißig Jahre"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "de.a1.geschwister",
+   "targetLanguage": "de",
+   "titleFr": "Hast du Geschwister?",
+   "objectiveFr": "Frag nach Geschwistern und sag, wie viele du hast.",
+   "speakers": {
+    "Emil": {
+     "gender": "male",
+     "age": "child",
+     "look": "Untidy brown fringe, short and sturdy, red zip jacket and cargo pants"
+    },
+    "Lotte": {
+     "gender": "female",
+     "age": "child",
+     "look": "Short copper curls, small and round-faced, mint jumper and denim overalls"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Emil",
+     "french": "Lotte, wie viele Plätze brauchen wir für das Familienspiel?",
+     "persian": "لوته، برای بازی خانوادگی چند جا لازم داریم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lotte",
+     "french": "Für uns zwei und unsere Geschwister, oder?",
+     "persian": "برای خودمون دوتا و خواهر و برادرهامون، درسته؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Emil",
+     "french": "Ja! Hast du Geschwister?",
+     "persian": "آره! تو خواهر یا برادر داری؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Lotte",
+     "french": "Ich habe zwei Brüder. Und du?",
+     "persian": "من دو تا برادر دارم. تو چطور؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Emil",
+     "french": "Ich habe zwei Schwestern.",
+     "persian": "من دو تا خواهر دارم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lotte",
+     "french": "Dann sind wir sechs!",
+     "persian": "پس شش نفریم!",
+     "image": "images/de/a1/de.a1.geschwister-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Emil",
+     "french": "Ich reserviere sechs Plätze für uns.",
+     "persian": "من برای خودمون شش جا رزرو می‌کنم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Lotte",
+     "french": "Super! Ich hole meine Brüder.",
+     "persian": "عالیه! می‌رم برادرهام رو بیارم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Geschwister",
+     "persian": "خواهر و برادر"
+    },
+    {
+     "french": "die Brüder",
+     "persian": "برادرها"
+    },
+    {
+     "french": "die Schwestern",
+     "persian": "خواهرها"
+    },
+    {
+     "french": "die Plätze",
+     "persian": "جاها"
+    },
+    {
+     "french": "das Familienspiel",
+     "persian": "بازی خانوادگی"
+    }
+   ],
+   "usageNoteFa": "اگر فقط یک خواهر یا یک برادر دارید، باز هم می‌توانید به پرسش «Hast du Geschwister?» جواب مثبت بدهید.",
+   "questions": [
+    {
+     "id": "de.a1.geschwister.q1",
+     "exercise": {
+      "id": "de.a1.geschwister.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص دلیل شمارش افراد"
+      },
+      "stimulus": "Emil: Lotte, wie viele Plätze brauchen wir für das Familienspiel?\nLotte: Für uns zwei und unsere Geschwister, oder?",
+      "prompt": {
+       "fr": "Wofür brauchen die Kinder Plätze?",
+       "fa": "بچه‌ها برای چه کاری جا لازم دارند؟"
+      },
+      "options": {
+       "a": "Für den Unterricht",
+       "b": "Für das Essen",
+       "c": "Für das Familienspiel"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "für das Familienspiel",
+      "feedback": {
+       "fa": "امیل می‌پرسد برای بازی خانوادگی چند جا لازم دارند."
+      },
+      "distractorFeedback": {
+       "a": "امیل از بازی حرف می‌زند.",
+       "b": "واژهٔ Familienspiel یعنی بازی خانوادگی."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschwister.q2",
+     "exercise": {
+      "id": "de.a1.geschwister.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل haben در پرسش با du"
+      },
+      "stimulus": "Ja! ___ du Geschwister?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Haben",
+       "b": "Hast",
+       "c": "Hat"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ja! ___ du Geschwister?",
+      "feedback": {
+       "fa": "در پرسش با du از Hast استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "با Sie می‌گوییم Haben Sie. اینجا امیل دوستش را با du خطاب می‌کند.",
+       "c": "در پرسش با er یا sie از Hat استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.geschwister.q3",
+     "exercise": {
+      "id": "de.a1.geschwister.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص تعداد برادرهای لوته"
+      },
+      "stimulus": "Emil: Ja! Hast du Geschwister?\nLotte: Ich habe zwei Brüder. Und du?",
+      "prompt": {
+       "fr": "Wie viele Brüder hat Lotte?",
+       "fa": "لوته چند برادر دارد؟"
+      },
+      "options": {
+       "a": "Zwei",
+       "b": "Drei",
+       "c": "Vier"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich habe zwei Brüder.",
+      "feedback": {
+       "fa": "لوته می‌گوید دو برادر دارد."
+      },
+      "distractorFeedback": {
+       "b": "سه می‌شود drei. لوته می‌گوید zwei.",
+       "c": "چهار می‌شود vier. لوته می‌گوید zwei."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschwister.q4",
+     "exercise": {
+      "id": "de.a1.geschwister.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل جمع Schwester"
+      },
+      "stimulus": "Ich habe zwei ___.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Schwester",
+       "b": "Schwesteren",
+       "c": "Schwestern"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich habe zwei ___.",
+      "feedback": {
+       "fa": "بعد از zwei شکل جمع Schwestern می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "Schwester مفرد است.",
+       "b": "برای جمع بستن Schwester فقط n اضافه می‌کنیم، نه en."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.geschwister.q5",
+     "exercise": {
+      "id": "de.a1.geschwister.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص اینکه چه کسانی در بازی شرکت می‌کنند"
+      },
+      "stimulus": "Lotte: Für uns zwei und unsere Geschwister, oder?\nEmil: Ja! Hast du Geschwister?\nLotte: Ich habe zwei Brüder. Und du?\nEmil: Ich habe zwei Schwestern.\nLotte: Dann sind wir sechs!",
+      "prompt": {
+       "fr": "Wer spielt mit?",
+       "fa": "چه کسانی در بازی شرکت می‌کنند؟"
+      },
+      "options": {
+       "a": "Emil und Lotte mit ihren Eltern",
+       "b": "Emil und Lotte mit ihren Geschwistern",
+       "c": "Nur Emil und Lotte"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Dann sind wir sechs!",
+      "feedback": {
+       "fa": "امیل و لوته با دو برادر لوته و دو خواهر امیل شش نفر می‌شوند."
+      },
+      "distractorFeedback": {
+       "a": "لوته برادرهایش را می‌شمارد و امیل خواهرهایش را.",
+       "c": "امیل و لوته خواهرها و برادرهایشان را هم می‌شمارند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschwister.q6",
+     "reorder": {
+      "id": "de.a1.geschwister.q6",
+      "sentence": "Hast du Geschwister?",
+      "tokens": [
+       "Geschwister?",
+       "Hast",
+       "du"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.geschwister.webp",
+   "grammarNoteIds": [
+    "verb-haben",
+    "plural"
+   ],
+   "unitId": "de.a1.u3",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در این پرسش با du از hast و در پاسخ با ich از habe استفاده می‌کنید.",
+     "examplesFr": [
+      "Hast du Geschwister?",
+      "Ich habe zwei Brüder."
+     ],
+     "noteId": "verb-haben"
+    },
+    {
+     "tipFa": "جمع Bruder می‌شود Brüder. برای جمع بستن Schwester، یک n به آخر آن اضافه می‌کنیم.",
+     "examplesFr": [
+      "ein Bruder, zwei Brüder",
+      "eine Schwester, zwei Schwestern"
+     ],
+     "noteId": "plural"
+    }
+   ],
+   "resourceTags": [
+    "family",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann nach Geschwistern fragen.",
+     "Ich kann sagen, wie viele Brüder und Schwestern ich habe."
+    ],
+    "goals": [
+     "ask_about_siblings",
+     "count_your_siblings"
+    ],
+    "reviewOf": [
+     "de.a1.hausnummer",
+     "de.a1.foto"
+    ],
+    "production": {
+     "promptFr": "Frag ein Kind nach seinen Geschwistern. Sag dann, wie viele Geschwister du hast.",
+     "promptFa": "از یک کودک بپرسید خواهر یا برادر دارد یا نه. بعد بگویید خودتان چند خواهر و برادر دارید.",
+     "sampleAnswer": "Hast du Geschwister? Ich habe einen Bruder und zwei Schwestern.",
+     "checklistFr": [
+      "Frag nach Geschwistern.",
+      "Sag, wie viele Geschwister du hast."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Wer holt die Brüder?",
+     "options": {
+      "a": "Lotte",
+      "b": "Emil"
+     },
+     "correctOptionId": "a"
+    }
+   }
+  },
+  {
+   "id": "de.a1.abholen",
+   "targetLanguage": "de",
+   "titleFr": "Wer holt Mia ab?",
+   "objectiveFr": "Sag, wer Mia abholt. Benutze auch das Pronomen sie.",
+   "speakers": {
+    "Felix": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short dark hair and stubble, lean, blue checked shirt and chinos"
+    },
+    "Greta": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls, petite, lavender cardigan and patterned scarf"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Felix",
+     "french": "Greta, ich muss zurück ins Büro.",
+     "persian": "گرتا، باید برگردم دفتر."
+    },
+    {
+     "id": "t2",
+     "speaker": "Greta",
+     "french": "Jetzt schon? Mia hat noch Unterricht.",
+     "persian": "به این زودی؟ میا هنوز کلاس داره."
+    },
+    {
+     "id": "t3",
+     "speaker": "Felix",
+     "french": "Ja, leider. Wer holt Mia ab?",
+     "persian": "آره، متأسفانه. کی می‌ره دنبال میا؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Greta",
+     "french": "Ich hole sie ab.",
+     "persian": "من می‌رم دنبالش.",
+     "image": "images/de/a1/de.a1.abholen-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Felix",
+     "french": "Ach, danke! Um zwölf ist Schluss.",
+     "persian": "خیلی ممنون! ساعت دوازده کلاس تموم می‌شه."
+    },
+    {
+     "id": "t6",
+     "speaker": "Greta",
+     "french": "Gut, ich warte hier am Schultor.",
+     "persian": "باشه، همین‌جا جلوی درِ مدرسه منتظر می‌مونم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Felix",
+     "french": "Dann rufe ich Nina an.",
+     "persian": "پس به نینا زنگ می‌زنم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Greta",
+     "french": "Ja, sag ihr bitte Bescheid.",
+     "persian": "آره، لطفاً بهش خبر بده."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "zurück ins Büro",
+     "persian": "برگشتن به دفتر کار"
+    },
+    {
+     "french": "der Unterricht",
+     "persian": "کلاس درس"
+    },
+    {
+     "french": "jemanden abholen",
+     "persian": "دنبال کسی رفتن"
+    },
+    {
+     "french": "das Schultor",
+     "persian": "درِ مدرسه"
+    },
+    {
+     "french": "Bescheid sagen",
+     "persian": "خبر دادن"
+    }
+   ],
+   "usageNoteFa": "در این گفت‌وگو، Ich hole sie ab یعنی «می‌رم دنبالش». گرتا جلوی مدرسه منتظر میا می‌ماند تا او را با خودش ببرد.",
+   "questions": [
+    {
+     "id": "de.a1.abholen.q1",
+     "exercise": {
+      "id": "de.a1.abholen.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص اینکه فلیکس باید به کجا برگردد"
+      },
+      "stimulus": "Felix: Greta, ich muss zurück ins Büro.\nGreta: Jetzt schon? Mia hat noch Unterricht.",
+      "prompt": {
+       "fr": "Wohin muss Felix zurück?",
+       "fa": "فلیکس باید به کجا برگردد؟"
+      },
+      "options": {
+       "a": "Nach Hause",
+       "b": "Ins Büro",
+       "c": "In die Schule"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "ich muss zurück ins Büro",
+      "feedback": {
+       "fa": "فلیکس می‌گوید باید به دفتر کارش برگردد."
+      },
+      "distractorFeedback": {
+       "a": "فلیکس می‌گوید ins Büro، یعنی به دفتر کار.",
+       "c": "فلیکس جلوی مدرسه است و باید به دفترش برگردد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.abholen.q2",
+     "exercise": {
+      "id": "de.a1.abholen.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص کسی که دنبال میا می‌رود"
+      },
+      "stimulus": "Greta: Jetzt schon? Mia hat noch Unterricht.\nFelix: Ja, leider. Wer holt Mia ab?\nGreta: Ich hole sie ab.",
+      "prompt": {
+       "fr": "Wer holt Mia ab?",
+       "fa": "چه کسی دنبال میا می‌رود؟"
+      },
+      "options": {
+       "a": "Felix",
+       "b": "Nina",
+       "c": "Greta"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Greta: Ich hole sie ab.",
+      "feedback": {
+       "fa": "گرتا می‌گوید خودش دنبال میا می‌رود."
+      },
+      "distractorFeedback": {
+       "a": "فلیکس می‌پرسد چه کسی دنبال میا می‌رود.",
+       "b": "گرتا به پرسش فلیکس پاسخ می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.abholen.q3",
+     "exercise": {
+      "id": "de.a1.abholen.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب ضمیر مفعولی برای میا"
+      },
+      "stimulus": "Ich hole ___ ab.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "ihr",
+       "b": "sie",
+       "c": "ihnen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ich hole ___ ab.",
+      "feedback": {
+       "fa": "در جملهٔ Ich hole sie ab ضمیر sie جای Mia را می‌گیرد."
+      },
+      "distractorFeedback": {
+       "a": "در جملهٔ Ich hole Mia ab، به‌جای Mia از sie استفاده می‌کنیم. ضمیر ihr در جملهٔ Ja, sag ihr bitte Bescheid به معنی «به او» است.",
+       "c": "ضمیر ihnen یعنی «به آن‌ها». اینجا دربارهٔ میا حرف می‌زنیم و به ضمیری به معنی «او را» نیاز داریم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.abholen.q4",
+     "exercise": {
+      "id": "de.a1.abholen.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص ساعت پایان کلاس"
+      },
+      "stimulus": "Felix: Ach, danke! Um zwölf ist Schluss.\nGreta: Gut, ich warte hier am Schultor.",
+      "prompt": {
+       "fr": "Wann ist der Unterricht zu Ende?",
+       "fa": "کلاس چه ساعتی تمام می‌شود؟"
+      },
+      "options": {
+       "a": "Um zwölf",
+       "b": "Um elf",
+       "c": "Um zwei"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Um zwölf ist Schluss.",
+      "feedback": {
+       "fa": "فلیکس می‌گوید کلاس ساعت دوازده تمام می‌شود."
+      },
+      "distractorFeedback": {
+       "b": "یازده می‌شود elf. فلیکس می‌گوید zwölf.",
+       "c": "دو می‌شود zwei. فلیکس می‌گوید zwölf."
+      }
+     }
+    },
+    {
+     "id": "de.a1.abholen.q5",
+     "exercise": {
+      "id": "de.a1.abholen.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف بخش اصلی فعل abholen با ich"
+      },
+      "stimulus": "Ich ___ sie ab.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "holt",
+       "b": "holen",
+       "c": "hole"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich ___ sie ab.",
+      "feedback": {
+       "fa": "با ich از hole استفاده می‌کنیم و ab در پایان جمله می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "برای Greta می‌گوییم Greta holt sie ab.",
+       "b": "برای wir می‌گوییم Wir holen sie ab."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.abholen.q6",
+     "reorder": {
+      "id": "de.a1.abholen.q6",
+      "sentence": "Wer holt Mia ab?",
+      "tokens": [
+       "Mia",
+       "Wer",
+       "ab?",
+       "holt"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.abholen.webp",
+   "grammarNoteIds": [
+    "akkusativ-pronomen",
+    "trennbare-verben"
+   ],
+   "unitId": "de.a1.u3",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "وقتی نام میا را گفته‌ایم، می‌توانیم در جملهٔ بعد به‌جای نامش از sie استفاده کنیم. در این جمله sie یعنی «او را».",
+     "examplesFr": [
+      "Ich hole Mia ab.",
+      "Ich hole sie ab."
+     ],
+     "noteId": "akkusativ-pronomen"
+    },
+    {
+     "tipFa": "در جمله‌های خبری این درس، بخش صرف‌شدهٔ فعل abholen در جایگاه دوم می‌آید و ab در پایان جمله قرار می‌گیرد.",
+     "examplesFr": [
+      "Ich hole sie ab.",
+      "Greta holt Mia ab."
+     ],
+     "noteId": "trennbare-verben"
+    }
+   ],
+   "resourceTags": [
+    "family",
+    "school",
+    "work"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, wer jemanden abholt.",
+     "Ich kann statt eines Namens ein Pronomen benutzen."
+    ],
+    "goals": [
+     "say_who_picks_someone_up",
+     "use_an_object_pronoun"
+    ],
+    "reviewOf": [
+     "de.a1.morning",
+     "de.a1.foto"
+    ],
+    "production": {
+     "promptFr": "Sag, wer Mia abholt. Sag auch, wann die Person sie abholt. Benutze im zweiten Satz sie.",
+     "promptFa": "بگویید چه کسی دنبال میا می‌رود. در جملهٔ دوم بگویید چه ساعتی دنبال او می‌رود و به‌جای اسم میا از sie استفاده کنید.",
+     "sampleAnswer": "Greta holt Mia ab. Greta holt sie um zwölf ab.",
+     "checklistFr": [
+      "Nenne die Person, die Mia abholt.",
+      "Sag die Uhrzeit.",
+      "Ersetze Mia im zweiten Satz durch sie."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Wo wartet Greta?",
+     "options": {
+      "a": "Im Büro",
+      "b": "Am Schultor",
+      "c": "Zu Hause"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  }
+ ]
+}

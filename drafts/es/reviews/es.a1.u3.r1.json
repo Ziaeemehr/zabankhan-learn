@@ -1,0 +1,195 @@
+{
+ "unit": "es.a1.u3",
+ "round": 1,
+ "findings": [
+  {
+   "id": "es.a1.foto",
+   "severity": "blocker",
+   "problem": "The checker requires an image path, but the requested format uses the string 2.",
+   "fix": "Set the turning point to the requested string. The checker still flags this field.",
+   "open": true
+  },
+  {
+   "id": "es.a1.primos",
+   "severity": "blocker",
+   "problem": "The checker requires an image path, but the requested format uses the string 2.",
+   "fix": "Set the turning point to the requested string. The checker still flags this field.",
+   "open": true
+  },
+  {
+   "id": "es.a1.abuelos",
+   "severity": "blocker",
+   "problem": "The checker requires an image path, but the requested format uses the string 2.",
+   "fix": "Set the turning point to the requested string. The checker still flags this field.",
+   "open": true
+  },
+  {
+   "id": "es.a1.foto.t6",
+   "severity": "major",
+   "problem": "The Persian identifies a maternal great-aunt even though Rosa could be either grandmother.",
+   "fix": "Use the relationship established by the scene, the grandmother’s sister.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q1",
+   "severity": "minor",
+   "problem": "The stimulus leaves the girl and the photo implicit. The Persian feedback can mean that Mateo is asking his mother.",
+   "fix": "Include the two turns identifying the photo and clarify what Mateo asks.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q3",
+   "severity": "minor",
+   "problem": "The objective asks for a cause and the Persian possessive can refer to Ana’s mother.",
+   "fix": "Focus on resemblance and identify Mateo as the person whose mother is meant.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q4",
+   "severity": "minor",
+   "problem": "The feedback identifies Ana as Rosa’s sister without giving learners the turn that establishes this.",
+   "fix": "Include the introduction and the location in the same extract.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto.q5",
+   "severity": "major",
+   "problem": "The tip equates prenominal possessives with standalone Persian possessives, and the objective counts people instead of marking noun number.",
+   "fix": "Explain the forms through kinship examples and distinguish tu from tuyo in the feedback.",
+   "open": false
+  },
+  {
+   "id": "es.a1.foto",
+   "severity": "minor",
+   "problem": "The Spanish production prompt allows a name alone, while the Persian prompt and checklist require a relationship.",
+   "fix": "Ask for the relationship in both languages.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t1",
+   "severity": "minor",
+   "problem": "The dialogue leaves the family setting implicit and the Persian opening is awkward.",
+   "fix": "Specify the family picnic and use a natural inclusive headcount.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t2",
+   "severity": "major",
+   "problem": "The Persian restricts primos to the sons of a maternal aunt.",
+   "fix": "Ask about the children of all four kinds of aunt and uncle.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t3",
+   "severity": "major",
+   "problem": "Having two cousins does not establish that they will attend. The Persian also invents their branch of the family.",
+   "fix": "Confirm that both boys are coming and use the established context in Persian.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t4",
+   "severity": "major",
+   "problem": "The same attendance assumption and an unsupported paternal relationship affect Mateo’s reply.",
+   "fix": "Confirm that both girls are coming without assigning a branch of the family. Update the quoted turns and the full line in question 5.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t7",
+   "severity": "minor",
+   "problem": "The Persian interjection lacks a pause.",
+   "fix": "Add the comma after the affirmative.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q1",
+   "severity": "minor",
+   "problem": "The Persian question is awkward and the last explanation generalizes cousins to all relatives.",
+   "fix": "Simplify the question and identify the cousins in the explanation.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q2",
+   "severity": "major",
+   "problem": "The Persian asks about maternal cousins only and the explanation for four is unnatural.",
+   "fix": "Use the full kinship range and explain dos directly.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q3",
+   "severity": "major",
+   "problem": "Dos primos can include female cousins and the Persian key invents a paternal uncle.",
+   "fix": "Use a distinct sibling distractor and explain primas without specifying the family branch.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.q4",
+   "severity": "major",
+   "problem": "The extract omits the four cousins and the feedback assigns unsupported family branches.",
+   "fix": "Include both replies and refer to the two girls and two boys already counted.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos",
+   "severity": "minor",
+   "problem": "The study goal narrows the curriculum to cousins and a picnic. The Persian production prompt sounds like a question about the learner’s own children.",
+   "fix": "Restore the family counting goal and ask how many of the cousins are boys and girls.",
+   "open": false
+  },
+  {
+   "id": "es.a1.u3.assessment.application",
+   "severity": "major",
+   "problem": "The extract does not establish the picnic or who is attending, and the Persian feedback invents exact family ties.",
+   "fix": "Include the picnic question and attendance confirmations and explain the total without adding relationships.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.t4",
+   "severity": "minor",
+   "problem": "The Persian leaves out the contrast between different cities.",
+   "fix": "Make the separate cities explicit.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.t5",
+   "severity": "major",
+   "problem": "Rosa asks Manuel about absent third parties even though she greets all three and the goal is to address a group.",
+   "fix": "Address Luis and Ana directly and update the vocabulary, question 3 extract and question 6 reorder.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos",
+   "severity": "minor",
+   "problem": "The location gloss is incomplete and the singular city entry does not reflect the dialogue’s plural.",
+   "fix": "Use a natural Persian location phrase and the plural noun with its article.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.q3",
+   "severity": "minor",
+   "problem": "The Persian explanation for Manuel uses an unnatural construction.",
+   "fix": "State directly where Manuel says Ana lives.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.q4",
+   "severity": "minor",
+   "problem": "The objective asks about Rosa’s feelings, while the question asks about an activity and assumes a time.",
+   "fix": "Ask about the shared activity and give the context for the three siblings.",
+   "open": false
+  },
+  {
+   "id": "es.a1.abuelos.q5",
+   "severity": "major",
+   "problem": "Vivimos can include the speaker in the group under a different reading of the sentence.",
+   "fix": "Use a third-person singular distractor and explain the agreement.",
+   "open": false
+  },
+  {
+   "id": "es.a1.primos.t6",
+   "severity": "minor",
+   "problem": "The Persian wording for the two speakers is awkward.",
+   "fix": "Use the natural inclusive form for the pair.",
+   "open": false
+  }
+ ]
+}

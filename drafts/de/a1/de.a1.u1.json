@@ -1,0 +1,1123 @@
+{
+ "unit": {
+  "id": "de.a1.u1",
+  "level": "A1",
+  "titleFr": "Erste Gespräche",
+  "titleFa": "اولین گفت‌وگوها",
+  "order": 1,
+  "cover": "meeting",
+  "file": "a1/de.a1.u1.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u1.review.application",
+    "exercise": {
+     "id": "de.a1.u1.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص پاسخ به ابراز خوشوقتی"
+     },
+     "stimulus": "Jonas: Ich heiße Jonas. Freut mich!\nAnna: Freut mich auch! Woher kommst du?",
+     "prompt": {
+      "fr": "Was antwortet Anna?",
+      "fa": "آنا بعد از معرفی یوناس چه می‌گوید؟"
+     },
+     "options": {
+      "a": "Freut mich auch!",
+      "b": "Gute Nacht!",
+      "c": "Bis morgen!"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Freut mich auch!",
+     "feedback": {
+      "fa": "آنا می‌گوید او هم از آشنایی با یوناس خوشحال است."
+     },
+     "distractorFeedback": {
+      "b": "Gute Nacht یعنی شب‌بخیر. آنا از آشنایی ابراز خوشحالی می‌کند.",
+      "c": "Bis morgen یعنی تا فردا. آنا از آشنایی ابراز خوشحالی می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u1.assessment.application",
+    "exercise": {
+     "id": "de.a1.u1.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص مبلغی که مشتری می‌پردازد"
+     },
+     "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.\nClara: Hier sind sechs Euro. Danke!",
+     "prompt": {
+      "fr": "Wie viel Geld gibt Clara Martin?",
+      "fa": "کلارا چقدر پول به مارتین می‌دهد؟"
+     },
+     "options": {
+      "a": "Acht Euro",
+      "b": "Sechs Euro",
+      "c": "Zehn Euro"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Hier sind sechs Euro.",
+     "feedback": {
+      "fa": "کلارا هنگام پرداخت می‌گوید Hier sind sechs Euro، یعنی «بفرمایید، شش یورو»."
+     },
+     "distractorFeedback": {
+      "a": "کلارا می‌گوید sechs، یعنی شش.",
+      "c": "کلارا شش یورو می‌دهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.greeting",
+   "targetLanguage": "de",
+   "titleFr": "Hallo, ich bin Anna!",
+   "objectiveFr": "Begrüße jemanden, stell dich vor und frag nach dem Namen und der Herkunft.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Anna",
+     "french": "Hallo! Bist du auch im Deutschkurs?",
+     "persian": "سلام! تو هم در کلاس آلمانی هستی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Jonas",
+     "french": "Ja. Heute ist mein erster Tag hier.",
+     "persian": "بله. امروز اولین روزم اینجاست."
+    },
+    {
+     "id": "t3",
+     "speaker": "Anna",
+     "french": "Ich bin Anna. Wie heißt du?",
+     "persian": "من آنا هستم. اسمت چیست؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Jonas",
+     "french": "Ich heiße Jonas. Freut mich!",
+     "persian": "اسمم یوناس است. خوشوقتم!"
+    },
+    {
+     "id": "t5",
+     "speaker": "Anna",
+     "french": "Freut mich auch! Woher kommst du?",
+     "persian": "من هم از آشنایی با تو خوشحالم! اهل کجایی؟",
+     "image": "images/de/a1/de.a1.greeting-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Jonas",
+     "french": "Ich komme aus Bremen. Und du?",
+     "persian": "من اهل برمن هستم. تو چطور؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Anna",
+     "french": "Ich komme aus Bonn.",
+     "persian": "من اهل بن هستم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Jonas",
+     "french": "Ah, schön! Komm, der Kurs fängt an.",
+     "persian": "چه خوب! بیا، کلاس دارد شروع می‌شود."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Hallo!",
+     "persian": "سلام!"
+    },
+    {
+     "french": "der Deutschkurs",
+     "persian": "کلاس زبان آلمانی"
+    },
+    {
+     "french": "Wie heißt du?",
+     "persian": "اسمت چیست؟"
+    },
+    {
+     "french": "Freut mich!",
+     "persian": "خوشوقتم!"
+    },
+    {
+     "french": "Woher kommst du?",
+     "persian": "اهل کجایی؟"
+    }
+   ],
+   "usageNoteFa": "آنا و یوناس هم‌کلاسی‌اند و همدیگر را با du خطاب می‌کنند. در موقعیت رسمی می‌توانید از پرسش Woher kommen Sie? استفاده کنید.",
+   "questions": [
+    {
+     "id": "de.a1.greeting.q1",
+     "exercise": {
+      "id": "de.a1.greeting.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص نوع کلاس"
+      },
+      "stimulus": "Anna: Hallo! Bist du auch im Deutschkurs?\nJonas: Ja. Heute ist mein erster Tag hier.",
+      "prompt": {
+       "fr": "In welchem Kurs sind Anna und Jonas?",
+       "fa": "آنا و یوناس در چه کلاسی هستند؟"
+      },
+      "options": {
+       "a": "Im Deutschkurs",
+       "b": "Im Englischkurs",
+       "c": "Im Kochkurs"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Bist du auch im Deutschkurs?",
+      "feedback": {
+       "fa": "آنا دربارهٔ کلاس آلمانی می‌پرسد و یوناس جواب مثبت می‌دهد."
+      },
+      "distractorFeedback": {
+       "b": "آنا می‌گوید Deutschkurs، یعنی کلاس آلمانی.",
+       "c": "آنا از کلاس آشپزی حرف نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.greeting.q2",
+     "exercise": {
+      "id": "de.a1.greeting.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه یوناس تازه‌وارد است"
+      },
+      "stimulus": "Anna: Hallo! Bist du auch im Deutschkurs?\nJonas: Ja. Heute ist mein erster Tag hier.",
+      "prompt": {
+       "fr": "Ist heute sein erster Tag hier?",
+       "fa": "آیا امروز اولین روز یوناس در این کلاس است؟"
+      },
+      "options": {
+       "a": "Nein, er ist schon lange hier.",
+       "b": "Ja, heute ist sein erster Tag."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Heute ist mein erster Tag hier.",
+      "feedback": {
+       "fa": "یوناس می‌گوید امروز اولین روزش در کلاس است."
+      },
+      "distractorFeedback": {
+       "a": "یوناس می‌گوید امروز اولین روزش است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.greeting.q3",
+     "exercise": {
+      "id": "de.a1.greeting.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل فعل heißen برای ich"
+      },
+      "stimulus": "Ich ___ Jonas. Freut mich!",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "heißt",
+       "b": "heißen",
+       "c": "heiße"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich ___ Jonas. Freut mich!",
+      "feedback": {
+       "fa": "با ich می‌گوییم Ich heiße Jonas."
+      },
+      "distractorFeedback": {
+       "a": "با du می‌گوییم heißt. اینجا با ich باید بگوییم heiße.",
+       "b": "با ich باید بگویید heiße."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.greeting.q4",
+     "exercise": {
+      "id": "de.a1.greeting.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه یوناس اهل کجاست"
+      },
+      "stimulus": "Anna: Freut mich auch! Woher kommst du?\nJonas: Ich komme aus Bremen. Und du?",
+      "prompt": {
+       "fr": "Woher kommt Jonas?",
+       "fa": "یوناس اهل کجاست؟"
+      },
+      "options": {
+       "a": "Aus Bremen",
+       "b": "Aus Bonn",
+       "c": "Aus Köln"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich komme aus Bremen.",
+      "feedback": {
+       "fa": "یوناس می‌گوید اهل برمن است."
+      },
+      "distractorFeedback": {
+       "b": "یوناس نام برمن را می‌گوید.",
+       "c": "یوناس می‌گوید اهل برمن است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.greeting.q5",
+     "exercise": {
+      "id": "de.a1.greeting.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص شهر آنا"
+      },
+      "stimulus": "Jonas: Ich komme aus Bremen. Und du?\nAnna: Ich komme aus Bonn.",
+      "prompt": {
+       "fr": "Woher kommt Anna?",
+       "fa": "آنا اهل کجاست؟"
+      },
+      "options": {
+       "a": "Aus Köln",
+       "b": "Aus Bonn",
+       "c": "Aus Bremen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ich komme aus Bonn.",
+      "feedback": {
+       "fa": "آنا می‌گوید اهل بن است."
+      },
+      "distractorFeedback": {
+       "a": "آنا بن را نام می‌برد.",
+       "c": "یوناس اهل برمن است. آنا می‌گوید اهل بن است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.greeting.q6",
+     "reorder": {
+      "id": "de.a1.greeting.q6",
+      "sentence": "Ich komme aus Bonn.",
+      "tokens": [
+       "Bonn.",
+       "komme",
+       "Ich",
+       "aus"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.greeting.webp",
+   "grammarNoteIds": [
+    "du-sie",
+    "w-fragen"
+   ],
+   "unitId": "de.a1.u1",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای خطاب دوستانه از du و برای خطاب رسمی از Sie استفاده می‌کنید. شکل فعل هم تغییر می‌کند. در دو نمونهٔ زیر به kommst و kommen دقت کنید.",
+     "examplesFr": [
+      "Woher kommst du?",
+      "Woher kommen Sie?"
+     ],
+     "noteId": "du-sie"
+    },
+    {
+     "tipFa": "برای پرسیدن نام کسی از Wie استفاده می‌کنید. برای پرسیدن اینکه اهل کجاست، از Woher استفاده می‌کنید. در هر دو پرسش، فعل بلافاصله بعد از واژهٔ پرسشی می‌آید.",
+     "examplesFr": [
+      "Wie heißt du?",
+      "Woher kommst du?"
+     ],
+     "noteId": "w-fragen"
+    }
+   ],
+   "resourceTags": [
+    "greetings",
+    "introductions"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann jemanden begrüßen und nach dem Namen fragen.",
+     "Ich kann meinen Namen sagen und fragen, woher jemand kommt.",
+     "Ich kann sagen, woher ich komme."
+    ],
+    "goals": [
+     "greet_someone",
+     "ask_for_a_name",
+     "give_your_name",
+     "ask_where_someone_is_from",
+     "say_where_you_are_from"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Sag Hallo. Nenne deinen Namen und deine Stadt. Frag nach dem Namen und der Stadt der anderen Person.",
+     "promptFa": "سلام کنید، نامتان را بگویید و بگویید اهل کدام شهر هستید. از طرف مقابل هم بپرسید اسمش چیست و اهل کجاست.",
+     "sampleAnswer": "Hallo! Ich heiße Anna. Wie heißt du? Ich komme aus Bonn. Woher kommst du?",
+     "checklistFr": [
+      "Sag Hallo.",
+      "Nenne deinen Namen und deine Stadt.",
+      "Frag nach dem Namen.",
+      "Frag, woher die andere Person kommt."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wer kommt aus Bonn?",
+     "options": {
+      "a": "Anna",
+      "b": "Jonas"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Anna": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length auburn bob, petite, navy cardigan and cream blouse"
+    },
+    "Jonas": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy curls, lanky, green hoodie and jeans"
+    }
+   }
+  },
+  {
+   "id": "de.a1.cafe",
+   "targetLanguage": "de",
+   "titleFr": "Ein Kaffee und ein Stück Kuchen",
+   "objectiveFr": "Bestell etwas im Café und frag, was es kostet.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Martin",
+     "french": "Guten Tag! Was darf es sein?",
+     "persian": "سلام! چه چیزی میل دارید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Clara",
+     "french": "Ich hätte gern einen Kaffee.",
+     "persian": "یک قهوه می‌خواهم، لطفاً."
+    },
+    {
+     "id": "t3",
+     "speaker": "Martin",
+     "french": "Mit Milch oder schwarz?",
+     "persian": "با شیر یا بدون شیر؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Clara",
+     "french": "Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+     "persian": "با شیر، لطفاً. یک تکه کیک سیب هم می‌خواهم.",
+     "image": "images/de/a1/de.a1.cafe-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Martin",
+     "french": "Gerne. Zum Mitnehmen?",
+     "persian": "حتماً. بیرون‌بر می‌خواهید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Clara",
+     "french": "Nein, ich bleibe hier. Was macht das zusammen?",
+     "persian": "نه، همین‌جا می‌مانم. روی هم چقدر می‌شود؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Martin",
+     "french": "Das macht sechs Euro.",
+     "persian": "می‌شود شش یورو."
+    },
+    {
+     "id": "t8",
+     "speaker": "Clara",
+     "french": "Hier sind sechs Euro. Danke!",
+     "persian": "بفرمایید، شش یورو. ممنون!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Kaffee",
+     "persian": "قهوه"
+    },
+    {
+     "french": "die Milch",
+     "persian": "شیر"
+    },
+    {
+     "french": "Mit Milch oder schwarz?",
+     "persian": "با شیر یا بدون شیر؟"
+    },
+    {
+     "french": "Was macht das zusammen?",
+     "persian": "روی هم چقدر می‌شود؟"
+    },
+    {
+     "french": "zum Mitnehmen",
+     "persian": "بیرون‌بر"
+    }
+   ],
+   "usageNoteFa": "برای سفارش مؤدبانه در کافه، بعد از Ich hätte gern نام چیزی را که می‌خواهید بگویید.",
+   "questions": [
+    {
+     "id": "de.a1.cafe.q1",
+     "exercise": {
+      "id": "de.a1.cafe.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف نامعین برای Kaffee در حالت مفعولی"
+      },
+      "stimulus": "Ich hätte gern ___ Kaffee.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "einen",
+       "b": "ein",
+       "c": "eine"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich hätte gern ___ Kaffee.",
+      "feedback": {
+       "fa": "Kaffee مذکر است و در این جمله مفعول مستقیم است. پس می‌گوییم einen Kaffee."
+      },
+      "distractorFeedback": {
+       "c": "eine برای اسم مؤنث است. می‌گوییم der Kaffee.",
+       "b": "در این جمله برای اسم مذکر، ein به einen تبدیل می‌شود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.cafe.q2",
+     "exercise": {
+      "id": "de.a1.cafe.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه مشتری قهوه را با شیر می‌خواهد"
+      },
+      "stimulus": "Martin: Mit Milch oder schwarz?\nClara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+      "prompt": {
+       "fr": "Wie möchte Clara ihren Kaffee?",
+       "fa": "کلارا قهوه‌اش را چطور می‌خواهد؟"
+      },
+      "options": {
+       "a": "Schwarz",
+       "b": "Mit Milch"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Mit Milch, bitte.",
+      "feedback": {
+       "fa": "کلارا قهوه‌اش را با شیر می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "Schwarz یعنی بدون شیر. کلارا می‌گوید Mit Milch."
+      }
+     }
+    },
+    {
+     "id": "de.a1.cafe.q3",
+     "exercise": {
+      "id": "de.a1.cafe.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص خوراکی سفارش‌داده‌شده"
+      },
+      "stimulus": "Clara: Mit Milch, bitte. Und ein Stück Apfelkuchen, bitte.",
+      "prompt": {
+       "fr": "Was möchte Clara essen?",
+       "fa": "کلارا چه می‌خواهد بخورد؟"
+      },
+      "options": {
+       "a": "Ein Käsebrot",
+       "b": "Einen Keks",
+       "c": "Ein Stück Apfelkuchen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Und ein Stück Apfelkuchen, bitte.",
+      "feedback": {
+       "fa": "کلارا یک تکه کیک سیب می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "کلارا نان و پنیر سفارش نمی‌دهد.",
+       "b": "کلارا می‌گوید Apfelkuchen، یعنی کیک سیب."
+      }
+     }
+    },
+    {
+     "id": "de.a1.cafe.q4",
+     "exercise": {
+      "id": "de.a1.cafe.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن انتخاب مشتری برای ماندن در کافه"
+      },
+      "stimulus": "Martin: Gerne. Zum Mitnehmen?\nClara: Nein, ich bleibe hier. Was macht das zusammen?",
+      "prompt": {
+       "fr": "Bleibt Clara im Café?",
+       "fa": "آیا کلارا در کافه می‌ماند؟"
+      },
+      "options": {
+       "a": "Ja, sie bleibt im Café.",
+       "b": "Nein, sie nimmt die Bestellung mit."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nein, ich bleibe hier.",
+      "feedback": {
+       "fa": "کلارا می‌گوید در کافه می‌ماند."
+      },
+      "distractorFeedback": {
+       "b": "کلارا به پیشنهاد سفارش بیرون‌بر جواب منفی می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.cafe.q5",
+     "exercise": {
+      "id": "de.a1.cafe.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن مبلغ سفارش"
+      },
+      "stimulus": "Clara: Nein, ich bleibe hier. Was macht das zusammen?\nMartin: Das macht sechs Euro.",
+      "prompt": {
+       "fr": "Was kostet alles zusammen?",
+       "fa": "قیمت کل سفارش چقدر است؟"
+      },
+      "options": {
+       "a": "Vier Euro",
+       "b": "Fünf Euro",
+       "c": "Sechs Euro"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Das macht sechs Euro.",
+      "feedback": {
+       "fa": "مارتین می‌گوید کل سفارش شش یورو می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "مارتین می‌گوید sechs، یعنی شش.",
+       "b": "مارتین می‌گوید سفارش شش یورو می‌شود."
+      }
+     }
+    },
+    {
+     "id": "de.a1.cafe.q6",
+     "reorder": {
+      "id": "de.a1.cafe.q6",
+      "sentence": "Was macht das zusammen?",
+      "tokens": [
+       "zusammen?",
+       "das",
+       "Was",
+       "macht"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.cafe.webp",
+   "grammarNoteIds": [
+    "akkusativ",
+    "unbestimmter-artikel"
+   ],
+   "unitId": "de.a1.u1",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای سفارش یک قهوه می‌گویید einen Kaffee. Kaffee اسم مذکر است و اینجا مفعول مستقیم است، پس ein به einen تبدیل می‌شود.",
+     "examplesFr": [
+      "Ich hätte gern einen Kaffee."
+     ],
+     "noteId": "akkusativ"
+    },
+    {
+     "tipFa": "Stück اسم خنثی است. برای گفتن «یک تکه کیک سیب» از ein Stück Apfelkuchen استفاده می‌کنید.",
+     "examplesFr": [
+      "Ein Stück Apfelkuchen, bitte."
+     ],
+     "noteId": "unbestimmter-artikel"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "cafe"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann im Café etwas bestellen.",
+     "Ich kann nach dem Preis fragen."
+    ],
+    "goals": [
+     "order_food_and_drink",
+     "ask_for_the_total"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Bestell einen Kaffee und ein Stück Kuchen. Frag nach dem Preis.",
+     "promptFa": "یک قهوه و یک تکه کیک سفارش دهید و قیمت کل سفارش را بپرسید.",
+     "sampleAnswer": "Guten Tag! Ich hätte gern einen Kaffee und ein Stück Apfelkuchen. Was macht das zusammen?",
+     "checklistFr": [
+      "Bestell ein Getränk.",
+      "Bestell ein Stück Kuchen.",
+      "Frag nach dem Preis."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Wie möchte Clara ihren Kaffee?",
+     "options": {
+      "a": "Milch",
+      "b": "Zucker",
+      "c": "Wasser"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Martin": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Receding brown hair, stocky, white shirt and charcoal café apron"
+    },
+    "Clara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark braid, tall and athletic, red denim jacket"
+    }
+   }
+  },
+  {
+   "id": "de.a1.buchstabieren",
+   "targetLanguage": "de",
+   "titleFr": "Wie schreibt man das?",
+   "objectiveFr": "Stell dich am Empfang vor und buchstabiere deinen Namen.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sophie",
+     "french": "Guten Morgen! Sind Sie für den Deutschkurs hier?",
+     "persian": "صبح‌به‌خیر! برای کلاس آلمانی آمده‌اید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Leila",
+     "french": "Ja. Ich bin Leila.",
+     "persian": "بله، من لیلا هستم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Sophie",
+     "french": "Entschuldigung, ich kann Ihren Namen hier nicht lesen.",
+     "persian": "ببخشید، اسمتان را اینجا نمی‌توانم بخوانم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Leila",
+     "french": "Ich buchstabiere ihn gern. L, E, I, L, A.",
+     "persian": "با کمال میل هجی‌اش می‌کنم. اِل، اِ، ای، اِل، آ."
+    },
+    {
+     "id": "t5",
+     "speaker": "Sophie",
+     "french": "Ach, ein i! Ich habe Leela geschrieben.",
+     "persian": "آها، پس حرف سوم i است! من نوشته‌ام «Leela».",
+     "image": "images/de/a1/de.a1.buchstabieren-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Leila",
+     "french": "Ja, ich schreibe das i immer so klein.",
+     "persian": "بله، من همیشه حرف i را این‌قدر کوچک می‌نویسم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sophie",
+     "french": "So, jetzt steht Leila auf dem Namensschild.",
+     "persian": "خب، حالا روی کارتتان «Leila» نوشته شده است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Leila",
+     "french": "Jetzt stimmt es. Vielen Dank!",
+     "persian": "حالا درست است. خیلی ممنون!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Guten Morgen!",
+     "persian": "صبح‌به‌خیر!"
+    },
+    {
+     "french": "der Name",
+     "persian": "نام"
+    },
+    {
+     "french": "Ich buchstabiere ihn gern.",
+     "persian": "با کمال میل هجی‌اش می‌کنم."
+    },
+    {
+     "french": "das Namensschild",
+     "persian": "کارت اسم"
+    },
+    {
+     "french": "Jetzt stimmt es.",
+     "persian": "حالا درست است."
+    }
+   ],
+   "usageNoteFa": "در پذیرش آموزشگاه، سوفی لیلا را با Sie خطاب می‌کند. اگر کسی نتواند نامتان را بخواند، می‌توانید حروف آن را یکی‌یکی بگویید.",
+   "questions": [
+    {
+     "id": "de.a1.buchstabieren.q1",
+     "exercise": {
+      "id": "de.a1.buchstabieren.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص دلیل مراجعه به آموزشگاه"
+      },
+      "stimulus": "Sophie: Guten Morgen! Sind Sie für den Deutschkurs hier?\nLeila: Ja. Ich bin Leila.",
+      "prompt": {
+       "fr": "Für welchen Kurs ist Leila hier?",
+       "fa": "لیلا برای کدام کلاس آمده است؟"
+      },
+      "options": {
+       "a": "Für den Deutschkurs",
+       "b": "Für den Englischkurs",
+       "c": "Für den Französischkurs"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sind Sie für den Deutschkurs hier?",
+      "feedback": {
+       "fa": "سوفی دربارهٔ کلاس آلمانی می‌پرسد و لیلا جواب مثبت می‌دهد."
+      },
+      "distractorFeedback": {
+       "b": "کلمهٔ Deutschkurs به کلاس آلمانی اشاره دارد.",
+       "c": "لیلا برای کلاس آلمانی آمده است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.buchstabieren.q2",
+     "exercise": {
+      "id": "de.a1.buchstabieren.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مشکل مسئول پذیرش"
+      },
+      "stimulus": "Sophie: Entschuldigung, ich kann Ihren Namen hier nicht lesen.",
+      "prompt": {
+       "fr": "Was kann Sophie nicht lesen?",
+       "fa": "سوفی چه چیزی را نمی‌تواند بخواند؟"
+      },
+      "options": {
+       "a": "Die Adresse",
+       "b": "Den Namen",
+       "c": "Die Telefonnummer"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "ich kann Ihren Namen hier nicht lesen.",
+      "feedback": {
+       "fa": "سوفی می‌گوید نمی‌تواند نام لیلا را بخواند."
+      },
+      "distractorFeedback": {
+       "a": "سوفی از نام لیلا حرف می‌زند. Namen یعنی نام.",
+       "c": "سوفی می‌گوید Ihren Namen، یعنی نام شما."
+      }
+     }
+    },
+    {
+     "id": "de.a1.buchstabieren.q3",
+     "exercise": {
+      "id": "de.a1.buchstabieren.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل فعل sein در خطاب رسمی"
+      },
+      "stimulus": "___ Sie für den Deutschkurs hier?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Bist",
+       "b": "Ist",
+       "c": "Sind"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "___ Sie für den Deutschkurs hier?",
+      "feedback": {
+       "fa": "در خطاب رسمی با Sie از sind استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "Bist با du می‌آید. اینجا سوفی از Sie استفاده می‌کند.",
+       "b": "Ist با er یا sie برای اشاره به یک نفر می‌آید. اینجا سوفی لیلا را با Sie خطاب می‌کند."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.buchstabieren.q4",
+     "exercise": {
+      "id": "de.a1.buchstabieren.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص حرف سوم نام هنگام هجی کردن آن"
+      },
+      "stimulus": "Leila: Ich buchstabiere ihn gern. L, E, I, L, A.",
+      "prompt": {
+       "fr": "Was ist der dritte Buchstabe?",
+       "fa": "حرف سوم نام لیلا کدام است؟"
+      },
+      "options": {
+       "a": "I",
+       "b": "E",
+       "c": "L"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "L, E, I, L, A.",
+      "feedback": {
+       "fa": "لیلا ابتدا L و بعد E را می‌گوید. حرف سوم I است."
+      },
+      "distractorFeedback": {
+       "b": "E حرف دوم است.",
+       "c": "L حرف اول و چهارم است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.buchstabieren.q5",
+     "exercise": {
+      "id": "de.a1.buchstabieren.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص املای اصلاح‌شدهٔ نام"
+      },
+      "stimulus": "Sophie: Ach, ein i! Ich habe Leela geschrieben.\nLeila: Ja, ich schreibe das i immer so klein.\nSophie: So, jetzt steht Leila auf dem Namensschild.",
+      "prompt": {
+       "fr": "Was steht jetzt auf dem Namensschild?",
+       "fa": "حالا روی کارت اسم چه نوشته شده است؟"
+      },
+      "options": {
+       "a": "Leela",
+       "b": "Lila",
+       "c": "Leila"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "jetzt steht Leila auf dem Namensschild.",
+      "feedback": {
+       "fa": "سوفی نام را اصلاح کرده و حالا روی کارت «Leila» نوشته شده است."
+      },
+      "distractorFeedback": {
+       "a": "سوفی اول Leela نوشته بود و بعد حرف سوم را عوض کرد.",
+       "b": "در نام Leila بعد از L حرف E می‌آید."
+      }
+     }
+    },
+    {
+     "id": "de.a1.buchstabieren.q6",
+     "reorder": {
+      "id": "de.a1.buchstabieren.q6",
+      "sentence": "Ich bin Leila.",
+      "tokens": [
+       "bin",
+       "Leila.",
+       "Ich"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.buchstabieren.webp",
+   "grammarNoteIds": [
+    "alphabet-aussprache",
+    "personalpronomen",
+    "verb-sein"
+   ],
+   "unitId": "de.a1.u1",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "هنگام هجی کردن نام لیلا، حروف را جداگانه می‌خوانید. نام حرف E در آلمانی صدای «اِ» کشیده دارد و نام حرف I را «ای» تلفظ می‌کنید.",
+     "examplesFr": [
+      "L, E, I, L, A."
+     ],
+     "noteId": "alphabet-aussprache"
+    },
+    {
+     "tipFa": "برای اشاره به خودتان از ich استفاده می‌کنید. در خطاب رسمی به یک نفر از Sie استفاده می‌کنید و آن را با حرف بزرگ می‌نویسید.",
+     "examplesFr": [
+      "Ich bin Leila.",
+      "Sind Sie für den Deutschkurs hier?"
+     ],
+     "noteId": "personalpronomen"
+    },
+    {
+     "tipFa": "فعل sein با ich به شکل bin و با Sie به شکل sind می‌آید. در پرسش‌های بله یا خیر مثل نمونهٔ زیر، فعل صرف‌شده در آغاز جمله قرار می‌گیرد.",
+     "examplesFr": [
+      "Ich bin Leila.",
+      "Sind Sie für den Deutschkurs hier?"
+     ],
+     "noteId": "verb-sein"
+    }
+   ],
+   "resourceTags": [
+    "introductions",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann mich am Empfang vorstellen.",
+     "Ich kann meinen Namen buchstabieren."
+    ],
+    "goals": [
+     "introduce_yourself_at_reception",
+     "spell_your_name"
+    ],
+    "reviewOf": [
+     "de.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Du bist am Empfang. Sag Guten Morgen, stell dich vor und buchstabiere deinen Namen.",
+     "promptFa": "در پذیرش آموزشگاه صبح‌به‌خیر بگویید، خودتان را معرفی کنید و نامتان را هجی کنید.",
+     "sampleAnswer": "Guten Morgen! Ich bin Leila. L, E, I, L, A.",
+     "checklistFr": [
+      "Sag Guten Morgen.",
+      "Stell dich mit deinem Namen vor.",
+      "Buchstabiere deinen Namen."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Wie schreibt man den Namen?",
+     "options": {
+      "a": "Laila",
+      "b": "Leela",
+      "c": "Leila"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Leila": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Thick black curls in a bun, tall and slender, plum coat and silver hoops"
+    },
+    "Sophie": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Copper ponytail, slim, white blouse and forest-green blazer"
+    }
+   }
+  }
+ ]
+}

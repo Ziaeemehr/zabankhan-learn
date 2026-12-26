@@ -1,0 +1,111 @@
+{
+ "unit": "de.a1.u3",
+ "round": 2,
+ "findings": [
+  {
+   "id": "de.a1.foto.t4",
+   "severity": "minor",
+   "problem": "The turn used a full image path. The checker requires that path, which conflicts with the requested marker.",
+   "fix": "Use the requested string 2 at the turning point.",
+   "open": true
+  },
+  {
+   "id": "de.a1.geschwister.t6",
+   "severity": "minor",
+   "problem": "The turn used a full image path. The checker requires that path, which conflicts with the requested marker.",
+   "fix": "Use the requested string 2 at the turning point.",
+   "open": true
+  },
+  {
+   "id": "de.a1.abholen.t4",
+   "severity": "minor",
+   "problem": "The turn used a full image path. The checker requires that path, which conflicts with the requested marker.",
+   "fix": "Use the requested string 2 at the turning point.",
+   "open": true
+  },
+  {
+   "id": "de.a1.foto.t8",
+   "severity": "minor",
+   "problem": "The Persian runs the possessive ending and object marker together, obscuring what Nina inherited.",
+   "fix": "Use the colloquial phrase for the curl of her hair and write the object marker separately.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q2",
+   "severity": "minor",
+   "problem": "The Persian feedback merges the name Mia with the copula.",
+   "fix": "Write the name and the full copula separately.",
+   "open": false
+  },
+  {
+   "id": "de.a1.foto.q4",
+   "severity": "minor",
+   "problem": "The Persian feedback merges the name Mia with the copula.",
+   "fix": "Write the name and the full copula separately.",
+   "open": false
+  },
+  {
+   "id": "de.a1.u3.review.application",
+   "severity": "minor",
+   "problem": "The Persian feedback merges the name Mia with the copula.",
+   "fix": "Write the name and the full copula separately.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister.t8",
+   "severity": "minor",
+   "problem": "The colloquial object marker is fused to the possessive ending.",
+   "fix": "Separate the object marker while keeping Lotte’s spoken register.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister",
+   "severity": "minor",
+   "problem": "Three vocabulary headwords use singular forms that never occur in the conversation.",
+   "fix": "Use the three dialogue plurals with their definite article and match the number in Persian.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister",
+   "severity": "minor",
+   "problem": "The haben tip reads like a general instruction for asking a friend any question. The plural tip has awkward Persian word order.",
+   "fix": "Tie the verb forms to the example and state the two plural patterns separately.",
+   "open": false
+  },
+  {
+   "id": "de.a1.geschwister.q5",
+   "severity": "minor",
+   "problem": "The Persian wording can suggest that the children share four siblings.",
+   "fix": "Say that Emil and Lotte count their siblings too.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen.q1",
+   "severity": "minor",
+   "problem": "The German prompt omits the return expressed in the dialogue and the Persian prompt.",
+   "fix": "Include zurück and use the standard Persian destination phrase.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen.q3",
+   "severity": "minor",
+   "problem": "The feedback presents a shortened version of Greta’s line as the example for ihr.",
+   "fix": "Use Greta’s full wording.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen",
+   "severity": "major",
+   "problem": "The model answer assigns the pickup to the speaker, although Greta volunteers. The Persian prompt combines the two answers in one instruction.",
+   "fix": "Name Greta and give the time in a second sentence with the object pronoun. Match the two steps in Persian.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abholen",
+   "severity": "minor",
+   "problem": "The usage note implies that the speaker travels to a meeting point, although Greta is already at the gate.",
+   "fix": "Explain the expression in the context of waiting for Mia at school.",
+   "open": false
+  }
+ ]
+}

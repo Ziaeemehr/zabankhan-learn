@@ -1,0 +1,21 @@
+{
+ "unit": "es.a1.u4",
+ "round": 2,
+ "findings": [
+  {
+   "id": "es.a1.talla",
+   "severity": "minor",
+   "problem": "The resource tag clothes is not in the pack tag list or the common tag list.",
+   "fix": "Keep only the shopping tag, which the unit already uses.",
+   "open": false
+  },
+  {
+   "id": "es.a1.cambio.q3",
+   "severity": "minor",
+   "problem": "The correct option No tiene cambio is a third-person report, while Teresa says No tengo cambio, so the option does not match her line.",
+   "fix": "Use the first-person options No tengo cambio, Tengo cambio and Necesito cambio, which keeps one correct answer and the same feedback.",
+   "open": false
+  }
+ ],
+ "note": "Both changes of this round were undone afterwards: the tag and the options were right before."
+}

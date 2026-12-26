@@ -1,0 +1,1128 @@
+{
+ "unit": {
+  "id": "de.a1.u4",
+  "level": "A1",
+  "titleFr": "Auf dem Markt",
+  "titleFa": "در بازار",
+  "order": 4,
+  "cover": "market",
+  "file": "a1/de.a1.u4.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u4.review.application",
+    "exercise": {
+     "id": "de.a1.u4.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص سفارش نان"
+     },
+     "stimulus": "Emil: Dann nehme ich zwei Sesambrötchen, bitte.\nMehmet: Hier, zwei Stück. Das macht einen Euro.",
+     "prompt": {
+      "fr": "Was kauft Emil?",
+      "fa": "امیل چه می‌خرد؟"
+     },
+     "options": {
+      "a": "Zwei Sesambrötchen",
+      "b": "Ein Sesambrötchen",
+      "c": "Zwei normale Brötchen"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Emil: Dann nehme ich zwei Sesambrötchen, bitte.\nMehmet: Hier, zwei Stück. Das macht einen Euro.",
+     "feedback": {
+      "fa": "امیل دو نان کنجدی سفارش می‌دهد."
+     },
+     "distractorFeedback": {
+      "b": "einen Euro قیمت خرید است. تعداد نان‌ها را zwei نشان می‌دهد.",
+      "c": "امیل در سفارش خود از Sesambrötchen نام می‌برد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u4.assessment.application",
+    "exercise": {
+     "id": "de.a1.u4.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "مقایسهٔ هزینهٔ خرید با بودجه"
+     },
+     "stimulus": "Aylin: Ja, morgen! Ich habe nur zehn Euro.\nMara: Schau mal, das blaue Notizbuch kostet sechs Euro.\nAylin: Oh, Blau ist seine Lieblingsfarbe!\nMara: Und der Kugelschreiber hier kostet drei Euro.\nAylin: Super, dann nehme ich beides!\nMara: Das macht neun Euro. Ein Euro bleibt übrig.",
+     "prompt": {
+      "fr": "Wie viel Geld hat Aylin nach dem Einkauf noch?",
+      "fa": "بعد از خرید چقدر پول برای آیلین می‌ماند؟"
+     },
+     "options": {
+      "a": "Drei Euro",
+      "b": "Ein Euro",
+      "c": "Neun Euro"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Ein Euro bleibt übrig.",
+     "feedback": {
+      "fa": "آیلین ده یورو دارد و نه یورو خرج می‌کند. یک یورو برایش می‌ماند."
+     },
+     "distractorFeedback": {
+      "a": "سه یورو قیمت خودکار است.",
+      "c": "نه یورو مبلغ کل خرید است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.broetchen",
+   "targetLanguage": "de",
+   "titleFr": "Zwei Brötchen, bitte!",
+   "objectiveFr": "Nenne Backwaren und bestell die gewünschte Menge.",
+   "speakers": {
+    "Emil": {
+     "gender": "male",
+     "age": "child",
+     "look": "Untidy brown fringe, short and sturdy, red zip jacket and cargo pants"
+    },
+    "Mehmet": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Black buzz cut and short beard, tall and solid, denim shirt and tan apron"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Emil",
+     "french": "Moin! Haben Sie noch normale Brötchen?",
+     "persian": "سلام! هنوز نان ساده دارید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Mehmet",
+     "french": "Leider sind die normalen Brötchen schon ausverkauft.",
+     "persian": "متأسفانه نان‌های ساده تمام شده‌اند."
+    },
+    {
+     "id": "t3",
+     "speaker": "Emil",
+     "french": "Oh, mein Bruder hat so einen Hunger!",
+     "persian": "وای، برادرم خیلی گرسنه است!"
+    },
+    {
+     "id": "t4",
+     "speaker": "Mehmet",
+     "french": "Schau mal, hier sind noch Sesambrötchen!",
+     "persian": "نگاه کن، اینجا هنوز نان کنجدی داریم!",
+     "image": "images/de/a1/de.a1.broetchen-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Emil",
+     "french": "Die sehen gut aus. Sind die frisch?",
+     "persian": "ظاهرشان خوب است. تازه‌اند؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Mehmet",
+     "french": "Ja, die kommen gerade aus dem Ofen.",
+     "persian": "بله، همین الان از فر درآمده‌اند."
+    },
+    {
+     "id": "t7",
+     "speaker": "Emil",
+     "french": "Dann nehme ich zwei Sesambrötchen, bitte.",
+     "persian": "پس لطفاً دو تا نان کنجدی می‌خواهم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Mehmet",
+     "french": "Hier, zwei Stück. Das macht einen Euro.",
+     "persian": "بفرما، دو تا. می‌شود یک یورو."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die normalen Brötchen",
+     "persian": "نان‌های سادهٔ کوچک"
+    },
+    {
+     "french": "ausverkauft",
+     "persian": "تمام شده، دیگر موجود نیست"
+    },
+    {
+     "french": "die Sesambrötchen",
+     "persian": "نان‌های کنجدی کوچک"
+    },
+    {
+     "french": "frisch",
+     "persian": "تازه"
+    },
+    {
+     "french": "zwei Stück",
+     "persian": "دو عدد"
+    }
+   ],
+   "usageNoteFa": "در هامبورگ برای سلام کردن در هر ساعتی از روز می‌توانید بگویید Moin.",
+   "questions": [
+    {
+     "id": "de.a1.broetchen.q1",
+     "exercise": {
+      "id": "de.a1.broetchen.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص نانی که تمام شده است"
+      },
+      "stimulus": "Emil: Moin! Haben Sie noch normale Brötchen?\nMehmet: Leider sind die normalen Brötchen schon ausverkauft.",
+      "prompt": {
+       "fr": "Welche Brötchen sind ausverkauft?",
+       "fa": "کدام نان‌ها تمام شده‌اند؟"
+      },
+      "options": {
+       "a": "Die Sesambrötchen",
+       "b": "Die normalen Brötchen",
+       "c": "Die Mohnbrötchen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Emil: Moin! Haben Sie noch normale Brötchen?\nMehmet: Leider sind die normalen Brötchen schon ausverkauft.",
+      "feedback": {
+       "fa": "فروشنده می‌گوید نان‌های ساده تمام شده‌اند."
+      },
+      "distractorFeedback": {
+       "a": "فروشنده می‌گوید نان‌های ساده تمام شده‌اند. از نان کنجدی حرفی نمی‌زند.",
+       "c": "فروشنده از نان خشخاشی حرفی نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.broetchen.q2",
+     "exercise": {
+      "id": "de.a1.broetchen.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف جمع"
+      },
+      "stimulus": "Leider sind ___ normalen Brötchen schon ausverkauft.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "der",
+       "b": "das",
+       "c": "die"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Leider sind ___ normalen Brötchen schon ausverkauft.",
+      "feedback": {
+       "fa": "برای جمع Brötchen در این جمله die می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "der برای اسم مذکر مفرد در نقش فاعل است.",
+       "b": "در حالت فاعلی مفرد می‌گوییم das Brötchen. اینجا Brötchen جمع است و die می‌گیرد."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.broetchen.q3",
+     "exercise": {
+      "id": "de.a1.broetchen.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص فرد گرسنه"
+      },
+      "stimulus": "Emil: Oh, mein Bruder hat so einen Hunger!",
+      "prompt": {
+       "fr": "Wer hat Hunger?",
+       "fa": "چه کسی گرسنه است؟"
+      },
+      "options": {
+       "a": "Emils Bruder",
+       "b": "Emils Vater",
+       "c": "Emils Freund"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Emil: Oh, mein Bruder hat so einen Hunger!",
+      "feedback": {
+       "fa": "امیل می‌گوید برادرش گرسنه است."
+      },
+      "distractorFeedback": {
+       "b": "Bruder یعنی برادر، پدر می‌شود Vater.",
+       "c": "امیل از برادرش حرف می‌زند. دوست می‌شود Freund."
+      }
+     }
+    },
+    {
+     "id": "de.a1.broetchen.q4",
+     "exercise": {
+      "id": "de.a1.broetchen.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن پرسش دربارهٔ تازگی نان"
+      },
+      "stimulus": "Emil: Die sehen gut aus. Sind die frisch?\nMehmet: Ja, die kommen gerade aus dem Ofen.",
+      "prompt": {
+       "fr": "Was fragt Emil?",
+       "fa": "امیل چه می‌پرسد؟"
+      },
+      "options": {
+       "a": "Was kosten die Brötchen?",
+       "b": "Sind die frisch?",
+       "c": "Wie groß sind die Brötchen?"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Emil: Die sehen gut aus. Sind die frisch?\nMehmet: Ja, die kommen gerade aus dem Ofen.",
+      "feedback": {
+       "fa": "امیل می‌پرسد نان‌ها تازه‌اند یا نه."
+      },
+      "distractorFeedback": {
+       "a": "برای پرسیدن قیمت می‌توان گفت Was kosten die Brötchen?",
+       "c": "frisch یعنی تازه. برای اندازه می‌توان از groß استفاده کرد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.broetchen.q5",
+     "exercise": {
+      "id": "de.a1.broetchen.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص شکل جمع نام نان"
+      },
+      "stimulus": "Dann nehme ich zwei ___, bitte.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Sesambrötchens",
+       "b": "Sesambrötchene",
+       "c": "Sesambrötchen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Dann nehme ich zwei ___, bitte.",
+      "feedback": {
+       "fa": "بعد از zwei شکل جمع Sesambrötchen می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "برای جمع این اسم پسوند -s اضافه نمی‌کنیم.",
+       "b": "این اسم در جمع پسوند -e نمی‌گیرد."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.broetchen.q6",
+     "reorder": {
+      "id": "de.a1.broetchen.q6",
+      "sentence": "Sind die frisch?",
+      "tokens": [
+       "frisch?",
+       "Sind",
+       "die"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.broetchen.webp",
+   "grammarNoteIds": [
+    "genus-der-die-das",
+    "plural"
+   ],
+   "unitId": "de.a1.u4",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "اسم‌هایی که به پسوند کوچک‌ساز -chen ختم می‌شوند، خنثی‌اند و در حالت فاعلی مفرد حرف تعریف das می‌گیرند.",
+     "examplesFr": [
+      "das Brötchen",
+      "das Sesambrötchen"
+     ],
+     "noteId": "genus-der-die-das"
+    },
+    {
+     "tipFa": "شکل جمع Brötchen با مفردش یکسان است. در حالت فاعلی جمع، حرف تعریف معین die است و بعد از عدد معمولاً حرف تعریف نمی‌آید.",
+     "examplesFr": [
+      "das Brötchen – die Brötchen",
+      "zwei Brötchen"
+     ],
+     "noteId": "plural"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "food"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann Backwaren nennen und sagen, wie viele ich möchte."
+    ],
+    "goals": [
+     "name_bakery_items",
+     "order_by_count"
+    ],
+    "reviewOf": [
+     "de.a1.cafe",
+     "de.a1.geschwister"
+    ],
+    "production": {
+     "promptFr": "Bestell in der Bäckerei zwei Brötchen. Sag, welche du möchtest.",
+     "promptFa": "در نانوایی دو نان کوچک سفارش بدهید و بگویید چه نوع نانی می‌خواهید.",
+     "sampleAnswer": "Ich hätte gern zwei Sesambrötchen, bitte.",
+     "checklistFr": [
+      "Nenne die Sorte.",
+      "Sag, wie viele du möchtest.",
+      "Bestell höflich."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Woher kommen die Brötchen gerade?",
+     "options": {
+      "a": "Aus dem Ofen",
+      "b": "Aus dem Kühlschrank",
+      "c": "Aus der Tüte"
+     },
+     "correctOptionId": "a"
+    }
+   }
+  },
+  {
+   "id": "de.a1.markt",
+   "targetLanguage": "de",
+   "titleFr": "Ein Pfund Äpfel",
+   "objectiveFr": "Bestell Obst nach Gewicht und lehne ein anderes Angebot ab.",
+   "speakers": {
+    "Greta": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls, petite, lavender cardigan and patterned scarf"
+    },
+    "Helga": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Short grey waves, sturdy build, pale green market apron over a floral blouse"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Greta",
+     "french": "Guten Morgen! Ich backe heute einen Kuchen.",
+     "persian": "صبح بخیر! امروز می‌خواهم کیک بپزم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Helga",
+     "french": "Dann nehmen Sie doch diese Birnen hier!",
+     "persian": "پس این گلابی‌ها را بردارید!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Greta",
+     "french": "Danke, aber ich möchte keine Birnen.",
+     "persian": "ممنون، ولی گلابی نمی‌خواهم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Helga",
+     "french": "Ach, Sie suchen Äpfel, oder?",
+     "persian": "آهان، دنبال سیب می‌گردید، درست است؟",
+     "image": "images/de/a1/de.a1.markt-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Greta",
+     "french": "Genau! Ich brauche ein Pfund Äpfel.",
+     "persian": "دقیقاً! نیم کیلو سیب لازم دارم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Helga",
+     "french": "Das sind vier Äpfel. Reicht das?",
+     "persian": "می‌شود چهار تا سیب. کافی است؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Greta",
+     "french": "Ja, das reicht. Was kostet das?",
+     "persian": "بله، کافی است. چقدر می‌شود؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Helga",
+     "french": "Ein Euro fünfzig, bitte. Viel Spaß beim Backen!",
+     "persian": "یک یورو و پنجاه سنت، لطفاً. امیدوارم از پختن کیک لذت ببرید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "einen Kuchen backen",
+     "persian": "کیک پختن"
+    },
+    {
+     "french": "die Birnen",
+     "persian": "گلابی‌ها"
+    },
+    {
+     "french": "ein Pfund Äpfel",
+     "persian": "نیم کیلو سیب"
+    },
+    {
+     "french": "Das reicht.",
+     "persian": "کافی است."
+    },
+    {
+     "french": "Was kostet das?",
+     "persian": "قیمتش چقدر است؟"
+    }
+   ],
+   "usageNoteFa": "در آلمان هنگام خرید میوه، ein Pfund یعنی نیم کیلو یا ۵۰۰ گرم.",
+   "questions": [
+    {
+     "id": "de.a1.markt.q1",
+     "exercise": {
+      "id": "de.a1.markt.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص پیشنهاد فروشنده"
+      },
+      "stimulus": "Greta: Guten Morgen! Ich backe heute einen Kuchen.\nHelga: Dann nehmen Sie doch diese Birnen hier!",
+      "prompt": {
+       "fr": "Welches Obst bietet Helga zuerst an?",
+       "fa": "هلگا اول چه میوه‌ای پیشنهاد می‌دهد؟"
+      },
+      "options": {
+       "a": "Äpfel",
+       "b": "Pflaumen",
+       "c": "Birnen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Greta: Guten Morgen! Ich backe heute einen Kuchen.\nHelga: Dann nehmen Sie doch diese Birnen hier!",
+      "feedback": {
+       "fa": "هلگا به گلابی‌ها اشاره می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "Äpfel یعنی سیب. هلگا اول گلابی پیشنهاد می‌دهد.",
+       "b": "Pflaumen یعنی آلو. هلگا می‌گوید Birnen."
+      }
+     }
+    },
+    {
+     "id": "de.a1.markt.q2",
+     "exercise": {
+      "id": "de.a1.markt.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف مفعول مذکر"
+      },
+      "stimulus": "Guten Morgen! Ich backe heute ___ Kuchen.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "einen",
+       "b": "eine",
+       "c": "ein"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Guten Morgen! Ich backe heute ___ Kuchen.",
+      "feedback": {
+       "fa": "Kuchen مذکر و مفعول مستقیم است، پس einen می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "eine برای اسم مؤنث مفرد به کار می‌رود.",
+       "c": "برای مفعول مذکر مفرد ein به einen تبدیل می‌شود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.markt.q3",
+     "exercise": {
+      "id": "de.a1.markt.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص رد مؤدبانهٔ پیشنهاد"
+      },
+      "stimulus": "Helga: Dann nehmen Sie doch diese Birnen hier!\nGreta: Danke, aber ich möchte keine Birnen.",
+      "prompt": {
+       "fr": "Wie reagiert Greta auf das Angebot?",
+       "fa": "گرتا به پیشنهاد هلگا چه واکنشی نشان می‌دهد؟"
+      },
+      "options": {
+       "a": "Sie nimmt die Birnen.",
+       "b": "Sie lehnt die Birnen ab.",
+       "c": "Sie fragt nach dem Preis."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Helga: Dann nehmen Sie doch diese Birnen hier!\nGreta: Danke, aber ich möchte keine Birnen.",
+      "feedback": {
+       "fa": "گرتا تشکر می‌کند و می‌گوید گلابی نمی‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "keine Birnen یعنی گلابی نمی‌خواهد.",
+       "c": "در این پاسخ گرتا فقط پیشنهاد را رد می‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.markt.q4",
+     "exercise": {
+      "id": "de.a1.markt.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل منفی برای اسم جمع"
+      },
+      "stimulus": "Danke, aber ich möchte ___ Birnen.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "keinen",
+       "b": "kein",
+       "c": "keine"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Danke, aber ich möchte ___ Birnen.",
+      "feedback": {
+       "fa": "برای نفی مفعول جمع Birnen از keine استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "برای مفعول مذکر مفرد می‌گوییم keinen Kuchen. اینجا Birnen جمع است.",
+       "b": "kein برای اسم مفرد به کار می‌رود. Birnen جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.markt.q5",
+     "exercise": {
+      "id": "de.a1.markt.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن وزن میوهٔ درخواستی"
+      },
+      "stimulus": "Helga: Ach, Sie suchen Äpfel, oder?\nGreta: Genau! Ich brauche ein Pfund Äpfel.",
+      "prompt": {
+       "fr": "Wie viel wiegen die Äpfel zusammen?",
+       "fa": "وزن کل سیب‌های درخواستی چقدر است؟"
+      },
+      "options": {
+       "a": "500 Gramm",
+       "b": "250 Gramm",
+       "c": "1 Kilo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Helga: Ach, Sie suchen Äpfel, oder?\nGreta: Genau! Ich brauche ein Pfund Äpfel.",
+      "feedback": {
+       "fa": "یک پوند در بازار آلمان نیم کیلو یا ۵۰۰ گرم است."
+      },
+      "distractorFeedback": {
+       "b": "۲۵۰ گرم نصف یک پوند است.",
+       "c": "یک کیلو برابر با دو پوند است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.markt.q6",
+     "reorder": {
+      "id": "de.a1.markt.q6",
+      "sentence": "Was kostet das?",
+      "tokens": [
+       "das?",
+       "Was",
+       "kostet"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.markt.webp",
+   "grammarNoteIds": [
+    "akkusativ",
+    "negation-kein-nicht"
+   ],
+   "unitId": "de.a1.u4",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در جملهٔ زیر Kuchen مفعول مستقیم فعل backen است. برای اسم مذکر مفرد، حرف تعریف نامعین در این حالت از ein به einen تغییر می‌کند.",
+     "examplesFr": [
+      "der Kuchen",
+      "Ich backe einen Kuchen."
+     ],
+     "noteId": "akkusativ"
+    },
+    {
+     "tipFa": "برای رد کردن یک پیشنهاد می‌توانید از kein استفاده کنید. در این جمله Birnen جمع و مفعول مستقیم است، پس keine می‌آید.",
+     "examplesFr": [
+      "Ich möchte keine Birnen.",
+      "Ich möchte keinen Kuchen."
+     ],
+     "noteId": "negation-kein-nicht"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "food"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann ein anderes Angebot ablehnen.",
+     "Ich kann Obst nach Gewicht kaufen."
+    ],
+    "goals": [
+     "decline_a_substitute",
+     "order_fruit_by_weight"
+    ],
+    "reviewOf": [
+     "de.a1.cafe",
+     "de.a1.broetchen"
+    ],
+    "production": {
+     "promptFr": "Lehne die Birnen höflich ab und bestell ein halbes Kilo Äpfel.",
+     "promptFa": "پیشنهاد خرید گلابی را مؤدبانه رد کنید و نیم کیلو سیب سفارش بدهید.",
+     "sampleAnswer": "Danke, ich möchte keine Birnen. Ein halbes Kilo Äpfel, bitte.",
+     "checklistFr": [
+      "Bedanke dich.",
+      "Sag, dass du keine Birnen möchtest.",
+      "Nenne die Frucht und das Gewicht."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wie viele Äpfel bekommt Greta?",
+     "options": {
+      "a": "Drei",
+      "b": "Vier",
+      "c": "Fünf"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "de.a1.geschenk",
+   "targetLanguage": "de",
+   "titleFr": "Für meinen Bruder",
+   "objectiveFr": "Sag, für wen das Geschenk ist und wie viel du ausgeben kannst.",
+   "speakers": {
+    "Aylin": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Long straight black hair, tall and lean, lilac hoodie and wide jeans"
+    },
+    "Mara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark red undercut, athletic, turquoise polo shirt and black jeans"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Aylin",
+     "french": "Hallo! Ich suche ein Geschenk für meinen Bruder.",
+     "persian": "سلام! دنبال هدیه‌ای برای برادرم می‌گردم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Mara",
+     "french": "Hat er bald Geburtstag?",
+     "persian": "تولدش نزدیک است؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Aylin",
+     "french": "Ja, morgen! Ich habe nur zehn Euro.",
+     "persian": "بله، فرداست! فقط ده یورو دارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Mara",
+     "french": "Schau mal, das blaue Notizbuch kostet sechs Euro.",
+     "persian": "نگاه کن، این دفترچهٔ آبی شش یورو است.",
+     "image": "images/de/a1/de.a1.geschenk-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Aylin",
+     "french": "Oh, Blau ist seine Lieblingsfarbe!",
+     "persian": "وای، رنگ موردعلاقه‌اش آبی است!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Mara",
+     "french": "Und der Kugelschreiber hier kostet drei Euro.",
+     "persian": "این خودکار هم سه یورو است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Aylin",
+     "french": "Super, dann nehme ich beides!",
+     "persian": "عالی است، پس هر دو را می‌خرم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Mara",
+     "french": "Das macht neun Euro. Ein Euro bleibt übrig.",
+     "persian": "می‌شود نه یورو. یک یورو برایت می‌ماند."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "ein Geschenk für meinen Bruder",
+     "persian": "هدیه‌ای برای برادرم"
+    },
+    {
+     "french": "der Geburtstag",
+     "persian": "روز تولد"
+    },
+    {
+     "french": "das Notizbuch",
+     "persian": "دفترچهٔ یادداشت"
+    },
+    {
+     "french": "der Kugelschreiber",
+     "persian": "خودکار"
+    },
+    {
+     "french": "beides",
+     "persian": "هر دو"
+    }
+   ],
+   "usageNoteFa": "در فروشگاه با گفتن Ich habe nur zehn Euro به فروشنده می‌گویید که فقط ده یورو دارید.",
+   "questions": [
+    {
+     "id": "de.a1.geschenk.q1",
+     "exercise": {
+      "id": "de.a1.geschenk.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص زمان تولد برادر آیلین"
+      },
+      "stimulus": "Aylin: Hallo! Ich suche ein Geschenk für meinen Bruder.\nMara: Hat er bald Geburtstag?\nAylin: Ja, morgen! Ich habe nur zehn Euro.",
+      "prompt": {
+       "fr": "Wann hat Aylins Bruder Geburtstag?",
+       "fa": "تولد برادر آیلین کی است؟"
+      },
+      "options": {
+       "a": "Heute",
+       "b": "Morgen",
+       "c": "Übermorgen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Aylin: Hallo! Ich suche ein Geschenk für meinen Bruder.\nMara: Hat er bald Geburtstag?\nAylin: Ja, morgen! Ich habe nur zehn Euro.",
+      "feedback": {
+       "fa": "آیلین در پاسخ به پرسش فروشنده می‌گوید فردا."
+      },
+      "distractorFeedback": {
+       "a": "heute یعنی امروز. آیلین می‌گوید morgen.",
+       "c": "übermorgen یعنی پس‌فردا. آیلین می‌گوید فردا."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschenk.q2",
+     "exercise": {
+      "id": "de.a1.geschenk.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل ملکی بعد از für"
+      },
+      "stimulus": "Hallo! Ich suche ein Geschenk für ___ Bruder.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "mein",
+       "b": "meinem",
+       "c": "meinen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Hallo! Ich suche ein Geschenk für ___ Bruder.",
+      "feedback": {
+       "fa": "بعد از für برای اسم مذکر Bruder از meinen استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "mein برای اسم مذکر در حالت فاعلی می‌آید.",
+       "b": "meinem شکل داتیو است. بعد از für آکوزاتیو می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.geschenk.q3",
+     "exercise": {
+      "id": "de.a1.geschenk.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص قیمت دفترچه"
+      },
+      "stimulus": "Aylin: Ja, morgen! Ich habe nur zehn Euro.\nMara: Schau mal, das blaue Notizbuch kostet sechs Euro.",
+      "prompt": {
+       "fr": "Wie viel kostet das Notizbuch?",
+       "fa": "دفترچه چقدر قیمت دارد؟"
+      },
+      "options": {
+       "a": "Sechs Euro",
+       "b": "Zehn Euro",
+       "c": "Drei Euro"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Aylin: Ja, morgen! Ich habe nur zehn Euro.\nMara: Schau mal, das blaue Notizbuch kostet sechs Euro.",
+      "feedback": {
+       "fa": "فروشنده قیمت دفترچه را شش یورو اعلام می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "ده یورو کل پول آیلین است.",
+       "c": "سه یورو قیمت خودکار است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschenk.q4",
+     "exercise": {
+      "id": "de.a1.geschenk.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل ملکی برای اسم مؤنث"
+      },
+      "stimulus": "Oh, Blau ist ___ Lieblingsfarbe!",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "seinen",
+       "b": "seine",
+       "c": "sein"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Oh, Blau ist ___ Lieblingsfarbe!",
+      "feedback": {
+       "fa": "برای Lieblingsfarbe که مؤنث است، اینجا seine می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "برای اسم مذکر در حالت آکوزاتیو می‌گوییم seinen Bruder. اینجا Lieblingsfarbe مؤنث است و در حالت فاعلی آمده است.",
+       "c": "برای اسم مؤنث در این جمله باید به sein حرف e اضافه کنید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.geschenk.q5",
+     "exercise": {
+      "id": "de.a1.geschenk.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن انتخاب نهایی مشتری"
+      },
+      "stimulus": "Mara: Schau mal, das blaue Notizbuch kostet sechs Euro.\nAylin: Oh, Blau ist seine Lieblingsfarbe!\nMara: Und der Kugelschreiber hier kostet drei Euro.\nAylin: Super, dann nehme ich beides!",
+      "prompt": {
+       "fr": "Was nimmt Aylin?",
+       "fa": "آیلین چه چیزهایی می‌خرد؟"
+      },
+      "options": {
+       "a": "Nur das Notizbuch",
+       "b": "Nur den Kugelschreiber",
+       "c": "Das Notizbuch und den Kugelschreiber"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mara: Schau mal, das blaue Notizbuch kostet sechs Euro.\nAylin: Oh, Blau ist seine Lieblingsfarbe!\nMara: Und der Kugelschreiber hier kostet drei Euro.\nAylin: Super, dann nehme ich beides!",
+      "feedback": {
+       "fa": "beides یعنی هر دو. آیلین دفترچه و خودکار را می‌خرد."
+      },
+      "distractorFeedback": {
+       "a": "آیلین خودکار را هم انتخاب می‌کند.",
+       "b": "آیلین دفترچه را هم انتخاب می‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.geschenk.q6",
+     "reorder": {
+      "id": "de.a1.geschenk.q6",
+      "sentence": "Das macht neun Euro.",
+      "tokens": [
+       "neun",
+       "Euro.",
+       "Das",
+       "macht"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.geschenk.webp",
+   "grammarNoteIds": [
+    "praepositionen-akkusativ",
+    "possessivartikel"
+   ],
+   "unitId": "de.a1.u4",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "بعد از für اسم یا گروه اسمی در حالت آکوزاتیو می‌آید. برای Bruder که مذکر است، mein به meinen تغییر می‌کند.",
+     "examplesFr": [
+      "für meinen Bruder",
+      "für meine Schwester"
+     ],
+     "noteId": "praepositionen-akkusativ"
+    },
+    {
+     "tipFa": "اینجا sein به برادر آیلین اشاره دارد. چون Lieblingsfarbe مؤنث است و در حالت فاعلی آمده، به sein حرف e اضافه می‌کنیم و می‌گوییم seine.",
+     "examplesFr": [
+      "seine Lieblingsfarbe",
+      "sein Geburtstag"
+     ],
+     "noteId": "possessivartikel"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, für wen ich ein Geschenk suche.",
+     "Ich kann sagen, wie viel ich ausgeben kann."
+    ],
+    "goals": [
+     "name_the_gift_recipient",
+     "state_a_budget"
+    ],
+    "reviewOf": [
+     "de.a1.hausnummer",
+     "de.a1.foto"
+    ],
+    "production": {
+     "promptFr": "Du suchst ein Geschenk für deine Schwester. Du kannst acht Euro ausgeben. Sag das im Laden.",
+     "promptFa": "در فروشگاه بگویید که برای خواهرتان دنبال هدیه می‌گردید و می‌توانید هشت یورو خرج کنید.",
+     "sampleAnswer": "Ich suche ein Geschenk für meine Schwester. Ich kann acht Euro ausgeben.",
+     "checklistFr": [
+      "Sag, dass du ein Geschenk suchst.",
+      "Nenne die Person mit für.",
+      "Sag, wie viel du ausgeben kannst."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Was kostet der Kugelschreiber?",
+     "options": {
+      "a": "Sechs Euro",
+      "b": "Neun Euro",
+      "c": "Drei Euro"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  }
+ ]
+}

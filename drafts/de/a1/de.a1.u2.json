@@ -1,0 +1,1119 @@
+{
+ "unit": {
+  "id": "de.a1.u2",
+  "level": "A1",
+  "titleFr": "Unterwegs und im Alltag",
+  "titleFa": "در راه و زندگی روزمره",
+  "order": 2,
+  "cover": "directions",
+  "file": "a1/de.a1.u2.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u2.review.application",
+    "exercise": {
+     "id": "de.a1.u2.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "فهمیدن فاصله از روی توضیح مسیر"
+     },
+     "stimulus": "Thomas: Nein, nach rechts. Der Bahnhof ist neben der Post.\nEva: Ist es weit?\nThomas: Nein, zu Fuß sind es fünf Minuten.",
+     "prompt": {
+      "fr": "Ist der Bahnhof weit weg?",
+      "fa": "آیا ایستگاه قطار دور است؟"
+     },
+     "options": {
+      "a": "Ja, zu Fuß sind es zwanzig Minuten.",
+      "b": "Nein, zu Fuß sind es fünf Minuten."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Nein, zu Fuß sind es fünf Minuten.",
+     "feedback": {
+      "fa": "توماس می‌گوید ایستگاه دور نیست و پیاده پنج دقیقه راه است."
+     },
+     "distractorFeedback": {
+      "a": "توماس می‌گوید پیاده پنج دقیقه راه است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u2.assessment.application",
+    "exercise": {
+     "id": "de.a1.u2.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "فهمیدن ترتیب کارهای صبح نینا"
+     },
+     "stimulus": "Felix: Ich stehe um sechs Uhr auf. Und du?\nNina: Um sieben. Dann frühstücke ich.",
+     "prompt": {
+      "fr": "Was macht Nina nach dem Aufstehen?",
+      "fa": "نینا بعد از بلند شدن از رختخواب چه کار می‌کند؟"
+     },
+     "options": {
+      "a": "Sie fährt zur Arbeit.",
+      "b": "Sie geht wieder ins Bett.",
+      "c": "Sie frühstückt."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Dann frühstücke ich.",
+     "feedback": {
+      "fa": "نینا می‌گوید بعد از بلند شدن از رختخواب صبحانه می‌خورد."
+     },
+     "distractorFeedback": {
+      "a": "کار بعدی که نینا به آن اشاره می‌کند صبحانه خوردن است.",
+      "b": "نینا بعد از بلند شدن، صبحانه می‌خورد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.directions",
+   "targetLanguage": "de",
+   "titleFr": "Wo ist der Bahnhof?",
+   "objectiveFr": "Frag nach dem Weg und versteh eine kurze Wegbeschreibung.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Eva",
+     "french": "Entschuldigung!",
+     "persian": "ببخشید!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Thomas",
+     "french": "Ja, bitte?",
+     "persian": "بله، بفرمایید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Eva",
+     "french": "Wo ist der Bahnhof?",
+     "persian": "ایستگاه قطار کجاست؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Thomas",
+     "french": "Gehen Sie hier geradeaus bis zur Bäckerei.",
+     "persian": "از همین‌جا مستقیم بروید تا به نانوایی برسید."
+    },
+    {
+     "id": "t5",
+     "speaker": "Eva",
+     "french": "Und dann nach links?",
+     "persian": "بعد به چپ بپیچم؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Thomas",
+     "french": "Nein, nach rechts. Der Bahnhof ist neben der Post.",
+     "persian": "نه، به راست. ایستگاه قطار کنار ادارهٔ پست است.",
+     "image": "images/de/a1/de.a1.directions-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Eva",
+     "french": "Ist es weit?",
+     "persian": "دور است؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Thomas",
+     "french": "Nein, zu Fuß sind es fünf Minuten.",
+     "persian": "نه، پیاده پنج دقیقه راه است."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Bahnhof",
+     "persian": "ایستگاه قطار"
+    },
+    {
+     "french": "geradeaus",
+     "persian": "مستقیم"
+    },
+    {
+     "french": "die Bäckerei",
+     "persian": "نانوایی"
+    },
+    {
+     "french": "nach rechts",
+     "persian": "به سمت راست"
+    },
+    {
+     "french": "zu Fuß",
+     "persian": "پیاده"
+    }
+   ],
+   "usageNoteFa": "برای پرسیدن مسیر از کسی که نمی‌شناسید، می‌توانید اول بگویید Entschuldigung و بعد بپرسید Wo ist …?",
+   "questions": [
+    {
+     "id": "de.a1.directions.q1",
+     "exercise": {
+      "id": "de.a1.directions.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مقصد"
+      },
+      "stimulus": "Eva: Wo ist der Bahnhof?",
+      "prompt": {
+       "fr": "Nach welchem Ort fragt Eva?",
+       "fa": "اِوا دنبال چه جایی می‌گردد؟"
+      },
+      "options": {
+       "a": "Die Post",
+       "b": "Den Bahnhof",
+       "c": "Die Bäckerei"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Wo ist der Bahnhof?",
+      "feedback": {
+       "fa": "اِوا می‌پرسد ایستگاه قطار کجاست."
+      },
+      "distractorFeedback": {
+       "a": "ادارهٔ پست نشانه‌ای نزدیک ایستگاه است.",
+       "c": "نانوایی نشانه‌ای در مسیر است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.directions.q2",
+     "exercise": {
+      "id": "de.a1.directions.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص اولین نشانه در مسیر"
+      },
+      "stimulus": "Thomas: Gehen Sie hier geradeaus bis zur Bäckerei.",
+      "prompt": {
+       "fr": "Bis wohin geht Eva geradeaus?",
+       "fa": "اِوا تا کجا مستقیم می‌رود؟"
+      },
+      "options": {
+       "a": "Bis zur Post",
+       "b": "Bis zum Bahnhof",
+       "c": "Bis zur Bäckerei"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Gehen Sie hier geradeaus bis zur Bäckerei.",
+      "feedback": {
+       "fa": "اِوا باید تا نانوایی مستقیم برود."
+      },
+      "distractorFeedback": {
+       "a": "توماس می‌گوید تا نانوایی مستقیم برود.",
+       "b": "ایستگاه مقصد اِواست، اما توماس می‌گوید فقط تا نانوایی مستقیم برود."
+      }
+     }
+    },
+    {
+     "id": "de.a1.directions.q3",
+     "exercise": {
+      "id": "de.a1.directions.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص جهت درست"
+      },
+      "stimulus": "Thomas: Gehen Sie hier geradeaus bis zur Bäckerei.\nEva: Und dann nach links?\nThomas: Nein, nach rechts. Der Bahnhof ist neben der Post.",
+      "prompt": {
+       "fr": "In welche Richtung geht Eva an der Bäckerei?",
+       "fa": "اِوا کنار نانوایی به کدام طرف می‌پیچد؟"
+      },
+      "options": {
+       "a": "Nach rechts",
+       "b": "Nach links",
+       "c": "Weiter geradeaus"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nein, nach rechts.",
+      "feedback": {
+       "fa": "توماس می‌گوید کنار نانوایی به راست بپیچد."
+      },
+      "distractorFeedback": {
+       "b": "اِوا می‌پرسد آیا باید به چپ بپیچد و توماس می‌گوید به راست بپیچد.",
+       "c": "اِوا تا نانوایی مستقیم می‌رود و بعد می‌پیچد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.directions.q4",
+     "exercise": {
+      "id": "de.a1.directions.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص جای ایستگاه"
+      },
+      "stimulus": "Thomas: Nein, nach rechts. Der Bahnhof ist neben der Post.",
+      "prompt": {
+       "fr": "Wo liegt der Bahnhof?",
+       "fa": "ایستگاه قطار کجا قرار دارد؟"
+      },
+      "options": {
+       "a": "Die Bäckerei",
+       "b": "Die Post",
+       "c": "Das Kino"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Der Bahnhof ist neben der Post.",
+      "feedback": {
+       "fa": "توماس می‌گوید ایستگاه کنار ادارهٔ پست است."
+      },
+      "distractorFeedback": {
+       "a": "اِوا سر نانوایی می‌پیچد. ادارهٔ پست کنار ایستگاه است.",
+       "c": "توماس می‌گوید ادارهٔ پست کنار ایستگاه است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.directions.q5",
+     "exercise": {
+      "id": "de.a1.directions.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل مؤدبانهٔ فعل برای راهنمایی مسیر"
+      },
+      "stimulus": "___ Sie hier geradeaus bis zur Bäckerei.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Geh",
+       "b": "Geht",
+       "c": "Gehen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "___ Sie hier geradeaus bis zur Bäckerei.",
+      "feedback": {
+       "fa": "برای راهنمایی مؤدبانه می‌گوییم Gehen Sie."
+      },
+      "distractorFeedback": {
+       "a": "وقتی با یک نفر خودمانی صحبت می‌کنید، می‌گویید Geh. اینجا با Sie باید بگویید Gehen.",
+       "b": "برای خطاب خودمانی به چند نفر از Geht استفاده می‌کنیم. اینجا شکل درست Gehen است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.directions.q6",
+     "reorder": {
+      "id": "de.a1.directions.q6",
+      "sentence": "Wo ist der Bahnhof?",
+      "tokens": [
+       "Bahnhof?",
+       "der",
+       "Wo",
+       "ist"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.directions.webp",
+   "grammarNoteIds": [
+    "imperativ",
+    "ja-nein-fragen"
+   ],
+   "unitId": "de.a1.u2",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای راهنماییِ مؤدبانه می‌توانید از جمله‌ای مثل Gehen Sie … استفاده کنید. در این جمله، فعل اول می‌آید و Sie بلافاصله بعد از آن قرار می‌گیرد.",
+     "examplesFr": [
+      "Gehen Sie hier geradeaus bis zur Bäckerei."
+     ],
+     "noteId": "imperativ"
+    },
+    {
+     "tipFa": "در پرسش‌هایی که جوابشان بله یا نه است، معمولاً فعل صرف‌شده در ابتدای جمله می‌آید.",
+     "examplesFr": [
+      "Ist es weit?"
+     ],
+     "noteId": "ja-nein-fragen"
+    }
+   ],
+   "resourceTags": [
+    "places",
+    "directions"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann nach dem Bahnhof fragen.",
+     "Ich kann eine kurze Wegbeschreibung verstehen."
+    ],
+    "goals": [
+     "ask_for_directions",
+     "follow_simple_directions"
+    ],
+    "reviewOf": [
+     "de.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Frag höflich nach dem Bahnhof. Frag auch, ob der Weg weit ist.",
+     "promptFa": "مؤدبانه بپرسید ایستگاه قطار کجاست و آیا راه دور است.",
+     "sampleAnswer": "Entschuldigung, wo ist der Bahnhof? Ist es weit?",
+     "checklistFr": [
+      "Sag Entschuldigung.",
+      "Frag nach dem Bahnhof.",
+      "Frag, ob es weit ist."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Welche Richtung ist richtig?",
+     "options": {
+      "a": "Nach links",
+      "b": "Nach rechts"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Eva": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short black pixie cut, slim, mustard raincoat and round glasses"
+    },
+    "Thomas": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White hair combed back, broad shoulders, brown tweed jacket and flat cap"
+    }
+   }
+  },
+  {
+   "id": "de.a1.morning",
+   "targetLanguage": "de",
+   "titleFr": "Morgens vor der Arbeit",
+   "objectiveFr": "Sprich über deinen Morgen. Sag, wann du aufstehst und wann du aus dem Haus gehst.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Nina",
+     "french": "Wann stehst du auf?",
+     "persian": "چه ساعتی از رختخواب بلند می‌شوی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Felix",
+     "french": "Ich stehe um sechs Uhr auf. Und du?",
+     "persian": "ساعت شش از رختخواب بلند می‌شوم. تو چطور؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Nina",
+     "french": "Um sieben. Dann frühstücke ich.",
+     "persian": "ساعت هفت. بعد صبحانه می‌خورم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Felix",
+     "french": "Was isst du zum Frühstück?",
+     "persian": "برای صبحانه چه می‌خوری؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Nina",
+     "french": "Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?",
+     "persian": "معمولاً نان و پنیر می‌خورم. تو هم در خانه صبحانه می‌خوری؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Felix",
+     "french": "Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+     "persian": "نه، در دفتر کار صبحانه می‌خورم. ساعت شش و نیم راه می‌افتم.",
+     "image": "images/de/a1/de.a1.morning-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Nina",
+     "french": "Ich gehe erst um acht aus dem Haus.",
+     "persian": "من تازه ساعت هشت از خانه بیرون می‌روم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Felix",
+     "french": "Alles klar. Einen schönen Tag noch!",
+     "persian": "باشه. روز خوبی داشته باشی!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "aufstehen",
+     "persian": "از رختخواب بلند شدن"
+    },
+    {
+     "french": "frühstücken",
+     "persian": "صبحانه خوردن"
+    },
+    {
+     "french": "zu Hause",
+     "persian": "در خانه"
+    },
+    {
+     "french": "das Büro",
+     "persian": "دفتر کار"
+    },
+    {
+     "french": "losfahren",
+     "persian": "راه افتادن با وسیلهٔ نقلیه"
+    }
+   ],
+   "usageNoteFa": "در گفت‌وگوهای روزمره، halb sieben یعنی ساعت شش و نیم. در این عبارت، ساعتِ پیشِ رو را نام می‌برند.",
+   "questions": [
+    {
+     "id": "de.a1.morning.q1",
+     "exercise": {
+      "id": "de.a1.morning.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه فلیکس چه ساعتی از رختخواب بلند می‌شود"
+      },
+      "stimulus": "Nina: Wann stehst du auf?\nFelix: Ich stehe um sechs Uhr auf. Und du?\nNina: Um sieben. Dann frühstücke ich.",
+      "prompt": {
+       "fr": "Wann steht Felix auf?",
+       "fa": "فلیکس چه ساعتی از رختخواب بلند می‌شود؟"
+      },
+      "options": {
+       "a": "Um sechs Uhr",
+       "b": "Um sieben Uhr",
+       "c": "Um acht Uhr"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich stehe um sechs Uhr auf.",
+      "feedback": {
+       "fa": "فلیکس می‌گوید ساعت شش از رختخواب بلند می‌شود."
+      },
+      "distractorFeedback": {
+       "b": "نینا ساعت هفت از رختخواب بلند می‌شود و فلیکس ساعت شش.",
+       "c": "در گفت‌وگو ساعت هشت گفته نمی‌شود؛ فلیکس می‌گوید ساعت شش بیدار می‌شود."
+      }
+     }
+    },
+    {
+     "id": "de.a1.morning.q2",
+     "exercise": {
+      "id": "de.a1.morning.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل فعل frühstücken برای ich"
+      },
+      "stimulus": "Um sieben. Dann ___ ich.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "frühstückst",
+       "b": "frühstücke",
+       "c": "frühstückt"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Um sieben. Dann ___ ich.",
+      "feedback": {
+       "fa": "با ich می‌گوییم frühstücke. بعد از Dann اول فعل می‌آید و بعد فاعل."
+      },
+      "distractorFeedback": {
+       "a": "با du می‌گوییم frühstückst. اینجا فاعل ich است.",
+       "c": "با er یا sie می‌گوییم frühstückt. با ich شکل درست frühstücke است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.morning.q3",
+     "exercise": {
+      "id": "de.a1.morning.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه نینا معمولاً برای صبحانه چه می‌خورد"
+      },
+      "stimulus": "Felix: Was isst du zum Frühstück?\nNina: Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?",
+      "prompt": {
+       "fr": "Was isst Nina meistens zum Frühstück?",
+       "fa": "نینا معمولاً برای صبحانه چه می‌خورد؟"
+      },
+      "options": {
+       "a": "Brot mit Marmelade",
+       "b": "Joghurt",
+       "c": "Brot mit Käse"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Meistens esse ich Brot mit Käse.",
+      "feedback": {
+       "fa": "نینا معمولاً نان و پنیر می‌خورد."
+      },
+      "distractorFeedback": {
+       "a": "نینا می‌گوید معمولاً نان را با پنیر می‌خورد، نه مربا.",
+       "b": "نینا از ماست حرفی نمی‌زند؛ او نان و پنیر می‌خورد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.morning.q4",
+     "exercise": {
+      "id": "de.a1.morning.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص محل صبحانه خوردن"
+      },
+      "stimulus": "Nina: Meistens esse ich Brot mit Käse. Frühstückst du auch zu Hause?\nFelix: Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+      "prompt": {
+       "fr": "Wo frühstückt Felix?",
+       "fa": "فلیکس کجا صبحانه می‌خورد؟"
+      },
+      "options": {
+       "a": "Im Büro",
+       "b": "Zu Hause",
+       "c": "Im Café"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nein, ich frühstücke im Büro.",
+      "feedback": {
+       "fa": "فلیکس در دفتر کار صبحانه می‌خورد."
+      },
+      "distractorFeedback": {
+       "b": "فلیکس می‌گوید در خانه صبحانه نمی‌خورد.",
+       "c": "فلیکس می‌گوید در دفتر کار صبحانه می‌خورد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.morning.q5",
+     "exercise": {
+      "id": "de.a1.morning.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن ساعت راه افتادن"
+      },
+      "stimulus": "Felix: Nein, ich frühstücke im Büro. Ich fahre um halb sieben los.",
+      "prompt": {
+       "fr": "Wann fährt Felix los?",
+       "fa": "فلیکس چه ساعتی راه می‌افتد؟"
+      },
+      "options": {
+       "a": "Um sechs Uhr",
+       "b": "Um sechs Uhr dreißig",
+       "c": "Um sieben Uhr dreißig"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ich fahre um halb sieben los.",
+      "feedback": {
+       "fa": "فلیکس می‌گوید ساعت شش و نیم راه می‌افتد."
+      },
+      "distractorFeedback": {
+       "a": "ساعت شش فلیکس از رختخواب بلند می‌شود. نیم ساعت بعد راه می‌افتد.",
+       "c": "halb sieben یعنی ساعت شش و نیم. ساعت هفت و نیم می‌شود halb acht."
+      }
+     }
+    },
+    {
+     "id": "de.a1.morning.q6",
+     "reorder": {
+      "id": "de.a1.morning.q6",
+      "sentence": "Wann stehst du auf?",
+      "tokens": [
+       "du",
+       "auf?",
+       "Wann",
+       "stehst"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.morning.webp",
+   "grammarNoteIds": [
+    "trennbare-verben",
+    "satzbau-verb-zweite-stelle"
+   ],
+   "unitId": "de.a1.u2",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "aufstehen فعل جداشدنی است. در این جمله، stehe بعد از فاعل و auf در پایان جمله می‌آید.",
+     "examplesFr": [
+      "Ich stehe um sechs Uhr auf."
+     ],
+     "noteId": "trennbare-verben"
+    },
+    {
+     "tipFa": "در جملهٔ خبری، اگر Dann در جایگاه اول باشد، فعل صرف‌شده در جایگاه دوم می‌آید. در این مثال، فاعل بعد از فعل قرار می‌گیرد.",
+     "examplesFr": [
+      "Dann frühstücke ich."
+     ],
+     "noteId": "satzbau-verb-zweite-stelle"
+    }
+   ],
+   "resourceTags": [
+    "daily-routine",
+    "morning",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, wann ich aufstehe.",
+     "Ich kann sagen, wo ich frühstücke und wann ich aus dem Haus gehe."
+    ],
+    "goals": [
+     "tell_your_wake_up_time",
+     "describe_breakfast",
+     "tell_your_departure_time"
+    ],
+    "reviewOf": [
+     "de.a1.cafe"
+    ],
+    "production": {
+     "promptFr": "Sag, wann du aufstehst, wo du frühstückst und wann du aus dem Haus gehst.",
+     "promptFa": "بگویید چه ساعتی از رختخواب بلند می‌شوید، کجا صبحانه می‌خورید و چه ساعتی از خانه بیرون می‌روید.",
+     "sampleAnswer": "Ich stehe um sieben Uhr auf. Ich frühstücke zu Hause. Um acht Uhr gehe ich aus dem Haus.",
+     "checklistFr": [
+      "Sag, wann du aufstehst.",
+      "Sag, wo du frühstückst.",
+      "Sag, wann du aus dem Haus gehst."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wann geht Nina aus dem Haus?",
+     "options": {
+      "a": "Um halb sieben",
+      "b": "Um sieben Uhr",
+      "c": "Um acht Uhr"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Nina": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Shoulder-length blond waves, medium build, teal sweater and black trousers"
+    },
+    "Felix": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short dark hair and stubble, lean, blue checked shirt and chinos"
+    }
+   }
+  },
+  {
+   "id": "de.a1.hausnummer",
+   "targetLanguage": "de",
+   "titleFr": "Welche Hausnummer?",
+   "objectiveFr": "Gib deine Adresse an und unterscheide ähnliche Hausnummern.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Omid",
+     "french": "Hallo Sara, ich bin in der Lindenstraße.",
+     "persian": "سلام سارا، توی خیابان لیندن هستم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Sara",
+     "french": "Hallo Omid! Ich warte schon am Fenster.",
+     "persian": "سلام امید! از قبل کنار پنجره منتظرت هستم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Omid",
+     "french": "Ich stehe vor der Hausnummer vierzehn.",
+     "persian": "جلوی پلاک چهارده ایستاده‌ام."
+    },
+    {
+     "id": "t4",
+     "speaker": "Sara",
+     "french": "Vierzehn? Ich wohne in der Lindenstraße vierzig.",
+     "persian": "چهارده؟ من در خیابان لیندن، پلاک چهل زندگی می‌کنم.",
+     "image": "images/de/a1/de.a1.hausnummer-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Omid",
+     "french": "Ach, vierzig! Wo ist die denn?",
+     "persian": "آهان، چهل! کجاست؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Sara",
+     "french": "Schau mal auf die andere Straßenseite!",
+     "persian": "یک نگاهی به آن طرف خیابان بینداز!"
+    },
+    {
+     "id": "t7",
+     "speaker": "Omid",
+     "french": "Ah, da ist die Nummer vierzig!",
+     "persian": "آهان، پلاک چهل آنجاست!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Sara",
+     "french": "Ich komme runter!",
+     "persian": "می‌آیم پایین!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Hausnummer",
+     "persian": "شمارهٔ پلاک"
+    },
+    {
+     "french": "vierzehn",
+     "persian": "چهارده"
+    },
+    {
+     "french": "vierzig",
+     "persian": "چهل"
+    },
+    {
+     "french": "in der Lindenstraße wohnen",
+     "persian": "در خیابان لیندن زندگی کردن"
+    },
+    {
+     "french": "die andere Straßenseite",
+     "persian": "آن طرف خیابان"
+    }
+   ],
+   "usageNoteFa": "در نشانی‌های آلمانی، اول نام خیابان و بعد شمارهٔ پلاک را می‌گویند، مثل Lindenstraße 40.",
+   "questions": [
+    {
+     "id": "de.a1.hausnummer.q1",
+     "exercise": {
+      "id": "de.a1.hausnummer.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص نام خیابان"
+      },
+      "stimulus": "Omid: Hallo Sara, ich bin in der Lindenstraße.",
+      "prompt": {
+       "fr": "In welcher Straße ist Omid?",
+       "fa": "امید در کدام خیابان است؟"
+      },
+      "options": {
+       "a": "In der Bahnhofstraße",
+       "b": "In der Lindenstraße",
+       "c": "In der Gartenstraße"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "ich bin in der Lindenstraße.",
+      "feedback": {
+       "fa": "امید می‌گوید در خیابان لیندن است."
+      },
+      "distractorFeedback": {
+       "a": "امید نام خیابان لیندن را می‌گوید.",
+       "c": "در حرف‌های امید نام خیابان Lindenstraße را می‌شنویم."
+      }
+     }
+    },
+    {
+     "id": "de.a1.hausnummer.q2",
+     "exercise": {
+      "id": "de.a1.hausnummer.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص شمارهٔ پلاکی که امید جلوی آن ایستاده است"
+      },
+      "stimulus": "Omid: Ich stehe vor der Hausnummer vierzehn.\nSara: Vierzehn? Ich wohne in der Lindenstraße vierzig.",
+      "prompt": {
+       "fr": "Vor welcher Hausnummer steht Omid?",
+       "fa": "امید جلوی کدام پلاک ایستاده است؟"
+      },
+      "options": {
+       "a": "40",
+       "b": "4",
+       "c": "14"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich stehe vor der Hausnummer vierzehn.",
+      "feedback": {
+       "fa": "امید می‌گوید جلوی پلاک چهارده ایستاده است."
+      },
+      "distractorFeedback": {
+       "a": "چهل شمارهٔ پلاک خانهٔ ساراست.",
+       "b": "چهار می‌شود vier. امید می‌گوید vierzehn، یعنی چهارده."
+      }
+     }
+    },
+    {
+     "id": "de.a1.hausnummer.q3",
+     "exercise": {
+      "id": "de.a1.hausnummer.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل فعل wohnen برای ich"
+      },
+      "stimulus": "Vierzehn? Ich ___ in der Lindenstraße vierzig.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "wohne",
+       "b": "wohnst",
+       "c": "wohnt"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Vierzehn? Ich ___ in der Lindenstraße vierzig.",
+      "feedback": {
+       "fa": "با ich می‌گوییم wohne."
+      },
+      "distractorFeedback": {
+       "b": "با du می‌گوییم wohnst. سارا دربارهٔ خودش حرف می‌زند و می‌گوید ich wohne.",
+       "c": "با er یا sie می‌گوییم wohnt. اینجا فاعل ich است و فعل به صورت wohne می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.hausnummer.q4",
+     "exercise": {
+      "id": "de.a1.hausnummer.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص نشانی سارا"
+      },
+      "stimulus": "Omid: Ich stehe vor der Hausnummer vierzehn.\nSara: Vierzehn? Ich wohne in der Lindenstraße vierzig.",
+      "prompt": {
+       "fr": "Wie lautet Saras Adresse?",
+       "fa": "نشانی سارا چیست؟"
+      },
+      "options": {
+       "a": "Lindenstraße 14",
+       "b": "Lindenstraße 44",
+       "c": "Lindenstraße 40"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich wohne in der Lindenstraße vierzig.",
+      "feedback": {
+       "fa": "سارا می‌گوید در خیابان لیندن، پلاک چهل زندگی می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "امید جلوی پلاک چهارده ایستاده است. خانهٔ سارا پلاک چهل است.",
+       "b": "چهل و چهار می‌شود vierundvierzig. سارا می‌گوید vierzig، یعنی چهل."
+      }
+     }
+    },
+    {
+     "id": "de.a1.hausnummer.q5",
+     "exercise": {
+      "id": "de.a1.hausnummer.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن راهنمایی سارا"
+      },
+      "stimulus": "Omid: Ach, vierzig! Wo ist die denn?\nSara: Schau mal auf die andere Straßenseite!\nOmid: Ah, da ist die Nummer vierzig!",
+      "prompt": {
+       "fr": "Wo findet Omid die Nummer 40?",
+       "fa": "امید پلاک چهل را کجا پیدا می‌کند؟"
+      },
+      "options": {
+       "a": "Neben der Nummer 14",
+       "b": "Auf der anderen Straßenseite",
+       "c": "In der nächsten Straße"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Schau mal auf die andere Straßenseite!",
+      "feedback": {
+       "fa": "سارا از امید می‌خواهد به آن طرف خیابان نگاه کند. امید همان‌جا پلاک چهل را پیدا می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "سارا نمی‌گوید پلاک چهل کنار پلاک چهارده است؛ می‌گوید آن طرف خیابان را نگاه کند.",
+       "c": "سارا می‌گوید آن طرف همین خیابان را نگاه کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.hausnummer.q6",
+     "reorder": {
+      "id": "de.a1.hausnummer.q6",
+      "sentence": "Ich komme runter!",
+      "tokens": [
+       "komme",
+       "runter!",
+       "Ich"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.hausnummer.webp",
+   "grammarNoteIds": [
+    "zahlen",
+    "praesens-regelmaessig"
+   ],
+   "unitId": "de.a1.u2",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در عددهای چهارده و چهل به پایان واژه دقت کنید. vierzehn به zehn و vierzig به zig ختم می‌شود.",
+     "examplesFr": [
+      "Die Nummer ist vierzehn.",
+      "Die Nummer ist vierzig."
+     ],
+     "noteId": "zahlen"
+    },
+    {
+     "tipFa": "در زمان حال، برای صرف فعل منظم wohnen، به بن فعل یعنی wohn برای ich پسوند e و برای du پسوند st را اضافه می‌کنیم.",
+     "examplesFr": [
+      "Ich wohne in Köln.",
+      "Du wohnst in der Lindenstraße."
+     ],
+     "noteId": "praesens-regelmaessig"
+    }
+   ],
+   "resourceTags": [
+    "places",
+    "directions",
+    "housing"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann meine Adresse nennen.",
+     "Ich kann vierzehn und vierzig unterscheiden."
+    ],
+    "goals": [
+     "give_your_address",
+     "distinguish_similar_house_numbers"
+    ],
+    "reviewOf": [
+     "de.a1.buchstabieren",
+     "de.a1.directions"
+    ],
+    "production": {
+     "promptFr": "Jemand fragt nach deiner Adresse in Köln. Nenne die Straße und die Hausnummer. Die Person versteht 14. Korrigiere die Zahl auf 40.",
+     "promptFa": "کسی از شما نشانی‌تان را در کلن می‌پرسد. نام خیابان و شمارهٔ پلاک را بگویید. طرف مقابل به‌اشتباه عدد چهارده را می‌شنود. اشتباهش را تصحیح کنید و بگویید شمارهٔ پلاک چهل است.",
+     "sampleAnswer": "Ich wohne in der Lindenstraße vierzig. Nein, nicht vierzehn. Vierzig!",
+     "checklistFr": [
+      "Nenne die Straße.",
+      "Sag die Hausnummer.",
+      "Korrigiere die Zahl auf 40."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Welche Hausnummer nennt Sara für ihre Wohnung?",
+     "options": {
+      "a": "Vierzig",
+      "b": "Vierzehn",
+      "c": "Vierundvierzig"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Omid": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy black hair, sturdy build, olive overshirt and dark jeans"
+    },
+    "Sara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Shoulder-length dark waves, petite, ochre cardigan and navy dress"
+    }
+   }
+  }
+ ]
+}

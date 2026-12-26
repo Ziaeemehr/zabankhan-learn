@@ -1,0 +1,1104 @@
+{
+ "unit": {
+  "id": "es.a1.u1",
+  "level": "A1",
+  "titleFr": "Presentaciones y pedidos en la cafetería",
+  "titleFa": "آشنایی و سفارش در کافه",
+  "order": 1,
+  "cover": "meeting",
+  "file": "a1/es.a1.u1.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u1.review.application",
+    "exercise": {
+     "id": "es.a1.u1.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "فهمیدن اینکه چه کسی خودش را معرفی می‌کند"
+     },
+     "stimulus": "Lucía: Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?\nÁlvaro: Soy Álvaro. Soy de León. ¿De dónde eres?",
+     "prompt": {
+      "fr": "¿Quién dice su nombre primero?",
+      "fa": "چه کسی اول اسمش را می‌گوید؟"
+     },
+     "options": {
+      "a": "Lucía",
+      "b": "Álvaro",
+      "c": "Nadie"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Lucía: Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?\nÁlvaro: Soy Álvaro. Soy de León. ¿De dónde eres?",
+     "feedback": {
+      "fa": "لوسیا اول اسمش را می‌گوید. بعد آلوارو خودش را معرفی می‌کند."
+     },
+     "distractorFeedback": {
+      "b": "پیش از آلوارو، لوسیا خودش را معرفی می‌کند.",
+      "c": "هر دو نفر اسمشان را می‌گویند و لوسیا اول است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u1.assessment.application",
+    "exercise": {
+     "id": "es.a1.u1.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "درک سفارش کامل در کافه"
+     },
+     "stimulus": "Carmen: Buenos días. ¿Me pone un café con leche, por favor?\nDiego: Claro. ¿Algo de comer?\nCarmen: Sí, una tostada con tomate.",
+     "prompt": {
+      "fr": "¿Qué pide Carmen en total?",
+      "fa": "سفارش کامل کارمن چیست؟"
+     },
+     "options": {
+      "a": "Un té y una tostada con tomate",
+      "b": "Un café con leche y una tostada con tomate",
+      "c": "Un café con leche y un bocadillo"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Carmen: Buenos días. ¿Me pone un café con leche, por favor?\nDiego: Claro. ¿Algo de comer?\nCarmen: Sí, una tostada con tomate.",
+     "feedback": {
+      "fa": "کارمن ابتدا قهوه با شیر و بعد نان برشته با گوجه‌فرنگی سفارش می‌دهد."
+     },
+     "distractorFeedback": {
+      "a": "نوشیدنی کارمن قهوه با شیر است.",
+      "c": "کارمن همراه قهوه‌اش نان برشته با گوجه‌فرنگی می‌خواهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.greeting",
+   "targetLanguage": "es",
+   "titleFr": "Hola, soy Lucía",
+   "objectiveFr": "Saluda y preséntate en una clase nueva.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Lucía",
+     "french": "¡Hola! ¿Qué tal?",
+     "persian": "سلام! چطوری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Álvaro",
+     "french": "Estoy bien, gracias. ¿Y tú?",
+     "persian": "خوبم، ممنون. تو چطور؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Lucía",
+     "french": "Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?",
+     "persian": "خوبم، ممنون. اسمم لوسیاست. اسمت چیه؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Álvaro",
+     "french": "Soy Álvaro. Soy de León. ¿De dónde eres?",
+     "persian": "من آلوارو هستم. اهل لئونم. تو اهل کجایی؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Lucía",
+     "french": "Soy de Granada. ¿Es tu primera clase?",
+     "persian": "اهل گرانادا هستم. این اولین جلسهٔ کلاس توست؟",
+     "image": "images/es/a1/es.a1.greeting-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Álvaro",
+     "french": "Sí, es mi primera clase.",
+     "persian": "بله، اولین جلسهٔ کلاس من است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Lucía",
+     "french": "Para mí también. ¡Encantada, Álvaro!",
+     "persian": "برای من هم جلسهٔ اول است. از آشنایی با تو خوشحالم، آلوارو!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Álvaro",
+     "french": "¡Encantado, Lucía!",
+     "persian": "من هم از آشنایی با تو خوشحالم، لوسیا!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "¿Qué tal?",
+     "persian": "چطوری؟"
+    },
+    {
+     "french": "me llamo",
+     "persian": "اسمم ... است"
+    },
+    {
+     "french": "soy de",
+     "persian": "اهلِ ... هستم"
+    },
+    {
+     "french": "la clase",
+     "persian": "کلاس"
+    },
+    {
+     "french": "encantada",
+     "persian": "از آشنایی با تو خوشحالم"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا «¿Qué tal?» برای احوال‌پرسی رایج است. برای جواب کوتاه می‌توانید بگویید «Bien, gracias».",
+   "questions": [
+    {
+     "id": "es.a1.greeting.q1",
+     "exercise": {
+      "id": "es.a1.greeting.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن حال آلوارو"
+      },
+      "stimulus": "Lucía: ¡Hola! ¿Qué tal?\nÁlvaro: Estoy bien, gracias. ¿Y tú?",
+      "prompt": {
+       "fr": "¿Qué tal está Álvaro?",
+       "fa": "حال آلوارو چطور است؟"
+      },
+      "options": {
+       "a": "Está bien.",
+       "b": "Está mal."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Estoy bien, gracias. ¿Y tú?",
+      "feedback": {
+       "fa": "آلوارو می‌گوید حالش خوب است."
+      },
+      "distractorFeedback": {
+       "b": "آلوارو با «Estoy bien» می‌گوید حالش خوب است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.greeting.q2",
+     "exercise": {
+      "id": "es.a1.greeting.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص شهر آلوارو"
+      },
+      "stimulus": "Lucía: Bien, gracias. Me llamo Lucía. ¿Cómo te llamas?\nÁlvaro: Soy Álvaro. Soy de León. ¿De dónde eres?",
+      "prompt": {
+       "fr": "¿De dónde es Álvaro?",
+       "fa": "آلوارو اهل کجاست؟"
+      },
+      "options": {
+       "a": "De Toledo",
+       "b": "De León",
+       "c": "De Madrid"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Soy Álvaro. Soy de León. ¿De dónde eres?",
+      "feedback": {
+       "fa": "آلوارو می‌گوید اهل لئون است."
+      },
+      "distractorFeedback": {
+       "a": "آلوارو می‌گوید اهل لئون است.",
+       "c": "آلوارو می‌گوید اهل لئون است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.greeting.q3",
+     "exercise": {
+      "id": "es.a1.greeting.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن اینکه لوسیا اهل کجاست"
+      },
+      "stimulus": "Álvaro: Soy Álvaro. Soy de León. ¿De dónde eres?\nLucía: Soy de Granada. ¿Es tu primera clase?",
+      "prompt": {
+       "fr": "¿De dónde es Lucía?",
+       "fa": "لوسیا اهل کجاست؟"
+      },
+      "options": {
+       "a": "De Granada",
+       "b": "De León",
+       "c": "De Sevilla"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Soy de Granada. ¿Es tu primera clase?",
+      "feedback": {
+       "fa": "لوسیا می‌گوید اهل گراناداست."
+      },
+      "distractorFeedback": {
+       "b": "آلوارو اهل لئون است. لوسیا اهل گراناداست.",
+       "c": "لوسیا می‌گوید اهل گراناداست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.greeting.q4",
+     "exercise": {
+      "id": "es.a1.greeting.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن اینکه آیا این اولین جلسهٔ کلاس آلواروست"
+      },
+      "stimulus": "Lucía: Soy de Granada. ¿Es tu primera clase?\nÁlvaro: Sí, es mi primera clase.",
+      "prompt": {
+       "fr": "¿Es la primera clase de Álvaro?",
+       "fa": "آیا این اولین جلسهٔ کلاس آلواروست؟"
+      },
+      "options": {
+       "a": "No, es la segunda.",
+       "b": "Sí, es la primera."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sí, es mi primera clase.",
+      "feedback": {
+       "fa": "آلوارو می‌گوید این اولین جلسهٔ کلاس اوست."
+      },
+      "distractorFeedback": {
+       "a": "آلوارو در جواب لوسیا می‌گوید این جلسهٔ اول اوست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.greeting.q5",
+     "exercise": {
+      "id": "es.a1.greeting.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست صفت برای اسم مؤنث"
+      },
+      "stimulus": "Sí, es mi ___ clase.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "primero",
+       "b": "primera"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "mi ___ clase.",
+      "feedback": {
+       "fa": "«Clase» مؤنث است، پس می‌گوییم «mi primera clase»."
+      },
+      "distractorFeedback": {
+       "a": "«Primero» مذکر است. برای «clase» از «primera» استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.greeting.q6",
+     "reorder": {
+      "id": "es.a1.greeting.q6",
+      "sentence": "¿Cómo te llamas?",
+      "tokens": [
+       "te",
+       "llamas?",
+       "¿Cómo"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.greeting.webp",
+   "grammarNoteIds": [
+    "verbo-ser",
+    "verbo-estar"
+   ],
+   "unitId": "es.a1.u1",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اسمتان یا اینکه اهل کجا هستید، می‌توانید از «soy» استفاده کنید.",
+     "examplesFr": [
+      "Soy Álvaro.",
+      "Soy de León."
+     ],
+     "noteId": "verbo-ser"
+    },
+    {
+     "tipFa": "برای گفتن اینکه حالتان خوب است، می‌توانید بگویید «Estoy bien». «Estoy» شکل فعل «estar» برای «من» است.",
+     "examplesFr": [
+      "Estoy bien, gracias. ¿Y tú?"
+     ],
+     "noteId": "verbo-estar"
+    }
+   ],
+   "resourceTags": [
+    "greetings",
+    "introductions"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo saludar a un compañero y presentarme.",
+     "Puedo decir mi nombre y de dónde soy."
+    ],
+    "goals": [
+     "greet_someone",
+     "ask_how_someone_is",
+     "exchange_names",
+     "give_place_of_origin"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Saluda a alguien en clase. Di tu nombre y de dónde eres.",
+     "promptFa": "در کلاس به کسی سلام کنید. اسمتان را بگویید و بگویید اهل کجایید.",
+     "sampleAnswer": "¡Hola! Me llamo Irene. Soy de Toledo.",
+     "checklistFr": [
+      "Saluda.",
+      "Di tu nombre.",
+      "Di de dónde eres."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿Cómo se llama el compañero de Lucía?",
+     "options": {
+      "a": "Álvaro",
+      "b": "Pablo",
+      "c": "Diego"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Lucía": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark curls, slim build, mustard cardigan and jeans"
+    },
+    "Álvaro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy hair, broad shoulders, navy polo and chinos"
+    }
+   }
+  },
+  {
+   "id": "es.a1.cafe",
+   "targetLanguage": "es",
+   "titleFr": "Un café con leche, por favor",
+   "objectiveFr": "Pide el desayuno y pregunta el precio.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Carmen",
+     "french": "Buenos días. ¿Me pone un café con leche, por favor?",
+     "persian": "صبح بخیر. لطفاً یک قهوه با شیر برایم می‌آورید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Diego",
+     "french": "Claro. ¿Algo de comer?",
+     "persian": "حتماً. چیزی برای خوردن میل دارید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Carmen",
+     "french": "Sí, una tostada con tomate.",
+     "persian": "بله، یک برش نان برشته با گوجه‌فرنگی."
+    },
+    {
+     "id": "t4",
+     "speaker": "Diego",
+     "french": "Muy bien. ¿Aquí o para llevar?",
+     "persian": "بسیار خوب. همین‌جا میل می‌کنید یا می‌برید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Carmen",
+     "french": "Aquí, gracias. ¿Cuánto es?",
+     "persian": "همین‌جا، ممنون. چقدر می‌شود؟",
+     "image": "images/es/a1/es.a1.cafe-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Diego",
+     "french": "Son cuatro euros.",
+     "persian": "چهار یورو می‌شود."
+    },
+    {
+     "id": "t7",
+     "speaker": "Carmen",
+     "french": "Aquí tiene. Muchas gracias.",
+     "persian": "بفرمایید. خیلی ممنون."
+    },
+    {
+     "id": "t8",
+     "speaker": "Diego",
+     "french": "Gracias a usted.",
+     "persian": "من از شما ممنونم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "el café con leche",
+     "persian": "قهوه با شیر"
+    },
+    {
+     "french": "la tostada",
+     "persian": "نان برشته"
+    },
+    {
+     "french": "el tomate",
+     "persian": "گوجه‌فرنگی"
+    },
+    {
+     "french": "para llevar",
+     "persian": "بیرون‌بر"
+    },
+    {
+     "french": "¿Cuánto es?",
+     "persian": "چقدر می‌شود؟"
+    }
+   ],
+   "usageNoteFa": "در کافه‌های اسپانیا «¿Me pone ...?» راه رایجی برای سفارش دادن است. اگر سفارش را با خودتان می‌برید، بگویید «Para llevar, por favor».",
+   "questions": [
+    {
+     "id": "es.a1.cafe.q1",
+     "exercise": {
+      "id": "es.a1.cafe.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص نوشیدنی سفارش‌داده‌شده"
+      },
+      "stimulus": "Carmen: Buenos días. ¿Me pone un café con leche, por favor?",
+      "prompt": {
+       "fr": "¿Qué pide Carmen para beber?",
+       "fa": "کارمن چه نوشیدنی‌ای سفارش می‌دهد؟"
+      },
+      "options": {
+       "a": "Un zumo de naranja",
+       "b": "Un café con leche",
+       "c": "Un té con leche"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Buenos días. ¿Me pone un café con leche, por favor?",
+      "feedback": {
+       "fa": "کارمن قهوه با شیر سفارش می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "کارمن آب‌پرتقال سفارش نمی‌دهد.",
+       "c": "کارمن قهوه با شیر می‌خواهد، نه چای با شیر."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cafe.q2",
+     "exercise": {
+      "id": "es.a1.cafe.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص خوراکی همراه نوشیدنی"
+      },
+      "stimulus": "Diego: Claro. ¿Algo de comer?\nCarmen: Sí, una tostada con tomate.",
+      "prompt": {
+       "fr": "¿Con qué pide Carmen la tostada?",
+       "fa": "کارمن نان برشته را با چه چیزی سفارش می‌دهد؟"
+      },
+      "options": {
+       "a": "Con tomate",
+       "b": "Con queso",
+       "c": "Con mantequilla"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sí, una tostada con tomate.",
+      "feedback": {
+       "fa": "کارمن نان برشته با گوجه‌فرنگی می‌خواهد."
+      },
+      "distractorFeedback": {
+       "b": "کارمن می‌گوید «con tomate»، یعنی با گوجه‌فرنگی.",
+       "c": "کارمن گوجه‌فرنگی می‌خواهد، نه کره."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cafe.q3",
+     "exercise": {
+      "id": "es.a1.cafe.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن اینکه کارمن سفارشش را کجا می‌خورد"
+      },
+      "stimulus": "Diego: Muy bien. ¿Aquí o para llevar?\nCarmen: Aquí, gracias. ¿Cuánto es?",
+      "prompt": {
+       "fr": "¿El pedido es para llevar?",
+       "fa": "آیا کارمن سفارشش را با خودش می‌برد؟"
+      },
+      "options": {
+       "a": "Sí, es para llevar.",
+       "b": "No, es para tomar en la cafetería."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Aquí, gracias. ¿Cuánto es?",
+      "feedback": {
+       "fa": "کارمن با «Aquí» می‌گوید سفارشش را همان‌جا می‌خورد."
+      },
+      "distractorFeedback": {
+       "a": "دیگو می‌پرسد «¿Aquí o para llevar?» و کارمن جواب می‌دهد «Aquí»، یعنی همین‌جا."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cafe.q4",
+     "exercise": {
+      "id": "es.a1.cafe.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن مبلغ سفارش"
+      },
+      "stimulus": "Carmen: Aquí, gracias. ¿Cuánto es?\nDiego: Son cuatro euros.",
+      "prompt": {
+       "fr": "¿Cuánto es?",
+       "fa": "مبلغ سفارش چقدر است؟"
+      },
+      "options": {
+       "a": "Tres euros",
+       "b": "Cinco euros",
+       "c": "Cuatro euros"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Son cuatro euros.",
+      "feedback": {
+       "fa": "دیگو می‌گوید مبلغ سفارش چهار یورو است."
+      },
+      "distractorFeedback": {
+       "a": "دیگو می‌گوید مبلغ سفارش چهار یورو است.",
+       "b": "دیگو می‌گوید «cuatro»، یعنی چهار."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cafe.q5",
+     "exercise": {
+      "id": "es.a1.cafe.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب حرف تعریف نکره برای اسم مفرد مؤنث"
+      },
+      "stimulus": "Sí, ___ tostada con tomate.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "un",
+       "b": "una"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "tostada con tomate.",
+      "feedback": {
+       "fa": "در سفارش کارمن «una tostada» آمده است."
+      },
+      "distractorFeedback": {
+       "a": "«Tostada» اسم مؤنث است و در این جمله با «una» می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.cafe.q6",
+     "reorder": {
+      "id": "es.a1.cafe.q6",
+      "sentence": "Son cuatro euros.",
+      "tokens": [
+       "euros.",
+       "Son",
+       "cuatro"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.cafe.webp",
+   "grammarNoteIds": [
+    "articulos",
+    "preguntas"
+   ],
+   "unitId": "es.a1.u1",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای سفارش یک چیز، معمولاً پیش از اسم مفرد مذکر «un» و پیش از اسم مفرد مؤنث «una» می‌آید.",
+     "examplesFr": [
+      "¿Me pone un café con leche, por favor?",
+      "Sí, una tostada con tomate."
+     ],
+     "noteId": "articulos"
+    },
+    {
+     "tipFa": "برای پرسیدن مبلغ سفارش بگویید «¿Cuánto es?». در پرسش مستقیم، «cuánto» با علامت تکیه نوشته می‌شود.",
+     "examplesFr": [
+      "¿Cuánto es?"
+     ],
+     "noteId": "preguntas"
+    }
+   ],
+   "resourceTags": [
+    "cafe",
+    "food",
+    "prices"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo pedir el desayuno en una cafetería.",
+     "Puedo preguntar cuánto cuesta el pedido."
+    ],
+    "goals": [
+     "order_food_and_drink",
+     "ask_prices"
+    ],
+    "reviewOf": [],
+    "production": {
+     "promptFr": "Pide un té y una tostada. Usa por favor y pregunta cuánto es.",
+     "promptFa": "یک چای و یک برش نان برشته سفارش دهید. از «por favor» استفاده کنید و بپرسید چقدر می‌شود.",
+     "sampleAnswer": "Buenos días. ¿Me pone un té y una tostada, por favor? ¿Cuánto es?",
+     "checklistFr": [
+      "Pide un té y una tostada.",
+      "Di por favor.",
+      "Pregunta el precio."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t1",
+      "t2",
+      "t3"
+     ],
+     "promptFr": "¿Qué pide Carmen además del café?",
+     "options": {
+      "a": "Una tostada con queso",
+      "b": "Una tostada con tomate",
+      "c": "Un bocadillo de queso"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Carmen": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver bob, round build, burgundy coat and black trousers"
+    },
+    "Diego": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close black curls, stocky build, white shirt and green apron"
+    }
+   }
+  },
+  {
+   "id": "es.a1.apellido",
+   "targetLanguage": "es",
+   "titleFr": "¿Con tilde?",
+   "objectiveFr": "Deletrea tu nombre e indica dónde va la tilde.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Pilar",
+     "french": "No se lee bien tu nombre en la ficha.",
+     "persian": "اسمت روی فرم به‌سختی خوانده می‌شود."
+    },
+    {
+     "id": "t2",
+     "speaker": "Álvaro",
+     "french": "Soy Álvaro. ¿Te lo deletreo?",
+     "persian": "من آلوارو هستم. اسمم را برایت هجی کنم؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Pilar",
+     "french": "Sí, por favor. ¿La primera letra es una a o una o?",
+     "persian": "بله، لطفاً. حرف اول «a» است یا «o»؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Álvaro",
+     "french": "Una a. A, ele, uve, a, erre, o.",
+     "persian": "«a» است. آ، اِله، اوبِه، آ، اِرّه، اُ."
+    },
+    {
+     "id": "t5",
+     "speaker": "Pilar",
+     "french": "¿Y dónde va la tilde?",
+     "persian": "علامت تکیه کجا می‌آید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Álvaro",
+     "french": "Va en la primera a. Mira, aquí.",
+     "persian": "روی اولین «a» می‌آید. ببین، اینجا.",
+     "image": "images/es/a1/es.a1.apellido-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Pilar",
+     "french": "Ah, vale. ¿Así está bien?",
+     "persian": "آهان، باشه. این‌طوری درسته؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Álvaro",
+     "french": "Sí, ahora se lee perfectamente.",
+     "persian": "بله، حالا کاملاً خواناست."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "el nombre",
+     "persian": "اسم"
+    },
+    {
+     "french": "la ficha",
+     "persian": "فرم ثبت‌نام"
+    },
+    {
+     "french": "¿Te lo deletreo?",
+     "persian": "برایت هجی‌اش کنم؟"
+    },
+    {
+     "french": "la tilde",
+     "persian": "علامت تکیه"
+    },
+    {
+     "french": "¿Así está bien?",
+     "persian": "این‌طوری درسته؟"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا برای هجی کردن نامتان، حروف را یکی‌یکی می‌گویید. برای «á» می‌توانید بگویید «a con tilde».",
+   "questions": [
+    {
+     "id": "es.a1.apellido.q1",
+     "exercise": {
+      "id": "es.a1.apellido.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص مشکل پیلار"
+      },
+      "stimulus": "Pilar: No se lee bien tu nombre en la ficha.",
+      "prompt": {
+       "fr": "¿Qué problema tiene Pilar?",
+       "fa": "پیلار چه مشکلی دارد؟"
+      },
+      "options": {
+       "a": "No tiene la ficha.",
+       "b": "No se lee bien el nombre.",
+       "c": "No sabe la fecha."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Pilar: No se lee bien tu nombre en la ficha.",
+      "feedback": {
+       "fa": "اسم آلوارو روی فرم به‌سختی خوانده می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "پیلار به اسم روی فرم اشاره می‌کند.",
+       "c": "پیلار دربارهٔ اسم صحبت می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.apellido.q2",
+     "exercise": {
+      "id": "es.a1.apellido.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن پیشنهاد آلوارو"
+      },
+      "stimulus": "Pilar: No se lee bien tu nombre en la ficha.\nÁlvaro: Soy Álvaro. ¿Te lo deletreo?",
+      "prompt": {
+       "fr": "¿Qué propone Álvaro?",
+       "fa": "آلوارو چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Deletrear su nombre.",
+       "b": "Leer la ficha.",
+       "c": "Escribir su apellido."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Pilar: No se lee bien tu nombre en la ficha.\nÁlvaro: Soy Álvaro. ¿Te lo deletreo?",
+      "feedback": {
+       "fa": "آلوارو پیشنهاد می‌کند اسمش را هجی کند."
+      },
+      "distractorFeedback": {
+       "b": "آلوارو می‌پرسد «¿Te lo deletreo?» یعنی «اسمم را برایت هجی کنم؟»",
+       "c": "آلوارو دربارهٔ هجی کردن اسمش صحبت می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.apellido.q3",
+     "exercise": {
+      "id": "es.a1.apellido.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص سومین حرف اسم آلوارو"
+      },
+      "stimulus": "Pilar: Sí, por favor. ¿La primera letra es una a o una o?\nÁlvaro: Una a. A, ele, uve, a, erre, o.",
+      "prompt": {
+       "fr": "¿Cuál es la tercera letra del nombre?",
+       "fa": "سومین حرف اسم آلوارو چیست؟"
+      },
+      "options": {
+       "a": "B",
+       "b": "L",
+       "c": "V"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Pilar: Sí, por favor. ¿La primera letra es una a o una o?\nÁlvaro: Una a. A, ele, uve, a, erre, o.",
+      "feedback": {
+       "fa": "آلوارو بعد از «a» و «ele» می‌گوید «uve»، یعنی حرف «v»."
+      },
+      "distractorFeedback": {
+       "a": "نام حرف «b» در اسپانیایی «be» است. آلوارو می‌گوید «uve».",
+       "b": "«Ele» نام حرف دوم است. حرف سوم «v» است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.apellido.q4",
+     "exercise": {
+      "id": "es.a1.apellido.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص جای علامت تکیه"
+      },
+      "stimulus": "Pilar: ¿Y dónde va la tilde?\nÁlvaro: Va en la primera a. Mira, aquí.",
+      "prompt": {
+       "fr": "¿Dónde va la tilde?",
+       "fa": "علامت تکیه روی کدام حرف می‌آید؟"
+      },
+      "options": {
+       "a": "En la segunda a.",
+       "b": "En la primera a.",
+       "c": "En la o."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Pilar: ¿Y dónde va la tilde?\nÁlvaro: Va en la primera a. Mira, aquí.",
+      "feedback": {
+       "fa": "علامت تکیه روی اولین «a» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "آلوارو می‌گوید «la primera a»، یعنی اولین «a».",
+       "c": "آلوارو به حرف اول اسمش اشاره می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.apellido.q5",
+     "exercise": {
+      "id": "es.a1.apellido.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب حرف تعریف برای اسم مفرد مؤنث"
+      },
+      "stimulus": "No se lee bien tu nombre en ___ ficha.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "la",
+       "b": "el",
+       "c": "las"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "en ___ ficha.",
+      "feedback": {
+       "fa": "«Ficha» مفرد و مؤنث است و با «la» می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "«El» برای اسم مفرد مذکر است.",
+       "c": "«Las» برای اسم جمع مؤنث است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.apellido.q6",
+     "reorder": {
+      "id": "es.a1.apellido.q6",
+      "sentence": "¿Te lo deletreo?",
+      "tokens": [
+       "lo",
+       "deletreo?",
+       "¿Te"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.apellido.webp",
+   "grammarNoteIds": [
+    "alfabeto-y-pronunciacion",
+    "acento-y-tilde"
+   ],
+   "unitId": "es.a1.u1",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در اسپانیا به حرف «l» می‌گویند «ele» و به حرف «v» می‌گویند «uve».",
+     "examplesFr": [
+      "A, ele, uve, a, erre, o."
+     ],
+     "noteId": "alfabeto-y-pronunciacion"
+    },
+    {
+     "tipFa": "در «Álvaro» تکیه روی هجای اول است. علامت تکیه را روی حرف اول می‌گذاریم، حتی وقتی حرف بزرگ است.",
+     "examplesFr": [
+      "Álvaro",
+      "Va en la primera a."
+     ],
+     "noteId": "acento-y-tilde"
+    }
+   ],
+   "resourceTags": [
+    "introductions",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo deletrear mi nombre.",
+     "Puedo indicar dónde va la tilde."
+    ],
+    "goals": [
+     "spell_your_name",
+     "identify_written_accent"
+    ],
+    "reviewOf": [
+     "es.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Di que te llamas Inés. Deletrea tu nombre e indica dónde va la tilde.",
+     "promptFa": "بگویید اسمتان اینِس است. اسمتان را هجی کنید و بگویید علامت تکیه روی کدام حرف است.",
+     "sampleAnswer": "Me llamo Inés. I, ene, e, ese. La tilde va en la e.",
+     "checklistFr": [
+      "Di tu nombre.",
+      "Deletrea el nombre.",
+      "Indica dónde va la tilde."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿Qué letra dice Álvaro después de uve?",
+     "options": {
+      "a": "Erre",
+      "b": "A",
+      "c": "O"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Álvaro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy hair, broad shoulders, navy polo and chinos"
+    },
+    "Pilar": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Black hair in a low bun, medium build, olive blouse and tan trousers"
+    }
+   }
+  }
+ ]
+}

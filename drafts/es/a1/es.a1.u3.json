@@ -1,0 +1,1118 @@
+{
+ "unit": {
+  "id": "es.a1.u3",
+  "level": "A1",
+  "titleFr": "Mi familia",
+  "titleFa": "خانوادهٔ من",
+  "order": 3,
+  "cover": "family",
+  "file": "a1/es.a1.u3.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u3.review.application",
+    "exercise": {
+     "id": "es.a1.u3.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص نسبت آنا با روسا"
+     },
+     "stimulus": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!\nRosa: Sí, y es tu tía abuela.",
+     "prompt": {
+      "fr": "¿Qué es Ana para Rosa?",
+      "fa": "آنا چه نسبتی با روسا دارد؟"
+     },
+     "options": {
+      "a": "Es su madre.",
+      "b": "Es su hermana.",
+      "c": "Es su hija."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!\nRosa: Sí, y es tu tía abuela.",
+     "feedback": {
+      "fa": "روسا آنا را به‌عنوان خواهرش معرفی می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "روسا می‌گوید «mi hermana Ana».",
+      "c": "«Mi hermana» یعنی خواهرم."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u3.assessment.application",
+    "exercise": {
+     "id": "es.a1.u3.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "شمردن همهٔ بچه‌های پیک‌نیک"
+     },
+     "stimulus": "Inés: Mateo, ¿cuántos niños vamos al pícnic familiar?\nMateo: A ver... ¿Cuántos primos tienes?\nInés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.\nInés: Dos y dos son cuatro.\nMateo: ¡Y nosotros dos también vamos!",
+     "prompt": {
+      "fr": "¿Cuántos niños van al pícnic en total?",
+      "fa": "در مجموع چند بچه به پیک‌نیک می‌روند؟"
+     },
+     "options": {
+      "a": "Cuatro",
+      "b": "Dos",
+      "c": "Seis"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Inés: Mateo, ¿cuántos niños vamos al pícnic familiar?\nMateo: A ver... ¿Cuántos primos tienes?\nInés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.\nInés: Dos y dos son cuatro.\nMateo: ¡Y nosotros dos también vamos!",
+     "feedback": {
+      "fa": "اول چهار نفر را می‌شمارند. با خودِ اینِس و ماتئو می‌شوند شش نفر."
+     },
+     "distractorFeedback": {
+      "a": "چهار نفر را شمرده‌اند. خودِ اینِس و ماتئو را هم اضافه کنید.",
+      "b": "آن دو نفر خودِ اینِس و ماتئو هستند. چهار نفر دیگر هم می‌آیند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.foto",
+   "targetLanguage": "es",
+   "titleFr": "¿Quién es ella?",
+   "objectiveFr": "Identifica a tus familiares en una foto.",
+   "speakers": {
+    "Mateo": {
+     "gender": "male",
+     "age": "child",
+     "look": "Tousled brown fringe, small and wiry, striped jumper and shorts"
+    },
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Short white curls, petite build, lilac cardigan and floral dress"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Mateo",
+     "french": "¿Quién es ella? ¿Es mamá, abuela?",
+     "persian": "اون کیه؟ مامانه، مامان‌بزرگ؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Rosa",
+     "french": "¿La chica del vestido rojo?",
+     "persian": "دختری که پیراهن قرمز پوشیده؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Mateo",
+     "french": "Sí, aquí, en la foto.",
+     "persian": "آره، همین‌جا توی عکس."
+    },
+    {
+     "id": "t4",
+     "speaker": "Rosa",
+     "french": "No, Mateo. Ella es mi hermana Ana.",
+     "persian": "نه، ماتئو. اون خواهرم آناست.",
+     "image": "images/es/a1/es.a1.foto-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Mateo",
+     "french": "¡Se parece mucho a mamá!",
+     "persian": "خیلی شبیه مامانه!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Rosa",
+     "french": "Sí, y es tu tía abuela.",
+     "persian": "آره، اون خواهرِ مادربزرگته."
+    },
+    {
+     "id": "t7",
+     "speaker": "Mateo",
+     "french": "¿Y tú dónde estás?",
+     "persian": "تو کجای عکسی؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Rosa",
+     "french": "Aquí, al lado de Ana.",
+     "persian": "اینجا، کنار آنا."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la foto",
+     "persian": "عکس"
+    },
+    {
+     "french": "el vestido rojo",
+     "persian": "پیراهن قرمز"
+    },
+    {
+     "french": "la hermana",
+     "persian": "خواهر"
+    },
+    {
+     "french": "la tía abuela",
+     "persian": "خواهرِ پدربزرگ یا مادربزرگ"
+    },
+    {
+     "french": "al lado de",
+     "persian": "کنارِ"
+    }
+   ],
+   "usageNoteFa": "در اسپانیایی به خواهرِ مادربزرگ یا پدربزرگ «tía abuela» می‌گویند. در فارسی، بسته به نسبت خانوادگی، می‌گوییم «خالهٔ مامان»، «عمهٔ بابا» و مانند آن.",
+   "questions": [
+    {
+     "id": "es.a1.foto.q1",
+     "exercise": {
+      "id": "es.a1.foto.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص حدس ماتئو"
+      },
+      "stimulus": "Mateo: ¿Quién es ella? ¿Es mamá, abuela?\nRosa: ¿La chica del vestido rojo?\nMateo: Sí, aquí, en la foto.",
+      "prompt": {
+       "fr": "¿Quién cree Mateo que es la chica de la foto?",
+       "fa": "ماتئو فکر می‌کند دخترِ توی عکس کیست؟"
+      },
+      "options": {
+       "a": "Su abuela",
+       "b": "Su madre",
+       "c": "Su hermana"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Mateo: ¿Quién es ella? ¿Es mamá, abuela?\nRosa: ¿La chica del vestido rojo?\nMateo: Sí, aquí, en la foto.",
+      "feedback": {
+       "fa": "ماتئو می‌پرسد آیا دخترِ توی عکس مادرش است."
+      },
+      "distractorFeedback": {
+       "a": "ماتئو دارد با مادربزرگش حرف می‌زند.",
+       "c": "ماتئو می‌پرسد آیا دخترِ توی عکس مادرش است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.foto.q2",
+     "exercise": {
+      "id": "es.a1.foto.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص رنگ لباس"
+      },
+      "stimulus": "Rosa: ¿La chica del vestido rojo?\nMateo: Sí, aquí, en la foto.",
+      "prompt": {
+       "fr": "¿De qué color es el vestido de la chica?",
+       "fa": "پیراهن دختر چه رنگی است؟"
+      },
+      "options": {
+       "a": "Rojo",
+       "b": "Azul",
+       "c": "Verde"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Rosa: ¿La chica del vestido rojo?\nMateo: Sí, aquí, en la foto.",
+      "feedback": {
+       "fa": "روسا از دختری با پیراهن قرمز حرف می‌زند."
+      },
+      "distractorFeedback": {
+       "b": "«Rojo» یعنی قرمز.",
+       "c": "روسا می‌گوید «vestido rojo»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.foto.q3",
+     "exercise": {
+      "id": "es.a1.foto.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص شباهت آنا به مادر ماتئو"
+      },
+      "stimulus": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!",
+      "prompt": {
+       "fr": "¿A quién se parece Ana, según Mateo?",
+       "fa": "به نظر ماتئو، آنا شبیه چه کسی است؟"
+      },
+      "options": {
+       "a": "A Rosa",
+       "b": "A Mateo",
+       "c": "A la madre de Mateo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!",
+      "feedback": {
+       "fa": "ماتئو می‌گوید «a mamá». منظورش مادرِ خودش است."
+      },
+      "distractorFeedback": {
+       "a": "روسا خواهر آناست. ماتئو از شباهت آنا به مادرِ خودش حرف می‌زند.",
+       "b": "ماتئو می‌گوید «a mamá»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.foto.q4",
+     "exercise": {
+      "id": "es.a1.foto.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "پیدا کردن روسا در عکس"
+      },
+      "stimulus": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!\nRosa: Sí, y es tu tía abuela.\nMateo: ¿Y tú dónde estás?\nRosa: Aquí, al lado de Ana.",
+      "prompt": {
+       "fr": "¿Dónde está Rosa en la foto?",
+       "fa": "روسا در عکس کجاست؟"
+      },
+      "options": {
+       "a": "Al lado de su madre",
+       "b": "Al lado de Ana",
+       "c": "Al lado de su hija"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Rosa: No, Mateo. Ella es mi hermana Ana.\nMateo: ¡Se parece mucho a mamá!\nRosa: Sí, y es tu tía abuela.\nMateo: ¿Y tú dónde estás?\nRosa: Aquí, al lado de Ana.",
+      "feedback": {
+       "fa": "روسا خودش را کنار آنا نشان می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "روسا اسم آنا را می‌گوید.",
+       "c": "آنا خواهر روساست. روسا می‌گوید کنار آناست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.foto.q5",
+     "exercise": {
+      "id": "es.a1.foto.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب صفت ملکی پیش از اسم مفرد"
+      },
+      "stimulus": "Sí, y es ___ tía abuela.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "tu",
+       "b": "tus",
+       "c": "tuyo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "tía abuela.",
+      "feedback": {
+       "fa": "پیش از «tía abuela» که مفرد است، «tu» می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "«Tus» برای اسم جمع است.",
+       "c": "پیش از اسم «tu» می‌آید. «Tuyo» را می‌توان بعد از اسم مذکر آورد، مثل «un amigo tuyo»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.foto.q6",
+     "reorder": {
+      "id": "es.a1.foto.q6",
+      "sentence": "¿Quién es ella?",
+      "tokens": [
+       "ella?",
+       "es",
+       "¿Quién"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.foto.webp",
+   "grammarNoteIds": [
+    "pronombres-de-sujeto",
+    "posesivos"
+   ],
+   "unitId": "es.a1.u3",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای اشاره به یک زن یا دختر می‌توانید از «ella» استفاده کنید. اگر از حرف‌هایتان معلوم باشد دربارهٔ چه کسی صحبت می‌کنید، می‌توانید ضمیر را حذف کنید.",
+     "examplesFr": [
+      "Ella es mi hermana Ana.",
+      "Es mi hermana Ana."
+     ],
+     "noteId": "pronombres-de-sujeto"
+    },
+    {
+     "tipFa": "«mi» و «tu» پیش از اسم مفرد می‌آیند و مالکیت یا نسبت را نشان می‌دهند. مثلاً «mi hermana» یعنی «خواهرم» و «tu hermana» یعنی «خواهرت».",
+     "examplesFr": [
+      "Es mi hermana.",
+      "Es tu tía abuela."
+     ],
+     "noteId": "posesivos"
+    }
+   ],
+   "resourceTags": [
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo identificar a mis familiares en una foto."
+    ],
+    "goals": [
+     "identify_relatives_in_a_photo",
+     "describe_family_relationships"
+    ],
+    "reviewOf": [
+     "es.a1.greeting"
+    ],
+    "production": {
+     "promptFr": "Mira una foto familiar. Pregunta quién es una persona y di quién es para ti.",
+     "promptFa": "به یک عکس خانوادگی نگاه کنید. بپرسید یکی از افراد عکس کیست و در جواب بگویید چه نسبتی با شما دارد.",
+     "sampleAnswer": "¿Quién es ella? Es mi hermana Marta.",
+     "checklistFr": [
+      "Pregunta quién es la persona.",
+      "Usa mi y un nombre de parentesco."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Qué es Ana para Mateo?",
+     "options": {
+      "a": "Su madre",
+      "b": "Su tía abuela",
+      "c": "Su abuela"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "es.a1.primos",
+   "targetLanguage": "es",
+   "titleFr": "¿Cuántos primos tienes?",
+   "objectiveFr": "Cuenta a tus familiares y di cuántos tienes.",
+   "speakers": {
+    "Inés": {
+     "gender": "female",
+     "age": "child",
+     "look": "Dark twin braids, short and sturdy, yellow overalls and white tee"
+    },
+    "Mateo": {
+     "gender": "male",
+     "age": "child",
+     "look": "Tousled brown fringe, small and wiry, striped jumper and shorts"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Inés",
+     "french": "Mateo, ¿cuántos niños vamos al pícnic familiar?",
+     "persian": "ماتئو، چند تا از ما بچه‌ها می‌ریم پیک‌نیک خانوادگی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Mateo",
+     "french": "A ver... ¿Cuántos primos tienes?",
+     "persian": "بذار ببینم... بچه‌های عمو، عمه، دایی و خاله‌ات چند نفرن؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Inés",
+     "french": "Tengo dos primos. Van los dos. ¿Y tú?",
+     "persian": "دو تا دارم. هر دو هم میان. تو چی؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Mateo",
+     "french": "Yo tengo dos primas. Van las dos.",
+     "persian": "منم دو تا دارم، دو تا دختر. هر دو میان."
+    },
+    {
+     "id": "t5",
+     "speaker": "Inés",
+     "french": "Dos y dos son cuatro.",
+     "persian": "دو تا و دو تا می‌شه چهار تا."
+    },
+    {
+     "id": "t6",
+     "speaker": "Mateo",
+     "french": "¡Y nosotros dos también vamos!",
+     "persian": "ما دو تا هم که می‌ریم!",
+     "image": "images/es/a1/es.a1.primos-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Inés",
+     "french": "¡Claro! Somos seis niños.",
+     "persian": "آره، راست می‌گی! شش تا بچه‌ایم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Mateo",
+     "french": "¡Pues seis bocadillos!",
+     "persian": "پس شش تا ساندویچ!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "el pícnic",
+     "persian": "پیک‌نیک"
+    },
+    {
+     "french": "los primos",
+     "persian": "پسرهای عمو، عمه، دایی یا خاله؛ برای گروهی از دخترها و پسرها هم به کار می‌رود"
+    },
+    {
+     "french": "las primas",
+     "persian": "دخترهای عمو، عمه، دایی یا خاله"
+    },
+    {
+     "french": "somos seis",
+     "persian": "شش نفریم"
+    },
+    {
+     "french": "los bocadillos",
+     "persian": "ساندویچ‌ها"
+    }
+   ],
+   "usageNoteFa": "در اسپانیایی «primos» می‌تواند به گروهی از دخترها و پسرهای عمو، عمه، دایی یا خاله هم اشاره کند. اگر همه دختر باشند، می‌گویند «primas».",
+   "questions": [
+    {
+     "id": "es.a1.primos.q1",
+     "exercise": {
+      "id": "es.a1.primos.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن هدف شمارش"
+      },
+      "stimulus": "Inés: Mateo, ¿cuántos niños vamos al pícnic familiar?\nMateo: A ver... ¿Cuántos primos tienes?",
+      "prompt": {
+       "fr": "¿Qué pregunta Inés?",
+       "fa": "اینِس چه می‌پرسد؟"
+      },
+      "options": {
+       "a": "Cuántos niños van al pícnic",
+       "b": "Cuántos bocadillos hay",
+       "c": "Cuántos primos tiene Mateo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Inés: Mateo, ¿cuántos niños vamos al pícnic familiar?\nMateo: A ver... ¿Cuántos primos tienes?",
+      "feedback": {
+       "fa": "اینِس می‌خواهد بداند چند بچه به پیک‌نیک می‌روند."
+      },
+      "distractorFeedback": {
+       "b": "اینِس اول تعداد بچه‌ها را می‌پرسد.",
+       "c": "اینِس دربارهٔ تعداد بچه‌ها می‌پرسد. این ماتئوست که می‌پرسد «¿Cuántos primos tienes?»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.primos.q2",
+     "exercise": {
+      "id": "es.a1.primos.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تعداد بچه‌های عمو، عمه، دایی و خالهٔ اینِس"
+      },
+      "stimulus": "Mateo: A ver... ¿Cuántos primos tienes?\nInés: Tengo dos primos. Van los dos. ¿Y tú?",
+      "prompt": {
+       "fr": "¿Cuántos primos tiene Inés?",
+       "fa": "بچه‌های عمو، عمه، دایی و خالهٔ اینِس چند نفرند؟"
+      },
+      "options": {
+       "a": "Uno",
+       "b": "Cuatro",
+       "c": "Dos"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mateo: A ver... ¿Cuántos primos tienes?\nInés: Tengo dos primos. Van los dos. ¿Y tú?",
+      "feedback": {
+       "fa": "اینِس می‌گوید «Tengo dos primos». پس جواب «dos» است."
+      },
+      "distractorFeedback": {
+       "a": "اینِس می‌گوید «dos primos».",
+       "b": "اینِس می‌گوید «dos»، یعنی دو نفر."
+      }
+     }
+    },
+    {
+     "id": "es.a1.primos.q3",
+     "exercise": {
+      "id": "es.a1.primos.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص خویشاوندان ماتئو"
+      },
+      "stimulus": "Inés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.",
+      "prompt": {
+       "fr": "¿De quién habla Mateo?",
+       "fa": "ماتئو از چه کسانی حرف می‌زند؟"
+      },
+      "options": {
+       "a": "De dos primas",
+       "b": "De dos hermanas",
+       "c": "De dos hermanos"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Inés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.",
+      "feedback": {
+       "fa": "ماتئو می‌گوید «dos primas»، یعنی دو دختر از میان بچه‌های عمو، عمه، دایی و خاله‌اش."
+      },
+      "distractorFeedback": {
+       "b": "«Primas» به دخترهای عمو، عمه، دایی یا خاله اشاره دارد.",
+       "c": "«Hermanos» یعنی برادرها یا خواهر و برادرها. ماتئو می‌گوید «primas»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.primos.q4",
+     "exercise": {
+      "id": "es.a1.primos.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن اینکه چه کسانی به جمع اضافه می‌شوند"
+      },
+      "stimulus": "Inés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.\nInés: Dos y dos son cuatro.\nMateo: ¡Y nosotros dos también vamos!",
+      "prompt": {
+       "fr": "¿Quiénes son los otros dos niños?",
+       "fa": "آن دو بچهٔ دیگر چه کسانی هستند؟"
+      },
+      "options": {
+       "a": "Dos primas de Mateo",
+       "b": "Inés y Mateo",
+       "c": "Dos primos de Inés"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Inés: Tengo dos primos. Van los dos. ¿Y tú?\nMateo: Yo tengo dos primas. Van las dos.\nInés: Dos y dos son cuatro.\nMateo: ¡Y nosotros dos también vamos!",
+      "feedback": {
+       "fa": "ماتئو با «nosotros dos» به خودش و اینِس اشاره می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "آن دو دختر را در شمارش اول حساب کرده‌اند.",
+       "c": "آن دو نفر را هم از قبل شمرده‌اند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.primos.q5",
+     "exercise": {
+      "id": "es.a1.primos.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی اسم با عدد دو"
+      },
+      "stimulus": "Yo tengo dos ___. Van las dos.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "prima",
+       "b": "primas",
+       "c": "primo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Van las dos.",
+      "feedback": {
+       "fa": "پس از «dos» اسم را به صورت جمع می‌آوریم. جمع «prima» می‌شود «primas»."
+      },
+      "distractorFeedback": {
+       "a": "«Prima» مفرد است.",
+       "c": "«Primo» هم مفرد است. جمع آن «primos» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.primos.q6",
+     "reorder": {
+      "id": "es.a1.primos.q6",
+      "sentence": "¿Cuántos primos tienes?",
+      "tokens": [
+       "tienes?",
+       "primos",
+       "¿Cuántos"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.primos.webp",
+   "grammarNoteIds": [
+    "numeros",
+    "plural-del-sustantivo"
+   ],
+   "unitId": "es.a1.u3",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای شمردن بچه‌ها، «dos» یعنی دو، «cuatro» یعنی چهار و «seis» یعنی شش.",
+     "examplesFr": [
+      "Dos y dos son cuatro.",
+      "Somos seis niños."
+     ],
+     "noteId": "numeros"
+    },
+    {
+     "tipFa": "برای جمع بستن اسم‌هایی مثل «primo» و «prima» به آخرشان «s» اضافه می‌کنیم.",
+     "examplesFr": [
+      "Tengo dos primos.",
+      "Yo tengo dos primas."
+     ],
+     "noteId": "plural-del-sustantivo"
+    }
+   ],
+   "resourceTags": [
+    "family",
+    "school",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo contar a mis familiares y decir cuántos tengo."
+    ],
+    "goals": [
+     "count_relatives",
+     "say_how_many_cousins_you_have"
+    ],
+    "reviewOf": [
+     "es.a1.foto"
+    ],
+    "production": {
+     "promptFr": "Di cuántos primos y cuántas primas tienes. Da el total.",
+     "promptFa": "بگویید از بچه‌های عمو، عمه، دایی و خاله‌تان چند نفر پسر و چند نفر دخترند. تعداد کل را هم بگویید.",
+     "sampleAnswer": "Tengo tres primos y dos primas. En total, cinco.",
+     "checklistFr": [
+      "Usa tengo.",
+      "Di cuántos primos y cuántas primas tienes.",
+      "Da el total."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Cuántos bocadillos necesitan?",
+     "options": {
+      "a": "Cuatro",
+      "b": "Dos",
+      "c": "Seis"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  },
+  {
+   "id": "es.a1.abuelos",
+   "targetLanguage": "es",
+   "titleFr": "¿Vivís aquí?",
+   "objectiveFr": "Pregunta a varias personas dónde viven.",
+   "speakers": {
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Short white curls, petite build, lilac cardigan and floral dress"
+    },
+    "Manuel": {
+     "gender": "male",
+     "age": "senior",
+     "look": "Bald crown with grey sides, broad build, brown vest and pale shirt"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Rosa",
+     "french": "Manuel, ¿tú y tus hermanos todavía vivís cerca?",
+     "persian": "مانوئل، تو و خواهر و برادرت هنوز همین نزدیکی زندگی می‌کنید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Manuel",
+     "french": "Yo sí, aquí en Astorga.",
+     "persian": "من که آره، همین‌جا توی آستورگا."
+    },
+    {
+     "id": "t3",
+     "speaker": "Rosa",
+     "french": "¿Y Luis y Ana?",
+     "persian": "لوئیس و آنا چطور؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Manuel",
+     "french": "Ahora vivimos en ciudades distintas.",
+     "persian": "حالا هر کدوم توی یه شهر جدا زندگی می‌کنیم.",
+     "image": "images/es/a1/es.a1.abuelos-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Rosa",
+     "french": "¿Y vosotros dos? ¿Dónde vivís ahora?",
+     "persian": "شما دو تا چی؟ حالا کجا زندگی می‌کنید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Manuel",
+     "french": "Luis vive en León y Ana en Madrid.",
+     "persian": "لوئیس توی لئون زندگی می‌کنه و آنا توی مادرید."
+    },
+    {
+     "id": "t7",
+     "speaker": "Rosa",
+     "french": "¡Qué alegría veros a los tres!",
+     "persian": "چقدر خوشحالم که هر سه‌تاتون رو می‌بینم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Manuel",
+     "french": "Sí, ¡por fin comemos juntos!",
+     "persian": "آره، بالاخره با هم غذا می‌خوریم!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "los hermanos",
+     "persian": "خواهر و برادرها"
+    },
+    {
+     "french": "vivís cerca",
+     "persian": "همین نزدیکی زندگی می‌کنید"
+    },
+    {
+     "french": "las ciudades",
+     "persian": "شهرها"
+    },
+    {
+     "french": "¿Dónde vivís ahora?",
+     "persian": "حالا کجا زندگی می‌کنید؟"
+    },
+    {
+     "french": "por fin",
+     "persian": "بالاخره"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا وقتی با چند نفر از دوستان یا اعضای خانواده حرف می‌زنید، معمولاً از «vosotros» یا «vosotras» استفاده می‌کنید. برای خطاب محترمانه به چند نفر «ustedes» رایج است.",
+   "questions": [
+    {
+     "id": "es.a1.abuelos.q1",
+     "exercise": {
+      "id": "es.a1.abuelos.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل زندگی مانوئل"
+      },
+      "stimulus": "Rosa: Manuel, ¿tú y tus hermanos todavía vivís cerca?\nManuel: Yo sí, aquí en Astorga.",
+      "prompt": {
+       "fr": "¿Dónde vive Manuel?",
+       "fa": "مانوئل کجا زندگی می‌کند؟"
+      },
+      "options": {
+       "a": "En León",
+       "b": "En Madrid",
+       "c": "En Astorga"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Rosa: Manuel, ¿tú y tus hermanos todavía vivís cerca?\nManuel: Yo sí, aquí en Astorga.",
+      "feedback": {
+       "fa": "مانوئل می‌گوید همین‌جا در آستورگا زندگی می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "مانوئل می‌گوید «aquí en Astorga».",
+       "b": "مانوئل نام آستورگا را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "es.a1.abuelos.q2",
+     "exercise": {
+      "id": "es.a1.abuelos.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن محل زندگی سه نفر"
+      },
+      "stimulus": "Rosa: Manuel, ¿tú y tus hermanos todavía vivís cerca?\nManuel: Yo sí, aquí en Astorga.\nRosa: ¿Y Luis y Ana?\nManuel: Ahora vivimos en ciudades distintas.",
+      "prompt": {
+       "fr": "¿Viven los tres en la misma ciudad?",
+       "fa": "هر سه در یک شهر زندگی می‌کنند؟"
+      },
+      "options": {
+       "a": "Sí, en Astorga.",
+       "b": "No, viven en ciudades distintas.",
+       "c": "Sí, en León."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Rosa: Manuel, ¿tú y tus hermanos todavía vivís cerca?\nManuel: Yo sí, aquí en Astorga.\nRosa: ¿Y Luis y Ana?\nManuel: Ahora vivimos en ciudades distintas.",
+      "feedback": {
+       "fa": "مانوئل می‌گوید هر کدام در شهری جداگانه زندگی می‌کنند."
+      },
+      "distractorFeedback": {
+       "a": "مانوئل فقط دربارهٔ خودش می‌گوید که در آستورگاست.",
+       "c": "«Ciudades distintas» یعنی شهرهای مختلف."
+      }
+     }
+    },
+    {
+     "id": "es.a1.abuelos.q3",
+     "exercise": {
+      "id": "es.a1.abuelos.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل زندگی آنا"
+      },
+      "stimulus": "Rosa: ¿Y vosotros dos? ¿Dónde vivís ahora?\nManuel: Luis vive en León y Ana en Madrid.",
+      "prompt": {
+       "fr": "¿Quién vive en Madrid?",
+       "fa": "چه کسی در مادرید زندگی می‌کند؟"
+      },
+      "options": {
+       "a": "Ana",
+       "b": "Luis",
+       "c": "Manuel"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Rosa: ¿Y vosotros dos? ¿Dónde vivís ahora?\nManuel: Luis vive en León y Ana en Madrid.",
+      "feedback": {
+       "fa": "مانوئل می‌گوید آنا در مادرید زندگی می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "لوئیس در لئون زندگی می‌کند.",
+       "c": "مانوئل می‌گوید آنا در مادرید زندگی می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.abuelos.q4",
+     "exercise": {
+      "id": "es.a1.abuelos.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص کاری که این سه نفر با هم انجام می‌دهند"
+      },
+      "stimulus": "Rosa: ¿Y vosotros dos? ¿Dónde vivís ahora?\nManuel: Luis vive en León y Ana en Madrid.\nRosa: ¡Qué alegría veros a los tres!\nManuel: Sí, ¡por fin comemos juntos!",
+      "prompt": {
+       "fr": "¿Qué hacen Manuel, Luis y Ana?",
+       "fa": "مانوئل، لوئیس و آنا چه کار می‌کنند؟"
+      },
+      "options": {
+       "a": "Visitan Madrid.",
+       "b": "Van a León.",
+       "c": "Comen juntos."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Rosa: ¿Y vosotros dos? ¿Dónde vivís ahora?\nManuel: Luis vive en León y Ana en Madrid.\nRosa: ¡Qué alegría veros a los tres!\nManuel: Sí, ¡por fin comemos juntos!",
+      "feedback": {
+       "fa": "مانوئل می‌گوید بالاخره با هم غذا می‌خورند."
+      },
+      "distractorFeedback": {
+       "a": "در این گفت‌وگو مانوئل از غذا خوردن با هم حرف می‌زند.",
+       "b": "«Comemos juntos» یعنی با هم غذا می‌خوریم."
+      }
+     }
+    },
+    {
+     "id": "es.a1.abuelos.q5",
+     "exercise": {
+      "id": "es.a1.abuelos.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل فعل برای خطاب به چند نفر"
+      },
+      "stimulus": "Manuel, ¿tú y tus hermanos todavía ___ cerca?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "vives",
+       "b": "vivís",
+       "c": "vive"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "cerca?",
+      "feedback": {
+       "fa": "روسا با «tú y tus hermanos» مانوئل و خواهر و برادرش را خطاب می‌کند. در اسپانیا در این موقعیت «vivís» به کار می‌رود."
+      },
+      "distractorFeedback": {
+       "a": "«Vives» برای خطاب به یک نفر با «tú» است.",
+       "c": "«Vive» برای سوم‌شخص مفرد است، مثل «Luis vive en León»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.abuelos.q6",
+     "reorder": {
+      "id": "es.a1.abuelos.q6",
+      "sentence": "¿Dónde vivís ahora?",
+      "tokens": [
+       "ahora?",
+       "vivís",
+       "¿Dónde"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.abuelos.webp",
+   "grammarNoteIds": [
+    "vosotros-y-ustedes",
+    "presente-regular"
+   ],
+   "unitId": "es.a1.u3",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در اسپانیا برای پرسیدن محل زندگی چند نفر از نزدیکانتان می‌توانید بگویید «¿Dónde vivís?». با «ustedes» شکل فعل «viven» است.",
+     "examplesFr": [
+      "¿Dónde vivís?",
+      "¿Dónde viven ustedes?"
+     ],
+     "noteId": "vosotros-y-ustedes"
+    },
+    {
+     "tipFa": "در زمان حال، فعل «vivir» برای «él» یا «ella» به صورت «vive» و برای «nosotros» به صورت «vivimos» می‌آید.",
+     "examplesFr": [
+      "Luis vive en León.",
+      "Ahora vivimos en ciudades distintas."
+     ],
+     "noteId": "presente-regular"
+    }
+   ],
+   "resourceTags": [
+    "family",
+    "housing",
+    "places"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar a varias personas dónde viven."
+    ],
+    "goals": [
+     "ask_a_group_where_they_live",
+     "describe_where_relatives_live"
+    ],
+    "reviewOf": [
+     "es.a1.foto",
+     "es.a1.primos"
+    ],
+    "production": {
+     "promptFr": "Pregunta a dos amigos dónde viven y si viven cerca.",
+     "promptFa": "از دو دوستتان بپرسید کجا زندگی می‌کنند و آیا همین نزدیکی زندگی می‌کنند.",
+     "sampleAnswer": "¿Dónde vivís? ¿Vivís cerca de aquí?",
+     "checklistFr": [
+      "Pregunta dónde viven.",
+      "Usa vivís.",
+      "Pregunta si viven cerca."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Dónde vive Luis?",
+     "options": {
+      "a": "En Madrid",
+      "b": "En León",
+      "c": "En Astorga"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  }
+ ]
+}

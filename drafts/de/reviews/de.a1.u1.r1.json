@@ -1,0 +1,97 @@
+{
+ "unit": "de.a1.u1",
+ "round": 1,
+ "findings": [
+  {
+   "id": "de.a1.greeting.t2",
+   "severity": "minor",
+   "problem": "The Persian location phrase در اینجاست is unidiomatic.",
+   "fix": "Removed the extra preposition.",
+   "open": false
+  },
+  {
+   "id": "de.a1.greeting.q2",
+   "severity": "major",
+   "problem": "A first day in class does not establish a first visit to the premises.",
+   "fix": "Asked about the first day in both languages.",
+   "open": false
+  },
+  {
+   "id": "de.a1.greeting.q3",
+   "severity": "major",
+   "problem": "The gap omitted the second sentence of Jonas’s turn. The feedback for heißt gave an example without explaining the mismatch.",
+   "fix": "Restored the whole turn in the stimulus and evidence and contrasted du with ich.",
+   "open": false
+  },
+  {
+   "id": "de.a1.cafe",
+   "severity": "minor",
+   "problem": "The Persian usage note repeats the same verb in a cumbersome instruction.",
+   "fix": "Simplified the instruction for ordering with Ich hätte gern.",
+   "open": false
+  },
+  {
+   "id": "de.a1.cafe.q3",
+   "severity": "minor",
+   "problem": "The question about what Clara wants with her coffee could also refer to the milk in the same turn.",
+   "fix": "Asked what she wants to eat in both languages.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.t1",
+   "severity": "minor",
+   "problem": "The morning greeting had inconsistent spacing across the dialogue, vocabulary and production task.",
+   "fix": "Matched the production task’s Persian spelling in the turn and vocabulary.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.t3",
+   "severity": "minor",
+   "problem": "The Persian translation specifies a sheet of paper where Sophie only says hier.",
+   "fix": "Translated hier directly and retained formal address.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.t4",
+   "severity": "minor",
+   "problem": "The Persian spelling of the letter name L left the vowel unclear and the verb omitted its object.",
+   "fix": "Marked the vowel in both instances of اِل and matched the vocabulary translation of ihn.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.t5",
+   "severity": "minor",
+   "problem": "The Persian line used uppercase I for the handwritten lowercase i that Sophie notices.",
+   "fix": "Used lowercase i and placed the misspelled name before the Persian verb.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.t7",
+   "severity": "minor",
+   "problem": "The Persian wording for the name badge was awkward and the written name was hard to distinguish from the surrounding text.",
+   "fix": "Used کارت نام in the vocabulary and q5, addressed Leila formally in the turn and marked the written name in Persian.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren",
+   "severity": "minor",
+   "problem": "The yes-or-no question tip stated an absolute rule about the verb without identifying the finite form.",
+   "fix": "Specified the finite verb and tied the pattern to the example.",
+   "open": false
+  },
+  {
+   "id": "de.a1.buchstabieren.q3",
+   "severity": "minor",
+   "problem": "The feedback for Ist omitted the preposition required by خطاب کردن and left the formal pronoun implicit.",
+   "fix": "Used با Sie خطاب می‌کند to identify the form of address.",
+   "open": false
+  },
+  {
+   "id": "de.a1.u1.assessment.application",
+   "severity": "minor",
+   "problem": "The Persian feedback awkwardly reported that Clara says she gives six euros.",
+   "fix": "Quoted Clara’s payment phrase and gave its Persian meaning.",
+   "open": false
+  }
+ ]
+}
