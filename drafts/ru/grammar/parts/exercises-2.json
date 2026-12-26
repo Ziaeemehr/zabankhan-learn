@@ -1,0 +1,873 @@
+{
+ "version": 1,
+ "exercises": {
+  "vid-glagola-vvedenie": [
+   {
+    "id": "vid-glagola-vvedenie.e1",
+    "type": "choice",
+    "prompt": "Каждое утро я ___ кофе.",
+    "options": [
+     "пью",
+     "выпить",
+     "выпив"
+    ],
+    "answer": 0,
+    "explanationFa": "`каждое утро` عادت است و نمود ناقصِ زمان حال می‌خواهد."
+   },
+   {
+    "id": "vid-glagola-vvedenie.e2",
+    "type": "choice",
+    "prompt": "Наконец-то я ___ эту длинную книгу! Теперь верну её в библиотеку.",
+    "options": [
+     "читал",
+     "читаю",
+     "прочитал"
+    ],
+    "answer": 2,
+    "explanationFa": "کتاب تمام شده و پس داده می‌شود؛ نتیجه مهم است، پس نمود کامل می‌آید."
+   },
+   {
+    "id": "vid-glagola-vvedenie.e3",
+    "type": "choice",
+    "prompt": "Он начал ___ по-русски.",
+    "options": [
+     "сказать",
+     "говорить",
+     "поговорить"
+    ],
+    "answer": 1,
+    "explanationFa": "پس از `начать` مصدرِ نمود ناقص می‌آید."
+   },
+   {
+    "id": "vid-glagola-vvedenie.e4",
+    "type": "choice",
+    "prompt": "Сейчас мама ___ суп, подожди немного.",
+    "options": [
+     "сварить",
+     "сварив",
+     "варит"
+    ],
+    "answer": 2,
+    "explanationFa": "`сейчас` کارِ در جریان را نشان می‌دهد."
+   },
+   {
+    "id": "vid-glagola-vvedenie.e5",
+    "type": "choice",
+    "prompt": "Какой глагол совершенного вида?",
+    "options": [
+     "сделать",
+     "делать",
+     "решать"
+    ],
+    "answer": 0,
+    "explanationFa": "`сделать` جفتِ کاملِ `делать` است."
+   }
+  ],
+  "vid-v-proshedshem": [
+   {
+    "id": "vid-v-proshedshem.e1",
+    "type": "choice",
+    "prompt": "Вчера дети весь день ___ во дворе.",
+    "options": [
+     "сыграли",
+     "играли",
+     "поиграют"
+    ],
+    "answer": 1,
+    "explanationFa": "`весь день` مدت را می‌رساند: نمود ناقصِ گذشته."
+   },
+   {
+    "id": "vid-v-proshedshem.e2",
+    "type": "choice",
+    "prompt": "Он встал, умылся и ___ из дома.",
+    "options": [
+     "выходил",
+     "вышел",
+     "выходит"
+    ],
+    "answer": 1,
+    "explanationFa": "رویدادهای پشت سر هم و تمام‌شده نمود کامل می‌خواهند."
+   },
+   {
+    "id": "vid-v-proshedshem.e3",
+    "type": "choice",
+    "prompt": "Телефон зазвонил в тот момент, когда я ещё ___ ужин.",
+    "options": [
+     "готовил",
+     "приготовил",
+     "приготовлю"
+    ],
+    "answer": 0,
+    "explanationFa": "کارِ در جریان، که رویدادی در میانش رخ داده، ناقص است."
+   },
+   {
+    "id": "vid-v-proshedshem.e4",
+    "type": "choice",
+    "prompt": "Анна долго думала над задачей и наконец ___ ответ.",
+    "options": [
+     "находила",
+     "находит",
+     "нашла"
+    ],
+    "answer": 2,
+    "explanationFa": "`наконец` رسیدن به نتیجه را نشان می‌دهد."
+   },
+   {
+    "id": "vid-v-proshedshem.e5",
+    "type": "choice",
+    "prompt": "Раньше бабушка часто ___ нам сказки.",
+    "options": [
+     "рассказывала",
+     "рассказала",
+     "расскажет"
+    ],
+    "answer": 0,
+    "explanationFa": "`часто` تکرار در گذشته است."
+   }
+  ],
+  "vid-v-budushchem": [
+   {
+    "id": "vid-v-budushchem.e1",
+    "type": "choice",
+    "prompt": "Завтра я весь день ___ дома.",
+    "options": [
+     "поработал",
+     "буду поработать",
+     "буду работать"
+    ],
+    "answer": 2,
+    "explanationFa": "`весь день` مدت است: `буду` به‌اضافهٔ مصدرِ ناقص."
+   },
+   {
+    "id": "vid-v-budushchem.e2",
+    "type": "choice",
+    "prompt": "Не волнуйся, я обязательно тебе ___.",
+    "options": [
+     "буду позвонить",
+     "позвоню",
+     "позвонил"
+    ],
+    "answer": 1,
+    "explanationFa": "قولِ یک کارِ مشخص با آیندهٔ سادهٔ کامل بیان می‌شود."
+   },
+   {
+    "id": "vid-v-budushchem.e3",
+    "type": "choice",
+    "prompt": "Летом мы каждый день ___ в реке.",
+    "options": [
+     "купались",
+     "будем искупаться",
+     "будем купаться"
+    ],
+    "answer": 2,
+    "explanationFa": "`каждый день` تکرار است."
+   },
+   {
+    "id": "vid-v-budushchem.e4",
+    "type": "choice",
+    "prompt": "Подожди, через минуту я ___ это письмо и пойду с тобой.",
+    "options": [
+     "допишу",
+     "буду дописать",
+     "дописал"
+    ],
+    "answer": 0,
+    "explanationFa": "کار تا یک دقیقهٔ دیگر تمام می‌شود: آیندهٔ کامل."
+   },
+   {
+    "id": "vid-v-budushchem.e5",
+    "type": "choice",
+    "prompt": "Они ___ нам ответ в пятницу.",
+    "options": [
+     "даст",
+     "дадут",
+     "будут дать"
+    ],
+    "answer": 1,
+    "explanationFa": "آیندهٔ `дать` برای «آن‌ها» `дадут` است."
+   }
+  ],
+  "obrazovanie-vidovykh-par": [
+   {
+    "id": "obrazovanie-vidovykh-par.e1",
+    "type": "choice",
+    "prompt": "Совершенный вид глагола «писать» — это ___.",
+    "options": [
+     "писывать",
+     "написать",
+     "записывать"
+    ],
+    "answer": 1,
+    "explanationFa": "جفتِ خنثای `писать` با پیشوند `на-` ساخته می‌شود."
+   },
+   {
+    "id": "obrazovanie-vidovykh-par.e2",
+    "type": "choice",
+    "prompt": "Несовершенный вид глагола «рассказать» — это ___.",
+    "options": [
+     "рассказывать",
+     "сказать",
+     "рассказаться"
+    ],
+    "answer": 0,
+    "explanationFa": "پسوند `-ыва-` فعل ناقص می‌سازد."
+   },
+   {
+    "id": "obrazovanie-vidovykh-par.e3",
+    "type": "choice",
+    "prompt": "Совершенный вид глагола «брать» — это ___.",
+    "options": [
+     "побрать",
+     "бирать",
+     "взять"
+    ],
+    "answer": 2,
+    "explanationFa": "این جفت دو ریشهٔ متفاوت دارد."
+   },
+   {
+    "id": "obrazovanie-vidovykh-par.e4",
+    "type": "choice",
+    "prompt": "Несовершенный вид глагола «решить» — это ___.",
+    "options": [
+     "решать",
+     "порешить",
+     "разрешить"
+    ],
+    "answer": 0,
+    "explanationFa": "در این جفت، پسوند `-а-` نمود ناقص را می‌سازد."
+   },
+   {
+    "id": "obrazovanie-vidovykh-par.e5",
+    "type": "choice",
+    "prompt": "Вчера он мне всё ___.",
+    "options": [
+     "скажет",
+     "поговорил",
+     "сказал"
+    ],
+    "answer": 2,
+    "explanationFa": "جفتِ کاملِ `говорить` در معنای «گفتن» `сказать` است."
+   }
+  ],
+  "imperativ": [
+   {
+    "id": "imperativ.e1",
+    "type": "choice",
+    "prompt": "Дети, ___ внимательно!",
+    "options": [
+     "слушай",
+     "слушайте",
+     "слушаете"
+    ],
+    "answer": 1,
+    "explanationFa": "خطاب به چند نفر: امر با `-те`."
+   },
+   {
+    "id": "imperativ.e2",
+    "type": "choice",
+    "prompt": "Паша, ___ мне, пожалуйста, соль.",
+    "options": [
+     "передайте",
+     "передать",
+     "передай"
+    ],
+    "answer": 2,
+    "explanationFa": "`Паша` را `ты` خطاب می‌کنیم: امرِ مفرد."
+   },
+   {
+    "id": "imperativ.e3",
+    "type": "choice",
+    "prompt": "___, пожалуйста, ваш адрес. (написать → вы)",
+    "options": [
+     "Напишите",
+     "Напиши",
+     "Напишете"
+    ],
+    "answer": 0,
+    "explanationFa": "`напишу` تکیه بر پایانه دارد: `напиши` و برای `вы` `напишите`."
+   },
+   {
+    "id": "imperativ.e4",
+    "type": "choice",
+    "prompt": "Не ___ окно, здесь холодно.",
+    "options": [
+     "открой",
+     "открывай",
+     "открываешь"
+    ],
+    "answer": 1,
+    "explanationFa": "در نهیِ معمولی امرِ نمود ناقص می‌آید."
+   },
+   {
+    "id": "imperativ.e5",
+    "type": "choice",
+    "prompt": "___ вместе пообедаем!",
+    "options": [
+     "Дайте",
+     "Давайте",
+     "Давать"
+    ],
+    "answer": 1,
+    "explanationFa": "برای پیشنهادِ «بیایید» `давайте` می‌آید."
+   }
+  ],
+  "roditelnyy-padezh": [
+   {
+    "id": "roditelnyy-padezh.e1",
+    "type": "choice",
+    "prompt": "У нас нет ___.",
+    "options": [
+     "машины",
+     "машина",
+     "машину"
+    ],
+    "answer": 0,
+    "explanationFa": "پس از `нет` حالت اضافی می‌آید."
+   },
+   {
+    "id": "roditelnyy-padezh.e2",
+    "type": "choice",
+    "prompt": "Это дом моего ___.",
+    "options": [
+     "дедушка",
+     "дедушке",
+     "дедушки"
+    ],
+    "answer": 2,
+    "explanationFa": "تعلق با حالت اضافی بیان می‌شود."
+   },
+   {
+    "id": "roditelnyy-padezh.e3",
+    "type": "choice",
+    "prompt": "Купи бутылку ___.",
+    "options": [
+     "молока",
+     "молоко",
+     "молоком"
+    ],
+    "answer": 0,
+    "explanationFa": "پس از واژهٔ مقدار حالت اضافی می‌آید."
+   },
+   {
+    "id": "roditelnyy-padezh.e4",
+    "type": "choice",
+    "prompt": "Он пьёт чай без ___.",
+    "options": [
+     "сахар",
+     "сахаре",
+     "сахара"
+    ],
+    "answer": 2,
+    "explanationFa": "حرف‌اضافهٔ `без` حالت اضافی می‌خواهد."
+   },
+   {
+    "id": "roditelnyy-padezh.e5",
+    "type": "choice",
+    "prompt": "Мы получили письмо от ___.",
+    "options": [
+     "Мария",
+     "Марии",
+     "Марию"
+    ],
+    "answer": 1,
+    "explanationFa": "پس از `от` حالت اضافی؛ `Мария` می‌شود `Марии`."
+   }
+  ],
+  "datelnyy-padezh": [
+   {
+    "id": "datelnyy-padezh.e1",
+    "type": "choice",
+    "prompt": "Я часто звоню ___.",
+    "options": [
+     "брата",
+     "брат",
+     "брату"
+    ],
+    "answer": 2,
+    "explanationFa": "فعل `звонить` حالت برایی می‌خواهد."
+   },
+   {
+    "id": "datelnyy-padezh.e2",
+    "type": "choice",
+    "prompt": "Мы идём к ___.",
+    "options": [
+     "врачу",
+     "врача",
+     "врачом"
+    ],
+    "answer": 0,
+    "explanationFa": "پس از `к` حالت برایی می‌آید."
+   },
+   {
+    "id": "datelnyy-padezh.e3",
+    "type": "choice",
+    "prompt": "Подари цветы ___.",
+    "options": [
+     "маму",
+     "маме",
+     "мамой"
+    ],
+    "answer": 1,
+    "explanationFa": "گیرندهٔ هدیه در حالت برایی است."
+   },
+   {
+    "id": "datelnyy-padezh.e4",
+    "type": "choice",
+    "prompt": "Студенты гуляют по ___.",
+    "options": [
+     "городом",
+     "городу",
+     "города"
+    ],
+    "answer": 1,
+    "explanationFa": "`по` برای حرکت در محدوده‌ای حالت برایی می‌گیرد."
+   },
+   {
+    "id": "datelnyy-padezh.e5",
+    "type": "choice",
+    "prompt": "Учитель помогает ___.",
+    "options": [
+     "ученице",
+     "ученицу",
+     "ученица"
+    ],
+    "answer": 0,
+    "explanationFa": "فعل `помогать` حالت برایی می‌خواهد."
+   }
+  ],
+  "odushevlennost": [
+   {
+    "id": "odushevlennost.e1",
+    "type": "choice",
+    "prompt": "На улице я встретил ___.",
+    "options": [
+     "сосед",
+     "соседу",
+     "соседа"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم مذکرِ جاندار در رایی شکل اضافی می‌گیرد."
+   },
+   {
+    "id": "odushevlennost.e2",
+    "type": "choice",
+    "prompt": "Я купил новый ___.",
+    "options": [
+     "телефон",
+     "телефона",
+     "телефону"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم بی‌جان مذکر مثل حالت نهادی می‌ماند."
+   },
+   {
+    "id": "odushevlennost.e3",
+    "type": "choice",
+    "prompt": "Ты видел ___ собаку?",
+    "options": [
+     "моего",
+     "мой",
+     "мою"
+    ],
+    "answer": 2,
+    "explanationFa": "`собака` مؤنثِ مختوم به `-а` است: `мою собаку`."
+   },
+   {
+    "id": "odushevlennost.e4",
+    "type": "choice",
+    "prompt": "Мы пригласили ___ друзей.",
+    "options": [
+     "наши",
+     "наших",
+     "нашим"
+    ],
+    "answer": 1,
+    "explanationFa": "در جمعِ جاندار، رایی مثل اضافی است."
+   },
+   {
+    "id": "odushevlennost.e5",
+    "type": "choice",
+    "prompt": "Бабушка кормит ___.",
+    "options": [
+     "кот",
+     "коту",
+     "кота"
+    ],
+    "answer": 2,
+    "explanationFa": "`кот` جاندار و مذکر است."
+   }
+  ],
+  "tvoritelnyy-padezh": [
+   {
+    "id": "tvoritelnyy-padezh.e1",
+    "type": "choice",
+    "prompt": "Дети рисуют домик ___.",
+    "options": [
+     "карандашом",
+     "карандаш",
+     "карандашу"
+    ],
+    "answer": 0,
+    "explanationFa": "ابزارِ کار در حالت ابزاری می‌آید."
+   },
+   {
+    "id": "tvoritelnyy-padezh.e2",
+    "type": "choice",
+    "prompt": "Я пью кофе с ___.",
+    "options": [
+     "молока",
+     "молоком",
+     "молоку"
+    ],
+    "answer": 1,
+    "explanationFa": "همراهی: `с` به‌اضافهٔ حالت ابزاری."
+   },
+   {
+    "id": "tvoritelnyy-padezh.e3",
+    "type": "choice",
+    "prompt": "Мой брат работает ___.",
+    "options": [
+     "инженера",
+     "инженером",
+     "инженеру"
+    ],
+    "answer": 1,
+    "explanationFa": "شغل پس از `работать` در حالت ابزاری است."
+   },
+   {
+    "id": "tvoritelnyy-padezh.e4",
+    "type": "choice",
+    "prompt": "Вчера я гуляла с ___.",
+    "options": [
+     "подругой",
+     "подруги",
+     "подруге"
+    ],
+    "answer": 0,
+    "explanationFa": "`с` در معنای «همراهِ» حالت ابزاری می‌خواهد."
+   },
+   {
+    "id": "tvoritelnyy-padezh.e5",
+    "type": "choice",
+    "prompt": "Перед ___ растёт берёза.",
+    "options": [
+     "двери",
+     "дверь",
+     "дверью"
+    ],
+    "answer": 2,
+    "explanationFa": "`перед` با حالت ابزاری؛ `дверь` می‌شود `дверью`."
+   }
+  ],
+  "predlozhnyy-padezh-temy": [
+   {
+    "id": "predlozhnyy-padezh-temy.e1",
+    "type": "choice",
+    "prompt": "Мы долго говорили о ___.",
+    "options": [
+     "музыке",
+     "музыку",
+     "музыки"
+    ],
+    "answer": 0,
+    "explanationFa": "پس از `о` حالت پیش‌اضافه‌ای می‌آید."
+   },
+   {
+    "id": "predlozhnyy-padezh-temy.e2",
+    "type": "choice",
+    "prompt": "Расскажи ___ Индии.",
+    "options": [
+     "о",
+     "обо",
+     "об"
+    ],
+    "answer": 2,
+    "explanationFa": "پیش از مصوت `и` شکل `об` می‌آید."
+   },
+   {
+    "id": "predlozhnyy-padezh-temy.e3",
+    "type": "choice",
+    "prompt": "Осенью в ___ много грибов.",
+    "options": [
+     "лесе",
+     "лесу",
+     "лес"
+    ],
+    "answer": 1,
+    "explanationFa": "`лес` در معنای مکان `в лесу` می‌شود."
+   },
+   {
+    "id": "predlozhnyy-padezh-temy.e4",
+    "type": "choice",
+    "prompt": "Мы часто вспоминаем о нашем ___.",
+    "options": [
+     "саду",
+     "садом",
+     "саде"
+    ],
+    "answer": 2,
+    "explanationFa": "پس از `о` شکل عادی `-е` می‌آید، نه `-у`."
+   },
+   {
+    "id": "predlozhnyy-padezh-temy.e5",
+    "type": "choice",
+    "prompt": "Папины рубашки висят в ___.",
+    "options": [
+     "шкафу",
+     "шкафе",
+     "шкаф"
+    ],
+    "answer": 0,
+    "explanationFa": "`шкаф` پس از `в` در معنای مکان `-у` می‌گیرد."
+   }
+  ],
+  "beglye-glasnye": [
+   {
+    "id": "beglye-glasnye.e1",
+    "type": "choice",
+    "prompt": "Мы ждём моего ___.",
+    "options": [
+     "отеца",
+     "отца",
+     "отец"
+    ],
+    "answer": 1,
+    "explanationFa": "مصوت `е` در صرف `отец` حذف می‌شود."
+   },
+   {
+    "id": "beglye-glasnye.e2",
+    "type": "choice",
+    "prompt": "Сегодня у меня нет ни одного свободного ___.",
+    "options": [
+     "деня",
+     "дня",
+     "день"
+    ],
+    "answer": 1,
+    "explanationFa": "`день` در اضافی `дня` است."
+   },
+   {
+    "id": "beglye-glasnye.e3",
+    "type": "choice",
+    "prompt": "В этой комнате нет ___.",
+    "options": [
+     "окон",
+     "окнов",
+     "окно"
+    ],
+    "answer": 0,
+    "explanationFa": "اضافی جمع `окно` با مصوت افزوده `окон` است."
+   },
+   {
+    "id": "beglye-glasnye.e4",
+    "type": "choice",
+    "prompt": "Съешь ___ торта.",
+    "options": [
+     "кусочка",
+     "кусочк",
+     "кусочек"
+    ],
+    "answer": 2,
+    "explanationFa": "مفعولِ بی‌جان مثل نهادی است و مصوت دارد: `кусочек`."
+   },
+   {
+    "id": "beglye-glasnye.e5",
+    "type": "choice",
+    "prompt": "В столе совсем не осталось ___. (мн. ч. от «ручка»)",
+    "options": [
+     "ручек",
+     "ручков",
+     "ручк"
+    ],
+    "answer": 0,
+    "explanationFa": "اضافی جمع `ручка` می‌شود `ручек`."
+   }
+  ],
+  "vozrast-i-modalnye-slova": [
+   {
+    "id": "vozrast-i-modalnye-slova.e1",
+    "type": "choice",
+    "prompt": "___ пять лет.",
+    "options": [
+     "Мальчик",
+     "Мальчика",
+     "Мальчику"
+    ],
+    "answer": 2,
+    "explanationFa": "شخص در بیان سن در حالت برایی می‌آید."
+   },
+   {
+    "id": "vozrast-i-modalnye-slova.e2",
+    "type": "choice",
+    "prompt": "Моей сестре двадцать два ___.",
+    "options": [
+     "год",
+     "года",
+     "лет"
+    ],
+    "answer": 1,
+    "explanationFa": "عدد مختوم به ۲ `года` می‌گیرد."
+   },
+   {
+    "id": "vozrast-i-modalnye-slova.e3",
+    "type": "choice",
+    "prompt": "Моему деду семьдесят пять ___.",
+    "options": [
+     "года",
+     "год",
+     "лет"
+    ],
+    "answer": 2,
+    "explanationFa": "پس از ۵ شکل `лет` می‌آید."
+   },
+   {
+    "id": "vozrast-i-modalnye-slova.e4",
+    "type": "choice",
+    "prompt": "___ нужно спешить на поезд.",
+    "options": [
+     "Нам",
+     "Мы",
+     "Нас"
+    ],
+    "answer": 0,
+    "explanationFa": "با `нужно` شخص در حالت برایی است."
+   },
+   {
+    "id": "vozrast-i-modalnye-slova.e5",
+    "type": "choice",
+    "prompt": "Здесь ___ курить: это запрещено.",
+    "options": [
+     "можно",
+     "нельзя",
+     "нужно"
+    ],
+    "answer": 1,
+    "explanationFa": "ممنوع بودن با `нельзя` بیان می‌شود."
+   }
+  ],
+  "predlogi-i-padezhi": [
+   {
+    "id": "predlogi-i-padezhi.e1",
+    "type": "choice",
+    "prompt": "Это подарок для ___.",
+    "options": [
+     "отцу",
+     "отца",
+     "отцом"
+    ],
+    "answer": 1,
+    "explanationFa": "`для` حالت اضافی می‌خواهد."
+   },
+   {
+    "id": "predlogi-i-padezhi.e2",
+    "type": "choice",
+    "prompt": "Утром я иду в ___.",
+    "options": [
+     "школу",
+     "школе",
+     "школы"
+    ],
+    "answer": 0,
+    "explanationFa": "مقصد: `в` به‌اضافهٔ حالت رایی."
+   },
+   {
+    "id": "predlogi-i-padezhi.e3",
+    "type": "choice",
+    "prompt": "Сейчас дети в ___.",
+    "options": [
+     "школу",
+     "школа",
+     "школе"
+    ],
+    "answer": 2,
+    "explanationFa": "مکان: `в` به‌اضافهٔ حالت پیش‌اضافه‌ای."
+   },
+   {
+    "id": "predlogi-i-padezhi.e4",
+    "type": "choice",
+    "prompt": "Мы сидим у ___.",
+    "options": [
+     "окна",
+     "окну",
+     "окном"
+    ],
+    "answer": 0,
+    "explanationFa": "`у` حالت اضافی می‌خواهد."
+   },
+   {
+    "id": "predlogi-i-padezhi.e5",
+    "type": "choice",
+    "prompt": "Кошка спит ___ столом.",
+    "options": [
+     "из",
+     "без",
+     "под"
+    ],
+    "answer": 2,
+    "explanationFa": "فقط `под` با شکل ابزاریِ `столом` می‌آید."
+   }
+  ],
+  "padezhi-mnozhestvennogo-chisla": [
+   {
+    "id": "padezhi-mnozhestvennogo-chisla.e1",
+    "type": "choice",
+    "prompt": "Я пишу письма ___.",
+    "options": [
+     "друзьями",
+     "друзьям",
+     "друзьях"
+    ],
+    "answer": 1,
+    "explanationFa": "گیرنده: حالت برایی جمع."
+   },
+   {
+    "id": "padezhi-mnozhestvennogo-chisla.e2",
+    "type": "choice",
+    "prompt": "Мы мечтаем о ___.",
+    "options": [
+     "каникулам",
+     "каникулы",
+     "каникулах"
+    ],
+    "answer": 2,
+    "explanationFa": "پس از `о` پیش‌اضافه‌ای جمع `-ах`."
+   },
+   {
+    "id": "padezhi-mnozhestvennogo-chisla.e3",
+    "type": "choice",
+    "prompt": "Бабушка гуляет с ___.",
+    "options": [
+     "внуками",
+     "внукам",
+     "внуках"
+    ],
+    "answer": 0,
+    "explanationFa": "همراهی با `с`: ابزاری جمع."
+   },
+   {
+    "id": "padezhi-mnozhestvennogo-chisla.e4",
+    "type": "choice",
+    "prompt": "Врач помогает ___.",
+    "options": [
+     "людьми",
+     "людям",
+     "людях"
+    ],
+    "answer": 1,
+    "explanationFa": "`помогать` حالت برایی می‌خواهد."
+   },
+   {
+    "id": "padezhi-mnozhestvennogo-chisla.e5",
+    "type": "choice",
+    "prompt": "Мы говорили с ___ о школе.",
+    "options": [
+     "детями",
+     "детьми",
+     "детям"
+    ],
+    "answer": 1,
+    "explanationFa": "ابزاری جمع `дети` شکل ویژهٔ `детьми` است."
+   }
+  ]
+ }
+}

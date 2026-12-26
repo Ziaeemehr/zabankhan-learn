@@ -17,19 +17,28 @@ import sys
 import edge_tts
 
 VOICES = {"de": ("de-DE-KatjaNeural", "de-DE-ConradNeural"), "es": ("es-ES-ElviraNeural", "es-ES-AlvaroNeural"),
-          "it": ("it-IT-IsabellaNeural", "it-IT-DiegoNeural")}
-WOMEN = {"Anna", "Clara", "Eva", "Nina", "Lucía", "Carmen", "Elena", "Nuria", "Giulia", "Chiara", "Sofia"}
-MEN = {"Jonas", "Martin", "Thomas", "Felix", "Álvaro", "Diego", "Javier", "Sergio", "Marco", "Luca", "Matteo", "Paolo"}
+          "it": ("it-IT-IsabellaNeural", "it-IT-DiegoNeural"),
+          "ru": ("ru-RU-SvetlanaNeural", "ru-RU-DmitryNeural")}
+WOMEN = {"Anna", "Clara", "Eva", "Nina", "Lucía", "Carmen", "Elena", "Nuria", "Giulia", "Chiara", "Sofia",
+         "Анна", "Мария", "Ольга", "Катя"}
+MEN = {"Jonas", "Martin", "Thomas", "Felix", "Álvaro", "Diego", "Javier", "Sergio", "Marco", "Luca", "Matteo", "Paolo",
+       "Иван", "Максим", "Дмитрий", "Андрей"}
 
 
 async def speak(text, voice):
-    data = b""
-    async for chunk in edge_tts.Communicate(text, voice, rate="-5%").stream():
-        if chunk["type"] == "audio":
-            data += chunk["data"]
-    if len(data) < 1000:
-        raise RuntimeError(f"empty audio: {text!r}")
-    return data
+    for attempt in range(8):
+        data = b""
+        try:
+            async for chunk in edge_tts.Communicate(text, voice, rate="-5%").stream():
+                if chunk["type"] == "audio":
+                    data += chunk["data"]
+        except edge_tts.exceptions.EdgeTTSException as error:  # the service drops connections now and then
+            print(f"retry {attempt + 1}: {error!s:.60}", file=sys.stderr)
+            await asyncio.sleep(2 + 2 * attempt)
+            continue
+        if len(data) >= 1000:
+            return data
+    raise RuntimeError(f"no audio: {text!r}")
 
 
 async def main():

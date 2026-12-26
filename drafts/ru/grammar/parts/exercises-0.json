@@ -1,0 +1,873 @@
+{
+ "version": 1,
+ "exercises": {
+  "alfavit-i-zvuki": [
+   {
+    "id": "alfavit-i-zvuki.e1",
+    "type": "choice",
+    "prompt": "Сколько букв в русском алфавите?",
+    "options": [
+     "33",
+     "26",
+     "32"
+    ],
+    "answer": 0,
+    "explanationFa": "الفبای روسی ۳۳ حرف دارد."
+   },
+   {
+    "id": "alfavit-i-zvuki.e2",
+    "type": "choice",
+    "prompt": "Какая буква читается как звук [n]?",
+    "options": [
+     "п",
+     "и",
+     "н"
+    ],
+    "answer": 2,
+    "explanationFa": "حرف `н` با وجود شکلش صدای «ن» دارد."
+   },
+   {
+    "id": "alfavit-i-zvuki.e3",
+    "type": "choice",
+    "prompt": "Какая буква не обозначает никакого звука?",
+    "options": [
+     "ы",
+     "ь",
+     "й"
+    ],
+    "answer": 1,
+    "explanationFa": "نشانهٔ نرمی `ь` صدای مستقلی ندارد."
+   },
+   {
+    "id": "alfavit-i-zvuki.e4",
+    "type": "choice",
+    "prompt": "Выберите слово, которое значит то, чем моют руки.",
+    "options": [
+     "мило",
+     "мыло",
+     "мыла"
+    ],
+    "answer": 1,
+    "explanationFa": "«صابون» `мыло` است و با `ы` و پایانهٔ `о` نوشته می‌شود؛ `мыла` صورت دیگری از همین اسم یا فعل «شست» است."
+   },
+   {
+    "id": "alfavit-i-zvuki.e5",
+    "type": "choice",
+    "prompt": "В каком слове буква «я» обозначает два звука?",
+    "options": [
+     "яма",
+     "мяч",
+     "пять"
+    ],
+    "answer": 0,
+    "explanationFa": "در آغاز واژه حرف `я` صدای «یا» دارد."
+   }
+  ],
+  "udarenie-i-reduktsiya": [
+   {
+    "id": "udarenie-i-reduktsiya.e1",
+    "type": "choice",
+    "prompt": "Где правильно поставлено ударение?",
+    "options": [
+     "моло́ко",
+     "молоко́",
+     "мо́локо"
+    ],
+    "answer": 1,
+    "explanationFa": "تکیهٔ `молоко́` روی هجای آخر است."
+   },
+   {
+    "id": "udarenie-i-reduktsiya.e2",
+    "type": "choice",
+    "prompt": "Какое слово значит устройство, которое запирают ключом?",
+    "options": [
+     "замо́к",
+     "за́мок",
+     "зама́х"
+    ],
+    "answer": 0,
+    "explanationFa": "قفل `замо́к` است؛ `за́мок` یعنی قلعه."
+   },
+   {
+    "id": "udarenie-i-reduktsiya.e3",
+    "type": "choice",
+    "prompt": "В каком слове буква «о» читается как [о]?",
+    "options": [
+     "вода́",
+     "Москва́",
+     "дом"
+    ],
+    "answer": 2,
+    "explanationFa": "فقط `о` تکیه‌دار کامل خوانده می‌شود و در `дом` تنها هجا تکیه دارد."
+   },
+   {
+    "id": "udarenie-i-reduktsiya.e4",
+    "type": "choice",
+    "prompt": "Выберите правильную форму множественного числа слова «окно́».",
+    "options": [
+     "окна́",
+     "о́кны",
+     "о́кна"
+    ],
+    "answer": 2,
+    "explanationFa": "در جمع تکیه به هجای اول می‌رود و اسم خنثی پایانهٔ `а` می‌گیرد."
+   },
+   {
+    "id": "udarenie-i-reduktsiya.e5",
+    "type": "choice",
+    "prompt": "Где правильно поставлено ударение?",
+    "options": [
+     "зво́нит",
+     "звони́т",
+     "зво́ни́т"
+    ],
+    "answer": 1,
+    "explanationFa": "شکل معیار `звони́т` است و یک واژه دو تکیه نمی‌گیرد."
+   }
+  ],
+  "tverdye-i-myagkie-soglasnye": [
+   {
+    "id": "tverdye-i-myagkie-soglasnye.e1",
+    "type": "choice",
+    "prompt": "Какой согласный всегда твёрдый?",
+    "options": [
+     "ч",
+     "щ",
+     "ш"
+    ],
+    "answer": 2,
+    "explanationFa": "همخوان `ш` همیشه سخت است و دو گزینهٔ دیگر همیشه نرم‌اند."
+   },
+   {
+    "id": "tverdye-i-myagkie-soglasnye.e2",
+    "type": "choice",
+    "prompt": "Какой согласный всегда мягкий?",
+    "options": [
+     "ж",
+     "ч",
+     "ц"
+    ],
+    "answer": 1,
+    "explanationFa": "همخوان `ч` همیشه نرم است."
+   },
+   {
+    "id": "tverdye-i-myagkie-soglasnye.e3",
+    "type": "choice",
+    "prompt": "Дополните: Зимой мы топим печь, нам нужен ___.",
+    "options": [
+     "уголь",
+     "угол",
+     "уголка"
+    ],
+    "answer": 0,
+    "explanationFa": "سوخت «زغال» `уголь` است؛ `угол` یعنی گوشه."
+   },
+   {
+    "id": "tverdye-i-myagkie-soglasnye.e4",
+    "type": "choice",
+    "prompt": "Дополните: Мой старший ___ работает врачом.",
+    "options": [
+     "брат",
+     "брать",
+     "братья"
+    ],
+    "answer": 0,
+    "explanationFa": "برای یک برادر `брат` لازم است؛ `брать` فعل است و `братья` جمع."
+   },
+   {
+    "id": "tverdye-i-myagkie-soglasnye.e5",
+    "type": "choice",
+    "prompt": "В каком слове согласный «т» мягкий?",
+    "options": [
+     "мат",
+     "том",
+     "мать"
+    ],
+    "answer": 2,
+    "explanationFa": "نشانهٔ `ь` نرمی `т` را نشان می‌دهد."
+   }
+  ],
+  "pravila-pravopisaniya": [
+   {
+    "id": "pravila-pravopisaniya.e1",
+    "type": "choice",
+    "prompt": "Выберите правильное написание.",
+    "options": [
+     "машина",
+     "машына",
+     "мошина"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `ш` حرف `и` می‌آید و هجای اول با `а` نوشته می‌شود."
+   },
+   {
+    "id": "pravila-pravopisaniya.e2",
+    "type": "choice",
+    "prompt": "Выберите правильное написание.",
+    "options": [
+     "чяща",
+     "чащя",
+     "чаща"
+    ],
+    "answer": 2,
+    "explanationFa": "بعد از `ч` و `щ` حرف `а` می‌نویسیم."
+   },
+   {
+    "id": "pravila-pravopisaniya.e3",
+    "type": "choice",
+    "prompt": "Дополните: У меня две руч___.",
+    "options": [
+     "кы",
+     "ки",
+     "кю"
+    ],
+    "answer": 1,
+    "explanationFa": "بعد از `к` حرف `ы` نمی‌آید."
+   },
+   {
+    "id": "pravila-pravopisaniya.e4",
+    "type": "choice",
+    "prompt": "Выберите правильное написание.",
+    "options": [
+     "чюдо",
+     "чудо",
+     "чюда"
+    ],
+    "answer": 1,
+    "explanationFa": "بعد از `ч` حرف `у` می‌آید."
+   },
+   {
+    "id": "pravila-pravopisaniya.e5",
+    "type": "choice",
+    "prompt": "Дополните: Это вкусные пирож___.",
+    "options": [
+     "ки",
+     "кы",
+     "кя"
+    ],
+    "answer": 0,
+    "explanationFa": "پایانهٔ جمع بعد از `к` با `и` نوشته می‌شود."
+   }
+  ],
+  "lichnye-mestoimeniya": [
+   {
+    "id": "lichnye-mestoimeniya.e1",
+    "type": "choice",
+    "prompt": "Дополните: Где моя книга? ___ на столе.",
+    "options": [
+     "Он",
+     "Она",
+     "Оно"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `книга` مؤنث است."
+   },
+   {
+    "id": "lichnye-mestoimeniya.e2",
+    "type": "choice",
+    "prompt": "Дополните: Вот новое кресло. ___ очень удобное.",
+    "options": [
+     "Оно",
+     "Он",
+     "Она"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `кресло` خنثی است."
+   },
+   {
+    "id": "lichnye-mestoimeniya.e3",
+    "type": "choice",
+    "prompt": "Вы разговариваете с незнакомой пожилой женщиной. Какое местоимение нужно?",
+    "options": [
+     "ты",
+     "она",
+     "вы"
+    ],
+    "answer": 2,
+    "explanationFa": "برای خطاب محترمانه `вы` لازم است."
+   },
+   {
+    "id": "lichnye-mestoimeniya.e4",
+    "type": "choice",
+    "prompt": "Дополните: Профессор, вы ___?",
+    "options": [
+     "занят",
+     "занято",
+     "заняты"
+    ],
+    "answer": 2,
+    "explanationFa": "با `вы` صفت کوتاه جمع می‌آید."
+   },
+   {
+    "id": "lichnye-mestoimeniya.e5",
+    "type": "choice",
+    "prompt": "Дополните: Антон и я — друзья. ___ учимся вместе.",
+    "options": [
+     "Вы",
+     "Мы",
+     "Они"
+    ],
+    "answer": 1,
+    "explanationFa": "گوینده هم جزو گروه است و فعل `учимся` با `мы` می‌آید."
+   }
+  ],
+  "eto-i-nulevaya-svyazka": [
+   {
+    "id": "eto-i-nulevaya-svyazka.e1",
+    "type": "choice",
+    "prompt": "Дополните: ___ мои родители.",
+    "options": [
+     "Эти",
+     "Этот",
+     "Это"
+    ],
+    "answer": 2,
+    "explanationFa": "برای معرفی، `это` حتی برای جمع هم ثابت است."
+   },
+   {
+    "id": "eto-i-nulevaya-svyazka.e2",
+    "type": "choice",
+    "prompt": "Выберите правильное предложение.",
+    "options": [
+     "Мой дед есть пенсионер.",
+     "Мой дед — пенсионер.",
+     "Мой дед — пенсионера."
+    ],
+    "answer": 1,
+    "explanationFa": "در زمان حال فعل ربطی نمی‌آید و اسم دوم در حالت نهادی است."
+   },
+   {
+    "id": "eto-i-nulevaya-svyazka.e3",
+    "type": "choice",
+    "prompt": "Вы не знаете, что это за вещь. Что спросить?",
+    "options": [
+     "Что это?",
+     "Кто это?",
+     "Чей это?"
+    ],
+    "answer": 0,
+    "explanationFa": "برای پرسیدن دربارهٔ چیز `Что это?` می‌گوییم."
+   },
+   {
+    "id": "eto-i-nulevaya-svyazka.e4",
+    "type": "choice",
+    "prompt": "Дополните: — ___ это? — Это моя подруга.",
+    "options": [
+     "Кто",
+     "Где",
+     "Куда"
+    ],
+    "answer": 0,
+    "explanationFa": "پاسخ یک شخص را معرفی می‌کند."
+   },
+   {
+    "id": "eto-i-nulevaya-svyazka.e5",
+    "type": "choice",
+    "prompt": "Выберите правильное предложение.",
+    "options": [
+     "Это нет моя сумка.",
+     "Не это есть моя сумка.",
+     "Это не моя сумка."
+    ],
+    "answer": 2,
+    "explanationFa": "نفی اسم در این ساختار با `не` است."
+   }
+  ],
+  "voprosy-i-otritsanie": [
+   {
+    "id": "voprosy-i-otritsanie.e1",
+    "type": "choice",
+    "prompt": "Дополните: — ___ вы живёте? — В Туле.",
+    "options": [
+     "Где",
+     "Куда",
+     "Когда"
+    ],
+    "answer": 0,
+    "explanationFa": "برای پرسیدن محل سکونت `где` لازم است."
+   },
+   {
+    "id": "voprosy-i-otritsanie.e2",
+    "type": "choice",
+    "prompt": "Дополните: Я никогда ___ был в Сибири.",
+    "options": [
+     "нет",
+     "ни",
+     "не"
+    ],
+    "answer": 2,
+    "explanationFa": "پس از `никогда` فعل با `не` منفی می‌شود."
+   },
+   {
+    "id": "voprosy-i-otritsanie.e3",
+    "type": "choice",
+    "prompt": "Выберите правильный ответ: — Ты устал?",
+    "options": [
+     "Не, нет устал.",
+     "Нет, не устал.",
+     "Нет, нет устал."
+    ],
+    "answer": 1,
+    "explanationFa": "پاسخ با `нет` آغاز و فعل با `не` منفی می‌شود."
+   },
+   {
+    "id": "voprosy-i-otritsanie.e4",
+    "type": "choice",
+    "prompt": "Дополните: — ___ стоит этот билет? — Сто рублей.",
+    "options": [
+     "Почему",
+     "Сколько",
+     "Кто"
+    ],
+    "answer": 1,
+    "explanationFa": "پاسخ قیمت است، پس `сколько` می‌آید."
+   },
+   {
+    "id": "voprosy-i-otritsanie.e5",
+    "type": "choice",
+    "prompt": "Выберите правильное предложение.",
+    "options": [
+     "Он ничего не говорит.",
+     "Он ничего говорит.",
+     "Он не ничего говорит."
+    ],
+    "answer": 0,
+    "explanationFa": "ضمیر منفی پیش از `не` و فعل می‌آید."
+   }
+  ],
+  "rod-sushchestvitelnykh": [
+   {
+    "id": "rod-sushchestvitelnykh.e1",
+    "type": "choice",
+    "prompt": "Какое слово среднего рода?",
+    "options": [
+     "полярник",
+     "поле",
+     "неделя"
+    ],
+    "answer": 1,
+    "explanationFa": "اسمِ پایان‌یافته به `е` در اینجا خنثی است."
+   },
+   {
+    "id": "rod-sushchestvitelnykh.e2",
+    "type": "choice",
+    "prompt": "Дополните: Это ___ дверь.",
+    "options": [
+     "наша",
+     "наш",
+     "наше"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `дверь` مؤنث است."
+   },
+   {
+    "id": "rod-sushchestvitelnykh.e3",
+    "type": "choice",
+    "prompt": "Дополните: У него редкое имя. ___ имя мне нравится.",
+    "options": [
+     "Этот",
+     "Эта",
+     "Это"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `имя` خنثی است."
+   },
+   {
+    "id": "rod-sushchestvitelnykh.e4",
+    "type": "choice",
+    "prompt": "Какое слово мужского рода?",
+    "options": [
+     "тётя",
+     "земля",
+     "дядя"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `дядя` به مرد اشاره دارد و مذکر است."
+   },
+   {
+    "id": "rod-sushchestvitelnykh.e5",
+    "type": "choice",
+    "prompt": "Дополните: Сегодня был трудный ___.",
+    "options": [
+     "ночь",
+     "день",
+     "неделя"
+    ],
+    "answer": 1,
+    "explanationFa": "صفت `трудный` و فعل `был` مذکرند و فقط `день` مذکر است."
+   }
+  ],
+  "mnozhestvennoe-chislo": [
+   {
+    "id": "mnozhestvennoe-chislo.e1",
+    "type": "choice",
+    "prompt": "Выберите множественное число слова «книга».",
+    "options": [
+     "книгы",
+     "книгу",
+     "книги"
+    ],
+    "answer": 2,
+    "explanationFa": "بعد از `г` پایانهٔ `и` می‌آید."
+   },
+   {
+    "id": "mnozhestvennoe-chislo.e2",
+    "type": "choice",
+    "prompt": "Выберите множественное число слова «письмо».",
+    "options": [
+     "письмы",
+     "письма",
+     "письми"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم خنثی `о` را به `а` تبدیل می‌کند."
+   },
+   {
+    "id": "mnozhestvennoe-chislo.e3",
+    "type": "choice",
+    "prompt": "Выберите множественное число слова «человек».",
+    "options": [
+     "люди",
+     "человеки",
+     "людей"
+    ],
+    "answer": 0,
+    "explanationFa": "جمع بی‌قاعدهٔ `человек` در حالت نهادی `люди` است."
+   },
+   {
+    "id": "mnozhestvennoe-chislo.e4",
+    "type": "choice",
+    "prompt": "Выберите множественное число слова «город».",
+    "options": [
+     "города",
+     "городы",
+     "городи"
+    ],
+    "answer": 0,
+    "explanationFa": "این اسم مذکر پایانهٔ `а` می‌گیرد."
+   },
+   {
+    "id": "mnozhestvennoe-chislo.e5",
+    "type": "choice",
+    "prompt": "Дополните: У меня есть два брата. Мои ___ учатся в школе.",
+    "options": [
+     "браты",
+     "брати",
+     "братья"
+    ],
+    "answer": 2,
+    "explanationFa": "جمع `брат` بی‌قاعده است."
+   }
+  ],
+  "prilagatelnye": [
+   {
+    "id": "prilagatelnye.e1",
+    "type": "choice",
+    "prompt": "Дополните: Это ___ машина.",
+    "options": [
+     "новая",
+     "новый",
+     "новое"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `машина` مؤنث است."
+   },
+   {
+    "id": "prilagatelnye.e2",
+    "type": "choice",
+    "prompt": "Дополните: У нас ___ окно.",
+    "options": [
+     "большая",
+     "большой",
+     "большое"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `окно` خنثی است."
+   },
+   {
+    "id": "prilagatelnye.e3",
+    "type": "choice",
+    "prompt": "Дополните: Это очень ___ студенты.",
+    "options": [
+     "хорошые",
+     "хорошие",
+     "хороший"
+    ],
+    "answer": 1,
+    "explanationFa": "جمع است و پس از `ш` حرف `и` می‌آید."
+   },
+   {
+    "id": "prilagatelnye.e4",
+    "type": "choice",
+    "prompt": "Дополните: У него ___ карандаш.",
+    "options": [
+     "синяя",
+     "синий",
+     "синее"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `карандаш` مذکر است."
+   },
+   {
+    "id": "prilagatelnye.e5",
+    "type": "choice",
+    "prompt": "Дополните: ___ это здание?",
+    "options": [
+     "Какое",
+     "Какой",
+     "Какая"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `здание` خنثی است."
+   }
+  ],
+  "prityazhatelnye-mestoimeniya": [
+   {
+    "id": "prityazhatelnye-mestoimeniya.e1",
+    "type": "choice",
+    "prompt": "Дополните: Это ___ фотография.",
+    "options": [
+     "мой",
+     "моя",
+     "моё"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `фотография` مؤنث است."
+   },
+   {
+    "id": "prityazhatelnye-mestoimeniya.e2",
+    "type": "choice",
+    "prompt": "Дополните: Где ___ родители?",
+    "options": [
+     "твои",
+     "твой",
+     "твоя"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `родители` جمع است."
+   },
+   {
+    "id": "prityazhatelnye-mestoimeniya.e3",
+    "type": "choice",
+    "prompt": "Дополните: Это Анна, а это ___ муж.",
+    "options": [
+     "его",
+     "их",
+     "её"
+    ],
+    "answer": 2,
+    "explanationFa": "دارنده یک زن است."
+   },
+   {
+    "id": "prityazhatelnye-mestoimeniya.e4",
+    "type": "choice",
+    "prompt": "Дополните: — ___ это пальто? — Моё.",
+    "options": [
+     "Чей",
+     "Чья",
+     "Чьё"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `пальто` خنثی است."
+   },
+   {
+    "id": "prityazhatelnye-mestoimeniya.e5",
+    "type": "choice",
+    "prompt": "Дополните: Мы любим ___ город.",
+    "options": [
+     "наша",
+     "наш",
+     "наше"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `город` مذکر است."
+   }
+  ],
+  "etot-i-tot": [
+   {
+    "id": "etot-i-tot.e1",
+    "type": "choice",
+    "prompt": "Дополните: ___ девочка хорошо рисует.",
+    "options": [
+     "Этот",
+     "Это",
+     "Эта"
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `девочка` مؤنث است."
+   },
+   {
+    "id": "etot-i-tot.e2",
+    "type": "choice",
+    "prompt": "Дополните: ___ яблоко сладкое.",
+    "options": [
+     "Этот",
+     "Это",
+     "Эти"
+    ],
+    "answer": 1,
+    "explanationFa": "اسم `яблоко` خنثی و مفرد است."
+   },
+   {
+    "id": "etot-i-tot.e3",
+    "type": "choice",
+    "prompt": "Дополните: ___ ботинки мне малы.",
+    "options": [
+     "Эти",
+     "Эта",
+     "Это"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `ботинки` جمع است."
+   },
+   {
+    "id": "etot-i-tot.e4",
+    "type": "choice",
+    "prompt": "Дополните: На этом берегу лес, а на ___ — поле.",
+    "options": [
+     "том",
+     "тот",
+     "та"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `берегу` پس از `на` حذف شده است و `тот` به شکل `том` می‌آید."
+   },
+   {
+    "id": "etot-i-tot.e5",
+    "type": "choice",
+    "prompt": "Выберите предложение, в котором «этот» стоит в правильной форме.",
+    "options": [
+     "Эта музей открыт.",
+     "Эти музей открыт.",
+     "Этот музей открыт."
+    ],
+    "answer": 2,
+    "explanationFa": "اسم `музей` مذکر و مفرد است، پس `этот` می‌آید."
+   }
+  ],
+  "pervoe-spryazhenie": [
+   {
+    "id": "pervoe-spryazhenie.e1",
+    "type": "choice",
+    "prompt": "Дополните: Я ___ по-русски каждый день.",
+    "options": [
+     "читаю",
+     "читаешь",
+     "читает"
+    ],
+    "answer": 0,
+    "explanationFa": "برای `я` پایانهٔ `ю` می‌آید."
+   },
+   {
+    "id": "pervoe-spryazhenie.e2",
+    "type": "choice",
+    "prompt": "Дополните: Ты хорошо ___ в шахматы.",
+    "options": [
+     "играет",
+     "играете",
+     "играешь"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `ты` پایانهٔ `ешь` می‌آید."
+   },
+   {
+    "id": "pervoe-spryazhenie.e3",
+    "type": "choice",
+    "prompt": "Дополните: Они ___ в деревне.",
+    "options": [
+     "живют",
+     "живут",
+     "живёт"
+    ],
+    "answer": 1,
+    "explanationFa": "پس از `в` در ریشه، پایانهٔ `ут` می‌آید."
+   },
+   {
+    "id": "pervoe-spryazhenie.e4",
+    "type": "choice",
+    "prompt": "Дополните: Мой брат ___ стихи.",
+    "options": [
+     "писат",
+     "пишет",
+     "пишут"
+    ],
+    "answer": 1,
+    "explanationFa": "فعل `писать` در حال ریشهٔ `пиш` دارد و فاعل مفرد است."
+   },
+   {
+    "id": "pervoe-spryazhenie.e5",
+    "type": "choice",
+    "prompt": "Дополните: Мы часто ___ в парке.",
+    "options": [
+     "гуляем",
+     "гуляете",
+     "гуляют"
+    ],
+    "answer": 0,
+    "explanationFa": "برای `мы` پایانهٔ `ем` می‌آید."
+   }
+  ],
+  "vtoroe-spryazhenie": [
+   {
+    "id": "vtoroe-spryazhenie.e1",
+    "type": "choice",
+    "prompt": "Дополните: Ты очень быстро ___.",
+    "options": [
+     "говорешь",
+     "говоришь",
+     "говорит"
+    ],
+    "answer": 1,
+    "explanationFa": "برای `ты` در صرف دوم `ишь` می‌آید."
+   },
+   {
+    "id": "vtoroe-spryazhenie.e2",
+    "type": "choice",
+    "prompt": "Дополните: Я плохо ___ без очков.",
+    "options": [
+     "вижу",
+     "видю",
+     "видим"
+    ],
+    "answer": 0,
+    "explanationFa": "در شخص اول `д` به `ж` تبدیل می‌شود."
+   },
+   {
+    "id": "vtoroe-spryazhenie.e3",
+    "type": "choice",
+    "prompt": "Дополните: Они ___ телевизор по вечерам.",
+    "options": [
+     "смотрют",
+     "смотрит",
+     "смотрят"
+    ],
+    "answer": 2,
+    "explanationFa": "برای `они` پایانهٔ `ят` می‌آید."
+   },
+   {
+    "id": "vtoroe-spryazhenie.e4",
+    "type": "choice",
+    "prompt": "Дополните: Я всегда ___ восемь часов.",
+    "options": [
+     "спю",
+     "спит",
+     "сплю"
+    ],
+    "answer": 2,
+    "explanationFa": "پس از `п` حرف `л` افزوده می‌شود."
+   },
+   {
+    "id": "vtoroe-spryazhenie.e5",
+    "type": "choice",
+    "prompt": "Дополните: Студенты ___ грамматику.",
+    "options": [
+     "учят",
+     "учат",
+     "учит"
+    ],
+    "answer": 1,
+    "explanationFa": "بعد از `ч` حرف `а` می‌آید و فاعل جمع است."
+   }
+  ]
+ }
+}

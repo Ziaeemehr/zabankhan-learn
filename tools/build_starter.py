@@ -19,6 +19,7 @@ NAMES = {
     "de": ("Erste Wörter A1", "Erste Texte A1", "Leichte Geschichten", "Lektion"),
     "es": ("Primeras palabras A1", "Primeros textos A1", "Historias por nivel", "Lección"),
     "it": ("Prime parole A1", "Primi testi A1", "Storie per livello", "Lezione"),
+    "ru": ("Первые слова A1", "Первые тексты A1", "Рассказы по уровням", "Урок"),
     "en": ("First words A1", "First texts A1", "Graded stories", "Lesson"),
     "fr": ("Premiers mots A1", "Premiers textes A1", "Histoires graduées", "Leçon"),
 }

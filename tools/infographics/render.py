@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render French, English, German, Spanish and Italian grammar posters (style A, 1080x1920) with Chrome and cwebp.
+"""Render French, English, German, Spanish, Italian and Russian grammar posters (style A, 1080x1920) with Chrome and cwebp.
 
 Markup in every text field: {a|text} colors text with role a; `text` marks learning-language text
 inside Persian (wrapped in <bdi>). Roles (same meaning on every poster):
@@ -358,7 +358,7 @@ def render(poster, scratch, destination, lang):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*", help="poster IDs (default: all)")
-    parser.add_argument("--lang", choices=("fr", "en", "de", "es", "it"), default="fr", help="poster language (default: fr)")
+    parser.add_argument("--lang", choices=("fr", "en", "de", "es", "it", "ru"), default="fr", help="poster language (default: fr)")
     parser.add_argument("--check", action="store_true", help="validate data without rendering")
     parser.add_argument("--png-dir", help="also keep PNGs here (for review)")
     args = parser.parse_args()

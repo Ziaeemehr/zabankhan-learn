@@ -1,0 +1,873 @@
+{
+ "version": 1,
+ "exercises": {
+  "vid-v-infinitive-i-otritsanii": [
+   {
+    "id": "vid-v-infinitive-i-otritsanii.e1",
+    "type": "choice",
+    "prompt": "Преподаватель вошёл, и мы начали ___ диалог.",
+    "options": [
+     "читать",
+     "прочитать",
+     "прочитаем"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `начать` مصدر ناقص می‌آید."
+   },
+   {
+    "id": "vid-v-infinitive-i-otritsanii.e2",
+    "type": "choice",
+    "prompt": "Я уже всё знаю, не надо мне это ___.",
+    "options": [
+     "объяснить",
+     "объясню",
+     "объяснять"
+    ],
+    "answer": 2,
+    "explanationFa": "بعد از `не надо` مصدر ناقص به کار می‌رود."
+   },
+   {
+    "id": "vid-v-infinitive-i-otritsanii.e3",
+    "type": "choice",
+    "prompt": "Замок заклинило: как мы ни старались, дверь было нельзя ___.",
+    "options": [
+     "открывать",
+     "открыть",
+     "открою"
+    ],
+    "answer": 1,
+    "explanationFa": "در اینجا `нельзя` یعنی امکانش نیست، پس مصدر کامل می‌آید."
+   },
+   {
+    "id": "vid-v-infinitive-i-otritsanii.e4",
+    "type": "choice",
+    "prompt": "Ребёнок спит, в комнате нельзя ___.",
+    "options": [
+     "пошумит",
+     "шуметь",
+     "шумит"
+    ],
+    "answer": 1,
+    "explanationFa": "منع یک رفتار با `нельзя` و مصدر ناقص بیان می‌شود."
+   },
+   {
+    "id": "vid-v-infinitive-i-otritsanii.e5",
+    "type": "choice",
+    "prompt": "Поезд ушёл рано, и я не успел ___ с другом.",
+    "options": [
+     "попрощаться",
+     "прощаться",
+     "попрощаюсь"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `успеть` مصدر کامل می‌آید."
+   }
+  ],
+  "vid-v-imperative": [
+   {
+    "id": "vid-v-imperative.e1",
+    "type": "choice",
+    "prompt": "Гости пришли. Хозяйка говорит: «___, пожалуйста, к столу!»",
+    "options": [
+     "Сели",
+     "Садиться",
+     "Садитесь"
+    ],
+    "answer": 2,
+    "explanationFa": "در تعارف به مهمان، امر ناقص `Садитесь` به کار می‌رود."
+   },
+   {
+    "id": "vid-v-imperative.e2",
+    "type": "choice",
+    "prompt": "В музее: «Пожалуйста, не ___ картины руками!»",
+    "options": [
+     "троньте",
+     "трогать будете",
+     "трогайте"
+    ],
+    "answer": 2,
+    "explanationFa": "نهیِ کار عمدی با `не` و امر ناقص ساخته می‌شود."
+   },
+   {
+    "id": "vid-v-imperative.e3",
+    "type": "choice",
+    "prompt": "На улице скользко. Смотри не ___!",
+    "options": [
+     "упасть",
+     "упади",
+     "упадёшь"
+    ],
+    "answer": 1,
+    "explanationFa": "هشدار دربارهٔ اتفاق ناخواسته با امر کامل می‌آید."
+   },
+   {
+    "id": "vid-v-imperative.e4",
+    "type": "choice",
+    "prompt": "___, пожалуйста, это письмо сегодня до вечера.",
+    "options": [
+     "Отправьте",
+     "Отправить",
+     "Отправили"
+    ],
+    "answer": 0,
+    "explanationFa": "درخواست یک کار مشخص با مهلت، امر کامل می‌خواهد."
+   },
+   {
+    "id": "vid-v-imperative.e5",
+    "type": "choice",
+    "prompt": "Каждый день перед сном ___ окно.",
+    "options": [
+     "открывайте",
+     "откройте",
+     "открыли"
+    ],
+    "answer": 0,
+    "explanationFa": "`Каждый день` تکرار را نشان می‌دهد و امر ناقص لازم است."
+   }
+  ],
+  "pristavki-v-vy-pod-ot-do": [
+   {
+    "id": "pristavki-v-vy-pod-ot-do.e1",
+    "type": "choice",
+    "prompt": "Дверь открылась, и в кабинет ___ директор.",
+    "options": [
+     "отошёл",
+     "дошёл",
+     "вошёл"
+    ],
+    "answer": 2,
+    "explanationFa": "حرکت به درون با `в` و پیشوند `в-` بیان می‌شود."
+   },
+   {
+    "id": "pristavki-v-vy-pod-ot-do.e2",
+    "type": "choice",
+    "prompt": "Мы ___ из автобуса на площади.",
+    "options": [
+     "вошли",
+     "вышли",
+     "дошли"
+    ],
+    "answer": 1,
+    "explanationFa": "پیاده شدن یعنی بیرون آمدن، پس `вышли из` درست است."
+   },
+   {
+    "id": "pristavki-v-vy-pod-ot-do.e3",
+    "type": "choice",
+    "prompt": "Девочка ___ к окну и посмотрела во двор.",
+    "options": [
+     "вошла",
+     "подошла",
+     "дошла"
+    ],
+    "answer": 1,
+    "explanationFa": "نزدیک شدن با `подойти к` بیان می‌شود."
+   },
+   {
+    "id": "pristavki-v-vy-pod-ot-do.e4",
+    "type": "choice",
+    "prompt": "Машина ___ от дома и скрылась за углом.",
+    "options": [
+     "отъехала",
+     "подъехала",
+     "въехала"
+    ],
+    "answer": 0,
+    "explanationFa": "دور شدن خودرو با `отъехать от` بیان می‌شود."
+   },
+   {
+    "id": "pristavki-v-vy-pod-ot-do.e5",
+    "type": "choice",
+    "prompt": "Пешком мы ___ до парка за полчаса.",
+    "options": [
+     "вошли",
+     "отошли",
+     "дошли"
+    ],
+    "answer": 2,
+    "explanationFa": "رسیدن تا یک نقطه با `дойти до` می‌آید."
+   }
+  ],
+  "pristavki-za-pere-pro-ob-s-raz": [
+   {
+    "id": "pristavki-za-pere-pro-ob-s-raz.e1",
+    "type": "choice",
+    "prompt": "Если будешь рядом, ___ к нам на чай.",
+    "options": [
+     "уходи",
+     "обходи",
+     "заходи"
+    ],
+    "answer": 2,
+    "explanationFa": "سر زدن کوتاه به کسی با `зайти к` بیان می‌شود."
+   },
+   {
+    "id": "pristavki-za-pere-pro-ob-s-raz.e2",
+    "type": "choice",
+    "prompt": "Здесь можно ___ через дорогу.",
+    "options": [
+     "зайти",
+     "перейти",
+     "обойти"
+    ],
+    "answer": 1,
+    "explanationFa": "رفتن به آن سوی خیابان `перейти через` است."
+   },
+   {
+    "id": "pristavki-za-pere-pro-ob-s-raz.e3",
+    "type": "choice",
+    "prompt": "Я задумался и ___ мимо своего дома.",
+    "options": [
+     "прошёл",
+     "зашёл",
+     "перешёл"
+    ],
+    "answer": 0,
+    "explanationFa": "گذشتن از کنار چیزی با `пройти мимо` می‌آید."
+   },
+   {
+    "id": "pristavki-za-pere-pro-ob-s-raz.e4",
+    "type": "choice",
+    "prompt": "Туристы ___ всё озеро кругом и вернулись в лагерь.",
+    "options": [
+     "обошли",
+     "зашли",
+     "разошлись"
+    ],
+    "answer": 0,
+    "explanationFa": "دور زدن دریاچه با `обойти` بیان می‌شود."
+   },
+   {
+    "id": "pristavki-za-pere-pro-ob-s-raz.e5",
+    "type": "choice",
+    "prompt": "Гости поужинали и ___ в разные стороны.",
+    "options": [
+     "сошлись",
+     "разошли",
+     "разошлись"
+    ],
+    "answer": 2,
+    "explanationFa": "رفتن هرکس به سویی `разойтись` است."
+   }
+  ],
+  "perenosnoe-znachenie-dvizheniya": [
+   {
+    "id": "perenosnoe-znachenie-dvizheniya.e1",
+    "type": "choice",
+    "prompt": "Возьми зонт: на улице ___ дождь.",
+    "options": [
+     "ходит",
+     "идёт",
+     "едет"
+    ],
+    "answer": 1,
+    "explanationFa": "بارش با عبارت `идёт дождь` بیان می‌شود."
+   },
+   {
+    "id": "perenosnoe-znachenie-dvizheniya.e2",
+    "type": "choice",
+    "prompt": "Новая причёска тебе очень ___.",
+    "options": [
+     "ходит",
+     "идёт",
+     "ведёт"
+    ],
+    "answer": 1,
+    "explanationFa": "`идёт кому` یعنی به کسی می‌آید."
+   },
+   {
+    "id": "perenosnoe-znachenie-dvizheniya.e3",
+    "type": "choice",
+    "prompt": "Как быстро ___ время!",
+    "options": [
+     "летит",
+     "ездит",
+     "водит"
+    ],
+    "answer": 0,
+    "explanationFa": "برای گذشتن سریع زمان می‌گوییم `летит время`."
+   },
+   {
+    "id": "perenosnoe-znachenie-dvizheniya.e4",
+    "type": "choice",
+    "prompt": "Мальчик плохо ___ себя на уроке.",
+    "options": [
+     "водил",
+     "нёс",
+     "вёл"
+    ],
+    "answer": 2,
+    "explanationFa": "رفتار کردن `вести себя` است."
+   },
+   {
+    "id": "perenosnoe-znachenie-dvizheniya.e5",
+    "type": "choice",
+    "prompt": "Речь ___ о новом проекте.",
+    "options": [
+     "ходит",
+     "едет",
+     "идёт"
+    ],
+    "answer": 2,
+    "explanationFa": "عبارت ثابت `речь идёт о` است."
+   }
+  ],
+  "soslagatelnoe-naklonenie": [
+   {
+    "id": "soslagatelnoe-naklonenie.e1",
+    "type": "choice",
+    "prompt": "Анна сказала: «Я ___ бы поехать с вами».",
+    "options": [
+     "хочу",
+     "хотела",
+     "захочу"
+    ],
+    "answer": 1,
+    "explanationFa": "با `бы` صورت گذشته می‌آید و برای فاعل مؤنث `хотела` است."
+   },
+   {
+    "id": "soslagatelnoe-naklonenie.e2",
+    "type": "choice",
+    "prompt": "Вы не ___ бы мне помочь?",
+    "options": [
+     "могли",
+     "можете",
+     "сможете"
+    ],
+    "answer": 0,
+    "explanationFa": "درخواست مؤدبانه با `не могли бы` ساخته می‌شود."
+   },
+   {
+    "id": "soslagatelnoe-naklonenie.e3",
+    "type": "choice",
+    "prompt": "Я хочу, чтобы дети ___ пораньше.",
+    "options": [
+     "легли",
+     "лягут",
+     "ложатся"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `чтобы` فعل در صورت گذشته است."
+   },
+   {
+    "id": "soslagatelnoe-naklonenie.e4",
+    "type": "choice",
+    "prompt": "Без твоей помощи мы бы не ___.",
+    "options": [
+     "справимся",
+     "справляемся",
+     "справились"
+    ],
+    "answer": 2,
+    "explanationFa": "ذرهٔ `бы` با صورت گذشته همراه می‌شود."
+   },
+   {
+    "id": "soslagatelnoe-naklonenie.e5",
+    "type": "choice",
+    "prompt": "Сегодня холодно. Ты ___ бы шарф!",
+    "options": [
+     "наденешь",
+     "надел",
+     "надевай"
+    ],
+    "answer": 1,
+    "explanationFa": "پیشنهاد نرم با صورت گذشته و `бы` بیان می‌شود."
+   }
+  ],
+  "realnoe-i-nerealnoe-uslovie": [
+   {
+    "id": "realnoe-i-nerealnoe-uslovie.e1",
+    "type": "choice",
+    "prompt": "Если завтра ___ тепло, мы поедем на озеро.",
+    "options": [
+     "было бы",
+     "будет",
+     "был"
+    ],
+    "answer": 1,
+    "explanationFa": "شرط ممکن در آینده، فعل آینده می‌خواهد."
+   },
+   {
+    "id": "realnoe-i-nerealnoe-uslovie.e2",
+    "type": "choice",
+    "prompt": "Если бы он учил слова, он ___ лучше.",
+    "options": [
+     "говорил бы",
+     "будет говорить",
+     "говорит"
+    ],
+    "answer": 0,
+    "explanationFa": "نتیجهٔ شرط فرضی با صورت گذشته و `бы` است."
+   },
+   {
+    "id": "realnoe-i-nerealnoe-uslovie.e3",
+    "type": "choice",
+    "prompt": "Если бы вчера не было пробок, мы ___ вовремя.",
+    "options": [
+     "приедем",
+     "приезжаем",
+     "приехали бы"
+    ],
+    "answer": 2,
+    "explanationFa": "شرط خلاف واقع در گذشته به `бы` نیاز دارد."
+   },
+   {
+    "id": "realnoe-i-nerealnoe-uslovie.e4",
+    "type": "choice",
+    "prompt": "Если я ___ эту книгу, я дам тебе почитать.",
+    "options": [
+     "нашёл бы",
+     "находил",
+     "найду"
+    ],
+    "answer": 2,
+    "explanationFa": "نتیجه آینده است و شرط هم ممکن، پس `найду` درست است."
+   },
+   {
+    "id": "realnoe-i-nerealnoe-uslovie.e5",
+    "type": "choice",
+    "prompt": "___ бы я жил у моря, я бы плавал каждый день.",
+    "options": [
+     "Что",
+     "Если",
+     "Потому что"
+    ],
+    "answer": 1,
+    "explanationFa": "جملهٔ شرط فرضی با `если бы` آغاز می‌شود."
+   }
+  ],
+  "deystvitelnye-prichastiya": [
+   {
+    "id": "deystvitelnye-prichastiya.e1",
+    "type": "choice",
+    "prompt": "Девочка, ___ у окна, — моя сестра.",
+    "options": [
+     "сидящая",
+     "сидящую",
+     "сидящей"
+    ],
+    "answer": 0,
+    "explanationFa": "اسم `девочка` نهادی و مؤنث است."
+   },
+   {
+    "id": "deystvitelnye-prichastiya.e2",
+    "type": "choice",
+    "prompt": "Я разговаривал с человеком, ___ в Японии.",
+    "options": [
+     "жившим",
+     "живший",
+     "жившего"
+    ],
+    "answer": 0,
+    "explanationFa": "بعد از `с человеком` حالت ابزاری لازم است."
+   },
+   {
+    "id": "deystvitelnye-prichastiya.e3",
+    "type": "choice",
+    "prompt": "Помогите женщине, ___ ключи.",
+    "options": [
+     "потерявшая",
+     "потерявшую",
+     "потерявшей"
+    ],
+    "answer": 2,
+    "explanationFa": "`женщине` برایی است، پس `потерявшей` درست است."
+   },
+   {
+    "id": "deystvitelnye-prichastiya.e4",
+    "type": "choice",
+    "prompt": "Студенты, ___ сейчас экзамен, очень волнуются.",
+    "options": [
+     "сдающих",
+     "сдающие",
+     "сдающим"
+    ],
+    "answer": 1,
+    "explanationFa": "`Студенты` فاعل است و صفت فعلیِ حالِ نهادی جمع می‌خواهد."
+   },
+   {
+    "id": "deystvitelnye-prichastiya.e5",
+    "type": "choice",
+    "prompt": "Мы нашли хозяина собаки, ___ в нашем дворе.",
+    "options": [
+     "бегавшая",
+     "бегавшей",
+     "бегавшую"
+    ],
+    "answer": 1,
+    "explanationFa": "سگ در حالت اضافی است و سگ است که می‌دوید."
+   }
+  ],
+  "stradatelnye-prichastiya": [
+   {
+    "id": "stradatelnye-prichastiya.e1",
+    "type": "choice",
+    "prompt": "Это роман, ___ известным писателем.",
+    "options": [
+     "написанный",
+     "написавший",
+     "писавшим"
+    ],
+    "answer": 0,
+    "explanationFa": "رمان خودش نمی‌نویسد، پس صورت مجهول لازم است."
+   },
+   {
+    "id": "stradatelnye-prichastiya.e2",
+    "type": "choice",
+    "prompt": "Мы читали письмо, ___ из Москвы.",
+    "options": [
+     "приславшее",
+     "присланным",
+     "присланное"
+    ],
+    "answer": 2,
+    "explanationFa": "`письмо` رایی و خنثی است و نامه فرستاده شده است."
+   },
+   {
+    "id": "stradatelnye-prichastiya.e3",
+    "type": "choice",
+    "prompt": "Я доволен подарком, ___ сестрой.",
+    "options": [
+     "выбранный",
+     "выбравшим",
+     "выбранным"
+    ],
+    "answer": 2,
+    "explanationFa": "`подарком` ابزاری است و صفت فعلی هم باید ابزاری باشد."
+   },
+   {
+    "id": "stradatelnye-prichastiya.e4",
+    "type": "choice",
+    "prompt": "Вопросы, ___ студентами, записаны на доске.",
+    "options": [
+     "задающие",
+     "задаваемые",
+     "задаваемых"
+    ],
+    "answer": 1,
+    "explanationFa": "پرسش‌ها پرسیده می‌شوند و اسم نهادی جمع است."
+   },
+   {
+    "id": "stradatelnye-prichastiya.e5",
+    "type": "choice",
+    "prompt": "Картина была подарена городу ___.",
+    "options": [
+     "художником",
+     "художнику",
+     "художника"
+    ],
+    "answer": 0,
+    "explanationFa": "انجام‌دهنده در ساخت مجهول ابزاری است."
+   }
+  ],
+  "kratkie-stradatelnye-prichastiya": [
+   {
+    "id": "kratkie-stradatelnye-prichastiya.e1",
+    "type": "choice",
+    "prompt": "Все билеты уже ___.",
+    "options": [
+     "проданы",
+     "проданные",
+     "продано"
+    ],
+    "answer": 0,
+    "explanationFa": "`билеты` جمع است و صورت کوتاه `проданы` لازم است."
+   },
+   {
+    "id": "kratkie-stradatelnye-prichastiya.e2",
+    "type": "choice",
+    "prompt": "Эта книга ___ сто лет назад.",
+    "options": [
+     "был написан",
+     "была написанная",
+     "была написана"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل مؤنث است و خبر صورت کوتاه می‌خواهد."
+   },
+   {
+    "id": "kratkie-stradatelnye-prichastiya.e3",
+    "type": "choice",
+    "prompt": "Окно ___ настежь.",
+    "options": [
+     "открыт",
+     "открыто",
+     "открытое"
+    ],
+    "answer": 1,
+    "explanationFa": "`окно` خنثی است."
+   },
+   {
+    "id": "kratkie-stradatelnye-prichastiya.e4",
+    "type": "choice",
+    "prompt": "Новый парк ___ в следующем году.",
+    "options": [
+     "был открыт",
+     "будет открыт",
+     "будет открытый"
+    ],
+    "answer": 1,
+    "explanationFa": "آینده با `будет` و صورت کوتاه ساخته می‌شود."
+   },
+   {
+    "id": "kratkie-stradatelnye-prichastiya.e5",
+    "type": "choice",
+    "prompt": "Стол уже ___, прошу всех!",
+    "options": [
+     "накрыт",
+     "накрытый",
+     "накрыта"
+    ],
+    "answer": 0,
+    "explanationFa": "`стол` مذکر است و خبر صورت کوتاه می‌خواهد."
+   }
+  ],
+  "passiv": [
+   {
+    "id": "passiv.e1",
+    "type": "choice",
+    "prompt": "Прямо сейчас этот мост ещё ___ рабочими, поэтому проезд закрыт.",
+    "options": [
+     "отремонтирован",
+     "ремонтируют",
+     "ремонтируется"
+    ],
+    "answer": 2,
+    "explanationFa": "روندِ در حال انجام با فعل ناقص و `-ся` بیان می‌شود."
+   },
+   {
+    "id": "passiv.e2",
+    "type": "choice",
+    "prompt": "Вчера доклад уже ___ и сдан.",
+    "options": [
+     "писался",
+     "написали",
+     "был написан"
+    ],
+    "answer": 2,
+    "explanationFa": "نتیجهٔ کامل‌شده با صورت کوتاه بیان می‌شود."
+   },
+   {
+    "id": "passiv.e3",
+    "type": "choice",
+    "prompt": "Музей был открыт ___.",
+    "options": [
+     "мэру",
+     "мэром",
+     "мэр"
+    ],
+    "answer": 1,
+    "explanationFa": "انجام‌دهنده در حالت ابزاری است."
+   },
+   {
+    "id": "passiv.e4",
+    "type": "choice",
+    "prompt": "В этом киоске ___ журналы.",
+    "options": [
+     "продаются",
+     "продаётся",
+     "проданный"
+    ],
+    "answer": 0,
+    "explanationFa": "`журналы` جمع است."
+   },
+   {
+    "id": "passiv.e5",
+    "type": "choice",
+    "prompt": "Активный вариант фразы «Стихи читаются детьми»: дети ___ стихи.",
+    "options": [
+     "читают",
+     "читаются",
+     "читали бы"
+    ],
+    "answer": 0,
+    "explanationFa": "در معلوم، کنندهٔ کار نهاد و فعل بدون `-ся` است."
+   }
+  ],
+  "deeprichastiya": [
+   {
+    "id": "deeprichastiya.e1",
+    "type": "choice",
+    "prompt": "___ телефон, он побежал на улицу.",
+    "options": [
+     "Схватил",
+     "Схвативший",
+     "Схватив"
+    ],
+    "answer": 2,
+    "explanationFa": "کاری که پیش از دویدن تمام شده، قید فعلی کامل می‌خواهد."
+   },
+   {
+    "id": "deeprichastiya.e2",
+    "type": "choice",
+    "prompt": "Мама готовила ужин, ___ радио.",
+    "options": [
+     "послушав",
+     "слушая",
+     "слушающая"
+    ],
+    "answer": 1,
+    "explanationFa": "دو کار همزمان‌اند، پس قید فعلی ناقص لازم است."
+   },
+   {
+    "id": "deeprichastiya.e3",
+    "type": "choice",
+    "prompt": "___ в город, мы сразу нашли гостиницу.",
+    "options": [
+     "Приезжая бы",
+     "Приехав",
+     "Приехавшие"
+    ],
+    "answer": 1,
+    "explanationFa": "رسیدن پیش از پیدا کردن هتل بوده است."
+   },
+   {
+    "id": "deeprichastiya.e4",
+    "type": "choice",
+    "prompt": "Дети смеялись, ___ в снежки.",
+    "options": [
+     "играя",
+     "играют",
+     "играющие"
+    ],
+    "answer": 0,
+    "explanationFa": "بازی و خنده همزمان‌اند."
+   },
+   {
+    "id": "deeprichastiya.e5",
+    "type": "choice",
+    "prompt": "___ из дома, я забыл взять ключи.",
+    "options": [
+     "Уйдя бы",
+     "Ушедший",
+     "Уходя"
+    ],
+    "answer": 2,
+    "explanationFa": "فاعل هر دو کار «من» است و هنگام رفتن کلیدها جا ماندند."
+   }
+  ],
+  "to-nibud-koe": [
+   {
+    "id": "to-nibud-koe.e1",
+    "type": "choice",
+    "prompt": "Слышишь? ___ поёт во дворе.",
+    "options": [
+     "Кто-нибудь",
+     "Кое-кого",
+     "Кто-то"
+    ],
+    "answer": 2,
+    "explanationFa": "آواز واقعاً شنیده می‌شود و خواننده ناشناس است."
+   },
+   {
+    "id": "to-nibud-koe.e2",
+    "type": "choice",
+    "prompt": "Я хочу пить. Дай мне ___ холодное, всё равно что.",
+    "options": [
+     "что-то",
+     "что-нибудь",
+     "кое-что"
+    ],
+    "answer": 1,
+    "explanationFa": "عبارت `всё равно что` انتخاب آزاد را نشان می‌دهد."
+   },
+   {
+    "id": "to-nibud-koe.e3",
+    "type": "choice",
+    "prompt": "У меня есть для тебя сюрприз: я купил ___, но пока не скажу что.",
+    "options": [
+     "кое-что",
+     "что-нибудь",
+     "кто-то"
+    ],
+    "answer": 0,
+    "explanationFa": "گوینده می‌داند چه خریده ولی نمی‌گوید."
+   },
+   {
+    "id": "to-nibud-koe.e4",
+    "type": "choice",
+    "prompt": "Ты ___ был в Петербурге? Хоть раз?",
+    "options": [
+     "когда-нибудь",
+     "когда-то",
+     "кое-когда"
+    ],
+    "answer": 0,
+    "explanationFa": "پرسش دربارهٔ هر زمانی است."
+   },
+   {
+    "id": "to-nibud-koe.e5",
+    "type": "choice",
+    "prompt": "Мне надо поговорить ___ из соседей, ты его не знаешь.",
+    "options": [
+     "с кое-кем",
+     "кое кем с",
+     "кое с кем"
+    ],
+    "answer": 2,
+    "explanationFa": "با حرف اضافه، `кое` از ضمیر جدا می‌شود."
+   }
+  ],
+  "nikto-i-nekogo": [
+   {
+    "id": "nikto-i-nekogo.e1",
+    "type": "choice",
+    "prompt": "В классе ___ не говорит по-испански.",
+    "options": [
+     "некто",
+     "никто",
+     "некого"
+    ],
+    "answer": 1,
+    "explanationFa": "فعل صرف‌شده و منفی است، پس `никто` لازم است."
+   },
+   {
+    "id": "nikto-i-nekogo.e2",
+    "type": "choice",
+    "prompt": "Холодильник пуст, и мне ___ есть.",
+    "options": [
+     "ничего",
+     "нечего",
+     "никто"
+    ],
+    "answer": 1,
+    "explanationFa": "ساخت با مصدر به معنای نبودنِ چیز است."
+   },
+   {
+    "id": "nikto-i-nekogo.e3",
+    "type": "choice",
+    "prompt": "Он ___ не рассказывал об этом.",
+    "options": [
+     "никому",
+     "некому",
+     "никого"
+    ],
+    "answer": 0,
+    "explanationFa": "`рассказывать` گیرنده را در حالت برایی می‌خواهد."
+   },
+   {
+    "id": "nikto-i-nekogo.e4",
+    "type": "choice",
+    "prompt": "Я живу один, мне ___ посоветоваться.",
+    "options": [
+     "ни с кем",
+     "с никем",
+     "не с кем"
+    ],
+    "answer": 2,
+    "explanationFa": "با مصدر، `не с кем` به کار می‌رود."
+   },
+   {
+    "id": "nikto-i-nekogo.e5",
+    "type": "choice",
+    "prompt": "Сегодня мы ___ не ходили.",
+    "options": [
+     "некуда",
+     "никого",
+     "никуда"
+    ],
+    "answer": 2,
+    "explanationFa": "حرکت به مقصد است و فعل صرف‌شده منفی است."
+   }
+  ]
+ }
+}
