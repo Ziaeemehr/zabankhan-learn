@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Write and review lesson drafts with Codex, one unit at a time. Usage: author_lessons.py LANG LEVEL [UNIT_NUMBER ...]
 
-Per unit: author, then two review rounds in fresh contexts (each records its findings and fixes them).
+Per unit: author, then a review in a fresh context that records its findings and fixes them. The second review is done by Claude
+Haiku outside this script (the owner's choice, 2026-12-26): its task is written to .logs/<unit>.r2.task.md.
 Resumable: finished steps are skipped. Run one process per language, at most four together.
 """
 import json
@@ -123,8 +124,13 @@ Finish with: python3 tools/check_lessons.py {lang} {level} {plan['order']}  and 
 {rules(lang, level)}
 Then write {report.relative_to(ROOT)}: {{"unit": "{uid}", "round": {n}, "findings": [{{"id": "lesson, turn or question id", "severity": "blocker|major|minor", "problem": "English", "fix": "English", "open": false}}]}}. "open" is true for a doubt you could not settle. Change only these two files. No git.
 Finish with: python3 tools/check_lessons.py {lang} {level} {plan['order']}"""))
+        logs.mkdir(exist_ok=True)
         for step, prompt in steps:
-            model = "gpt-6-luna" if step == "r2" else "gpt-6.2-sol"  # the owner's choice, all at low effort
+            if step == "r2":
+                (logs / f"{uid}.r2.task.md").write_text(prompt + "\n", encoding="utf-8")
+                print(uid, "waits for review 2", flush=True)
+                continue
+            model = "gpt-6.2-sol"  # the owner's choice, at low effort
             code = codex(prompt, logs / f"{uid}.{step}.log", model)
             errors = check(path, plan, people)
             if errors:
