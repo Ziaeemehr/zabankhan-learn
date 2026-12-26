@@ -1,0 +1,4770 @@
+[
+ {
+  "id": "alfabeto-y-pronunciacion",
+  "level": "A1",
+  "titleEs": "El alfabeto y la pronunciación",
+  "titleFa": "حرف‌ها و صداها",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "c + a, o, u",
+     "f": "copa",
+     "r": "a"
+    },
+    {
+     "p": "c + e, i",
+     "f": "cena",
+     "r": "b"
+    },
+    {
+     "p": "qu + e, i",
+     "f": "quince",
+     "r": "a"
+    },
+    {
+     "p": "gu + e, i",
+     "f": "guerra",
+     "r": "a"
+    },
+    {
+     "p": "gü + e, i",
+     "f": "vergüenza",
+     "r": "c"
+    },
+    {
+     "p": "h",
+     "f": "hola",
+     "r": "n"
+    }
+   ]
+  },
+  "formula": "{a|que, qui, gue, gui} → u muda",
+  "examples": [
+   {
+    "es": "El autobús {a|qu}ince es amarillo.",
+    "fa": "اتوبوس شمارهٔ پانزده زرد است."
+   },
+   {
+    "es": "La ci{c|güe}ña es blanca.",
+    "fa": "لک‌لک سفید است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در `güe` و `güi`، حرف `u` هم تلفظ می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "acento-y-tilde",
+  "level": "A1",
+  "titleEs": "El acento prosódico y las reglas de la tilde",
+  "titleFa": "علامت تکیه",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Dónde va el acento?",
+   "branches": [
+    {
+     "cond": "هجای آخر",
+     "ans": "café",
+     "r": "a"
+    },
+    {
+     "cond": "یکی‌مانده‌به‌آخر",
+     "ans": "lápiz",
+     "r": "b"
+    },
+    {
+     "cond": "سوم از آخر",
+     "ans": "música",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "ca-{a|fé} · {b|lá}-piz · {c|mú}-si-ca",
+  "examples": [
+   {
+    "es": "Hay un so{a|fá} en el salón.",
+    "fa": "در پذیرایی یک مبل هست."
+   },
+   {
+    "es": "El {b|mó}vil está aquí.",
+    "fa": "گوشی اینجاست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "واژه‌ای که تکیه‌اش روی سومین هجا از آخر باشد، همیشه علامت تکیه می‌گیرد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "numeros",
+  "level": "A1",
+  "titleEs": "Los números cardinales",
+  "titleFa": "عددهای اصلی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "16",
+     "f": "dieciséis",
+     "r": "a"
+    },
+    {
+     "p": "23",
+     "f": "veintitrés",
+     "r": "a"
+    },
+    {
+     "p": "34",
+     "f": "treinta y cuatro",
+     "r": "b"
+    },
+    {
+     "p": "100",
+     "f": "cien",
+     "r": "a"
+    },
+    {
+     "p": "108",
+     "f": "ciento ocho",
+     "r": "b"
+    },
+    {
+     "p": "1000",
+     "f": "mil",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "treinta + {b|y} + cuatro",
+  "examples": [
+   {
+    "es": "Necesito {a|veintitrés} platos.",
+    "fa": "بیست‌وسه بشقاب لازم دارم."
+   },
+   {
+    "es": "El hotel tiene {b|ciento ocho} camas.",
+    "fa": "هتل صد و هشت تخت دارد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیش از اسم، «یک» معمولاً به‌شکل `un` یا `una` می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "hora-y-fecha",
+  "level": "A1",
+  "titleEs": "La hora y la fecha",
+  "titleFa": "ساعت و تاریخ",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "La hora",
+     "fa": "ساعت چند است؟",
+     "r": "a",
+     "ex": "Es la una. / Son las dos."
+    },
+    {
+     "head": "La fecha",
+     "fa": "امروز چندم است؟",
+     "r": "b",
+     "ex": "Hoy es cinco de abril."
+    }
+   ]
+  },
+  "formula": "{a|la una} · {a|las dos} · {b|día + de + mes}",
+  "examples": [
+   {
+    "es": "El tren sale {a|a las siete y cuarto}.",
+    "fa": "قطار ساعت هفت و ربع حرکت می‌کند."
+   },
+   {
+    "es": "La fiesta es {b|el tres de junio}.",
+    "fa": "جشن سوم ژوئن است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای ساعت شروع، `a la una` یا `a las dos` بگویید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronombres-de-sujeto",
+  "level": "A1",
+  "titleEs": "Los pronombres de sujeto y su omisión",
+  "titleFa": "ضمیرهای فاعلی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "1.ª singular",
+     "f": "yo",
+     "r": "a"
+    },
+    {
+     "p": "2.ª singular",
+     "f": "tú",
+     "r": "b"
+    },
+    {
+     "p": "3.ª singular",
+     "f": "él / ella",
+     "r": "c"
+    },
+    {
+     "p": "1.ª plural",
+     "f": "nosotros/as",
+     "r": "a"
+    },
+    {
+     "p": "2.ª plural",
+     "f": "vosotros/as",
+     "r": "b"
+    },
+    {
+     "p": "3.ª plural",
+     "f": "ellos/as",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|(Yo)} trabajo aquí.",
+  "examples": [
+   {
+    "es": "{a|Estudiamos} en casa.",
+    "fa": "در خانه درس می‌خوانیم."
+   },
+   {
+    "es": "{a|Yo} leo y {c|él} escribe.",
+    "fa": "من می‌خوانم و او می‌نویسد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وقتی شخص از فعل معلوم است، معمولاً ضمیر را نمی‌گوییم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "vosotros-y-ustedes",
+  "level": "A1",
+  "titleEs": "Las formas de tratamiento tú, usted, vosotros y ustedes",
+  "titleFa": "شیوهٔ خطاب",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Confianza · singular",
+     "f": "tú hablas",
+     "r": "a"
+    },
+    {
+     "p": "Respeto · singular",
+     "f": "usted habla",
+     "r": "b"
+    },
+    {
+     "p": "Confianza · plural",
+     "f": "vosotros habláis",
+     "r": "a"
+    },
+    {
+     "p": "Respeto · plural",
+     "f": "ustedes hablan",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|tú hablas} · {b|usted habla}",
+  "examples": [
+   {
+    "es": "Marta, ¿{a|vienes} en bici?",
+    "fa": "مارتا، با دوچرخه می‌آیی؟"
+   },
+   {
+    "es": "Señor Díaz, ¿{b|habla usted} inglés?",
+    "fa": "آقای دیاس، انگلیسی صحبت می‌کنید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "این الگو در بیشترِ اسپانیا رایج است. در الگوی معیار، فعل با `usted` مثل `él` و با `ustedes` مثل `ellos` صرف می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbo-ser",
+  "level": "A1",
+  "titleEs": "El verbo ser",
+  "titleFa": "بودن برای معرفی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "ser",
+   "cells": [
+    {
+     "p": "yo",
+     "f": "soy",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "eres",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "es",
+     "r": "a"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "somos",
+     "r": "a"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "sois",
+     "r": "a"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "son",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "{a|ser de} + lugar / material / persona",
+  "examples": [
+   {
+    "es": "Mis abuelos {a|son de} Burgos.",
+    "fa": "پدربزرگ و مادربزرگم اهل بورگوس هستند."
+   },
+   {
+    "es": "El reloj {a|es de} Julia.",
+    "fa": "ساعت مال خولیاست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای گفتن شغل به‌صورت ساده، معمولاً حرف تعریف نمی‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbo-estar",
+  "level": "A1",
+  "titleEs": "El verbo estar",
+  "titleFa": "بودن برای مکان و حالت",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "estar",
+   "cells": [
+    {
+     "p": "yo",
+     "f": "estoy",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "estás",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "está",
+     "r": "a"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "estamos",
+     "r": "a"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "estáis",
+     "r": "a"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "están",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "{a|estar} + lugar / estado",
+  "examples": [
+   {
+    "es": "La sopa {a|está} caliente.",
+    "fa": "سوپ داغ است."
+   },
+   {
+    "es": "Mis llaves {a|están} en el bolso.",
+    "fa": "کلیدهایم در کیف‌اند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای مکان یک شهر هم از `estar` استفاده می‌کنیم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ser-y-estar",
+  "level": "A1",
+  "titleEs": "Los usos básicos de ser y estar",
+  "titleFa": "کدام فعل «بودن»؟",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "ser",
+     "fa": "هویت، خاستگاه و ویژگی",
+     "r": "a",
+     "ex": "Es de Cádiz."
+    },
+    {
+     "head": "estar",
+     "fa": "مکان و حالت",
+     "r": "b",
+     "ex": "Está en Cádiz."
+    }
+   ]
+  },
+  "formula": "{a|ser de} un lugar · {b|estar en} un lugar",
+  "examples": [
+   {
+    "es": "El despacho {b|está en} la segunda planta.",
+    "fa": "دفتر در طبقهٔ دوم است."
+   },
+   {
+    "es": "La charla {a|es en} la biblioteca.",
+    "fa": "سخنرانی در کتابخانه برگزار می‌شود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای محل برگزاری یک رویداد، معمولاً `ser` می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "genero-del-sustantivo",
+  "level": "A1",
+  "titleEs": "El género del sustantivo",
+  "titleFa": "جنس دستوری اسم",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "el",
+     "fa": "مذکر",
+     "r": "a",
+     "ex": "libro · coche · mapa"
+    },
+    {
+     "head": "la",
+     "fa": "مؤنث",
+     "r": "b",
+     "ex": "mesa · noche · mano"
+    }
+   ]
+  },
+  "formula": "{a|el mapa} · {b|la mano}",
+  "examples": [
+   {
+    "es": "{a|El día} es corto.",
+    "fa": "روز کوتاه است."
+   },
+   {
+    "es": "{b|La estación} está lejos.",
+    "fa": "ایستگاه دور است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "هر اسم را با حرف تعریفش یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "plural-del-sustantivo",
+  "level": "A1",
+  "titleEs": "El plural del sustantivo",
+  "titleFa": "جمع اسم‌ها",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Cómo termina el singular?",
+   "branches": [
+    {
+     "cond": "بیشترِ واکه‌ها",
+     "ans": "+ s",
+     "r": "a"
+    },
+    {
+     "cond": "همخوان‌های `l, r, n, d, j`",
+     "ans": "+ es",
+     "r": "b"
+    },
+    {
+     "cond": "حرف `z`",
+     "ans": "z → ces",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "casa → casa{a|s} · luz → lu{c|ces}",
+  "examples": [
+   {
+    "es": "Las pared{b|es} son blancas.",
+    "fa": "دیوارها سفیدند."
+   },
+   {
+    "es": "Hay tres lu{c|ces} en el pasillo.",
+    "fa": "در راهرو سه چراغ هست."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعضی اسم‌ها ثابت می‌مانند، مثل `el lunes → los lunes`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "articulos",
+  "level": "A1",
+  "titleEs": "Los artículos determinados e indeterminados",
+  "titleFa": "حرف‌های تعریف",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Determinado · singular",
+     "f": "el / la",
+     "r": "a"
+    },
+    {
+     "p": "Indeterminado · singular",
+     "f": "un / una",
+     "r": "b"
+    },
+    {
+     "p": "Determinado · plural",
+     "f": "los / las",
+     "r": "a"
+    },
+    {
+     "p": "Indeterminado · plural",
+     "f": "unos / unas",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{b|un perro} → {a|el perro}",
+  "examples": [
+   {
+    "es": "Hay {b|una} bici en el patio. {a|La} bici es roja.",
+    "fa": "یک دوچرخه در حیاط است. آن دوچرخه قرمز است."
+   },
+   {
+    "es": "{a|Los} vasos están limpios.",
+    "fa": "لیوان‌ها تمیزند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "حرف تعریف را با جنس و شمار اسم هماهنگ کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "contracciones-al-del",
+  "level": "A1",
+  "titleEs": "Las contracciones al y del",
+  "titleFa": "ادغام با حرف تعریف",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "با حرف اضافهٔ `a`",
+     "parts": [
+      {
+       "t": "a",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "el",
+       "r": "b",
+       "w": 1
+      },
+      {
+       "t": "→ al",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    },
+    {
+     "label": "با حرف اضافهٔ `de`",
+     "parts": [
+      {
+       "t": "de",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "el",
+       "r": "b",
+       "w": 1
+      },
+      {
+       "t": "→ del",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|al} cine · {a|del} cine",
+  "examples": [
+   {
+    "es": "La niña va {a|al} colegio.",
+    "fa": "دختر به مدرسه می‌رود."
+   },
+   {
+    "es": "El jardín {a|del} museo es grande.",
+    "fa": "باغ موزه بزرگ است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در `a él`، ضمیر جدا می‌ماند و علامت تکیه دارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "concordancia-del-adjetivo",
+  "level": "A1",
+  "titleEs": "La concordancia del adjetivo",
+  "titleFa": "هماهنگی اسم و صفت",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "Masculino singular",
+     "f": "coche rojo",
+     "r": "a"
+    },
+    {
+     "p": "Femenino singular",
+     "f": "bici roja",
+     "r": "b"
+    },
+    {
+     "p": "Masculino plural",
+     "f": "coches rojos",
+     "r": "a"
+    },
+    {
+     "p": "Femenino plural",
+     "f": "bicis rojas",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "nombre ↔ adjetivo",
+  "examples": [
+   {
+    "es": "La falda es {b|amarilla}.",
+    "fa": "دامن زرد است."
+   },
+   {
+    "es": "Los zapatos son {a|negros}.",
+    "fa": "کفش‌ها سیاه‌اند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صفت `grande` برای هر دو جنس یک شکل دارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "posesivos",
+  "level": "A1",
+  "titleEs": "Los posesivos átonos",
+  "titleFa": "صفت‌های ملکی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "mi / mis",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "tu / tus",
+     "r": "a"
+    },
+    {
+     "p": "él / ella / usted",
+     "f": "su / sus",
+     "r": "b"
+    },
+    {
+     "p": "nosotros/as",
+     "f": "nuestro/a/os/as",
+     "r": "c"
+    },
+    {
+     "p": "vosotros/as",
+     "f": "vuestro/a/os/as",
+     "r": "c"
+    },
+    {
+     "p": "ellos/as / ustedes",
+     "f": "su / sus",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|mi} libro · {a|mis} libros",
+  "examples": [
+   {
+    "es": "{c|Nuestros} vecinos son de Soria.",
+    "fa": "همسایه‌هایمان اهل سوریا هستند."
+   },
+   {
+    "es": "¿Dónde está {a|tu} chaqueta?",
+    "fa": "کاپشنت کجاست؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "شکل ملکی را با اسمِ بعدش هماهنگ کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "demostrativos",
+  "level": "A1",
+  "titleEs": "Los demostrativos",
+  "titleFa": "واژه‌های اشاره",
+  "diagram": {
+   "type": "scale",
+   "steps": [
+    {
+     "t": "este",
+     "fa": "نزدیک به من",
+     "r": "a"
+    },
+    {
+     "t": "ese",
+     "fa": "دورتر یا نزدیک تو",
+     "r": "b"
+    },
+    {
+     "t": "aquel",
+     "fa": "دور از هر دو",
+     "r": "c"
+    }
+   ],
+   "ends": [
+    "نزدیک",
+    "دور"
+   ]
+  },
+  "formula": "{a|este} · {b|ese} · {c|aquel}",
+  "examples": [
+   {
+    "es": "{a|Estas} botas de aquí son cómodas.",
+    "fa": "این چکمه‌ها راحت‌اند."
+   },
+   {
+    "es": "¿Ves {c|aquel} edificio de allí?",
+    "fa": "آن ساختمان دوردست را می‌بینی؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "شکل‌های خنثی `esto`، `eso` و `aquello` پیش از اسم نمی‌آیند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-regular",
+  "level": "A1",
+  "titleEs": "Presente regular",
+  "titleFa": "حال اخباریِ باقاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo · hablar",
+     "f": "habl{a|o}",
+     "r": "a"
+    },
+    {
+     "p": "yo · comer",
+     "f": "com{b|o}",
+     "r": "b"
+    },
+    {
+     "p": "yo · vivir",
+     "f": "viv{c|o}",
+     "r": "c"
+    },
+    {
+     "p": "nosotros",
+     "f": "habl{a|amos}",
+     "r": "a"
+    },
+    {
+     "p": "nosotros",
+     "f": "com{b|emos}",
+     "r": "b"
+    },
+    {
+     "p": "nosotros",
+     "f": "viv{c|imos}",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "Raíz + {a|terminación}",
+  "examples": [
+   {
+    "es": "Yo {a|dibujo} en mi cuaderno.",
+    "fa": "در دفترم نقاشی می‌کشم."
+   },
+   {
+    "es": "Nosotros {c|escribimos} cuentos.",
+    "fa": "ما داستان می‌نویسیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در هر سه گروهِ باقاعده، شناسهٔ `yo` برابر با `-o` است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-cambio-vocalico",
+  "level": "A1",
+  "titleEs": "Cambios vocálicos en presente",
+  "titleFa": "تغییر واکهٔ ریشه",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo · querer",
+     "f": "qu{a|ie}ro",
+     "r": "a"
+    },
+    {
+     "p": "yo · poder",
+     "f": "p{b|ue}do",
+     "r": "b"
+    },
+    {
+     "p": "yo · pedir",
+     "f": "p{c|i}do",
+     "r": "c"
+    },
+    {
+     "p": "nosotros",
+     "f": "queremos",
+     "r": "n"
+    },
+    {
+     "p": "nosotros",
+     "f": "podemos",
+     "r": "n"
+    },
+    {
+     "p": "nosotros",
+     "f": "pedimos",
+     "r": "n"
+    }
+   ]
+  },
+  "formula": "{a|e → ie} · {b|o → ue} · {c|e → i}",
+  "examples": [
+   {
+    "es": "Joel {a|cierra} la puerta.",
+    "fa": "خوئل در را می‌بندد."
+   },
+   {
+    "es": "Vosotras {n|contáis} cuentos.",
+    "fa": "شما قصه می‌گویید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در این الگو، ریشه برای `nosotros` و `vosotros` تغییر نمی‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-yo-irregular",
+  "level": "A1",
+  "titleEs": "Yo irregular",
+  "titleFa": "اول‌شخص مفردِ بی‌قاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "hacer",
+     "f": "hago",
+     "r": "b"
+    },
+    {
+     "p": "salir",
+     "f": "salgo",
+     "r": "b"
+    },
+    {
+     "p": "conocer",
+     "f": "conozco",
+     "r": "c"
+    },
+    {
+     "p": "tú",
+     "f": "haces",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "sales",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "conoces",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "hacer → yo {b|hago}",
+  "examples": [
+   {
+    "es": "{b|Pongo} la radio por la mañana.",
+    "fa": "صبح رادیو را روشن می‌کنم."
+   },
+   {
+    "es": "{c|Sé} la respuesta.",
+    "fa": "جواب را می‌دانم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صورتِ فعل با `yo` و `tú` را کنار هم یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbos-reflexivos",
+  "level": "A1",
+  "titleEs": "Verbos reflexivos",
+  "titleFa": "ضمیرهای بازتابی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "me",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "te",
+     "r": "a"
+    },
+    {
+     "p": "él / ella",
+     "f": "se",
+     "r": "a"
+    },
+    {
+     "p": "nosotros",
+     "f": "nos",
+     "r": "c"
+    },
+    {
+     "p": "vosotros",
+     "f": "os",
+     "r": "c"
+    },
+    {
+     "p": "ellos / ellas",
+     "f": "se",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|Pronombre} + verbo",
+  "examples": [
+   {
+    "es": "{a|Me lavo} la cara con agua fría.",
+    "fa": "صورتم را با آب سرد می‌شویم."
+   },
+   {
+    "es": "¿{c|Os levantáis} temprano el sábado?",
+    "fa": "شنبه زود بلند می‌شوید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در حال ساده، ضمیر پیش از فعل می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "gustar",
+  "level": "A1",
+  "titleEs": "Gusta o gustan",
+  "titleFa": "دوست داشتن",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "gusta",
+     "fa": "اسم مفرد یا مصدر",
+     "r": "a",
+     "ex": "la música · cantar"
+    },
+    {
+     "head": "gustan",
+     "fa": "اسم جمع",
+     "r": "b",
+     "ex": "las fresas"
+    }
+   ]
+  },
+  "formula": "Me {a|gusta} el té · Me {b|gustan} las peras",
+  "examples": [
+   {
+    "es": "A Luis {a|le gusta} el chocolate negro.",
+    "fa": "لوئیس شکلات تلخ را دوست دارد."
+   },
+   {
+    "es": "¿{b|Os gustan} los juegos de mesa?",
+    "fa": "بازی‌های رومیزی را دوست دارید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "ضمیر نشان می‌دهد چه کسی چیزی را می‌پسندد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "hay-y-estar",
+  "level": "A1",
+  "titleEs": "Hay o estar",
+  "titleFa": "وجود یا مکان",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "hay",
+     "fa": "چه چیزی هست؟",
+     "r": "a",
+     "ex": "un parque · dos parques"
+    },
+    {
+     "head": "está / están",
+     "fa": "چیز مشخص کجاست؟",
+     "r": "b",
+     "ex": "el parque · los parques"
+    }
+   ]
+  },
+  "formula": "{a|Hay} un cine · El cine {b|está} aquí",
+  "examples": [
+   {
+    "es": "En mi calle {a|hay} una frutería.",
+    "fa": "در خیابان ما یک میوه‌فروشی هست."
+   },
+   {
+    "es": "Las entradas {b|están} en mi bolso.",
+    "fa": "بلیت‌ها توی کیفم هستند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صورتِ `hay` برای مفرد و جمع یکی است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preguntas",
+  "level": "A1",
+  "titleEs": "Preguntas directas",
+  "titleFa": "پرسش مستقیم",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "پرسش با جواب بله یا خیر",
+     "parts": [
+      {
+       "t": "¿Comes",
+       "r": "a",
+       "w": 5
+      },
+      {
+       "t": "aquí?",
+       "r": "n",
+       "w": 5
+      }
+     ]
+    },
+    {
+     "label": "پرسش دربارهٔ مکان",
+     "parts": [
+      {
+       "t": "¿Dónde",
+       "r": "b",
+       "w": 5
+      },
+      {
+       "t": "comes?",
+       "r": "n",
+       "w": 5
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "¿{a|Verbo}…? · ¿{b|Interrogativo}…?",
+  "examples": [
+   {
+    "es": "{a|¿Vais al mercado?}",
+    "fa": "به بازار می‌روید؟"
+   },
+   {
+    "es": "¿{b|Cómo} se llama tu perro?",
+    "fa": "اسم سگت چیست؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پرسش مستقیم هم نشانهٔ آغاز دارد، هم نشانهٔ پایان."
+    }
+   ]
+  }
+ },
+ {
+  "id": "negacion",
+  "level": "A1",
+  "titleEs": "La negación",
+  "titleFa": "نفی در جمله",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "واژهٔ منفی پیش از فعل",
+     "parts": [
+      {
+       "t": "Nunca",
+       "r": "d",
+       "w": 4
+      },
+      {
+       "t": "fumo.",
+       "r": "n",
+       "w": 6
+      }
+     ]
+    },
+    {
+     "label": "واژهٔ منفی پس از فعل",
+     "parts": [
+      {
+       "t": "No",
+       "r": "d",
+       "w": 2
+      },
+      {
+       "t": "fumo",
+       "r": "n",
+       "w": 4
+      },
+      {
+       "t": "nunca.",
+       "r": "d",
+       "w": 4
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{d|Nunca} voy = {d|No} voy {d|nunca}",
+  "examples": [
+   {
+    "es": "{d|Nadie} come aquí los lunes.",
+    "fa": "دوشنبه‌ها کسی اینجا غذا نمی‌خورد."
+   },
+   {
+    "es": "Eva {d|no} dice {d|nada}.",
+    "fa": "اوا چیزی نمی‌گوید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وقتی `nunca` پیش از فعل است، `no` اضافه نمی‌کنیم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "muy-y-mucho",
+  "level": "A1",
+  "titleEs": "Muy o mucho",
+  "titleFa": "خیلی و زیاد",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Con qué?",
+   "branches": [
+    {
+     "cond": "صفت یا قید، معمولاً",
+     "ans": "muy lento",
+     "r": "a"
+    },
+    {
+     "cond": "فعل",
+     "ans": "lee mucho",
+     "r": "b"
+    },
+    {
+     "cond": "اسم",
+     "ans": "mucha luz",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|muy} fácil · {b|mucho} frío",
+  "examples": [
+   {
+    "es": "Tu habitación es {a|muy} grande.",
+    "fa": "اتاقت خیلی بزرگ است."
+   },
+   {
+    "es": "Los niños corren {b|mucho} en el patio.",
+    "fa": "بچه‌ها در حیاط زیاد می‌دوند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیش از اسم، `mucho` با جنس و شمارِ اسم هماهنگ می‌شود. در مقایسه هم می‌گوییم `mucho mejor` یا `mucho más`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "ir-a-infinitivo",
+  "level": "A1",
+  "titleEs": "Ir a + infinitivo",
+  "titleFa": "بیان برنامه",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "برنامهٔ فردا",
+     "parts": [
+      {
+       "t": "Voy",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "a",
+       "r": "n",
+       "w": 2
+      },
+      {
+       "t": "estudiar",
+       "r": "c",
+       "w": 5
+      }
+     ]
+    },
+    {
+     "label": "برنامهٔ آخر هفته",
+     "parts": [
+      {
+       "t": "Vamos",
+       "r": "a",
+       "w": 4
+      },
+      {
+       "t": "a",
+       "r": "n",
+       "w": 2
+      },
+      {
+       "t": "bailar",
+       "r": "c",
+       "w": 4
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Ir} + a + {c|infinitivo}",
+  "examples": [
+   {
+    "es": "Julia {a|va} a {c|descansar} esta tarde.",
+    "fa": "جولیا قرار است امروز بعدازظهر استراحت کند."
+   },
+   {
+    "es": "¿{a|Vais} a {c|cocinar} el domingo?",
+    "fa": "یکشنبه قرار است آشپزی کنید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فقط `ir` را صرف کنید. فعل دوم به شکل مصدر می‌ماند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preterito-perfecto",
+  "level": "A2",
+  "titleEs": "Perfecto compuesto",
+  "titleFa": "گذشتهٔ نقلی",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "اسم مفعولِ باقاعده",
+     "parts": [
+      {
+       "t": "he",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "cantado",
+       "r": "b",
+       "w": 7
+      }
+     ]
+    },
+    {
+     "label": "اسم مفعولِ بی‌قاعده",
+     "parts": [
+      {
+       "t": "he",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "dicho",
+       "r": "b",
+       "w": 7
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Haber} + {b|participio}",
+  "examples": [
+   {
+    "es": "Hoy {a|hemos} {b|comido} muy pronto.",
+    "fa": "امروز خیلی زود غذا خوردیم."
+   },
+   {
+    "es": "¿Ya {a|has} {b|leído} la noticia?",
+    "fa": "خبر را خوانده‌ای؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اسم مفعول بعد از `haber` تغییر نمی‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "indefinido-regular",
+  "level": "A2",
+  "titleEs": "Indefinido regular",
+  "titleFa": "گذشتهٔ سادهٔ باقاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "cant{a|é}",
+     "r": "a"
+    },
+    {
+     "p": "tú",
+     "f": "cant{a|aste}",
+     "r": "a"
+    },
+    {
+     "p": "ella",
+     "f": "cant{a|ó}",
+     "r": "a"
+    },
+    {
+     "p": "yo",
+     "f": "viv{b|í}",
+     "r": "b"
+    },
+    {
+     "p": "tú",
+     "f": "viv{b|iste}",
+     "r": "b"
+    },
+    {
+     "p": "ella",
+     "f": "viv{b|ió}",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|-é / -ó} · {b|-í / -ió}",
+  "examples": [
+   {
+    "es": "Anoche {a|cené} con Laura.",
+    "fa": "دیشب با لائورا شام خوردم."
+   },
+   {
+    "es": "El martes pasado {b|perdiste} el autobús.",
+    "fa": "سه‌شنبهٔ پیش به اتوبوس نرسیدی."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعل‌های باقاعدهٔ `-er` و `-ir` شناسه‌های یکسانی دارند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "indefinido-irregular",
+  "level": "A2",
+  "titleEs": "Indefinido irregular",
+  "titleFa": "گذشتهٔ سادهٔ بی‌قاعده",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "tener",
+     "f": "tuve",
+     "r": "a"
+    },
+    {
+     "p": "poder",
+     "f": "pude",
+     "r": "a"
+    },
+    {
+     "p": "estar",
+     "f": "estuve",
+     "r": "a"
+    },
+    {
+     "p": "hacer",
+     "f": "hice",
+     "r": "b"
+    },
+    {
+     "p": "decir",
+     "f": "dije",
+     "r": "b"
+    },
+    {
+     "p": "ir / ser",
+     "f": "fui",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "tener → {a|tuve} · decir → {b|dije}",
+  "examples": [
+   {
+    "es": "Ayer {a|estuvimos} en el campo.",
+    "fa": "دیروز بیرون شهر بودیم."
+   },
+   {
+    "es": "Mis padres {c|fueron} al teatro el sábado.",
+    "fa": "پدر و مادرم شنبه به تئاتر رفتند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در الگوی `tuve` و `dije`، روی شناسه علامت تکیه نمی‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "perfecto-e-indefinido",
+  "level": "A2",
+  "titleEs": "Hoy y ayer",
+  "titleFa": "گذشتهٔ نقلی و ساده",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "span",
+     "label": "ayer",
+     "fa": "بازهٔ تمام‌شده",
+     "r": "b",
+     "w": 1
+    },
+    {
+     "k": "span",
+     "label": "hoy",
+     "fa": "بازهٔ جاری",
+     "r": "a",
+     "w": 1
+    }
+   ]
+  },
+  "formula": "Ayer {b|salí} · Hoy {a|he salido}",
+  "examples": [
+   {
+    "es": "Hoy {a|he perdido} las llaves.",
+    "fa": "امروز کلیدهایم را گم کرده‌ام."
+   },
+   {
+    "es": "Ayer {b|encontré} tu reloj.",
+    "fa": "دیروز ساعتت را پیدا کردم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "این الگو در بخش بزرگی از اسپانیا رایج است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preterito-imperfecto",
+  "level": "A2",
+  "titleEs": "El imperfecto",
+  "titleFa": "گذشتهٔ ناتمام",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "yo",
+     "f": "cant{a|aba}",
+     "r": "a"
+    },
+    {
+     "p": "yo",
+     "f": "com{b|ía}",
+     "r": "b"
+    },
+    {
+     "p": "yo",
+     "f": "viv{c|ía}",
+     "r": "c"
+    },
+    {
+     "p": "ser",
+     "f": "era",
+     "r": "a"
+    },
+    {
+     "p": "ir",
+     "f": "iba",
+     "r": "b"
+    },
+    {
+     "p": "ver",
+     "f": "veía",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|-ar → -aba} · {b|-er / -ir → -ía}",
+  "examples": [
+   {
+    "es": "Antes {a|paseábamos} por la playa cada tarde.",
+    "fa": "قبلاً هر بعدازظهر کنار ساحل قدم می‌زدیم."
+   },
+   {
+    "es": "Su hijo {b|tenía} seis años.",
+    "fa": "پسرش شش‌ساله بود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای عادت و توصیف در گذشته به کار می‌رود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperfecto-e-indefinido",
+  "level": "A2",
+  "titleEs": "Contar en pasado",
+  "titleFa": "زمینه و رویداد در گذشته",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "span",
+     "label": "estudiaba",
+     "fa": "کار در جریان",
+     "r": "a",
+     "w": 3
+    },
+    {
+     "k": "point",
+     "label": "entró Ana",
+     "fa": "رخداد",
+     "r": "b",
+     "w": 2
+    }
+   ]
+  },
+  "formula": "{a|Imperfecto} + {b|indefinido}",
+  "examples": [
+   {
+    "es": "El sol {a|brillaba} cuando {b|llegó} el tren.",
+    "fa": "وقتی قطار رسید، آفتاب می‌تابید."
+   },
+   {
+    "es": "Mientras {a|cenábamos}, {b|sonó} el móvil.",
+    "fa": "داشتیم شام می‌خوردیم که گوشی زنگ زد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در روایت، برای زمینه معمولاً گذشتهٔ ناتمام و برای رخدادها گذشتهٔ ساده می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "estar-gerundio",
+  "level": "A2",
+  "titleEs": "Estar + gerundio",
+  "titleFa": "کار در حال انجام",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "-ar",
+     "f": "hablando",
+     "r": "a"
+    },
+    {
+     "p": "-er",
+     "f": "comiendo",
+     "r": "b"
+    },
+    {
+     "p": "-ir",
+     "f": "viviendo",
+     "r": "c"
+    },
+    {
+     "p": "leer",
+     "f": "leyendo",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|estar} + {c|gerundio}",
+  "examples": [
+   {
+    "es": "Mi hermano {a|está} {c|fregando} los platos.",
+    "fa": "برادرم دارد ظرف‌ها را می‌شوید."
+   },
+   {
+    "es": "¿Por qué {a|estáis} {c|corriendo}?",
+    "fa": "چرا دارید می‌دوید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فقط `estar` با فاعل صرف می‌شود؛ شکل `gerundio` ثابت می‌ماند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "tener-que-y-hay-que",
+  "level": "A2",
+  "titleEs": "Tener que / Hay que",
+  "titleFa": "دو راه برای گفتن «باید»",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "tener que",
+     "fa": "الزام با فاعل",
+     "r": "a",
+     "ex": "Tengo que salir."
+    },
+    {
+     "head": "hay que",
+     "fa": "ضرورت بدون فاعل",
+     "r": "b",
+     "ex": "Hay que salir."
+    }
+   ]
+  },
+  "formula": "{a|Tengo que} / {b|Hay que} + infinitivo",
+  "examples": [
+   {
+    "es": "Marta {a|tiene que} recoger a su hijo.",
+    "fa": "مارتا باید برود دنبال پسرش."
+   },
+   {
+    "es": "Para reciclar el vidrio, {b|hay que} separarlo del papel.",
+    "fa": "برای بازیافت شیشه باید آن را از کاغذ جدا کرد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعد از `que` مصدر می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "acabar-de-infinitivo",
+  "level": "A2",
+  "titleEs": "Acabar de + infinitivo",
+  "titleFa": "گذشتهٔ بسیار نزدیک",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "point",
+     "label": "salir",
+     "fa": "رویداد",
+     "r": "a",
+     "w": 2
+    },
+    {
+     "k": "span",
+     "label": "hace un momento",
+     "fa": "زمان کوتاه",
+     "r": "n",
+     "w": 4
+    },
+    {
+     "k": "point",
+     "label": "ahora",
+     "fa": "لحظهٔ گفتن",
+     "r": "b",
+     "w": 2
+    }
+   ]
+  },
+  "formula": "{a|acabar} + {n|de} + infinitivo",
+  "examples": [
+   {
+    "es": "{a|Acabo de cerrar} la tienda.",
+    "fa": "همین الان مغازه را بستم."
+   },
+   {
+    "es": "Tus amigas {a|acaban de coger} el metro.",
+    "fa": "دوستانت همین الان سوار مترو شدند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای کاری که کمی پیش از نقطه‌ای در گذشته رخ داده، می‌توانیم از `acababa de` استفاده کنیم."
+    }
+   ]
+  }
+ },
+ {
+  "id": "a-personal",
+  "level": "A2",
+  "titleEs": "La a personal",
+  "titleFa": "حرف اضافهٔ مفعول شخصی",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "a Laura",
+     "fa": "شخصِ مشخص",
+     "r": "a",
+     "ex": "Veo a Laura."
+    },
+    {
+     "head": "la mesa",
+     "fa": "شیء",
+     "r": "b",
+     "ex": "Veo la mesa."
+    }
+   ]
+  },
+  "formula": "Veo {a|a} Laura.",
+  "examples": [
+   {
+    "es": "Ayer saludamos {a|a} tus padres en la plaza.",
+    "fa": "دیروز در میدان به پدر و مادرت سلام کردیم."
+   },
+   {
+    "es": "Elena acompaña {a|al} panadero hasta la puerta.",
+    "fa": "النا نانوا را تا دم در همراهی می‌کند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیش از حرف تعریفِ `el`، ترکیبِ `a + el` به `al` تبدیل می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronombres-de-objeto-directo",
+  "level": "A2",
+  "titleEs": "Pronombres de objeto directo",
+  "titleFa": "ضمیرهای مفعول مستقیم",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "masc. singular",
+     "f": "lo",
+     "r": "a"
+    },
+    {
+     "p": "fem. singular",
+     "f": "la",
+     "r": "b"
+    },
+    {
+     "p": "masc. plural",
+     "f": "los",
+     "r": "a"
+    },
+    {
+     "p": "fem. plural",
+     "f": "las",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|Lo} veo. · Quiero ver{a|lo}.",
+  "examples": [
+   {
+    "es": "¿Has visto mis entradas? No {b|las} tengo.",
+    "fa": "بلیت‌هایم را دیده‌ای؟ دستم نیستند."
+   },
+   {
+    "es": "El mapa está en recepción. Puedes pedir{a|lo} allí.",
+    "fa": "نقشه در پذیرش است. می‌توانی همان‌جا آن را بگیری."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "با فعل ساده، ضمیر معمولاً پیش از فعل است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronombres-de-objeto-indirecto",
+  "level": "A2",
+  "titleEs": "Pronombres de objeto indirecto",
+  "titleFa": "ضمیرهای مفعول غیرمستقیم",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "a mí",
+     "f": "me",
+     "r": "a"
+    },
+    {
+     "p": "a ti",
+     "f": "te",
+     "r": "a"
+    },
+    {
+     "p": "a ella / a él",
+     "f": "le",
+     "r": "b"
+    },
+    {
+     "p": "a nosotros",
+     "f": "nos",
+     "r": "a"
+    },
+    {
+     "p": "a vosotros",
+     "f": "os",
+     "r": "a"
+    },
+    {
+     "p": "a ellas / a ellos",
+     "f": "les",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|Le} doy el libro a Eva.",
+  "examples": [
+   {
+    "es": "¿{a|Te} guardo un sitio en el cine?",
+    "fa": "در سینما برایت جا نگه دارم؟"
+   },
+   {
+    "es": "{b|Les} pedimos la dirección a los vecinos.",
+    "fa": "نشانی را از همسایه‌ها می‌پرسیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای انتخاب میان `le` و `les`، شمارِ مفعول غیرمستقیم مهم است؛ جنس آن فرقی ندارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "combinacion-de-pronombres",
+  "level": "A2",
+  "titleEs": "Se lo, se la, se los, se las",
+  "titleFa": "ترتیب ضمیرهای مفعولی",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "یک ضمیر برای گیرنده",
+     "parts": [
+      {
+       "t": "le",
+       "r": "a",
+       "w": 2
+      },
+      {
+       "t": "doy",
+       "r": "n",
+       "w": 3
+      },
+      {
+       "t": "el libro",
+       "r": "b",
+       "w": 4
+      }
+     ]
+    },
+    {
+     "label": "دو ضمیر کنار هم",
+     "parts": [
+      {
+       "t": "se",
+       "r": "a",
+       "w": 2
+      },
+      {
+       "t": "lo",
+       "r": "b",
+       "w": 2
+      },
+      {
+       "t": "doy",
+       "r": "n",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|le / les} + {b|lo} → {a|se} {b|lo}",
+  "examples": [
+   {
+    "es": "Las fotos, {a|se} {b|las} enseñamos a Marta.",
+    "fa": "عکس‌ها را به مارتا نشان می‌دهیم."
+   },
+   {
+    "es": "¿El recibo? {a|Te} {b|lo} envío por correo.",
+    "fa": "رسید؟ برایت پستش می‌کنم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "از روی `se` معلوم نیست چند نفر گیرنده‌اند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "preposiciones-de-lugar-y-tiempo",
+  "level": "A2",
+  "titleEs": "Lugar, dirección y tiempo",
+  "titleFa": "کجا، به کجا، چه وقت؟",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "lugar",
+     "f": "en casa",
+     "r": "a"
+    },
+    {
+     "p": "destino",
+     "f": "a casa",
+     "r": "b"
+    },
+    {
+     "p": "origen",
+     "f": "de casa",
+     "r": "c"
+    },
+    {
+     "p": "hora",
+     "f": "a las seis",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "{a|en} Madrid · {b|a} Madrid · {c|de} Madrid",
+  "examples": [
+   {
+    "es": "La función empieza {b|a} las siete.",
+    "fa": "اجرا ساعت هفت شروع می‌شود."
+   },
+   {
+    "es": "La farmacia está {a|al lado del} banco.",
+    "fa": "داروخانه کنار بانک است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای زمان شروع می‌گوییم `a las seis` و برای ماه می‌گوییم `en junio`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "por-y-para",
+  "level": "A2",
+  "titleEs": "Por y para",
+  "titleFa": "علت، مسیر، هدف و گیرنده",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "por",
+     "fa": "دلیل یا مسیر",
+     "r": "a",
+     "ex": "por el frío"
+    },
+    {
+     "head": "para",
+     "fa": "هدف یا گیرنده",
+     "r": "b",
+     "ex": "para estudiar"
+    }
+   ]
+  },
+  "formula": "{a|por} + causa · {b|para} + objetivo",
+  "examples": [
+   {
+    "es": "Voy a pie {a|por} el paseo marítimo.",
+    "fa": "از مسیر ساحلی پیاده می‌روم."
+   },
+   {
+    "es": "Hago una lista {b|para} comprar solo lo necesario.",
+    "fa": "فهرست می‌نویسم تا فقط چیزهای لازم را بخرم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای مهلت می‌گوییم `para el lunes`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "posicion-del-adjetivo",
+  "level": "A2",
+  "titleEs": "Posición del adjetivo",
+  "titleFa": "جای صفت و معنی آن",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "viejo amigo",
+     "fa": "دوستِ قدیمی",
+     "r": "a",
+     "ex": "amistad de años"
+    },
+    {
+     "head": "amigo viejo",
+     "fa": "دوستِ مسن",
+     "r": "b",
+     "ex": "amigo de edad avanzada"
+    }
+   ]
+  },
+  "formula": "nombre + adjetivo: una camisa {a|azul}",
+  "examples": [
+   {
+    "es": "En el pasillo hay una {a|alfombra roja}.",
+    "fa": "در راهرو یک فرش قرمز هست."
+   },
+   {
+    "es": "Ha sido un {b|mal día}.",
+    "fa": "روز بدی بود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "رنگ معمولاً پس از اسم می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "comparativos",
+  "level": "A2",
+  "titleEs": "Más, tan y menos",
+  "titleFa": "مقایسهٔ یک ویژگی",
+  "diagram": {
+   "type": "scale",
+   "steps": [
+    {
+     "t": "menos",
+     "fa": "کمتر",
+     "r": "a"
+    },
+    {
+     "t": "tan",
+     "fa": "برابر",
+     "r": "b"
+    },
+    {
+     "t": "más",
+     "fa": "بیشتر",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|menos} … que · {b|tan} … como · {c|más} … que",
+  "examples": [
+   {
+    "es": "El aceite cuesta {c|más que} la leche.",
+    "fa": "روغن از شیر گران‌تر است."
+   },
+   {
+    "es": "Este banco es {b|tan cómodo como} aquel.",
+    "fa": "این نیمکت به‌اندازهٔ آن یکی راحت است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "با اسم می‌گوییم `tantas sillas como mesas`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "superlativos",
+  "level": "A2",
+  "titleEs": "Superlativos",
+  "titleFa": "رتبه در گروه یا شدتِ زیاد",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "la más rápida",
+     "fa": "از همه سریع‌تر",
+     "r": "a",
+     "ex": "la más rápida del club"
+    },
+    {
+     "head": "rapidísima",
+     "fa": "خیلی سریع",
+     "r": "b",
+     "ex": "sin comparar"
+    }
+   ]
+  },
+  "formula": "{a|la más rápida} · {b|muy rápida / rapidísima}",
+  "examples": [
+   {
+    "es": "Es {a|el libro más corto} de la colección.",
+    "fa": "این کوتاه‌ترین کتاب این مجموعه است."
+   },
+   {
+    "es": "Tu habitación está {b|limpísima}.",
+    "fa": "اتاقت حسابی تمیز است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "صفت از نظر جنس و شمار با اسم هماهنگ می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperativo-afirmativo",
+  "level": "A2",
+  "titleEs": "Imperativo afirmativo",
+  "titleFa": "امر مثبت خودمانی",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "tú · hablar",
+     "f": "habla",
+     "r": "a"
+    },
+    {
+     "p": "vosotros · hablar",
+     "f": "hablad",
+     "r": "b"
+    },
+    {
+     "p": "tú · poner",
+     "f": "pon",
+     "r": "c"
+    },
+    {
+     "p": "vosotros · poner",
+     "f": "poned",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "vosotros: habla{a|r} → habla{b|d}",
+  "examples": [
+   {
+    "es": "{a|Cierra} la puerta, por favor.",
+    "fa": "لطفاً در را ببند."
+   },
+   {
+    "es": "{b|Bebed} agua antes de salir.",
+    "fa": "قبل از بیرون رفتن آب بخورید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعضی فعل‌ها در امرِ `tú` بی‌قاعده‌اند، مثل `pon`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperativo-con-pronombres",
+  "level": "A2",
+  "titleEs": "Imperativo con pronombres",
+  "titleFa": "ضمیر در امر مثبت",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "یک ضمیر",
+     "parts": [
+      {
+       "t": "pon",
+       "r": "a",
+       "w": 2
+      },
+      {
+       "t": "lo",
+       "r": "b",
+       "w": 2
+      },
+      {
+       "t": "→ ponlo",
+       "r": "n",
+       "w": 4
+      }
+     ]
+    },
+    {
+     "label": "دو ضمیر",
+     "parts": [
+      {
+       "t": "da",
+       "r": "a",
+       "w": 2
+      },
+      {
+       "t": "me",
+       "r": "c",
+       "w": 2
+      },
+      {
+       "t": "lo",
+       "r": "b",
+       "w": 2
+      },
+      {
+       "t": "→ dámelo",
+       "r": "n",
+       "w": 5
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "imperativo + pronombre(s): dámelo",
+  "examples": [
+   {
+    "es": "¿El informe? {a|Déjalo} en recepción.",
+    "fa": "گزارش؟ در پذیرش بگذارش."
+   },
+   {
+    "es": "No encuentro mi agenda. {a|Préstame} la tuya un momento.",
+    "fa": "سررسیدم را پیدا نمی‌کنم. یک لحظه مال خودت را به من قرض بده."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "تکیه روی همان هجای فعل می‌ماند؛ طبق قواعد املا ممکن است نشانهٔ تکیه لازم شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "conectores-basicos",
+  "level": "A2",
+  "titleEs": "Conectores básicos",
+  "titleFa": "پیوند جمله‌ها",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Qué relación?",
+   "branches": [
+    {
+     "cond": "افزودن",
+     "ans": "y",
+     "r": "a"
+    },
+    {
+     "cond": "تقابل",
+     "ans": "pero",
+     "r": "b"
+    },
+    {
+     "cond": "علت",
+     "ans": "porque",
+     "r": "c"
+    },
+    {
+     "cond": "نتیجه",
+     "ans": "así que",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "resultado + {c|porque} + causa",
+  "examples": [
+   {
+    "es": "Quiero ir a la playa, {b|pero} hace viento.",
+    "fa": "می‌خواهم به ساحل بروم، اما باد می‌آید."
+   },
+   {
+    "es": "Tengo la tarde libre, {b|así que} voy a verte.",
+    "fa": "بعدازظهر وقتم آزاد است، پس می‌آیم دیدنت."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "با `porque` علت و با `así que` نتیجه را بگویید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "relativas-con-que",
+  "level": "A2",
+  "titleEs": "Relativas con que",
+  "titleFa": "جملهٔ موصولی با `que`",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "اسم و توضیح",
+     "parts": [
+      {
+       "t": "la tienda",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "que",
+       "r": "c",
+       "w": 1.6
+      },
+      {
+       "t": "abre hoy",
+       "r": "b",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "Nombre + {c|que} + verbo",
+  "examples": [
+   {
+    "es": "El perro {c|que} ladra es de Eva.",
+    "fa": "سگی که پارس می‌کند مال اواست."
+   },
+   {
+    "es": "¿Te gusta el bolso {c|que} llevo?",
+    "fa": "از کیفی که همراهم است خوشت می‌آید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "شکل ثابت",
+     "items": "`Que` برای آدم و چیز یکسان است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pluscuamperfecto-de-indicativo",
+  "level": "B1",
+  "titleEs": "Pluscuamperfecto",
+  "titleFa": "ماضی بعید",
+  "diagram": {
+   "type": "timeline",
+   "items": [
+    {
+     "k": "point",
+     "label": "había salido",
+     "fa": "اتفاقِ قبلی",
+     "r": "a",
+     "w": 1
+    },
+    {
+     "k": "point",
+     "label": "llamaste",
+     "fa": "نقطهٔ مرجع",
+     "r": "b",
+     "w": 1
+    }
+   ]
+  },
+  "formula": "{a|Había} + participio",
+  "examples": [
+   {
+    "es": "Ya {a|había cenado} cuando sonó el timbre.",
+    "fa": "وقتی زنگ به صدا درآمد، دیگر شامم را خورده بودم."
+   },
+   {
+    "es": "No {a|habíamos reservado} mesa.",
+    "fa": "میز رزرو نکرده بودیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "اسم مفعول",
+     "items": "بعد از `haber`، شکلش ثابت می‌ماند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "futuro-simple",
+  "level": "B1",
+  "titleEs": "Futuro simple",
+  "titleFa": "پیش‌بینی، قول و برنامه",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "viajar",
+   "cells": [
+    {
+     "p": "yo",
+     "f": "viajar{c|é}",
+     "r": "c"
+    },
+    {
+     "p": "tú",
+     "f": "viajar{c|ás}",
+     "r": "c"
+    },
+    {
+     "p": "él / ella",
+     "f": "viajar{c|á}",
+     "r": "c"
+    },
+    {
+     "p": "nosotros",
+     "f": "viajar{c|emos}",
+     "r": "c"
+    },
+    {
+     "p": "vosotros",
+     "f": "viajar{c|éis}",
+     "r": "c"
+    },
+    {
+     "p": "ellos / ellas",
+     "f": "viajar{c|án}",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "Verbos regulares: infinitivo + {c|terminación}",
+  "examples": [
+   {
+    "es": "Te lo {c|diré} mañana.",
+    "fa": "فردا بهت می‌گویم."
+   },
+   {
+    "es": "Los talleres {c|empezarán} en abril.",
+    "fa": "کارگاه‌ها در ماه آوریل شروع می‌شوند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "بنِ بی‌قاعده",
+     "items": "decir → dir- · hacer → har-"
+    }
+   ]
+  }
+ },
+ {
+  "id": "condicional-simple",
+  "level": "B1",
+  "titleEs": "Condicional simple",
+  "titleFa": "درخواست و موقعیت فرضی",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Para qué?",
+   "branches": [
+    {
+     "cond": "درخواست",
+     "ans": "¿Podrías…?",
+     "r": "a"
+    },
+    {
+     "cond": "توصیه",
+     "ans": "Yo en tu lugar hablaría",
+     "r": "b"
+    },
+    {
+     "cond": "فرض",
+     "ans": "Tendría más",
+     "r": "d"
+    }
+   ]
+  },
+  "formula": "Verbos regulares: infinitivo + {b|ía, ías, ía, íamos, íais, ían}",
+  "examples": [
+   {
+    "es": "¿{a|Podrías} abrir la ventana?",
+    "fa": "می‌شود پنجره را باز کنی؟"
+   },
+   {
+    "es": "Sin ascensor, {d|subiríamos} a pie.",
+    "fa": "اگر آسانسور نبود، از پله‌ها بالا می‌رفتیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "بنِ بی‌قاعده",
+     "items": "همان بنِ آینده، مثل `podr-`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "condicionales-reales",
+  "level": "B1",
+  "titleEs": "Condiciones reales",
+  "titleFa": "شرط شدنی و نتیجهٔ آن",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "شرط و نتیجه",
+     "parts": [
+      {
+       "t": "si",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "hay sol",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "iremos",
+       "r": "b",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Si + presente de indicativo}, {b|resultado}",
+  "examples": [
+   {
+    "es": "{a|Si nieva}, {b|cerraremos} el refugio.",
+    "fa": "اگر برف ببارد، پناهگاه را می‌بندیم."
+   },
+   {
+    "es": "{a|Si os perdéis}, {b|llamadme}.",
+    "fa": "اگر راه را گم کردید، به من زنگ بزنید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "بخش نتیجه",
+     "items": "بسته به منظور، در بخش نتیجه حال، آینده یا امر می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "probabilidad-con-futuro-y-condicional",
+  "level": "B1",
+  "titleEs": "Futuro y condicional de conjetura",
+  "titleFa": "حدس دربارهٔ حال و گذشته",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Futuro",
+     "fa": "حدس دربارهٔ حال",
+     "r": "c",
+     "ex": "Estará aquí"
+    },
+    {
+     "head": "Condicional",
+     "fa": "حدس دربارهٔ گذشته",
+     "r": "d",
+     "ex": "Estaría allí"
+    }
+   ]
+  },
+  "formula": "Conjetura: ahora → {c|futuro} · antes → {d|condicional}",
+  "examples": [
+   {
+    "es": "¿Dónde {c|estará} mi móvil ahora?",
+    "fa": "گوشی‌ام الان کجا ممکن است باشد؟"
+   },
+   {
+    "es": "Cuando salimos, {d|serían} las nueve.",
+    "fa": "وقتی بیرون آمدیم، حدود ساعت نه بود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "معنی مشترک",
+     "items": "در فارسی معمولاً می‌گوییم «احتمالاً» یا «حدوداً»."
+    }
+   ]
+  }
+ },
+ {
+  "id": "perifrases-con-infinitivo",
+  "level": "B1",
+  "titleEs": "Dejar de, volver a y empezar a",
+  "titleFa": "توقف، تکرار و شروع",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Qué cambia?",
+   "branches": [
+    {
+     "cond": "توقف",
+     "ans": "dejar de",
+     "r": "d"
+    },
+    {
+     "cond": "تکرار",
+     "ans": "volver a",
+     "r": "b"
+    },
+    {
+     "cond": "شروع",
+     "ans": "empezar a",
+     "r": "a"
+    }
+   ]
+  },
+  "formula": "Verbo + {b|a / de} + infinitivo",
+  "examples": [
+   {
+    "es": "El bebé {a|empezó a andar}.",
+    "fa": "بچه شروع کرد به راه رفتن."
+   },
+   {
+    "es": "El viento {d|dejó de soplar}.",
+    "fa": "باد از وزیدن افتاد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "تکرار",
+     "items": "`Volver a` یعنی دوباره انجام دادن."
+    }
+   ]
+  }
+ },
+ {
+  "id": "perifrases-con-gerundio",
+  "level": "B1",
+  "titleEs": "Llevar y seguir + gerundio",
+  "titleFa": "مدت یا ادامهٔ کار",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "Llevar",
+     "fa": "چه مدتی است؟",
+     "r": "a",
+     "ex": "Llevo un año ensayando"
+    },
+    {
+     "head": "Seguir",
+     "fa": "هنوز ادامه دارد؟",
+     "r": "b",
+     "ex": "Sigo ensayando"
+    }
+   ]
+  },
+  "formula": "{a|Llevar + duración + gerundio} / {b|seguir + gerundio}",
+  "examples": [
+   {
+    "es": "{a|Llevo} un mes {a|ensayando}.",
+    "fa": "یک ماه است که تمرین می‌کنم."
+   },
+   {
+    "es": "¿{b|Seguís trabajando} juntos?",
+    "fa": "هنوز با هم کار می‌کنید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "مدتِ بدون انجام کار",
+     "items": "`Llevo un mes sin fumar`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-de-subjuntivo-regular",
+  "level": "B1",
+  "titleEs": "Subjuntivo regular",
+  "titleFa": "شناسه‌های حال التزامی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "hablar · comer · vivir",
+   "cells": [
+    {
+     "p": "yo · hablar",
+     "f": "habl{c|e}",
+     "r": "c"
+    },
+    {
+     "p": "tú · comer",
+     "f": "com{c|as}",
+     "r": "c"
+    },
+    {
+     "p": "ella · vivir",
+     "f": "viv{c|a}",
+     "r": "c"
+    },
+    {
+     "p": "nosotros · hablar",
+     "f": "habl{c|emos}",
+     "r": "c"
+    },
+    {
+     "p": "vosotros · comer",
+     "f": "com{c|áis}",
+     "r": "c"
+    },
+    {
+     "p": "ellas · vivir",
+     "f": "viv{c|an}",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|-ar → e} · {c|-er / -ir → a}",
+  "examples": [
+   {
+    "es": "Espero que {c|escribáis} pronto.",
+    "fa": "امیدوارم زود بنویسید."
+   },
+   {
+    "es": "Ojalá {c|funcione} el ascensor.",
+    "fa": "کاش آسانسور کار کند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "من و او",
+     "items": "در حال التزامی، صورتِ `yo` و `él / ella` یکی است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "presente-de-subjuntivo-irregular",
+  "level": "B1",
+  "titleEs": "Subjuntivo irregular",
+  "titleFa": "بی‌قاعدگی در حال التزامی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "verb": "poder · dormir · ir",
+   "cells": [
+    {
+     "p": "yo · poder",
+     "f": "pueda",
+     "r": "c"
+    },
+    {
+     "p": "yo · dormir",
+     "f": "duerma",
+     "r": "c"
+    },
+    {
+     "p": "yo · ir",
+     "f": "vaya",
+     "r": "c"
+    },
+    {
+     "p": "nosotros · poder",
+     "f": "podamos",
+     "r": "a"
+    },
+    {
+     "p": "nosotros · dormir",
+     "f": "durmamos",
+     "r": "b"
+    },
+    {
+     "p": "nosotros · ir",
+     "f": "vayamos",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "tengo → {c|tenga} · hago → {c|haga}",
+  "examples": [
+   {
+    "es": "Espero que {c|sepáis} el camino.",
+    "fa": "امیدوارم راه را بلد باشید."
+   },
+   {
+    "es": "Ojalá el viento no nos {c|impida} salir.",
+    "fa": "کاش باد مانع بیرون رفتنمان نشود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "صورت‌های بی‌قاعده",
+     "items": "sea · esté · vaya · sepa · dé · haya"
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperativo-negativo",
+  "level": "B1",
+  "titleEs": "Imperativo negativo",
+  "titleFa": "جای ضمیر در امر منفی",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "دستور مثبت",
+     "parts": [
+      {
+       "t": "míralo",
+       "r": "a",
+       "w": 5
+      }
+     ]
+    },
+    {
+     "label": "دستور منفی",
+     "parts": [
+      {
+       "t": "no",
+       "r": "d",
+       "w": 1.5
+      },
+      {
+       "t": "lo",
+       "r": "n",
+       "w": 1.5
+      },
+      {
+       "t": "mires",
+       "r": "c",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{d|No} + (pronombres) + {c|presente de subjuntivo}",
+  "examples": [
+   {
+    "es": "{d|No} os {c|levantéis} aún.",
+    "fa": "هنوز بلند نشوید."
+   },
+   {
+    "es": "{d|No} se lo {c|cuentes} a Luis.",
+    "fa": "آن را به لوئیس نگو."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "بدون ضمیر",
+     "items": "فقط `no` و فعل می‌آید، مثل `No salgas`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "subjuntivo-de-deseo",
+  "level": "B1",
+  "titleEs": "Deseo, petición e influencia",
+  "titleFa": "خواسته، درخواست و توصیه",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Infinitivo",
+     "fa": "می‌خواهم بیرون بروم",
+     "r": "a",
+     "ex": "Quiero salir"
+    },
+    {
+     "head": "Subjuntivo",
+     "fa": "می‌خواهم بیرون بروی",
+     "r": "c",
+     "ex": "Quiero que salgas"
+    }
+   ]
+  },
+  "formula": "Quiero / pido + {c|que + subjuntivo}",
+  "examples": [
+   {
+    "es": "Quiero que me {c|escuches}.",
+    "fa": "می‌خواهم به حرفم گوش بدهی."
+   },
+   {
+    "es": "Os pido que {c|esperéis} fuera.",
+    "fa": "از شما می‌خواهم بیرون صبر کنید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "توصیه و اجازه",
+     "items": "Te recomiendo que… · Dejo que…"
+    }
+   ]
+  }
+ },
+ {
+  "id": "subjuntivo-de-duda",
+  "level": "B1",
+  "titleEs": "Duda y posibilidad",
+  "titleFa": "تردید و احتمال",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "Creo que",
+     "fa": "بیان نظر",
+     "r": "a",
+     "ex": "funciona"
+    },
+    {
+     "head": "No creo que",
+     "fa": "تأیید نکردن",
+     "r": "c",
+     "ex": "funcione"
+    }
+   ]
+  },
+  "formula": "Puede que + {c|subjuntivo}",
+  "examples": [
+   {
+    "es": "Dudo que {c|acepten} el cambio.",
+    "fa": "بعید می‌دانم تغییر را بپذیرند."
+   },
+   {
+    "es": "Puede que Eva {c|sepa} la respuesta.",
+    "fa": "ممکن است اوا جواب را بداند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "احتمال",
+     "items": "بعد از `Es posible que` هم التزامی می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "subjuntivo-de-emocion",
+  "level": "B1",
+  "titleEs": "Emoción y reacción",
+  "titleFa": "احساس و واکنش",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Qué siento?",
+   "branches": [
+    {
+     "cond": "خوشحالی",
+     "ans": "Me alegra",
+     "r": "a"
+    },
+    {
+     "cond": "ناراحتی",
+     "ans": "Me da pena",
+     "r": "d"
+    },
+    {
+     "cond": "تعجب",
+     "ans": "Me sorprende",
+     "r": "b"
+    }
+   ]
+  },
+  "formula": "Reacción + {c|que + subjuntivo}",
+  "examples": [
+   {
+    "es": "Me alegra que {c|vengas} hoy.",
+    "fa": "خوشحالم که امروز می‌آیی."
+   },
+   {
+    "es": "Me da pena que os {c|vayáis}.",
+    "fa": "از رفتنتان ناراحتم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "با فعل ضمیری",
+     "items": "`Me alegro de que…`"
+    }
+   ]
+  }
+ },
+ {
+  "id": "subjuntivo-con-impersonales",
+  "level": "B1",
+  "titleEs": "Valoración y necesidad",
+  "titleFa": "التزامی در عبارت‌های غیرشخصی",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Infinitivo",
+     "fa": "توصیهٔ کلی",
+     "r": "a",
+     "ex": "Conviene descansar"
+    },
+    {
+     "head": "Subjuntivo",
+     "fa": "توصیه به مخاطب",
+     "r": "c",
+     "ex": "Conviene que descanses"
+    }
+   ]
+  },
+  "formula": "Es necesario + {c|que + subjuntivo}",
+  "examples": [
+   {
+    "es": "Es importante que {c|ventiléis} la sala.",
+    "fa": "مهم است هوای سالن را عوض کنید."
+   },
+   {
+    "es": "Hace falta que {c|compremos} jabón.",
+    "fa": "لازم است صابون بخریم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "اعلام واقعیت",
+     "items": "در `Es cierto que abre a las diez`، فعلِ `abre` اخباری است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "cuando-con-subjuntivo",
+  "level": "B1",
+  "titleEs": "Cuando + subjuntivo",
+  "titleFa": "«وقتی» برای رویداد آینده",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "Indicativo",
+     "fa": "عادت یا واقعیتی در حال یا گذشته",
+     "r": "a",
+     "ex": "cuando llegas"
+    },
+    {
+     "head": "Subjuntivo",
+     "fa": "رویدادِ در پیش",
+     "r": "c",
+     "ex": "cuando llegues"
+    }
+   ]
+  },
+  "formula": "cuando + {c|llegues}",
+  "examples": [
+   {
+    "es": "Te avisaré cuando {c|hierva} el agua.",
+    "fa": "وقتی آب جوش آمد، به تو خبر می‌دهم."
+   },
+   {
+    "es": "Cuando {a|nieva}, voy andando al trabajo.",
+    "fa": "وقتی برف می‌بارد، پیاده به محل کار می‌روم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای پرسیدن «چه وقت؟» بنویسید `cuándo`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "finalidad-con-para-que",
+  "level": "B1",
+  "titleEs": "Para / para que",
+  "titleFa": "دو ساخت برای بیان هدف",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "para",
+     "fa": "معمولاً همان فاعل",
+     "r": "a",
+     "ex": "para salir"
+    },
+    {
+     "head": "para que",
+     "fa": "معمولاً فاعلی دیگر",
+     "r": "c",
+     "ex": "para que salgas"
+    }
+   ]
+  },
+  "formula": "para + {a|infinitivo} / para que + {c|subjuntivo}",
+  "examples": [
+   {
+    "es": "Marta salió antes {a|para evitar} el atasco.",
+    "fa": "مارتا زودتر راه افتاد تا در ترافیک نماند."
+   },
+   {
+    "es": "Traigo una manta {c|para que no paséis} frío.",
+    "fa": "پتو می‌آورم تا سردتان نشود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعد از `para que` فعل را به شکل التزامی صرف کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pronombres-relativos",
+  "level": "B1",
+  "titleEs": "Quien, el que, donde",
+  "titleFa": "موصول‌های `quien`، `el que` و `donde`",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Qué retoma?",
+   "branches": [
+    {
+     "cond": "شخص",
+     "ans": "quien",
+     "r": "a"
+    },
+    {
+     "cond": "شخص یا چیز، با تطابق",
+     "ans": "el que",
+     "r": "b"
+    },
+    {
+     "cond": "مکان",
+     "ans": "donde",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "con {a|quien} · por {b|la que} · {c|donde}",
+  "examples": [
+   {
+    "es": "Tengo una amiga {a|con quien} hago senderismo.",
+    "fa": "دوستی دارم که با او کوه‌پیمایی می‌کنم."
+   },
+   {
+    "es": "La plaza {c|donde} nos vimos está cerca.",
+    "fa": "میدانی که همدیگر را در آن دیدیم نزدیک است."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "با `el que`، حرف تعریف را با اسم هماهنگ کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "subjuntivo-en-relativas",
+  "level": "B1",
+  "titleEs": "Relativas y subjuntivo",
+  "titleFa": "وجه فعل در جملهٔ موصولی",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "Indicativo",
+     "fa": "مصداق معلوم",
+     "r": "a",
+     "ex": "una que tiene luz"
+    },
+    {
+     "head": "Subjuntivo",
+     "fa": "ویژگیِ موردنظر",
+     "r": "c",
+     "ex": "una que tenga luz"
+    }
+   ]
+  },
+  "formula": "hecho → {a|tiene} · requisito → {c|tenga}",
+  "examples": [
+   {
+    "es": "Conozco un hotel que {a|admite} perros.",
+    "fa": "هتلی می‌شناسم که سگ می‌پذیرد."
+   },
+   {
+    "es": "¿Hay algún piso que {c|tenga} ascensor?",
+    "fa": "آپارتمانی هست که آسانسور داشته باشد؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وقتی وجودِ مصداق را رد می‌کنید، معمولاً التزامی می‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "estilo-indirecto-en-presente",
+  "level": "B1",
+  "titleEs": "Dice que / pregunta si",
+  "titleFa": "گزارش گفته و پرسش",
+  "diagram": {
+   "type": "tree",
+   "q": "¿Qué cuenta?",
+   "branches": [
+    {
+     "cond": "خبر",
+     "ans": "dice que",
+     "r": "a"
+    },
+    {
+     "cond": "پرسش بله‌یاخیر",
+     "ans": "pregunta si",
+     "r": "b"
+    },
+    {
+     "cond": "پرسش مکان",
+     "ans": "pregunta dónde",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "dice {a|que} · pregunta {b|si} / {c|dónde}",
+  "examples": [
+   {
+    "es": "Mario dice {a|que tiene} dos gatos.",
+    "fa": "ماریو می‌گوید دو گربه دارد."
+   },
+   {
+    "es": "Eva pregunta {b|si venís} mañana.",
+    "fa": "اوا می‌پرسد آیا فردا می‌آیید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "ضمیر را از دید کسی انتخاب کنید که گفته را نقل می‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "estilo-indirecto-en-pasado",
+  "level": "B1",
+  "titleEs": "Dijo que…",
+  "titleFa": "زمان فعل در نقل گفتهٔ گذشته",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "هم‌زمان با گفته",
+     "f": "estaba",
+     "r": "a"
+    },
+    {
+     "p": "پیش از گفته",
+     "f": "había salido",
+     "r": "b"
+    },
+    {
+     "p": "بعد از گفته",
+     "f": "volvería",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "Dijo que {a|estaba} / {b|había salido} / {c|volvería}",
+  "examples": [
+   {
+    "es": "Dijo que {a|vivía} cerca del puerto.",
+    "fa": "گفت که نزدیک بندر زندگی می‌کرد."
+   },
+   {
+    "es": "Aseguró que nos {c|llamaría} el viernes.",
+    "fa": "با اطمینان گفت جمعه به ما زنگ می‌زند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اگر هنگام گزارش، «فردا» دیگر به همان روز اشاره نمی‌کند، می‌توانید بگویید «روز بعد»."
+    }
+   ]
+  }
+ },
+ {
+  "id": "impersonal-y-pasiva-refleja",
+  "level": "B1",
+  "titleEs": "Dos usos de «se»",
+  "titleFa": "بی‌فاعل یا مجهول؟",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "Impersonal",
+     "fa": "فعل مفرد می‌ماند",
+     "r": "a",
+     "ex": "Se llamó a Ana."
+    },
+    {
+     "head": "Pasiva refleja",
+     "fa": "فعل با فاعل هماهنگ است",
+     "r": "c",
+     "ex": "Se abren las puertas."
+    }
+   ]
+  },
+  "formula": "{a|Se atiende} a clientes · {c|Se venden} libros",
+  "examples": [
+   {
+    "es": "Aquí {a|se vive} bien.",
+    "fa": "اینجا زندگی راحت است."
+   },
+   {
+    "es": "{c|Se reparan} relojes.",
+    "fa": "ساعت تعمیر می‌کنند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در ساخت بی‌فاعل، حتی با مفعول جمعِ دارای `a`، فعل مفرد است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "se-accidental",
+  "level": "B1",
+  "titleEs": "Se me cayó",
+  "titleFa": "اتفاق ناخواسته با `se`",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "برای من اتفاق افتاد",
+     "parts": [
+      {
+       "t": "Se",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "me",
+       "r": "c",
+       "w": 1
+      },
+      {
+       "t": "cayó",
+       "r": "b",
+       "w": 2
+      },
+      {
+       "t": "el vaso",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "se + {c|me} + {b|cayó} + {a|el vaso}",
+  "examples": [
+   {
+    "es": "{c|Se te} {b|ha roto} la taza.",
+    "fa": "فنجانت شکسته است."
+   },
+   {
+    "es": "{c|Se nos} {b|cayeron} las monedas.",
+    "fa": "سکه‌ها از دستمان افتادند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعل با چیزی هماهنگ می‌شود که افتاده یا خراب شده است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "diminutivos",
+  "level": "B1",
+  "titleEs": "Diminutivos",
+  "titleFa": "اندازهٔ کم یا لحن صمیمی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "اندازه",
+     "f": "casita",
+     "r": "a"
+    },
+    {
+     "p": "محبت",
+     "f": "abuelita",
+     "r": "b"
+    },
+    {
+     "p": "مدت کوتاه",
+     "f": "ratito",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "casa → {a|casita} · rato → {c|ratito}",
+  "examples": [
+   {
+    "es": "Puse los pendientes en una {a|cajita}.",
+    "fa": "گوشواره‌ها را در جعبهٔ کوچکی گذاشتم."
+   },
+   {
+    "es": "Ven, {b|hermanito}, siéntate conmigo.",
+    "fa": "بیا برادر کوچولوی من، کنارم بنشین."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برداشتِ شنونده به لحن و موقعیت هم بستگی دارد."
+    }
+   ]
+  }
+ },
+ {
+  "id": "voseo-y-espanol-de-america",
+  "level": "B1",
+  "titleEs": "Tú, vos, vosotros, ustedes",
+  "titleFa": "خطاب در اسپانیا و آمریکا",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "singular · tú",
+     "f": "tú hablas",
+     "r": "a"
+    },
+    {
+     "p": "singular · vos",
+     "f": "vos hablás",
+     "r": "b"
+    },
+    {
+     "p": "جمعِ خودمانی در بیشترِ اسپانیا",
+     "f": "vosotros habláis",
+     "r": "a"
+    },
+    {
+     "p": "جمعِ رسمی و خودمانی در آمریکای لاتین",
+     "f": "ustedes hablan",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|tú tienes} ↔ {b|vos tenés}",
+  "examples": [
+   {
+    "es": "¿{b|Vos vivís} cerca del río?",
+    "fa": "تو نزدیک رودخانه زندگی می‌کنی؟"
+   },
+   {
+    "es": "¿{a|Vosotras conocéis} a la fotógrafa?",
+    "fa": "شما آن عکاس را می‌شناسید؟"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در وسئوی ریو دلا پلاتا، ضمیرِ `te` و شکل ملکیِ `tu` حفظ می‌شوند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "imperfecto-de-subjuntivo",
+  "level": "B2",
+  "titleEs": "Imperfecto de subjuntivo",
+  "titleFa": "دو صورت گذشتهٔ التزامی",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Serie en -ra",
+     "fa": "رایج‌تر در گفتار",
+     "r": "a",
+     "ex": "hablara"
+    },
+    {
+     "head": "Serie en -se",
+     "fa": "هم‌معنی در کاربرد معمول",
+     "r": "c",
+     "ex": "hablase"
+    }
+   ]
+  },
+  "formula": "hablaron → habla- → {a|hablara} / {c|hablase}",
+  "examples": [
+   {
+    "es": "Quería que {a|leyeras} el prólogo.",
+    "fa": "می‌خواستم مقدمه را بخوانی."
+   },
+   {
+    "es": "Si {c|nevase}, cerrarían el puerto.",
+    "fa": "اگر برف می‌بارید، گردنه را می‌بستند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اول‌شخص جمع را با علامت تکیه بنویسید، مثل `habláramos`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "perfecto-de-subjuntivo",
+  "level": "B2",
+  "titleEs": "Haya + participio",
+  "titleFa": "گذشتهٔ نقلی التزامی",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "ساخت فعل",
+     "parts": [
+      {
+       "t": "hayas",
+       "r": "c",
+       "w": 2
+      },
+      {
+       "t": "visto",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{c|haya, hayas, haya…} + participio",
+  "examples": [
+   {
+    "es": "Me alegra que {c|haya salido} el sol.",
+    "fa": "خوشحالم که آفتاب درآمده است."
+   },
+   {
+    "es": "Quizá ya {c|hayáis oído} el aviso.",
+    "fa": "شاید تا حالا اطلاعیه را شنیده باشید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اسم مفعول بعد از `haber` تغییر نمی‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pluscuamperfecto-de-subjuntivo",
+  "level": "B2",
+  "titleEs": "Hubiera + participio",
+  "titleFa": "ماضی بعید التزامی",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Hubiera",
+     "fa": "پایانهٔ `-ra`",
+     "r": "a",
+     "ex": "hubiera visto"
+    },
+    {
+     "head": "Hubiese",
+     "fa": "پایانهٔ `-se`",
+     "r": "c",
+     "ex": "hubiese visto"
+    }
+   ]
+  },
+  "formula": "Si {c|hubieras salido} antes…",
+  "examples": [
+   {
+    "es": "Dudé que {a|hubieran cerrado} la caja.",
+    "fa": "شک داشتم که صندوق را بسته باشند."
+   },
+   {
+    "es": "Si lo {c|hubiese sabido}, te habría avisado.",
+    "fa": "اگر از قبل خبر داشتم، به تو اطلاع می‌دادم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "هر دو شکل در شرطِ خلاف واقعِ گذشته درست‌اند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "concordancia-del-subjuntivo",
+  "level": "B2",
+  "titleEs": "Tiempos del subjuntivo",
+  "titleFa": "زمان‌های وجه التزامی",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "مرجع حال: هم‌زمان یا بعد",
+     "f": "venga",
+     "r": "a"
+    },
+    {
+     "p": "مرجع حال: پیش از آن",
+     "f": "haya venido",
+     "r": "c"
+    },
+    {
+     "p": "مرجع گذشته: هم‌زمان یا بعد",
+     "f": "viniera",
+     "r": "c"
+    },
+    {
+     "p": "مرجع گذشته: پیش از آن",
+     "f": "hubiera venido",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "Espero que {a|venga} · Esperaba que {c|viniera}",
+  "examples": [
+   {
+    "es": "Dudo que {c|hayan cobrado} ya.",
+    "fa": "بعید می‌دانم تا حالا حقوقشان را گرفته باشند."
+   },
+   {
+    "es": "Nos pidió que {c|dejáramos} un recado.",
+    "fa": "از ما خواست پیغامی بگذاریم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "این‌ها الگوهای رایج‌اند. اگر درخواستِ گذشته هنوز به آینده مربوط باشد، حال التزامی هم ممکن است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "condicional-compuesto",
+  "level": "B2",
+  "titleEs": "Habría + participio",
+  "titleFa": "شرطی مرکب",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "نتیجهٔ فرضی",
+     "parts": [
+      {
+       "t": "habría",
+       "r": "b",
+       "w": 2
+      },
+      {
+       "t": "llamado",
+       "r": "a",
+       "w": 2
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "Si {d|hubiera sabido} → {b|habría llamado}",
+  "examples": [
+   {
+    "es": "Sin tu ayuda, no {b|habría llegado} a tiempo.",
+    "fa": "بدون کمکت به‌موقع نمی‌رسیدم."
+   },
+   {
+    "es": "Con más luz, {b|habríamos visto} el cartel.",
+    "fa": "اگر نور بیشتر بود، تابلو را می‌دیدیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در شرطِ خلاف واقعِ گذشته، بعد از `si` از ماضی بعید التزامی استفاده کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "condicionales-hipoteticas",
+  "level": "B2",
+  "titleEs": "Si: hipótesis de presente o futuro",
+  "titleFa": "شرط فرضی در حال یا آینده",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "شرط و نتیجه",
+     "parts": [
+      {
+       "t": "Si",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "tuviera",
+       "r": "a",
+       "w": 3
+      },
+      {
+       "t": "iría",
+       "r": "b",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Imperfecto de subjuntivo} → {b|condicional simple}",
+  "examples": [
+   {
+    "es": "Si {a|ganaras} el concurso, ¿qué {b|harías}?",
+    "fa": "اگر مسابقه را می‌بردی، چه کار می‌کردی؟"
+   },
+   {
+    "es": "{b|Dormiríamos} mejor si {a|cerrarais} la ventana.",
+    "fa": "اگر پنجره را می‌بستید، بهتر می‌خوابیدیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در بخش شرط، `ganaras` و `ganases` هر دو درست‌اند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "condicionales-irreales-del-pasado",
+  "level": "B2",
+  "titleEs": "Si: hipótesis del pasado",
+  "titleFa": "شرط خلاف واقع در گذشته",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "شرط و نتیجه",
+     "parts": [
+      {
+       "t": "Si",
+       "r": "n",
+       "w": 1
+      },
+      {
+       "t": "hubieras venido",
+       "r": "a",
+       "w": 4
+      },
+      {
+       "t": "habrías visto",
+       "r": "b",
+       "w": 4
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Pluscuamperfecto de subjuntivo} → {b|condicional compuesto}",
+  "examples": [
+   {
+    "es": "Si {a|hubiera sabido} la dirección, te {b|habría escrito}.",
+    "fa": "اگر نشانی را از قبل می‌دانستم، برایت نامه می‌نوشتم."
+   },
+   {
+    "es": "Si {a|hubierais avisado}, os {b|habríamos esperado}.",
+    "fa": "اگر خبر داده بودید، منتظرتان می‌ماندیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در نتیجه، `hubiera escrito` هم ممکن است."
+    }
+   ]
+  }
+ },
+ {
+  "id": "como-si",
+  "level": "B2",
+  "titleEs": "Como si + subjuntivo",
+  "titleFa": "«انگار که» با وجه التزامی",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "fuera",
+     "fa": "وضع هم‌زمان",
+     "r": "a",
+     "ex": "como si fuera fácil"
+    },
+    {
+     "head": "hubiera sido",
+     "fa": "وضع یا رویدادِ پیشین",
+     "r": "b",
+     "ex": "como si hubiera sido fácil"
+    }
+   ]
+  },
+  "formula": "como si + {a|imperfecto} / {b|pluscuamperfecto}",
+  "examples": [
+   {
+    "es": "Anda {a|como si pisara} huevos.",
+    "fa": "طوری راه می‌رود که انگار روی تخم‌مرغ قدم برمی‌دارد."
+   },
+   {
+    "es": "Llegaste con ojeras, {b|como si no hubieras dormido}.",
+    "fa": "وقتی رسیدی، زیر چشم‌هایت تیره بود، انگار نخوابیده بودی."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعل اصلی می‌تواند حال باشد، مثل `Anda como si pisara huevos`."
+    }
+   ]
+  }
+ },
+ {
+  "id": "aunque-con-indicativo-y-subjuntivo",
+  "level": "B2",
+  "titleEs": "Aunque: indicativo o subjuntivo",
+  "titleFa": "اخباری و التزامی با `aunque`",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Indicativo",
+     "fa": "مانع به‌عنوان واقعیت",
+     "r": "a",
+     "ex": "Aunque llueve…"
+    },
+    {
+     "head": "Subjuntivo",
+     "fa": "مانع فرضی یا معلوم",
+     "r": "b",
+     "ex": "Aunque llueva…"
+    }
+   ]
+  },
+  "formula": "Aunque + {a|indicativo} / {b|subjuntivo}",
+  "examples": [
+   {
+    "es": "{a|Aunque el horno está frío}, el pan ya está hecho.",
+    "fa": "با اینکه فر سرد است، نان پخته است."
+   },
+   {
+    "es": "{b|Aunque suba el alquiler}, nos quedaremos.",
+    "fa": "حتی اگر اجاره بالا برود، می‌مانیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "وجه التزامی می‌تواند برای واقعیتِ از پیش معلوم هم بیاید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "concesivas-avanzadas",
+  "level": "B2",
+  "titleEs": "A pesar de que · Por más que",
+  "titleFa": "بیان مانعِ بی‌اثر",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "وجود مانع",
+     "f": "a pesar de que",
+     "r": "a"
+    },
+    {
+     "p": "تلاش بی‌اثر",
+     "f": "por más que",
+     "r": "b"
+    },
+    {
+     "p": "شدت بی‌اثر",
+     "f": "por mucho que",
+     "r": "c"
+    },
+    {
+     "p": "مقدار بی‌اثر",
+     "f": "por muchas veces que",
+     "r": "d"
+    }
+   ]
+  },
+  "formula": "{a|A pesar de} + nombre · {b|A pesar de que} + verbo",
+  "examples": [
+   {
+    "es": "{a|A pesar de que nevaba}, abrieron el mercadillo.",
+    "fa": "با اینکه برف می‌آمد، بازارچه را باز کردند."
+   },
+   {
+    "es": "{b|Por mucho que grites}, no te oirán.",
+    "fa": "هرقدر داد بزنی، صدایت را نمی‌شنوند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "`por más que` بیشتر با وجه التزامی می‌آید، اما می‌تواند با وجه اخباری هم بیاید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "pasiva-con-ser",
+  "level": "B2",
+  "titleEs": "Pasiva con ser + participio",
+  "titleFa": "مجهول با `ser`",
+  "diagram": {
+   "type": "strip",
+   "rows": [
+    {
+     "label": "عمل و انجام‌دهنده",
+     "parts": [
+      {
+       "t": "La carta",
+       "r": "n",
+       "w": 3
+      },
+      {
+       "t": "fue",
+       "r": "a",
+       "w": 2
+      },
+      {
+       "t": "enviada",
+       "r": "b",
+       "w": 3
+      },
+      {
+       "t": "por Eva",
+       "r": "c",
+       "w": 3
+      }
+     ]
+    }
+   ]
+  },
+  "formula": "{a|Ser conjugado} + {b|participio concordado}",
+  "examples": [
+   {
+    "es": "Los planos {a|fueron} {b|sellados}.",
+    "fa": "نقشه‌ها مهر شدند."
+   },
+   {
+    "es": "La beca {a|será} {b|concedida} en junio.",
+    "fa": "بورسیه در ژوئن اعطا می‌شود."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اسم مفعول با فاعل هماهنگ می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbos-de-cambio",
+  "level": "B2",
+  "titleEs": "Ponerse · Hacerse · Volverse · Quedarse",
+  "titleFa": "فعل‌های بیان تغییر",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "حال یا رنگ",
+     "f": "ponerse rojo",
+     "r": "a"
+    },
+    {
+     "p": "حرفه",
+     "f": "hacerse médico",
+     "r": "b"
+    },
+    {
+     "p": "ویژگی",
+     "f": "volverse hostil",
+     "r": "c"
+    },
+    {
+     "p": "حالتِ پس از تغییر",
+     "f": "quedarse inmóvil",
+     "r": "d"
+    }
+   ]
+  },
+  "formula": "{a|Ponerse} · {b|hacerse} · {c|volverse} · {d|quedarse}",
+  "examples": [
+   {
+    "es": "Nerea {a|se puso contenta} al vernos.",
+    "fa": "نرئا با دیدن ما خوشحال شد."
+   },
+   {
+    "es": "Con los años, {c|se volvió más prudente}.",
+    "fa": "به‌مرور محتاط‌تر شد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "نوع تغییر به انتخاب فعل کمک می‌کند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "usos-del-gerundio",
+  "level": "B2",
+  "titleEs": "Gerundio: modo, simultaneidad y anterioridad",
+  "titleFa": "کاربردهای `gerundio`",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "چطور؟",
+     "f": "golpeando",
+     "r": "a"
+    },
+    {
+     "p": "همان موقع",
+     "f": "cantando",
+     "r": "b"
+    },
+    {
+     "p": "پیش‌تر",
+     "f": "habiendo leído",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|Gerundio simple} · {c|habiendo + participio}",
+  "examples": [
+   {
+    "es": "Resolvió la duda {a|consultando} un diccionario.",
+    "fa": "با مراجعه به فرهنگ لغت، جواب سؤالش را پیدا کرد."
+   },
+   {
+    "es": "{c|Habiendo apagado} el horno, salió de casa.",
+    "fa": "پس از خاموش‌کردن فر، از خانه بیرون رفت."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "در صورت مرکب، اسم مفعول ثابت می‌ماند."
+    }
+   ]
+  }
+ },
+ {
+  "id": "verbos-con-preposicion",
+  "level": "B2",
+  "titleEs": "Verbos con preposición",
+  "titleFa": "فعل و حرف اضافهٔ آن",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "اعتماد",
+     "f": "confiar en",
+     "r": "a"
+    },
+    {
+     "p": "وابستگی",
+     "f": "depender de",
+     "r": "b"
+    },
+    {
+     "p": "امتناع",
+     "f": "negarse a",
+     "r": "c"
+    },
+    {
+     "p": "تکیه بر کمک",
+     "f": "contar con",
+     "r": "d"
+    }
+   ]
+  },
+  "formula": "Verbo + {a|preposición} + complemento",
+  "examples": [
+   {
+    "es": "Álex {a|renunció a} su plaza.",
+    "fa": "آلکس از سمتش کناره‌گیری کرد."
+   },
+   {
+    "es": "Todo {b|depende de} vuestra respuesta.",
+    "fa": "همه‌چیز به جواب شما بستگی دارد."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعل و حرف اضافه‌اش را با هم یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "mandatos-en-estilo-indirecto",
+  "level": "B2",
+  "titleEs": "Órdenes y peticiones en estilo indirecto",
+  "titleFa": "نقل دستور و درخواست",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "Pide que",
+     "fa": "فعلِ گزارش در حال",
+     "r": "a",
+     "ex": "…lleguéis"
+    },
+    {
+     "head": "Pidió que",
+     "fa": "فعلِ گزارش در گذشته",
+     "r": "b",
+     "ex": "…llegarais"
+    }
+   ]
+  },
+  "formula": "Verbo de petición + que + {a|subjuntivo}",
+  "examples": [
+   {
+    "es": "El técnico me pide {a|que reinicie} el ordenador.",
+    "fa": "تعمیرکار از من می‌خواهد رایانه را دوباره راه‌اندازی کنم."
+   },
+   {
+    "es": "La bibliotecaria nos pidió {b|que habláramos} más bajo.",
+    "fa": "کتابدار از ما خواست آرام‌تر حرف بزنیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "فعلِ وابسته را با فاعل همان بند صرف کنید و ضمیرها را از دیدِ گزارش‌دهنده انتخاب کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "lo-con-adjetivo",
+  "level": "B2",
+  "titleEs": "Lo + adjetivo (+ que)",
+  "titleFa": "`lo` با صفت",
+  "diagram": {
+   "type": "split",
+   "mid": "≠",
+   "panels": [
+    {
+     "head": "lo útil",
+     "fa": "اشاره به یک ویژگی",
+     "r": "a",
+     "ex": "lo útil del plan"
+    },
+    {
+     "head": "lo útiles que…",
+     "fa": "برجسته‌کردن شدت",
+     "r": "b",
+     "ex": "lo útiles que son"
+    }
+   ]
+  },
+  "formula": "Lo + {a|adjetivo} · Lo + {b|adjetivo concordado} + que",
+  "examples": [
+   {
+    "es": "{a|Lo raro} fue el silencio.",
+    "fa": "سکوت بود که عجیب به نظر می‌رسید."
+   },
+   {
+    "es": "¡Mira {b|lo altas que son} las olas!",
+    "fa": "ببین موج‌ها چقدر بلندند!"
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای بیان شدت، صفت با فاعل هماهنگ می‌شود."
+    }
+   ]
+  }
+ },
+ {
+  "id": "nominalizacion",
+  "level": "B2",
+  "titleEs": "Nominalización de verbos y adjetivos",
+  "titleFa": "اسم‌سازی از فعل و صفت",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "reparación",
+     "fa": "نام کار",
+     "r": "a",
+     "ex": "reparar → reparación"
+    },
+    {
+     "head": "claridad",
+     "fa": "نام ویژگی",
+     "r": "b",
+     "ex": "claro → claridad"
+    }
+   ]
+  },
+  "formula": "Verbo / adjetivo → {a|sustantivo}",
+  "examples": [
+   {
+    "es": "La {a|limpieza del patio} será el sábado.",
+    "fa": "نظافت حیاط شنبه انجام می‌شود."
+   },
+   {
+    "es": "La {b|oscuridad} del túnel nos asustó.",
+    "fa": "تاریکی تونل ما را ترساند."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "اسمِ هر فعل یا صفت را جداگانه یاد بگیرید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "relativos-formales",
+  "level": "B2",
+  "titleEs": "Cuyo y relativos con preposición",
+  "titleFa": "موصول ملکی و حرف اضافه",
+  "diagram": {
+   "type": "split",
+   "mid": "↔",
+   "panels": [
+    {
+     "head": "cuyas fotos",
+     "fa": "هماهنگی با اسم بعدی",
+     "r": "a",
+     "ex": "una autora cuyas fotos vi"
+    },
+    {
+     "head": "con quien",
+     "fa": "حرف اضافه پیش از موصول",
+     "r": "b",
+     "ex": "el guía con quien fui"
+    }
+   ]
+  },
+  "formula": "{a|Cuyo/a/os/as} + nombre · {b|Preposición} + relativo",
+  "examples": [
+   {
+    "es": "Llamé al vecino {a|cuya bici} encontré.",
+    "fa": "به همسایه‌ای زنگ زدم که دوچرخه‌اش را پیدا کردم."
+   },
+   {
+    "es": "Esa es la clínica {b|en la que} trabajáis.",
+    "fa": "آن همان درمانگاهی است که در آن کار می‌کنید."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "بعد از `cuyo` و صورت‌هایش حرف تعریف نمی‌آید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "conectores-argumentativos",
+  "level": "B2",
+  "titleEs": "Contraste, consecuencia y reformulación",
+  "titleFa": "پیوندهای تقابل، نتیجه و بازگویی",
+  "diagram": {
+   "type": "grid",
+   "cols": 3,
+   "cells": [
+    {
+     "p": "تقابل",
+     "f": "sin embargo",
+     "r": "a"
+    },
+    {
+     "p": "نتیجه",
+     "f": "por tanto",
+     "r": "b"
+    },
+    {
+     "p": "بازگویی",
+     "f": "es decir",
+     "r": "c"
+    }
+   ]
+  },
+  "formula": "{a|Contraste} · {b|Consecuencia} · {c|Reformulación}",
+  "examples": [
+   {
+    "es": "Era fácil en teoría. {a|Sin embargo}, nadie lo consiguió.",
+    "fa": "در تئوری آسان بود. بااین‌حال، هیچ‌کس موفق نشد."
+   },
+   {
+    "es": "No quedan plazas. {b|Por tanto}, cerramos la inscripción.",
+    "fa": "ظرفیت تکمیل شده است، بنابراین ثبت‌نام را می‌بندیم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "پیونددهنده را با توجه به رابطهٔ دو جمله انتخاب کنید."
+    }
+   ]
+  }
+ },
+ {
+  "id": "marcadores-de-organizacion",
+  "level": "B2",
+  "titleEs": "Orden, digresión y cierre",
+  "titleFa": "نشانگرهای ترتیب، گریز و پایان",
+  "diagram": {
+   "type": "grid",
+   "cols": 2,
+   "cells": [
+    {
+     "p": "شروع",
+     "f": "en primer lugar",
+     "r": "a"
+    },
+    {
+     "p": "ادامه",
+     "f": "a continuación",
+     "r": "b"
+    },
+    {
+     "p": "حاشیه",
+     "f": "por cierto",
+     "r": "c"
+    },
+    {
+     "p": "خلاصه",
+     "f": "en resumen",
+     "r": "d"
+    }
+   ]
+  },
+  "formula": "{a|Orden} · {c|Digresión} · {d|Cierre}",
+  "examples": [
+   {
+    "es": "{b|A continuación}, abrid la válvula despacio.",
+    "fa": "بعد شیر را آرام باز کنید."
+   },
+   {
+    "es": "{d|En resumen}, nos falta tiempo.",
+    "fa": "خلاصه اینکه وقت کم داریم."
+   }
+  ],
+  "bottom": {
+   "type": "triggers",
+   "cols": [
+    {
+     "label": "نکته",
+     "items": "برای نکتهٔ آخر `por último` و برای جمع‌بندی `en resumen` را به کار ببرید."
+    }
+   ]
+  }
+ }
+]

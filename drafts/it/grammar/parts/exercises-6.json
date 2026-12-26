@@ -1,0 +1,873 @@
+{
+  "version": 1,
+  "exercises": {
+    "discorso-indiretto-al-passato": [
+      {
+        "id": "discorso-indiretto-al-passato.e1",
+        "type": "choice",
+        "prompt": "«Arriverò martedì», disse Lea. Usa il condizionale passato: Lea disse che ___ martedì.",
+        "options": [
+          "sarebbe arrivata",
+          "era arrivata",
+          "arriverà"
+        ],
+        "answer": 0,
+        "explanationFa": "رسیدن در زمانِ گفته هنوز در پیش بود و `sarebbe arrivata` آینده در گذشته را نشان می‌دهد."
+      },
+      {
+        "id": "discorso-indiretto-al-passato.e2",
+        "type": "choice",
+        "prompt": "«Ho perso le chiavi», disse Omar. Usa il trapassato prossimo: Omar disse che ___ le chiavi.",
+        "options": [
+          "perdeva",
+          "avrebbe perso",
+          "aveva perso"
+        ],
+        "answer": 2,
+        "explanationFa": "گم شدن کلیدها قبل از گفته است و `aveva perso` ماضی بعید است."
+      },
+      {
+        "id": "discorso-indiretto-al-passato.e3",
+        "type": "choice",
+        "prompt": "Il 3 maggio Nora disse: «Parto domani». A giugno racconti: Nora disse che partiva ___.",
+        "options": [
+          "il giorno prima",
+          "il giorno dopo",
+          "quel giorno"
+        ],
+        "answer": 1,
+        "explanationFa": "روز حرکت چهارم مه، یعنی یک روز بعد از گفته است. `Il giorno dopo` همین فاصله را بیان می‌کند."
+      },
+      {
+        "id": "discorso-indiretto-al-passato.e4",
+        "type": "choice",
+        "prompt": "«Sono in ufficio», disse Irene. Completa con l’imperfetto: Irene disse che ___ in ufficio.",
+        "options": [
+          "era",
+          "è",
+          "sarebbe stata"
+        ],
+        "answer": 0,
+        "explanationFa": "حضور در دفتر هم‌زمان با گفته است و `era` شکل گذشتهٔ ناتمام است."
+      },
+      {
+        "id": "discorso-indiretto-al-passato.e5",
+        "type": "choice",
+        "prompt": "«Conosci Mia?», mi chiese Dario. Dario mi chiese ___ conoscevo Mia.",
+        "options": [
+          "che",
+          "se",
+          "dove"
+        ],
+        "answer": 1,
+        "explanationFa": "پرسش دربارهٔ آشنا بودن با میاست و جواب بله یا خیر دارد، پس `se` می‌آید."
+      }
+    ],
+    "periodo-ipotetico-irreale-e-misto": [
+      {
+        "id": "periodo-ipotetico-irreale-e-misto.e1",
+        "type": "choice",
+        "prompt": "Non ho studiato. Completa l’ipotesi sul passato: se ___ di più, avrei superato l’esame.",
+        "options": [
+          "avrei studiato",
+          "studierò",
+          "avessi studiato"
+        ],
+        "answer": 2,
+        "explanationFa": "درس خواندن شرطی است که در گذشته محقق نشده و با `avessi studiato` بیان می‌شود."
+      },
+      {
+        "id": "periodo-ipotetico-irreale-e-misto.e2",
+        "type": "choice",
+        "prompt": "Non siamo usciti in orario. Se fossimo usciti prima, ___ l’ultimo autobus. Usa il condizionale passato.",
+        "options": [
+          "avremmo preso",
+          "prenderemo",
+          "avessimo preso"
+        ],
+        "answer": 0,
+        "explanationFa": "گرفتن اتوبوس نتیجه‌ای فرضی در گذشته است، پس `avremmo preso` می‌آید."
+      },
+      {
+        "id": "periodo-ipotetico-irreale-e-misto.e3",
+        "type": "choice",
+        "prompt": "Ieri non ho caricato il telefono. Se l’avessi caricato, ora ___ abbastanza batteria.",
+        "options": [
+          "avessi",
+          "avrei avuto ieri",
+          "avrei"
+        ],
+        "answer": 2,
+        "explanationFa": "نتیجه به همین حالا مربوط است و `avrei` شرطیِ حال است."
+      },
+      {
+        "id": "periodo-ipotetico-irreale-e-misto.e4",
+        "type": "choice",
+        "prompt": "Non so guidare. Se ___ guidare, ieri avrei noleggiato un’auto. Usa il congiuntivo imperfetto.",
+        "options": [
+          "avrei saputo",
+          "sapessi",
+          "saprei"
+        ],
+        "answer": 1,
+        "explanationFa": "رانندگی بلد بودن یک توانایی است. شکل گذشتهٔ ناتمامِ التزامیِ آن `sapessi` است."
+      },
+      {
+        "id": "periodo-ipotetico-irreale-e-misto.e5",
+        "type": "choice",
+        "prompt": "«Se avessi accettato quel lavoro, oggi vivrei a Parma.» Quando si collocherebbe il risultato?",
+        "options": [
+          "Prima della proposta.",
+          "Nel momento in cui è arrivata la proposta.",
+          "Nel presente."
+        ],
+        "answer": 2,
+        "explanationFa": "قید `oggi` و فعل `vivrei` نشان می‌دهند که نتیجهٔ فرضی به زمان حال مربوط است."
+      }
+    ],
+    "congiuntivo-indipendente": [
+      {
+        "id": "congiuntivo-indipendente.e1",
+        "type": "choice",
+        "prompt": "Completa l’augurio al congiuntivo: che il viaggio ___ bene!",
+        "options": [
+          "andare",
+          "vada",
+          "andate"
+        ],
+        "answer": 1,
+        "explanationFa": "در آرزویی که با `che` شروع شده، `vada` حالِ التزامیِ سوم‌شخص مفرد است."
+      },
+      {
+        "id": "congiuntivo-indipendente.e2",
+        "type": "choice",
+        "prompt": "Invita una cliente a entrare dandole del Lei: ___ pure, signora.",
+        "options": [
+          "Entri",
+          "Entra",
+          "Entrate"
+        ],
+        "answer": 0,
+        "explanationFa": "برای دعوت محترمانه از یک نفر با `Lei`، شکل `Entri` می‌آید."
+      },
+      {
+        "id": "congiuntivo-indipendente.e3",
+        "type": "choice",
+        "prompt": "Oggi non sono libero. Esprimi un desiderio con il congiuntivo imperfetto: magari ___ libero!",
+        "options": [
+          "sarò",
+          "sia",
+          "fossi"
+        ],
+        "answer": 2,
+        "explanationFa": "گوینده آرزو می‌کند همین حالا آزاد باشد. `Fossi` گذشتهٔ ناتمامِ التزامی است."
+      },
+      {
+        "id": "congiuntivo-indipendente.e4",
+        "type": "choice",
+        "prompt": "Ieri non ho chiamato mia sorella e ora me ne pento. Magari l’___!",
+        "options": [
+          "avrei chiamata",
+          "avessi chiamata",
+          "chiamerò"
+        ],
+        "answer": 1,
+        "explanationFa": "حسرت به تماسِ انجام‌نشده در گذشته مربوط است و `avessi chiamata` آن را بیان می‌کند."
+      },
+      {
+        "id": "congiuntivo-indipendente.e5",
+        "type": "choice",
+        "prompt": "Quale frase è un ordine rivolto ai presenti?",
+        "options": [
+          "Che nessuno tocchi i quadri!",
+          "Magari potessi dipingere così!",
+          "Che bella mostra!"
+        ],
+        "answer": 0,
+        "explanationFa": "با `Che nessuno tocchi` به حاضران دستور می‌دهیم به تابلوها دست نزنند."
+      }
+    ],
+    "fare-e-lasciare-causativi": [
+      {
+        "id": "fare-e-lasciare-causativi.e1",
+        "type": "choice",
+        "prompt": "Sostituisci «i bambini» con un pronome: faccio uscire i bambini. ___ faccio uscire.",
+        "options": [
+          "Gli",
+          "Li",
+          "Le"
+        ],
+        "answer": 1,
+        "explanationFa": "بچه‌ها انجام‌دهندهٔ `uscire` هستند و در این ساخت با ضمیر مستقیمِ جمعِ `li` می‌آیند."
+      },
+      {
+        "id": "fare-e-lasciare-causativi.e2",
+        "type": "choice",
+        "prompt": "Sostituisci «a Luca» con un pronome: faccio leggere il contratto a Luca. ___ faccio leggere il contratto.",
+        "options": [
+          "Lo",
+          "Li",
+          "Gli"
+        ],
+        "answer": 2,
+        "explanationFa": "مفعول مستقیم `il contratto` است و برای `a Luca` ضمیر غیرمستقیمِ `gli` را می‌آوریم."
+      },
+      {
+        "id": "fare-e-lasciare-causativi.e3",
+        "type": "choice",
+        "prompt": "Nella frase «Il direttore fa firmare il modulo a Nina», chi firma?",
+        "options": [
+          "Nina.",
+          "Il direttore.",
+          "Il modulo."
+        ],
+        "answer": 0,
+        "explanationFa": "نینا فرم را امضا می‌کند و مدیر از او می‌خواهد این کار را انجام دهد."
+      },
+      {
+        "id": "fare-e-lasciare-causativi.e4",
+        "type": "choice",
+        "prompt": "Sostituisci «Marta» con un pronome diretto: lascio Marta scegliere il posto. ___ lascio scegliere il posto.",
+        "options": [
+          "Lo",
+          "Gli",
+          "La"
+        ],
+        "answer": 2,
+        "explanationFa": "نام مارتا در این جمله مفعول مستقیم است و با `la` جایگزین می‌شود."
+      },
+      {
+        "id": "fare-e-lasciare-causativi.e5",
+        "type": "choice",
+        "prompt": "Quale frase indica che permetto ai ragazzi di restare?",
+        "options": [
+          "Faccio uscire i ragazzi.",
+          "Lascio restare i ragazzi.",
+          "Impedisco ai ragazzi di restare."
+        ],
+        "answer": 1,
+        "explanationFa": "در `Lascio restare i ragazzi`، به بچه‌ها اجازه می‌دهم بمانند."
+      }
+    ],
+    "passivo-con-venire-e-andare": [
+      {
+        "id": "passivo-con-venire-e-andare.e1",
+        "type": "choice",
+        "prompt": "Descrivi l’azione abituale con «venire»: le scale ___ lavate ogni mattina.",
+        "options": [
+          "viene",
+          "sono venute",
+          "vengono"
+        ],
+        "answer": 2,
+        "explanationFa": "فاعل جمع است و برای عملِ همیشگی در زمان حال، `vengono` می‌آید."
+      },
+      {
+        "id": "passivo-con-venire-e-andare.e2",
+        "type": "choice",
+        "prompt": "Quale frase impone di chiudere le finestre?",
+        "options": [
+          "Le finestre vengono chiuse alle sei.",
+          "Le finestre vanno chiuse.",
+          "Le finestre sono rimaste chiuse."
+        ],
+        "answer": 1,
+        "explanationFa": "در این جمله `vanno chiuse` یعنی پنجره‌ها باید بسته شوند."
+      },
+      {
+        "id": "passivo-con-venire-e-andare.e3",
+        "type": "choice",
+        "prompt": "Completa con il passivo di necessità: i pacchi ___ entro le dodici.",
+        "options": [
+          "vanno spediti",
+          "va spedito",
+          "vanno spedite"
+        ],
+        "answer": 0,
+        "explanationFa": "فاعل `i pacchi` مذکرِ جمع است و `vanno spediti` با آن مطابقت دارد."
+      },
+      {
+        "id": "passivo-con-venire-e-andare.e4",
+        "type": "choice",
+        "prompt": "Completa il passivo al passato prossimo: la strada ___ ieri.",
+        "options": [
+          "è venuta riaperta",
+          "è stato riaperto",
+          "è stata riaperta"
+        ],
+        "answer": 2,
+        "explanationFa": "برای این زمانِ مرکب از `è stata riaperta` استفاده می‌کنیم که با `la strada` هم هماهنگ است."
+      },
+      {
+        "id": "passivo-con-venire-e-andare.e5",
+        "type": "choice",
+        "prompt": "Usa «venire» al futuro semplice: la graduatoria ___ pubblicata domani.",
+        "options": [
+          "veniva",
+          "verrà",
+          "verranno"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `verrà` آیندهٔ ساده و مفرد است و انتشار فهرست را بیان می‌کند."
+      }
+    ],
+    "reggenze-verbali": [
+      {
+        "id": "reggenze-verbali.e1",
+        "type": "choice",
+        "prompt": "Puoi contare ___ noi per il trasloco.",
+        "options": [
+          "su",
+          "da",
+          "in"
+        ],
+        "answer": 0,
+        "explanationFa": "کسی را که روی کمکش حساب می‌کنیم، با `contare su` معرفی می‌کنیم."
+      },
+      {
+        "id": "reggenze-verbali.e2",
+        "type": "choice",
+        "prompt": "Il prezzo finale dipende ___ numero di iscritti.",
+        "options": [
+          "al",
+          "dal",
+          "sul"
+        ],
+        "answer": 1,
+        "explanationFa": "فعل `dipendere` با `da` می‌آید و ترکیبِ آن با `il` به شکل `dal` نوشته می‌شود."
+      },
+      {
+        "id": "reggenze-verbali.e3",
+        "type": "choice",
+        "prompt": "Paolo ha smesso ___ bere caffè la sera.",
+        "options": [
+          "a",
+          "per",
+          "di"
+        ],
+        "answer": 2,
+        "explanationFa": "برای کاری که دیگر انجام نمی‌دهیم، از `smettere di` و مصدر استفاده می‌کنیم."
+      },
+      {
+        "id": "reggenze-verbali.e4",
+        "type": "choice",
+        "prompt": "Non riusciamo ___ aprire il cancello.",
+        "options": [
+          "ad",
+          "di",
+          "da"
+        ],
+        "answer": 0,
+        "explanationFa": "فعل `riuscire` با `a` و مصدر می‌آید. اینجا پیش از `aprire` شکل `ad` آمده است."
+      },
+      {
+        "id": "reggenze-verbali.e5",
+        "type": "choice",
+        "prompt": "Preferisco ___ qui finché non smette di piovere.",
+        "options": [
+          "di aspettare",
+          "ad aspettare",
+          "aspettare"
+        ],
+        "answer": 2,
+        "explanationFa": "در این جمله، مصدرِ `aspettare` مستقیماً پس از `preferisco` می‌آید."
+      }
+    ],
+    "participio-presente": [
+      {
+        "id": "participio-presente.e1",
+        "type": "choice",
+        "prompt": "Completa con il participio presente al plurale: i moduli ___ errori vanno corretti.",
+        "options": [
+          "contenente",
+          "contenenti",
+          "contenevano"
+        ],
+        "answer": 1,
+        "explanationFa": "شکلِ `contenenti` با اسمِ جمعِ `i moduli` هماهنگ است."
+      },
+      {
+        "id": "participio-presente.e2",
+        "type": "choice",
+        "prompt": "Quale espressione equivale a «gli avvisi che riguardano la mensa»?",
+        "options": [
+          "Gli avvisi riguardati dalla mensa.",
+          "Gli avvisi riguardante la mensa.",
+          "Gli avvisi riguardanti la mensa."
+        ],
+        "answer": 2,
+        "explanationFa": "در `gli avvisi riguardanti la mensa`، صورتِ وصفی به‌جای جملهٔ موصولی آمده و جمع است."
+      },
+      {
+        "id": "participio-presente.e3",
+        "type": "choice",
+        "prompt": "Completa con la forma adatta: aveva una voce ___.",
+        "options": [
+          "tremanti",
+          "tremante",
+          "tremando"
+        ],
+        "answer": 1,
+        "explanationFa": "برای توصیفِ اسمِ مفردِ `voce` از `tremante` استفاده می‌کنیم."
+      },
+      {
+        "id": "participio-presente.e4",
+        "type": "choice",
+        "prompt": "Chi è «il richiedente» in un modulo di rimborso?",
+        "options": [
+          "La persona che chiede il rimborso.",
+          "La persona che autorizza il rimborso.",
+          "La persona che consegna i moduli vuoti."
+        ],
+        "answer": 0,
+        "explanationFa": "در فرمِ بازپرداخت، `il richiedente` کسی است که بازپرداخت را درخواست می‌کند."
+      },
+      {
+        "id": "participio-presente.e5",
+        "type": "choice",
+        "prompt": "Sciogli la relativa implicita: «La sala ospitante la mostra è al primo piano».",
+        "options": [
+          "La mostra che ospita la sala è al primo piano.",
+          "La sala che chiude la mostra è al primo piano.",
+          "La sala che ospita la mostra è al primo piano."
+        ],
+        "answer": 2,
+        "explanationFa": "صورتِ `ospitante` به سالن برمی‌گردد و یعنی نمایشگاه در آن برگزار می‌شود."
+      }
+    ],
+    "participio-passato-assoluto": [
+      {
+        "id": "participio-passato-assoluto.e1",
+        "type": "choice",
+        "prompt": "___ la lezione, gli studenti sono usciti. (Verbo «finire».)",
+        "options": [
+          "Finito",
+          "Finita",
+          "Finite"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `la lezione` که مؤنثِ مفرد است، شکلِ `finita` می‌آید."
+      },
+      {
+        "id": "participio-passato-assoluto.e2",
+        "type": "choice",
+        "prompt": "___ i lavori, il ponte è stato riaperto. (Verbo «concludere».)",
+        "options": [
+          "Conclusi",
+          "Concluso",
+          "Concluse"
+        ],
+        "answer": 0,
+        "explanationFa": "اسم مفعولِ `conclusi` با `i lavori` در مذکر و جمع مطابقت دارد."
+      },
+      {
+        "id": "participio-passato-assoluto.e3",
+        "type": "choice",
+        "prompt": "In «Partiti gli ospiti, abbiamo sparecchiato», chi è partito?",
+        "options": [
+          "Chi parla.",
+          "Gli ospiti.",
+          "Tutti, compreso chi parla."
+        ],
+        "answer": 1,
+        "explanationFa": "فاعلِ `partiti` خودِ مهمان‌ها هستند. جمع کردن سفره یا میز کارِ گوینده و همراهانش است."
+      },
+      {
+        "id": "participio-passato-assoluto.e4",
+        "type": "choice",
+        "prompt": "Quale frase esplicita «Chiusa la porta, il corridoio rimase al buio»?",
+        "options": [
+          "Prima che la porta fosse chiusa, il corridoio rimase al buio.",
+          "Il corridoio rimase al buio perché la porta si aprì.",
+          "Dopo che la porta fu chiusa, il corridoio rimase al buio."
+        ],
+        "answer": 2,
+        "explanationFa": "ساختِ `Chiusa la porta` در این روایت، بسته شدنِ در را پیش از توصیفِ راهرو قرار می‌دهد."
+      },
+      {
+        "id": "participio-passato-assoluto.e5",
+        "type": "choice",
+        "prompt": "Una volta ___ le fatture, faremo il bonifico. (Verbo «ricevere».)",
+        "options": [
+          "ricevute",
+          "ricevuta",
+          "ricevuti"
+        ],
+        "answer": 0,
+        "explanationFa": "صورتِ `ricevute` با `le fatture` در مؤنث و جمع هماهنگ است."
+      }
+    ],
+    "gerundio-composto": [
+      {
+        "id": "gerundio-composto.e1",
+        "type": "choice",
+        "prompt": "Usa il gerundio composto: ___ il biglietto online, ho saltato la coda.",
+        "options": [
+          "Comprando",
+          "Essendo comprato",
+          "Avendo comprato"
+        ],
+        "answer": 2,
+        "explanationFa": "خرید بلیت پیش از رد شدن از صف انجام شده و `comprare` با `avere` می‌آید."
+      },
+      {
+        "id": "gerundio-composto.e2",
+        "type": "choice",
+        "prompt": "Marta e Lena, ___ presto, hanno trovato posto. (Gerundio composto di «arrivare».)",
+        "options": [
+          "avendo arrivato",
+          "essendo arrivate",
+          "essendo arrivati"
+        ],
+        "answer": 1,
+        "explanationFa": "برای `arrivare` از `essendo` استفاده می‌کنیم و `arrivate` با دو فاعل مؤنث هماهنگ است."
+      },
+      {
+        "id": "gerundio-composto.e3",
+        "type": "choice",
+        "prompt": "Completa con il gerundio composto di «accorgersi»: ___ del guasto, Lia ha chiamato l’assistenza.",
+        "options": [
+          "Accorgendosi",
+          "Avendosi accorta",
+          "Essendosi accorta"
+        ],
+        "answer": 2,
+        "explanationFa": "در `essendosi accorta`، ضمیر `si` به `essendo` می‌چسبد و `accorta` با لیا هماهنگ است."
+      },
+      {
+        "id": "gerundio-composto.e4",
+        "type": "choice",
+        "prompt": "In «Avendo già pranzato, Luca ha preso solo un caffè», che cosa è successo prima?",
+        "options": [
+          "Luca ha preso il caffè.",
+          "Luca ha pranzato.",
+          "Luca ha pranzato dopo il caffè."
+        ],
+        "answer": 1,
+        "explanationFa": "ساختِ `Avendo già pranzato` نشان می‌دهد لوکا پیش از گرفتن قهوه ناهار خورده بود."
+      },
+      {
+        "id": "gerundio-composto.e5",
+        "type": "choice",
+        "prompt": "Quale frase rende espliciti i due soggetti in «Dopo che Ada ha finito, noi siamo usciti»?",
+        "options": [
+          "Ada ha finito, poi noi siamo usciti.",
+          "Avendo finito, noi siamo usciti.",
+          "Dopo aver finito, noi e Ada siamo usciti."
+        ],
+        "answer": 0,
+        "explanationFa": "در گزینهٔ درست، آدا کارش را تمام می‌کند و `noi` فاعلِ بیرون رفتن است."
+      }
+    ],
+    "frasi-scisse-e-dislocazioni": [
+      {
+        "id": "frasi-scisse-e-dislocazioni.e1",
+        "type": "choice",
+        "prompt": "Quale frase mette «Marta» in rilievo con una frase scissa?",
+        "options": [
+          "Marta ha prenotato ieri.",
+          "La prenotazione di Marta è pronta.",
+          "È Marta che ha prenotato."
+        ],
+        "answer": 2,
+        "explanationFa": "ساختِ `È Marta che` مارتا را به‌عنوان کسی که رزرو کرده برجسته می‌کند."
+      },
+      {
+        "id": "frasi-scisse-e-dislocazioni.e2",
+        "type": "choice",
+        "prompt": "Completa la dislocazione a sinistra: le chiavi, ___ porto io.",
+        "options": [
+          "li",
+          "le",
+          "lo"
+        ],
+        "answer": 1,
+        "explanationFa": "مفعولِ `le chiavi` مؤنثِ جمع است و با ضمیرِ `le` از سر گرفته می‌شود."
+      },
+      {
+        "id": "frasi-scisse-e-dislocazioni.e3",
+        "type": "choice",
+        "prompt": "Quale frase ha una dislocazione a destra?",
+        "options": [
+          "L’ho già visto, quel film.",
+          "Quel film, l’ho già visto.",
+          "È quel film che ho già visto."
+        ],
+        "answer": 0,
+        "explanationFa": "در `L’ho già visto, quel film`، ضمیر در جمله آمده و موضوعِ `quel film` در پایان تکرار شده است."
+      },
+      {
+        "id": "frasi-scisse-e-dislocazioni.e4",
+        "type": "choice",
+        "prompt": "In «È domani che parte Giulia», quale informazione è messa in rilievo?",
+        "options": [
+          "La persona che parte.",
+          "Il giorno della partenza.",
+          "La destinazione del viaggio."
+        ],
+        "answer": 1,
+        "explanationFa": "بخشِ برجستهٔ جمله `domani` است و روز حرکت را مشخص می‌کند."
+      },
+      {
+        "id": "frasi-scisse-e-dislocazioni.e5",
+        "type": "choice",
+        "prompt": "Riprendi «a Marco» con un pronome: a Marco, ___ telefono stasera.",
+        "options": [
+          "lo",
+          "la",
+          "gli"
+        ],
+        "answer": 2,
+        "explanationFa": "در `telefonare a Marco`، مارکو طرفِ تماس است و ضمیر غیرمستقیمِ `gli` به او برمی‌گردد."
+      }
+    ],
+    "posizione-dell-aggettivo-e-significato": [
+      {
+        "id": "posizione-dell-aggettivo-e-significato.e1",
+        "type": "choice",
+        "prompt": "Completa indicando che conosci Paolo da molti anni: Paolo è ___.",
+        "options": [
+          "un vecchio amico",
+          "un amico vecchio",
+          "un nuovo amico"
+        ],
+        "answer": 0,
+        "explanationFa": "`Un vecchio amico` از دوستیِ دیرینه می‌گوید."
+      },
+      {
+        "id": "posizione-dell-aggettivo-e-significato.e2",
+        "type": "choice",
+        "prompt": "Quale espressione indica che il risultato è sicuro?",
+        "options": [
+          "Un certo risultato.",
+          "Un risultato incerto.",
+          "Un risultato certo."
+        ],
+        "answer": 2,
+        "explanationFa": "در `un risultato certo`، صفت به قطعیتِ نتیجه اشاره دارد."
+      },
+      {
+        "id": "posizione-dell-aggettivo-e-significato.e3",
+        "type": "choice",
+        "prompt": "Scegli l’espressione che indica mancanza di denaro.",
+        "options": [
+          "Un uomo ricco.",
+          "Un uomo povero.",
+          "Un caro amico."
+        ],
+        "answer": 1,
+        "explanationFa": "در `un uomo povero`، صفت وضعِ مالیِ مرد را بیان می‌کند."
+      },
+      {
+        "id": "posizione-dell-aggettivo-e-significato.e4",
+        "type": "choice",
+        "prompt": "«Ada è stata una grande donna: ha aperto la strada a molte ricercatrici». Che cosa esprime «grande»?",
+        "options": [
+          "Un giudizio sulla sua altezza.",
+          "Un’indicazione sulla sua età.",
+          "Ammirazione per ciò che ha fatto."
+        ],
+        "answer": 2,
+        "explanationFa": "بافتِ جمله دستاوردِ آدا را توضیح می‌دهد و `grande` نشانهٔ تحسین است."
+      },
+      {
+        "id": "posizione-dell-aggettivo-e-significato.e5",
+        "type": "choice",
+        "prompt": "Completa specificando le dimensioni: per sistemare quaranta sedie ci serve ___.",
+        "options": [
+          "una grande occasione",
+          "una sala grande",
+          "una sala piccola"
+        ],
+        "answer": 1,
+        "explanationFa": "در `una sala grande`، اندازهٔ سالن را برای جا دادن صندلی‌ها مشخص می‌کنیم."
+      }
+    ],
+    "connettivi-argomentativi-avanzati": [
+      {
+        "id": "connettivi-argomentativi-avanzati.e1",
+        "type": "choice",
+        "prompt": "Scegli il connettivo di conclusione: il termine è scaduto. ___, non si accettano altre domande.",
+        "options": [
+          "Pertanto",
+          "Tuttavia",
+          "Al contrario"
+        ],
+        "answer": 0,
+        "explanationFa": "نپذیرفتن درخواست‌های تازه نتیجهٔ سررسیدنِ مهلت است و `Pertanto` آن را نشان می‌دهد."
+      },
+      {
+        "id": "connettivi-argomentativi-avanzati.e2",
+        "type": "choice",
+        "prompt": "Introduci un limite senza ritirare il giudizio positivo: il progetto è utile. ___, richiede più tempo del previsto.",
+        "options": [
+          "Dunque",
+          "Ne consegue che",
+          "Tuttavia"
+        ],
+        "answer": 2,
+        "explanationFa": "مفید بودن طرح همچنان پذیرفته است و `Tuttavia` محدودیتِ زمانی را مطرح می‌کند."
+      },
+      {
+        "id": "connettivi-argomentativi-avanzati.e3",
+        "type": "choice",
+        "prompt": "Scegli il connettivo che segnala il contrario: non ha ridotto gli orari. ___, li ha estesi.",
+        "options": [
+          "Per esempio",
+          "Al contrario",
+          "Di conseguenza"
+        ],
+        "answer": 1,
+        "explanationFa": "افزایشِ ساعات در جهت عکسِ کاهش آن‌هاست. `Al contrario` این رابطه را می‌رساند."
+      },
+      {
+        "id": "connettivi-argomentativi-avanzati.e4",
+        "type": "choice",
+        "prompt": "Indica almeno un vantaggio: non abbiamo risolto il guasto. ___, ora sappiamo da dove partire.",
+        "options": [
+          "Se non altro",
+          "Infatti",
+          "In conclusione"
+        ],
+        "answer": 0,
+        "explanationFa": "با `Se non altro` تنها دستاوردی را می‌گوییم که با وجودِ حل نشدن مشکل به دست آمده است."
+      },
+      {
+        "id": "connettivi-argomentativi-avanzati.e5",
+        "type": "choice",
+        "prompt": "Completa introducendo una deduzione: ogni macchina produce dieci pezzi all’ora e le macchine sono tre. ___ la produzione oraria è di trenta pezzi.",
+        "options": [
+          "Al contrario,",
+          "Ne consegue che",
+          "Per esempio,"
+        ],
+        "answer": 1,
+        "explanationFa": "سی قطعه در ساعت از داده‌های قبلی به دست می‌آید. `Ne consegue che` این نتیجه را معرفی می‌کند."
+      }
+    ],
+    "registro-formale": [
+      {
+        "id": "registro-formale.e1",
+        "type": "choice",
+        "prompt": "Scegli l’apertura formale di un’e-mail alla direttrice Marta Villa.",
+        "options": [
+          "Ciao Marta,",
+          "Ehi, Villa!",
+          "Gentile direttrice Villa,"
+        ],
+        "answer": 2,
+        "explanationFa": "در آغاز نامه، `Gentile` همراه با عنوان و نام خانوادگی برای خطاب رسمی مناسب است."
+      },
+      {
+        "id": "registro-formale.e2",
+        "type": "choice",
+        "prompt": "Chiedi un preventivo dando del Lei a una persona.",
+        "options": [
+          "Potrebbe inviarmi un preventivo?",
+          "Mi mandi il preventivo quando vuoi?",
+          "Potresti mandarmi un preventivo?"
+        ],
+        "answer": 0,
+        "explanationFa": "در این درخواست، `Potrebbe` شرطیِ محترمانه و متناسب با خطابِ `Lei` است."
+      },
+      {
+        "id": "registro-formale.e3",
+        "type": "choice",
+        "prompt": "Quale testo è adatto a un avviso scritto all’ingresso di un archivio?",
+        "options": [
+          "Lascia qui la borsa, dai!",
+          "Mi sono dimenticato la borsa all’ingresso.",
+          "Si prega di depositare le borse all’ingresso."
+        ],
+        "answer": 2,
+        "explanationFa": "ساختِ `Si prega di` درخواست را برای همهٔ مراجعه‌کنندگان بیان می‌کند."
+      },
+      {
+        "id": "registro-formale.e4",
+        "type": "choice",
+        "prompt": "Scegli la chiusura adatta a un’e-mail a un fornitore che non conosci.",
+        "options": [
+          "Baci e abbracci.",
+          "Cordiali saluti.",
+          "Ci becchiamo!"
+        ],
+        "answer": 1,
+        "explanationFa": "`Cordiali saluti` پایان‌بندیِ رایجی برای نامهٔ حرفه‌ای است."
+      },
+      {
+        "id": "registro-formale.e5",
+        "type": "choice",
+        "prompt": "Completa la formula dell’avviso: si comunica ___ venerdì lo sportello aprirà alle dieci.",
+        "options": [
+          "di",
+          "per",
+          "che"
+        ],
+        "answer": 2,
+        "explanationFa": "در ساختِ `Si comunica che`، بعد از `che` محتوای اطلاعیه می‌آید."
+      }
+    ],
+    "nominalizzazione": [
+      {
+        "id": "nominalizzazione.e1",
+        "type": "choice",
+        "prompt": "Trasforma «aprire la biblioteca» in un gruppo nominale.",
+        "options": [
+          "La biblioteca aperta.",
+          "L’apertura della biblioteca.",
+          "Aprire la biblioteca."
+        ],
+        "answer": 1,
+        "explanationFa": "عملِ باز کردن را با اسمِ `apertura` می‌آوریم و `della biblioteca` مشخص می‌کند چه چیزی باز می‌شود."
+      },
+      {
+        "id": "nominalizzazione.e2",
+        "type": "choice",
+        "prompt": "Quale nome esprime la qualità indicata da «stabile»?",
+        "options": [
+          "Stabilità.",
+          "Stabilire.",
+          "Stabilmente."
+        ],
+        "answer": 0,
+        "explanationFa": "اسمِ `stabilità` ویژگیِ پایدار بودن را بیان می‌کند."
+      },
+      {
+        "id": "nominalizzazione.e3",
+        "type": "choice",
+        "prompt": "Completa la nominalizzazione di «consegnare i documenti»: la consegna ___ documenti.",
+        "options": [
+          "ai",
+          "dai",
+          "dei"
+        ],
+        "answer": 2,
+        "explanationFa": "مدارک مفعولِ جملهٔ فعلی‌اند. در گروه اسمی، `di` و `i` به شکل `dei` ترکیب می‌شوند."
+      },
+      {
+        "id": "nominalizzazione.e4",
+        "type": "choice",
+        "prompt": "In «la verifica dei conti da parte dei revisori», chi esegue la verifica?",
+        "options": [
+          "I titolari dei conti.",
+          "I revisori.",
+          "Non è indicato."
+        ],
+        "answer": 1,
+        "explanationFa": "عبارتِ `da parte dei revisori` مشخص می‌کند که حسابرس‌ها بررسی را انجام می‌دهند."
+      },
+      {
+        "id": "nominalizzazione.e5",
+        "type": "choice",
+        "prompt": "Quale gruppo nominale mantiene sia l’azione sia il momento menzionato in «il ponte chiuderà lunedì»?",
+        "options": [
+          "La chiusura del ponte prevista per lunedì.",
+          "La chiusura del ponte.",
+          "Il ponte chiuso da lunedì scorso."
+        ],
+        "answer": 0,
+        "explanationFa": "گزینهٔ درست هم بسته شدنِ پل و هم دوشنبه را در گروه اسمی نگه می‌دارد."
+      }
+    ]
+  }
+}

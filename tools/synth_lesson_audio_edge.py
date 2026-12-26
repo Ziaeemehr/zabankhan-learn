@@ -16,9 +16,10 @@ import sys
 
 import edge_tts
 
-VOICES = {"de": ("de-DE-KatjaNeural", "de-DE-ConradNeural"), "es": ("es-ES-ElviraNeural", "es-ES-AlvaroNeural")}
-WOMEN = {"Anna", "Clara", "Eva", "Nina", "Lucía", "Carmen", "Elena", "Nuria"}
-MEN = {"Jonas", "Martin", "Thomas", "Felix", "Álvaro", "Diego", "Javier", "Sergio"}
+VOICES = {"de": ("de-DE-KatjaNeural", "de-DE-ConradNeural"), "es": ("es-ES-ElviraNeural", "es-ES-AlvaroNeural"),
+          "it": ("it-IT-IsabellaNeural", "it-IT-DiegoNeural")}
+WOMEN = {"Anna", "Clara", "Eva", "Nina", "Lucía", "Carmen", "Elena", "Nuria", "Giulia", "Chiara", "Sofia"}
+MEN = {"Jonas", "Martin", "Thomas", "Felix", "Álvaro", "Diego", "Javier", "Sergio", "Marco", "Luca", "Matteo", "Paolo"}
 
 
 async def speak(text, voice):

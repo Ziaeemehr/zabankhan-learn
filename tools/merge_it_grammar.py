@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Validate drafts/it/grammar/parts, write tools/infographics/data-it.json and the app's files/it/grammar/*.json.
+
+    python3 tools/merge_it_grammar.py APP_REPO
+"""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+G = ROOT / "drafts/it/grammar"
+app = Path(sys.argv[1]) / "composeApp/src"
+out = app / "commonMain/composeResources/files/it/grammar"
+
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+parts = range(7)
+notes = [n for p in parts for n in load(G / f"parts/notes-{p}.json")["notes"]]
+exercises = {k: v for p in parts for k, v in load(G / f"parts/exercises-{p}.json")["exercises"].items()}
+posters = [x for p in parts for x in load(G / f"parts/posters-{p}.json")]
+ids = [s["id"] for s in load(G / "syllabus.json")]
+if not ([n["id"] for n in notes] == list(exercises) == [p["id"] for p in posters] == ids):
+    sys.exit("ids or order differ from syllabus.json")
+for n in notes:
+    if not set(n["related"]) <= set(ids):
+        sys.exit(f"{n['id']}: unknown related id")
+    for b in n["blocks"]:
+        for i in b["items"] if b["type"] == "examples" else []:
+            if any(not (0 <= a < z <= len(i["it"]) and i["it"][a:z].strip()) for a, z in i["highlights"]):
+                sys.exit(f"{n['id']}.{i['id']}: bad highlight")
+for k, v in exercises.items():
+    if len(v) != 5 or any(not 0 <= e["answer"] < len(e["options"]) == len(set(e["options"])) for e in v):
+        sys.exit(f"{k}: bad exercises")
+
+(ROOT / "tools/infographics/data-it.json").write_text(json.dumps(posters, ensure_ascii=False, indent=1), encoding="utf-8")
+out.mkdir(parents=True, exist_ok=True)
+data = {
+    "notes": {"version": 1, "notes": notes},
+    "exercises": {"version": 1, "exercises": exercises},
+    "posters": {"version": 1, "posters": [
+        {"id": p["id"], "titleIt": p["titleIt"], "titleFa": p["titleFa"],
+         "file": f"images/it/infographics/{p['id']}.webp", "notes": [p["id"]]} for p in posters]},
+    "index": load(G / "index.json"),
+    "labels": load(app / "commonMain/composeResources/files/en/grammar/labels.json"),
+}
+for name, value in data.items():
+    (out / f"{name}.json").write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+print(len(notes), "notes,", sum(map(len, exercises.values())), "exercises,", len(posters), "posters")

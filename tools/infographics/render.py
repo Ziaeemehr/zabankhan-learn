@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Render French grammar posters (style A, 1080x1920) with Chrome and cwebp.
+"""Render French, English, German, Spanish and Italian grammar posters (style A, 1080x1920) with Chrome and cwebp.
 
-Markup in every text field: {a|text} colors text with role a; `text` marks French
+Markup in every text field: {a|text} colors text with role a; `text` marks learning-language text
 inside Persian (wrapped in <bdi>). Roles (same meaning on every poster):
   a teal   = base form / background / usual / form A
   b orange = event / form B / exception / result
@@ -22,7 +22,6 @@ from tempfile import TemporaryDirectory
 VIOLATIONS = {}
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-OUTPUT = ROOT / "images/fr/infographics"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 W, H = 1080, 1920
 ROLES = "abcdn"
@@ -64,7 +63,7 @@ h1 { font-size:74px; line-height:1.08; letter-spacing:-1.5px; white-space:nowrap
 .bot { background:#ece7fa; flex:0 0 auto; min-height:230px; padding:22px 32px }
 .cols { display:flex; gap:28px; flex-wrap:wrap }
 .cols > div { flex:1 }
-.cols h3 { margin:0 0 6px; font-size:36px }
+.cols h3 { margin:0 0 6px; font-size:36px; text-align:start }
 .cols .fa { font-size:30px }
 .cols p { font-size:34px; font-weight:600; line-height:1.25; text-align:left }
 .cols p.fa { text-align:right }
@@ -150,7 +149,7 @@ for (const el of document.querySelectorAll('[data-fit]')) {
   let s = parseFloat(cs.fontSize);
   while (s > 30 && inner.offsetWidth > avail) { s -= 1; el.style.fontSize = s + 'px'; }
 }
-// French block text must not overflow its box (wrap at spaces only; shrink long words).
+// Learning-language block text must not overflow its box (wrap at spaces only; shrink long words).
 for (const el of document.querySelectorAll('body *')) {
   if (el.clientWidth > 0 && !AR.test(el.textContent) && el.scrollWidth > el.clientWidth + 1) fitText(el, () => el.clientWidth + 1);
 }
@@ -180,7 +179,7 @@ def esc(value):
 
 
 def mk(value):
-    """Escape, then apply {r|text} role spans and `French` bdi runs."""
+    """Escape, then apply {r|text} role spans and backticked bdi runs."""
     text = esc(value)
     text = re.sub(r"\{([a-dn])\|([^{}]+)\}", r'<span class="\1 hl">\2</span>', text)
     return re.sub(r"`([^`]+)`", r'<bdi lang="fr" dir="ltr">\1</bdi>', text)
@@ -226,7 +225,7 @@ def timeline(d):
 
 def tree(d):
     kids = "".join(
-        f'<div class="kid"><div class="leaf" style="{tint(role(k))}"><div class="cond" lang="{k.get("lang", "fa")}" dir="{"ltr" if k.get("lang") == "fr" else "rtl"}">{mk(k["cond"])}</div>'
+        f'<div class="kid"><div class="leaf" style="{tint(role(k))}"><div class="cond" lang="{k.get("lang", "fa")}" dir="{"ltr" if k.get("lang", "fa") != "fa" else "rtl"}">{mk(k["cond"])}</div>'
         f'<div class="ans {role(k)}" data-fit>{mk(k["ans"])}</div></div></div>'
         for k in d["branches"]
     )
@@ -288,54 +287,55 @@ def trig(text):
     return ' lang="fa" dir="rtl" class="fa"' if re.search(r"[\u0600-\u06FF]", text) else ' dir="ltr"'
 
 
-def bottom(b):
+def bottom(b, lang):
     if b["type"] == "triggers":
         cols = "".join(
-            f'<div><h3 class="{role(c)}">{mk(c["label"])}</h3><p{trig(c["items"])}>{mk(c["items"])}</p></div>' for c in b["cols"]
+            f'<div><h3 dir="auto" class="{role(c)}">{mk(c["label"])}</h3><p{trig(c["items"])}>{mk(c["items"])}</p></div>' for c in b["cols"]
         )
         return f'<div class="card bot"><div class="cols">{cols}</div></div>'
-    return f'<div class="card bot note"><p>{mk(b["fr"])}</p>{fa(b["fa"])}</div>'
+    return f'<div class="card bot note"><p>{mk(b[lang])}</p>{fa(b["fa"])}</div>'
 
 
-def build_html(poster):
+def build_html(poster, lang):
     d = poster["diagram"]
     examples = "".join(
-        f'<div class="exi"><p>{mk(e["fr"])}</p>{fa(e["fa"])}</div>' for e in poster["examples"]
+        f'<div class="exi"><p>{mk(e[lang])}</p>{fa(e["fa"])}</div>' for e in poster["examples"]
     )
-    return f"""<!doctype html><html lang="fr"><meta charset="utf-8"><style>{CSS}</style><body>
+    page = f"""<!doctype html><html lang="{lang}"><meta charset="utf-8"><style>{CSS}</style><body>
 <div class="hd"><div class="top"><div class="brand"><img src="{(ROOT / "tools/logo.png").as_uri()}" alt="">Zabankhan · <span lang="fa" dir="rtl">زبان‌خوان</span></div>
 <span class="level">{esc(poster["level"])}</span></div>
-<div class="head"><h1 data-fit>{mk(poster["titleFr"])}</h1>{fa(poster["titleFa"], "sub")}</div></div>
+<div class="head"><h1 data-fit>{mk(poster[f"title{lang.title()}"])}</h1>{fa(poster["titleFa"], "sub")}</div></div>
 <div class="card dia"><div class="stage">{COMPONENTS[d["type"]](d)}</div><div class="formula" data-fit>{mk(poster["formula"])}</div></div>
 <div class="card ex">{examples}</div>
-{bottom(poster["bottom"])}
+{bottom(poster["bottom"], lang)}
 <script>{JS}</script></body></html>"""
+    return page.replace('<bdi lang="fr"', f'<bdi lang="{lang}"')
 
 
-def validate(posters):
+def validate(posters, lang):
     seen = set()
     for p in posters:
         pid = p.get("id", "?")
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", pid) or pid in seen:
             raise ValueError(f"bad or duplicate id: {pid}")
         seen.add(pid)
-        for f in "level titleFr titleFa formula".split():
+        for f in ("level", f"title{lang.title()}", "titleFa", "formula"):
             if not str(p.get(f, "")).strip():
                 raise ValueError(f"{pid}.{f} missing")
         if p["level"] not in LEVELS or p.get("diagram", {}).get("type") not in DIAGRAMS:
             raise ValueError(f"{pid}: bad level or diagram type")
-        if len(p.get("examples", [])) != 2 or any(not e.get("fr") or not e.get("fa") for e in p["examples"]):
-            raise ValueError(f"{pid}: need exactly 2 examples with fr and fa")
-        if not any("{" in e["fr"] for e in p["examples"]):
+        if len(p.get("examples", [])) != 2 or any(not e.get(lang) or not e.get("fa") for e in p["examples"]):
+            raise ValueError(f"{pid}: need exactly 2 examples with {lang} and fa")
+        if not any("{" in e[lang] for e in p["examples"]):
             raise ValueError(f"{pid}: examples need {{role|form}} highlights")
         if p.get("bottom", {}).get("type") not in {"triggers", "note"}:
             raise ValueError(f"{pid}: bad bottom")
 
 
-def render(poster, scratch, destination):
+def render(poster, scratch, destination, lang):
     page = scratch / f'{poster["id"]}.html'
     png = page.with_suffix(".png")
-    page.write_text(build_html(poster), encoding="utf-8")
+    page.write_text(build_html(poster, lang), encoding="utf-8")
     dom = subprocess.run([
         CHROME, "--headless", "--dump-dom", f"--window-size={W},{H}", "--virtual-time-budget=2000",
         f"--user-data-dir={scratch / 'chrome'}", page.as_uri(),
@@ -358,25 +358,29 @@ def render(poster, scratch, destination):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("ids", nargs="*", help="poster IDs (default: all)")
+    parser.add_argument("--lang", choices=("fr", "en", "de", "es", "it"), default="fr", help="poster language (default: fr)")
     parser.add_argument("--check", action="store_true", help="validate data without rendering")
     parser.add_argument("--png-dir", help="also keep PNGs here (for review)")
     args = parser.parse_args()
+    lang = args.lang
+    data_file = "data.json" if lang == "fr" else f"data-{lang}.json"
+    output = ROOT / "images" / lang / "infographics"
     try:
-        posters = json.loads((HERE / "data.json").read_text(encoding="utf-8"))
-        validate(posters)
+        posters = json.loads((HERE / data_file).read_text(encoding="utf-8"))
+        validate(posters, lang)
         by_id = {p["id"]: p for p in posters}
         selected = [by_id[i] for i in dict.fromkeys(args.ids)] if args.ids else posters
         if args.check:
             print(f"Validated {len(posters)} posters.")
             return
-        OUTPUT.mkdir(parents=True, exist_ok=True)
+        output.mkdir(parents=True, exist_ok=True)
         keep = Path(args.png_dir) if args.png_dir else None
         if keep:
             keep.mkdir(parents=True, exist_ok=True)
         with TemporaryDirectory() as work:
             for p in selected:
-                target = OUTPUT / f'{p["id"]}.webp'
-                png = render(p, Path(work), target)
+                target = output / f'{p["id"]}.webp'
+                png = render(p, Path(work), target, lang)
                 if keep:
                     (keep / f'{p["id"]}.png').write_bytes(png.read_bytes())
                 print(target.relative_to(ROOT), "VIOLATIONS: " + "; ".join(VIOLATIONS[p["id"]]) if VIOLATIONS[p["id"]] else "ok")

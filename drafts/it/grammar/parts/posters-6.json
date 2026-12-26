@@ -1,0 +1,618 @@
+[
+  {
+    "id": "discorso-indiretto-al-passato",
+    "level": "B2",
+    "titleIt": "Discorso indiretto",
+    "titleFa": "زمانِ گفته و زمانِ رویداد",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Prima",
+          "fa": "پیش از گفته",
+          "r": "a",
+          "ex": "aveva finito"
+        },
+        {
+          "head": "Dopo",
+          "fa": "پس از گفته",
+          "r": "c",
+          "ex": "avrebbe finito"
+        }
+      ]
+    },
+    "formula": "disse che + {c|avrebbe finito}",
+    "examples": [
+      {
+        "it": "Disse che {a|aveva già chiuso}.",
+        "fa": "گفت که قبلاً بسته است."
+      },
+      {
+        "it": "Disse che {c|avrebbe chiuso più tardi}.",
+        "fa": "گفت که بعدتر می‌بندد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در گزارشِ گذشته، `domani` می‌تواند `il giorno dopo` شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "periodo-ipotetico-irreale-e-misto",
+    "level": "B2",
+    "titleIt": "Ipotesi irreali",
+    "titleFa": "شرطِ گذشته، نتیجهٔ گذشته یا حال",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Allora",
+          "fa": "نتیجه در گذشته",
+          "r": "b",
+          "ex": "avrei vinto"
+        },
+        {
+          "head": "Ora",
+          "fa": "نتیجه در حال",
+          "r": "c",
+          "ex": "sarei qui"
+        }
+      ]
+    },
+    "formula": "se {d|avessi}… → {b|avrei}… / {c|sarei}…",
+    "examples": [
+      {
+        "it": "Se {d|avessi corso}, {b|avrei vinto}.",
+        "fa": "اگر دویده بودم، می‌بردم."
+      },
+      {
+        "it": "Se {d|avessi corso}, ora {c|sarei stanca}.",
+        "fa": "اگر دویده بودم، الان خسته بودم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "زمانِ نتیجه را از بافت جمله پیدا کنید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "congiuntivo-indipendente",
+    "level": "B2",
+    "titleIt": "Congiuntivo autonomo",
+    "titleFa": "آرزو و دستور در جملهٔ مستقل",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Che…!",
+          "fa": "آرزو یا دستور",
+          "r": "a",
+          "ex": "Che vada bene!"
+        },
+        {
+          "head": "Magari…!",
+          "fa": "آرزو یا حسرت",
+          "r": "c",
+          "ex": "Magari potessi!"
+        }
+      ]
+    },
+    "formula": "{a|Che vada!} → {c|Magari fosse!}",
+    "examples": [
+      {
+        "it": "{a|Che nessuno esca!}",
+        "fa": "هیچ‌کس بیرون نرود!"
+      },
+      {
+        "it": "{c|Magari avessi tempo!}",
+        "fa": "کاش وقت داشتم!"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با `Lei` می‌توانید بگویید `Entri pure`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "fare-e-lasciare-causativi",
+    "level": "B2",
+    "titleIt": "Fare e lasciare",
+    "titleFa": "واداشتن یا اجازه دادن",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Fare",
+          "fa": "باعث شدن",
+          "r": "a",
+          "ex": "Faccio entrare."
+        },
+        {
+          "head": "Lasciare",
+          "fa": "اجازه دادن",
+          "r": "b",
+          "ex": "Lascio entrare."
+        }
+      ]
+    },
+    "formula": "{a|fare} / {b|lasciare} + infinito",
+    "examples": [
+      {
+        "it": "{a|Faccio venire} il tecnico.",
+        "fa": "تعمیرکار را خبر می‌کنم بیاید."
+      },
+      {
+        "it": "{b|Li lascio uscire}.",
+        "fa": "می‌گذارم بیرون بروند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در `faccio leggere il testo a Lia`، لیا متن را می‌خواند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "passivo-con-venire-e-andare",
+    "level": "B2",
+    "titleIt": "Venire e andare",
+    "titleFa": "عمل یا ضرورت در مجهول",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Venire",
+          "fa": "انجام شدنِ کار",
+          "r": "a",
+          "ex": "viene aperto"
+        },
+        {
+          "head": "Andare",
+          "fa": "لزومِ انجام کار",
+          "r": "b",
+          "ex": "va aperto"
+        }
+      ]
+    },
+    "formula": "{a|viene} / {b|va} + participio",
+    "examples": [
+      {
+        "it": "Il museo {a|viene chiuso} alle sei.",
+        "fa": "موزه را ساعت شش می‌بندند."
+      },
+      {
+        "it": "La porta {b|va chiusa} a chiave.",
+        "fa": "در را باید قفل کرد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اسم مفعول با فاعل هماهنگ می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "reggenze-verbali",
+    "level": "B2",
+    "titleIt": "Reggenze verbali",
+    "titleFa": "حرف اضافه را با فعل یاد بگیرید",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Nome",
+          "fa": "پیش از اسم",
+          "r": "a",
+          "ex": "dipendere da"
+        },
+        {
+          "head": "Infinito",
+          "fa": "پیش از مصدر",
+          "r": "b",
+          "ex": "smettere di"
+        }
+      ]
+    },
+    "formula": "{a|contare su} · {b|riuscire a}",
+    "examples": [
+      {
+        "it": "Il prezzo {a|dipende dal} peso.",
+        "fa": "قیمت به وزن بستگی دارد."
+      },
+      {
+        "it": "Non {b|riesco a} dormire.",
+        "fa": "خوابم نمی‌برد."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در `preferisco aspettare`، مصدر مستقیم می‌آید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "participio-presente",
+    "level": "B2",
+    "titleIt": "Participio presente",
+    "titleFa": "صفت و موصول کوتاه در نوشتار",
+    "diagram": {
+      "type": "split",
+      "mid": "=",
+      "panels": [
+        {
+          "head": "Participio",
+          "fa": "صورت کوتاه",
+          "r": "a",
+          "ex": "norme riguardanti"
+        },
+        {
+          "head": "Relativa",
+          "fa": "صورت بازشده",
+          "r": "b",
+          "ex": "norme che riguardano"
+        }
+      ]
+    },
+    "formula": "{a|riguardanti} = {b|che riguardano}",
+    "examples": [
+      {
+        "it": "Ha una voce {a|tremante}.",
+        "fa": "صدایش می‌لرزد."
+      },
+      {
+        "it": "Leggi le norme {a|riguardanti} i resi.",
+        "fa": "مقررات مربوط به پس دادن کالا را بخوان."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "مفرد `-e` و جمع `-i` دارد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "participio-passato-assoluto",
+    "level": "B2",
+    "titleIt": "Participio assoluto",
+    "titleFa": "اسم مفعول با فاعلِ خودش",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Participio",
+          "fa": "با اسم هماهنگ است",
+          "r": "a",
+          "ex": "Finita"
+        },
+        {
+          "head": "Soggetto",
+          "fa": "چیزی که تمام شد",
+          "r": "b",
+          "ex": "la lezione"
+        }
+      ]
+    },
+    "formula": "{a|Finita} + {b|la lezione}",
+    "examples": [
+      {
+        "it": "{a|Chiuse} {b|le porte}, iniziò il film.",
+        "fa": "درها که بسته شد، فیلم شروع شد."
+      },
+      {
+        "it": "{a|Partiti} {b|gli ospiti}, riordinammo.",
+        "fa": "مهمان‌ها که رفتند، خانه را مرتب کردیم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در `finite le lezioni`، هر دو واژه جمع‌اند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "gerundio-composto",
+    "level": "B2",
+    "titleIt": "Gerundio composto",
+    "titleFa": "کاری که پیش‌تر انجام شده",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Prima",
+          "fa": "کار قبلی",
+          "r": "a",
+          "ex": "Avendo finito"
+        },
+        {
+          "head": "Dopo",
+          "fa": "رویداد اصلی",
+          "r": "b",
+          "ex": "sono uscito"
+        }
+      ]
+    },
+    "formula": "{a|avendo} / {a|essendo} + participio",
+    "examples": [
+      {
+        "it": "{a|Avendo già pagato}, {b|sono uscito}.",
+        "fa": "چون حساب کرده بودم، بیرون رفتم."
+      },
+      {
+        "it": "{a|Essendo arrivata presto}, Lia {b|ha aspettato}.",
+        "fa": "لیا زود رسیده بود و منتظر ماند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "با `essendo`، اسم مفعول با فاعل هماهنگ است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "frasi-scisse-e-dislocazioni",
+    "level": "B2",
+    "titleIt": "Scisse e dislocazioni",
+    "titleFa": "کانون جمله یا موضوع گفت‌وگو",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Scissa",
+          "fa": "چه چیزی برجسته است؟",
+          "r": "a",
+          "ex": "È Marta che…"
+        },
+        {
+          "head": "Dislocazione",
+          "fa": "حرف دربارهٔ چیست؟",
+          "r": "b",
+          "ex": "Il pane, lo…"
+        }
+      ]
+    },
+    "formula": "{a|è … che} / {b|tema + pronome}",
+    "examples": [
+      {
+        "it": "{a|È Marta che} ha chiamato.",
+        "fa": "مارتا بود که زنگ زد."
+      },
+      {
+        "it": "{b|Il pane}, {b|lo} compro io.",
+        "fa": "نان را من می‌خرم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "موضوع می‌تواند آخر بیاید: `Lo compro io, il pane`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "posizione-dell-aggettivo-e-significato",
+    "level": "B2",
+    "titleIt": "Posizione dell’aggettivo",
+    "titleFa": "جای صفت گاهی معنی را عوض می‌کند",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "Prima",
+          "fa": "دوستِ دیرینه",
+          "r": "a",
+          "ex": "vecchio amico"
+        },
+        {
+          "head": "Dopo",
+          "fa": "دوستِ مسن",
+          "r": "b",
+          "ex": "amico vecchio"
+        }
+      ]
+    },
+    "formula": "{a|vecchio} + nome / nome + {b|vecchio}",
+    "examples": [
+      {
+        "it": "Rivedo un {a|vecchio amico}.",
+        "fa": "یکی از دوستان قدیمی‌ام را دوباره می‌بینم."
+      },
+      {
+        "it": "È un {b|amico vecchio}, ma è in forma.",
+        "fa": "دوستم سن بالایی دارد، ولی سرحال است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "در `un risultato certo`، نتیجه قطعی است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "connettivi-argomentativi-avanzati",
+    "level": "B2",
+    "titleIt": "Connettivi argomentativi",
+    "titleFa": "رد، محدودیت یا نتیجه",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Tuttavia",
+          "fa": "طرح یک محدودیت",
+          "r": "a",
+          "ex": "costa di più"
+        },
+        {
+          "head": "Pertanto",
+          "fa": "بیان نتیجه",
+          "r": "b",
+          "ex": "rinviamo"
+        }
+      ]
+    },
+    "formula": "{a|tuttavia} · {b|pertanto}",
+    "examples": [
+      {
+        "it": "È utile. {a|Tuttavia}, costa troppo.",
+        "fa": "مفید است، ولی زیادی گران است."
+      },
+      {
+        "it": "Costa troppo. {b|Pertanto}, rinunciamo.",
+        "fa": "زیادی گران است، پس منصرف می‌شویم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "برای رد مستقیمِ ادعا از `al contrario` هم می‌توان استفاده کرد."
+        }
+      ]
+    }
+  },
+  {
+    "id": "registro-formale",
+    "level": "B2",
+    "titleIt": "Registro formale",
+    "titleFa": "درخواست محترمانه و اطلاعیه",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Richiesta",
+          "fa": "خطاب به یک نفر",
+          "r": "a",
+          "ex": "Potrebbe…?"
+        },
+        {
+          "head": "Avviso",
+          "fa": "خطاب عمومی",
+          "r": "b",
+          "ex": "Si prega di…"
+        }
+      ]
+    },
+    "formula": "{a|Potrebbe}… / {b|Si prega di}…",
+    "examples": [
+      {
+        "it": "{a|Potrebbe inviarmi} il modulo?",
+        "fa": "ممکن است فرم را برایم بفرستید؟"
+      },
+      {
+        "it": "{b|Si prega di} attendere qui.",
+        "fa": "لطفاً همین‌جا منتظر بمانید."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پایانِ رایج نامه: `Cordiali saluti`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "nominalizzazione",
+    "level": "B2",
+    "titleIt": "Nominalizzazione",
+    "titleFa": "بیان عمل یا ویژگی با اسم",
+    "diagram": {
+      "type": "split",
+      "mid": "↔",
+      "panels": [
+        {
+          "head": "Azione",
+          "fa": "اسمِ یک عمل",
+          "r": "a",
+          "ex": "chiusura"
+        },
+        {
+          "head": "Qualità",
+          "fa": "اسمِ یک ویژگی",
+          "r": "b",
+          "ex": "stabilità"
+        }
+      ]
+    },
+    "formula": "chiudere → {a|chiusura}",
+    "examples": [
+      {
+        "it": "La {a|chiusura del ponte} durerà tre giorni.",
+        "fa": "پل سه روز بسته می‌ماند."
+      },
+      {
+        "it": "La {b|stabilità della rete} è migliorata.",
+        "fa": "شبکه پایدارتر شده است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "اگر زمان مهم است، آن را صریح بنویسید."
+        }
+      ]
+    }
+  }
+]

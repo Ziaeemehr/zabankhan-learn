@@ -1,0 +1,2094 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "id": "preposizioni-articolate",
+   "group": "basics",
+   "level": "A1",
+   "titleIt": "Le preposizioni articolate",
+   "titleFa": "حرف‌اضافه‌های ترکیب‌شده با حرف تعریف",
+   "aliasesIt": [
+    "Preposizioni con l’articolo",
+    "al, del, nel, sul, dal"
+   ],
+   "aliasesFa": [
+    "ادغام حرف‌اضافه و حرف تعریف",
+    "حرف‌اضافه‌های مرکب"
+   ],
+   "related": [
+    "preposizioni-semplici",
+    "articoli-determinativi",
+    "articolo-partitivo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در ایتالیایی، حرف‌اضافه‌های `a`، `da`، `di`، `in` و `su` با حرف تعریف معین یکی می‌شوند و یک واژه می‌سازند. مثلاً `a` همراه `il` می‌شود `al`."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "هر وقت بعد از این پنج حرف‌اضافه حرف تعریف معین بیاید، ادغام اجباری است."
+      },
+      {
+       "kind": "li",
+       "text": "شکل ترکیبی از نظر جنس، شمار و حرف آغازین، تابع اسمِ بعدی است، درست مانند خود حرف تعریف: `lo studente` می‌شود `allo studente`."
+      },
+      {
+       "kind": "li",
+       "text": "حرف‌اضافهٔ `con` معمولاً جدا می‌ماند (`con il`). شکل‌های `col` و `coi` هم به کار می‌روند، اما اجباری نیستند. `per`، `tra` و `fra` هرگز ادغام نمی‌شوند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "a + il = al · a + lo = allo · a + la = alla · a + l’ = all’",
+      "a + i = ai · a + gli = agli · a + le = alle",
+      "di → del, dello, della · in → nel, nello, nella",
+      "da → dal, dalla · su → sul, sulla"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پیش از ادغام، `di` به `de` و `in` به `ne` تبدیل می‌شود. در شکل‌هایی که حرف تعریف با `l` آغاز می‌شود، `l` دوبار نوشته می‌شود: `della`، `nello`، `sull’`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Stasera andiamo al cinema.",
+       "fa": "امشب به سینما می‌رویم.",
+       "highlights": [
+        [
+         16,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "La chiave è nella borsa.",
+       "fa": "کلید توی کیف است.",
+       "highlights": [
+        [
+         12,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Il gatto dorme sul divano.",
+       "fa": "گربه روی مبل خوابیده است.",
+       "highlights": [
+        [
+         15,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Torno dall’ufficio alle sei.",
+       "fa": "ساعت شش از اداره برمی‌گردم.",
+       "highlights": [
+        [
+         6,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Questa è la macchina del professore.",
+       "fa": "این ماشین استاد است.",
+       "highlights": [
+        [
+         21,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Scrivo un messaggio agli amici.",
+       "fa": "برای دوستان پیامی می‌نویسم.",
+       "highlights": [
+        [
+         20,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Il libro è in il cassetto.",
+     "right": "Il libro è nel cassetto.",
+     "why": "`in` و `il` جدا نوشته نمی‌شوند و باید به‌شکل `nel` ادغام شوند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در بعضی عبارت‌های مکان حرف تعریف نمی‌آید و ادغامی هم رخ نمی‌دهد: `a casa`، `a scuola`، `in centro`، `in ufficio`، `in banca`."
+      },
+      {
+       "kind": "li",
+       "text": "اگر همین اسم‌ها با توضیحی مشخص شوند، حرف تعریف برمی‌گردد: `nella banca di via Roma`."
+      },
+      {
+       "kind": "li",
+       "text": "برای ساعت می‌گوییم `alle tre`، اما `all’una` و `a mezzogiorno`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "articolo-partitivo",
+   "group": "basics",
+   "level": "A1",
+   "titleIt": "L’articolo partitivo per quantità e plurali indefiniti",
+   "titleFa": "حرف تعریف بخشی: مقدارِ نامشخص",
+   "aliasesIt": [
+    "Partitivo",
+    "del, della, dei, delle"
+   ],
+   "aliasesFa": [
+    "مقداری، چندتا",
+    "حرف تعریف جزئی"
+   ],
+   "related": [
+    "preposizioni-articolate",
+    "articoli-indeterminativi",
+    "particella-ne"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "حرف تعریف بخشی از ترکیب `di` و حرف تعریف معین ساخته می‌شود و مقدار یا تعداد نامشخص را نشان می‌دهد. `del pane` یعنی «مقداری نان» و `dei libri` یعنی «چند کتاب»."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با اسم‌های ناشمارش مفرد معنای «مقداری» دارد: `del latte`، `dell’acqua`."
+      },
+      {
+       "kind": "li",
+       "text": "با اسم‌های جمع، نقش جمعِ `un` و `una` را بازی می‌کند: `un amico` می‌شود `degli amici`."
+      },
+      {
+       "kind": "li",
+       "text": "می‌توان به‌جای آن `un po’ di` را برای مقدار و `alcuni` یا `alcune` را برای تعداد به کار برد."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "del pane · dello zucchero · dell’olio",
+      "della frutta · dell’acqua",
+      "dei biscotti · degli spinaci · delle mele"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "شکل حرف تعریف بخشی دقیقاً مثل `preposizioni articolate` با `di` است و با جنس، شمار و حرف آغازین اسم هماهنگ می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Compro del pane.",
+       "fa": "مقداری نان می‌خرم.",
+       "highlights": [
+        [
+         7,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "C’è della frutta in frigo.",
+       "fa": "توی یخچال میوه هست.",
+       "highlights": [
+        [
+         4,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Vorrei dello zucchero.",
+       "fa": "کمی شکر می‌خواستم.",
+       "highlights": [
+        [
+         7,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Ho degli amici a Torino.",
+       "fa": "چند دوست در تورینو دارم.",
+       "highlights": [
+        [
+         3,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Nel parco ci sono dei bambini.",
+       "fa": "چند بچه در پارک هستند.",
+       "highlights": [
+        [
+         18,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Marta porta delle rose.",
+       "fa": "مارتا چند شاخه گل رز می‌آورد.",
+       "highlights": [
+        [
+         12,
+         17
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Non ho dei soldi.",
+     "right": "Non ho soldi.",
+     "why": "در جملهٔ منفی معمولاً حرف تعریف بخشی نمی‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در پرسش و جملهٔ منفی اغلب اسم را بدون حرف تعریف می‌آورند: `Hai fratelli?` و `Non bevo vino.`"
+      },
+      {
+       "kind": "li",
+       "text": "بعد از واژه‌های مقدار فقط `di` می‌آید، نه حرف تعریف بخشی: `un chilo di mele`، `un po’ di latte`."
+      },
+      {
+       "kind": "li",
+       "text": "پس از حرف‌اضافه معمولاً حرف تعریف بخشی را حذف می‌کنند یا `alcuni` می‌گویند: `con alcuni amici`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passato-prossimo-con-avere",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "Il passato prossimo con avere e il participio regolare",
+   "titleFa": "ماضی نقلی با `avere`",
+   "aliasesIt": [
+    "Passato prossimo",
+    "Participio passato regolare"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ نزدیک",
+    "اسم مفعول باقاعده"
+   ],
+   "related": [
+    "verbo-avere",
+    "passato-prossimo-con-essere",
+    "participi-passati-irregolari",
+    "accordo-del-participio-con-pronomi-diretti"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "`passato prossimo` رایج‌ترین زمان برای گفتنِ کارهای تمام‌شده است. بیشتر فعل‌ها آن را با زمان حال `avere` و اسم مفعول (`participio passato`) می‌سازند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای کاری که در گذشته تمام شده است: «خوردم»، «دیده‌ام»."
+      },
+      {
+       "kind": "li",
+       "text": "همراه قیدهایی مانند `ieri`، `stamattina`، `già`، `mai` و `due giorni fa`."
+      },
+      {
+       "kind": "li",
+       "text": "فعل‌هایی که مفعول مستقیم می‌گیرند (`transitivi`) با `avere` صرف می‌شوند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "ho · hai · ha · abbiamo · avete · hanno + participio",
+      "-are → -ato: parlare → parlato",
+      "-ere → -uto: vendere → venduto",
+      "-ire → -ito: dormire → dormito"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "فقط `avere` با شخص تغییر می‌کند. اسم مفعول در این ساخت معمولاً ثابت می‌ماند. استثنا زمانی است که ضمیر مفعولی `lo`، `la`، `li` یا `le` پیش از فعل بیاید."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Ieri ho mangiato una pizza.",
+       "fa": "دیروز یک پیتزا خوردم.",
+       "highlights": [
+        [
+         5,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Hai parlato con Luca?",
+       "fa": "با لوکا حرف زدی؟",
+       "highlights": [
+        [
+         0,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Sara ha venduto la bici.",
+       "fa": "سارا دوچرخه‌اش را فروخت.",
+       "highlights": [
+        [
+         5,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Stanotte abbiamo dormito poco.",
+       "fa": "دیشب کم خوابیدیم.",
+       "highlights": [
+        [
+         9,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Avete finito i compiti?",
+       "fa": "تکلیف‌هایتان را تمام کرده‌اید؟",
+       "highlights": [
+        [
+         0,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Non hanno mai visitato Napoli.",
+       "fa": "هیچ‌وقت از ناپل دیدن نکرده‌اند.",
+       "highlights": [
+        [
+         4,
+         9
+        ],
+        [
+         14,
+         22
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ieri sono mangiato al ristorante.",
+     "right": "Ieri ho mangiato al ristorante.",
+     "why": "`mangiare` با `avere` صرف می‌شود، نه با `essere`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "قیدهای کوتاه مثل `già`، `mai`، `sempre` و `ancora` معمولاً میان دو جزء فعل می‌آیند: `Ho già pagato.`"
+      },
+      {
+       "kind": "li",
+       "text": "برخی فعل‌های ناگذر هم `avere` می‌گیرند: `dormire`، `lavorare`، `camminare`، `viaggiare`."
+      },
+      {
+       "kind": "li",
+       "text": "در منفی، `non` پیش از `avere` می‌آید: `Non ho capito.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passato-prossimo-con-essere",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "Il passato prossimo con essere e la scelta dell’ausiliare",
+   "titleFa": "ماضی نقلی با `essere` و انتخاب فعل کمکی",
+   "aliasesIt": [
+    "Ausiliare essere",
+    "Scelta dell’ausiliare"
+   ],
+   "aliasesFa": [
+    "کدام فعل کمکی",
+    "گذشته با فعل بودن"
+   ],
+   "related": [
+    "passato-prossimo-con-avere",
+    "accordo-del-participio-con-essere",
+    "verbi-riflessivi"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "گروهی از فعل‌ها `passato prossimo` را با `essere` می‌سازند. بیشترشان رفت‌وآمد، ماندن یا تغییر حالت را بیان می‌کنند. همهٔ فعل‌های بازتابی هم `essere` می‌گیرند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "فعل‌های حرکتِ دارای مبدأ یا مقصد: `andare`، `venire`، `arrivare`، `partire`، `tornare`، `entrare`، `uscire`."
+      },
+      {
+       "kind": "li",
+       "text": "ماندن و تغییر حالت: `stare`، `restare`، `rimanere`، `nascere`، `morire`، `diventare`."
+      },
+      {
+       "kind": "li",
+       "text": "فعل‌های بازتابی: `alzarsi`، `lavarsi`، `svegliarsi`. همچنین `essere`، `piacere` و `succedere`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "sono · sei · è · siamo · siete · sono + participio",
+      "andare → sono andato / andata",
+      "alzarsi → mi sono alzato / alzata"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در ساخت با `essere`، اسم مفعول با جنس و شمار فاعل هماهنگ می‌شود: `-o`، `-a`، `-i`، `-e`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Marco è arrivato tardi.",
+       "fa": "مارکو دیر رسید.",
+       "highlights": [
+        [
+         6,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Giulia è partita ieri.",
+       "fa": "جولیا دیروز راه افتاد.",
+       "highlights": [
+        [
+         7,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Siamo tornati a mezzanotte.",
+       "fa": "نیمه‌شب برگشتیم.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Le mie cugine sono nate a Bari.",
+       "fa": "دخترعموهایم در باری به دنیا آمده‌اند.",
+       "highlights": [
+        [
+         14,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Stamattina mi sono alzato presto.",
+       "fa": "امروز صبح زود از خواب بلند شدم.",
+       "highlights": [
+        [
+         11,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Che cosa è successo?",
+       "fa": "چه اتفاقی افتاده؟",
+       "highlights": [
+        [
+         9,
+         19
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ho andato a scuola.",
+     "right": "Sono andato a scuola.",
+     "why": "`andare` همیشه با `essere` صرف می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "همهٔ فعل‌های حرکتی `essere` نمی‌گیرند: `camminare`، `viaggiare` و `nuotare` با `avere` می‌آیند."
+      },
+      {
+       "kind": "li",
+       "text": "بعضی فعل‌ها هر دو کمکی را می‌پذیرند. اگر مفعول مستقیم داشته باشند `avere` و در غیر آن `essere`: `Ho finito il libro.` و `Il film è finito.`"
+      },
+      {
+       "kind": "li",
+       "text": "همین تفاوت در `cominciare`، `cambiare`، `salire` و `scendere` هم دیده می‌شود: `Ho sceso le scale.` و `Sono sceso.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "participi-passati-irregolari",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "I participi passati irregolari più comuni",
+   "titleFa": "اسم مفعول‌های بی‌قاعدهٔ پرکاربرد",
+   "aliasesIt": [
+    "Participi irregolari",
+    "fatto, detto, scritto, preso"
+   ],
+   "aliasesFa": [
+    "اسم مفعول بی‌قاعده",
+    "فعل‌های بی‌قاعده در گذشته"
+   ],
+   "related": [
+    "passato-prossimo-con-avere",
+    "passato-prossimo-con-essere",
+    "accordo-del-participio-con-essere"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "بسیاری از فعل‌های پرکاربرد، به‌ویژه فعل‌های `-ere`، اسم مفعول بی‌قاعده دارند. این شکل‌ها را باید همراه مصدرشان به خاطر سپرد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `passato prossimo` و دیگر زمان‌های مرکب همین شکل‌ها به کار می‌روند."
+      },
+      {
+       "kind": "li",
+       "text": "انتخاب `avere` یا `essere` به خود فعل بستگی دارد، نه به بی‌قاعده بودن اسم مفعول."
+      },
+      {
+       "kind": "li",
+       "text": "گروه‌بندی بر اساس پایانه به حفظ کردن کمک می‌کند: `-tto`، `-sto`، `-so` و `-rto`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "fare → fatto · dire → detto · leggere → letto · scrivere → scritto",
+      "vedere → visto · chiedere → chiesto · rispondere → risposto · rimanere → rimasto",
+      "prendere → preso · mettere → messo · chiudere → chiuso · perdere → perso",
+      "aprire → aperto · offrire → offerto · morire → morto",
+      "essere → stato · venire → venuto · bere → bevuto · vivere → vissuto"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "فعل‌های مشتق معمولاً از همان الگو پیروی می‌کنند: `promettere → promesso`، `comprendere → compreso`، `rifare → rifatto`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Che cosa hai fatto ieri?",
+       "fa": "دیروز چه کار کردی؟",
+       "highlights": [
+        [
+         9,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Ho scritto una mail al direttore.",
+       "fa": "ایمیلی به مدیر نوشتم.",
+       "highlights": [
+        [
+         0,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Abbiamo preso il treno delle nove.",
+       "fa": "سوار قطار ساعت نه شدیم.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Chi ha aperto la porta?",
+       "fa": "چه کسی در را باز کرده است؟",
+       "highlights": [
+        [
+         4,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Non ho visto niente.",
+       "fa": "هیچ چیزی ندیدم.",
+       "highlights": [
+        [
+         4,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Elena è rimasta a casa.",
+       "fa": "النا در خانه ماند.",
+       "highlights": [
+        [
+         6,
+         15
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ho leggiuto il giornale.",
+     "right": "Ho letto il giornale.",
+     "why": "اسم مفعول `leggere` بی‌قاعده است: `letto`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای `vedere` شکل `veduto` هم هست، اما در گفتار امروز `visto` رایج‌تر است. برای `perdere` هر دو شکل `perso` و `perduto` درست‌اند."
+      },
+      {
+       "kind": "li",
+       "text": "اسم مفعولِ `essere` و `stare` هر دو `stato` است و هر دو با `essere` صرف می‌شوند: `Sono stato a Roma.`"
+      },
+      {
+       "kind": "li",
+       "text": "`venire` کمکیِ `essere` می‌گیرد: `È venuta anche Paola.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "accordo-del-participio-con-essere",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "L’accordo del participio con il soggetto nei verbi con essere",
+   "titleFa": "هماهنگی اسم مفعول با فاعل",
+   "aliasesIt": [
+    "Concordanza del participio",
+    "andato, andata, andati, andate"
+   ],
+   "aliasesFa": [
+    "مطابقت جنس و شمار",
+    "پایانهٔ اسم مفعول"
+   ],
+   "related": [
+    "passato-prossimo-con-essere",
+    "accordo-del-participio-con-pronomi-diretti",
+    "accordo-degli-aggettivi"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "وقتی فعل کمکی `essere` باشد، اسم مفعول مانند صفت رفتار می‌کند و با جنس و شمار فاعل هماهنگ می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "مذکر مفرد `-o`، مؤنث مفرد `-a`."
+      },
+      {
+       "kind": "li",
+       "text": "مذکر یا گروهِ مختلط `-i`، گروهِ تمام‌مؤنث `-e`."
+      },
+      {
+       "kind": "li",
+       "text": "در `io`، `tu`، `noi` و `voi` جنس از خودِ گوینده یا مخاطب فهمیده می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "lui è andato · lei è andata",
+      "loro sono andati · loro sono andate",
+      "mi sono svegliato / svegliata"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانه فقط در اسم مفعول تغییر جنس می‌دهد. شکل `essere` تنها با شخص عوض می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Paolo è uscito presto.",
+       "fa": "پائولو زود بیرون رفت.",
+       "highlights": [
+        [
+         8,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Chiara è uscita presto.",
+       "fa": "کیارا زود بیرون رفت.",
+       "highlights": [
+        [
+         9,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "I ragazzi sono arrivati.",
+       "fa": "پسرها رسیده‌اند.",
+       "highlights": [
+        [
+         15,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Le valigie sono arrivate.",
+       "fa": "چمدان‌ها رسیده‌اند.",
+       "highlights": [
+        [
+         16,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Luca e Anna si sono sposati.",
+       "fa": "لوکا و آنا ازدواج کرده‌اند.",
+       "highlights": [
+        [
+         20,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Signora, è già stata qui?",
+       "fa": "خانم، قبلاً اینجا بوده‌اید؟",
+       "highlights": [
+        [
+         15,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Maria è andato al mare.",
+     "right": "Maria è andata al mare.",
+     "why": "فاعل مؤنث است، پس اسم مفعول `-a` می‌گیرد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با ضمیر محترمانهٔ `Lei`، اسم مفعول معمولاً با جنس واقعی مخاطب هماهنگ می‌شود: `Dottor Rossi, Lei è arrivato.`"
+      },
+      {
+       "kind": "li",
+       "text": "اگر حتی یک مذکر در گروه باشد، پایانه `-i` است."
+      },
+      {
+       "kind": "li",
+       "text": "در فعل‌های بازتابی هم همین قاعده برقرار است. وقتی مفعول مستقیمِ دیگری بیاید، هماهنگی با فاعل رایج است: `Anna si è lavata le mani.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imperfetto-indicativo",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "L’imperfetto indicativo per abitudini e descrizioni nel passato",
+   "titleFa": "ماضی استمراری: عادت و توصیف",
+   "aliasesIt": [
+    "Imperfetto",
+    "parlavo, leggevo, dormivo"
+   ],
+   "aliasesFa": [
+    "گذشتهٔ استمراری",
+    "عادت‌ها در گذشته"
+   ],
+   "related": [
+    "passato-prossimo-e-imperfetto",
+    "passato-prossimo-con-avere",
+    "trapassato-prossimo"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "`imperfetto` گذشته‌ای را نشان می‌دهد که ادامه داشته یا تکرار می‌شده است. برای عادت‌ها، توصیف‌ها و حال‌وهوای یک صحنه به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "عادت در گذشته: «هر تابستان می‌رفتیم»."
+      },
+      {
+       "kind": "li",
+       "text": "توصیف آدم، مکان، هوا، سن و ساعت: `Avevo dieci anni.`"
+      },
+      {
+       "kind": "li",
+       "text": "کاری که در جریان بود: `Mentre studiavo…`"
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "parlare: parlavo, parlavi, parlava, parlavamo, parlavate, parlavano",
+      "leggere: leggevo… · dormire: dormivo…",
+      "essere: ero, eri, era, eravamo, eravate, erano",
+      "fare → facevo · dire → dicevo · bere → bevevo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانه‌ها `-vo, -vi, -va, -vamo, -vate, -vano` هستند و به ریشهٔ مصدر همراه صدادارش افزوده می‌شوند. بی‌قاعدگی در این زمان بسیار کم است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Da piccolo giocavo in cortile.",
+       "fa": "بچه که بودم در حیاط بازی می‌کردم.",
+       "highlights": [
+        [
+         11,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "La nonna cucinava ogni domenica.",
+       "fa": "مادربزرگ هر یکشنبه آشپزی می‌کرد.",
+       "highlights": [
+        [
+         9,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "La casa era grande e luminosa.",
+       "fa": "خانه بزرگ و پرنور بود.",
+       "highlights": [
+        [
+         8,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Faceva freddo quella sera.",
+       "fa": "آن شب هوا سرد بود.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Di solito prendevamo l’autobus.",
+       "fa": "معمولاً سوار اتوبوس می‌شدیم.",
+       "highlights": [
+        [
+         10,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Mentre leggevi, io dormivo.",
+       "fa": "وقتی تو کتاب می‌خواندی، من خواب بودم.",
+       "highlights": [
+        [
+         7,
+         14
+        ],
+        [
+         19,
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Quando ero bambino, ho giocato sempre qui.",
+     "right": "Quando ero bambino, giocavo sempre qui.",
+     "why": "عادتِ تکرارشونده در گذشته با `imperfetto` بیان می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "واژه‌های `di solito`، `sempre`، `spesso`، `ogni giorno` و `da bambino` اغلب با این زمان می‌آیند."
+      },
+      {
+       "kind": "li",
+       "text": "تکیه در `parlavano` روی هجای سوم از آخر است."
+      },
+      {
+       "kind": "li",
+       "text": "برای درخواست مؤدبانه هم به کار می‌رود: `Volevo un’informazione.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passato-prossimo-e-imperfetto",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "Passato prossimo e imperfetto nel racconto",
+   "titleFa": "تفاوت دو زمان گذشته در روایت",
+   "aliasesIt": [
+    "Passato prossimo o imperfetto",
+    "Narrare al passato"
+   ],
+   "aliasesFa": [
+    "کدام گذشته",
+    "روایت خاطره"
+   ],
+   "related": [
+    "imperfetto-indicativo",
+    "passato-prossimo-con-avere",
+    "passato-prossimo-con-essere"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در روایت، `imperfetto` پس‌زمینه را می‌سازد و `passato prossimo` رویدادهای مشخص و تمام‌شده را جلو می‌برد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای توصیف صحنه، عادت و کارِ در جریان از `imperfetto` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "برای رویداد تمام‌شده، کاری با شمارِ مشخص یا بازهٔ بسته از `passato prossimo` استفاده کنید."
+      },
+      {
+       "kind": "li",
+       "text": "کاری که در جریان بود و رویدادی آن را قطع کرد: اولی `imperfetto`، دومی `passato prossimo`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "mentre + imperfetto, passato prossimo",
+      "imperfetto + quando + passato prossimo",
+      "ieri / tre volte → passato prossimo",
+      "di solito / sempre → imperfetto"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "انتخاب زمان به نگاه گوینده بستگی دارد: آیا رویداد را کامل و بسته می‌بیند، یا درونِ آن ایستاده و جریانش را توصیف می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Dormivo quando è suonato il telefono.",
+       "fa": "خواب بودم که تلفن زنگ زد.",
+       "highlights": [
+        [
+         0,
+         7
+        ],
+        [
+         15,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Pioveva, così abbiamo preso un taxi.",
+       "fa": "باران می‌آمد، برای همین تاکسی گرفتیم.",
+       "highlights": [
+        [
+         0,
+         7
+        ],
+        [
+         14,
+         27
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Mentre camminavo, ho incontrato Piero.",
+       "fa": "داشتم قدم می‌زدم که پیرو را دیدم.",
+       "highlights": [
+        [
+         7,
+         16
+        ],
+        [
+         18,
+         31
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "L’estate scorsa siamo andati in Sicilia.",
+       "fa": "تابستان گذشته به سیسیل رفتیم.",
+       "highlights": [
+        [
+         16,
+         28
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Da piccoli andavamo sempre in Sicilia.",
+       "fa": "بچه که بودیم همیشه به سیسیل می‌رفتیم.",
+       "highlights": [
+        [
+         11,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Ero stanca e sono andata a letto.",
+       "fa": "خسته بودم و رفتم بخوابم.",
+       "highlights": [
+        [
+         0,
+         3
+        ],
+        [
+         13,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ieri andavo dal medico alle cinque e poi tornavo.",
+     "right": "Ieri sono andato dal medico alle cinque e poi sono tornato.",
+     "why": "رویدادهای پشت‌سرهم و تمام‌شده با `passato prossimo` می‌آیند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "بازهٔ بسته حتی اگر طولانی باشد `passato prossimo` می‌خواهد: `Ho abitato a Pisa per cinque anni.`"
+      },
+      {
+       "kind": "li",
+       "text": "بعضی فعل‌ها در این دو زمان تفاوت معنایی پیدا می‌کنند: `conoscevo` یعنی «می‌شناختم» و `ho conosciuto` یعنی «آشنا شدم»."
+      },
+      {
+       "kind": "li",
+       "text": "همین‌طور `sapevo` یعنی «می‌دانستم» و `ho saputo` یعنی «خبردار شدم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "futuro-semplice",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "Il futuro semplice regolare e irregolare per piani e previsioni",
+   "titleFa": "آیندهٔ ساده: برنامه و پیش‌بینی",
+   "aliasesIt": [
+    "Futuro",
+    "parlerò, andrò, sarò"
+   ],
+   "aliasesFa": [
+    "زمان آینده",
+    "پیش‌بینی و حدس"
+   ],
+   "related": [
+    "futuro-anteriore",
+    "condizionale-presente",
+    "periodo-ipotetico-realta-e-possibilita"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "`futuro semplice` برای برنامه‌ها، پیش‌بینی‌ها، قول‌ها و همچنین حدس دربارهٔ حال به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برنامه و قول: `Ti chiamerò domani.`"
+      },
+      {
+       "kind": "li",
+       "text": "پیش‌بینی: `Domani pioverà.`"
+      },
+      {
+       "kind": "li",
+       "text": "حدس دربارهٔ اکنون: `Saranno le tre.` یعنی «باید حدود ساعت سه باشد»."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "-are/-ere: -erò, -erai, -erà, -eremo, -erete, -eranno",
+      "-ire: -irò, -irai, -irà, -iremo, -irete, -iranno",
+      "essere → sarò · avere → avrò · andare → andrò",
+      "fare → farò · stare → starò · venire → verrò · volere → vorrò"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در فعل‌های `-are` صدادارِ `a` به `e` تبدیل می‌شود: `parlare → parlerò`. فعل‌های بی‌قاعده ریشهٔ کوتاه‌شده دارند، اما پایانه‌هایشان همان است."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Domani parlerò con il capo.",
+       "fa": "فردا با رئیسم صحبت می‌کنم.",
+       "highlights": [
+        [
+         7,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "L’anno prossimo andremo in Giappone.",
+       "fa": "سال آینده به ژاپن خواهیم رفت.",
+       "highlights": [
+        [
+         16,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Secondo me pioverà stasera.",
+       "fa": "به نظرم امشب باران می‌آید.",
+       "highlights": [
+        [
+         11,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Verrai alla mia festa?",
+       "fa": "به جشنم می‌آیی؟",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Non lo farò più.",
+       "fa": "دیگر این کار را نمی‌کنم.",
+       "highlights": [
+        [
+         7,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Marco non risponde: sarà in riunione.",
+       "fa": "مارکو جواب نمی‌دهد؛ لابد در جلسه است.",
+       "highlights": [
+        [
+         20,
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Domani parlarò con lei.",
+     "right": "Domani parlerò con lei.",
+     "why": "در آیندهٔ فعل‌های `-are`، `a` به `e` تغییر می‌کند."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در گفتار، برای برنامهٔ نزدیک اغلب زمان حال به کار می‌رود: `Domani parto.`"
+      },
+      {
+       "kind": "li",
+       "text": "فعل‌های `-care` و `-gare` حرف `h` می‌گیرند: `cercherò`، `pagherò`. فعل‌های `-ciare` و `-giare` حرف `i` را می‌اندازند: `comincerò`، `mangerò`."
+      },
+      {
+       "kind": "li",
+       "text": "پس از `se` و `quando`، اگر جملهٔ اصلی آینده باشد، آن بخش هم آینده می‌آید: `Quando arriverò, ti chiamerò.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "condizionale-presente",
+   "group": "tenses",
+   "level": "A2",
+   "titleIt": "Il condizionale presente per richieste cortesi, desideri e consigli",
+   "titleFa": "وجه شرطی: ادب، آرزو و توصیه",
+   "aliasesIt": [
+    "Condizionale",
+    "vorrei, potrei, dovrei"
+   ],
+   "aliasesFa": [
+    "شرطی حال",
+    "درخواست مؤدبانه"
+   ],
+   "related": [
+    "futuro-semplice",
+    "verbi-modali",
+    "condizionale-passato"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "`condizionale presente` لحن را نرم‌تر می‌کند. با آن درخواست مؤدبانه، آرزو، توصیه و امکانِ مشروط را بیان می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "درخواست: `Potrebbe aiutarmi?`"
+      },
+      {
+       "kind": "li",
+       "text": "آرزو: `Mi piacerebbe vivere al mare.`"
+      },
+      {
+       "kind": "li",
+       "text": "توصیه: `Dovresti riposare.`"
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "-are/-ere: -erei, -eresti, -erebbe, -eremmo, -ereste, -erebbero",
+      "-ire: -irei, -iresti, -irebbe…",
+      "essere → sarei · avere → avrei · andare → andrei",
+      "volere → vorrei · potere → potrei · dovere → dovrei"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ریشهٔ این وجه همان ریشهٔ آیندهٔ ساده است، چه باقاعده و چه بی‌قاعده. فقط پایانه‌ها فرق دارند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Vorrei un caffè, per favore.",
+       "fa": "لطفاً یک قهوه می‌خواستم.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Potresti chiudere la finestra?",
+       "fa": "می‌شود پنجره را ببندی؟",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Mi piacerebbe imparare a suonare.",
+       "fa": "دوست دارم نواختن یاد بگیرم.",
+       "highlights": [
+        [
+         3,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Dovresti dormire di più.",
+       "fa": "بهتر است بیشتر بخوابی.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Al tuo posto, accetterei.",
+       "fa": "اگر جای تو بودم، قبول می‌کردم.",
+       "highlights": [
+        [
+         14,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Noi verremmo volentieri.",
+       "fa": "ما با کمال میل می‌آمدیم.",
+       "highlights": [
+        [
+         4,
+         12
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Domani andremmo al mare di sicuro.",
+     "right": "Domani andremo al mare di sicuro.",
+     "why": "`andremo` با یک `m` آینده است و `andremmo` با دو `m` شرطی. برای کارِ قطعی، آینده لازم است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "تفاوت آینده و شرطی در `noi` فقط یک `m` است: `parleremo` و `parleremmo`."
+      },
+      {
+       "kind": "li",
+       "text": "در روزنامه‌ها برای خبر تأییدنشده هم به کار می‌رود: `Il ministro sarebbe a Milano.`"
+      },
+      {
+       "kind": "li",
+       "text": "در مغازه و رستوران `vorrei` بسیار مؤدبانه‌تر از `voglio` است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stare-con-il-gerundio",
+   "group": "structures",
+   "level": "A2",
+   "titleIt": "Stare + gerundio per le azioni in corso",
+   "titleFa": "کارِ در حال انجام با `stare` و `gerundio`",
+   "aliasesIt": [
+    "Presente progressivo",
+    "sto facendo"
+   ],
+   "aliasesFa": [
+    "حال استمراری",
+    "دارم انجام می‌دهم"
+   ],
+   "related": [
+    "gerundio-semplice",
+    "imperfetto-indicativo",
+    "presente-dei-verbi-irregolari"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ساختِ `stare` به‌همراه `gerundio` نشان می‌دهد کاری درست در همین لحظه یا در آن لحظهٔ مورد بحث در جریان است؛ مانند «دارم … می‌کنم»."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای کارِ در جریان در اکنون: `Sto mangiando.`"
+      },
+      {
+       "kind": "li",
+       "text": "برای کارِ در جریان در گذشته، با `imperfetto` از `stare`: `Stavo dormendo.`"
+      },
+      {
+       "kind": "li",
+       "text": "زمان حالِ ساده هم این معنا را می‌رساند؛ این ساخت بر «همین حالا» تأکید می‌کند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "sto · stai · sta · stiamo · state · stanno + gerundio",
+      "-are → -ando: parlando",
+      "-ere / -ire → -endo: leggendo, dormendo",
+      "fare → facendo · dire → dicendo · bere → bevendo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`gerundio` ثابت است و با فاعل هماهنگ نمی‌شود. تنها `stare` صرف می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Sto studiando per l’esame.",
+       "fa": "دارم برای امتحان درس می‌خوانم.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Che cosa stai facendo?",
+       "fa": "داری چه کار می‌کنی؟",
+       "highlights": [
+        [
+         9,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Il bambino sta dormendo.",
+       "fa": "بچه خواب است.",
+       "highlights": [
+        [
+         11,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Stiamo aspettando l’autobus.",
+       "fa": "منتظر اتوبوسیم.",
+       "highlights": [
+        [
+         0,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Stavo uscendo quando hai chiamato.",
+       "fa": "داشتم بیرون می‌رفتم که زنگ زدی.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I vicini stanno traslocando.",
+       "fa": "همسایه‌ها دارند اسباب‌کشی می‌کنند.",
+       "highlights": [
+        [
+         9,
+         27
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Sono mangiando.",
+     "right": "Sto mangiando.",
+     "why": "این ساخت فقط با `stare` می‌آید، نه با `essere`."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "این ساخت با زمان‌های مرکب به کار نمی‌رود؛ `sono stato facendo` غلط است."
+      },
+      {
+       "kind": "li",
+       "text": "ضمیرها می‌توانند پیش از `stare` بیایند یا به `gerundio` بچسبند: `Mi sto vestendo.` و `Sto vestendomi.`"
+      },
+      {
+       "kind": "li",
+       "text": "برای برنامهٔ آینده از آن استفاده نمی‌شود. بگویید `Domani parto.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronomi-diretti",
+   "group": "pronouns",
+   "level": "A2",
+   "titleIt": "I pronomi diretti e la loro posizione",
+   "titleFa": "ضمیرهای مفعول مستقیم و جای آن‌ها",
+   "aliasesIt": [
+    "mi, ti, lo, la, ci, vi, li, le",
+    "Pronomi complemento oggetto"
+   ],
+   "aliasesFa": [
+    "ضمیر مفعولی",
+    "ضمیر به‌جای مفعول"
+   ],
+   "related": [
+    "pronomi-indiretti",
+    "accordo-del-participio-con-pronomi-diretti",
+    "pronomi-combinati",
+    "particella-ne"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ضمیر مستقیم جای مفعولی را می‌گیرد که بدون حرف‌اضافه می‌آید و به «چه کسی؟» یا «چه چیزی را؟» پاسخ می‌دهد."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شکل‌ها: `mi`، `ti`، `lo`، `la`، `ci`، `vi`، `li`، `le`."
+      },
+      {
+       "kind": "li",
+       "text": "`lo` و `la` برای مفرد مذکر و مؤنث، `li` و `le` برای جمع مذکر و مؤنث."
+      },
+      {
+       "kind": "li",
+       "text": "برای خطاب محترمانه `La` به کار می‌رود، حتی برای مرد: `ArrivederLa.`"
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "pronome + verbo: lo vedo",
+      "non + pronome + verbo: non lo so",
+      "infinito + pronome: voglio vederlo",
+      "modale: lo voglio vedere / voglio vederlo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "ضمیر معمولاً پیش از فعل صرف‌شده می‌آید. به مصدر می‌چسبد و `e` پایانیِ مصدر حذف می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Il giornale? Lo leggo ogni mattina.",
+       "fa": "روزنامه؟ هر صبح می‌خوانمش.",
+       "highlights": [
+        [
+         13,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Conosci Anna? Sì, la conosco.",
+       "fa": "آنا را می‌شناسی؟ بله، می‌شناسمش.",
+       "highlights": [
+        [
+         18,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "I biglietti li compro io.",
+       "fa": "بلیت‌ها را من می‌خرم.",
+       "highlights": [
+        [
+         12,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Le chiavi non le trovo.",
+       "fa": "کلیدها را پیدا نمی‌کنم.",
+       "highlights": [
+        [
+         14,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Stasera ti chiamo.",
+       "fa": "امشب بهت زنگ می‌زنم.",
+       "highlights": [
+        [
+         8,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Questa canzone voglio ascoltarla ancora.",
+       "fa": "می‌خواهم این آهنگ را دوباره گوش کنم.",
+       "highlights": [
+        [
+         30,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Non so lo.",
+     "right": "Non lo so.",
+     "why": "ضمیر پیش از فعلِ صرف‌شده و پس از `non` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`lo` و `la` پیش از صدادار یا `ho` می‌توانند به `l’` کوتاه شوند: `L’aspetto.` اما `li` و `le` کوتاه نمی‌شوند."
+      },
+      {
+       "kind": "li",
+       "text": "`lo` می‌تواند جای یک جملهٔ کامل را بگیرد: `Dov’è Pietro? Non lo so.`"
+      },
+      {
+       "kind": "li",
+       "text": "بعضی فعل‌ها در فارسی حرف‌اضافه دارند اما در ایتالیایی مستقیم‌اند: `aiutare`، `aspettare`، `ascoltare`. مثلاً `Lo aiuto.`"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "accordo-del-participio-con-pronomi-diretti",
+   "group": "pronouns",
+   "level": "A2",
+   "titleIt": "L’accordo del participio con lo, la, li e le nel passato prossimo",
+   "titleFa": "هماهنگی اسم مفعول با `lo`، `la`، `li` و `le`",
+   "aliasesIt": [
+    "L’ho vista, li ho presi",
+    "Concordanza con l’oggetto"
+   ],
+   "aliasesFa": [
+    "مطابقت با مفعول",
+    "اسم مفعول و ضمیر"
+   ],
+   "related": [
+    "pronomi-diretti",
+    "passato-prossimo-con-avere",
+    "accordo-del-participio-con-essere",
+    "particella-ne"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "اگر ضمیر مستقیم سوم‌شخص (`lo`، `la`، `li`، `le`) پیش از `avere` بیاید، اسم مفعول باید با آن ضمیر در جنس و شمار هماهنگ شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`lo` → `-o`، `la` → `-a`، `li` → `-i`، `le` → `-e`."
+      },
+      {
+       "kind": "li",
+       "text": "هماهنگی با چیزی است که ضمیر جایش را گرفته، نه با فاعل."
+      },
+      {
+       "kind": "li",
+       "text": "با `mi`، `ti`، `ci` و `vi` هماهنگی اختیاری است: `Ci ha visto.` یا `Ci ha visti.`"
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "l’ho visto · l’ho vista",
+      "li ho visti · le ho viste",
+      "Ho visto Maria. → L’ho vista."
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`lo` و `la` پیش از شکل‌های `avere` معمولاً به `l’` کوتاه می‌شوند، پس جنس فقط از پایانهٔ اسم مفعول فهمیده می‌شود. `li` و `le` کوتاه نمی‌شوند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Il dolce? L’ho preparato io.",
+       "fa": "شیرینی؟ من درستش کرده‌ام.",
+       "highlights": [
+        [
+         10,
+         12
+        ],
+        [
+         15,
+         24
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Maria? L’ho vista ieri.",
+       "fa": "ماریا؟ دیروز دیدمش.",
+       "highlights": [
+        [
+         7,
+         9
+        ],
+        [
+         12,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "I documenti li ho spediti.",
+       "fa": "مدارک را فرستاده‌ام.",
+       "highlights": [
+        [
+         12,
+         14
+        ],
+        [
+         18,
+         25
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Le foto le hai guardate?",
+       "fa": "عکس‌ها را نگاه کردی؟",
+       "highlights": [
+        [
+         8,
+         10
+        ],
+        [
+         15,
+         23
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Che bella borsa! Dove l’hai comprata?",
+       "fa": "چه کیف قشنگی! از کجا خریدی‌اش؟",
+       "highlights": [
+        [
+         22,
+         24
+        ],
+        [
+         28,
+         36
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I tuoi occhiali? Non li ho presi.",
+       "fa": "عینکت؟ من برنداشته‌ام.",
+       "highlights": [
+        [
+         21,
+         23
+        ],
+        [
+         27,
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Le chiavi le ho perso.",
+     "right": "Le chiavi le ho perse.",
+     "why": "`le` مؤنث جمع است، پس اسم مفعول `perse` می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر مفعول پس از فعل بیاید، معمولاً هماهنگی لازم نیست: `Ho comprato due riviste.`"
+      },
+      {
+       "kind": "li",
+       "text": "با `ne` هم هماهنگی رخ می‌دهد: `Di mele ne ho mangiate tre.`"
+      },
+      {
+       "kind": "li",
+       "text": "ضمیر غیرمستقیم باعث هماهنگی نمی‌شود: `Le ho telefonato.` یعنی «به او (زن) تلفن زدم»."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

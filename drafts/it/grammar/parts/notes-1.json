@@ -1,0 +1,1955 @@
+{
+ "version": 1,
+ "notes": [
+  {
+   "id": "possessivi",
+   "group": "pronouns",
+   "level": "A1",
+   "titleIt": "I possessivi e l’articolo con i nomi di parentela",
+   "titleFa": "صفت‌های ملکی و اسم‌های خویشاوندی",
+   "aliasesIt": [
+    "Aggettivi possessivi",
+    "Mio, tuo, suo"
+   ],
+   "aliasesFa": [
+    "صفت ملکی",
+    "مال من، مال تو"
+   ],
+   "related": [
+    "articoli-determinativi",
+    "accordo-degli-aggettivi",
+    "genere-dei-nomi",
+    "dimostrativi"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "صفت ملکی (`possessivo`) نشان می‌دهد چیزی مال چه کسی است. در ایتالیایی معمولاً حرف تعریف هم پیش از آن می‌آید (`il mio libro`) و شکلش با چیزِ داشته‌شده هماهنگ می‌شود، نه با صاحب آن."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شکل‌ها عبارت‌اند از `mio, tuo, suo, nostro, vostro, loro`. همه به‌جز `loro` جنس و شمار می‌گیرند. مثلاً `la mia casa` و `i miei amici`."
+      },
+      {
+       "kind": "li",
+       "text": "پیش از اسمِ خویشاوندیِ مفرد و بدون توصیف، حرف تعریف نمی‌آید: `mia madre`, `tuo fratello`. ولی می‌گوییم `i miei fratelli` و `il loro padre`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "il mio · la mia · i miei · le mie",
+      "il tuo · il suo · il nostro · il vostro",
+      "mia sorella / le mie sorelle"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`suo` هم «مالِ او» در مورد مرد است و هم در مورد زن، چون جنسش را از اسم بعدی می‌گیرد. `la sua borsa` می‌تواند کیفِ مارکو یا کیفِ آنا باشد. برای «مالِ شما» در خطاب مؤدبانه هم همین شکل به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Il mio telefono è sul tavolo.",
+       "fa": "گوشی من روی میز است.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Dov'è la tua giacca?",
+       "fa": "کتت کجاست؟",
+       "highlights": [
+        [
+         6,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Mia sorella abita a Bologna.",
+       "fa": "خواهرم در بولونیا زندگی می‌کند.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "I miei genitori sono in vacanza.",
+       "fa": "پدر و مادرم در تعطیلات‌اند.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Marta cerca le sue chiavi.",
+       "fa": "مارتا دنبال کلیدهایش می‌گردد.",
+       "highlights": [
+        [
+         12,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Il loro figlio studia medicina.",
+       "fa": "پسرشان پزشکی می‌خواند.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "La mia madre è insegnante.",
+     "right": "Mia madre è insegnante.",
+     "why": "پیش از اسمِ خویشاوندیِ مفردی مثل `madre`، حرف تعریف را حذف می‌کنیم."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "اگر اسم خویشاوندی صفت، پسوند تصغیر یا توضیحی داشته باشد، حرف تعریف برمی‌گردد: `la mia sorella minore`, `la mia sorellina`. با `mamma` و `papà` هر دو شکل رایج است."
+      },
+      {
+       "kind": "li",
+       "text": "در برخی عبارت‌های ثابت، صفت ملکی پس از اسم و بدون حرف تعریف می‌آید، مثل `a casa mia` («خانهٔ من») و `colpa tua` («تقصیر تو»)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dimostrativi",
+   "group": "pronouns",
+   "level": "A1",
+   "titleIt": "I dimostrativi questo e quello",
+   "titleFa": "اشاره به نزدیک و دور",
+   "aliasesIt": [
+    "Aggettivi e pronomi dimostrativi",
+    "Questo e quello"
+   ],
+   "aliasesFa": [
+    "صفت اشاره",
+    "این و آن"
+   ],
+   "related": [
+    "articoli-determinativi",
+    "accordo-degli-aggettivi",
+    "genere-dei-nomi",
+    "possessivi"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای «این» از `questo` و برای «آن» از `quello` استفاده می‌کنیم. هر دو با جنس و شمار اسم هماهنگ می‌شوند و می‌توانند همراه اسم یا به‌جای آن بیایند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`questo, questa, questi, queste` به چیزی نزدیک به گوینده اشاره می‌کنند و `quello` به چیزی دورتر، از نظر مکانی یا زمانی."
+      },
+      {
+       "kind": "li",
+       "text": "پیش از اسم، `quello` مثل حرف تعریف معین تغییر می‌کند: `quel libro`, `quello studente`, `quell'albero`, `quei libri`, `quegli studenti`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "questo / questa / questi / queste",
+      "quel · quello · quell' · quella",
+      "quei · quegli · quelle"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "وقتی `quello` به‌جای اسم می‌نشیند، شکل‌های ساده‌اش `quello, quella, quelli, quelle` به کار می‌روند: `Preferisco quelli`. پیش از واکه، `questo` و `questa` هم می‌توانند کوتاه شوند: `quest'anno`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Questo gelato è buonissimo.",
+       "fa": "این بستنی خیلی خوشمزه است.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Queste scarpe sono nuove.",
+       "fa": "این کفش‌ها نو هستند.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Vedi quel campanile?",
+       "fa": "آن برج ناقوس را می‌بینی؟",
+       "highlights": [
+        [
+         5,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Quegli studenti vengono dal Giappone.",
+       "fa": "آن دانشجوها از ژاپن آمده‌اند.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Quell'isola è molto tranquilla.",
+       "fa": "آن جزیره خیلی آرام است.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Non voglio questa torta, voglio quella.",
+       "fa": "این کیک را نمی‌خواهم، آن یکی را می‌خواهم.",
+       "highlights": [
+        [
+         32,
+         38
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Guarda quello palazzo!",
+     "right": "Guarda quel palazzo!",
+     "why": "پیش از اسم مذکری که با یک همخوان معمولی آغاز می‌شود، شکل `quel` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "انتخاب شکلِ `quello` به صدای آغاز واژهٔ بلافاصله بعدی بستگی دارد. برای همین می‌گوییم `quello strano libro` ولی `quel vecchio studente`."
+      },
+      {
+       "kind": "li",
+       "text": "برای پرسیدن نام چیزی می‌گوییم `Che cos'è questo?` و برای معرفی `Questa è Giulia`. در معرفی هم ضمیر با جنس شخص هماهنگ می‌شود."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-dei-verbi-in-are",
+   "group": "tenses",
+   "level": "A1",
+   "titleIt": "Il presente indicativo dei verbi regolari in -are",
+   "titleFa": "زمان حال فعل‌های گروه اول",
+   "aliasesIt": [
+    "Verbi in -are",
+    "Prima coniugazione"
+   ],
+   "aliasesFa": [
+    "حال فعل‌های باقاعده",
+    "صرف گروه اول"
+   ],
+   "related": [
+    "pronomi-soggetto",
+    "presente-dei-verbi-in-ere",
+    "presente-dei-verbi-in-ire",
+    "presente-dei-verbi-irregolari"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای صرف فعل‌های باقاعده‌ای مثل `parlare`، پایانهٔ `-are` را برمی‌داریم و شناسه‌ها را به ریشه اضافه می‌کنیم. این زمان برای کارهای اکنون، عادت‌ها و برنامه‌های نزدیک به کار می‌رود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شناسه‌ها `-o, -i, -a, -iamo, -ate, -ano` هستند. چون شناسه شخص را نشان می‌دهد، ضمیر فاعلی معمولاً گفته نمی‌شود."
+      },
+      {
+       "kind": "li",
+       "text": "در `parlano` و دیگر شکل‌های سوم‌شخص جمع، تکیه روی شناسه نمی‌افتد. می‌گوییم PÀR-la-no."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "parlo · parli · parla",
+      "parliamo · parlate · parlano",
+      "cercare → cerchi, cerchiamo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "فعل‌های ختم‌شده به `-care` و `-gare` پیش از `i` یک `h` می‌گیرند تا صدای سخت حفظ شود: `giochi`, `paghiamo`. در فعل‌هایی مثل `mangiare` و `studiare` هم دو `i` پشت سر هم نمی‌نویسیم: `mangi`, `studiamo`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Lavoro in un ospedale.",
+       "fa": "در یک بیمارستان کار می‌کنم.",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Parli molto bene l'italiano.",
+       "fa": "ایتالیایی را خیلی خوب حرف می‌زنی.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Luca cucina per tutta la famiglia.",
+       "fa": "لوکا برای همهٔ خانواده آشپزی می‌کند.",
+       "highlights": [
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "La sera guardiamo un film.",
+       "fa": "شب‌ها فیلم تماشا می‌کنیم.",
+       "highlights": [
+        [
+         8,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "A che ora mangiate?",
+       "fa": "چه ساعتی غذا می‌خورید؟",
+       "highlights": [
+        [
+         10,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I bambini giocano in giardino.",
+       "fa": "بچه‌ها در حیاط بازی می‌کنند.",
+       "highlights": [
+        [
+         10,
+         17
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Tu giochi bene, ma noi giociamo male.",
+     "right": "Tu giochi bene, ma noi giochiamo male.",
+     "why": "فعل `giocare` پیش از `i` در شناسه، `h` می‌گیرد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "فعل `studiare` در `tu` شکل `studi` دارد. ولی اگر `i` ریشه تکیه‌دار باشد، مثل `inviare`، هر دو `i` می‌مانند: `invii`."
+      },
+      {
+       "kind": "li",
+       "text": "با `domani` یا `stasera` همین زمان معنای آینده می‌دهد: `Stasera chiamo Elena` یعنی «امشب به النا زنگ می‌زنم»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-dei-verbi-in-ere",
+   "group": "tenses",
+   "level": "A1",
+   "titleIt": "Il presente indicativo dei verbi regolari in -ere",
+   "titleFa": "زمان حال فعل‌های گروه دوم",
+   "aliasesIt": [
+    "Verbi in -ere",
+    "Seconda coniugazione"
+   ],
+   "aliasesFa": [
+    "حال فعل‌های باقاعده",
+    "صرف گروه دوم"
+   ],
+   "related": [
+    "presente-dei-verbi-in-are",
+    "presente-dei-verbi-in-ire",
+    "pronomi-soggetto",
+    "verbi-modali"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "فعل‌های باقاعدهٔ ختم‌شده به `-ere`، مثل `scrivere`، پس از حذف این پایانه شناسه‌های زمان حال را می‌گیرند. تفاوتشان با گروه اول در سوم‌شخص مفرد، دوم‌شخص جمع و سوم‌شخص جمع است."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "شناسه‌ها `-o, -i, -e, -iamo, -ete, -ono` هستند: `scrivo, scrivi, scrive`."
+      },
+      {
+       "kind": "li",
+       "text": "مصدر بسیاری از این فعل‌ها تکیه را پیش از پایانه دارد، مثل `leggere` و `prendere`. ولی در `vedere` تکیه روی `-ere` است. صرف هر دو دسته یکسان است."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "scrivo · scrivi · scrive",
+      "scriviamo · scrivete · scrivono",
+      "leggo · leggi / vinco · vinci"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "در `leggere` و `vincere` نوشتار ریشه ثابت می‌ماند، ولی صدا عوض می‌شود: `leggo` صدای «گ» دارد و `leggi` صدای «ج». `h` هم اضافه نمی‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Leggo il giornale ogni mattina.",
+       "fa": "هر روز صبح روزنامه می‌خوانم.",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Che cosa prendi al bar?",
+       "fa": "در کافه چه می‌خوری؟",
+       "highlights": [
+        [
+         9,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Sara scrive una mail.",
+       "fa": "سارا ایمیلی می‌نویسد.",
+       "highlights": [
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Vediamo spesso i nostri vicini.",
+       "fa": "همسایه‌هایمان را زیاد می‌بینیم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Perché non rispondete?",
+       "fa": "چرا جواب نمی‌دهید؟",
+       "highlights": [
+        [
+         11,
+         21
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I negozi chiudono alle otto.",
+       "fa": "مغازه‌ها ساعت هشت می‌بندند.",
+       "highlights": [
+        [
+         9,
+         17
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Marco scriva un messaggio.",
+     "right": "Marco scrive un messaggio.",
+     "why": "سوم‌شخص مفردِ حالِ اخباری در گروه دوم به `-e` ختم می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "چند فعل رایج این گروه مثل `bere`، `rimanere` و `scegliere` بی‌قاعده‌اند: `bevo`, `rimango`, `scelgo`."
+      },
+      {
+       "kind": "li",
+       "text": "در `conoscere` هم صدای `sc` تغییر می‌کند: `conosco` با صدای «سک» و `conosci` با صدای «ش» خوانده می‌شود."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-dei-verbi-in-ire",
+   "group": "tenses",
+   "level": "A1",
+   "titleIt": "Il presente indicativo dei verbi in -ire, con e senza -isc-",
+   "titleFa": "زمان حال فعل‌های گروه سوم",
+   "aliasesIt": [
+    "Verbi in -ire",
+    "Verbi in -isc-"
+   ],
+   "aliasesFa": [
+    "صرف گروه سوم",
+    "فعل‌های دارای میانوند"
+   ],
+   "related": [
+    "presente-dei-verbi-in-are",
+    "presente-dei-verbi-in-ere",
+    "presente-dei-verbi-irregolari",
+    "pronomi-soggetto"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "فعل‌های ختم‌شده به `-ire` در زمان حال دو الگو دارند: گروهی مثل `dormire` شناسه را مستقیم می‌گیرند و گروهی مثل `capire` در چهار شخص، `-isc-` هم دارند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "الگوی ساده: `dormo, dormi, dorme, dormiamo, dormite, dormono`. فعل‌های `partire`، `sentire` و `aprire` هم همین‌طورند."
+      },
+      {
+       "kind": "li",
+       "text": "الگوی دوم: `capisco, capisci, capisce, capiamo, capite, capiscono`. فعل‌های `finire`، `preferire` و `pulire` از این دسته‌اند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "dormo · dormi · dorme · dormono",
+      "capisco · capisci · capisce · capiscono",
+      "noi capiamo · voi capite"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`-isc-` هرگز در `noi` و `voi` نمی‌آید. از روی مصدر نمی‌شود الگو را با اطمینان حدس زد، پس هر فعل را همراه شکل `io` آن یاد بگیرید."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Il sabato dormo fino a tardi.",
+       "fa": "شنبه‌ها تا دیروقت می‌خوابم.",
+       "highlights": [
+        [
+         10,
+         15
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Quando parti per Napoli?",
+       "fa": "کی راهی ناپل می‌شوی؟",
+       "highlights": [
+        [
+         7,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "La banca apre alle nove.",
+       "fa": "بانک ساعت نه باز می‌شود.",
+       "highlights": [
+        [
+         9,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Non capisco questa domanda.",
+       "fa": "این سؤال را نمی‌فهمم.",
+       "highlights": [
+        [
+         4,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Giorgio preferisce il tè.",
+       "fa": "جورجو چای را ترجیح می‌دهد.",
+       "highlights": [
+        [
+         8,
+         18
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Le lezioni finiscono a mezzogiorno.",
+       "fa": "کلاس‌ها ظهر تمام می‌شوند.",
+       "highlights": [
+        [
+         11,
+         20
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Noi capisciamo tutto.",
+     "right": "Noi capiamo tutto.",
+     "why": "در اول‌شخص جمع، `-isc-` حذف می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در `capisco` و `capiscono` ترکیب `sc` «سک» خوانده می‌شود، ولی در `capisci` و `capisce` صدای «ش» دارد."
+      },
+      {
+       "kind": "li",
+       "text": "فعل `cucire` استثنای املایی دارد: برای حفظ صدای «چ» می‌نویسیم `cucio` و `cuciono`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "presente-dei-verbi-irregolari",
+   "group": "tenses",
+   "level": "A1",
+   "titleIt": "Il presente di andare, venire, fare, dare, stare e uscire",
+   "titleFa": "شش فعل بی‌قاعدهٔ پرکاربرد",
+   "aliasesIt": [
+    "Andare, venire, fare",
+    "Dare, stare, uscire"
+   ],
+   "aliasesFa": [
+    "فعل‌های بی‌قاعده",
+    "رفتن، آمدن و انجام دادن"
+   ],
+   "related": [
+    "presente-dei-verbi-in-are",
+    "presente-dei-verbi-in-ire",
+    "verbo-essere",
+    "verbo-avere",
+    "preposizioni-semplici"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "فعل‌های `andare`، `venire`، `fare`، `dare`، `stare` و `uscire` بسیار پرکاربردند و در زمان حال از الگوی باقاعده فاصله می‌گیرند. بهتر است شکل‌هایشان را در جمله تمرین کنید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`andare` و `venire`: `vado, vai, va, andiamo, andate, vanno` و `vengo, vieni, viene, veniamo, venite, vengono`."
+      },
+      {
+       "kind": "li",
+       "text": "`fare`، `dare` و `stare`: `faccio, fai, fa, facciamo, fate, fanno` / `do, dai, dà, diamo, date, danno` / `sto, stai, sta, stiamo, state, stanno`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "vado · vengo · faccio",
+      "do · sto · esco",
+      "esco · esci · esce · usciamo · uscite · escono"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`uscire` در شکل‌های `io, tu, lui, loro` با `esc-` و در `noi` و `voi` با `usc-` صرف می‌شود. شکل `dà` با علامت نوشته می‌شود تا با حرف اضافهٔ `da` اشتباه نشود."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Domani vado a Firenze.",
+       "fa": "فردا به فلورانس می‌روم.",
+       "highlights": [
+        [
+         7,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Vieni al cinema con noi?",
+       "fa": "با ما سینما می‌آیی؟",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Che cosa fate stasera?",
+       "fa": "امشب چه‌کار می‌کنید؟",
+       "highlights": [
+        [
+         9,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Il professore dà molti compiti.",
+       "fa": "استاد تکلیف زیاد می‌دهد.",
+       "highlights": [
+        [
+         14,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Come stanno i tuoi nonni?",
+       "fa": "حال پدربزرگ و مادربزرگت چطور است؟",
+       "highlights": [
+        [
+         5,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Chiara esce di casa alle sette.",
+       "fa": "کیارا ساعت هفت از خانه بیرون می‌رود.",
+       "highlights": [
+        [
+         7,
+         11
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Loro vanno via e noi esciamo, ma Ugo usce dopo.",
+     "right": "Loro vanno via e noi usciamo, ma Ugo esce dopo.",
+     "why": "فعل `uscire` در `noi` با `usc-` و در سوم‌شخص مفرد با `esc-` صرف می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "احوال‌پرسی با `stare` انجام می‌شود: `Come stai?` و `Sto bene`. برای این معنا از `essere` استفاده نمی‌کنیم."
+      },
+      {
+       "kind": "li",
+       "text": "`fare` در عبارت‌های زیادی می‌آید: `fare colazione` («صبحانه خوردن»)، `fare la spesa` («خرید روزانه کردن») و `fare una domanda` («سؤال پرسیدن»)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbi-modali",
+   "group": "tenses",
+   "level": "A1",
+   "titleIt": "I verbi modali potere, dovere e volere con l’infinito",
+   "titleFa": "توانستن، باید و خواستن",
+   "aliasesIt": [
+    "Potere, dovere, volere",
+    "Verbi servili"
+   ],
+   "aliasesFa": [
+    "فعل‌های کمکی وجهی",
+    "توانستن و خواستن"
+   ],
+   "related": [
+    "presente-dei-verbi-irregolari",
+    "presente-dei-verbi-in-ere",
+    "verbi-riflessivi",
+    "negazione"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "`potere` (توانستن)، `dovere` (باید) و `volere` (خواستن) معمولاً پیش از مصدر می‌آیند. فقط فعل اول صرف می‌شود و فعل دوم به شکل مصدر می‌ماند."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`posso` برای امکان یا اجازه، `devo` برای اجبار یا لزوم و `voglio` برای خواستن است. بین این فعل و مصدر حرف اضافه نمی‌آید."
+      },
+      {
+       "kind": "li",
+       "text": "صرفشان بی‌قاعده است: `posso, puoi, può, possiamo, potete, possono` / `devo, devi, deve, dobbiamo, dovete, devono` / `voglio, vuoi, vuole, vogliamo, volete, vogliono`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "posso / devo / voglio + infinito",
+      "non + modale + infinito",
+      "devo alzarmi = mi devo alzare"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "با فعل‌های انعکاسی و ضمیرها، ضمیر یا پیش از فعل وجهی می‌آید یا به آخر مصدر می‌چسبد: `Ti posso aiutare` و `Posso aiutarti` هر دو درست‌اند."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Posso aprire la finestra?",
+       "fa": "می‌توانم پنجره را باز کنم؟",
+       "highlights": [
+        [
+         0,
+         5
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Oggi devo lavorare fino a tardi.",
+       "fa": "امروز باید تا دیروقت کار کنم.",
+       "highlights": [
+        [
+         5,
+         9
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Vuoi bere qualcosa?",
+       "fa": "می‌خواهی چیزی بنوشی؟",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Dario non può venire.",
+       "fa": "داریو نمی‌تواند بیاید.",
+       "highlights": [
+        [
+         10,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Dobbiamo prenotare il tavolo.",
+       "fa": "باید میز رزرو کنیم.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I bambini vogliono vedere il mare.",
+       "fa": "بچه‌ها می‌خواهند دریا را ببینند.",
+       "highlights": [
+        [
+         10,
+         18
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Devo di studiare.",
+     "right": "Devo studiare.",
+     "why": "پس از فعل وجهی، مصدر بدون حرف اضافه می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای سفارش مؤدبانه معمولاً `vorrei` می‌گویند، نه `voglio`: `Vorrei un caffè`."
+      },
+      {
+       "kind": "li",
+       "text": "مهارتِ آموخته‌شده را معمولاً با `sapere` بیان می‌کنیم: `So nuotare` یعنی «شنا بلدم». `Non posso nuotare` یعنی شرایطش را ندارم."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbi-riflessivi",
+   "group": "pronouns",
+   "level": "A1",
+   "titleIt": "I verbi riflessivi della vita quotidiana",
+   "titleFa": "فعل‌های انعکاسی در کارهای روزانه",
+   "aliasesIt": [
+    "Verbi pronominali riflessivi",
+    "Alzarsi, lavarsi"
+   ],
+   "aliasesFa": [
+    "فعل‌های خود‌برگردان",
+    "کارهای روزمره"
+   ],
+   "related": [
+    "presente-dei-verbi-in-are",
+    "pronomi-soggetto",
+    "verbi-modali",
+    "negazione"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در فعل انعکاسی، کار به خودِ فاعل برمی‌گردد یا فعل همیشه همراه ضمیر `si` است. مصدرهایی مثل `alzarsi` و `lavarsi` را با ضمیرِ متناسب با فاعل صرف می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "ضمیرها `mi, ti, si, ci, vi, si` هستند و پیش از فعلِ صرف‌شده می‌آیند: `mi alzo`, `ti alzi`."
+      },
+      {
+       "kind": "li",
+       "text": "در جملهٔ منفی، `non` پیش از ضمیر می‌آید: `Non mi sveglio presto`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "mi alzo · ti alzi · si alza",
+      "ci alziamo · vi alzate · si alzano",
+      "voglio riposarmi / mi voglio riposare"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "پایانهٔ خود فعل مثل دیگر فعل‌هاست. فقط ضمیر هم باید با فاعل هماهنگ شود. وقتی مصدر به کار می‌رود، ضمیرِ چسبیده به آن نیز عوض می‌شود: `devo alzarmi`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Mi sveglio alle sei e mezza.",
+       "fa": "ساعت شش‌ونیم بیدار می‌شوم.",
+       "highlights": [
+        [
+         0,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "A che ora ti alzi?",
+       "fa": "چه ساعتی از خواب بلند می‌شوی؟",
+       "highlights": [
+        [
+         10,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Davide si fa la doccia.",
+       "fa": "داویده دوش می‌گیرد.",
+       "highlights": [
+        [
+         7,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Ci vestiamo in fretta.",
+       "fa": "با عجله لباس می‌پوشیم.",
+       "highlights": [
+        [
+         0,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Come vi chiamate?",
+       "fa": "اسمتان چیست؟",
+       "highlights": [
+        [
+         5,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "I ragazzi non si annoiano mai.",
+       "fa": "بچه‌ها هیچ‌وقت حوصله‌شان سر نمی‌رود.",
+       "highlights": [
+        [
+         14,
+         25
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Io si alzo presto.",
+     "right": "Io mi alzo presto.",
+     "why": "ضمیر انعکاسیِ اول‌شخص مفرد `mi` است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "همهٔ فعل‌های انعکاسی در فارسی معنای «خود» ندارند. مثلاً `ricordarsi` یعنی «به یاد داشتن» و `addormentarsi` یعنی «خوابیدن، به خواب رفتن»."
+      },
+      {
+       "kind": "li",
+       "text": "بعضی فعل‌ها بدون ضمیر معنای دیگری دارند: `chiamo Lia` یعنی «لیا را صدا می‌زنم»، ولی `mi chiamo Lia` یعنی «اسمم لیاست»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbo-piacere",
+   "group": "pronouns",
+   "level": "A1",
+   "titleIt": "Piacere con nomi al singolare e al plurale e con l’infinito",
+   "titleFa": "دوست داشتن با فعل «خوشایند بودن»",
+   "aliasesIt": [
+    "Mi piace e mi piacciono",
+    "Esprimere i gusti"
+   ],
+   "aliasesFa": [
+    "بیان علاقه",
+    "خوشم می‌آید"
+   ],
+   "related": [
+    "pronomi-soggetto",
+    "articoli-determinativi",
+    "plurale-dei-nomi",
+    "pronomi-indiretti"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "ساختار `piacere` شبیه «خوشم می‌آید» است: چیزِ خوشایند فاعلِ جمله است و فعل با آن هماهنگ می‌شود. کسی که خوشش می‌آید با ضمیری مثل `mi` یا `ti` نشان داده می‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "با اسم مفرد یا مصدر، `piace` و با اسم جمع، `piacciono` می‌آید."
+      },
+      {
+       "kind": "li",
+       "text": "ضمیرها `mi, ti, gli, le, ci, vi, gli` هستند. اگر نام شخص را بیاوریم، پیش از آن `a` لازم است: `A Sergio piace il calcio`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "mi piace + nome singolare",
+      "mi piacciono + nome plurale",
+      "mi piace + infinito"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "اسمِ بیان‌کنندهٔ علاقهٔ کلی معمولاً حرف تعریف دارد: `Mi piace il mare`. حتی اگر چند مصدر پشت سر هم بیایند، فعل مفرد می‌ماند: `Mi piace leggere e cucinare`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Mi piace il caffè senza zucchero.",
+       "fa": "قهوهٔ بدون شکر دوست دارم.",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Ti piacciono i film italiani?",
+       "fa": "از فیلم‌های ایتالیایی خوشت می‌آید؟",
+       "highlights": [
+        [
+         0,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "A Nina piace ballare.",
+       "fa": "نینا رقصیدن را دوست دارد.",
+       "highlights": [
+        [
+         7,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Gli piacciono le moto.",
+       "fa": "از موتورسیکلت خوشش می‌آید.",
+       "highlights": [
+        [
+         0,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Non ci piace aspettare.",
+       "fa": "از منتظر ماندن خوشمان نمی‌آید.",
+       "highlights": [
+        [
+         4,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Vi piace questa città?",
+       "fa": "از این شهر خوشتان می‌آید؟",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Mi piace le fragole.",
+     "right": "Mi piacciono le fragole.",
+     "why": "`le fragole` جمع است، پس فعل هم باید جمع باشد."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای تأکید یا مقایسه به‌جای ضمیر کوتاه از `a me, a te, a lui` استفاده می‌شود: `A me piace, e a te?`. ترکیب `a me mi piace` در نوشتار رسمی پذیرفته نیست."
+      },
+      {
+       "kind": "li",
+       "text": "شکل `gli` برای «به او» (مرد) و «به آن‌ها» و شکل `le` برای «به او» (زن) است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "domande",
+   "group": "structures",
+   "level": "A1",
+   "titleIt": "Le domande sì/no e le parole interrogative",
+   "titleFa": "پرسش و واژه‌های پرسشی",
+   "aliasesIt": [
+    "Frasi interrogative",
+    "Parole interrogative"
+   ],
+   "aliasesFa": [
+    "جملهٔ پرسشی",
+    "چه کسی، کجا، کی"
+   ],
+   "related": [
+    "negazione",
+    "preposizioni-semplici",
+    "avverbi",
+    "verbo-essere"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "در پرسشِ بله‌یاخیر، ترتیب واژه‌ها می‌تواند مثل جملهٔ خبری بماند و آهنگ صدا یا علامت پرسش معنا را مشخص کند. برای پرسیدن اطلاعات از واژه‌های پرسشی استفاده می‌کنیم."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "واژه‌های اصلی: `chi` (چه کسی)، `che cosa` (چه چیزی)، `dove` (کجا)، `quando` (کی)، `come` (چطور)، `perché` (چرا)."
+      },
+      {
+       "kind": "li",
+       "text": "`quanto` و `quale` برای «چقدر، چند» و «کدام» هستند. `quanto` با اسم هماهنگ می‌شود: `quanti anni`, `quante persone`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "Hai fame?",
+      "Dove / Quando / Perché + verbo?",
+      "Di dove sei? · Con chi esci?"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "حرف اضافه پیش از واژهٔ پرسشی می‌آید، نه در پایان جمله: `Con chi parli?`. اگر فاعل اسم باشد، معمولاً در آغاز یا پایان پرسش می‌آید: `Dove lavora Carlo?`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Hai una penna?",
+       "fa": "خودکار داری؟",
+       "highlights": [
+        [
+         4,
+         13
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Dove abiti?",
+       "fa": "کجا زندگی می‌کنی؟",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Che cosa mangi a colazione?",
+       "fa": "صبحانه چه می‌خوری؟",
+       "highlights": [
+        [
+         0,
+         8
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Quanti fratelli hai?",
+       "fa": "چند برادر داری؟",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Con chi vai in vacanza?",
+       "fa": "با چه کسی به تعطیلات می‌روی؟",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Qual è il tuo colore preferito?",
+       "fa": "رنگ مورد علاقه‌ات کدام است؟",
+       "highlights": [
+        [
+         0,
+         6
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Qual'è il tuo numero?",
+     "right": "Qual è il tuo numero?",
+     "why": "`qual è` بدون آپاستروف نوشته می‌شود."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "در پاسخ به `perché` هم از `perché` استفاده می‌کنیم: `Perché studi? Perché mi piace`. این واژه هم «چرا» است و هم «چون»."
+      },
+      {
+       "kind": "li",
+       "text": "در گفتار، `che cosa` اغلب کوتاه می‌شود: `Che fai?` یا `Cosa fai?`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negazione",
+   "group": "structures",
+   "level": "A1",
+   "titleIt": "La negazione con non, mai, niente e nessuno",
+   "titleFa": "منفی کردن جمله",
+   "aliasesIt": [
+    "Frasi negative",
+    "Non, mai, niente, nessuno"
+   ],
+   "aliasesFa": [
+    "جملهٔ منفی",
+    "هیچ‌وقت و هیچ‌کس"
+   ],
+   "related": [
+    "domande",
+    "avverbi",
+    "verbi-riflessivi",
+    "verbi-modali"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "برای منفی کردن جمله، `non` را پیش از فعل می‌گذاریم. برای «هیچ‌وقت»، «هیچ‌چیز» و «هیچ‌کس» معمولاً `non` همراه `mai`، `niente` یا `nessuno` می‌آید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "ضمیرهای کوتاه بین `non` و فعل قرار می‌گیرند: `Non lo so`, `Non mi alzo`."
+      },
+      {
+       "kind": "li",
+       "text": "وقتی `mai, niente, nessuno` پس از فعل بیایند، `non` پیش از فعل لازم است: `Non vedo nessuno`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "non + verbo",
+      "non + verbo + mai / niente / nessuno",
+      "Nessuno + verbo"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "اگر `nessuno` یا `niente` فاعل باشد و پیش از فعل بیاید، `non` نمی‌آوریم: `Nessuno risponde`. ولی می‌گوییم `Non risponde nessuno`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Non parlo tedesco.",
+       "fa": "آلمانی بلد نیستم.",
+       "highlights": [
+        [
+         0,
+         3
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Non bevo mai caffè la sera.",
+       "fa": "شب‌ها هیچ‌وقت قهوه نمی‌خورم.",
+       "highlights": [
+        [
+         0,
+         3
+        ],
+        [
+         9,
+         12
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Non c'è niente nel frigo.",
+       "fa": "در یخچال هیچ‌چیز نیست.",
+       "highlights": [
+        [
+         0,
+         3
+        ],
+        [
+         8,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Non conosco nessuno qui.",
+       "fa": "اینجا کسی را نمی‌شناسم.",
+       "highlights": [
+        [
+         0,
+         3
+        ],
+        [
+         12,
+         19
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Nessuno sa la risposta.",
+       "fa": "هیچ‌کس جواب را نمی‌داند.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "No, non abito a Milano.",
+       "fa": "نه، در میلان زندگی نمی‌کنم.",
+       "highlights": [
+        [
+         4,
+         7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Ho niente da fare.",
+     "right": "Non ho niente da fare.",
+     "why": "وقتی `niente` پس از فعل می‌آید، پیش از فعل `non` لازم است."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`no` پاسخ «نه» است و `non` فعل را منفی می‌کند. به همین دلیل می‌گوییم `No, non posso`."
+      },
+      {
+       "kind": "li",
+       "text": "`nessuno` پیش از اسم مانند حرف تعریف نامعین تغییر می‌کند: `nessun problema`, `nessuna idea`. اسم بعدش مفرد است."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avverbi",
+   "group": "structures",
+   "level": "A1",
+   "titleIt": "Gli avverbi di tempo, frequenza, luogo e modo",
+   "titleFa": "قیدهای زمان، تکرار، مکان و حالت",
+   "aliasesIt": [
+    "Avverbi di frequenza",
+    "Avverbi in -mente"
+   ],
+   "aliasesFa": [
+    "قید",
+    "همیشه، اینجا، آرام"
+   ],
+   "related": [
+    "negazione",
+    "domande",
+    "preposizioni-semplici",
+    "accordo-degli-aggettivi"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "قید (`avverbio`) دربارهٔ زمان، دفعات، جا یا شیوهٔ انجام کار اطلاعات می‌دهد. قید شکل ثابتی دارد و با فاعل هماهنگ نمی‌شود."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای زمان و تکرار: `oggi, domani, ieri, sempre, spesso, a volte, mai`. برای مکان: `qui, lì, vicino, lontano`."
+      },
+      {
+       "kind": "li",
+       "text": "برای حالت: `bene, male, piano, lentamente`. بسیاری از قیدها از شکل مؤنث صفت با `-mente` ساخته می‌شوند: `lenta → lentamente`."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "verbo + sempre / spesso / bene",
+      "aggettivo femminile + -mente",
+      "facile → facilmente"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "قیدِ تکرار معمولاً پس از فعل ساده می‌آید: `Arrivo sempre presto`. صفت‌های ختم‌شده به `-le` یا `-re` پیش از `-mente` حرف `e` آخر را از دست می‌دهند: `gentilmente`, `regolarmente`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Oggi resto a casa.",
+       "fa": "امروز در خانه می‌مانم.",
+       "highlights": [
+        [
+         0,
+         4
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Andiamo spesso al parco.",
+       "fa": "زیاد به پارک می‌رویم.",
+       "highlights": [
+        [
+         8,
+         14
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "La farmacia è qui vicino.",
+       "fa": "داروخانه همین نزدیکی است.",
+       "highlights": [
+        [
+         14,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Parla lentamente, per favore.",
+       "fa": "لطفاً آرام صحبت کن.",
+       "highlights": [
+        [
+         6,
+         16
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Cucini molto bene.",
+       "fa": "خیلی خوب آشپزی می‌کنی.",
+       "highlights": [
+        [
+         13,
+         17
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "A volte faccio colazione al bar.",
+       "fa": "گاهی در کافه صبحانه می‌خورم.",
+       "highlights": [
+        [
+         0,
+         7
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Io sempre mi alzo presto.",
+     "right": "Io mi alzo sempre presto.",
+     "why": "قیدِ `sempre` در جملهٔ عادی پس از فعل می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "`molto` وقتی قید است تغییر نمی‌کند: `Sono molto stanca`. ولی پیش از اسم هماهنگ می‌شود: `molta pazienza`."
+      },
+      {
+       "kind": "li",
+       "text": "`buono` صفت است و `bene` قید: `un buon caffè` ولی `canta bene`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preposizioni-semplici",
+   "group": "structures",
+   "level": "A1",
+   "titleIt": "Le preposizioni semplici di luogo, tempo e mezzo",
+   "titleFa": "حرف‌های اضافهٔ مکان، زمان و وسیله",
+   "aliasesIt": [
+    "Di, a, da, in, con",
+    "Su, per, tra, fra"
+   ],
+   "aliasesFa": [
+    "حرف اضافه",
+    "به، در، از، با"
+   ],
+   "related": [
+    "preposizioni-articolate",
+    "presente-dei-verbi-irregolari",
+    "domande",
+    "ora-e-data"
+   ],
+   "blocks": [
+    {
+     "type": "summary",
+     "markdown": [
+      {
+       "kind": "p",
+       "text": "حرف‌های اضافهٔ ساده `di, a, da, in, con, su, per, tra, fra` هستند. معنای هرکدام به ترکیبش بستگی دارد، پس آن‌ها را همراه عبارت یاد بگیرید."
+      }
+     ]
+    },
+    {
+     "type": "usage",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "برای مکان معمولاً `a` با شهر و `in` با کشور می‌آید: `a Roma`, `in Italia`. برای مبدأ می‌گوییم `da Milano`، و `di` خاستگاه را پس از `essere` نشان می‌دهد."
+      },
+      {
+       "kind": "li",
+       "text": "برای وسیلهٔ نقلیه `in` رایج است: `in treno`, `in macchina`. ولی پیاده `a piedi` است. `tra` و `fra` برای «بینِ» و «تا ... دیگر» هم به کار می‌روند."
+      }
+     ]
+    },
+    {
+     "type": "structure",
+     "patterns": [
+      "a Pisa · in Francia · da Bari",
+      "in autobus · con la bici · a piedi",
+      "alle tre · in estate · tra un'ora"
+     ],
+     "text": [
+      {
+       "kind": "p",
+       "text": "`da` پیش از شخص یعنی «نزدِ» یا «به خانهٔ»: `Vado da Laura`. برای کاری که از گذشته تا حالا ادامه دارد هم با زمان حال می‌آید: `Studio italiano da due mesi`."
+      }
+     ]
+    },
+    {
+     "type": "examples",
+     "items": [
+      {
+       "id": "ex1",
+       "it": "Abito a Verona.",
+       "fa": "در ورونا زندگی می‌کنم.",
+       "highlights": [
+        [
+         6,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex2",
+       "it": "Lavorano in Svizzera.",
+       "fa": "در سوئیس کار می‌کنند.",
+       "highlights": [
+        [
+         9,
+         11
+        ]
+       ]
+      },
+      {
+       "id": "ex3",
+       "it": "Sono di Palermo.",
+       "fa": "اهل پالرمو هستم.",
+       "highlights": [
+        [
+         5,
+         7
+        ]
+       ]
+      },
+      {
+       "id": "ex4",
+       "it": "Andiamo in treno.",
+       "fa": "با قطار می‌رویم.",
+       "highlights": [
+        [
+         8,
+         10
+        ]
+       ]
+      },
+      {
+       "id": "ex5",
+       "it": "Il film comincia tra dieci minuti.",
+       "fa": "فیلم ده دقیقهٔ دیگر شروع می‌شود.",
+       "highlights": [
+        [
+         17,
+         20
+        ]
+       ]
+      },
+      {
+       "id": "ex6",
+       "it": "Questo regalo è per te.",
+       "fa": "این هدیه برای توست.",
+       "highlights": [
+        [
+         16,
+         19
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "type": "mistake",
+     "wrong": "Vivo in Roma.",
+     "right": "Vivo a Roma.",
+     "why": "پیش از نام شهر معمولاً `a` می‌آید."
+    },
+    {
+     "type": "more",
+     "markdown": [
+      {
+       "kind": "li",
+       "text": "حرف‌های `di, a, da, in, su` با حرف تعریف معین ترکیب می‌شوند: `del`, `al`, `dal`, `nel`, `sul`."
+      },
+      {
+       "kind": "li",
+       "text": "`per` می‌تواند مقصد، هدف یا مدت را نشان دهد: `parto per Genova`، `studio per l'esame`، `resto per una settimana`."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

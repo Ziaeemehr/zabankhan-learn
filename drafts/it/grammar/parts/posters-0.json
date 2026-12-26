@@ -1,0 +1,723 @@
+[
+  {
+    "id": "alfabeto-e-pronuncia",
+    "level": "A1",
+    "titleIt": "Lettere e suoni",
+    "titleFa": "حرف‌ها و صداها",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "c + a, o, u",
+          "f": "casa",
+          "r": "a"
+        },
+        {
+          "p": "c + e, i",
+          "f": "cena",
+          "r": "b"
+        },
+        {
+          "p": "ch + e, i",
+          "f": "chiave",
+          "r": "a"
+        },
+        {
+          "p": "sc + e, i",
+          "f": "sciarpa",
+          "r": "c"
+        },
+        {
+          "p": "gn",
+          "f": "bagno",
+          "r": "c"
+        },
+        {
+          "p": "gl + i",
+          "f": "figlio",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{a|che, chi} · {b|ce, ci}",
+    "examples": [
+      {
+        "it": "La {b|ci}ttà è bella.",
+        "fa": "شهر زیباست."
+      },
+      {
+        "it": "Il bambino {a|chi}ama la mamma.",
+        "fa": "بچه مادرش را صدا می‌زند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "همخوان دوتایی را کشیده‌تر بگویید: `nonno`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "accento-e-apostrofo",
+    "level": "A1",
+    "titleIt": "Accento e apostrofo",
+    "titleFa": "تکیه و آپاستروف",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "è",
+          "fa": "فعل «است»",
+          "r": "a",
+          "ex": "Lui è qui."
+        },
+        {
+          "head": "e",
+          "fa": "حرف ربط «و»",
+          "r": "b",
+          "ex": "pane e burro"
+        }
+      ]
+    },
+    "formula": "{a|città} · {b|l’amico} · {c|un’amica}",
+    "examples": [
+      {
+        "it": "La {a|città} è grande.",
+        "fa": "شهر بزرگ است."
+      },
+      {
+        "it": "Ho {b|un’}idea.",
+        "fa": "فکری دارم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پیش از اسم مذکر: `un amico`، بدون آپاستروف."
+        }
+      ]
+    }
+  },
+  {
+    "id": "numeri-cardinali",
+    "level": "A1",
+    "titleIt": "I numeri cardinali",
+    "titleFa": "عددهای اصلی",
+    "diagram": {
+      "type": "grid",
+      "cols": 3,
+      "cells": [
+        {
+          "p": "11",
+          "f": "undici",
+          "r": "a"
+        },
+        {
+          "p": "17",
+          "f": "diciassette",
+          "r": "a"
+        },
+        {
+          "p": "21",
+          "f": "ventuno",
+          "r": "b"
+        },
+        {
+          "p": "23",
+          "f": "ventitré",
+          "r": "c"
+        },
+        {
+          "p": "100",
+          "f": "cento",
+          "r": "n"
+        },
+        {
+          "p": "2000",
+          "f": "duemila",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "venti + uno → vent{b|uno}",
+    "examples": [
+      {
+        "it": "Ho {b|ventotto} anni.",
+        "fa": "بیست‌وهشت سالم است."
+      },
+      {
+        "it": "Costa {a|sedici} euro.",
+        "fa": "شانزده یورو است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "پیش از `uno` و `otto` حرف آخر دهگان حذف می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ora-e-data",
+    "level": "A1",
+    "titleIt": "L’ora e la data",
+    "titleFa": "ساعت و تاریخ",
+    "diagram": {
+      "type": "strip",
+      "rows": [
+        {
+          "label": "ساعت یک",
+          "parts": [
+            {
+              "t": "È",
+              "r": "b",
+              "w": 1
+            },
+            {
+              "t": "l’una",
+              "r": "a",
+              "w": 2
+            }
+          ]
+        },
+        {
+          "label": "از ساعت دو به بعد",
+          "parts": [
+            {
+              "t": "Sono",
+              "r": "b",
+              "w": 1
+            },
+            {
+              "t": "le due",
+              "r": "a",
+              "w": 2
+            }
+          ]
+        },
+        {
+          "label": "تاریخ",
+          "parts": [
+            {
+              "t": "il",
+              "r": "n",
+              "w": 1
+            },
+            {
+              "t": "5 marzo",
+              "r": "c",
+              "w": 2
+            }
+          ]
+        }
+      ]
+    },
+    "formula": "{b|alle} tre · {c|il primo} maggio",
+    "examples": [
+      {
+        "it": "{b|Sono le} nove e un quarto.",
+        "fa": "ساعت نه و ربع است."
+      },
+      {
+        "it": "Oggi è {c|il tre} luglio.",
+        "fa": "امروز سوم ژوئیه است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "نام روزها و ماه‌ها با حرف کوچک نوشته می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "pronomi-soggetto",
+    "level": "A1",
+    "titleIt": "I pronomi soggetto",
+    "titleFa": "ضمیرهای فاعلی",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "من",
+          "f": "io",
+          "r": "a"
+        },
+        {
+          "p": "ما",
+          "f": "noi",
+          "r": "a"
+        },
+        {
+          "p": "تو",
+          "f": "tu",
+          "r": "b"
+        },
+        {
+          "p": "شما (جمع)",
+          "f": "voi",
+          "r": "b"
+        },
+        {
+          "p": "او · شما (رسمی)",
+          "f": "lui / lei · Lei",
+          "r": "c"
+        },
+        {
+          "p": "آن‌ها",
+          "f": "loro",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "{b|tu} sei · {c|Lei} è",
+    "examples": [
+      {
+        "it": "{b|Tu} come stai?",
+        "fa": "تو چطوری؟"
+      },
+      {
+        "it": "Signore, {c|Lei} dove abita?",
+        "fa": "آقا، شما کجا زندگی می‌کنید؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ضمیر فاعلی اغلب حذف می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verbo-essere",
+    "level": "A1",
+    "titleIt": "Il verbo essere",
+    "titleFa": "فعل «بودن»",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "io",
+          "f": "sono",
+          "r": "a"
+        },
+        {
+          "p": "noi",
+          "f": "siamo",
+          "r": "b"
+        },
+        {
+          "p": "tu",
+          "f": "sei",
+          "r": "a"
+        },
+        {
+          "p": "voi",
+          "f": "siete",
+          "r": "b"
+        },
+        {
+          "p": "lui / lei / Lei",
+          "f": "è",
+          "r": "a"
+        },
+        {
+          "p": "loro",
+          "f": "sono",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "soggetto + {a|essere} + …",
+    "examples": [
+      {
+        "it": "{a|Sono} di Torino.",
+        "fa": "اهل تورینو هستم."
+      },
+      {
+        "it": "La casa {a|è} nuova.",
+        "fa": "خانه نو است."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "سن را با `avere` بگویید، نه `essere`."
+        }
+      ]
+    }
+  },
+  {
+    "id": "verbo-avere",
+    "level": "A1",
+    "titleIt": "Il verbo avere",
+    "titleFa": "فعل «داشتن»",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "io",
+          "f": "ho",
+          "r": "a"
+        },
+        {
+          "p": "noi",
+          "f": "abbiamo",
+          "r": "b"
+        },
+        {
+          "p": "tu",
+          "f": "hai",
+          "r": "a"
+        },
+        {
+          "p": "voi",
+          "f": "avete",
+          "r": "b"
+        },
+        {
+          "p": "lui / lei / Lei",
+          "f": "ha",
+          "r": "a"
+        },
+        {
+          "p": "loro",
+          "f": "hanno",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|avere} + fame / sete / anni",
+    "examples": [
+      {
+        "it": "{a|Ho} vent’anni.",
+        "fa": "بیست سالم است."
+      },
+      {
+        "it": "{a|Hai} sete?",
+        "fa": "تشنه‌ای؟"
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`h` خوانده نمی‌شود ولی نوشته می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "ce-e-ci-sono",
+    "level": "A1",
+    "titleIt": "C’è e ci sono",
+    "titleFa": "«هست» و «هستند»",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "c’è",
+          "fa": "مفرد",
+          "r": "a",
+          "ex": "un letto"
+        },
+        {
+          "head": "ci sono",
+          "fa": "جمع",
+          "r": "b",
+          "ex": "due letti"
+        }
+      ]
+    },
+    "formula": "{d|non} {a|c’è} · {d|non} {b|ci sono}",
+    "examples": [
+      {
+        "it": "In cucina {a|c’è} un frigo.",
+        "fa": "در آشپزخانه یک یخچال هست."
+      },
+      {
+        "it": "Fuori {b|ci sono} due bici.",
+        "fa": "بیرون دو دوچرخه هست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "فعل با اسمِ بعدش هماهنگ می‌شود."
+        }
+      ]
+    }
+  },
+  {
+    "id": "genere-dei-nomi",
+    "level": "A1",
+    "titleIt": "Il genere dei nomi",
+    "titleFa": "جنس دستوری اسم",
+    "diagram": {
+      "type": "split",
+      "mid": "≠",
+      "panels": [
+        {
+          "head": "il",
+          "fa": "مذکر",
+          "r": "a",
+          "ex": "libro · mare"
+        },
+        {
+          "head": "la",
+          "fa": "مؤنث",
+          "r": "b",
+          "ex": "casa · notte"
+        }
+      ]
+    },
+    "formula": "{a|il problema} · {b|la mano}",
+    "examples": [
+      {
+        "it": "{a|Il fiore} è giallo.",
+        "fa": "گل زرد است."
+      },
+      {
+        "it": "{b|La canzone} è bella.",
+        "fa": "ترانه زیباست."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "هر اسم را با حرف تعریفش یاد بگیرید."
+        }
+      ]
+    }
+  },
+  {
+    "id": "plurale-dei-nomi",
+    "level": "A1",
+    "titleIt": "Il plurale dei nomi",
+    "titleFa": "جمع اسم‌ها",
+    "diagram": {
+      "type": "tree",
+      "q": "Come finisce il nome?",
+      "branches": [
+        {
+          "cond": "`-o` یا `-e`",
+          "ans": "→ -i",
+          "r": "a"
+        },
+        {
+          "cond": "مؤنثِ `-a`",
+          "ans": "→ -e",
+          "r": "b"
+        },
+        {
+          "cond": "تکیهٔ پایانی یا واژهٔ بیگانه",
+          "ans": "=",
+          "r": "c"
+        }
+      ]
+    },
+    "formula": "libr{a|i} · cas{b|e} · {c|città}",
+    "examples": [
+      {
+        "it": "Ho due gatt{a|i}.",
+        "fa": "دو گربه دارم."
+      },
+      {
+        "it": "Le finestr{b|e} sono chiuse.",
+        "fa": "پنجره‌ها بسته‌اند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "ایتالیایی برای جمع `s` اضافه نمی‌کند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "articoli-determinativi",
+    "level": "A1",
+    "titleIt": "Il, lo, la, i, gli, le",
+    "titleFa": "حرف تعریف معین",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر: بیشتر همخوان‌ها",
+          "f": "il → i",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث: همخوان",
+          "f": "la → le",
+          "r": "b"
+        },
+        {
+          "p": "پیش از `z`، `gn` یا `s` با همخوان",
+          "f": "lo → gli",
+          "r": "c"
+        },
+        {
+          "p": "پیش از صدادار",
+          "f": "l’ → gli / le",
+          "r": "n"
+        }
+      ]
+    },
+    "formula": "{a|il} · {c|lo} · {b|la} · l’",
+    "examples": [
+      {
+        "it": "{c|Lo} studente legge.",
+        "fa": "دانشجو می‌خواند."
+      },
+      {
+        "it": "{b|Le} porte sono chiuse.",
+        "fa": "درها بسته‌اند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "آغازِ واژهٔ بعدی شکل حرف تعریف را تعیین می‌کند."
+        }
+      ]
+    }
+  },
+  {
+    "id": "articoli-indeterminativi",
+    "level": "A1",
+    "titleIt": "Un, uno, una, un’",
+    "titleFa": "حرف تعریف نکره",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر: بیشتر واژه‌ها",
+          "f": "un",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث: پیش از همخوان",
+          "f": "una",
+          "r": "b"
+        },
+        {
+          "p": "پیش از `z`، `gn` یا `s` با همخوان",
+          "f": "uno",
+          "r": "c"
+        },
+        {
+          "p": "مؤنث: پیش از صدادار",
+          "f": "un’",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "{a|un amico} · {b|un’amica}",
+    "examples": [
+      {
+        "it": "Ho {c|uno} zaino rosso.",
+        "fa": "کوله‌ای قرمز دارم."
+      },
+      {
+        "it": "Prendo {b|una} pizza.",
+        "fa": "یک پیتزا می‌گیرم."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "`un’` فقط برای مؤنث است."
+        }
+      ]
+    }
+  },
+  {
+    "id": "accordo-degli-aggettivi",
+    "level": "A1",
+    "titleIt": "L’accordo dell’aggettivo",
+    "titleFa": "هماهنگی اسم و صفت",
+    "diagram": {
+      "type": "grid",
+      "cols": 2,
+      "cells": [
+        {
+          "p": "مذکر مفرد",
+          "f": "libro nuovo",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث مفرد",
+          "f": "casa nuova",
+          "r": "b"
+        },
+        {
+          "p": "مذکر جمع",
+          "f": "libri nuovi",
+          "r": "a"
+        },
+        {
+          "p": "مؤنث جمع",
+          "f": "case nuove",
+          "r": "b"
+        }
+      ]
+    },
+    "formula": "grande → grand{c|i}",
+    "examples": [
+      {
+        "it": "La gonna è {b|gialla}.",
+        "fa": "دامن زرد است."
+      },
+      {
+        "it": "I cani sono {a|piccoli}.",
+        "fa": "سگ‌ها کوچک‌اند."
+      }
+    ],
+    "bottom": {
+      "type": "triggers",
+      "cols": [
+        {
+          "label": "نکته",
+          "items": "صفتِ `-e` برای هر دو جنس یک شکل دارد."
+        }
+      ]
+    }
+  }
+]

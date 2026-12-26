@@ -1,0 +1,166 @@
+{
+  "units": [
+    {
+      "id": "it.a1.u1",
+      "level": "A1",
+      "titleFr": "Presentarsi e ordinare al bar",
+      "titleFa": "آشنایی و سفارش در کافه",
+      "order": 1,
+      "cover": "meeting",
+      "file": "a1/it.a1.u1.json",
+      "reviewQuestions": [
+        {
+          "id": "it.a1.u1.review.application",
+          "exercise": {
+            "id": "it.a1.u1.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "it",
+            "objective": {
+              "fa": "فهمیدن اینکه چه کسی اول خودش را معرفی می‌کند"
+            },
+            "stimulus": "Marco: Sì, certo. Io sono Marco.\nGiulia: Piacere, mi chiamo Giulia.",
+            "prompt": {
+              "fr": "Chi dice il suo nome per primo?",
+              "fa": "چه کسی اول اسمش را می‌گوید؟"
+            },
+            "options": {
+              "a": "Giulia",
+              "b": "Marco",
+              "c": "Nessuno"
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Io sono Marco.\nGiulia: Piacere, mi chiamo Giulia.",
+            "feedback": {
+              "fa": "مارکو اول اسمش را می‌گوید و بعد جولیا خودش را معرفی می‌کند."
+            },
+            "distractorFeedback": {
+              "a": "پیش از جولیا، مارکو خودش را معرفی می‌کند.",
+              "c": "هر دو اسمشان را می‌گویند و مارکو اول است."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "it.a1.u1.assessment.application",
+          "exercise": {
+            "id": "it.a1.u1.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "it",
+            "objective": {
+              "fa": "فهمیدن سفارش کامل کیارا"
+            },
+            "stimulus": "Chiara: Buongiorno, un cappuccino, per favore.\nLuca: Certo. Vuole anche qualcosa da mangiare?\nChiara: Sì, un cornetto alla crema.\nLuca: Va bene. Al banco o al tavolo?\nChiara: Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+            "prompt": {
+              "fr": "Che cosa ordina Chiara in tutto?",
+              "fa": "کیارا در مجموع چه سفارش می‌دهد؟"
+            },
+            "options": {
+              "a": "Un cappuccino, un cornetto e un bicchiere d'acqua",
+              "b": "Un tè, un cornetto e un bicchiere d'acqua",
+              "c": "Un cappuccino, un panino e un bicchiere d'acqua"
+            },
+            "acceptedOptionIds": [
+              "a"
+            ],
+            "evidence": "Chiara: Buongiorno, un cappuccino, per favore.\nLuca: Certo. Vuole anche qualcosa da mangiare?\nChiara: Sì, un cornetto alla crema.\nLuca: Va bene. Al banco o al tavolo?\nChiara: Al banco, grazie. Ah, anche un bicchiere d'acqua, per favore.",
+            "feedback": {
+              "fa": "کیارا یک کاپوچینو، یک شیرینی هلالی و یک لیوان آب سفارش می‌دهد."
+            },
+            "distractorFeedback": {
+              "b": "نوشیدنی اول کیارا کاپوچینو است.",
+              "c": "کیارا شیرینی هلالی با کرم سفارش می‌دهد."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    },
+    {
+      "id": "it.a1.u2",
+      "level": "A1",
+      "titleFr": "In città e al mattino",
+      "titleFa": "مسیریابی در شهر و کارهای صبحگاهی",
+      "order": 2,
+      "cover": "directions",
+      "file": "a1/it.a1.u2.json",
+      "reviewQuestions": [
+        {
+          "id": "it.a1.u2.review.application",
+          "exercise": {
+            "id": "it.a1.u2.review.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "it",
+            "objective": {
+              "fa": "فهمیدن ترتیب راهنمایی‌های مسیر"
+            },
+            "stimulus": "Matteo: Vada dritto fino al semaforo.\nSofia: E al semaforo?\nMatteo: Giri a sinistra.",
+            "prompt": {
+              "fr": "Qual è la strada per la stazione?",
+              "fa": "برای رسیدن به ایستگاه باید از کدام مسیر رفت؟"
+            },
+            "options": {
+              "a": "Dritto fino al semaforo, poi a destra.",
+              "b": "Dritto fino alla piazza, poi a sinistra.",
+              "c": "Dritto fino al semaforo, poi a sinistra."
+            },
+            "acceptedOptionIds": [
+              "c"
+            ],
+            "evidence": "Matteo: Vada dritto fino al semaforo.\nSofia: E al semaforo?\nMatteo: Giri a sinistra.",
+            "feedback": {
+              "fa": "تا چراغ راهنمایی مستقیم بروید و بعد به چپ بپیچید."
+            },
+            "distractorFeedback": {
+              "a": "ماتئو می‌گوید کنار چراغ راهنمایی به چپ بپیچید.",
+              "b": "ماتئو می‌گوید تا چراغ راهنمایی مستقیم بروید."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ],
+      "assessmentQuestions": [
+        {
+          "id": "it.a1.u2.assessment.application",
+          "exercise": {
+            "id": "it.a1.u2.assessment.application",
+            "revision": 1,
+            "level": "A1",
+            "targetLanguage": "it",
+            "objective": {
+              "fa": "درک ساعت بلند شدن و وسیلهٔ رفت‌وآمد پائولو"
+            },
+            "stimulus": "Elena: A che ora ti alzi di solito?\nPaolo: Mi alzo alle sette. E tu?\nElena: Come vai al lavoro?\nPaolo: Vado in autobus.",
+            "prompt": {
+              "fr": "A che ora si alza Paolo e come va al lavoro?",
+              "fa": "پائولو چه ساعتی از رختخواب بلند می‌شود و چطور به محل کار می‌رود؟"
+            },
+            "options": {
+              "a": "Alle sei e mezza, in autobus.",
+              "b": "Alle sette, in autobus.",
+              "c": "Alle sette, in metro."
+            },
+            "acceptedOptionIds": [
+              "b"
+            ],
+            "evidence": "Elena: A che ora ti alzi di solito?\nPaolo: Mi alzo alle sette. E tu?\nElena: Come vai al lavoro?\nPaolo: Vado in autobus.",
+            "feedback": {
+              "fa": "پائولو ساعت هفت از رختخواب بلند می‌شود و با اتوبوس به محل کار می‌رود."
+            },
+            "distractorFeedback": {
+              "a": "پائولو می‌گوید ساعت هفت از رختخواب بلند می‌شود.",
+              "c": "پائولو می‌گوید با اتوبوس به محل کار می‌رود."
+            }
+          },
+          "skill": "comprehension"
+        }
+      ]
+    }
+  ]
+}
