@@ -1,0 +1,28 @@
+{
+  "unit": "de.a1.u6",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.abendbrot.q6",
+      "severity": "minor",
+      "problem": "Reorder tokens also allow 'Die Butter hole ich.', a grammatical topicalised order, so there is more than one sensible order.",
+      "fix": "Not changed: needs a decision on the reorder style for the whole pack.",
+      "open": false
+    },
+    {
+      "id": "de.a1.mensa.q6",
+      "severity": "minor",
+      "problem": "Reorder tokens also allow 'Die Käsespätzle nehme ich.', a grammatical topicalised order.",
+      "fix": "Not changed: same pack-wide reorder question as abendbrot q6.",
+      "open": false
+    },
+    {
+      "id": "de.a1.suppe.t1",
+      "severity": "minor",
+      "problem": "Scene order is odd: the potatoes are said to be peeled (t1) before Greta asks Mia to wash them (t4), while cooks usually wash before peeling.",
+      "fix": "Not changed: not self-contradictory, and changing it would touch several turns.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: the capital letter and the full stop on the tokens leave one order, so no change is needed. The soup scene is right: the potato to wash is the extra one found in t3."
+}

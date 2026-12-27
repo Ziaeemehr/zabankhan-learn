@@ -1,0 +1,1138 @@
+{
+ "unit": {
+  "id": "de.a1.u8",
+  "level": "A1",
+  "titleFr": "Wetter und Freizeit",
+  "titleFa": "آب‌وهوا و اوقات فراغت",
+  "order": 8,
+  "cover": "weather",
+  "file": "a1/de.a1.u8.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u8.review.application",
+    "exercise": {
+     "id": "de.a1.u8.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص روز انتخاب‌شده برای پیک‌نیک"
+     },
+     "stimulus": "Clara: Oh, morgen regnet es den ganzen Tag!\nEva: Und wie wird es übermorgen, am Sonntag?\nClara: Am Sonntag scheint die Sonne. Passt dir das?\nEva: Ja, super! Dann machen wir am Sonntag unser Picknick.",
+     "prompt": {
+      "fr": "Wann machen Clara und Eva ihr Picknick?",
+      "fa": "کلارا و اِوا چه روزی به پیک‌نیک می‌روند؟"
+     },
+     "options": {
+      "a": "Morgen",
+      "b": "Am Sonntag",
+      "c": "Heute"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Dann machen wir am Sonntag unser Picknick.",
+     "feedback": {
+      "fa": "اِوا با پیشنهاد کلارا موافقت می‌کند و قرارشان را برای یکشنبه می‌گذارد."
+     },
+     "distractorFeedback": {
+      "a": "فردا تمام روز باران می‌بارد.",
+      "c": "اِوا می‌گوید am Sonntag، یعنی یکشنبه."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u8.assessment.application",
+    "exercise": {
+     "id": "de.a1.u8.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "فهمیدن توافق دربارهٔ رفت‌وآمد"
+     },
+     "stimulus": "Aylin: Ich auch! Wir können mit dem Rad zum Freibad fahren.\nTarek: Aber ich habe kein Rad, Aylin.\nAylin: Dann nehmen wir den Bus. Der hält direkt hier.\nTarek: Gute Idee! Hast du ein Handtuch dabei?",
+     "prompt": {
+      "fr": "Wie fahren Aylin und Tarek jetzt zum Freibad?",
+      "fa": "حالا آیلین و طارق چطور به استخر روباز می‌روند؟"
+     },
+     "options": {
+      "a": "Sie gehen zu Fuß.",
+      "b": "Sie fahren mit dem Rad.",
+      "c": "Sie nehmen den Bus."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Dann nehmen wir den Bus.",
+     "feedback": {
+      "fa": "آیلین پیشنهاد می‌دهد با اتوبوس بروند و طارق می‌گوید فکر خوبی است."
+     },
+     "distractorFeedback": {
+      "a": "آن‌ها دربارهٔ پیاده رفتن حرفی نمی‌زنند.",
+      "b": "طارق دوچرخه ندارد و با پیشنهاد رفتن با اتوبوس موافقت می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.regen",
+   "targetLanguage": "de",
+   "titleFr": "Regnet es morgen?",
+   "objectiveFr": "Frag nach dem Wetter und wähle einen Tag für einen Ausflug.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Clara",
+     "french": "Eva, hast du morgen Zeit für ein Picknick?",
+     "persian": "اِوا، فردا برای پیک‌نیک وقت داری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Eva",
+     "french": "Ja, klar! Aber regnet es morgen in Bremen?",
+     "persian": "آره، حتماً! ولی فردا در برمن باران می‌بارد؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Clara",
+     "french": "Warte, ich schaue mal auf mein Handy.",
+     "persian": "صبر کن، بگذار گوشی‌ام را نگاه کنم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Eva",
+     "french": "Da kommt unsere Straßenbahn. Wie wird das Wetter?",
+     "persian": "تراموایمان دارد می‌آید. خب، هوا چطور می‌شود؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Clara",
+     "french": "Oh, morgen regnet es den ganzen Tag!",
+     "persian": "وای، فردا تمام روز باران می‌بارد!",
+     "image": "images/de/a1/de.a1.regen-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Eva",
+     "french": "Und wie wird es übermorgen, am Sonntag?",
+     "persian": "پس‌فردا، یکشنبه، هوا چطور می‌شود؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Clara",
+     "french": "Am Sonntag scheint die Sonne. Passt dir das?",
+     "persian": "یکشنبه هوا آفتابی است. برات خوبه؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Eva",
+     "french": "Ja, super! Dann machen wir am Sonntag unser Picknick.",
+     "persian": "آره، عالیه! پس یکشنبه بریم پیک‌نیک."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Zeit haben",
+     "persian": "وقت داشتن"
+    },
+    {
+     "french": "das Picknick",
+     "persian": "پیک‌نیک"
+    },
+    {
+     "french": "Regnet es morgen?",
+     "persian": "فردا باران می‌بارد؟"
+    },
+    {
+     "french": "den ganzen Tag",
+     "persian": "تمام روز"
+    },
+    {
+     "french": "Die Sonne scheint.",
+     "persian": "هوا آفتابی است."
+    }
+   ],
+   "usageNoteFa": "برای اینکه از دوستتان بپرسید زمان پیشنهادی برایش مناسب است یا نه، می‌توانید بگویید Passt dir das?",
+   "questions": [
+    {
+     "id": "de.a1.regen.q1",
+     "exercise": {
+      "id": "de.a1.regen.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص برنامهٔ پیشنهادی"
+      },
+      "stimulus": "Clara: Eva, hast du morgen Zeit für ein Picknick?",
+      "prompt": {
+       "fr": "Was schlägt Clara vor?",
+       "fa": "کلارا چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Ein Picknick",
+       "b": "Einen Kinobesuch",
+       "c": "Ein Fußballspiel"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "für ein Picknick",
+      "feedback": {
+       "fa": "کلارا از اِوا می‌پرسد آیا برای پیک‌نیک وقت دارد."
+      },
+      "distractorFeedback": {
+       "b": "کلارا از رفتن به سینما حرفی نمی‌زند.",
+       "c": "پیشنهاد کلارا پیک‌نیک است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.regen.q2",
+     "exercise": {
+      "id": "de.a1.regen.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص وسیلهٔ بررسی هوا"
+      },
+      "stimulus": "Eva: Ja, klar! Aber regnet es morgen in Bremen?\nClara: Warte, ich schaue mal auf mein Handy.",
+      "prompt": {
+       "fr": "Worauf schaut Clara?",
+       "fa": "کلارا به چه چیزی نگاه می‌کند؟"
+      },
+      "options": {
+       "a": "Auf die Uhr",
+       "b": "Auf ihr Handy",
+       "c": "Auf den Fahrplan"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "auf mein Handy",
+      "feedback": {
+       "fa": "کلارا برای دیدن پیش‌بینی هوا به گوشی‌اش نگاه می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "کلارا به گوشی‌اش نگاه می‌کند.",
+       "c": "کلارا به گوشی‌اش نگاه می‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.regen.q3",
+     "exercise": {
+      "id": "de.a1.regen.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل در پرسش بله یا خیر"
+      },
+      "stimulus": "Ja, klar! Aber ___ es morgen in Bremen?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "regnen",
+       "b": "regnest",
+       "c": "regnet"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ja, klar! Aber ___ es morgen in Bremen?",
+      "feedback": {
+       "fa": "برای بیان بارش باران، فعل regnen با es به شکل regnet می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "regnen مصدر فعل است.",
+       "b": "پایانهٔ st برای du است، اما فاعل این جمله es است."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "ja-nein-fragen"
+    },
+    {
+     "id": "de.a1.regen.q4",
+     "exercise": {
+      "id": "de.a1.regen.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن مدت بارش"
+      },
+      "stimulus": "Eva: Da kommt unsere Straßenbahn. Wie wird das Wetter?\nClara: Oh, morgen regnet es den ganzen Tag!",
+      "prompt": {
+       "fr": "Wie lange regnet es morgen?",
+       "fa": "فردا چه مدت باران می‌بارد؟"
+      },
+      "options": {
+       "a": "Nur morgens",
+       "b": "Nur abends",
+       "c": "Den ganzen Tag"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "den ganzen Tag",
+      "feedback": {
+       "fa": "کلارا می‌گوید فردا تمام روز باران می‌بارد."
+      },
+      "distractorFeedback": {
+       "a": "بارش فقط به صبح محدود نیست.",
+       "b": "کلارا می‌گوید تمام روز باران می‌بارد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.regen.q5",
+     "exercise": {
+      "id": "de.a1.regen.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص وضعیت هوا"
+      },
+      "stimulus": "Eva: Und wie wird es übermorgen, am Sonntag?\nClara: Am Sonntag scheint die Sonne. Passt dir das?",
+      "prompt": {
+       "fr": "Wie wird das Wetter am Sonntag?",
+       "fa": "یکشنبه هوا چطور می‌شود؟"
+      },
+      "options": {
+       "a": "Es regnet.",
+       "b": "Die Sonne scheint.",
+       "c": "Es schneit."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Am Sonntag scheint die Sonne.",
+      "feedback": {
+       "fa": "یکشنبه هوا آفتابی است."
+      },
+      "distractorFeedback": {
+       "a": "کلارا می‌گوید یکشنبه هوا آفتابی است.",
+       "c": "کلارا از آفتاب خبر می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.regen.q6",
+     "reorder": {
+      "id": "de.a1.regen.q6",
+      "sentence": "Da kommt unsere Straßenbahn.",
+      "tokens": [
+       "unsere",
+       "Straßenbahn.",
+       "kommt",
+       "Da"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.regen.webp",
+   "grammarNoteIds": [
+    "ja-nein-fragen",
+    "satzbau-verb-zweite-stelle"
+   ],
+   "unitId": "de.a1.u8",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در پرسشی که پاسخ آن بله یا خیر است، فعل صرف‌شده در آغاز جمله می‌آید.",
+     "examplesFr": [
+      "Regnet es morgen?",
+      "Passt dir das?"
+     ],
+     "noteId": "ja-nein-fragen"
+    },
+    {
+     "tipFa": "در جملهٔ خبری، فعل صرف‌شده جای دوم را می‌گیرد. عبارت am Sonntag با اینکه دو کلمه دارد، یک جایگاه را پر می‌کند.",
+     "examplesFr": [
+      "Morgen regnet es.",
+      "Am Sonntag scheint die Sonne."
+     ],
+     "noteId": "satzbau-verb-zweite-stelle"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann nach dem Wetter fragen.",
+     "Ich kann einen Tag für einen Ausflug wählen."
+    ],
+    "goals": [
+     "ask_about_the_weather",
+     "choose_a_day_for_an_outing"
+    ],
+    "reviewOf": [
+     "de.a1.termin",
+     "de.a1.absage"
+    ],
+    "production": {
+     "promptFr": "Frag nach dem Wetter am Samstag. Sag, wie das Wetter am Sonntag ist. Schlage einen Tag für ein Picknick vor.",
+     "promptFa": "دربارهٔ هوای شنبه بپرسید. بگویید یکشنبه هوا چطور است و روزی را برای پیک‌نیک پیشنهاد کنید.",
+     "sampleAnswer": "Regnet es am Samstag? Am Sonntag scheint die Sonne. Machen wir am Sonntag ein Picknick?",
+     "checklistFr": [
+      "Frag nach dem Wetter am Samstag.",
+      "Beschreibe das Wetter am Sonntag.",
+      "Schlage einen Tag für das Picknick vor."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wann scheint die Sonne?",
+     "options": {
+      "a": "Heute",
+      "b": "Morgen",
+      "c": "Am Sonntag"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Clara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark braid, tall and athletic, red denim jacket"
+    },
+    "Eva": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short black pixie cut, slim, mustard raincoat and round glasses"
+    }
+   }
+  },
+  {
+   "id": "de.a1.verein",
+   "targetLanguage": "de",
+   "titleFr": "Spielst du auch Tischtennis?",
+   "objectiveFr": "Sprich über deine Hobbys und finde einen Termin zum Spielen.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Ben",
+     "french": "Hi, David! Spielst du auch Tischtennis?",
+     "persian": "سلام دیوید! تو هم پینگ‌پنگ بازی می‌کنی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "David",
+     "french": "Ja, und freitags spiele ich hier im Verein Badminton.",
+     "persian": "آره، جمعه‌ها هم اینجا در باشگاه بدمینتون بازی می‌کنم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Ben",
+     "french": "Cool! Ich suche noch einen Tischtennispartner.",
+     "persian": "چه خوب! هنوز دنبال یک هم‌بازی برای پینگ‌پنگ می‌گردم."
+    },
+    {
+     "id": "t4",
+     "speaker": "David",
+     "french": "Du hast Glück! Samstags spielt unsere Tischtennisgruppe hier.",
+     "persian": "شانس آوردی! گروه پینگ‌پنگ ما شنبه‌ها اینجا بازی می‌کند."
+    },
+    {
+     "id": "t5",
+     "speaker": "David",
+     "french": "Komm doch am Samstag zu uns!",
+     "persian": "شنبه بیا با ما بازی کن!",
+     "image": "images/de/a1/de.a1.verein-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Ben",
+     "french": "Gerne! Wann geht es los?",
+     "persian": "حتماً! کی شروع می‌شود؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "David",
+     "french": "Um zehn. Mein Bruder fährt mich zur Halle.",
+     "persian": "ساعت ده. برادرم مرا با ماشین به سالن می‌رساند."
+    },
+    {
+     "id": "t8",
+     "speaker": "Ben",
+     "french": "Super, dann bin ich um zehn da!",
+     "persian": "عالیه، پس ساعت ده اونجام!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "Tischtennis spielen",
+     "persian": "پینگ‌پنگ بازی کردن"
+    },
+    {
+     "french": "der Verein",
+     "persian": "باشگاه"
+    },
+    {
+     "french": "freitags",
+     "persian": "جمعه‌ها"
+    },
+    {
+     "french": "Glück haben",
+     "persian": "شانس آوردن"
+    },
+    {
+     "french": "Wann geht es los?",
+     "persian": "کی شروع می‌شود؟"
+    }
+   ],
+   "usageNoteFa": "برای برنامه‌ای که هر جمعه تکرار می‌شود، از freitags استفاده می‌کنیم. برای اشاره به یک جمعهٔ مشخص می‌توانیم بگوییم am Freitag.",
+   "questions": [
+    {
+     "id": "de.a1.verein.q1",
+     "exercise": {
+      "id": "de.a1.verein.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص ورزش روزهای جمعه"
+      },
+      "stimulus": "Ben: Hi, David! Spielst du auch Tischtennis?\nDavid: Ja, und freitags spiele ich hier im Verein Badminton.",
+      "prompt": {
+       "fr": "Was spielt David freitags?",
+       "fa": "دیوید جمعه‌ها چه ورزشی انجام می‌دهد؟"
+      },
+      "options": {
+       "a": "Tennis",
+       "b": "Tischtennis",
+       "c": "Badminton"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "freitags spiele ich hier im Verein Badminton",
+      "feedback": {
+       "fa": "دیوید جمعه‌ها در باشگاه بدمینتون بازی می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "دیوید از بدمینتون حرف می‌زند.",
+       "b": "دیوید می‌گوید جمعه‌ها بدمینتون بازی می‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verein.q2",
+     "exercise": {
+      "id": "de.a1.verein.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص خواستهٔ بن"
+      },
+      "stimulus": "Ben: Cool! Ich suche noch einen Tischtennispartner.",
+      "prompt": {
+       "fr": "Wen sucht Ben?",
+       "fa": "بن دنبال چه کسی می‌گردد؟"
+      },
+      "options": {
+       "a": "Einen Tischtennispartner",
+       "b": "Einen Trainer für Badminton",
+       "c": "Einen Freund für einen Ausflug"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "einen Tischtennispartner",
+      "feedback": {
+       "fa": "بن دنبال یک هم‌بازی برای پینگ‌پنگ است."
+      },
+      "distractorFeedback": {
+       "b": "بن می‌گوید برای پینگ‌پنگ دنبال هم‌بازی است.",
+       "c": "بن برای بازی پینگ‌پنگ دنبال هم‌بازی می‌گردد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verein.q3",
+     "exercise": {
+      "id": "de.a1.verein.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل با فاعل du"
+      },
+      "stimulus": "Hi, David! ___ du auch Tischtennis?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Spielt",
+       "b": "Spielst",
+       "c": "Spielen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Hi, David! ___ du auch Tischtennis?",
+      "feedback": {
+       "fa": "با du شکل درست فعل spielen در زمان حال spielst است."
+      },
+      "distractorFeedback": {
+       "a": "spielt با er، sie، es یا ihr می‌آید.",
+       "c": "spielen با wir، sie در معنی «آن‌ها» یا Sie می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praesens-regelmaessig"
+    },
+    {
+     "id": "de.a1.verein.q4",
+     "exercise": {
+      "id": "de.a1.verein.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص روز دعوت"
+      },
+      "stimulus": "David: Ja, und freitags spiele ich hier im Verein Badminton.\nDavid: Du hast Glück! Samstags spielt unsere Tischtennisgruppe hier.\nDavid: Komm doch am Samstag zu uns!",
+      "prompt": {
+       "fr": "Wann soll Ben zur Gruppe kommen?",
+       "fa": "دیوید بن را برای چه روزی دعوت می‌کند؟"
+      },
+      "options": {
+       "a": "Am Freitag",
+       "b": "Am Sonntag",
+       "c": "Am Samstag"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Komm doch am Samstag zu uns!",
+      "feedback": {
+       "fa": "دیوید بن را برای شنبه دعوت می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "دیوید برای شنبه دعوت می‌کند. جمعه‌ها بدمینتون بازی می‌کند.",
+       "b": "دیوید می‌گوید am Samstag، یعنی شنبه."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verein.q5",
+     "exercise": {
+      "id": "de.a1.verein.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تغییر واکه در فعل fahren"
+      },
+      "stimulus": "Um zehn. Mein Bruder ___ mich zur Halle.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "fährt",
+       "b": "fährst",
+       "c": "fahren"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Um zehn. Mein Bruder ___ mich zur Halle.",
+      "feedback": {
+       "fa": "فاعل mein Bruder سوم‌شخص مفرد است و فعل به شکل fährt می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "fährst برای du است.",
+       "c": "fahren با این فاعل مفرد هماهنگ نیست."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praesens-vokalwechsel"
+    },
+    {
+     "id": "de.a1.verein.q6",
+     "reorder": {
+      "id": "de.a1.verein.q6",
+      "sentence": "Mein Bruder fährt mich zur Halle.",
+      "tokens": [
+       "zur",
+       "mich",
+       "Halle.",
+       "fährt",
+       "Mein",
+       "Bruder"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.verein.webp",
+   "grammarNoteIds": [
+    "praesens-regelmaessig",
+    "praesens-vokalwechsel"
+   ],
+   "unitId": "de.a1.u8",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، فعل باقاعدهٔ spielen با ich به شکل spiele و با du به شکل spielst می‌آید.",
+     "examplesFr": [
+      "Ich spiele Badminton.",
+      "Spielst du auch Tischtennis?"
+     ],
+     "noteId": "praesens-regelmaessig"
+    },
+    {
+     "tipFa": "در فعل fahren، واکهٔ a با du و با فاعل سوم‌شخص مفرد به ä تغییر می‌کند.",
+     "examplesFr": [
+      "Ich fahre zur Halle.",
+      "Du fährst zur Halle.",
+      "Mein Bruder fährt mich zur Halle."
+     ],
+     "noteId": "praesens-vokalwechsel"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann über meine Hobbys sprechen.",
+     "Ich kann mit jemandem einen Termin zum Spielen ausmachen."
+    ],
+    "goals": [
+     "talk_about_hobbies",
+     "arrange_a_time_to_play"
+    ],
+    "reviewOf": [
+     "de.a1.mensa",
+     "de.a1.sprechzeit"
+    ],
+    "production": {
+     "promptFr": "Sag, was du gern spielst. Frag, ob die andere Person mitspielen möchte. Schlage einen Tag und eine Uhrzeit vor.",
+     "promptFa": "بگویید دوست دارید چه بازی‌ای انجام دهید. از طرف مقابل بپرسید آیا دوست دارد با شما بازی کند. یک روز و یک ساعت مشخص پیشنهاد کنید.",
+     "sampleAnswer": "Ich spiele gern Tischtennis. Spielst du mit? Passt dir Samstag um zehn?",
+     "checklistFr": [
+      "Nenne dein Hobby.",
+      "Frag, ob die andere Person mitspielt.",
+      "Schlage einen Tag und eine Uhrzeit vor."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Wann ist Ben da?",
+     "options": {
+      "a": "Um neun",
+      "b": "Um zehn",
+      "c": "Um elf"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "David": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Tight black curls, athletic, white T-shirt and cobalt track jacket"
+    },
+    "Ben": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Floppy blond hair, slim, black skate jacket and grey trousers"
+    }
+   }
+  },
+  {
+   "id": "de.a1.schwimmbad",
+   "targetLanguage": "de",
+   "titleFr": "Mit dem Rad zum Freibad",
+   "objectiveFr": "Schlag ein Verkehrsmittel vor und sag, was du zum Schwimmen mitnimmst.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Aylin",
+     "french": "Endlich ist die Schule aus! Gehen wir schwimmen?",
+     "persian": "بالاخره مدرسه تمام شد! برویم شنا؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Tarek",
+     "french": "Ja, gerne! Ich habe meine Badetasche schon dabei.",
+     "persian": "آره، حتماً! ساک شنایم رو همراهم آوردم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Aylin",
+     "french": "Ich auch! Wir können mit dem Rad zum Freibad fahren.",
+     "persian": "من هم همین‌طور! می‌توانیم با دوچرخه به استخر روباز برویم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Tarek",
+     "french": "Aber ich habe kein Rad, Aylin.",
+     "persian": "ولی آیلین، من دوچرخه ندارم.",
+     "image": "images/de/a1/de.a1.schwimmbad-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Aylin",
+     "french": "Dann nehmen wir den Bus. Der hält direkt hier.",
+     "persian": "پس با اتوبوس می‌رویم. همین‌جا توقف می‌کند."
+    },
+    {
+     "id": "t6",
+     "speaker": "Tarek",
+     "french": "Gute Idee! Hast du ein Handtuch dabei?",
+     "persian": "فکر خوبیه! حوله همراهت هست؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Aylin",
+     "french": "Ja, und in meiner Badetasche ist auch mein Badeanzug.",
+     "persian": "آره، مایوم هم توی ساک شناست."
+    },
+    {
+     "id": "t8",
+     "speaker": "Tarek",
+     "french": "Prima, da kommt schon der Bus!",
+     "persian": "عالیه، اتوبوس هم که داره میاد!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Badetasche",
+     "persian": "ساک شنا"
+    },
+    {
+     "french": "mit dem Rad",
+     "persian": "با دوچرخه"
+    },
+    {
+     "french": "das Freibad",
+     "persian": "استخر روباز"
+    },
+    {
+     "french": "den Bus nehmen",
+     "persian": "با اتوبوس رفتن"
+    },
+    {
+     "french": "das Handtuch",
+     "persian": "حوله"
+    }
+   ],
+   "usageNoteFa": "برای اینکه بگویید چیزی را همراه دارید، می‌توانید از dabeihaben استفاده کنید. در جملهٔ Ich habe meine Badetasche dabei، بخش dabei در پایان جمله می‌آید.",
+   "questions": [
+    {
+     "id": "de.a1.schwimmbad.q1",
+     "exercise": {
+      "id": "de.a1.schwimmbad.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص فعالیت بعد از مدرسه"
+      },
+      "stimulus": "Aylin: Endlich ist die Schule aus! Gehen wir schwimmen?\nTarek: Ja, gerne! Ich habe meine Badetasche schon dabei.",
+      "prompt": {
+       "fr": "Was schlägt Aylin vor?",
+       "fa": "آیلین چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Rad fahren",
+       "b": "Schwimmen gehen",
+       "c": "Fußball spielen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Gehen wir schwimmen?",
+      "feedback": {
+       "fa": "آیلین پیشنهاد می‌دهد بروند شنا."
+      },
+      "distractorFeedback": {
+       "a": "آیلین در این پرسش از شنا حرف می‌زند.",
+       "c": "آیلین می‌پرسد با هم بروند شنا یا نه."
+      }
+     }
+    },
+    {
+     "id": "de.a1.schwimmbad.q2",
+     "exercise": {
+      "id": "de.a1.schwimmbad.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مانع رفتن با دوچرخه"
+      },
+      "stimulus": "Aylin: Ich auch! Wir können mit dem Rad zum Freibad fahren.\nTarek: Aber ich habe kein Rad, Aylin.",
+      "prompt": {
+       "fr": "Warum kann Tarek nicht mit dem Rad fahren?",
+       "fa": "چرا طارق نمی‌تواند با دوچرخه برود؟"
+      },
+      "options": {
+       "a": "Er hat keine Zeit.",
+       "b": "Er hat keine Badetasche.",
+       "c": "Er hat kein Rad."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ich habe kein Rad",
+      "feedback": {
+       "fa": "طارق دوچرخه ندارد."
+      },
+      "distractorFeedback": {
+       "a": "طارق از کمبود وقت حرفی نمی‌زند.",
+       "b": "طارق می‌گوید دوچرخه ندارد. حرفی از نداشتن ساک شنا نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.schwimmbad.q3",
+     "exercise": {
+      "id": "de.a1.schwimmbad.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "کاربرد داتیو بعد از mit"
+      },
+      "stimulus": "Ich auch! Wir können mit ___ Rad zum Freibad fahren.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "dem",
+       "b": "den",
+       "c": "das"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich auch! Wir können mit ___ Rad zum Freibad fahren.",
+      "feedback": {
+       "fa": "بعد از mit، حرف تعریف das در حالت داتیو به dem تبدیل می‌شود."
+      },
+      "distractorFeedback": {
+       "b": "den در اینجا با اسم خنثای Rad سازگار نیست.",
+       "c": "بعد از mit باید شکل داتیو را به کار ببرید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praepositionen-dativ"
+    },
+    {
+     "id": "de.a1.schwimmbad.q4",
+     "exercise": {
+      "id": "de.a1.schwimmbad.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص وسیلهٔ پیشنهادی"
+      },
+      "stimulus": "Tarek: Aber ich habe kein Rad, Aylin.\nAylin: Dann nehmen wir den Bus. Der hält direkt hier.",
+      "prompt": {
+       "fr": "Wie wollen die beiden jetzt zum Freibad fahren?",
+       "fa": "حالا این دو نفر می‌خواهند چطور به استخر روباز بروند؟"
+      },
+      "options": {
+       "a": "Mit dem Rad",
+       "b": "Mit dem Bus",
+       "c": "Mit dem Auto"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Dann nehmen wir den Bus.",
+      "feedback": {
+       "fa": "آیلین پیشنهاد می‌دهد با اتوبوس بروند."
+      },
+      "distractorFeedback": {
+       "a": "طارق دوچرخه ندارد و آیلین پیشنهاد دیگری می‌دهد.",
+       "c": "آیلین از اتوبوس حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.schwimmbad.q5",
+     "exercise": {
+      "id": "de.a1.schwimmbad.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل وجهی können با wir"
+      },
+      "stimulus": "Ich auch! Wir ___ mit dem Rad zum Freibad fahren.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "kann",
+       "b": "könnt",
+       "c": "können"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich auch! Wir ___ mit dem Rad zum Freibad fahren.",
+      "feedback": {
+       "fa": "برای فاعل wir شکل können را به کار می‌بریم."
+      },
+      "distractorFeedback": {
+       "a": "kann برای ich یا سوم‌شخص مفرد است.",
+       "b": "könnt با ihr می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "modalverben"
+    },
+    {
+     "id": "de.a1.schwimmbad.q6",
+     "reorder": {
+      "id": "de.a1.schwimmbad.q6",
+      "sentence": "Gehen wir schwimmen?",
+      "tokens": [
+       "wir",
+       "schwimmen?",
+       "Gehen"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.schwimmbad.webp",
+   "grammarNoteIds": [
+    "praepositionen-dativ",
+    "modalverben"
+   ],
+   "unitId": "de.a1.u8",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "بعد از mit اسم در حالت داتیو می‌آید. برای das Rad و der Bus حرف تعریف در این حالت dem است.",
+     "examplesFr": [
+      "Wir fahren mit dem Rad.",
+      "Wir fahren mit dem Bus."
+     ],
+     "noteId": "praepositionen-dativ"
+    },
+    {
+     "tipFa": "در جملهٔ خبری با können، شکل صرف‌شدهٔ آن جای دوم می‌آید و فعل اصلی به صورت مصدر در پایان جمله قرار می‌گیرد.",
+     "examplesFr": [
+      "Wir können mit dem Rad fahren.",
+      "Wir können hier schwimmen."
+     ],
+     "noteId": "modalverben"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "hobbies"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann mit jemandem entscheiden, wie wir zum Freibad fahren.",
+     "Ich kann sagen, was ich zum Schwimmen mitnehme."
+    ],
+    "goals": [
+     "agree_on_transport",
+     "say_what_to_bring_for_swimming"
+    ],
+    "reviewOf": [
+     "de.a1.keller",
+     "de.a1.regen"
+    ],
+    "production": {
+     "promptFr": "Schlage vor, wie ihr zum Freibad fahrt. Frag, ob das für die andere Person passt. Sag, was du zum Schwimmen mitnimmst.",
+     "promptFa": "پیشنهاد کنید با چه وسیله‌ای به استخر روباز بروید. بپرسید آیا این پیشنهاد برای طرف مقابل مناسب است. بگویید برای شنا چه چیزهایی با خودتان می‌برید.",
+     "sampleAnswer": "Wir können mit dem Bus fahren. Passt dir das? Ich nehme ein Handtuch und meinen Badeanzug mit.",
+     "checklistFr": [
+      "Schlage ein Verkehrsmittel vor.",
+      "Frag, ob das für die andere Person passt.",
+      "Nenne zwei Dinge zum Schwimmen."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Was hat Aylin dabei?",
+     "options": {
+      "a": "Ein Handtuch und einen Badeanzug",
+      "b": "Ein Handtuch und eine Badehose",
+      "c": "Eine Badehose und einen Badeanzug"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Aylin": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Long straight black hair, tall and lean, lilac hoodie and wide jeans"
+    },
+    "Tarek": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Short black curls, wiry, maroon sweatshirt and black jeans"
+    }
+   }
+  }
+ ]
+}

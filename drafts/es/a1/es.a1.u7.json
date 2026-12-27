@@ -1,0 +1,1130 @@
+{
+ "unit": {
+  "id": "es.a1.u7",
+  "level": "A1",
+  "titleFr": "Fechas y citas",
+  "titleFa": "تاریخ‌ها و قرارها",
+  "order": 7,
+  "cover": "time",
+  "file": "a1/es.a1.u7.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u7.review.application",
+    "exercise": {
+     "id": "es.a1.u7.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص روز و ساعت وقت دندان‌پزشکی"
+     },
+     "stimulus": "Sara: Sí, a las diez de la mañana.\nElena: Por la mañana no puedo. ¿Y por la tarde?\nSara: A ver… Sí, tengo un hueco a las cinco.\nElena: A las cinco me viene bien.\nSara: Gracias, Elena. Su cita es el jueves a las cinco.",
+     "prompt": {
+      "fr": "¿Cuándo tiene cita Elena?",
+      "fa": "وقت دندان‌پزشکی النا چه روزی و چه ساعتی است؟"
+     },
+     "options": {
+      "a": "El jueves a las diez de la mañana",
+      "b": "El jueves a las cinco de la tarde",
+      "c": "El viernes a las cinco de la tarde"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Gracias, Elena. Su cita es el jueves a las cinco.",
+     "feedback": {
+      "fa": "سارا وقت پنجشنبه ساعت پنج بعدازظهر را تأیید می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "النا نمی‌تواند صبح برود و وقت ساعت ده را نمی‌گیرد.",
+      "c": "سارا روز قرار را پنجشنبه اعلام می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u7.assessment.application",
+    "exercise": {
+     "id": "es.a1.u7.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "انتخاب ساعت مناسب برای تمرین مشترک"
+     },
+     "stimulus": "Hugo: ¡Yo también! ¿A qué hora terminas las clases?\nClara: A las cinco. ¿Y tú?\nHugo: Yo termino a las seis. ¿Ensayamos juntos?",
+     "prompt": {
+      "fr": "¿A qué hora pueden ensayar los dos, media hora después de las clases de Hugo?",
+      "fa": "نیم ساعت بعد از پایان کلاس‌های هوگو، چه ساعتی هر دو می‌توانند تمرین کنند؟"
+     },
+     "options": {
+      "a": "Las cinco",
+      "b": "Las seis",
+      "c": "Las seis y media"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Yo termino a las seis. ¿Ensayamos juntos?",
+     "feedback": {
+      "fa": "کلاس‌های هوگو ساعت شش تمام می‌شود. نیم ساعت بعد، ساعت شش و نیم است."
+     },
+     "distractorFeedback": {
+      "a": "ساعت پنج فقط کلاس‌های کلارا تمام شده است.",
+      "b": "ساعت شش کلاس‌های هوگو تمام می‌شود. تمرین نیم ساعت بعد است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.dentista",
+   "targetLanguage": "es",
+   "titleFr": "Una cita para el jueves",
+   "objectiveFr": "Pide una cita con el dentista y acuerda el día y la hora.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Elena",
+     "french": "Buenos días. ¿Hay citas para el jueves?",
+     "persian": "سلام، صبح بخیر. برای پنجشنبه وقت خالی دارید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Sara",
+     "french": "Sí, a las diez de la mañana.",
+     "persian": "بله، ساعت ده صبح."
+    },
+    {
+     "id": "t3",
+     "speaker": "Elena",
+     "french": "Por la mañana no puedo. ¿Y por la tarde?",
+     "persian": "صبح نمی‌توانم بیایم. بعدازظهر چطور؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Sara",
+     "french": "A ver… Sí, tengo un hueco a las cinco.",
+     "persian": "بگذارید ببینم… بله، ساعت پنج یک وقت خالی دارم.",
+     "image": "images/es/a1/es.a1.dentista-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Elena",
+     "french": "A las cinco me viene bien.",
+     "persian": "ساعت پنج برایم مناسب است."
+    },
+    {
+     "id": "t6",
+     "speaker": "Sara",
+     "french": "¿Me dice su nombre?",
+     "persian": "اسمتان را می‌فرمایید؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Elena",
+     "french": "Elena Ruiz, con zeta.",
+     "persian": "النا روئیس. آخر فامیلی‌ام حرف «z» است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Sara",
+     "french": "Gracias, Elena. Su cita es el jueves a las cinco.",
+     "persian": "ممنون، النا. وقتتان پنجشنبه ساعت پنج است."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "el jueves",
+     "persian": "پنجشنبه"
+    },
+    {
+     "french": "por la mañana",
+     "persian": "صبح"
+    },
+    {
+     "french": "por la tarde",
+     "persian": "بعدازظهر"
+    },
+    {
+     "french": "tengo un hueco",
+     "persian": "یک وقت خالی دارم"
+    },
+    {
+     "french": "me viene bien",
+     "persian": "برایم مناسب است"
+    }
+   ],
+   "usageNoteFa": "برای گرفتن وقت از دندان‌پزشک در اسپانیا می‌توانید بگویید «¿Hay citas para el jueves?». در تقویم کاری، «un hueco» یعنی یک وقت خالی.",
+   "questions": [
+    {
+     "id": "es.a1.dentista.q1",
+     "exercise": {
+      "id": "es.a1.dentista.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص روز درخواستی"
+      },
+      "stimulus": "Elena: Buenos días. ¿Hay citas para el jueves?\nSara: Sí, a las diez de la mañana.",
+      "prompt": {
+       "fr": "¿Para qué día pide cita Elena?",
+       "fa": "النا برای چه روزی وقت می‌خواهد؟"
+      },
+      "options": {
+       "a": "El martes",
+       "b": "El viernes",
+       "c": "El jueves"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Buenos días. ¿Hay citas para el jueves?",
+      "feedback": {
+       "fa": "النا برای پنجشنبه وقت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "سه‌شنبه به اسپانیایی «martes» است. النا می‌گوید «jueves».",
+       "b": "جمعه «viernes» است. النا برای پنجشنبه وقت می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.dentista.q2",
+     "exercise": {
+      "id": "es.a1.dentista.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص زمان نامناسب"
+      },
+      "stimulus": "Sara: Sí, a las diez de la mañana.\nElena: Por la mañana no puedo. ¿Y por la tarde?",
+      "prompt": {
+       "fr": "¿Cuándo no puede ir Elena?",
+       "fa": "النا چه زمانی نمی‌تواند برود؟"
+      },
+      "options": {
+       "a": "Por la mañana",
+       "b": "Por la tarde",
+       "c": "Por la noche"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Por la mañana no puedo. ¿Y por la tarde?",
+      "feedback": {
+       "fa": "النا می‌گوید صبح نمی‌تواند برود."
+      },
+      "distractorFeedback": {
+       "b": "النا دربارهٔ وقت بعدازظهر می‌پرسد.",
+       "c": "النا از صبح حرف می‌زند و اشاره‌ای به شب ندارد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.dentista.q3",
+     "exercise": {
+      "id": "es.a1.dentista.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن معنای وقت خالی"
+      },
+      "stimulus": "Elena: Por la mañana no puedo. ¿Y por la tarde?\nSara: A ver… Sí, tengo un hueco a las cinco.",
+      "prompt": {
+       "fr": "¿Qué quiere decir Sara con «tengo un hueco»?",
+       "fa": "منظور سارا از «tengo un hueco» چیست؟"
+      },
+      "options": {
+       "a": "Tiene una cita con otro paciente.",
+       "b": "Tiene tiempo para una cita.",
+       "c": "Tiene que cerrar la consulta."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "A ver… Sí, tengo un hueco a las cinco.",
+      "feedback": {
+       "fa": "سارا ساعت پنج برای النا وقت خالی دارد."
+      },
+      "distractorFeedback": {
+       "a": "سارا می‌تواند ساعت پنج به النا وقت بدهد.",
+       "c": "سارا دربارهٔ وقت خالی حرف می‌زند. از تعطیلی مطب حرفی نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.dentista.q4",
+     "exercise": {
+      "id": "es.a1.dentista.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص اطلاعات لازم برای ثبت وقت"
+      },
+      "stimulus": "Elena: A las cinco me viene bien.\nSara: ¿Me dice su nombre?",
+      "prompt": {
+       "fr": "¿Qué le pide Sara a Elena?",
+       "fa": "سارا از النا چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Su teléfono",
+       "b": "Su dirección",
+       "c": "Su nombre"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¿Me dice su nombre?",
+      "feedback": {
+       "fa": "سارا اسم النا را می‌پرسد."
+      },
+      "distractorFeedback": {
+       "a": "شمارهٔ تلفن را با «teléfono» می‌پرسند. سارا می‌گوید «nombre».",
+       "b": "«dirección» یعنی نشانی. سارا اسم النا را می‌خواهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.dentista.q5",
+     "exercise": {
+      "id": "es.a1.dentista.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "کاربرد حرف تعریف در بیان ساعت"
+      },
+      "stimulus": "Sí, a ___ diez de la mañana.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "las",
+       "b": "la",
+       "c": "los"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "a ___ diez",
+      "feedback": {
+       "fa": "برای ساعت ده می‌گوییم «a las diez»."
+      },
+      "distractorFeedback": {
+       "b": "«a la» برای ساعت یک به کار می‌رود.",
+       "c": "«los» جمع مذکر است و برای بیان ساعت به کار نمی‌رود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.dentista.q6",
+     "reorder": {
+      "id": "es.a1.dentista.q6",
+      "sentence": "¿Me dice su nombre?",
+      "tokens": [
+       "nombre?",
+       "su",
+       "¿Me",
+       "dice"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.dentista.webp",
+   "grammarNoteIds": [
+    "hora-y-fecha",
+    "presente-cambio-vocalico"
+   ],
+   "unitId": "es.a1.u7",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه قرار چه روزی از هفته است، پیش از نام روز «el» می‌آوریم. برای گفتن ساعت از «a las» استفاده می‌کنیم. برای ساعت یک می‌گوییم «a la una».",
+     "examplesFr": [
+      "El jueves a las cinco.",
+      "El viernes a la una."
+     ],
+     "noteId": "hora-y-fecha"
+    },
+    {
+     "tipFa": "در فعل «poder» برای گفتن «می‌توانم»، واکهٔ «o» به «ue» تبدیل می‌شود. برای گفتن «نمی‌توانم» پیش از «puedo» کلمهٔ «no» را می‌آوریم.",
+     "examplesFr": [
+      "Puedo venir por la tarde.",
+      "Por la mañana no puedo."
+     ],
+     "noteId": "presente-cambio-vocalico"
+    }
+   ],
+   "resourceTags": [
+    "health",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo pedir una cita para un día concreto.",
+     "Puedo decir qué hora me viene bien."
+    ],
+    "goals": [
+     "request_an_appointment",
+     "decline_a_time",
+     "confirm_an_appointment"
+    ],
+    "reviewOf": [
+     "es.a1.morning",
+     "es.a1.menu"
+    ],
+    "production": {
+     "promptFr": "Pide una cita para el viernes. No puedes ir por la mañana. Propón las cuatro de la tarde.",
+     "promptFa": "برای جمعه وقت بگیرید. صبح نمی‌توانید بروید. ساعت چهار بعدازظهر را پیشنهاد دهید.",
+     "sampleAnswer": "¿Hay citas para el viernes? Por la mañana no puedo. ¿A las cuatro de la tarde?",
+     "checklistFr": [
+      "Pide una cita para el viernes.",
+      "Di que no puedes ir por la mañana.",
+      "Propón las cuatro de la tarde."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿Qué hora ofrece Sara por la tarde?",
+     "options": {
+      "a": "Las cuatro",
+      "b": "Las cinco",
+      "c": "Las seis"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Elena": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Straight chestnut ponytail, tall and lean, denim jacket and red trousers"
+    },
+    "Sara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Black shoulder-length waves, slender build, white tunic and navy trousers"
+    }
+   }
+  },
+  {
+   "id": "es.a1.peluqueria",
+   "targetLanguage": "es",
+   "titleFr": "¿A qué hora cierras?",
+   "objectiveFr": "Pregunta a qué hora abre y cierra la peluquería y pide la primera cita.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Nuria",
+     "french": "¡Hola, Bea! ¿Llego tarde?",
+     "persian": "سلام، بئا! دیر رسیدم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Beatriz",
+     "french": "¡Hola, Nuria! Sí, ya cierro.",
+     "persian": "سلام، نوریا! آره، دیگه دارم می‌بندم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Nuria",
+     "french": "¡Vaya! ¿A qué hora abres el sábado?",
+     "persian": "ای بابا! شنبه ساعت چند باز می‌کنی؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Beatriz",
+     "french": "El sábado abro a las nueve.",
+     "persian": "شنبه ساعت نه باز می‌کنم.",
+     "image": "images/es/a1/es.a1.peluqueria-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Nuria",
+     "french": "¿Y a qué hora cierras?",
+     "persian": "و ساعت چند می‌بندی؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Beatriz",
+     "french": "A la una. ¿Te corto el pelo a las nueve?",
+     "persian": "ساعت یک. ساعت نه موهایت را کوتاه کنم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Nuria",
+     "french": "¡Genial! Así tengo el resto de la mañana libre.",
+     "persian": "عالیه! این‌طوری بقیهٔ صبحم آزاده."
+    },
+    {
+     "id": "t8",
+     "speaker": "Beatriz",
+     "french": "Pues el sábado eres la primera.",
+     "persian": "پس شنبه تو اولین مشتری هستی."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "llego tarde",
+     "persian": "دیر می‌رسم"
+    },
+    {
+     "french": "¿Y a qué hora cierras?",
+     "persian": "و ساعت چند می‌بندی؟"
+    },
+    {
+     "french": "el sábado",
+     "persian": "شنبه"
+    },
+    {
+     "french": "a la una",
+     "persian": "ساعت یک"
+    },
+    {
+     "french": "te corto el pelo",
+     "persian": "موهایت را کوتاه می‌کنم"
+    }
+   ],
+   "usageNoteFa": "«Bea» شکل کوتاه و صمیمی اسم «Beatriz» است. نوریا در آرایشگاه با همین اسم کوتاه صدایش می‌کند.",
+   "questions": [
+    {
+     "id": "es.a1.peluqueria.q1",
+     "exercise": {
+      "id": "es.a1.peluqueria.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک وضعیت آرایشگاه"
+      },
+      "stimulus": "Nuria: ¡Hola, Bea! ¿Llego tarde?\nBeatriz: ¡Hola, Nuria! Sí, ya cierro.",
+      "prompt": {
+       "fr": "¿Qué hace Beatriz cuando llega Nuria?",
+       "fa": "وقتی نوریا می‌رسد، بئاتریس چه کار می‌کند؟"
+      },
+      "options": {
+       "a": "Abre la peluquería.",
+       "b": "Cierra la peluquería.",
+       "c": "Corta el pelo a Nuria."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Hola, Nuria! Sí, ya cierro.",
+      "feedback": {
+       "fa": "بئاتریس می‌گوید همین حالا دارد آرایشگاه را می‌بندد."
+      },
+      "distractorFeedback": {
+       "a": "«cierro» یعنی «می‌بندم».",
+       "c": "بئاتریس می‌گوید همین حالا دارد می‌بندد. کوتاه کردن مو را بعداً پیشنهاد می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.peluqueria.q2",
+     "exercise": {
+      "id": "es.a1.peluqueria.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ساعت باز شدن آرایشگاه"
+      },
+      "stimulus": "Nuria: ¡Vaya! ¿A qué hora abres el sábado?\nBeatriz: El sábado abro a las nueve.",
+      "prompt": {
+       "fr": "¿A qué hora abre la peluquería el sábado?",
+       "fa": "آرایشگاه شنبه ساعت چند باز می‌شود؟"
+      },
+      "options": {
+       "a": "A las nueve",
+       "b": "A las diez",
+       "c": "A las once"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "El sábado abro a las nueve.",
+      "feedback": {
+       "fa": "بئاتریس شنبه ساعت نه باز می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "«diez» یعنی ده. بئاتریس می‌گوید «nueve».",
+       "c": "«once» یعنی یازده. ساعت باز شدن نه است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.peluqueria.q3",
+     "exercise": {
+      "id": "es.a1.peluqueria.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ساعت تعطیلی"
+      },
+      "stimulus": "Beatriz: El sábado abro a las nueve.\nNuria: ¿Y a qué hora cierras?\nBeatriz: A la una. ¿Te corto el pelo a las nueve?",
+      "prompt": {
+       "fr": "¿Hasta qué hora está abierta la peluquería el sábado?",
+       "fa": "آرایشگاه شنبه تا چه ساعتی باز است؟"
+      },
+      "options": {
+       "a": "Hasta las nueve",
+       "b": "Hasta las doce",
+       "c": "Hasta la una"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "A la una. ¿Te corto el pelo a las nueve?",
+      "feedback": {
+       "fa": "بئاتریس ساعت یک می‌بندد."
+      },
+      "distractorFeedback": {
+       "a": "ساعت نه آرایشگاه باز می‌شود. بئاتریس همین ساعت را برای کوتاه کردن مو پیشنهاد می‌دهد.",
+       "b": "ساعت دوازده در گفت‌وگو نیست. بئاتریس ساعت یک می‌بندد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.peluqueria.q4",
+     "exercise": {
+      "id": "es.a1.peluqueria.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک ترتیب نوبت‌ها"
+      },
+      "stimulus": "Beatriz: A la una. ¿Te corto el pelo a las nueve?\nNuria: ¡Genial! Así tengo el resto de la mañana libre.\nBeatriz: Pues el sábado eres la primera.",
+      "prompt": {
+       "fr": "¿Qué cita tiene Nuria el sábado?",
+       "fa": "نوبت نوریا در روز شنبه چندم است؟"
+      },
+      "options": {
+       "a": "La última del día",
+       "b": "La primera del día",
+       "c": "La segunda del día"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Pues el sábado eres la primera.",
+      "feedback": {
+       "fa": "نوریا اولین مشتری آرایشگاه در روز شنبه است."
+      },
+      "distractorFeedback": {
+       "a": "«la última» یعنی آخرین نفر. نوریا اول است.",
+       "c": "«la segunda» یعنی نفر دوم. بئاتریس می‌گوید «la primera»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.peluqueria.q5",
+     "exercise": {
+      "id": "es.a1.peluqueria.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص شکل فعل بستن در خطاب دوستانه"
+      },
+      "stimulus": "¿Y a qué hora ___?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "cerras",
+       "b": "cierramos",
+       "c": "cierras"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¿Y a qué hora",
+      "feedback": {
+       "fa": "برای خطاب به یک نفر با «tú» می‌گوییم «cierras»."
+      },
+      "distractorFeedback": {
+       "a": "«cerras» بدون تغییر «e» به «ie» غلط است. با «tú» باید «cierras» بگوییم.",
+       "b": "برای «ما» شکل درست فعل «cerramos» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.peluqueria.q6",
+     "reorder": {
+      "id": "es.a1.peluqueria.q6",
+      "sentence": "¿Y a qué hora cierras?",
+      "tokens": [
+       "hora",
+       "cierras?",
+       "qué",
+       "¿Y",
+       "a"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.peluqueria.webp",
+   "grammarNoteIds": [
+    "presente-cambio-vocalico",
+    "preguntas"
+   ],
+   "unitId": "es.a1.u7",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در فعل «cerrar» در شکل‌های «cierro» و «cierras»، واکهٔ «e» به «ie» تبدیل می‌شود.",
+     "examplesFr": [
+      "Ya cierro.",
+      "¿A qué hora cierras?"
+     ],
+     "noteId": "presente-cambio-vocalico"
+    },
+    {
+     "tipFa": "برای پرسیدن ساعت انجام کاری، جمله را با «¿A qué hora…?» شروع کنید. در پرسش، «qué» علامت تکیه دارد.",
+     "examplesFr": [
+      "¿A qué hora abres?",
+      "¿A qué hora cierras?"
+     ],
+     "noteId": "preguntas"
+    }
+   ],
+   "resourceTags": [
+    "time",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar a qué hora abre y cierra una peluquería.",
+     "Puedo pedir la primera cita del día."
+    ],
+    "goals": [
+     "ask_opening_hours",
+     "ask_closing_hours",
+     "book_the_first_slot"
+    ],
+    "reviewOf": [
+     "es.a1.dentista"
+    ],
+    "production": {
+     "promptFr": "Pregunta a tu peluquera a qué hora abre y cierra el sábado. Pide la primera cita.",
+     "promptFa": "از آرایشگرتان بپرسید شنبه ساعت چند آرایشگاه را باز می‌کند و ساعت چند می‌بندد. اولین نوبت را بخواهید.",
+     "sampleAnswer": "¿A qué hora abres el sábado? ¿Y a qué hora cierras? Quiero la primera cita, por favor.",
+     "checklistFr": [
+      "Pregunta por la hora de apertura del sábado.",
+      "Pregunta por la hora de cierre.",
+      "Pide la primera cita."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿A qué hora cierra Beatriz el sábado?",
+     "options": {
+      "a": "A la una",
+      "b": "A las nueve",
+      "c": "A las dos"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Nuria": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short auburn pixie cut, petite build, cream blouse and teal skirt"
+    },
+    "Beatriz": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Light brown braid, broad shoulders, green dress and denim vest"
+    }
+   }
+  },
+  {
+   "id": "es.a1.ensayo",
+   "targetLanguage": "es",
+   "titleFr": "El ensayo del martes",
+   "objectiveFr": "Compara los horarios de clase y acuerda una hora para ensayar.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Clara",
+     "french": "Hugo, necesito la sala de ensayo el martes.",
+     "persian": "هوگو، سه‌شنبه به اتاق تمرین نیاز دارم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Hugo",
+     "french": "¡Yo también! ¿A qué hora terminas las clases?",
+     "persian": "من هم همین‌طور! کلاس‌هایت ساعت چند تمام می‌شود؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Clara",
+     "french": "A las cinco. ¿Y tú?",
+     "persian": "ساعت پنج. تو چطور؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Hugo",
+     "french": "Yo termino a las seis. ¿Ensayamos juntos?",
+     "persian": "کلاس‌های من ساعت شش تمام می‌شود. با هم تمرین کنیم؟",
+     "image": "images/es/a1/es.a1.ensayo-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Clara",
+     "french": "¡Vale! ¿A las seis y media?",
+     "persian": "باشه! ساعت شش و نیم چطور؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Hugo",
+     "french": "¿Reservamos la sala de ensayo?",
+     "persian": "اتاق تمرین را رزرو کنیم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Clara",
+     "french": "Sí, mira, aquí en la pantalla.",
+     "persian": "آره، ببین، همین‌جا روی صفحه."
+    },
+    {
+     "id": "t8",
+     "speaker": "Hugo",
+     "french": "¡Listo! El martes a las seis y media.",
+     "persian": "انجام شد! سه‌شنبه ساعت شش و نیم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la sala de ensayo",
+     "persian": "اتاق تمرین"
+    },
+    {
+     "french": "el martes",
+     "persian": "سه‌شنبه"
+    },
+    {
+     "french": "terminas las clases",
+     "persian": "کلاس‌هایت تمام می‌شود"
+    },
+    {
+     "french": "¿Ensayamos juntos?",
+     "persian": "با هم تمرین کنیم؟"
+    },
+    {
+     "french": "a las seis y media",
+     "persian": "ساعت شش و نیم"
+    }
+   ],
+   "usageNoteFa": "در گفت‌وگوی روزمره در اسپانیا، «¡Vale!» راهی رایج برای پذیرفتن پیشنهاد طرف مقابل است و یعنی «باشه!».",
+   "questions": [
+    {
+     "id": "es.a1.ensayo.q1",
+     "exercise": {
+      "id": "es.a1.ensayo.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل تمرین"
+      },
+      "stimulus": "Clara: Hugo, necesito la sala de ensayo el martes.\nHugo: ¡Yo también! ¿A qué hora terminas las clases?",
+      "prompt": {
+       "fr": "¿Qué necesitan Clara y Hugo el martes?",
+       "fa": "کلارا و هوگو سه‌شنبه به چه چیزی نیاز دارند؟"
+      },
+      "options": {
+       "a": "La sala de ensayo",
+       "b": "El aula de música",
+       "c": "La biblioteca"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Hugo, necesito la sala de ensayo el martes.",
+      "feedback": {
+       "fa": "کلارا اتاق تمرین را می‌خواهد و هوگو هم به همان اتاق نیاز دارد."
+      },
+      "distractorFeedback": {
+       "b": "«sala de ensayo» یعنی اتاق تمرین. کلارا از اتاق موسیقی حرفی نمی‌زند.",
+       "c": "کلارا از اتاق تمرین حرف می‌زند. کتابخانه می‌شود «biblioteca»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.ensayo.q2",
+     "exercise": {
+      "id": "es.a1.ensayo.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "مقایسهٔ ساعت پایان کلاس‌ها"
+      },
+      "stimulus": "Hugo: ¡Yo también! ¿A qué hora terminas las clases?\nClara: A las cinco. ¿Y tú?\nHugo: Yo termino a las seis. ¿Ensayamos juntos?",
+      "prompt": {
+       "fr": "¿Quién termina las clases antes?",
+       "fa": "کلاس‌های چه کسی زودتر تمام می‌شود؟"
+      },
+      "options": {
+       "a": "Hugo",
+       "b": "Clara",
+       "c": "Los dos a la vez"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "A las cinco. ¿Y tú?",
+      "feedback": {
+       "fa": "کلاس‌های کلارا ساعت پنج و کلاس‌های هوگو ساعت شش تمام می‌شود."
+      },
+      "distractorFeedback": {
+       "a": "هوگو یک ساعت دیرتر از کلارا کلاس‌هایش را تمام می‌کند.",
+       "c": "بین پایان کلاس‌هایشان یک ساعت فاصله است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.ensayo.q3",
+     "exercise": {
+      "id": "es.a1.ensayo.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک پیشنهاد هوگو"
+      },
+      "stimulus": "Hugo: Yo termino a las seis. ¿Ensayamos juntos?\nClara: ¡Vale! ¿A las seis y media?",
+      "prompt": {
+       "fr": "¿Qué propone Hugo?",
+       "fa": "هوگو چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Ensayar por la mañana",
+       "b": "Ensayar otro día",
+       "c": "Ensayar juntos"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Yo termino a las seis. ¿Ensayamos juntos?",
+      "feedback": {
+       "fa": "هوگو پیشنهاد می‌دهد با هم تمرین کنند."
+      },
+      "distractorFeedback": {
+       "a": "هوگو ساعت شش کلاس‌هایش را تمام می‌کند و از تمرین صبح حرفی نمی‌زند.",
+       "b": "هوگو پیشنهاد می‌دهد هر دو با هم تمرین کنند. روز دیگری را پیشنهاد نمی‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.ensayo.q4",
+     "exercise": {
+      "id": "es.a1.ensayo.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ساعت رزرو اتاق"
+      },
+      "stimulus": "Hugo: Yo termino a las seis. ¿Ensayamos juntos?\nClara: ¡Vale! ¿A las seis y media?\nHugo: ¿Reservamos la sala de ensayo?\nClara: Sí, mira, aquí en la pantalla.\nHugo: ¡Listo! El martes a las seis y media.",
+      "prompt": {
+       "fr": "¿Para qué hora reservan la sala?",
+       "fa": "اتاق را برای چه ساعتی رزرو می‌کنند؟"
+      },
+      "options": {
+       "a": "A las seis y media",
+       "b": "A las seis",
+       "c": "A las cinco y media"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "¡Listo! El martes a las seis y media.",
+      "feedback": {
+       "fa": "هوگو ساعت شش و نیم را تأیید می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "ساعت شش کلاس‌های هوگو تمام می‌شود. اتاق را برای نیم ساعت بعد رزرو می‌کنند.",
+       "c": "ساعت پنج و نیم نیست. کلارا ساعت شش و نیم را پیشنهاد می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.ensayo.q5",
+     "exercise": {
+      "id": "es.a1.ensayo.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "صرف فعل تمام کردن برای اول‌شخص مفرد"
+      },
+      "stimulus": "Yo ___ a las seis. ¿Ensayamos juntos?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "terminas",
+       "b": "termino",
+       "c": "terminamos"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Yo ___",
+      "feedback": {
+       "fa": "با «yo» می‌گوییم «termino»."
+      },
+      "distractorFeedback": {
+       "a": "«terminas» با «tú» می‌آید.",
+       "c": "«terminamos» برای «ما» به کار می‌رود."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.ensayo.q6",
+     "reorder": {
+      "id": "es.a1.ensayo.q6",
+      "sentence": "¿Reservamos la sala de ensayo?",
+      "tokens": [
+       "de",
+       "sala",
+       "¿Reservamos",
+       "ensayo?",
+       "la"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.ensayo.webp",
+   "grammarNoteIds": [
+    "presente-regular",
+    "hora-y-fecha"
+   ],
+   "unitId": "es.a1.u7",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، برای صرف فعل‌های باقاعده‌ای که مصدرشان به «-ar» ختم می‌شود، به‌جای «-ar» برای «من» پسوند «-o» و برای «تو» پسوند «-as» می‌گذاریم.",
+     "examplesFr": [
+      "Yo termino a las seis.",
+      "¿A qué hora terminas las clases?"
+     ],
+     "noteId": "presente-regular"
+    },
+    {
+     "tipFa": "برای گفتن ساعتی مثل «شش و نیم»، بعد از عدد ساعت «y media» می‌آوریم.",
+     "examplesFr": [
+      "A las seis.",
+      "A las seis y media."
+     ],
+     "noteId": "hora-y-fecha"
+    }
+   ],
+   "resourceTags": [
+    "school",
+    "time",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo comparar mi horario de clase con el de un compañero.",
+     "Puedo acordar una hora para quedar."
+    ],
+    "goals": [
+     "compare_class_schedules",
+     "suggest_a_meeting_time",
+     "agree_on_a_time"
+    ],
+    "reviewOf": [
+     "es.a1.morning",
+     "es.a1.dentista"
+    ],
+    "production": {
+     "promptFr": "Tú terminas las clases a las cuatro y tu amigo a las cinco. Compara los horarios y propón ensayar el viernes a las cinco y media.",
+     "promptFa": "کلاس‌های شما ساعت چهار و کلاس‌های دوستتان ساعت پنج تمام می‌شود. برنامه‌هایتان را مقایسه کنید و پیشنهاد دهید جمعه ساعت پنج و نیم تمرین کنید.",
+     "sampleAnswer": "Yo termino a las cuatro y tú a las cinco. ¿Ensayamos el viernes a las cinco y media?",
+     "checklistFr": [
+      "Di a qué hora terminas tú.",
+      "Di a qué hora termina tu amigo.",
+      "Propón el viernes a las cinco y media."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t2",
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿A qué hora termina Hugo las clases?",
+     "options": {
+      "a": "A las cinco",
+      "b": "A las seis y media",
+      "c": "A las seis"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Clara": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Long straight black hair, tall and slender, purple hoodie and jeans"
+    },
+    "Hugo": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Copper curls, lean build, green sweatshirt and cargo pants"
+    }
+   }
+  }
+ ]
+}

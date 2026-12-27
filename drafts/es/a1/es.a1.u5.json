@@ -1,0 +1,1119 @@
+{
+ "unit": {
+  "id": "es.a1.u5",
+  "level": "A1",
+  "titleFr": "En casa",
+  "titleFa": "در خانه",
+  "order": 5,
+  "cover": "housing",
+  "file": "a1/es.a1.u5.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u5.review.application",
+    "exercise": {
+     "id": "es.a1.u5.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص اندازهٔ بالکن و اینکه بند رخت در آن جا می‌شود یا نه"
+     },
+     "stimulus": "Nuria: Mira, la cocina tiene un balcón pequeño.\nElena: ¡Qué balcón tan bonito! ¿Cabe el tendedero?\nNuria: Sí, el tendedero cabe justo aquí.",
+     "prompt": {
+      "fr": "¿Cómo es el balcón de la cocina? ¿Cabe el tendedero?",
+      "fa": "بالکن آشپزخانه چطور است؟ بند رخت در آن جا می‌شود؟"
+     },
+     "options": {
+      "a": "Un balcón grande donde cabe el tendedero.",
+      "b": "Un balcón pequeño donde cabe el tendedero.",
+      "c": "Un balcón pequeño donde no cabe el tendedero."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Nuria: Mira, la cocina tiene un balcón pequeño.\nElena: ¡Qué balcón tan bonito! ¿Cabe el tendedero?\nNuria: Sí, el tendedero cabe justo aquí.",
+     "feedback": {
+      "fa": "آشپزخانه بالکنی کوچک دارد که بند رخت در آن جا می‌شود."
+     },
+     "distractorFeedback": {
+      "a": "نوریا می‌گوید بالکن کوچک است.",
+      "c": "نوریا می‌گوید بند رخت درست همان‌جا جا می‌شود."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u5.assessment.application",
+    "exercise": {
+     "id": "es.a1.u5.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "انتخاب جای مناسب برای مطالعه با توجه به وضعیت امروز"
+     },
+     "stimulus": "Lola: Sí, normalmente el patio es muy tranquilo.\nCarmen: ¡Uy! ¿Y toda esa gente?\nLola: Hoy el patio está lleno de turistas.\nCarmen: ¡Qué ruido hacen! Aquí no puedo leer.\nLola: Vamos al salón. Está vacío.",
+     "prompt": {
+      "fr": "¿Dónde puede leer Carmen hoy y por qué?",
+      "fa": "کارمن امروز کجا می‌تواند کتاب بخواند و چرا؟"
+     },
+     "options": {
+      "a": "En el patio, porque hoy está vacío.",
+      "b": "En el patio, porque los turistas están en el salón.",
+      "c": "En el salón, porque hoy hay mucho ruido en el patio."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Lola: Sí, normalmente el patio es muy tranquilo.\nCarmen: ¡Uy! ¿Y toda esa gente?\nLola: Hoy el patio está lleno de turistas.\nCarmen: ¡Qué ruido hacen! Aquí no puedo leer.\nLola: Vamos al salón. Está vacío.",
+     "feedback": {
+      "fa": "امروز گردشگران در حیاط سروصدا می‌کنند و نشیمن خالی است."
+     },
+     "distractorFeedback": {
+      "a": "امروز حیاط پر از گردشگر است.",
+      "b": "گردشگران در حیاط هستند و نشیمن خالی است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.piso",
+   "targetLanguage": "es",
+   "titleFr": "Un piso con balcón",
+   "objectiveFr": "Describe las habitaciones y los espacios de un piso.",
+   "speakers": {
+    "Elena": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Straight chestnut ponytail, tall and lean, denim jacket and red trousers"
+    },
+    "Nuria": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short auburn pixie cut, petite build, cream blouse and teal skirt"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Elena",
+     "french": "¿Dónde puedo tender la ropa?",
+     "persian": "کجا می‌توانم لباس‌ها را پهن کنم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Nuria",
+     "french": "En el salón hay sitio, junto a la ventana.",
+     "persian": "توی نشیمن، کنار پنجره جا هست."
+    },
+    {
+     "id": "t3",
+     "speaker": "Elena",
+     "french": "Ahí está el sofá. ¿Y en la cocina?",
+     "persian": "مبل آنجاست. توی آشپزخانه چطور؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Nuria",
+     "french": "Mira, la cocina tiene un balcón pequeño.",
+     "persian": "ببین، آشپزخانه یک بالکن کوچک دارد.",
+     "image": "images/es/a1/es.a1.piso-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Elena",
+     "french": "¡Qué balcón tan bonito! ¿Cabe el tendedero?",
+     "persian": "چه بالکن قشنگی! بند رخت اینجا جا می‌شود؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Nuria",
+     "french": "Sí, el tendedero cabe justo aquí.",
+     "persian": "آره، درست همین‌جا جا می‌شود."
+    },
+    {
+     "id": "t7",
+     "speaker": "Elena",
+     "french": "Perfecto, entonces lo ponemos en el balcón.",
+     "persian": "عالیه، پس می‌گذاریمش توی بالکن."
+    },
+    {
+     "id": "t8",
+     "speaker": "Nuria",
+     "french": "Vale, yo traigo la ropa.",
+     "persian": "باشه، من لباس‌ها را می‌آورم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "tender la ropa",
+     "persian": "لباس‌ها را برای خشک شدن پهن کردن"
+    },
+    {
+     "french": "el salón",
+     "persian": "اتاق نشیمن"
+    },
+    {
+     "french": "la cocina",
+     "persian": "آشپزخانه"
+    },
+    {
+     "french": "el balcón",
+     "persian": "بالکن"
+    },
+    {
+     "french": "el tendedero",
+     "persian": "بند رخت"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا به اتاق نشیمن خانه معمولاً «el salón» می‌گویند.",
+   "questions": [
+    {
+     "id": "es.a1.piso.q1",
+     "exercise": {
+      "id": "es.a1.piso.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن نیاز النا"
+      },
+      "stimulus": "Elena: ¿Dónde puedo tender la ropa?\nNuria: En el salón hay sitio, junto a la ventana.",
+      "prompt": {
+       "fr": "¿Qué quiere hacer Elena?",
+       "fa": "النا می‌خواهد چه کار کند؟"
+      },
+      "options": {
+       "a": "Abrir la ventana.",
+       "b": "Mover el sofá.",
+       "c": "Tender la ropa."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Elena: ¿Dónde puedo tender la ropa?\nNuria: En el salón hay sitio, junto a la ventana.",
+      "feedback": {
+       "fa": "النا دنبال جایی برای پهن کردن لباس‌هاست."
+      },
+      "distractorFeedback": {
+       "a": "نوریا می‌گوید کنار پنجره جا هست. النا می‌خواهد لباس‌ها را پهن کند.",
+       "b": "النا می‌خواهد لباس‌ها را پهن کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piso.q2",
+     "exercise": {
+      "id": "es.a1.piso.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص جای مبل"
+      },
+      "stimulus": "Nuria: En el salón hay sitio, junto a la ventana.\nElena: Ahí está el sofá. ¿Y en la cocina?",
+      "prompt": {
+       "fr": "¿Dónde está el sofá?",
+       "fa": "مبل کجاست؟"
+      },
+      "options": {
+       "a": "En el salón.",
+       "b": "En la cocina.",
+       "c": "En el balcón."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nuria: En el salón hay sitio, junto a la ventana.\nElena: Ahí está el sofá. ¿Y en la cocina?",
+      "feedback": {
+       "fa": "نوریا می‌گوید کنار پنجرهٔ نشیمن جا هست. النا می‌گوید مبل همان‌جاست."
+      },
+      "distractorFeedback": {
+       "b": "النا بعد از اشاره به مبل، دربارهٔ آشپزخانه می‌پرسد.",
+       "c": "نوریا از کنار پنجرهٔ نشیمن حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piso.q3",
+     "exercise": {
+      "id": "es.a1.piso.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "توصیف بالکن"
+      },
+      "stimulus": "Nuria: Mira, la cocina tiene un balcón pequeño.",
+      "prompt": {
+       "fr": "¿Cómo es el balcón?",
+       "fa": "بالکن چطور است؟"
+      },
+      "options": {
+       "a": "Grande",
+       "b": "Pequeño",
+       "c": "Mediano"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Nuria: Mira, la cocina tiene un balcón pequeño.",
+      "feedback": {
+       "fa": "نوریا می‌گوید بالکن کوچک است."
+      },
+      "distractorFeedback": {
+       "a": "«Pequeño» یعنی کوچک.",
+       "c": "نوریا از بالکنی کوچک حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piso.q4",
+     "exercise": {
+      "id": "es.a1.piso.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن تصمیم دربارهٔ بند رخت"
+      },
+      "stimulus": "Elena: ¡Qué balcón tan bonito! ¿Cabe el tendedero?\nNuria: Sí, el tendedero cabe justo aquí.\nElena: Perfecto, entonces lo ponemos en el balcón.",
+      "prompt": {
+       "fr": "¿Dónde ponen el tendedero?",
+       "fa": "بند رخت را کجا می‌گذارند؟"
+      },
+      "options": {
+       "a": "Junto al sofá.",
+       "b": "En el balcón.",
+       "c": "En el salón."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Elena: ¡Qué balcón tan bonito! ¿Cabe el tendedero?\nNuria: Sí, el tendedero cabe justo aquí.\nElena: Perfecto, entonces lo ponemos en el balcón.",
+      "feedback": {
+       "fa": "بند رخت در بالکن جا می‌شود و النا همان‌جا را انتخاب می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "کسی نمی‌گوید بند رخت کنار مبل برود. النا می‌گوید در بالکن.",
+       "c": "در پایان النا بالکن را انتخاب می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piso.q5",
+     "exercise": {
+      "id": "es.a1.piso.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب حرف تعریف برای بالکن"
+      },
+      "stimulus": "Mira, la cocina tiene ___ balcón pequeño.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "una",
+       "b": "unos",
+       "c": "un"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mira, la cocina tiene ___ balcón pequeño.",
+      "feedback": {
+       "fa": "«Balcón» مفرد و مذکر است و اینجا با «un» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«Una» برای اسم مؤنث مفرد است.",
+       "b": "«Unos» با اسم جمع می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.piso.q6",
+     "reorder": {
+      "id": "es.a1.piso.q6",
+      "sentence": "¡Qué balcón tan bonito!",
+      "tokens": [
+       "balcón",
+       "bonito!",
+       "¡Qué",
+       "tan"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.piso.webp",
+   "grammarNoteIds": [
+    "hay-y-estar",
+    "articulos"
+   ],
+   "unitId": "es.a1.u5",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "با «hay» می‌گوییم چه چیزی در جایی هست. برای گفتن جای چیزی که می‌شناسیم، از «está» استفاده می‌کنیم.",
+     "examplesFr": [
+      "En el salón hay sitio.",
+      "Ahí está el sofá."
+     ],
+     "noteId": "hay-y-estar"
+    },
+    {
+     "tipFa": "وقتی برای اولین بار از بالکن حرف می‌زنیم، می‌توانیم بگوییم «un balcón». وقتی هر دو نفر می‌دانند منظور کدام بالکن است، از «el balcón» استفاده می‌کنیم.",
+     "examplesFr": [
+      "La cocina tiene un balcón pequeño.",
+      "Lo ponemos en el balcón."
+     ],
+     "noteId": "articulos"
+    }
+   ],
+   "resourceTags": [
+    "housing"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo describir las habitaciones de un piso y decir qué hay en ellas."
+    ],
+    "goals": [
+     "describe_rooms",
+     "identify_flat_features",
+     "locate_furniture"
+    ],
+    "reviewOf": [
+     "es.a1.plaza"
+    ],
+    "production": {
+     "promptFr": "Describe tu piso. Di cuántas habitaciones hay, qué hay en una de ellas y dónde está un mueble.",
+     "promptFa": "آپارتمانتان را توصیف کنید. بگویید چند اتاق دارد، در یکی از اتاق‌ها چه چیزی هست و یکی از وسایل خانه، مثلاً میز یا مبل، کجاست.",
+     "sampleAnswer": "En mi piso hay dos habitaciones. En el salón hay una mesa. La mesa está junto a la ventana.",
+     "checklistFr": [
+      "Di cuántas habitaciones hay.",
+      "Di qué hay en una habitación.",
+      "Indica dónde está un mueble."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Qué cabe en el balcón?",
+     "options": {
+      "a": "El sofá",
+      "b": "El tendedero",
+      "c": "La mesa"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "es.a1.llaves",
+   "targetLanguage": "es",
+   "titleFr": "¿Dónde están mis llaves?",
+   "objectiveFr": "Pregunta dónde están tus cosas y localízalas.",
+   "speakers": {
+    "Sergio": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy brown hair, lanky build, grey hoodie and dark jeans"
+    },
+    "Nuria": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short auburn pixie cut, petite build, cream blouse and teal skirt"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sergio",
+     "french": "¡Ya son las ocho! ¿Dónde están mis llaves?",
+     "persian": "وای، ساعت هشت شد! کلیدهایم کجاست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Nuria",
+     "french": "¿Están en la mochila, Sergio?",
+     "persian": "سرخیو، توی کوله‌پشتی هستند؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Sergio",
+     "french": "No, aquí solo está mi cartera.",
+     "persian": "نه، اینجا فقط کیف پولم هست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Nuria",
+     "french": "¡Ah, mira! Las llaves están en la estantería.",
+     "persian": "آهان، ببین! کلیدها روی قفسه‌اند.",
+     "image": "images/es/a1/es.a1.llaves-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Sergio",
+     "french": "¿Al lado de los libros?",
+     "persian": "کنار کتاب‌ها؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Nuria",
+     "french": "No, al lado de tu casco.",
+     "persian": "نه، کنار کلاه ایمنی‌ات هستند."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sergio",
+     "french": "¡Ahí están! Gracias, Nuria. Me voy.",
+     "persian": "آهان، آنجاست! ممنون، نوریا. من می‌روم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Nuria",
+     "french": "¡Espera! Tu mochila está en el sofá.",
+     "persian": "صبر کن! کوله‌پشتی‌ات روی مبل است."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "las llaves",
+     "persian": "کلیدها"
+    },
+    {
+     "french": "la mochila",
+     "persian": "کوله‌پشتی"
+    },
+    {
+     "french": "la estantería",
+     "persian": "قفسه"
+    },
+    {
+     "french": "al lado de",
+     "persian": "کنار"
+    },
+    {
+     "french": "el sofá",
+     "persian": "مبل"
+    }
+   ],
+   "usageNoteFa": "وقتی کلیدهایتان را پیدا می‌کنید، می‌توانید مثل سرخیو بگویید «¡Ahí están!» اگر دنبال یک کلید می‌گردید، موقع پیدا کردنش می‌گویید «¡Ahí está!»",
+   "questions": [
+    {
+     "id": "es.a1.llaves.q1",
+     "exercise": {
+      "id": "es.a1.llaves.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص وسیله‌ای که سرخیو دنبالش می‌گردد"
+      },
+      "stimulus": "Sergio: ¡Ya son las ocho! ¿Dónde están mis llaves?",
+      "prompt": {
+       "fr": "¿Qué busca Sergio?",
+       "fa": "سرخیو دنبال چه چیزی می‌گردد؟"
+      },
+      "options": {
+       "a": "Sus llaves.",
+       "b": "Su casco.",
+       "c": "Su mochila."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Sergio: ¡Ya son las ocho! ¿Dónde están mis llaves?",
+      "feedback": {
+       "fa": "سرخیو می‌پرسد کلیدهایش کجاست."
+      },
+      "distractorFeedback": {
+       "b": "«Llaves» یعنی کلیدها.",
+       "c": "سرخیو می‌پرسد کلیدهایش کجاست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.llaves.q2",
+     "exercise": {
+      "id": "es.a1.llaves.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محتویات کوله‌پشتی"
+      },
+      "stimulus": "Nuria: ¿Están en la mochila, Sergio?\nSergio: No, aquí solo está mi cartera.",
+      "prompt": {
+       "fr": "¿Qué hay en la mochila de Sergio?",
+       "fa": "در کوله‌پشتی سرخیو چه چیزی هست؟"
+      },
+      "options": {
+       "a": "Las llaves",
+       "b": "La cartera",
+       "c": "El casco"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Nuria: ¿Están en la mochila, Sergio?\nSergio: No, aquí solo está mi cartera.",
+      "feedback": {
+       "fa": "سرخیو می‌گوید فقط کیف پولش در کوله‌پشتی است."
+      },
+      "distractorFeedback": {
+       "a": "سرخیو می‌گوید کلیدها در کوله‌پشتی نیستند و فقط کیف پولش آنجاست.",
+       "c": "«Solo» یعنی فقط. سرخیو فقط از کیف پولش نام می‌برد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.llaves.q3",
+     "exercise": {
+      "id": "es.a1.llaves.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "پیدا کردن جای دقیق کلیدها"
+      },
+      "stimulus": "Nuria: ¡Ah, mira! Las llaves están en la estantería.\nSergio: ¿Al lado de los libros?\nNuria: No, al lado de tu casco.",
+      "prompt": {
+       "fr": "¿Dónde están las llaves?",
+       "fa": "کلیدها دقیقاً کجاست؟"
+      },
+      "options": {
+       "a": "En la estantería, al lado de los libros.",
+       "b": "En la mochila, al lado de la cartera.",
+       "c": "En la estantería, al lado del casco."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Nuria: ¡Ah, mira! Las llaves están en la estantería.\nSergio: ¿Al lado de los libros?\nNuria: No, al lado de tu casco.",
+      "feedback": {
+       "fa": "نوریا می‌گوید کلیدها روی قفسه، کنار کلاه ایمنی‌اند."
+      },
+      "distractorFeedback": {
+       "a": "سرخیو می‌پرسد آیا کلیدها کنار کتاب‌هاست. نوریا می‌گوید کنار کلاه ایمنی است.",
+       "b": "نوریا کلیدها را روی قفسه می‌بیند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.llaves.q4",
+     "exercise": {
+      "id": "es.a1.llaves.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص وسیله‌ای که روی مبل است"
+      },
+      "stimulus": "Sergio: ¡Ahí están! Gracias, Nuria. Me voy.\nNuria: ¡Espera! Tu mochila está en el sofá.",
+      "prompt": {
+       "fr": "¿Qué hay en el sofá?",
+       "fa": "روی مبل چه چیزی هست؟"
+      },
+      "options": {
+       "a": "Su casco.",
+       "b": "Su mochila.",
+       "c": "Sus llaves."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sergio: ¡Ahí están! Gracias, Nuria. Me voy.\nNuria: ¡Espera! Tu mochila está en el sofá.",
+      "feedback": {
+       "fa": "نوریا یادآوری می‌کند که کوله‌پشتی سرخیو روی مبل است."
+      },
+      "distractorFeedback": {
+       "a": "نوریا از کوله‌پشتی روی مبل حرف می‌زند.",
+       "c": "سرخیو کلیدها را پیدا کرده و حالا نوریا جای کوله‌پشتی را نشان می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.llaves.q5",
+     "exercise": {
+      "id": "es.a1.llaves.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی فعل با اسم جمع"
+      },
+      "stimulus": "¡Ah, mira! Las llaves ___ en la estantería.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "están",
+       "b": "está",
+       "c": "estoy"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "¡Ah, mira! Las llaves ___ en la estantería.",
+      "feedback": {
+       "fa": "«Las llaves» جمع است، پس فعل «están» می‌آید."
+      },
+      "distractorFeedback": {
+       "b": "«Está» برای سوم شخص مفرد است.",
+       "c": "«Estoy» برای اول شخص مفرد است. مثلاً «Estoy aquí» یعنی «من اینجا هستم»."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.llaves.q6",
+     "reorder": {
+      "id": "es.a1.llaves.q6",
+      "sentence": "¿Dónde están mis llaves?",
+      "tokens": [
+       "están",
+       "llaves?",
+       "¿Dónde",
+       "mis"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.llaves.webp",
+   "grammarNoteIds": [
+    "posesivos",
+    "verbo-estar"
+   ],
+   "unitId": "es.a1.u5",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای یک وسیله می‌گوییم «mi» یا «tu» و برای چند وسیله «mis» یا «tus».",
+     "examplesFr": [
+      "Mi cartera está aquí.",
+      "Tus llaves están en la estantería."
+     ],
+     "noteId": "posesivos"
+    },
+    {
+     "tipFa": "برای گفتن جای یک وسیله از «está» و برای چند وسیله از «están» استفاده می‌کنیم.",
+     "examplesFr": [
+      "Tu mochila está en el sofá.",
+      "¿Dónde están mis llaves?"
+     ],
+     "noteId": "verbo-estar"
+    }
+   ],
+   "resourceTags": [
+    "housing",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar dónde están mis cosas y encontrarlas."
+    ],
+    "goals": [
+     "ask_where_belongings_are",
+     "locate_personal_items",
+     "use_possessives"
+    ],
+    "reviewOf": [
+     "es.a1.morning",
+     "es.a1.piso"
+    ],
+    "production": {
+     "promptFr": "Pregunta dónde están tus llaves. Después di dónde están tu mochila y tus llaves.",
+     "promptFa": "بپرسید کلیدهایتان کجاست. بعد بگویید کوله‌پشتی و کلیدهایتان کجا هستند.",
+     "sampleAnswer": "¿Dónde están mis llaves? Mi mochila está en el sofá. ¡Ah, mis llaves están al lado de la mochila!",
+     "checklistFr": [
+      "Pregunta dónde están tus llaves.",
+      "Di dónde está la mochila.",
+      "Sitúa las llaves con «al lado de»."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Qué hay al lado de las llaves?",
+     "options": {
+      "a": "La cartera",
+      "b": "Los libros",
+      "c": "El casco"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  },
+  {
+   "id": "es.a1.patio",
+   "targetLanguage": "es",
+   "titleFr": "El patio está lleno",
+   "objectiveFr": "Distingue cómo es un lugar normalmente de cómo está hoy.",
+   "speakers": {
+    "Carmen": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver bob, round build, burgundy coat and black trousers"
+    },
+    "Lola": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver hair in a bun, tall and slim, navy dress and patterned scarf"
+    }
+   },
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Carmen",
+     "french": "Lola, ¿hay un sitio tranquilo para leer?",
+     "persian": "لولا، جای آرامی برای کتاب خواندن هست؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lola",
+     "french": "Sí, normalmente el patio es muy tranquilo.",
+     "persian": "آره، حیاط معمولاً خیلی آرام است."
+    },
+    {
+     "id": "t3",
+     "speaker": "Carmen",
+     "french": "¡Uy! ¿Y toda esa gente?",
+     "persian": "وای! و این همه آدم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Lola",
+     "french": "Hoy el patio está lleno de turistas.",
+     "persian": "امروز حیاط پر از گردشگر است.",
+     "image": "images/es/a1/es.a1.patio-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Carmen",
+     "french": "¡Qué ruido hacen! Aquí no puedo leer.",
+     "persian": "چه سروصدایی می‌کنند! اینجا نمی‌توانم کتاب بخوانم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lola",
+     "french": "Vamos al salón. Está vacío.",
+     "persian": "برویم توی نشیمن. آنجا خالی است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Carmen",
+     "french": "Buena idea. Las ventanas están cerradas.",
+     "persian": "فکر خوبی است. پنجره‌ها هم بسته‌اند."
+    },
+    {
+     "id": "t8",
+     "speaker": "Lola",
+     "french": "Nos sentamos aquí, junto a la lámpara.",
+     "persian": "همین‌جا کنار چراغ می‌نشینیم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "un sitio tranquilo",
+     "persian": "جایی آرام"
+    },
+    {
+     "french": "el patio",
+     "persian": "حیاط"
+    },
+    {
+     "french": "lleno de turistas",
+     "persian": "پر از گردشگر"
+    },
+    {
+     "french": "las ventanas",
+     "persian": "پنجره‌ها"
+    },
+    {
+     "french": "la lámpara",
+     "persian": "چراغ"
+    }
+   ],
+   "usageNoteFa": "در خانه‌های سنتی کوردوبا، اتاق‌ها اغلب دور حیاطی قرار دارند که به آن «el patio» می‌گویند.",
+   "questions": [
+    {
+     "id": "es.a1.patio.q1",
+     "exercise": {
+      "id": "es.a1.patio.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن دلیل جست‌وجوی جای آرام"
+      },
+      "stimulus": "Carmen: Lola, ¿hay un sitio tranquilo para leer?\nLola: Sí, normalmente el patio es muy tranquilo.",
+      "prompt": {
+       "fr": "¿Para qué busca Carmen un sitio tranquilo?",
+       "fa": "کارمن برای چه کاری دنبال جای آرام می‌گردد؟"
+      },
+      "options": {
+       "a": "Para dormir.",
+       "b": "Para leer.",
+       "c": "Para hablar con Lola."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Carmen: Lola, ¿hay un sitio tranquilo para leer?\nLola: Sí, normalmente el patio es muy tranquilo.",
+      "feedback": {
+       "fa": "کارمن می‌خواهد در جایی آرام کتاب بخواند."
+      },
+      "distractorFeedback": {
+       "a": "«Para leer» یعنی برای خواندن.",
+       "c": "کارمن می‌خواهد در جایی آرام کتاب بخواند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.patio.q2",
+     "exercise": {
+      "id": "es.a1.patio.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تفاوت وضعیت معمول و امروز"
+      },
+      "stimulus": "Lola: Sí, normalmente el patio es muy tranquilo.\nCarmen: ¡Uy! ¿Y toda esa gente?\nLola: Hoy el patio está lleno de turistas.",
+      "prompt": {
+       "fr": "¿Cómo es el patio normalmente y cómo está hoy?",
+       "fa": "حیاط معمولاً چطور است و امروز چه وضعی دارد؟"
+      },
+      "options": {
+       "a": "Es tranquilo y hoy está vacío.",
+       "b": "Es ruidoso y hoy está lleno.",
+       "c": "Es tranquilo y hoy está lleno."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Lola: Sí, normalmente el patio es muy tranquilo.\nCarmen: ¡Uy! ¿Y toda esa gente?\nLola: Hoy el patio está lleno de turistas.",
+      "feedback": {
+       "fa": "حیاط معمولاً آرام است، اما امروز پر از گردشگر است."
+      },
+      "distractorFeedback": {
+       "a": "«Lleno de turistas» یعنی پر از گردشگر.",
+       "b": "لولا حیاط را با «muy tranquilo» توصیف می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.patio.q3",
+     "exercise": {
+      "id": "es.a1.patio.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن علت دشواری مطالعه"
+      },
+      "stimulus": "Lola: Hoy el patio está lleno de turistas.\nCarmen: ¡Qué ruido hacen! Aquí no puedo leer.",
+      "prompt": {
+       "fr": "¿Por qué no puede leer Carmen en el patio?",
+       "fa": "چرا کارمن نمی‌تواند در حیاط کتاب بخواند؟"
+      },
+      "options": {
+       "a": "Los turistas hacen mucho ruido.",
+       "b": "Las ventanas están cerradas.",
+       "c": "El patio está vacío."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Lola: Hoy el patio está lleno de turistas.\nCarmen: ¡Qué ruido hacen! Aquí no puedo leer.",
+      "feedback": {
+       "fa": "کارمن از سروصدای گردشگران شکایت می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "کارمن از سروصدای مردم حرف می‌زند.",
+       "c": "لولا می‌گوید حیاط پر از گردشگر است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.patio.q4",
+     "exercise": {
+      "id": "es.a1.patio.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل نشستن"
+      },
+      "stimulus": "Lola: Vamos al salón. Está vacío.\nCarmen: Buena idea. Las ventanas están cerradas.\nLola: Nos sentamos aquí, junto a la lámpara.",
+      "prompt": {
+       "fr": "¿Dónde se sientan Carmen y Lola?",
+       "fa": "کارمن و لولا کجا می‌نشینند؟"
+      },
+      "options": {
+       "a": "En el patio, junto a la ventana.",
+       "b": "En el salón, junto a la lámpara.",
+       "c": "En el salón, junto a la puerta."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Lola: Vamos al salón. Está vacío.\nCarmen: Buena idea. Las ventanas están cerradas.\nLola: Nos sentamos aquí, junto a la lámpara.",
+      "feedback": {
+       "fa": "لولا پیشنهاد می‌کند به نشیمن بروند و کنار چراغ بنشینند."
+      },
+      "distractorFeedback": {
+       "a": "لولا می‌گوید «Vamos al salón» یعنی برویم توی نشیمن.",
+       "c": "لولا جای نشستن را کنار چراغ نشان می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.patio.q5",
+     "exercise": {
+      "id": "es.a1.patio.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی صفت با اسم از نظر جنس و شمار"
+      },
+      "stimulus": "Buena idea. Las ventanas están ___.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "cerrados",
+       "b": "cerrada",
+       "c": "cerradas"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Buena idea. Las ventanas están ___.",
+      "feedback": {
+       "fa": "«Ventanas» مؤنث و جمع است، پس «cerradas» درست است."
+      },
+      "distractorFeedback": {
+       "a": "«Cerrados» برای اسم مذکر جمع است.",
+       "b": "«Cerrada» برای اسم مؤنث مفرد است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.patio.q6",
+     "reorder": {
+      "id": "es.a1.patio.q6",
+      "sentence": "¡Qué ruido hacen!",
+      "tokens": [
+       "ruido",
+       "hacen!",
+       "¡Qué"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.patio.webp",
+   "grammarNoteIds": [
+    "ser-y-estar",
+    "concordancia-del-adjetivo"
+   ],
+   "unitId": "es.a1.u5",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "لولا با «es» از آرامش معمول حیاط حرف می‌زند و با «está» وضعیت امروز آن را توصیف می‌کند.",
+     "examplesFr": [
+      "Normalmente el patio es muy tranquilo.",
+      "Hoy el patio está lleno de turistas."
+     ],
+     "noteId": "ser-y-estar"
+    },
+    {
+     "tipFa": "صفت از نظر جنس و شمار با اسم هماهنگ می‌شود. برای «patio» می‌گوییم «lleno» و برای «ventanas» می‌گوییم «cerradas».",
+     "examplesFr": [
+      "El patio está lleno.",
+      "Las ventanas están cerradas."
+     ],
+     "noteId": "concordancia-del-adjetivo"
+    }
+   ],
+   "resourceTags": [
+    "housing",
+    "culture"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo distinguir cómo es un lugar normalmente de cómo está hoy."
+    ],
+    "goals": [
+     "describe_usual_qualities",
+     "describe_current_conditions",
+     "match_adjectives_to_nouns"
+    ],
+    "reviewOf": [
+     "es.a1.piso"
+    ],
+    "production": {
+     "promptFr": "Describe cómo es el patio normalmente, cómo está hoy y dónde puedes leer.",
+     "promptFa": "بگویید حیاط معمولاً چطور است، امروز چه وضعی دارد و کجا می‌توانید کتاب بخوانید.",
+     "sampleAnswer": "Normalmente el patio es tranquilo, pero hoy está lleno de gente. Puedo leer en el salón.",
+     "checklistFr": [
+      "Di cómo es el patio normalmente.",
+      "Di cómo está hoy.",
+      "Indica dónde puedes leer."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "¿Qué dice Lola del salón?",
+     "options": {
+      "a": "Está vacío.",
+      "b": "Está lleno.",
+      "c": "Está ocupado."
+     },
+     "correctOptionId": "a"
+    }
+   }
+  }
+ ]
+}

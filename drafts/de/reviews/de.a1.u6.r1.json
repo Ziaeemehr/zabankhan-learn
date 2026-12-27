@@ -1,0 +1,146 @@
+{
+ "unit": "de.a1.u6",
+ "round": 1,
+ "findings": [
+  {
+   "id": "de.a1.u6.review.application",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.u6.assessment.application",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.t5",
+   "severity": "minor",
+   "problem": "The scene treats the two halves as unequal and the Persian shifts to a formal word for bread.",
+   "fix": "Use Stücke and colloquial Persian, then update the portion names in the review and listening tasks.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.q1",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.q3",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.q4",
+   "severity": "major",
+   "problem": "Spoken German also allows weil with verb-second order here.",
+   "fix": "Use wenn as the distractor and explain the word order in this example.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.q5",
+   "severity": "minor",
+   "problem": "The Persian objective glosses nehmen as taking without specifying the form being tested.",
+   "fix": "Name the verb and the pronoun du.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot.q6",
+   "severity": "major",
+   "problem": "The words also allow Zum Abendbrot isst du was? in conversation.",
+   "fix": "Use the butter sentence from the final turn and remove the unrelated vowel-change reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.abendbrot",
+   "severity": "minor",
+   "problem": "The tip implies that the subject must precede the verb after aber. The production instruction can also mean asking for supper.",
+   "fix": "Explain verb-second order and specify what to ask the other person.",
+   "open": false
+  },
+  {
+   "id": "de.a1.suppe.t5",
+   "severity": "minor",
+   "problem": "The fourth potato goes into the soup after washing and cutting, with no mention of peeling it like the others.",
+   "fix": "Have Mia report that it is clean and peeled and update the quoted turn.",
+   "open": false
+  },
+  {
+   "id": "de.a1.suppe.q1",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.suppe.q2",
+   "severity": "major",
+   "problem": "The infinitive distractor invites a reading as a written instruction.",
+   "fix": "Use a third-person present form and explain the informal imperative.",
+   "open": false
+  },
+  {
+   "id": "de.a1.suppe.q3",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension. Putting the potato into the pot also happens after washing.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference. Ask for the immediate next step in both languages.",
+   "open": false
+  },
+  {
+   "id": "de.a1.suppe",
+   "severity": "minor",
+   "problem": "The pronoun tip includes stray quiz feedback about ich, and the German goal describes naming an ingredient. The quoted Persian instructions mix registers.",
+   "fix": "Keep the reference to the ingredient, remove the quiz feedback and use informal speech in both commands.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa.t3",
+   "severity": "minor",
+   "problem": "The Persian uses an awkward existential construction for the sausage.",
+   "fix": "Use توش سوسیس هست.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa.t5",
+   "severity": "minor",
+   "problem": "The Persian exclamation is missing a natural predicate construction.",
+   "fix": "Use به نظر خوشمزه میاد.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa.q1",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa.q3",
+   "severity": "major",
+   "problem": "Persian feedback is truncated or misplaced in noteId, and the question tests comprehension. The salad can also be ordered without meat later in the dialogue.",
+   "fix": "Restore the explanations for both distractors and use the comprehension skill without a grammar reference. Specify the salad with bacon in the distractor.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa.q6",
+   "severity": "minor",
+   "problem": "The reorder sentence contains no modal verb.",
+   "fix": "Remove the modal reference and classify the task as comprehension.",
+   "open": false
+  },
+  {
+   "id": "de.a1.mensa",
+   "severity": "minor",
+   "problem": "The production prompt uses an awkward expression for asking about a meatless meal. The grammar example suggests leaving meat out of a dish already described as meatless.",
+   "fix": "Ask what the learner can eat and illustrate ohne with the salad order.",
+   "open": false
+  }
+ ]
+}

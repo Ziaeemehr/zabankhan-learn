@@ -1,0 +1,1120 @@
+{
+ "unit": {
+  "id": "es.a1.u8",
+  "level": "A1",
+  "titleFr": "El tiempo y las estaciones",
+  "titleFa": "هوا و فصل‌ها",
+  "order": 8,
+  "cover": "weather",
+  "file": "a1/es.a1.u8.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u8.review.application",
+    "exercise": {
+     "id": "es.a1.u8.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "درک انتخاب جای سرپوشیده برای ناهار"
+     },
+     "stimulus": "Aitana: ¿Dónde comemos? Aquí, delante del Guggenheim, nos mojamos.\nHugo: ¡Mira, la parada del tranvía tiene techo!\nAitana: ¡Buena idea! ¿Quieres comer allí?\nHugo: Sí, y podemos sentarnos en el banco.",
+     "prompt": {
+      "fr": "¿Dónde deciden comer Aitana y Hugo?",
+      "fa": "آیتانا و اوگو تصمیم می‌گیرند کجا غذا بخورند؟"
+     },
+     "options": {
+      "a": "En el museo",
+      "b": "En casa de Hugo",
+      "c": "En la parada del tranvía"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Aitana: ¿Dónde comemos? Aquí, delante del Guggenheim, nos mojamos.\nHugo: ¡Mira, la parada del tranvía tiene techo!\nAitana: ¡Buena idea! ¿Quieres comer allí?\nHugo: Sí, y podemos sentarnos en el banco.",
+     "feedback": {
+      "fa": "آن‌ها ایستگاه تراموا را انتخاب می‌کنند چون سقف دارد."
+     },
+     "distractorFeedback": {
+      "a": "آیتانا و اوگو بیرون موزه‌اند و برای ناهار ایستگاه تراموا را انتخاب می‌کنند.",
+      "b": "اوگو ایستگاه تراموا را پیشنهاد می‌کند و آیتانا هم موافق است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u8.assessment.application",
+    "exercise": {
+     "id": "es.a1.u8.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "درک دلیل جابه‌جایی و محل میز تازه"
+     },
+     "stimulus": "Diego: Buenas tardes. ¿Le va bien esta mesa al sol?\nLucía: Uf, hace mucho calor en Granada esta tarde.\nDiego: Sí, y aquí hace mucho sol.\nLucía: ¿Tiene otra mesa a la sombra, por favor?\nDiego: Sí, en la terraza cubierta. Por aquí, por favor.",
+     "prompt": {
+      "fr": "¿Por qué cambia de mesa Lucía y dónde va?",
+      "fa": "چرا لوسیا میزش را عوض می‌کند و کجا می‌رود؟"
+     },
+     "options": {
+      "a": "Hace mucho calor y va a la terraza cubierta.",
+      "b": "Hace mucho calor y va a una mesa al sol.",
+      "c": "Llueve mucho y va a la terraza cubierta."
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Diego: Buenas tardes. ¿Le va bien esta mesa al sol?\nLucía: Uf, hace mucho calor en Granada esta tarde.\nDiego: Sí, y aquí hace mucho sol.\nLucía: ¿Tiene otra mesa a la sombra, por favor?\nDiego: Sí, en la terraza cubierta. Por aquí, por favor.",
+     "feedback": {
+      "fa": "هوا خیلی گرم است و لوسیا به تراس سرپوشیده می‌رود."
+     },
+     "distractorFeedback": {
+      "b": "لوسیا میزی در سایه می‌خواهد.",
+      "c": "لوسیا از گرما حرف می‌زند و دیگو او را به تراس سرپوشیده راهنمایی می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.lluvia",
+   "targetLanguage": "es",
+   "titleFr": "Llueve en Bilbao",
+   "objectiveFr": "Describe la lluvia y elige un lugar cubierto.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Aitana",
+     "french": "¡Uf, llueve mucho en Bilbao!",
+     "persian": "اوف، توی بیلبائو خیلی باران می‌بارد!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Hugo",
+     "french": "¡Y mi paraguas está en casa!",
+     "persian": "چتر من هم توی خانه است!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Aitana",
+     "french": "¿Dónde comemos? Aquí, delante del Guggenheim, nos mojamos.",
+     "persian": "کجا غذا بخوریم؟ اینجا جلوی گوگنهایم خیس می‌شویم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Hugo",
+     "french": "¡Mira, la parada del tranvía tiene techo!",
+     "persian": "نگاه کن، ایستگاه تراموا سقف دارد!",
+     "image": "images/es/a1/es.a1.lluvia-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Aitana",
+     "french": "¡Buena idea! ¿Quieres comer allí?",
+     "persian": "فکر خوبی است! می‌خواهی آنجا غذا بخوریم؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Hugo",
+     "french": "Sí, y podemos sentarnos en el banco.",
+     "persian": "آره، می‌توانیم روی نیمکت هم بنشینیم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Aitana",
+     "french": "¡Corre! Mi bocadillo ya está mojado.",
+     "persian": "بدو! ساندویچم همین حالا خیس شده."
+    },
+    {
+     "id": "t8",
+     "speaker": "Hugo",
+     "french": "¡Y tu camiseta también!",
+     "persian": "تی‌شرتت هم همین‌طور!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "llueve mucho",
+     "persian": "باران شدیدی می‌بارد"
+    },
+    {
+     "french": "el paraguas",
+     "persian": "چتر"
+    },
+    {
+     "french": "nos mojamos",
+     "persian": "خیس می‌شویم"
+    },
+    {
+     "french": "la parada del tranvía",
+     "persian": "ایستگاه تراموا"
+    },
+    {
+     "french": "tiene techo",
+     "persian": "سقف دارد"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا «bocadillo» معمولاً ساندویچی است که با نان باگت یا نان مشابه آن درست می‌کنند.",
+   "questions": [
+    {
+     "id": "es.a1.lluvia.q1",
+     "exercise": {
+      "id": "es.a1.lluvia.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص شدت باران"
+      },
+      "stimulus": "Aitana: ¡Uf, llueve mucho en Bilbao!\nHugo: ¡Y mi paraguas está en casa!",
+      "prompt": {
+       "fr": "¿Qué tiempo hace en Bilbao?",
+       "fa": "هوا در بیلبائو چطور است؟"
+      },
+      "options": {
+       "a": "Hace mucho sol.",
+       "b": "Llueve mucho.",
+       "c": "Llueve un poco."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Aitana: ¡Uf, llueve mucho en Bilbao!\nHugo: ¡Y mi paraguas está en casa!",
+      "feedback": {
+       "fa": "آیتانا می‌گوید باران شدیدی می‌بارد."
+      },
+      "distractorFeedback": {
+       "a": "آیتانا از باران حرف می‌زند.",
+       "c": "«Mucho» نشان می‌دهد بارش شدید است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.lluvia.q2",
+     "exercise": {
+      "id": "es.a1.lluvia.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن محل چتر"
+      },
+      "stimulus": "Aitana: ¡Uf, llueve mucho en Bilbao!\nHugo: ¡Y mi paraguas está en casa!",
+      "prompt": {
+       "fr": "¿Dónde está el paraguas de Hugo?",
+       "fa": "چتر اوگو کجاست؟"
+      },
+      "options": {
+       "a": "En casa",
+       "b": "En el museo",
+       "c": "En la parada"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Aitana: ¡Uf, llueve mucho en Bilbao!\nHugo: ¡Y mi paraguas está en casa!",
+      "feedback": {
+       "fa": "اوگو می‌گوید چترش در خانه است."
+      },
+      "distractorFeedback": {
+       "b": "«en casa» یعنی «در خانه».",
+       "c": "اوگو چترش را در خانه جا گذاشته است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.lluvia.q3",
+     "exercise": {
+      "id": "es.a1.lluvia.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ویژگی ایستگاه"
+      },
+      "stimulus": "Aitana: ¿Dónde comemos? Aquí, delante del Guggenheim, nos mojamos.\nHugo: ¡Mira, la parada del tranvía tiene techo!",
+      "prompt": {
+       "fr": "¿Qué tiene la parada del tranvía?",
+       "fa": "ایستگاه تراموا چه چیزی دارد؟"
+      },
+      "options": {
+       "a": "Una mesa",
+       "b": "Una puerta",
+       "c": "Un techo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Aitana: ¿Dónde comemos? Aquí, delante del Guggenheim, nos mojamos.\nHugo: ¡Mira, la parada del tranvía tiene techo!",
+      "feedback": {
+       "fa": "اوگو به سقف ایستگاه اشاره می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "اوگو می‌گوید ایستگاه سقف دارد.",
+       "b": "«Techo» یعنی سقف."
+      }
+     }
+    },
+    {
+     "id": "es.a1.lluvia.q4",
+     "exercise": {
+      "id": "es.a1.lluvia.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن پیشنهاد اوگو"
+      },
+      "stimulus": "Aitana: ¡Buena idea! ¿Quieres comer allí?\nHugo: Sí, y podemos sentarnos en el banco.",
+      "prompt": {
+       "fr": "¿Dónde pueden sentarse?",
+       "fa": "کجا می‌توانند بنشینند؟"
+      },
+      "options": {
+       "a": "En el banco",
+       "b": "En el suelo",
+       "c": "En una silla"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Aitana: ¡Buena idea! ¿Quieres comer allí?\nHugo: Sí, y podemos sentarnos en el banco.",
+      "feedback": {
+       "fa": "اوگو می‌گوید می‌توانند روی نیمکت بنشینند."
+      },
+      "distractorFeedback": {
+       "b": "«En el banco» یعنی روی نیمکت.",
+       "c": "اوگو از نیمکت حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.lluvia.q5",
+     "exercise": {
+      "id": "es.a1.lluvia.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب قید شدت باران"
+      },
+      "stimulus": "¡Uf, llueve ___ en Bilbao!",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "mucha",
+       "b": "muy",
+       "c": "mucho"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "en Bilbao!",
+      "feedback": {
+       "fa": "برای بیان شدت بارش می‌گوییم «llueve mucho»."
+      },
+      "distractorFeedback": {
+       "a": "اینجا «mucho» قید است و شکل آن تغییر نمی‌کند.",
+       "b": "«Muy» را پیش از صفت یا قید می‌آوریم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.lluvia.q6",
+     "reorder": {
+      "id": "es.a1.lluvia.q6",
+      "sentence": "¿Quieres comer allí?",
+      "tokens": [
+       "comer",
+       "allí?",
+       "¿Quieres"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.lluvia.webp",
+   "grammarNoteIds": [
+    "muy-y-mucho",
+    "presente-cambio-vocalico"
+   ],
+   "unitId": "es.a1.u8",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای بیان شدت بارش، بعد از فعل «llueve» از «mucho» استفاده می‌کنیم. پیش از صفت «mojado» می‌گوییم «muy».",
+     "examplesFr": [
+      "Llueve mucho.",
+      "El banco está muy mojado."
+     ],
+     "noteId": "muy-y-mucho"
+    },
+    {
+     "tipFa": "در زمان حال، در بعضی شکل‌های فعل «querer» حرف «e» به «ie» تبدیل می‌شود. در شکل «nosotros» این تغییر را نداریم.",
+     "examplesFr": [
+      "¿Quieres comer allí?",
+      "Queremos comer allí."
+     ],
+     "noteId": "presente-cambio-vocalico"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo decir que llueve mucho.",
+     "Puedo elegir un lugar cubierto para comer."
+    ],
+    "goals": [
+     "describe_heavy_rain",
+     "choose_a_sheltered_place"
+    ],
+    "reviewOf": [
+     "es.a1.plaza"
+    ],
+    "production": {
+     "promptFr": "Llueve y vas a comer con un amigo. Di cuánto llueve y propón un lugar cubierto.",
+     "promptFa": "باران می‌بارد و می‌خواهید با دوستی غذا بخورید. شدت باران را بگویید و جایی سرپوشیده پیشنهاد کنید.",
+     "sampleAnswer": "Llueve mucho. ¿Comemos en la parada del tranvía? Tiene techo.",
+     "checklistFr": [
+      "Di cuánto llueve.",
+      "Propón un lugar para comer.",
+      "Di que tiene techo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Qué prenda está mojada?",
+     "options": {
+      "a": "La chaqueta",
+      "b": "La camiseta",
+      "c": "El abrigo"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Aitana": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Short black curls, compact build, pink tee and loose jeans"
+    },
+    "Hugo": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Copper curls, lean build, green sweatshirt and cargo pants"
+    }
+   }
+  },
+  {
+   "id": "es.a1.calor",
+   "targetLanguage": "es",
+   "titleFr": "Hace mucho calor",
+   "objectiveFr": "Describe el calor y pide otra mesa.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Diego",
+     "french": "Buenas tardes. ¿Le va bien esta mesa al sol?",
+     "persian": "عصر بخیر. این میز زیر آفتاب برایتان مناسب است؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lucía",
+     "french": "Uf, hace mucho calor en Granada esta tarde.",
+     "persian": "اوف، امروز عصر در گرانادا هوا خیلی گرم است."
+    },
+    {
+     "id": "t3",
+     "speaker": "Diego",
+     "french": "Sí, y aquí hace mucho sol.",
+     "persian": "بله، اینجا هم آفتاب خیلی تند است."
+    },
+    {
+     "id": "t4",
+     "speaker": "Lucía",
+     "french": "¿Tiene otra mesa a la sombra, por favor?",
+     "persian": "ببخشید، میز دیگری در سایه دارید؟",
+     "image": "images/es/a1/es.a1.calor-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Diego",
+     "french": "Sí, en la terraza cubierta. Por aquí, por favor.",
+     "persian": "بله، در تراس سرپوشیده. از این طرف بفرمایید."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lucía",
+     "french": "¡Qué bien! Aquí se está mucho mejor.",
+     "persian": "چه خوب! اینجا خیلی بهتر است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Diego",
+     "french": "Yo le traigo agua fría, ¿vale?",
+     "persian": "برایتان آب خنک می‌آورم، باشه؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Lucía",
+     "french": "Sí, gracias. ¡Tengo mucha sed!",
+     "persian": "بله، ممنون. خیلی تشنه‌ام!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "esta mesa al sol",
+     "persian": "این میز زیر آفتاب"
+    },
+    {
+     "french": "hace mucho calor",
+     "persian": "هوا خیلی گرم است"
+    },
+    {
+     "french": "a la sombra",
+     "persian": "در سایه"
+    },
+    {
+     "french": "la terraza cubierta",
+     "persian": "تراس سرپوشیده"
+    },
+    {
+     "french": "tengo mucha sed",
+     "persian": "خیلی تشنه‌ام"
+    }
+   ],
+   "usageNoteFa": "در کافه یا رستوران، با «¿Le va bien…?» مؤدبانه می‌پرسند که چیزی برایتان مناسب است یا نه.",
+   "questions": [
+    {
+     "id": "es.a1.calor.q1",
+     "exercise": {
+      "id": "es.a1.calor.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص محل میز پیشنهادی"
+      },
+      "stimulus": "Diego: Buenas tardes. ¿Le va bien esta mesa al sol?\nLucía: Uf, hace mucho calor en Granada esta tarde.",
+      "prompt": {
+       "fr": "¿Dónde está la primera mesa?",
+       "fa": "میز اول کجاست؟"
+      },
+      "options": {
+       "a": "A la sombra",
+       "b": "En la terraza cubierta",
+       "c": "Al sol"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Diego: Buenas tardes. ¿Le va bien esta mesa al sol?\nLucía: Uf, hace mucho calor en Granada esta tarde.",
+      "feedback": {
+       "fa": "دیگو ابتدا میزی زیر آفتاب پیشنهاد می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "«Al sol» یعنی زیر آفتاب.",
+       "b": "دیگو اول میزی زیر آفتاب نشان می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.calor.q2",
+     "exercise": {
+      "id": "es.a1.calor.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک توصیف هوا"
+      },
+      "stimulus": "Lucía: Uf, hace mucho calor en Granada esta tarde.\nDiego: Sí, y aquí hace mucho sol.",
+      "prompt": {
+       "fr": "¿Qué dice Lucía del tiempo?",
+       "fa": "لوسیا دربارهٔ هوا چه می‌گوید؟"
+      },
+      "options": {
+       "a": "Hace mucho calor.",
+       "b": "Hace mucho frío.",
+       "c": "Hace mucho viento."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Lucía: Uf, hace mucho calor en Granada esta tarde.\nDiego: Sí, y aquí hace mucho sol.",
+      "feedback": {
+       "fa": "لوسیا می‌گوید هوا خیلی گرم است."
+      },
+      "distractorFeedback": {
+       "b": "«Calor» یعنی گرما.",
+       "c": "لوسیا از گرما حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.calor.q3",
+     "exercise": {
+      "id": "es.a1.calor.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک درخواست مشتری"
+      },
+      "stimulus": "Diego: Sí, y aquí hace mucho sol.\nLucía: ¿Tiene otra mesa a la sombra, por favor?",
+      "prompt": {
+       "fr": "¿Qué pide Lucía?",
+       "fa": "لوسیا چه می‌خواهد؟"
+      },
+      "options": {
+       "a": "Una mesa al sol",
+       "b": "Otra mesa a la sombra",
+       "c": "Una mesa grande"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Diego: Sí, y aquí hace mucho sol.\nLucía: ¿Tiene otra mesa a la sombra, por favor?",
+      "feedback": {
+       "fa": "لوسیا میز دیگری در سایه می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "میز اول زیر آفتاب است. لوسیا سایه می‌خواهد.",
+       "c": "«A la sombra» به محل میز اشاره دارد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.calor.q4",
+     "exercise": {
+      "id": "es.a1.calor.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک واکنش مشتری به جای تازه"
+      },
+      "stimulus": "Diego: Sí, en la terraza cubierta. Por aquí, por favor.\nLucía: ¡Qué bien! Aquí se está mucho mejor.",
+      "prompt": {
+       "fr": "¿Qué dice Lucía de la terraza?",
+       "fa": "لوسیا دربارهٔ تراس چه می‌گوید؟"
+      },
+      "options": {
+       "a": "Aquí hace más calor.",
+       "b": "Aquí hace mucho sol.",
+       "c": "Aquí se está mucho mejor."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Diego: Sí, en la terraza cubierta. Por aquí, por favor.\nLucía: ¡Qué bien! Aquí se está mucho mejor.",
+      "feedback": {
+       "fa": "لوسیا می‌گوید در تراس خیلی راحت‌تر است."
+      },
+      "distractorFeedback": {
+       "a": "لوسیا می‌گوید اینجا خیلی بهتر است.",
+       "b": "دیگو می‌گوید میز اول زیر آفتاب است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.calor.q5",
+     "exercise": {
+      "id": "es.a1.calor.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "صرف فعل آوردن برای اول‌شخص مفرد"
+      },
+      "stimulus": "Yo le ___ agua fría, ¿vale?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "traes",
+       "b": "traigo",
+       "c": "traen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Yo le",
+      "feedback": {
+       "fa": "دیگو برای گفتن اینکه خودش آب می‌آورد از «traigo» استفاده می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "«Traes» برای «تو» است.",
+       "c": "«Traen» برای سوم‌شخص جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.calor.q6",
+     "reorder": {
+      "id": "es.a1.calor.q6",
+      "sentence": "¡Tengo mucha sed!",
+      "tokens": [
+       "sed!",
+       "¡Tengo",
+       "mucha"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.calor.webp",
+   "grammarNoteIds": [
+    "presente-yo-irregular",
+    "muy-y-mucho"
+   ],
+   "unitId": "es.a1.u8",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، شکل اول‌شخص مفرد فعل‌های «traer» و «tener» به «-go» ختم می‌شود.",
+     "examplesFr": [
+      "Le traigo agua fría.",
+      "Tengo mucha sed."
+     ],
+     "noteId": "presente-yo-irregular"
+    },
+    {
+     "tipFa": "پیش از اسم، «mucho» از نظر جنس و شمار با اسم هماهنگ می‌شود. «calor» مذکر و «sed» مؤنث است.",
+     "examplesFr": [
+      "Hace mucho calor.",
+      "Tengo mucha sed."
+     ],
+     "noteId": "muy-y-mucho"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "food"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo decir que hace mucho calor.",
+     "Puedo pedir otra mesa a la sombra."
+    ],
+    "goals": [
+     "describe_hot_weather",
+     "request_a_table_in_the_shade"
+    ],
+    "reviewOf": [
+     "es.a1.cafe",
+     "es.a1.lluvia"
+    ],
+    "production": {
+     "promptFr": "En una cafetería, di que hace mucho calor y pide otra mesa a la sombra. Usa por favor.",
+     "promptFa": "در کافه بگویید هوا خیلی گرم است و مؤدبانه میز دیگری در سایه بخواهید.",
+     "sampleAnswer": "Hace mucho calor. ¿Tiene otra mesa a la sombra, por favor?",
+     "checklistFr": [
+      "Di que hace mucho calor.",
+      "Pide otra mesa a la sombra.",
+      "Usa por favor."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Qué le ofrece Diego a Lucía?",
+     "options": {
+      "a": "Un café",
+      "b": "Un zumo",
+      "c": "Agua fría"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Diego": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close black curls, stocky build, white shirt and green apron"
+    },
+    "Lucía": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark curls, slim build, mustard cardigan and jeans"
+    }
+   }
+  },
+  {
+   "id": "es.a1.invierno",
+   "targetLanguage": "es",
+   "titleFr": "¿Qué me pongo?",
+   "objectiveFr": "Elige ropa para el frío y di qué te pones.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Clara",
+     "french": "Rosa, hace frío. ¿Qué me pongo?",
+     "persian": "روسا، هوا سرد است. چی بپوشم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Rosa",
+     "french": "Sí, en León hace mucho frío en invierno.",
+     "persian": "آره، زمستان‌ها در لئون هوا خیلی سرد است."
+    },
+    {
+     "id": "t3",
+     "speaker": "Clara",
+     "french": "¿Me pongo solo la sudadera?",
+     "persian": "فقط سویشرت بپوشم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Rosa",
+     "french": "Hoy hace un viento muy frío. Ponte el abrigo.",
+     "persian": "امروز باد خیلی سردی می‌وزد. پالتویت را بپوش.",
+     "image": "images/es/a1/es.a1.invierno-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Clara",
+     "french": "Vale, me pongo el abrigo grueso.",
+     "persian": "باشه، پالتوی ضخیمم را می‌پوشم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Rosa",
+     "french": "¿Y la bufanda? La tienes ahí, en la silla.",
+     "persian": "شال گردنت چی؟ آنجاست، روی صندلی."
+    },
+    {
+     "id": "t7",
+     "speaker": "Clara",
+     "french": "¡Ah, sí! También me la pongo.",
+     "persian": "آهان، آره! آن را هم دور گردنم می‌اندازم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Rosa",
+     "french": "¡Ahora sí! Vamos al parque.",
+     "persian": "حالا شد! برویم پارک."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "¿Qué me pongo?",
+     "persian": "چی بپوشم؟"
+    },
+    {
+     "french": "la sudadera",
+     "persian": "سویشرت"
+    },
+    {
+     "french": "un viento muy frío",
+     "persian": "باد خیلی سرد"
+    },
+    {
+     "french": "el abrigo grueso",
+     "persian": "پالتوی ضخیم"
+    },
+    {
+     "french": "la bufanda",
+     "persian": "شال گردن"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا به سویشرت «sudadera» می‌گویند، چه کلاه داشته باشد چه نداشته باشد.",
+   "questions": [
+    {
+     "id": "es.a1.invierno.q1",
+     "exercise": {
+      "id": "es.a1.invierno.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص فصل"
+      },
+      "stimulus": "Clara: Rosa, hace frío. ¿Qué me pongo?\nRosa: Sí, en León hace mucho frío en invierno.",
+      "prompt": {
+       "fr": "¿En qué estación hace mucho frío en León?",
+       "fa": "در لئون هوا در کدام فصل خیلی سرد است؟"
+      },
+      "options": {
+       "a": "En verano",
+       "b": "En invierno",
+       "c": "En primavera"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Clara: Rosa, hace frío. ¿Qué me pongo?\nRosa: Sí, en León hace mucho frío en invierno.",
+      "feedback": {
+       "fa": "روسا می‌گوید زمستان‌ها در لئون هوا خیلی سرد است."
+      },
+      "distractorFeedback": {
+       "a": "«Invierno» یعنی زمستان.",
+       "c": "روسا از زمستان حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.invierno.q2",
+     "exercise": {
+      "id": "es.a1.invierno.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن علت پیشنهاد پالتو"
+      },
+      "stimulus": "Clara: ¿Me pongo solo la sudadera?\nRosa: Hoy hace un viento muy frío. Ponte el abrigo.",
+      "prompt": {
+       "fr": "¿Por qué necesita Clara el abrigo?",
+       "fa": "چرا کلارا به پالتو نیاز دارد؟"
+      },
+      "options": {
+       "a": "Porque llueve mucho.",
+       "b": "Porque hace mucho sol.",
+       "c": "Porque hace un viento muy frío."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Clara: ¿Me pongo solo la sudadera?\nRosa: Hoy hace un viento muy frío. Ponte el abrigo.",
+      "feedback": {
+       "fa": "روسا می‌گوید باد خیلی سردی می‌وزد."
+      },
+      "distractorFeedback": {
+       "a": "روسا از باد سرد حرف می‌زند.",
+       "b": "«Viento» یعنی باد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.invierno.q3",
+     "exercise": {
+      "id": "es.a1.invierno.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص لباس انتخابی"
+      },
+      "stimulus": "Rosa: Hoy hace un viento muy frío. Ponte el abrigo.\nClara: Vale, me pongo el abrigo grueso.",
+      "prompt": {
+       "fr": "¿Qué abrigo se pone Clara?",
+       "fa": "کلارا کدام پالتو را می‌پوشد؟"
+      },
+      "options": {
+       "a": "El abrigo grueso",
+       "b": "El abrigo fino",
+       "c": "El abrigo corto"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Rosa: Hoy hace un viento muy frío. Ponte el abrigo.\nClara: Vale, me pongo el abrigo grueso.",
+      "feedback": {
+       "fa": "کلارا پالتوی ضخیمش را می‌پوشد."
+      },
+      "distractorFeedback": {
+       "b": "«Grueso» یعنی ضخیم.",
+       "c": "کلارا از ضخامت پالتو حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.invierno.q4",
+     "exercise": {
+      "id": "es.a1.invierno.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن مقصد گردش"
+      },
+      "stimulus": "Rosa: ¿Y la bufanda? La tienes ahí, en la silla.\nClara: ¡Ah, sí! También me la pongo.\nRosa: ¡Ahora sí! Vamos al parque.",
+      "prompt": {
+       "fr": "¿Adónde van Clara y Rosa?",
+       "fa": "کلارا و روسا کجا می‌روند؟"
+      },
+      "options": {
+       "a": "A la plaza",
+       "b": "Al parque",
+       "c": "Al museo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Rosa: ¿Y la bufanda? La tienes ahí, en la silla.\nClara: ¡Ah, sí! También me la pongo.\nRosa: ¡Ahora sí! Vamos al parque.",
+      "feedback": {
+       "fa": "روسا می‌گوید به پارک می‌روند."
+      },
+      "distractorFeedback": {
+       "a": "«Vamos al parque» یعنی برویم پارک.",
+       "c": "مقصد آن‌ها پارک است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.invierno.q5",
+     "exercise": {
+      "id": "es.a1.invierno.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "صرف فعل «ponerse» در اول‌شخص مفرد"
+      },
+      "stimulus": "Vale, me ___ el abrigo grueso.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "pones",
+       "b": "pone",
+       "c": "pongo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Vale, me",
+      "feedback": {
+       "fa": "کلارا دربارهٔ خودش می‌گوید «me pongo»."
+      },
+      "distractorFeedback": {
+       "a": "برای «تو» می‌گوییم «te pones». اینجا «me» با «pongo» می‌آید.",
+       "b": "برای «او» می‌گوییم «se pone». اینجا «me» با «pongo» می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.invierno.q6",
+     "reorder": {
+      "id": "es.a1.invierno.q6",
+      "sentence": "¿Qué me pongo?",
+      "tokens": [
+       "me",
+       "pongo?",
+       "¿Qué"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.invierno.webp",
+   "grammarNoteIds": [
+    "verbos-reflexivos",
+    "presente-yo-irregular"
+   ],
+   "unitId": "es.a1.u8",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه خودتان چه لباسی می‌پوشید، از «ponerse» استفاده کنید. در زمان حال، ضمیر «me» یا «te» پیش از فعل می‌آید.",
+     "examplesFr": [
+      "Me pongo el abrigo.",
+      "¿Te pones la bufanda?"
+     ],
+     "noteId": "verbos-reflexivos"
+    },
+    {
+     "tipFa": "شکل اول‌شخص مفرد فعل «poner» در زمان حال «pongo» است. با «me» می‌توانید بگویید چه می‌پوشید.",
+     "examplesFr": [
+      "¿Qué me pongo?",
+      "Me pongo la sudadera."
+     ],
+     "noteId": "presente-yo-irregular"
+    }
+   ],
+   "resourceTags": [
+    "weather",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo elegir ropa para el frío.",
+     "Puedo decir qué me pongo."
+    ],
+    "goals": [
+     "choose_winter_clothes",
+     "say_what_you_put_on"
+    ],
+    "reviewOf": [
+     "es.a1.talla",
+     "es.a1.calor"
+    ],
+    "production": {
+     "promptFr": "Hace frío y vas a salir. Di cómo está el tiempo y qué dos prendas te pones.",
+     "promptFa": "هوا سرد است و می‌خواهید بیرون بروید. بگویید هوا چطور است و کدام دو لباس را می‌پوشید.",
+     "sampleAnswer": "Hace mucho frío. Me pongo el abrigo y la bufanda.",
+     "checklistFr": [
+      "Describe el tiempo.",
+      "Usa me pongo.",
+      "Nombra dos prendas."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "¿Dónde está la bufanda?",
+     "options": {
+      "a": "En la silla",
+      "b": "En la cama",
+      "c": "En la mesa"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Clara": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Long straight black hair, tall and slender, purple hoodie and jeans"
+    },
+    "Rosa": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Short white curls, petite build, lilac cardigan and floral dress"
+    }
+   }
+  }
+ ]
+}

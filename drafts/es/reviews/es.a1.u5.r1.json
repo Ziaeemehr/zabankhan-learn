@@ -1,0 +1,125 @@
+{
+ "unit": "es.a1.u5",
+ "round": 1,
+ "findings": [
+  {
+   "id": "es.a1.u5.review.application",
+   "severity": "major",
+   "problem": "The prompt asks only what the kitchen has, so both small-balcony answers fit that part. The sofa also gives away a distractor.",
+   "fix": "Ask about size and fit explicitly and keep the rack in all three options.",
+   "open": false
+  },
+  {
+   "id": "es.a1.piso",
+   "severity": "minor",
+   "problem": "The Persian word for a clothes hanger can mislead learners about the drying rack.",
+   "fix": "Use بند رخت in the dialogue, vocabulary, questions and feedback throughout the unit.",
+   "open": false
+  },
+  {
+   "id": "es.a1.piso.q2",
+   "severity": "minor",
+   "problem": "Feedback adds a gesture and switches the Persian term for the living room.",
+   "fix": "Use the spoken location and keep نشیمن throughout.",
+   "open": false
+  },
+  {
+   "id": "es.a1.piso",
+   "severity": "minor",
+   "problem": "The Persian article tip uses an awkward construction for identifying a shared referent.",
+   "fix": "Use منظور کدام بالکن است to explain the definite article.",
+   "open": false
+  },
+  {
+   "id": "es.a1.piso",
+   "severity": "minor",
+   "problem": "The checklist requires a room count that the production prompt omits.",
+   "fix": "Ask for the room count in both languages and clarify the furniture request in Persian.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves",
+   "severity": "major",
+   "problem": "Las llaves, la mochila and el casco appear only with possessives in the dialogue, so the article forms are missing from the spoken text.",
+   "fix": "Use la mochila in t2 and las llaves in t4. Update translations, quotations and gap feedback. Replace el casco with el sofá from t8.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.t7",
+   "severity": "minor",
+   "problem": "The Persian line points to a spot here while Sergio recognizes the keys over there.",
+   "fix": "Use آنجاست for the location Nuria points out.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.q1",
+   "severity": "minor",
+   "problem": "The Persian phrasing for asking about the keys is awkward.",
+   "fix": "Say directly that Sergio asks where his keys are.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.q2",
+   "severity": "minor",
+   "problem": "The Persian feedback uses an awkward expression for mentioning the wallet.",
+   "fix": "State what Sergio rules out and what he finds.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.q3",
+   "severity": "minor",
+   "problem": "The Persian explanation leaves the subject of the guess unclear.",
+   "fix": "Name the keys and distinguish the question from Nuria’s answer.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.q4",
+   "severity": "major",
+   "problem": "The question assumes that Sergio has to pick something up. Nuria only states its location.",
+   "fix": "Ask what is on the sofa and align the Persian objective.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves.q5",
+   "severity": "major",
+   "problem": "The feedback for estoy points to the learner rather than identifying the first-person speaker.",
+   "fix": "Explain the first person with an example and move the correct option to a.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves",
+   "severity": "minor",
+   "problem": "The can-do repeats the location question instead of covering finding belongings. Pregunta por tus llaves also allows a general inquiry.",
+   "fix": "Include finding the items and specify a location question in the prompt and checklist.",
+   "open": false
+  },
+  {
+   "id": "es.a1.patio",
+   "severity": "minor",
+   "problem": "The usage note makes the layout sound like a local definition of patio.",
+   "fix": "Describe the arrangement as a feature of traditional Córdoba homes.",
+   "open": false
+  },
+  {
+   "id": "es.a1.patio.q5",
+   "severity": "minor",
+   "problem": "The Persian objective describes agreement with windows instead of grammatical agreement.",
+   "fix": "Name gender and number agreement with the noun.",
+   "open": false
+  },
+  {
+   "id": "es.a1.patio",
+   "severity": "minor",
+   "problem": "The production prompt supplies a quiet courtyard without explicitly asking for its usual condition.",
+   "fix": "Ask for the usual and current conditions and make the time contrast explicit in the sample and checklist.",
+   "open": false
+  },
+  {
+   "id": "es.a1.patio",
+   "severity": "minor",
+   "problem": "Ocupado can also mean reserved, which is compatible with an empty room.",
+   "fix": "Ask for Lola’s statement and use complete sentences as options.",
+   "open": false
+  }
+ ]
+}

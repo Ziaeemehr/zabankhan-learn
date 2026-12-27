@@ -1,0 +1,34 @@
+{
+ "unit": "es.a1.u5",
+ "round": 2,
+ "findings": [
+  {
+   "id": "es.a1.piso.q4",
+   "severity": "minor",
+   "problem": "The feedback for the sofa distractor says Elena asks for the balcony, which does not explain why the sofa is wrong.",
+   "fix": "Say that nobody puts the rack next to the sofa and that Elena chooses the balcony.",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves",
+   "severity": "major",
+   "problem": "The checklist reads 'Sitúa las llaves con al lado de.' which is not valid Spanish.",
+   "fix": "Quote the phrase: 'Sitúa las llaves con «al lado de».'",
+   "open": false
+  },
+  {
+   "id": "es.a1.llaves",
+   "severity": "minor",
+   "problem": "The Persian headword for 'al lado de' carries an ezafe mark that makes no sense as a standalone word.",
+   "fix": "Use کنار.",
+   "open": false
+  },
+  {
+   "id": "es.a1.patio.t3",
+   "severity": "minor",
+   "problem": "The Persian for '¿Y toda esa gente?' adds a meaning (what are they doing) that the Spanish does not say.",
+   "fix": "Translate it as 'وای! و این همه آدم؟'.",
+   "open": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "unit": "es.a1.u7",
+ "round": 1,
+ "findings": [
+  {
+   "id": "es.a1.dentista",
+   "severity": "minor",
+   "problem": "The objective uses an awkward preposition for an appointment with a dentist.",
+   "fix": "Use con el dentista.",
+   "open": false
+  },
+  {
+   "id": "es.a1.dentista",
+   "severity": "minor",
+   "problem": "The Persian tip gives el as a general rule for the date of an appointment.",
+   "fix": "Specify that el precedes the weekday in these examples.",
+   "open": false
+  },
+  {
+   "id": "es.a1.dentista.q1",
+   "severity": "minor",
+   "problem": "The Persian feedback uses an awkward expression for asking about Thursday.",
+   "fix": "Say that Elena wants an appointment for Thursday.",
+   "open": false
+  },
+  {
+   "id": "es.a1.peluqueria.q1",
+   "severity": "minor",
+   "problem": "The feedback mentions a Saturday haircut before the excerpt establishes it.",
+   "fix": "Refer to what Beatriz says she is doing now.",
+   "open": false
+  },
+  {
+   "id": "es.a1.peluqueria.q3",
+   "severity": "major",
+   "problem": "The excerpt omits the day and the feedback treats a proposed appointment as confirmed.",
+   "fix": "Include the Saturday opening time and explain the nine o’clock offer.",
+   "open": false
+  },
+  {
+   "id": "es.a1.peluqueria.t7",
+   "severity": "major",
+   "problem": "Nuria claims the whole morning is free despite the nine o’clock haircut.",
+   "fix": "Use the rest of the morning in both languages and update the quotation in q4.",
+   "open": false
+  },
+  {
+   "id": "es.a1.peluqueria.q4",
+   "severity": "minor",
+   "problem": "The Persian prompt does not clearly ask about order and the feedback leaves the subject ambiguous.",
+   "fix": "Ask for the position in the schedule and identify Nuria as the first customer.",
+   "open": false
+  },
+  {
+   "id": "es.a1.peluqueria",
+   "severity": "minor",
+   "problem": "The Persian production prompt omits the object of opening and closing and uses an awkward expression for the first slot.",
+   "fix": "Name the salon and use اولین نوبت.",
+   "open": false
+  },
+  {
+   "id": "es.a1.ensayo",
+   "severity": "major",
+   "problem": "The study goal stops at proposing a time.",
+   "fix": "State that the learner can agree on a meeting time, as in the curriculum.",
+   "open": false
+  },
+  {
+   "id": "es.a1.ensayo",
+   "severity": "minor",
+   "problem": "The Persian tips leave the infinitive ending implicit and describe half past in an awkward way.",
+   "fix": "Explain how to replace the infinitive ending and where to put y media.",
+   "open": false
+  },
+  {
+   "id": "es.a1.ensayo.q1",
+   "severity": "minor",
+   "problem": "The Persian feedback can suggest a music lesson instead of a room.",
+   "fix": "Refer to the music room.",
+   "open": false
+  },
+  {
+   "id": "es.a1.ensayo.q4",
+   "severity": "major",
+   "problem": "The Spanish question can ask when the booking is made. The excerpt also omits Hugo’s class end time used in the feedback.",
+   "fix": "Ask for the reserved time with para and include Hugo’s class end time in the excerpt.",
+   "open": false
+  }
+ ]
+}

@@ -1,0 +1,1135 @@
+{
+ "unit": {
+  "id": "de.a1.u7",
+  "level": "A1",
+  "titleFr": "Termine und Uhrzeiten",
+  "titleFa": "قرارها و ساعت‌ها",
+  "order": 7,
+  "cover": "time",
+  "file": "a1/de.a1.u7.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u7.review.application",
+    "exercise": {
+     "id": "de.a1.u7.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تبدیل ساعت گفتاری به ساعت عددی"
+     },
+     "stimulus": "Eva: Da arbeite ich. Geht es auch am Nachmittag?\nJulia: Ja, am Dienstag, dem 12. Mai, um halb drei.\nEva: Dienstag, der 12. Mai, um halb drei. Richtig?",
+     "prompt": {
+      "fr": "Welche Uhrzeit wiederholt Eva?",
+      "fa": "اوا چه ساعتی را تکرار می‌کند؟"
+     },
+     "options": {
+      "a": "15:30 Uhr",
+      "b": "14:30 Uhr",
+      "c": "14:00 Uhr"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Dienstag, der 12. Mai, um halb drei. Richtig?",
+     "feedback": {
+      "fa": "اوا برای بعدازظهر وقت گرفته است. halb drei یعنی ساعت ۱۴:۳۰."
+     },
+     "distractorFeedback": {
+      "a": "ساعت ۱۵:۳۰ می‌شود halb vier.",
+      "c": "ساعت ۱۴:۰۰ می‌شود zwei Uhr. اوا می‌گوید halb drei، یعنی نیم ساعت بعد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u7.assessment.application",
+    "exercise": {
+     "id": "de.a1.u7.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص زمان مراجعه در بازهٔ کاری"
+     },
+     "stimulus": "Omid: Von wann bis wann haben Sie dann geöffnet?\nHanna: Am Donnerstag haben wir von sieben Uhr dreißig bis sechzehn Uhr geöffnet.\nOmid: Prima, dann komme ich am Donnerstag um fünfzehn Uhr.",
+     "prompt": {
+      "fr": "Wann kommt Omid zum Bürgeramt?",
+      "fa": "امید چه ساعتی به اداره می‌آید؟"
+     },
+     "options": {
+      "a": "Um 15 Uhr",
+      "b": "Um 16 Uhr",
+      "c": "Um 7:30 Uhr"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Prima, dann komme ich am Donnerstag um fünfzehn Uhr.",
+     "feedback": {
+      "fa": "امید می‌گوید ساعت سه بعدازظهر می‌آید."
+     },
+     "distractorFeedback": {
+      "b": "ساعت چهار بعدازظهر اداره بسته می‌شود.",
+      "c": "ساعت هفت و نیم صبح اداره باز می‌شود."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.termin",
+   "targetLanguage": "de",
+   "titleFr": "Am Dienstag um halb drei",
+   "objectiveFr": "Vereinbare einen Termin und bestätige das Datum und die Uhrzeit.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Eva",
+     "french": "Guten Tag, hier ist Eva Klein. Ich brauche einen Termin.",
+     "persian": "سلام، اوا کلاین هستم. می‌خواهم وقت بگیرم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Julia",
+     "french": "Guten Tag, Frau Klein. Passt Ihnen Montag um zehn?",
+     "persian": "سلام، خانم کلاین. دوشنبه ساعت ده برایتان مناسب است؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Eva",
+     "french": "Da arbeite ich. Geht es auch am Nachmittag?",
+     "persian": "آن موقع سر کارم. بعدازظهر هم می‌شود؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Julia",
+     "french": "Ja, am Dienstag, dem 12. Mai, um halb drei.",
+     "persian": "بله، سه‌شنبه دوازدهم ماه مه، ساعت دو و نیم.",
+     "image": "images/de/a1/de.a1.termin-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Eva",
+     "french": "Dienstag, der 12. Mai, um halb drei. Richtig?",
+     "persian": "سه‌شنبه دوازدهم ماه مه، ساعت دو و نیم. درست است؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Julia",
+     "french": "Genau. Wie ist Ihre Telefonnummer?",
+     "persian": "بله، درست است. شماره تلفنتان چیست؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Eva",
+     "french": "Das ist die 0421 123456.",
+     "persian": "شماره‌ام ۰۴۲۱ ۱۲۳۴۵۶ است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Julia",
+     "french": "Danke. Dann bis Dienstag, Frau Klein!",
+     "persian": "ممنون. پس تا سه‌شنبه، خانم کلاین!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Termin",
+     "persian": "وقت ملاقات"
+    },
+    {
+     "french": "Passt Ihnen Montag um zehn?",
+     "persian": "دوشنبه ساعت ده برایتان مناسب است؟"
+    },
+    {
+     "french": "am Nachmittag",
+     "persian": "بعدازظهر"
+    },
+    {
+     "french": "um halb drei",
+     "persian": "ساعت دو و نیم"
+    },
+    {
+     "french": "die Telefonnummer",
+     "persian": "شماره تلفن"
+    }
+   ],
+   "usageNoteFa": "برای وقت گرفتن از مطب، می‌توانید بعد از معرفی خودتان بگویید Ich brauche einen Termin. برای اطمینان، روز و ساعت را تکرار کنید.",
+   "questions": [
+    {
+     "id": "de.a1.termin.q1",
+     "exercise": {
+      "id": "de.a1.termin.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص هدف تماس"
+      },
+      "stimulus": "Eva: Guten Tag, hier ist Eva Klein. Ich brauche einen Termin.",
+      "prompt": {
+       "fr": "Warum ruft Eva an?",
+       "fa": "اوا برای چه زنگ می‌زند؟"
+      },
+      "options": {
+       "a": "Sie braucht ein Rezept.",
+       "b": "Sie sagt einen Termin ab.",
+       "c": "Sie braucht einen Termin."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Guten Tag, hier ist Eva Klein. Ich brauche einen Termin.",
+      "feedback": {
+       "fa": "اوا می‌گوید می‌خواهد وقت بگیرد."
+      },
+      "distractorFeedback": {
+       "a": "اوا از نسخه حرفی نمی‌زند.",
+       "b": "اوا می‌خواهد وقت بگیرد و قراری را لغو نمی‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.termin.q2",
+     "exercise": {
+      "id": "de.a1.termin.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص دلیل رد وقت پیشنهادی"
+      },
+      "stimulus": "Julia: Guten Tag, Frau Klein. Passt Ihnen Montag um zehn?\nEva: Da arbeite ich. Geht es auch am Nachmittag?",
+      "prompt": {
+       "fr": "Warum passt Montag um zehn für Eva nicht?",
+       "fa": "چرا دوشنبه ساعت ده برای اوا مناسب نیست؟"
+      },
+      "options": {
+       "a": "Sie arbeitet.",
+       "b": "Sie ist beim Arzt.",
+       "c": "Sie hat einen Deutschkurs."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Da arbeite ich. Geht es auch am Nachmittag?",
+      "feedback": {
+       "fa": "اوا می‌گوید آن موقع سر کار است."
+      },
+      "distractorFeedback": {
+       "b": "اوا می‌گوید آن ساعت کار می‌کند.",
+       "c": "اوا از کلاس آلمانی حرفی نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.termin.q3",
+     "exercise": {
+      "id": "de.a1.termin.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "کاربرد حرف اضافه برای ساعت"
+      },
+      "stimulus": "Guten Tag, Frau Klein. Passt Ihnen Montag ___ zehn?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "am",
+       "b": "um",
+       "c": "im"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Montag ___ zehn",
+      "feedback": {
+       "fa": "برای گفتن ساعت قرار می‌گوییم um zehn."
+      },
+      "distractorFeedback": {
+       "a": "برای روز هفته می‌گوییم am Montag.",
+       "c": "برای ماه می‌توان گفت im Mai. برای ساعت از um استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "zeitpraepositionen"
+    },
+    {
+     "id": "de.a1.termin.q4",
+     "exercise": {
+      "id": "de.a1.termin.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "خواندن تاریخ قرار"
+      },
+      "stimulus": "Julia: Ja, am Dienstag, dem 12. Mai, um halb drei.",
+      "prompt": {
+       "fr": "An welchem Tag im Mai ist der Termin?",
+       "fa": "قرار برای چندم ماه مه است؟"
+      },
+      "options": {
+       "a": "Am 10. Mai",
+       "b": "Am 20. Mai",
+       "c": "Am 12. Mai"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ja, am Dienstag, dem 12. Mai, um halb drei.",
+      "feedback": {
+       "fa": "یولیا دوازدهم ماه مه را پیشنهاد می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "یولیا می‌گوید دوازدهم ماه مه، نه دهم.",
+       "b": "یولیا می‌گوید دوازدهم ماه مه."
+      }
+     }
+    },
+    {
+     "id": "de.a1.termin.q5",
+     "exercise": {
+      "id": "de.a1.termin.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص اطلاعات درخواستی مطب"
+      },
+      "stimulus": "Eva: Dienstag, der 12. Mai, um halb drei. Richtig?\nJulia: Genau. Wie ist Ihre Telefonnummer?",
+      "prompt": {
+       "fr": "Was möchte Julia von Eva wissen?",
+       "fa": "یولیا چه اطلاعاتی از اوا می‌خواهد؟"
+      },
+      "options": {
+       "a": "Die Telefonnummer",
+       "b": "Die Adresse",
+       "c": "Den Nachnamen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Genau. Wie ist Ihre Telefonnummer?",
+      "feedback": {
+       "fa": "یولیا شماره تلفن اوا را می‌پرسد."
+      },
+      "distractorFeedback": {
+       "b": "یولیا نشانی اوا را نمی‌پرسد.",
+       "c": "یولیا شماره تلفن اوا را می‌پرسد، نه نام خانوادگی‌اش را."
+      }
+     }
+    },
+    {
+     "id": "de.a1.termin.q6",
+     "reorder": {
+      "id": "de.a1.termin.q6",
+      "sentence": "Ich brauche einen Termin.",
+      "tokens": [
+       "Termin.",
+       "brauche",
+       "Ich",
+       "einen"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.termin.webp",
+   "grammarNoteIds": [
+    "uhrzeit-datum",
+    "zeitpraepositionen"
+   ],
+   "unitId": "de.a1.u7",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در آلمانی برای گفتن ساعت‌هایی مثل دو و نیم، از halb و عدد ساعت بعد استفاده می‌کنید. برای مثال، halb drei یعنی دو و نیم. در تاریخ، نقطه بعد از عدد نشان می‌دهد که عدد ترتیبی است.",
+     "examplesFr": [
+      "Es ist halb drei.",
+      "Heute ist der 12. Mai."
+     ],
+     "noteId": "uhrzeit-datum"
+    },
+    {
+     "tipFa": "برای روزهای هفته و بخش‌هایی از روز مثل بعدازظهر از am و برای گفتن ساعت از um استفاده می‌کنید.",
+     "examplesFr": [
+      "Am Dienstag habe ich Zeit.",
+      "Der Termin ist um halb drei."
+     ],
+     "noteId": "zeitpraepositionen"
+    }
+   ],
+   "resourceTags": [
+    "health",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann einen Termin vereinbaren.",
+     "Ich kann das Datum und die Uhrzeit bestätigen."
+    ],
+    "goals": [
+     "arrange_an_appointment",
+     "confirm_date_and_time"
+    ],
+    "reviewOf": [
+     "de.a1.morning",
+     "de.a1.hausnummer"
+    ],
+    "production": {
+     "promptFr": "Rufen Sie in einer Praxis an. Bitten Sie um einen Termin am Nachmittag. Bestätigen Sie den 12. Mai um halb drei.",
+     "promptFa": "فرض کنید به مطب زنگ می‌زنید. برای بعدازظهر وقت بخواهید و تاریخ و ساعت قرار را تأیید کنید. قرار دوازدهم ماه مه، ساعت دو و نیم است.",
+     "sampleAnswer": "Guten Tag, ich brauche einen Termin am Nachmittag. Also am 12. Mai um halb drei, richtig?",
+     "checklistFr": [
+      "Bitten Sie um einen Termin.",
+      "Nennen Sie die gewünschte Tageszeit.",
+      "Bestätigen Sie Datum und Uhrzeit."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Wann ist der Termin?",
+     "options": {
+      "a": "Am Montag um zehn",
+      "b": "Am Dienstag um halb drei",
+      "c": "Am Dienstag um halb vier"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Eva": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short black pixie cut, slim, mustard raincoat and round glasses"
+    },
+    "Julia": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short blond curls, medium build, pale blue tunic and white trousers"
+    }
+   }
+  },
+  {
+   "id": "de.a1.sprechzeit",
+   "targetLanguage": "de",
+   "titleFr": "Von wann bis wann?",
+   "objectiveFr": "Frag nach den Öffnungszeiten und wähle eine Zeit für deinen Besuch.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Omid",
+     "french": "Guten Tag! Ich möchte meinen Personalausweis abholen.",
+     "persian": "سلام! می‌خواهم کارت شناسایی‌ام را تحویل بگیرم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Hanna",
+     "french": "Guten Tag! Haben Sie die Nachricht schon bekommen?",
+     "persian": "سلام! پیام را دریافت کرده‌اید؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Omid",
+     "french": "Ja, gestern. Ich kann aber erst nach der Arbeit kommen.",
+     "persian": "بله، دیروز. ولی فقط بعد از کار می‌توانم بیایم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Hanna",
+     "french": "Dann kommen Sie doch am Donnerstag!",
+     "persian": "پس پنجشنبه بیایید!"
+    },
+    {
+     "id": "t5",
+     "speaker": "Omid",
+     "french": "Von wann bis wann haben Sie dann geöffnet?",
+     "persian": "آن روز از چه ساعتی تا چه ساعتی باز هستید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Hanna",
+     "french": "Am Donnerstag haben wir von sieben Uhr dreißig bis sechzehn Uhr geöffnet.",
+     "persian": "پنجشنبه از ساعت هفت و نیم صبح تا چهار بعدازظهر باز هستیم.",
+     "image": "images/de/a1/de.a1.sprechzeit-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Omid",
+     "french": "Prima, dann komme ich am Donnerstag um fünfzehn Uhr.",
+     "persian": "عالی است، پس پنجشنبه ساعت سه بعدازظهر می‌آیم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Hanna",
+     "french": "Gut, bringen Sie bitte die Nachricht mit.",
+     "persian": "بسیار خوب، لطفاً پیام را هم همراهتان بیاورید."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Personalausweis",
+     "persian": "کارت شناسایی"
+    },
+    {
+     "french": "abholen",
+     "persian": "تحویل گرفتن"
+    },
+    {
+     "french": "nach der Arbeit",
+     "persian": "بعد از کار"
+    },
+    {
+     "french": "Von wann bis wann?",
+     "persian": "از چه ساعتی تا چه ساعتی؟"
+    },
+    {
+     "french": "die Nachricht",
+     "persian": "پیام"
+    }
+   ],
+   "usageNoteFa": "در اداره می‌توانید با Von wann bis wann haben Sie geöffnet? ساعت شروع و پایان کار را بپرسید. در این پرسش، Sie خطاب رسمی است.",
+   "questions": [
+    {
+     "id": "de.a1.sprechzeit.q1",
+     "exercise": {
+      "id": "de.a1.sprechzeit.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مدرک مورد نظر"
+      },
+      "stimulus": "Omid: Guten Tag! Ich möchte meinen Personalausweis abholen.",
+      "prompt": {
+       "fr": "Was möchte Omid abholen?",
+       "fa": "امید می‌خواهد چه چیزی را تحویل بگیرد؟"
+      },
+      "options": {
+       "a": "Seinen Führerschein",
+       "b": "Seinen Personalausweis",
+       "c": "Seinen Pass"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Ich möchte meinen Personalausweis abholen.",
+      "feedback": {
+       "fa": "امید می‌گوید برای گرفتن کارت شناسایی‌اش آمده است."
+      },
+      "distractorFeedback": {
+       "a": "امید از گواهینامه حرفی نمی‌زند.",
+       "c": "امید می‌گوید Personalausweis، یعنی کارت شناسایی."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sprechzeit.q2",
+     "exercise": {
+      "id": "de.a1.sprechzeit.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص زمان دریافت پیام"
+      },
+      "stimulus": "Hanna: Guten Tag! Haben Sie die Nachricht schon bekommen?\nOmid: Ja, gestern. Ich kann aber erst nach der Arbeit kommen.",
+      "prompt": {
+       "fr": "Wann hat Omid die Nachricht bekommen?",
+       "fa": "امید چه زمانی پیام را دریافت کرده است؟"
+      },
+      "options": {
+       "a": "Gestern",
+       "b": "Heute",
+       "c": "Morgen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ja, gestern. Ich kann aber erst nach der Arbeit kommen.",
+      "feedback": {
+       "fa": "امید با gestern می‌گوید پیام را دیروز گرفته است."
+      },
+      "distractorFeedback": {
+       "b": "امید می‌گوید دیروز.",
+       "c": "امید از دیروز حرف می‌زند. Morgen یعنی فردا."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sprechzeit.q3",
+     "exercise": {
+      "id": "de.a1.sprechzeit.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص روز پیشنهادی"
+      },
+      "stimulus": "Omid: Ja, gestern. Ich kann aber erst nach der Arbeit kommen.\nHanna: Dann kommen Sie doch am Donnerstag!",
+      "prompt": {
+       "fr": "Welchen Tag schlägt Hanna vor?",
+       "fa": "هانا چه روزی را پیشنهاد می‌کند؟"
+      },
+      "options": {
+       "a": "Dienstag",
+       "b": "Freitag",
+       "c": "Donnerstag"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Dann kommen Sie doch am Donnerstag!",
+      "feedback": {
+       "fa": "هانا پیشنهاد می‌کند امید پنجشنبه بیاید."
+      },
+      "distractorFeedback": {
+       "a": "هانا می‌گوید Donnerstag، یعنی پنجشنبه.",
+       "b": "هانا پنجشنبه را پیشنهاد می‌کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sprechzeit.q4",
+     "exercise": {
+      "id": "de.a1.sprechzeit.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "بیان آغاز و پایان ساعت کاری"
+      },
+      "stimulus": "Am Donnerstag haben wir von sieben Uhr dreißig ___ sechzehn Uhr geöffnet.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "am",
+       "b": "bis",
+       "c": "um"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "von sieben Uhr dreißig ___ sechzehn Uhr",
+      "feedback": {
+       "fa": "برای گفتن ساعت پایان بازه از bis استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "برای روز هفته می‌گوییم am Donnerstag.",
+       "c": "با um یک ساعت مشخص را بیان می‌کنیم. اینجا پایان بازه را می‌گوییم."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "zeitpraepositionen"
+    },
+    {
+     "id": "de.a1.sprechzeit.q5",
+     "exercise": {
+      "id": "de.a1.sprechzeit.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص چیزی که باید همراه داشت"
+      },
+      "stimulus": "Omid: Prima, dann komme ich am Donnerstag um fünfzehn Uhr.\nHanna: Gut, bringen Sie bitte die Nachricht mit.",
+      "prompt": {
+       "fr": "Was soll Omid mitbringen?",
+       "fa": "امید باید چه چیزی همراهش بیاورد؟"
+      },
+      "options": {
+       "a": "Ein Foto",
+       "b": "Seine Geburtsurkunde",
+       "c": "Die Nachricht"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Gut, bringen Sie bitte die Nachricht mit.",
+      "feedback": {
+       "fa": "هانا از امید می‌خواهد پیام را همراهش بیاورد."
+      },
+      "distractorFeedback": {
+       "a": "هانا درخواست عکس نمی‌کند.",
+       "b": "هانا از گواهی تولد حرفی نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sprechzeit.q6",
+     "reorder": {
+      "id": "de.a1.sprechzeit.q6",
+      "sentence": "Ich möchte meinen Personalausweis abholen.",
+      "tokens": [
+       "Personalausweis",
+       "abholen.",
+       "meinen",
+       "Ich",
+       "möchte"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.sprechzeit.webp",
+   "grammarNoteIds": [
+    "zeitpraepositionen",
+    "w-fragen"
+   ],
+   "unitId": "de.a1.u7",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای بیان بازهٔ زمانی، قبل از ساعت شروع von و قبل از ساعت پایان bis می‌آورید.",
+     "examplesFr": [
+      "Von sieben Uhr dreißig bis sechzehn Uhr.",
+      "Wir haben von neun bis siebzehn Uhr geöffnet."
+     ],
+     "noteId": "zeitpraepositionen"
+    },
+    {
+     "tipFa": "با wann زمان را می‌پرسید. برای پرسیدن ساعت شروع و پایان، عبارت Von wann bis wann را پیش از فعل می‌آورید.",
+     "examplesFr": [
+      "Wann öffnen Sie?",
+      "Von wann bis wann haben Sie geöffnet?"
+     ],
+     "noteId": "w-fragen"
+    }
+   ],
+   "resourceTags": [
+    "time",
+    "work"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann nach den Öffnungszeiten fragen.",
+     "Ich kann sagen, wann ich zum Bürgeramt komme."
+    ],
+    "goals": [
+     "ask_about_opening_hours",
+     "choose_a_visiting_time"
+    ],
+    "reviewOf": [
+     "de.a1.buchstabieren",
+     "de.a1.termin"
+    ],
+    "production": {
+     "promptFr": "Fragen Sie nach den Öffnungszeiten am Donnerstag. Sagen Sie, dass Sie nach der Arbeit um fünfzehn Uhr kommen.",
+     "promptFa": "ساعت شروع و پایان کار اداره را در روز پنجشنبه بپرسید. بگویید بعد از کار، ساعت سه بعدازظهر می‌آیید.",
+     "sampleAnswer": "Von wann bis wann haben Sie am Donnerstag geöffnet? Ich komme nach der Arbeit um fünfzehn Uhr.",
+     "checklistFr": [
+      "Fragen Sie, wann das Amt öffnet und schließt.",
+      "Nennen Sie den Donnerstag.",
+      "Sagen Sie, wann Sie kommen."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Bis wann ist das Bürgeramt am Donnerstag geöffnet?",
+     "options": {
+      "a": "Bis 18 Uhr",
+      "b": "Bis 17 Uhr",
+      "c": "Bis 16 Uhr"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Omid": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy black hair, sturdy build, olive overshirt and dark jeans"
+    },
+    "Hanna": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Dark brown bob, curvy, burgundy sweater and grey skirt"
+    }
+   }
+  },
+  {
+   "id": "de.a1.absage",
+   "targetLanguage": "de",
+   "titleFr": "Ich kann heute nicht",
+   "objectiveFr": "Sag ein Treffen ab, nenne einen Grund und schlage eine andere Zeit vor.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Anna",
+     "french": "Hallo Jonas, ich bin noch bei der Arbeit.",
+     "persian": "سلام یوناس، هنوز سر کارم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Jonas",
+     "french": "Oh, wir wollen doch gleich in Bonn zusammen lernen!",
+     "persian": "وای، مگر قرار نیست چند دقیقهٔ دیگر در بن با هم درس بخوانیم؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Anna",
+     "french": "Ich weiß, aber ich muss heute länger arbeiten.",
+     "persian": "می‌دانم، ولی امروز باید بیشتر از معمول سر کار بمانم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Jonas",
+     "french": "Also kannst du heute nicht kommen?",
+     "persian": "پس امروز نمی‌توانی بیایی؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Anna",
+     "french": "Nein, leider nicht. Hast du am Samstagvormittag Zeit?",
+     "persian": "نه، متأسفانه نمی‌توانم. شنبه صبح وقت داری؟",
+     "image": "images/de/a1/de.a1.absage-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Jonas",
+     "french": "Ja, gern! Wie wäre es um zehn?",
+     "persian": "بله، با کمال میل! ساعت ده چطور است؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Anna",
+     "french": "Super, dann bis Samstag um zehn in der Bibliothek!",
+     "persian": "عالی است، پس شنبه ساعت ده در کتابخانه می‌بینمت!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Jonas",
+     "french": "Bis Samstag! Ich bringe das Grammatikbuch mit.",
+     "persian": "تا شنبه! کتاب دستور زبان را با خودم می‌آورم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "bei der Arbeit",
+     "persian": "سر کار"
+    },
+    {
+     "french": "zusammen lernen",
+     "persian": "با هم درس خواندن"
+    },
+    {
+     "french": "länger arbeiten",
+     "persian": "مدت بیشتری کار کردن"
+    },
+    {
+     "french": "am Samstagvormittag",
+     "persian": "شنبه صبح"
+    },
+    {
+     "french": "die Bibliothek",
+     "persian": "کتابخانه"
+    }
+   ],
+   "usageNoteFa": "وقتی نمی‌توانید سر قرار بروید، با leider به طرف مقابل می‌گویید که از این بابت متأسفید. بین دوستان می‌توانید بگویید Ich kann heute leider nicht kommen.",
+   "questions": [
+    {
+     "id": "de.a1.absage.q1",
+     "exercise": {
+      "id": "de.a1.absage.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص محل حضور آنا"
+      },
+      "stimulus": "Anna: Hallo Jonas, ich bin noch bei der Arbeit.",
+      "prompt": {
+       "fr": "Wo ist Anna gerade?",
+       "fa": "آنا الان کجاست؟"
+      },
+      "options": {
+       "a": "In der Bibliothek",
+       "b": "Zu Hause",
+       "c": "Bei der Arbeit"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Hallo Jonas, ich bin noch bei der Arbeit.",
+      "feedback": {
+       "fa": "آنا هنوز سر کار است."
+      },
+      "distractorFeedback": {
+       "a": "آنا می‌گوید هنوز سر کار است.",
+       "b": "آنا می‌گوید هنوز سر کار است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.absage.q2",
+     "exercise": {
+      "id": "de.a1.absage.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص هدف قرار"
+      },
+      "stimulus": "Jonas: Oh, wir wollen doch gleich in Bonn zusammen lernen!",
+      "prompt": {
+       "fr": "Was wollen Anna und Jonas in Bonn machen?",
+       "fa": "آنا و یوناس می‌خواهند در بن چه کار کنند؟"
+      },
+      "options": {
+       "a": "Zusammen lernen",
+       "b": "Zusammen essen",
+       "c": "Zusammen einkaufen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Oh, wir wollen doch gleich in Bonn zusammen lernen!",
+      "feedback": {
+       "fa": "یوناس می‌گوید قرار است با هم درس بخوانند."
+      },
+      "distractorFeedback": {
+       "b": "یوناس از درس خواندن حرف می‌زند.",
+       "c": "برنامهٔ آن‌ها درس خواندن است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.absage.q3",
+     "exercise": {
+      "id": "de.a1.absage.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل وجهی با اول‌شخص مفرد"
+      },
+      "stimulus": "Ich weiß, aber ich ___ heute länger arbeiten.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "musst",
+       "b": "müssen",
+       "c": "muss"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ich ___ heute länger arbeiten",
+      "feedback": {
+       "fa": "با ich از muss استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "با du می‌گوییم du musst.",
+       "b": "با wir می‌گوییم wir müssen."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "modalverben"
+    },
+    {
+     "id": "de.a1.absage.q4",
+     "exercise": {
+      "id": "de.a1.absage.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص زمان پیشنهادی تازه"
+      },
+      "stimulus": "Jonas: Also kannst du heute nicht kommen?\nAnna: Nein, leider nicht. Hast du am Samstagvormittag Zeit?",
+      "prompt": {
+       "fr": "Wann möchte Anna sich mit Jonas treffen?",
+       "fa": "آنا چه زمانی را برای قرار تازه پیشنهاد می‌کند؟"
+      },
+      "options": {
+       "a": "Heute Abend",
+       "b": "Am Samstagvormittag",
+       "c": "Am Samstagnachmittag"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Nein, leider nicht. Hast du am Samstagvormittag Zeit?",
+      "feedback": {
+       "fa": "آنا می‌پرسد آیا یوناس شنبه صبح وقت دارد."
+      },
+      "distractorFeedback": {
+       "a": "آنا می‌پرسد آیا یوناس شنبه صبح وقت دارد.",
+       "c": "آنا می‌گوید Vormittag، یعنی پیش از ظهر."
+      }
+     }
+    },
+    {
+     "id": "de.a1.absage.q5",
+     "exercise": {
+      "id": "de.a1.absage.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص وسیلهٔ همراه"
+      },
+      "stimulus": "Anna: Super, dann bis Samstag um zehn in der Bibliothek!\nJonas: Bis Samstag! Ich bringe das Grammatikbuch mit.",
+      "prompt": {
+       "fr": "Was bringt Jonas mit?",
+       "fa": "یوناس چه چیزی با خودش می‌آورد؟"
+      },
+      "options": {
+       "a": "Ein Wörterbuch",
+       "b": "Ein Heft",
+       "c": "Das Grammatikbuch"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Bis Samstag! Ich bringe das Grammatikbuch mit.",
+      "feedback": {
+       "fa": "یوناس می‌گوید کتاب دستور زبان را می‌آورد."
+      },
+      "distractorFeedback": {
+       "a": "یوناس از فرهنگ لغت حرفی نمی‌زند.",
+       "b": "یوناس می‌گوید کتاب دستور زبان را می‌آورد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.absage.q6",
+     "reorder": {
+      "id": "de.a1.absage.q6",
+      "sentence": "Ich bringe das Grammatikbuch mit.",
+      "tokens": [
+       "mit.",
+       "das",
+       "Ich",
+       "Grammatikbuch",
+       "bringe"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.absage.webp",
+   "grammarNoteIds": [
+    "modalverben",
+    "konnektoren-aduso"
+   ],
+   "unitId": "de.a1.u7",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در جمله‌های خبری مثل نمونه‌های زیر، با فعل‌های وجهی مثل müssen و können، فعل اصلی به صورت مصدر در پایان جمله می‌آید. با ich می‌گوییم muss یا kann.",
+     "examplesFr": [
+      "Ich muss heute länger arbeiten.",
+      "Ich kann heute nicht kommen."
+     ],
+     "noteId": "modalverben"
+    },
+    {
+     "tipFa": "برای بیان دو نکتهٔ متفاوت، می‌توانید جمله‌ها را با aber به معنی «اما» به هم وصل کنید. در نمونه‌های زیر، بعد از aber اول فاعل و سپس فعل صرف‌شده می‌آید.",
+     "examplesFr": [
+      "Ich weiß, aber ich muss heute länger arbeiten.",
+      "Ich habe Zeit, aber Jonas muss arbeiten."
+     ],
+     "noteId": "konnektoren-aduso"
+    }
+   ],
+   "resourceTags": [
+    "plans",
+    "work",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann ein Treffen absagen und einen Grund nennen.",
+     "Ich kann eine andere Zeit vorschlagen."
+    ],
+    "goals": [
+     "cancel_a_meeting",
+     "give_a_reason",
+     "suggest_another_time"
+    ],
+    "reviewOf": [
+     "de.a1.termin",
+     "de.a1.sprechzeit"
+    ],
+    "production": {
+     "promptFr": "Sag das Treffen für heute ab. Sag, dass du länger arbeiten musst. Schlag Samstagvormittag vor.",
+     "promptFa": "قرار امروز را لغو کن. بگو باید مدت بیشتری کار کنی و شنبه صبح را پیشنهاد بده.",
+     "sampleAnswer": "Ich kann heute leider nicht kommen. Ich muss länger arbeiten. Hast du am Samstagvormittag Zeit?",
+     "checklistFr": [
+      "Sag für heute ab.",
+      "Nenne den Grund.",
+      "Schlag Samstagvormittag vor."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wann treffen sich Anna und Jonas?",
+     "options": {
+      "a": "Am Samstag um zehn",
+      "b": "Am Samstag um zwölf",
+      "c": "Heute um zehn"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Anna": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length auburn bob, petite, navy cardigan and cream blouse"
+    },
+    "Jonas": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy curls, lanky, green hoodie and jeans"
+    }
+   }
+  }
+ ]
+}

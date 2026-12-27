@@ -1,0 +1,14 @@
+{
+  "unit": "de.a1.u8",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.schwimmbad.q6",
+      "severity": "major",
+      "problem": "The reorder sentence \"Gehen wir schwimmen?\" also has a second sensible order, \"Wir gehen schwimmen?\", so it did not have only one sensible order.",
+      "fix": "Changed the reorder to \"Der hält direkt hier.\" from turn t5, which has one natural order.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: reorder change reverted. The capital letter and the question mark on the tokens leave one order."
+}

@@ -1,0 +1,1139 @@
+{
+ "unit": {
+  "id": "de.a1.u5",
+  "level": "A1",
+  "titleFr": "Zu Hause",
+  "titleFa": "در خانه",
+  "order": 5,
+  "cover": "housing",
+  "file": "a1/de.a1.u5.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u5.review.application",
+    "exercise": {
+     "id": "de.a1.u5.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "توصیف امکانات خانه"
+     },
+     "stimulus": "Omid: Oh, das ist ja eine Terrasse!\nLeila: Die Wohnung hat also keinen Balkon?\nOmid: Nein. Die Terrasse teilen wir mit den Nachbarn.",
+     "prompt": {
+      "fr": "Was passt zur Wohnung?",
+      "fa": "کدام توصیف با این خانه جور درمی‌آید؟"
+     },
+     "options": {
+      "a": "Sie hat einen Balkon und keine Terrasse.",
+      "b": "Sie hat eine Terrasse, aber keinen Balkon.",
+      "c": "Sie hat einen Balkon und eine Terrasse."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Nein. Die Terrasse teilen wir mit den Nachbarn.",
+     "feedback": {
+      "fa": "خانه تراس مشترک دارد و بالکن ندارد."
+     },
+     "distractorFeedback": {
+      "a": "امید می‌گوید تراس با همسایه‌ها مشترک است.",
+      "c": "امید در پاسخ به پرسش لیلا تأیید می‌کند که خانه بالکن ندارد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u5.assessment.application",
+    "exercise": {
+     "id": "de.a1.u5.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص اینکه چه کسی کلیدها را به چه کسی می‌دهد"
+     },
+     "stimulus": "Leila: Gibst du mir den Schlüssel?\nOmid: Ich habe beide Hände voll. Die Schlüssel sind in meiner Hand.\nLeila: Dann nehme ich sie. Mach mal die Hand auf!\nOmid: Hier, ich gebe dir die Schlüssel.",
+     "prompt": {
+      "fr": "Wie bekommt Leila die Schlüssel?",
+      "fa": "کلیدها چطور به دست لیلا می‌رسند؟"
+     },
+     "options": {
+      "a": "Sie findet sie in ihrer Jackentasche.",
+      "b": "Omid gibt sie ihr.",
+      "c": "Sie nimmt sie aus einer Einkaufstüte."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "ich gebe dir die Schlüssel",
+     "feedback": {
+      "fa": "امید کلیدها را به لیلا می‌دهد."
+     },
+     "distractorFeedback": {
+      "a": "لیلا از امید می‌خواهد دستش را باز کند و امید کلیدها را به او می‌دهد.",
+      "c": "امید کلیدها را به لیلا می‌دهد. کسی از برداشتن کلیدها از کیسهٔ خرید حرفی نمی‌زند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.zimmer",
+   "targetLanguage": "de",
+   "titleFr": "Ein Zimmer mit Balkon",
+   "objectiveFr": "Beschreibe eine Wohnung und sag, was fehlt.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Leila",
+     "french": "Das ist das Wohnzimmer.",
+     "persian": "این اتاق نشیمنه."
+    },
+    {
+     "id": "t2",
+     "speaker": "Omid",
+     "french": "Schön hell! Wo ist der Balkon?",
+     "persian": "چه روشنه! بالکن کجاست؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Leila",
+     "french": "In der Anzeige steht „Balkon“. Ich öffne mal die Tür.",
+     "persian": "توی آگهی نوشته «بالکن». بذار در رو باز کنم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Omid",
+     "french": "Oh, das ist ja eine Terrasse!",
+     "persian": "اِ، این که تراسه!",
+     "image": "images/de/a1/de.a1.zimmer-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Leila",
+     "french": "Die Wohnung hat also keinen Balkon?",
+     "persian": "پس این خونه بالکن نداره؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Omid",
+     "french": "Nein. Die Terrasse teilen wir mit den Nachbarn.",
+     "persian": "نه. این تراس با همسایه‌ها مشترکه."
+    },
+    {
+     "id": "t7",
+     "speaker": "Leila",
+     "french": "Da ist genug Platz für unseren Tisch.",
+     "persian": "اینجا برای میزمون به اندازهٔ کافی جا هست."
+    },
+    {
+     "id": "t8",
+     "speaker": "Omid",
+     "french": "Stimmt. Die Terrasse reicht uns.",
+     "persian": "درسته. همین تراس هم برامون کافیه."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "das Wohnzimmer",
+     "persian": "اتاق نشیمن"
+    },
+    {
+     "french": "der Balkon",
+     "persian": "بالکن"
+    },
+    {
+     "french": "die Anzeige",
+     "persian": "آگهی"
+    },
+    {
+     "french": "die Terrasse",
+     "persian": "تراس"
+    },
+    {
+     "french": "genug Platz für unseren Tisch",
+     "persian": "جای کافی برای میز ما"
+    }
+   ],
+   "usageNoteFa": "اگر در آگهی خانه واژهٔ Gemeinschaftsterrasse را دیدید، یعنی تراس مشترک است. برای پرسیدن اینکه تراس فقط برای شماست، می‌توانید بگویید Ist die Terrasse nur für uns?",
+   "questions": [
+    {
+     "id": "de.a1.zimmer.q1",
+     "exercise": {
+      "id": "de.a1.zimmer.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص ویژگی اتاق"
+      },
+      "stimulus": "Leila: Das ist das Wohnzimmer.\nOmid: Schön hell! Wo ist der Balkon?",
+      "prompt": {
+       "fr": "Wie findet Omid das Wohnzimmer?",
+       "fa": "امید اتاق نشیمن را چطور می‌بیند؟"
+      },
+      "options": {
+       "a": "Hell",
+       "b": "Dunkel",
+       "c": "Klein"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Schön hell!",
+      "feedback": {
+       "fa": "امید از روشن بودن اتاق خوشش آمده است."
+      },
+      "distractorFeedback": {
+       "b": "واژهٔ hell یعنی روشن.",
+       "c": "امید دربارهٔ اندازهٔ اتاق چیزی نمی‌گوید."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.zimmer.q2",
+     "exercise": {
+      "id": "de.a1.zimmer.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف نکرهٔ مؤنث"
+      },
+      "stimulus": "Oh, das ist ja ___ Terrasse!",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "ein",
+       "b": "eine",
+       "c": "einen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Terrasse",
+      "feedback": {
+       "fa": "اسم Terrasse مؤنث است و در این جمله به شکل eine Terrasse می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "در این جمله ein برای اسم مذکر یا خنثی است.",
+       "c": "شکل einen برای اسم مذکر در حالت مفعولی است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.zimmer.q3",
+     "exercise": {
+      "id": "de.a1.zimmer.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن دلیل انتظار امید"
+      },
+      "stimulus": "Omid: Schön hell! Wo ist der Balkon?\nLeila: In der Anzeige steht „Balkon“. Ich öffne mal die Tür.\nOmid: Oh, das ist ja eine Terrasse!",
+      "prompt": {
+       "fr": "Warum sucht Omid den Balkon?",
+       "fa": "چرا امید دنبال بالکن می‌گردد؟"
+      },
+      "options": {
+       "a": "Er sieht einen Balkon.",
+       "b": "Leila zeigt ihm einen Balkon.",
+       "c": "In der Anzeige steht „Balkon“."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "In der Anzeige steht „Balkon“.",
+      "feedback": {
+       "fa": "لیلا می‌گوید در آگهی نوشته «بالکن»."
+      },
+      "distractorFeedback": {
+       "a": "امید می‌پرسد بالکن کجاست.",
+       "b": "لیلا در را باز می‌کند و امید تراس را می‌بیند."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.zimmer.q4",
+     "reorder": {
+      "id": "de.a1.zimmer.q4",
+      "sentence": "Wo ist der Balkon?",
+      "tokens": [
+       "der",
+       "Wo",
+       "Balkon?",
+       "ist"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.zimmer.q5",
+     "exercise": {
+      "id": "de.a1.zimmer.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "منفی کردن اسم مذکر بعد از haben"
+      },
+      "stimulus": "Die Wohnung hat also ___ Balkon?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "keine",
+       "b": "kein",
+       "c": "keinen"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Balkon",
+      "feedback": {
+       "fa": "بعد از hat، اسم مذکر Balkon در حالت مفعولی است و با keinen می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "برای اسم مؤنث در این جمله keine می‌آید.",
+       "b": "برای اسم خنثی در این جمله kein می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.zimmer.q6",
+     "exercise": {
+      "id": "de.a1.zimmer.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص اینکه برای چه چیزی جا هست"
+      },
+      "stimulus": "Leila: Da ist genug Platz für unseren Tisch.\nOmid: Stimmt. Die Terrasse reicht uns.",
+      "prompt": {
+       "fr": "Wofür ist genug Platz?",
+       "fa": "برای چه چیزی به اندازهٔ کافی جا هست؟"
+      },
+      "options": {
+       "a": "Für ein Bett",
+       "b": "Für unseren Tisch",
+       "c": "Für ein Sofa"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "genug Platz für unseren Tisch",
+      "feedback": {
+       "fa": "لیلا می‌گوید برای میزشان جا هست."
+      },
+      "distractorFeedback": {
+       "a": "لیلا از تخت حرفی نمی‌زند.",
+       "c": "لیلا می‌گوید Tisch، یعنی میز."
+      }
+     },
+     "skill": "comprehension"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.zimmer.webp",
+   "grammarNoteIds": [
+    "unbestimmter-artikel",
+    "negation-kein-nicht"
+   ],
+   "unitId": "de.a1.u5",
+   "order": 1,
+   "speakers": {
+    "Leila": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Thick black curls in a bun, tall and slender, plum coat and silver hoops"
+    },
+    "Omid": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy black hair, sturdy build, olive overshirt and dark jeans"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "وقتی برای اولین بار از چیزی حرف می‌زنیم، می‌توانیم از حرف تعریف نکره استفاده کنیم. در جمله‌های زیر برای اسم مذکر و خنثی ein و برای اسم مؤنث eine می‌آید.",
+     "examplesFr": [
+      "Das ist ein Balkon.",
+      "Das ist ein Wohnzimmer.",
+      "Das ist eine Terrasse."
+     ],
+     "noteId": "unbestimmter-artikel"
+    },
+    {
+     "tipFa": "برای گفتن اینکه خانه چیزی را ندارد، بعد از hat برای اسم مذکر keinen، برای مؤنث keine و برای خنثی kein می‌آید. برای منفی کردن صفت از nicht استفاده می‌کنیم.",
+     "examplesFr": [
+      "Die Wohnung hat keinen Balkon.",
+      "Die Wohnung hat keine Terrasse.",
+      "Die Zimmer sind nicht groß."
+     ],
+     "noteId": "negation-kein-nicht"
+    }
+   ],
+   "resourceTags": [
+    "housing"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann eine Wohnung beschreiben.",
+     "Ich kann sagen, was die Wohnung nicht hat."
+    ],
+    "goals": [
+     "describe_a_flat",
+     "say_what_is_missing"
+    ],
+    "reviewOf": [
+     "de.a1.broetchen",
+     "de.a1.markt"
+    ],
+    "production": {
+     "promptFr": "Beschreibe eine Wohnung. Nenne ein Zimmer und sag, was die Wohnung hat und was fehlt.",
+     "promptFa": "خانه‌ای را توصیف کنید. از یکی از اتاق‌ها بگویید و توضیح دهید خانه چه امکاناتی دارد و چه امکاناتی ندارد.",
+     "sampleAnswer": "Das Wohnzimmer ist hell. Die Wohnung hat eine Terrasse, aber keinen Balkon.",
+     "checklistFr": [
+      "Nenne ein Zimmer und beschreibe es.",
+      "Sag, was die Wohnung hat.",
+      "Sag mit kein, keine oder keinen, was fehlt."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Wer nutzt die Terrasse?",
+     "options": {
+      "a": "Nur die Nachbarn",
+      "b": "Nur Leila und Omid",
+      "c": "Leila, Omid und die Nachbarn"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  },
+  {
+   "id": "de.a1.keller",
+   "targetLanguage": "de",
+   "titleFr": "Im Keller oder im Hof?",
+   "objectiveFr": "Frage nach einem Ort im Haus und beschreibe, wo etwas steht.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Sara",
+     "french": "Mein Fahrrad steht immer im Regen.",
+     "persian": "دوچرخه‌ام همیشه زیر بارون می‌مونه."
+    },
+    {
+     "id": "t2",
+     "speaker": "Paul",
+     "french": "Ja, im Hof ist es leider nicht trocken.",
+     "persian": "بله، متأسفانه حیاط خشک نیست."
+    },
+    {
+     "id": "t3",
+     "speaker": "Sara",
+     "french": "Wo kann ich mein Fahrrad abstellen?",
+     "persian": "کجا می‌تونم دوچرخه‌ام رو بذارم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Paul",
+     "french": "Schauen Sie mal! Im Keller ist ein Fahrradständer.",
+     "persian": "نگاه کنید! توی زیرزمین یه پایهٔ دوچرخه هست.",
+     "image": "images/de/a1/de.a1.keller-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Sara",
+     "french": "Wo steht der Fahrradständer?",
+     "persian": "پایهٔ دوچرخه کجاست؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Paul",
+     "french": "Er steht direkt neben der Treppe, links von der Tür.",
+     "persian": "درست کنار پله‌ها، سمت چپ دره."
+    },
+    {
+     "id": "t7",
+     "speaker": "Sara",
+     "french": "Ah, da ist er! Vielen Dank!",
+     "persian": "آهان، اونجاست! خیلی ممنون!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Paul",
+     "french": "Gern! Hier bleibt Ihr Fahrrad trocken.",
+     "persian": "خواهش می‌کنم! اینجا دوچرخه‌تون خشک می‌مونه."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "das Fahrrad",
+     "persian": "دوچرخه"
+    },
+    {
+     "french": "im Regen",
+     "persian": "زیر باران"
+    },
+    {
+     "french": "im Hof",
+     "persian": "در حیاط"
+    },
+    {
+     "french": "der Fahrradständer",
+     "persian": "پایهٔ دوچرخه"
+    },
+    {
+     "french": "neben der Treppe",
+     "persian": "کنار پله‌ها"
+    }
+   ],
+   "usageNoteFa": "برای پرسیدن جای پارک دوچرخه، می‌توانید مثل سارا از فعل abstellen استفاده کنید. در گفت‌وگو با کسی که نمی‌شناسید، خطاب رسمی Sie مناسب است.",
+   "questions": [
+    {
+     "id": "de.a1.keller.q1",
+     "exercise": {
+      "id": "de.a1.keller.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن مشکل سارا"
+      },
+      "stimulus": "Sara: Mein Fahrrad steht immer im Regen.\nPaul: Ja, im Hof ist es leider nicht trocken.",
+      "prompt": {
+       "fr": "Was ist Saras Problem?",
+       "fa": "مشکل سارا چیست؟"
+      },
+      "options": {
+       "a": "Ihr Fahrrad ist kaputt.",
+       "b": "Ihr Fahrrad steht im Regen.",
+       "c": "Sie findet ihr Fahrrad nicht."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Mein Fahrrad steht immer im Regen",
+      "feedback": {
+       "fa": "دوچرخهٔ سارا همیشه زیر باران می‌ماند."
+      },
+      "distractorFeedback": {
+       "a": "سارا از خرابی دوچرخه حرفی نمی‌زند.",
+       "c": "سارا می‌داند دوچرخه‌اش کجاست."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.keller.q2",
+     "exercise": {
+      "id": "de.a1.keller.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف اضافه و حرف تعریف برای مکان"
+      },
+      "stimulus": "Ja, ___ Hof ist es leider nicht trocken.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "in die",
+       "b": "in den",
+       "c": "im"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Hof",
+      "feedback": {
+       "fa": "برای بیان مکان ثابت، in با داتیو می‌آید. برای اسم مذکر Hof، ترکیب in dem به صورت im می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "Hof مذکر است و اینجا به داتیو نیاز داریم.",
+       "b": "In den Hof جهت حرکت به داخل حیاط را نشان می‌دهد."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.keller.q3",
+     "exercise": {
+      "id": "de.a1.keller.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص محل پایهٔ دوچرخه"
+      },
+      "stimulus": "Sara: Wo kann ich mein Fahrrad abstellen?\nPaul: Schauen Sie mal! Im Keller ist ein Fahrradständer.",
+      "prompt": {
+       "fr": "Wo ist der Fahrradständer?",
+       "fa": "پایهٔ دوچرخه کجاست؟"
+      },
+      "options": {
+       "a": "Im Keller",
+       "b": "Im Hof",
+       "c": "Vor dem Haus"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Im Keller",
+      "feedback": {
+       "fa": "پاول می‌گوید پایهٔ دوچرخه در زیرزمین است."
+      },
+      "distractorFeedback": {
+       "b": "پاول می‌گوید پایهٔ دوچرخه در زیرزمین است، نه در حیاط.",
+       "c": "پاول از زیرزمین حرف می‌زند، نه از جلوی ساختمان."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.keller.q4",
+     "reorder": {
+      "id": "de.a1.keller.q4",
+      "sentence": "Wo steht der Fahrradständer?",
+      "tokens": [
+       "steht",
+       "Fahrradständer?",
+       "Wo",
+       "der"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.keller.q5",
+     "exercise": {
+      "id": "de.a1.keller.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "کاربرد داتیو بعد از neben"
+      },
+      "stimulus": "Er steht direkt neben ___, links von der Tür.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "die Treppe",
+       "b": "der Treppe",
+       "c": "dem Treppe"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "neben",
+      "feedback": {
+       "fa": "فعل steht در این جمله جای پایه را نشان می‌دهد. بعد از neben به داتیو نیاز داریم و چون Treppe مؤنث است، می‌گوییم der Treppe."
+      },
+      "distractorFeedback": {
+       "a": "برای مکان ثابت، die به der تبدیل می‌شود.",
+       "c": "در داتیو، dem برای اسم مذکر یا خنثی است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.keller.q6",
+     "exercise": {
+      "id": "de.a1.keller.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص جای پایهٔ دوچرخه نسبت به در"
+      },
+      "stimulus": "Sara: Wo steht der Fahrradständer?\nPaul: Er steht direkt neben der Treppe, links von der Tür.\nSara: Ah, da ist er! Vielen Dank!",
+      "prompt": {
+       "fr": "Wo steht der Fahrradständer?",
+       "fa": "پایهٔ دوچرخه کجاست؟"
+      },
+      "options": {
+       "a": "Rechts von der Tür",
+       "b": "Hinter der Tür",
+       "c": "Links von der Tür"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "links von der Tür",
+      "feedback": {
+       "fa": "پاول می‌گوید پایهٔ دوچرخه سمت چپ در است."
+      },
+      "distractorFeedback": {
+       "a": "واژهٔ links یعنی سمت چپ.",
+       "b": "پاول می‌گوید سمت چپ در، نه پشت در."
+      }
+     },
+     "skill": "comprehension"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.keller.webp",
+   "grammarNoteIds": [
+    "dativ",
+    "praepositionen-dativ"
+   ],
+   "unitId": "de.a1.u5",
+   "order": 2,
+   "speakers": {
+    "Paul": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close-cropped brown hair, muscular, orange work jacket and navy trousers"
+    },
+    "Sara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Shoulder-length dark waves, petite, ochre cardigan and navy dress"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "در حالت داتیو، حرف تعریف معین اسم مذکر و خنثی dem و حرف تعریف معین اسم مؤنث der است. ترکیب in dem اغلب به صورت im می‌آید.",
+     "examplesFr": [
+      "Das Fahrrad steht im Hof.",
+      "Der Ständer steht im Keller.",
+      "Er steht neben der Treppe."
+     ],
+     "noteId": "dativ"
+    },
+    {
+     "tipFa": "وقتی با Wo? جای ثابت چیزی را می‌پرسیم، بعد از in و neben از حالت داتیو استفاده می‌کنیم. حرف اضافهٔ von هم همیشه با داتیو می‌آید.",
+     "examplesFr": [
+      "Wo steht das Fahrrad?",
+      "Es steht neben der Treppe.",
+      "Es steht links von der Tür."
+     ],
+     "noteId": "praepositionen-dativ"
+    }
+   ],
+   "resourceTags": [
+    "housing",
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann fragen, wo etwas im Haus steht.",
+     "Ich kann den Ort beschreiben."
+    ],
+    "goals": [
+     "ask_where_something_is",
+     "describe_a_location_in_a_building"
+    ],
+    "reviewOf": [
+     "de.a1.directions",
+     "de.a1.zimmer"
+    ],
+    "production": {
+     "promptFr": "Frage nach dem Fahrradständer. Antworte mit dem Ort im Haus und einem Hinweis zur Lage.",
+     "promptFa": "بپرسید پایهٔ دوچرخه کجاست. در پاسخ، بگویید در کدام قسمت ساختمان است و جای دقیقش را توضیح دهید.",
+     "sampleAnswer": "Wo steht der Fahrradständer? Er steht im Keller, neben der Tür.",
+     "checklistFr": [
+      "Frag mit Wo.",
+      "Nenne einen Ort im Haus.",
+      "Sag, was in der Nähe ist."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Wo steht der Fahrradständer?",
+     "options": {
+      "a": "Neben der Treppe",
+      "b": "Rechts von der Tür",
+      "c": "Im Hof"
+     },
+     "correctOptionId": "a"
+    }
+   }
+  },
+  {
+   "id": "de.a1.schluessel",
+   "targetLanguage": "de",
+   "titleFr": "Gibst du mir den Schlüssel?",
+   "objectiveFr": "Bitte jemanden um einen Gegenstand und sag, wem du ihn gibst.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Omid",
+     "french": "Puh, die Einkaufstüten sind schwer!",
+     "persian": "وای، کیسه‌های خرید خیلی سنگینن!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Leila",
+     "french": "Gibst du mir den Schlüssel?",
+     "persian": "کلید رو به من می‌دی؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Omid",
+     "french": "Ich habe beide Hände voll. Die Schlüssel sind in meiner Hand.",
+     "persian": "هر دو دستم پره. کلیدها هم توی دستم هستن."
+    },
+    {
+     "id": "t4",
+     "speaker": "Leila",
+     "french": "Dann nehme ich sie. Mach mal die Hand auf!",
+     "persian": "پس من برشون می‌دارم. دستت رو باز کن!",
+     "image": "images/de/a1/de.a1.schluessel-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Omid",
+     "french": "Hier, ich gebe dir die Schlüssel.",
+     "persian": "بیا، کلیدها رو بهت می‌دم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Leila",
+     "french": "Danke! Welcher Schlüssel ist es?",
+     "persian": "ممنون! کدوم کلیده؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Omid",
+     "french": "Der kleine mit dem roten Punkt.",
+     "persian": "اون کوچیکه که یه نقطهٔ قرمز داره."
+    },
+    {
+     "id": "t8",
+     "speaker": "Leila",
+     "french": "Gut, ich mache die Tür auf.",
+     "persian": "خب، در رو باز می‌کنم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Einkaufstüte",
+     "persian": "کیسهٔ خرید"
+    },
+    {
+     "french": "der Schlüssel",
+     "persian": "کلید"
+    },
+    {
+     "french": "Ich habe beide Hände voll.",
+     "persian": "هر دو دستم پره."
+    },
+    {
+     "french": "ich gebe dir die Schlüssel",
+     "persian": "کلیدها رو بهت می‌دم"
+    },
+    {
+     "french": "ich mache die Tür auf",
+     "persian": "در رو باز می‌کنم"
+    }
+   ],
+   "usageNoteFa": "بین دوستان و اعضای خانواده، پرسش Gibst du mir den Schlüssel? راهی معمول برای درخواست کلید است. با افزودن bitte می‌توانید درخواستتان را مؤدبانه‌تر بیان کنید.",
+   "questions": [
+    {
+     "id": "de.a1.schluessel.q1",
+     "exercise": {
+      "id": "de.a1.schluessel.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "درک مشکل امید جلوی در"
+      },
+      "stimulus": "Omid: Puh, die Einkaufstüten sind schwer!\nLeila: Gibst du mir den Schlüssel?\nOmid: Ich habe beide Hände voll. Die Schlüssel sind in meiner Hand.",
+      "prompt": {
+       "fr": "Warum gibt Omid Leila den Schlüssel nicht gleich?",
+       "fa": "چرا امید همان لحظه کلید را به لیلا نمی‌دهد؟"
+      },
+      "options": {
+       "a": "Er hat beide Hände voll.",
+       "b": "Er findet den Schlüssel nicht.",
+       "c": "Er hat den falschen Schlüssel."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich habe beide Hände voll.",
+      "feedback": {
+       "fa": "امید می‌گوید هر دو دستش پر است."
+      },
+      "distractorFeedback": {
+       "b": "امید می‌گوید کلیدها توی دستش هستند.",
+       "c": "امید می‌گوید دست‌هایش پر است."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.schluessel.q2",
+     "exercise": {
+      "id": "de.a1.schluessel.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب ضمیر داتیو برای گیرنده"
+      },
+      "stimulus": "Gibst du ___ den Schlüssel?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "mich",
+       "b": "ich",
+       "c": "mir"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "den Schlüssel",
+      "feedback": {
+       "fa": "لیلا می‌خواهد کلید را به او بدهند. برای «به من» از mir استفاده می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "mich شکل آکوزاتیو است. گیرنده به داتیو نیاز دارد.",
+       "b": "ich ضمیر فاعلی است. فاعل این پرسش du است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.schluessel.q3",
+     "exercise": {
+      "id": "de.a1.schluessel.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص گیرندهٔ کلیدها"
+      },
+      "stimulus": "Leila: Dann nehme ich sie. Mach mal die Hand auf!\nOmid: Hier, ich gebe dir die Schlüssel.",
+      "prompt": {
+       "fr": "Wer bekommt die Schlüssel?",
+       "fa": "چه کسی کلیدها را می‌گیرد؟"
+      },
+      "options": {
+       "a": "Omid",
+       "b": "Leila"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "ich gebe dir die Schlüssel",
+      "feedback": {
+       "fa": "امید به لیلا می‌گوید کلیدها را به او می‌دهد. اینجا dir یعنی «به تو»."
+      },
+      "distractorFeedback": {
+       "a": "امید کلیدها را می‌دهد و لیلا آن‌ها را می‌گیرد."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.schluessel.q4",
+     "reorder": {
+      "id": "de.a1.schluessel.q4",
+      "sentence": "Welcher Schlüssel ist es?",
+      "tokens": [
+       "es?",
+       "Schlüssel",
+       "Welcher",
+       "ist"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.schluessel.q5",
+     "exercise": {
+      "id": "de.a1.schluessel.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف آکوزاتیو برای اسم مذکر"
+      },
+      "stimulus": "Gibst du mir ___ Schlüssel?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "den",
+       "b": "der",
+       "c": "dem"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Schlüssel",
+      "feedback": {
+       "fa": "کلید چیزی است که می‌دهند. برای اسم مذکر Schlüssel در آکوزاتیو از den استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "b": "برای اسم مذکر مفرد، der در حالت فاعلی می‌آید. اینجا Schlüssel مفعول مستقیم است.",
+       "c": "dem شکل داتیو است. اینجا کلید مفعول مستقیم است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.schluessel.q6",
+     "exercise": {
+      "id": "de.a1.schluessel.q6",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص کاری که لیلا با کلید انجام می‌دهد"
+      },
+      "stimulus": "Leila: Danke! Welcher Schlüssel ist es?\nOmid: Der kleine mit dem roten Punkt.\nLeila: Gut, ich mache die Tür auf.",
+      "prompt": {
+       "fr": "Was macht Leila mit dem Schlüssel?",
+       "fa": "لیلا با کلید چه کار می‌کند؟"
+      },
+      "options": {
+       "a": "Sie gibt ihn Omid.",
+       "b": "Sie sucht ihn in der Tüte.",
+       "c": "Sie macht die Tür auf."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ich mache die Tür auf",
+      "feedback": {
+       "fa": "لیلا می‌گوید در را باز می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "لیلا می‌گوید با کلید در را باز می‌کند.",
+       "b": "لیلا کلید را در کیسه نمی‌گردد. او می‌پرسد کدام کلید است و بعد در را باز می‌کند."
+      }
+     },
+     "skill": "comprehension"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.schluessel.webp",
+   "grammarNoteIds": [
+    "dativ-pronomen",
+    "akkusativ"
+   ],
+   "unitId": "de.a1.u5",
+   "order": 3,
+   "speakers": {
+    "Omid": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy black hair, sturdy build, olive overshirt and dark jeans"
+    },
+    "Leila": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Thick black curls in a bun, tall and slender, plum coat and silver hoops"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "در جمله‌ای با geben، گیرنده در حالت داتیو می‌آید. برای گفتن «به من» از mir و برای «به تو» از dir استفاده می‌کنیم.",
+     "examplesFr": [
+      "Gibst du mir den Schlüssel?",
+      "Ich gebe dir die Schlüssel."
+     ],
+     "noteId": "dativ-pronomen"
+    },
+    {
+     "tipFa": "چیزی که می‌دهیم در حالت آکوزاتیو می‌آید. برای اسم مذکر مفرد، der به den تبدیل می‌شود. برای اسم مؤنث و جمع، die همان die می‌ماند.",
+     "examplesFr": [
+      "Gib mir den Schlüssel.",
+      "Gib mir die Tüte.",
+      "Ich gebe dir die Schlüssel."
+     ],
+     "noteId": "akkusativ"
+    }
+   ],
+   "resourceTags": [
+    "housing",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann jemanden bitten, mir etwas zu geben.",
+     "Ich kann sagen, wem ich etwas gebe."
+    ],
+    "goals": [
+     "ask_for_an_object",
+     "say_who_gets_an_object"
+    ],
+    "reviewOf": [
+     "de.a1.abholen",
+     "de.a1.keller"
+    ],
+    "production": {
+     "promptFr": "Bitte eine Person um den Schlüssel. Sag dann, wem du die Tüte gibst.",
+     "promptFa": "از کسی بخواهید کلید را به شما بدهد. بعد بگویید کیسه را به چه کسی می‌دهید.",
+     "sampleAnswer": "Gibst du mir bitte den Schlüssel? Ich gebe dir die Tüte.",
+     "checklistFr": [
+      "Frag nach dem Schlüssel. Benutze mir.",
+      "Sag mit dir, wer die Tüte bekommt.",
+      "Verwende den Schlüssel und die Tüte im Akkusativ."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Welcher Schlüssel passt?",
+     "options": {
+      "a": "Der große Schlüssel",
+      "b": "Der kleine Schlüssel"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1128 @@
+{
+ "unit": {
+  "id": "es.a1.u6",
+  "level": "A1",
+  "titleFr": "En el mercado y a la mesa",
+  "titleFa": "در بازار و سر میز غذا",
+  "order": 6,
+  "cover": "food",
+  "file": "a1/es.a1.u6.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u6.review.application",
+    "exercise": {
+     "id": "es.a1.u6.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "محاسبهٔ قیمت خرید"
+     },
+     "stimulus": "Gabriel: A dos euros el kilo. ¡Son de aquí, de Valencia!\nCarmen: Medio kilo de naranjas, por favor.\nCarmen: ¿Un euro, entonces? Perfecto.\nGabriel: Sí, un euro. Aquí tiene la bolsa.",
+     "prompt": {
+      "fr": "¿Cuánto paga Carmen por las naranjas?",
+      "fa": "کارمن برای پرتقال‌ها چقدر می‌پردازد؟"
+     },
+     "options": {
+      "a": "Un euro",
+      "b": "Dos euros",
+      "c": "Cuatro euros"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Sí, un euro. Aquí tiene la bolsa.",
+     "feedback": {
+      "fa": "نیم کیلو پرتقال با قیمت کیلویی دو یورو، یک یورو می‌شود."
+     },
+     "distractorFeedback": {
+      "b": "دو یورو قیمت یک کیلوست. کارمن نیم کیلو می‌خرد.",
+      "c": "چهار یورو نمی‌شود. نیم کیلو با قیمت کیلویی دو یورو، یک یورو است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u6.assessment.application",
+    "exercise": {
+     "id": "es.a1.u6.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "درک سفارش مشترک و نوشیدنی‌های جداگانه"
+     },
+     "stimulus": "Lola: Compartimos una ración de churros.\nDani: ¡Vale! Yo quiero un zumo de naranja.\nLola: Y para mí, un chocolate caliente.",
+     "prompt": {
+      "fr": "¿Qué piden Dani y Lola en total?",
+      "fa": "دانی و لولا با هم چه چیزهایی سفارش می‌دهند؟"
+     },
+     "options": {
+      "a": "Dos raciones de churros y dos zumos",
+      "b": "Una ración de churros, un zumo y un chocolate caliente",
+      "c": "Una ración de churros y dos chocolates calientes"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Compartimos una ración de churros.",
+     "feedback": {
+      "fa": "یک پرس چوروس را با هم می‌خورند. دانی آب‌پرتقال و لولا شکلات داغ می‌خواهد."
+     },
+     "distractorFeedback": {
+      "a": "یک پرس چوروس می‌خواهند و فقط دانی آب‌پرتقال سفارش می‌دهد.",
+      "c": "دانی شکلات داغ سفارش نمی‌دهد؛ او آب‌پرتقال می‌خواهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.fruta",
+   "targetLanguage": "es",
+   "titleFr": "Medio kilo de naranjas",
+   "objectiveFr": "Compra fruta por peso y pregunta cuánto cuesta.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Carmen",
+     "french": "Buenos días. ¿A cuánto están las naranjas?",
+     "persian": "صبح بخیر. پرتقال‌ها کیلویی چندند؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Gabriel",
+     "french": "A dos euros el kilo. ¡Son de aquí, de Valencia!",
+     "persian": "کیلویی دو یورو. مال همین‌جا هستند، همین والنسیا!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Carmen",
+     "french": "Yo solo necesito fruta para dos desayunos.",
+     "persian": "فقط برای دو وعدهٔ صبحانه میوه لازم دارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Gabriel",
+     "french": "Pues con medio kilo tiene bastante.",
+     "persian": "خب، نیم کیلو برایتان کافی است."
+    },
+    {
+     "id": "t5",
+     "speaker": "Carmen",
+     "french": "Medio kilo de naranjas, por favor.",
+     "persian": "نیم کیلو پرتقال لطفاً."
+    },
+    {
+     "id": "t6",
+     "speaker": "Gabriel",
+     "french": "A ver… Justo medio kilo.",
+     "persian": "ببینم… دقیقاً نیم کیلو شد.",
+     "image": "images/es/a1/es.a1.fruta-2.webp"
+    },
+    {
+     "id": "t7",
+     "speaker": "Carmen",
+     "french": "¿Un euro, entonces? Perfecto.",
+     "persian": "پس می‌شود یک یورو؟ عالی است."
+    },
+    {
+     "id": "t8",
+     "speaker": "Gabriel",
+     "french": "Sí, un euro. Aquí tiene la bolsa.",
+     "persian": "بله، یک یورو. بفرمایید، این هم کیسه‌تان."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "¿A cuánto están las naranjas?",
+     "persian": "پرتقال‌ها کیلویی چندند؟"
+    },
+    {
+     "french": "el kilo",
+     "persian": "کیلوگرم"
+    },
+    {
+     "french": "dos desayunos",
+     "persian": "دو وعدهٔ صبحانه"
+    },
+    {
+     "french": "medio kilo de naranjas",
+     "persian": "نیم کیلو پرتقال"
+    },
+    {
+     "french": "Aquí tiene la bolsa.",
+     "persian": "بفرمایید، این هم کیسه‌تان."
+    }
+   ],
+   "usageNoteFa": "در بازار اسپانیا با «¿A cuánto están las naranjas?» قیمت پرتقال را می‌پرسید. «el kilo» در جواب یعنی «کیلویی».",
+   "questions": [
+    {
+     "id": "es.a1.fruta.q1",
+     "exercise": {
+      "id": "es.a1.fruta.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص قیمت هر کیلو"
+      },
+      "stimulus": "Carmen: Buenos días. ¿A cuánto están las naranjas?\nGabriel: A dos euros el kilo. ¡Son de aquí, de Valencia!",
+      "prompt": {
+       "fr": "¿Cuánto cuesta un kilo de naranjas?",
+       "fa": "یک کیلو پرتقال چقدر می‌شود؟"
+      },
+      "options": {
+       "a": "Un euro",
+       "b": "Dos euros",
+       "c": "Tres euros"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "A dos euros el kilo. ¡Son de aquí, de Valencia!",
+      "feedback": {
+       "fa": "گابریل می‌گوید هر کیلو دو یوروست."
+      },
+      "distractorFeedback": {
+       "a": "یک یورو قیمت نیم کیلوست.",
+       "c": "گابریل قیمت هر کیلو را دو یورو اعلام می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.fruta.q2",
+     "exercise": {
+      "id": "es.a1.fruta.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن مقدار میوهٔ مورد نیاز"
+      },
+      "stimulus": "Carmen: Yo solo necesito fruta para dos desayunos.\nGabriel: Pues con medio kilo tiene bastante.",
+      "prompt": {
+       "fr": "¿Para cuántos desayunos necesita fruta Carmen?",
+       "fa": "کارمن برای چند وعدهٔ صبحانه میوه لازم دارد؟"
+      },
+      "options": {
+       "a": "Para uno",
+       "b": "Para tres",
+       "c": "Para dos"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Yo solo necesito fruta para dos desayunos.",
+      "feedback": {
+       "fa": "کارمن برای دو وعدهٔ صبحانه میوه می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "کارمن می‌گوید «dos desayunos».",
+       "b": "تعداد وعده‌ها دو تاست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.fruta.q3",
+     "exercise": {
+      "id": "es.a1.fruta.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "صرف فعل برای اول شخص مفرد"
+      },
+      "stimulus": "Yo solo ___ fruta para dos desayunos.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "necesito",
+       "b": "necesitar",
+       "c": "necesitamos"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Yo",
+      "feedback": {
+       "fa": "کارمن دربارهٔ خودش حرف می‌زند و می‌گوید «necesito»."
+      },
+      "distractorFeedback": {
+       "b": "«necesitar» مصدر است. اینجا فعل صرف‌شده لازم است.",
+       "c": "«necesitamos» یعنی «ما لازم داریم». با «yo» از «necesito» استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.fruta.q4",
+     "exercise": {
+      "id": "es.a1.fruta.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن نتیجهٔ وزن کردن میوه"
+      },
+      "stimulus": "Carmen: Medio kilo de naranjas, por favor.\nGabriel: A ver… Justo medio kilo.",
+      "prompt": {
+       "fr": "¿Qué significa justo en la respuesta de Gabriel?",
+       "fa": "«justo» در پاسخ گابریل چه معنایی دارد؟"
+      },
+      "options": {
+       "a": "Casi",
+       "b": "Exactamente",
+       "c": "Más de"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "A ver… Justo medio kilo.",
+      "feedback": {
+       "fa": "«Justo medio kilo» یعنی دقیقاً نیم کیلو."
+      },
+      "distractorFeedback": {
+       "a": "«casi» یعنی «نزدیک به». وزن دقیقاً نیم کیلوست.",
+       "c": "«más de» یعنی «بیش از». گابریل وزن دقیق را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "es.a1.fruta.q5",
+     "exercise": {
+      "id": "es.a1.fruta.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی عدد با اسم مفرد"
+      },
+      "stimulus": "Sí, ___ euro. Aquí tiene la bolsa.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "dos",
+       "b": "una",
+       "c": "un"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "euro",
+      "feedback": {
+       "fa": "«euro» مذکر و مفرد است و با «un» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "با «dos» باید «euros» بگویید.",
+       "b": "«una» برای اسم مؤنث است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.fruta.q6",
+     "reorder": {
+      "id": "es.a1.fruta.q6",
+      "sentence": "Medio kilo de naranjas, por favor.",
+      "tokens": [
+       "naranjas,",
+       "kilo",
+       "favor.",
+       "Medio",
+       "por",
+       "de"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.fruta.webp",
+   "grammarNoteIds": [
+    "numeros",
+    "presente-regular"
+   ],
+   "unitId": "es.a1.u6",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای یک یورو می‌گوییم «un euro» و برای دو یورو «dos euros».",
+     "examplesFr": [
+      "Un euro.",
+      "Dos euros el kilo."
+     ],
+     "noteId": "numeros"
+    },
+    {
+     "tipFa": "در زمان حال، فعل «necesitar» برای «من» به «o» ختم می‌شود.",
+     "examplesFr": [
+      "Necesito fruta.",
+      "Necesito medio kilo de naranjas."
+     ],
+     "noteId": "presente-regular"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "food",
+    "prices"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo pedir fruta por peso.",
+     "Puedo preguntar el precio y confirmar el total."
+    ],
+    "goals": [
+     "ask_price_per_kilo",
+     "order_fruit_by_weight",
+     "confirm_total_price"
+    ],
+    "reviewOf": [
+     "es.a1.cafe",
+     "es.a1.cambio"
+    ],
+    "production": {
+     "promptFr": "Pide medio kilo de manzanas y pregunta cuánto cuesta.",
+     "promptFa": "نیم کیلو سیب بخواهید و قیمتش را بپرسید.",
+     "sampleAnswer": "Medio kilo de manzanas, por favor. ¿Cuánto es?",
+     "checklistFr": [
+      "Di qué fruta quieres.",
+      "Indica el peso.",
+      "Pregunta el precio."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Cuánto pesan las naranjas?",
+     "options": {
+      "a": "Un kilo",
+      "b": "Medio kilo",
+      "c": "Dos kilos"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Carmen": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver bob, round build, burgundy coat and black trousers"
+    },
+    "Gabriel": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short salt-and-pepper curls, medium build, blue work shirt and khaki pants"
+    }
+   }
+  },
+  {
+   "id": "es.a1.menu",
+   "targetLanguage": "es",
+   "titleFr": "El menú del día",
+   "objectiveFr": "Pregunta por el menú del día y elige dos platos.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Álvaro",
+     "french": "Hola, ¿qué tenéis hoy de menú?",
+     "persian": "سلام، امروز در منوی روز چه غذاهایی دارید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Diego",
+     "french": "De primero, gazpacho o sopa de pollo.",
+     "persian": "برای غذای اول، گاسپاچو یا سوپ مرغ داریم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Álvaro",
+     "french": "Hoy no quiero carne. ¿Qué lleva el gazpacho?",
+     "persian": "امروز گوشت نمی‌خواهم. گاسپاچو چه موادی دارد؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Diego",
+     "french": "Tomate, pepino, pimiento, ajo, pan y aceite.",
+     "persian": "گوجه‌فرنگی، خیار، فلفل دلمه‌ای، سیر، نان و روغن.",
+     "image": "images/es/a1/es.a1.menu-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Álvaro",
+     "french": "Perfecto, quiero el gazpacho. ¿Y de segundo?",
+     "persian": "عالی است، گاسپاچو می‌خواهم. برای غذای دوم چه دارید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Diego",
+     "french": "Tenemos pollo asado o tortilla de patatas.",
+     "persian": "مرغ بریان یا املت سیب‌زمینی داریم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Álvaro",
+     "french": "Pues la tortilla de patatas, por favor.",
+     "persian": "پس املت سیب‌زمینی لطفاً."
+    },
+    {
+     "id": "t8",
+     "speaker": "Diego",
+     "french": "¡Buena elección! La tortilla está recién hecha.",
+     "persian": "انتخاب خوبی است! املت را همین الان درست کرده‌ایم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "de primero",
+     "persian": "برای غذای اول"
+    },
+    {
+     "french": "la sopa de pollo",
+     "persian": "سوپ مرغ"
+    },
+    {
+     "french": "¿Qué lleva el gazpacho?",
+     "persian": "گاسپاچو چه موادی دارد؟"
+    },
+    {
+     "french": "de segundo",
+     "persian": "برای غذای دوم"
+    },
+    {
+     "french": "la tortilla de patatas",
+     "persian": "املت سیب‌زمینی"
+    }
+   ],
+   "usageNoteFa": "در منوی روز در اسپانیا، «de primero» و «de segundo» به ترتیب به غذای اول و دوم اشاره می‌کنند.",
+   "questions": [
+    {
+     "id": "es.a1.menu.q1",
+     "exercise": {
+      "id": "es.a1.menu.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص غذاهای اول منوی روز"
+      },
+      "stimulus": "Álvaro: Hola, ¿qué tenéis hoy de menú?\nDiego: De primero, gazpacho o sopa de pollo.",
+      "prompt": {
+       "fr": "¿Qué ofrece Diego de primero?",
+       "fa": "دیگو برای غذای اول چه پیشنهاد می‌دهد؟"
+      },
+      "options": {
+       "a": "Gazpacho o tortilla",
+       "b": "Pollo asado o sopa de pollo",
+       "c": "Gazpacho o sopa de pollo"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "De primero, gazpacho o sopa de pollo.",
+      "feedback": {
+       "fa": "دیگو برای غذای اول گاسپاچو یا سوپ مرغ پیشنهاد می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "املت گزینهٔ غذای دوم است.",
+       "b": "مرغ بریان را دیگو برای غذای دوم پیشنهاد می‌دهد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.menu.q2",
+     "exercise": {
+      "id": "es.a1.menu.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن دلیل پرسش دربارهٔ مواد غذا"
+      },
+      "stimulus": "Álvaro: Hoy no quiero carne. ¿Qué lleva el gazpacho?\nDiego: Tomate, pepino, pimiento, ajo, pan y aceite.",
+      "prompt": {
+       "fr": "¿Qué no quiere comer Álvaro hoy?",
+       "fa": "آلوارو امروز چه چیزی نمی‌خواهد بخورد؟"
+      },
+      "options": {
+       "a": "La carne",
+       "b": "El pan",
+       "c": "El ajo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Hoy no quiero carne. ¿Qué lleva el gazpacho?",
+      "feedback": {
+       "fa": "آلوارو می‌گوید امروز گوشت نمی‌خواهد."
+      },
+      "distractorFeedback": {
+       "b": "دیگو نان را در فهرست مواد گاسپاچو می‌آورد. آلوارو امروز گوشت نمی‌خواهد.",
+       "c": "آلوارو دربارهٔ گوشت حرف می‌زند و سیر را دیگو نام می‌برد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.menu.q3",
+     "exercise": {
+      "id": "es.a1.menu.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "صرف فعل خواستن برای اول شخص مفرد"
+      },
+      "stimulus": "Hoy no ___ carne. ¿Qué lleva el gazpacho?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "querer",
+       "b": "quiero",
+       "c": "queriendo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Hoy no",
+      "feedback": {
+       "fa": "برای گفتن «نمی‌خواهم» از «no quiero» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "«querer» مصدر است. اینجا فعل صرف‌شده لازم است.",
+       "c": "«queriendo» به‌تنهایی فعل اصلی این جمله نیست."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.menu.q4",
+     "exercise": {
+      "id": "es.a1.menu.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "شناخت مواد گاسپاچو"
+      },
+      "stimulus": "Álvaro: Hoy no quiero carne. ¿Qué lleva el gazpacho?\nDiego: Tomate, pepino, pimiento, ajo, pan y aceite.",
+      "prompt": {
+       "fr": "¿Qué ingrediente menciona Diego?",
+       "fa": "دیگو از کدام مادهٔ غذایی نام می‌برد؟"
+      },
+      "options": {
+       "a": "La patata",
+       "b": "El pollo",
+       "c": "El pepino"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Tomate, pepino, pimiento, ajo, pan y aceite.",
+      "feedback": {
+       "fa": "دیگو در فهرست مواد گاسپاچو از خیار نام می‌برد."
+      },
+      "distractorFeedback": {
+       "a": "سیب‌زمینی در فهرست مواد گاسپاچو نیست.",
+       "b": "مرغ در فهرست مواد گاسپاچو نیست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.menu.q5",
+     "exercise": {
+      "id": "es.a1.menu.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص انتخاب غذای دوم"
+      },
+      "stimulus": "Álvaro: Perfecto, quiero el gazpacho. ¿Y de segundo?\nDiego: Tenemos pollo asado o tortilla de patatas.\nÁlvaro: Pues la tortilla de patatas, por favor.",
+      "prompt": {
+       "fr": "¿Qué pide Álvaro de segundo?",
+       "fa": "آلوارو برای غذای دوم چه سفارش می‌دهد؟"
+      },
+      "options": {
+       "a": "La tortilla de patatas",
+       "b": "El pollo asado",
+       "c": "El gazpacho"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Pues la tortilla de patatas, por favor.",
+      "feedback": {
+       "fa": "آلوارو برای غذای دوم املت سیب‌زمینی را انتخاب می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "مرغ بریان یکی از گزینه‌هاست. آلوارو املت را انتخاب می‌کند.",
+       "c": "گاسپاچو انتخاب آلوارو برای غذای اول است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.menu.q6",
+     "reorder": {
+      "id": "es.a1.menu.q6",
+      "sentence": "¿Qué lleva el gazpacho?",
+      "tokens": [
+       "el",
+       "¿Qué",
+       "gazpacho?",
+       "lleva"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.menu.webp",
+   "grammarNoteIds": [
+    "presente-cambio-vocalico",
+    "negacion"
+   ],
+   "unitId": "es.a1.u6",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، برای «من» در فعل «querer» اولین «e» به «ie» تبدیل می‌شود و می‌گوییم «quiero».",
+     "examplesFr": [
+      "Quiero el gazpacho.",
+      "Quiero la tortilla de patatas."
+     ],
+     "noteId": "presente-cambio-vocalico"
+    },
+    {
+     "tipFa": "در این دو جمله برای گفتن «نمی‌خواهم»، «no» را پیش از «quiero» می‌آوریم.",
+     "examplesFr": [
+      "Hoy no quiero carne.",
+      "No quiero pollo."
+     ],
+     "noteId": "negacion"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "cafe"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar qué hay en el menú del día.",
+     "Puedo elegir un primer plato y un segundo plato."
+    ],
+    "goals": [
+     "ask_about_daily_menu",
+     "choose_two_courses"
+    ],
+    "reviewOf": [
+     "es.a1.cafe",
+     "es.a1.fruta"
+    ],
+    "production": {
+     "promptFr": "Pregunta por el menú del día y pide dos platos sin carne.",
+     "promptFa": "دربارهٔ منوی روز بپرسید و دو غذا بدون گوشت سفارش دهید.",
+     "sampleAnswer": "¿Qué tenéis hoy de menú? De primero quiero gazpacho y de segundo, tortilla de patatas.",
+     "checklistFr": [
+      "Pregunta por el menú.",
+      "Elige un primer plato sin carne.",
+      "Elige un segundo plato sin carne."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Qué plato está recién hecho?",
+     "options": {
+      "a": "El pollo asado",
+      "b": "El gazpacho",
+      "c": "La tortilla de patatas"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Álvaro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy hair, broad shoulders, navy polo and chinos"
+    },
+    "Diego": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Close black curls, stocky build, white shirt and green apron"
+    }
+   }
+  },
+  {
+   "id": "es.a1.merienda",
+   "targetLanguage": "es",
+   "titleFr": "¿Te gustan los churros?",
+   "objectiveFr": "Di qué te gusta y qué no te gusta a la hora de merendar.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Dani",
+     "french": "¡Abuela, mira qué churros tan grandes!",
+     "persian": "مامان‌بزرگ، ببین چه چوروس‌های بزرگی!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lola",
+     "french": "¿Te gustan los churros con chocolate caliente?",
+     "persian": "چوروس با شکلات داغ دوست داری؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Dani",
+     "french": "Me encantan los churros, pero no me gusta el chocolate caliente.",
+     "persian": "چوروس را خیلی دوست دارم، ولی شکلات داغ دوست ندارم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Lola",
+     "french": "Compartimos una ración de churros.",
+     "persian": "پس یک پرس چوروس را با هم می‌خوریم.",
+     "image": "images/es/a1/es.a1.merienda-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Dani",
+     "french": "¡Vale! Yo quiero un zumo de naranja.",
+     "persian": "باشه! من یک لیوان آب‌پرتقال می‌خواهم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lola",
+     "french": "Y para mí, un chocolate caliente.",
+     "persian": "برای من هم یک شکلات داغ."
+    },
+    {
+     "id": "t7",
+     "speaker": "Dani",
+     "french": "¡Mira, abuela! ¡Hay seis churros!",
+     "persian": "ببین، مامان‌بزرگ! شش تا چوروس داریم!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Lola",
+     "french": "Tres para ti y tres para mí.",
+     "persian": "سه تا برای تو و سه تا برای من."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "¿Te gustan los churros con chocolate caliente?",
+     "persian": "چوروس با شکلات داغ دوست داری؟"
+    },
+    {
+     "french": "el chocolate caliente",
+     "persian": "شکلات داغ"
+    },
+    {
+     "french": "una ración de churros",
+     "persian": "یک پرس چوروس"
+    },
+    {
+     "french": "un zumo de naranja",
+     "persian": "یک لیوان آب‌پرتقال"
+    },
+    {
+     "french": "para ti",
+     "persian": "برای تو"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا برای سفارش یک پرس چوروس می‌توانید بگویید «Una ración de churros, por favor».",
+   "questions": [
+    {
+     "id": "es.a1.merienda.q1",
+     "exercise": {
+      "id": "es.a1.merienda.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص خوراکی مورد علاقهٔ دانی"
+      },
+      "stimulus": "Dani: ¡Abuela, mira qué churros tan grandes!\nLola: ¿Te gustan los churros con chocolate caliente?\nDani: Me encantan los churros, pero no me gusta el chocolate caliente.",
+      "prompt": {
+       "fr": "¿Qué le encanta a Dani?",
+       "fa": "دانی چه چیزی را خیلی دوست دارد؟"
+      },
+      "options": {
+       "a": "El chocolate caliente",
+       "b": "El zumo de naranja",
+       "c": "Los churros"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Me encantan los churros, pero no me gusta el chocolate caliente.",
+      "feedback": {
+       "fa": "دانی با «Me encantan los churros» می‌گوید چوروس را خیلی دوست دارد."
+      },
+      "distractorFeedback": {
+       "a": "دانی می‌گوید شکلات داغ دوست ندارد.",
+       "b": "دانی در این بخش از چوروس حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.merienda.q2",
+     "exercise": {
+      "id": "es.a1.merienda.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی فعل با اسم جمع"
+      },
+      "stimulus": "¿Te ___ los churros con chocolate caliente?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "gusta",
+       "b": "gustan",
+       "c": "gustamos"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "los churros",
+      "feedback": {
+       "fa": "چون «los churros» جمع است، فعل به شکل «gustan» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«gusta» برای اسم مفرد است. «los churros» جمع است.",
+       "c": "«gustamos» با فاعل «ما» می‌آید. اینجا فاعل «los churros» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.merienda.q3",
+     "exercise": {
+      "id": "es.a1.merienda.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن پیشنهاد لولا"
+      },
+      "stimulus": "Dani: Me encantan los churros, pero no me gusta el chocolate caliente.\nLola: Compartimos una ración de churros.",
+      "prompt": {
+       "fr": "¿Qué propone Lola?",
+       "fa": "لولا چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Compartir una ración de churros",
+       "b": "Pedir dos raciones de churros",
+       "c": "Compartir un chocolate caliente"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Compartimos una ración de churros.",
+      "feedback": {
+       "fa": "لولا پیشنهاد می‌دهد یک پرس چوروس را با هم بخورند."
+      },
+      "distractorFeedback": {
+       "b": "لولا می‌گوید «una ración».",
+       "c": "لولا پیشنهاد می‌دهد چوروس را با هم بخورند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.merienda.q4",
+     "exercise": {
+      "id": "es.a1.merienda.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص نوشیدنی دانی"
+      },
+      "stimulus": "Dani: ¡Vale! Yo quiero un zumo de naranja.\nLola: Y para mí, un chocolate caliente.",
+      "prompt": {
+       "fr": "¿Qué quiere beber Dani?",
+       "fa": "دانی چه نوشیدنی‌ای می‌خواهد؟"
+      },
+      "options": {
+       "a": "Un chocolate caliente",
+       "b": "Un zumo de naranja",
+       "c": "Un vaso de leche"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Vale! Yo quiero un zumo de naranja.",
+      "feedback": {
+       "fa": "دانی آب‌پرتقال می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "شکلات داغ سفارش لولاست.",
+       "c": "دانی می‌گوید «un zumo de naranja»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.merienda.q5",
+     "exercise": {
+      "id": "es.a1.merienda.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک جملهٔ منفی دربارهٔ سلیقه"
+      },
+      "stimulus": "Dani: Me encantan los churros, pero no me gusta el chocolate caliente.",
+      "prompt": {
+       "fr": "¿Qué no le gusta a Dani?",
+       "fa": "دانی چه چیزی را دوست ندارد؟"
+      },
+      "options": {
+       "a": "Los churros",
+       "b": "El zumo de naranja",
+       "c": "El chocolate caliente"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Me encantan los churros, pero no me gusta el chocolate caliente.",
+      "feedback": {
+       "fa": "دانی می‌گوید شکلات داغ دوست ندارد."
+      },
+      "distractorFeedback": {
+       "a": "دانی چوروس را خیلی دوست دارد.",
+       "b": "در این جمله دربارهٔ آب‌پرتقال حرفی نیست. دانی شکلات داغ را دوست ندارد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.merienda.q6",
+     "reorder": {
+      "id": "es.a1.merienda.q6",
+      "sentence": "Compartimos una ración de churros.",
+      "tokens": [
+       "ración",
+       "Compartimos",
+       "churros.",
+       "una",
+       "de"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.merienda.webp",
+   "grammarNoteIds": [
+    "gustar",
+    "negacion"
+   ],
+   "unitId": "es.a1.u6",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "در این جمله‌ها چیزی که دوست داریم فاعل است. اگر فاعل مفرد باشد «gusta» و اگر جمع باشد «gustan» می‌گوییم.",
+     "examplesFr": [
+      "Me gusta el chocolate caliente.",
+      "Me gustan los churros."
+     ],
+     "noteId": "gustar"
+    },
+    {
+     "tipFa": "برای گفتن اینکه چیزی را دوست ندارید، «no» را پیش از «me gusta» یا «me gustan» می‌آورید.",
+     "examplesFr": [
+      "No me gusta el chocolate caliente.",
+      "No me gustan los churros."
+     ],
+     "noteId": "negacion"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo decir qué alimentos me gustan y cuáles no."
+    ],
+    "goals": [
+     "express_food_likes",
+     "express_food_dislikes"
+    ],
+    "reviewOf": [
+     "es.a1.menu"
+    ],
+    "production": {
+     "promptFr": "Di qué te gusta y qué no te gusta para merendar.",
+     "promptFa": "بگویید برای عصرانه چه چیزی را دوست دارید و چه چیزی را دوست ندارید.",
+     "sampleAnswer": "Me gustan los churros, pero no me gusta el chocolate caliente.",
+     "checklistFr": [
+      "Di qué te gusta.",
+      "Di qué no te gusta.",
+      "Usa gusta o gustan según el alimento."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Cuántos churros son para Dani?",
+     "options": {
+      "a": "Dos",
+      "b": "Tres",
+      "c": "Seis"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Dani": {
+     "gender": "male",
+     "age": "child",
+     "look": "Straight black bowl cut, small build, red hoodie and denim shorts"
+    },
+    "Lola": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver hair in a bun, tall and slim, navy dress and patterned scarf"
+    }
+   }
+  }
+ ]
+}

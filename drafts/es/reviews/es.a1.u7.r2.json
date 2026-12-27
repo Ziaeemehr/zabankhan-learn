@@ -1,0 +1,56 @@
+{
+  "unit": "es.a1.u7",
+  "round": 2,
+  "findings": [
+    {
+      "id": "es.a1.dentista.q5",
+      "severity": "major",
+      "problem": "The feedback for 'los' says the article for telling time is feminine, which is false: 'los' is masculine plural and never used for time.",
+      "fix": "Say that 'los' is a masculine plural article and is not used for the hour.",
+      "open": false
+    },
+    {
+      "id": "es.a1.peluqueria.q5",
+      "severity": "major",
+      "problem": "The feedback for 'cerras' says the e changes to ie in that form, which is false; 'cerras' keeps the e and is a misspelling of 'cierras'.",
+      "fix": "Say that 'cerras' lacks the e to ie change and that the tú form is 'cierras'.",
+      "open": false
+    },
+    {
+      "id": "es.a1.peluqueria.q5",
+      "severity": "minor",
+      "problem": "In the gap '¿Y a qué hora ___?' 'cierramos' and 'cierra' are grammatical with other subjects, so the gap relies on the tú context to have one answer.",
+      "fix": "Keep the tú form. A stronger gap line with a subject fixed by the dialogue would remove the doubt.",
+      "open": false
+    },
+    {
+      "id": "es.a1.peluqueria.q1",
+      "severity": "minor",
+      "problem": "The feedback for 'Corta el pelo a Nuria' repeats that Beatriz is closing and does not say why cutting hair is wrong.",
+      "fix": "Say that Beatriz is closing now and offers the haircut later at nine.",
+      "open": false
+    },
+    {
+      "id": "es.a1.peluqueria.q3",
+      "severity": "minor",
+      "problem": "The feedback for 'Hasta las doce' is unclear: it says 'las doce' is twelve without saying the salon closes at one.",
+      "fix": "Say that twelve is not in the dialogue and Beatriz closes at one.",
+      "open": false
+    },
+    {
+      "id": "es.a1.ensayo.q4",
+      "severity": "minor",
+      "problem": "The feedback for 'A las cinco y media' only repeats that Clara suggests 6:30 and does not say that 5:30 is wrong.",
+      "fix": "Say that it is not 5:30 and that Clara suggests 6:30.",
+      "open": false
+    },
+    {
+      "id": "es.a1.ensayo",
+      "severity": "minor",
+      "problem": "The vocabulary item '¿ensayamos juntos?' is lower case and does not match the dialogue line '¿Ensayamos juntos?'.",
+      "fix": "Use '¿Ensayamos juntos?' with a capital E.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: the open item is closed, because the stimulus addresses one person with tu."
+}

@@ -1,0 +1,1119 @@
+{
+ "unit": {
+  "id": "es.a1.u9",
+  "level": "A1",
+  "titleFr": "Tiempo libre",
+  "titleFa": "اوقات فراغت",
+  "order": 9,
+  "cover": "music",
+  "file": "a1/es.a1.u9.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u9.review.application",
+    "exercise": {
+     "id": "es.a1.u9.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص نقش هر نفر در اجرای دونفره"
+     },
+     "stimulus": "Clara: ¡Me encanta! ¿Hacemos un dúo?\nHugo: ¡Vale! Yo toco la guitarra y tú cantas.",
+     "prompt": {
+      "fr": "¿Qué hacen Hugo y Clara en el dúo?",
+      "fa": "هوگو و کلارا در اجرای دونفره چه نقشی دارند؟"
+     },
+     "options": {
+      "a": "Hugo canta y Clara toca.",
+      "b": "Los dos cantan.",
+      "c": "Hugo toca y Clara canta."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "¡Vale! Yo toco la guitarra y tú cantas.",
+     "feedback": {
+      "fa": "هوگو گیتار می‌زند و کلارا آواز می‌خواند."
+     },
+     "distractorFeedback": {
+      "a": "هوگو می‌گوید خودش گیتار می‌زند.",
+      "b": "کلارا می‌خواند و هوگو او را با گیتار همراهی می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u9.assessment.application",
+    "exercise": {
+     "id": "es.a1.u9.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "درک توافق دربارهٔ فیلم و ساعت نمایش"
+     },
+     "stimulus": "Lucía: Mira, la próxima sesión es a las siete.\nÁlvaro: ¿Vamos a ver la película de aventuras a esa hora?\nLucía: ¡Vale! Voy a comprar dos entradas.",
+     "prompt": {
+      "fr": "¿Qué plan aceptan Lucía y Álvaro?",
+      "fa": "لوسیا و آلوارو قرار می‌گذارند چه کار کنند؟"
+     },
+     "options": {
+      "a": "Ver la comedia a las seis.",
+      "b": "Ver la película de aventuras a las siete.",
+      "c": "Ver la película de aventuras a las seis."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Lucía: Mira, la próxima sesión es a las siete.\nÁlvaro: ¿Vamos a ver la película de aventuras a esa hora?\nLucía: ¡Vale! Voy a comprar dos entradas.",
+     "feedback": {
+      "fa": "قرار می‌گذارند فیلم ماجراجویی را در سانس ساعت هفت ببینند."
+     },
+     "distractorFeedback": {
+      "a": "آلوارو پیشنهاد می‌دهد فیلم ماجراجویی را ببینند و لوسیا قبول می‌کند.",
+      "c": "سانس بعدی ساعت هفت است."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.guitarra",
+   "targetLanguage": "es",
+   "titleFr": "Toco la guitarra",
+   "objectiveFr": "Habla de tus aficiones musicales y elige qué hacer en un dúo.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Hugo",
+     "french": "Clara, ¿tocas la guitarra en el club?",
+     "persian": "کلارا، توی باشگاه موسیقی گیتار می‌زنی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Clara",
+     "french": "Sí, y hoy quiero tocar yo.",
+     "persian": "آره، امروز می‌خوام خودم گیتار بزنم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Hugo",
+     "french": "¡Yo también! Solo hay una guitarra.",
+     "persian": "من هم همین‌طور! فقط یه گیتار هست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Clara",
+     "french": "Bueno, también canto en el coro.",
+     "persian": "خب، من توی گروه کر هم می‌خونم.",
+     "image": "images/es/a1/es.a1.guitarra-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Hugo",
+     "french": "¿Te gusta cantar?",
+     "persian": "دوست داری آواز بخونی؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Clara",
+     "french": "¡Me encanta! ¿Hacemos un dúo?",
+     "persian": "عاشقشم! دونفره اجرا کنیم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Hugo",
+     "french": "¡Vale! Yo toco la guitarra y tú cantas.",
+     "persian": "باشه! من گیتار می‌زنم و تو می‌خونی."
+    },
+    {
+     "id": "t8",
+     "speaker": "Clara",
+     "french": "¡Genial! ¿Ensayamos después de clase?",
+     "persian": "عالیه! بعد از کلاس تمرین کنیم؟"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "toco la guitarra",
+     "persian": "گیتار می‌زنم"
+    },
+    {
+     "french": "el coro",
+     "persian": "گروه کر"
+    },
+    {
+     "french": "me encanta",
+     "persian": "عاشقشم"
+    },
+    {
+     "french": "¿Hacemos un dúo?",
+     "persian": "دونفره اجرا کنیم؟"
+    },
+    {
+     "french": "después de clase",
+     "persian": "بعد از کلاس"
+    }
+   ],
+   "usageNoteFa": "در اسپانیا «¡Vale!» در گفت‌وگوی دوستانه یعنی «باشه!».",
+   "questions": [
+    {
+     "id": "es.a1.guitarra.q1",
+     "exercise": {
+      "id": "es.a1.guitarra.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص انتخاب اول کلارا"
+      },
+      "stimulus": "Hugo: Clara, ¿tocas la guitarra en el club?\nClara: Sí, y hoy quiero tocar yo.",
+      "prompt": {
+       "fr": "¿Qué quiere hacer Clara hoy?",
+       "fa": "کلارا امروز می‌خواهد چه کار کند؟"
+      },
+      "options": {
+       "a": "Cantar en el coro",
+       "b": "Tocar la guitarra",
+       "c": "Escuchar a Hugo"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sí, y hoy quiero tocar yo.",
+      "feedback": {
+       "fa": "کلارا امروز می‌خواهد خودش گیتار بزند."
+      },
+      "distractorFeedback": {
+       "a": "کلارا می‌گوید امروز می‌خواهد خودش گیتار بزند.",
+       "c": "کلارا می‌گوید خودش می‌خواهد بنوازد."
+      }
+     }
+    },
+    {
+     "id": "es.a1.guitarra.q2",
+     "exercise": {
+      "id": "es.a1.guitarra.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تعداد گیتارها"
+      },
+      "stimulus": "Clara: Sí, y hoy quiero tocar yo.\nHugo: ¡Yo también! Solo hay una guitarra.",
+      "prompt": {
+       "fr": "¿Cuántas guitarras hay?",
+       "fa": "چند گیتار هست؟"
+      },
+      "options": {
+       "a": "Dos",
+       "b": "Tres",
+       "c": "Una"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¡Yo también! Solo hay una guitarra.",
+      "feedback": {
+       "fa": "هوگو می‌گوید فقط یک گیتار هست."
+      },
+      "distractorFeedback": {
+       "a": "هر دو می‌خواهند بنوازند، اما فقط یک گیتار دارند.",
+       "b": "هوگو از یک گیتار حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.guitarra.q3",
+     "exercise": {
+      "id": "es.a1.guitarra.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن اینکه کلارا کجا آواز می‌خواند"
+      },
+      "stimulus": "Clara: Bueno, también canto en el coro.",
+      "prompt": {
+       "fr": "¿Dónde canta Clara?",
+       "fa": "کلارا کجا آواز می‌خواند؟"
+      },
+      "options": {
+       "a": "En el coro",
+       "b": "En casa",
+       "c": "En la calle"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Bueno, también canto en el coro.",
+      "feedback": {
+       "fa": "کلارا در گروه کر آواز می‌خواند."
+      },
+      "distractorFeedback": {
+       "b": "کلارا می‌گوید در گروه کر می‌خواند.",
+       "c": "«En el coro» یعنی در گروه کر."
+      }
+     }
+    },
+    {
+     "id": "es.a1.guitarra.q4",
+     "exercise": {
+      "id": "es.a1.guitarra.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک پیشنهاد کلارا"
+      },
+      "stimulus": "Hugo: ¿Te gusta cantar?\nClara: ¡Me encanta! ¿Hacemos un dúo?",
+      "prompt": {
+       "fr": "¿Qué propone Clara?",
+       "fa": "کلارا چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Comprar una guitarra",
+       "b": "Hacer un dúo",
+       "c": "Cantar en el coro"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Me encanta! ¿Hacemos un dúo?",
+      "feedback": {
+       "fa": "کلارا پیشنهاد می‌دهد دونفره اجرا کنند."
+      },
+      "distractorFeedback": {
+       "a": "کلارا دربارهٔ خرید گیتار حرفی نمی‌زند.",
+       "c": "کلارا پیشنهاد می‌دهد با هوگو دونفره اجرا کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.guitarra.q5",
+     "exercise": {
+      "id": "es.a1.guitarra.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل"
+      },
+      "stimulus": "¡Vale! Yo toco la guitarra y tú ___.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "canto",
+       "b": "canta",
+       "c": "cantas"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¡Vale! Yo toco la guitarra y tú ___.",
+      "feedback": {
+       "fa": "با «tú» شکل درست فعل «cantas» است."
+      },
+      "distractorFeedback": {
+       "a": "«Canto» برای «yo» است.",
+       "b": "«Canta» برای «él»، «ella» یا «usted» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.guitarra.q6",
+     "reorder": {
+      "id": "es.a1.guitarra.q6",
+      "sentence": "¿Te gusta cantar?",
+      "tokens": [
+       "cantar?",
+       "gusta",
+       "¿Te"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.guitarra.webp",
+   "grammarNoteIds": [
+    "presente-regular",
+    "gustar"
+   ],
+   "unitId": "es.a1.u9",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، در فعل‌های باقاعدهٔ گروه «-ar»، به‌جای «-ar» برای «yo» پسوند «-o» و برای «tú» پسوند «-as» می‌آید.",
+     "examplesFr": [
+      "Yo toco la guitarra.",
+      "Tú cantas."
+     ],
+     "noteId": "presente-regular"
+    },
+    {
+     "tipFa": "برای گفتن اینکه کاری را دوست دارید، بعد از «me gusta» مصدر فعل را بیاورید. برای پرسیدن از دوستتان از «te gusta» استفاده کنید.",
+     "examplesFr": [
+      "Me gusta cantar.",
+      "¿Te gusta tocar la guitarra?"
+     ],
+     "noteId": "gustar"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo hablar de mis aficiones musicales.",
+     "Puedo elegir mi papel en un dúo."
+    ],
+    "goals": [
+     "talk_about_musical_hobbies",
+     "choose_a_role_in_a_duet"
+    ],
+    "reviewOf": [
+     "es.a1.merienda",
+     "es.a1.ensayo"
+    ],
+    "production": {
+     "promptFr": "Habla con un amigo. Di qué te gusta hacer y qué papel eliges en el dúo.",
+     "promptFa": "با دوستی صحبت کنید. بگویید چه کاری را دوست دارید و در اجرای دونفره چه نقشی را انتخاب می‌کنید.",
+     "sampleAnswer": "Me gusta tocar la guitarra. ¿Hacemos un dúo? Yo toco y tú cantas.",
+     "checklistFr": [
+      "Di qué te gusta hacer.",
+      "Elige tu papel en el dúo."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Cuándo propone Clara ensayar?",
+     "options": {
+      "a": "Antes de clase",
+      "b": "Después de clase",
+      "c": "Por la noche"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Hugo": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Copper curls, lean build, green sweatshirt and cargo pants"
+    },
+    "Clara": {
+     "gender": "female",
+     "age": "teen",
+     "look": "Long straight black hair, tall and slender, purple hoodie and jeans"
+    }
+   }
+  },
+  {
+   "id": "es.a1.piscina",
+   "targetLanguage": "es",
+   "titleFr": "Los sábados nado",
+   "objectiveFr": "Di cuándo y con qué frecuencia practicas un deporte.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Paula",
+     "french": "Luis, ¿nada usted aquí a menudo?",
+     "persian": "لوئیس، شما اینجا زیاد شنا می‌کنید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Luis",
+     "french": "Sí, dos veces por semana. ¿Y usted?",
+     "persian": "بله، هفته‌ای دو بار. شما چطور؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Paula",
+     "french": "Yo solo nado los sábados.",
+     "persian": "من فقط شنبه‌ها شنا می‌کنم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Luis",
+     "french": "¡Qué bien! Yo nado los martes y los sábados.",
+     "persian": "چه خوب! من سه‌شنبه‌ها و شنبه‌ها شنا می‌کنم.",
+     "image": "images/es/a1/es.a1.piscina-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Paula",
+     "french": "¿A qué hora viene los sábados?",
+     "persian": "شنبه‌ها چه ساعتی می‌آیید؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Luis",
+     "french": "A las nueve. ¿Le va bien?",
+     "persian": "ساعت نه. برای شما مناسب است؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Paula",
+     "french": "Perfecto. ¿Compartimos una calle?",
+     "persian": "عالی است. در یک مسیر با هم شنا کنیم؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Luis",
+     "french": "De acuerdo. ¡Hasta el sábado!",
+     "persian": "موافقم. تا شنبه!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "a menudo",
+     "persian": "اغلب"
+    },
+    {
+     "french": "dos veces por semana",
+     "persian": "هفته‌ای دو بار"
+    },
+    {
+     "french": "los sábados",
+     "persian": "شنبه‌ها"
+    },
+    {
+     "french": "a las nueve",
+     "persian": "ساعت نه"
+    },
+    {
+     "french": "¿Compartimos una calle?",
+     "persian": "در یک مسیر با هم شنا کنیم؟"
+    }
+   ],
+   "usageNoteFa": "در استخر، «la calle» یعنی مسیر شنا که معمولاً با طناب‌های شناور از مسیرهای دیگر جدا می‌شود.",
+   "questions": [
+    {
+     "id": "es.a1.piscina.q1",
+     "exercise": {
+      "id": "es.a1.piscina.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص دفعات شنا در هفته"
+      },
+      "stimulus": "Paula: Luis, ¿nada usted aquí a menudo?\nLuis: Sí, dos veces por semana. ¿Y usted?",
+      "prompt": {
+       "fr": "¿Cuántas veces por semana nada Luis?",
+       "fa": "لوئیس هفته‌ای چند بار شنا می‌کند؟"
+      },
+      "options": {
+       "a": "Una vez",
+       "b": "Dos veces",
+       "c": "Tres veces"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Sí, dos veces por semana. ¿Y usted?",
+      "feedback": {
+       "fa": "لوئیس هفته‌ای دو بار شنا می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "لوئیس می‌گوید «dos veces».",
+       "c": "«Dos veces» یعنی دو بار."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piscina.q2",
+     "exercise": {
+      "id": "es.a1.piscina.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص روز شنای پائولا"
+      },
+      "stimulus": "Paula: Yo solo nado los sábados.",
+      "prompt": {
+       "fr": "¿Cuándo nada Paula?",
+       "fa": "پائولا چه روزهایی شنا می‌کند؟"
+      },
+      "options": {
+       "a": "Solo los martes",
+       "b": "Los martes y los sábados",
+       "c": "Solo los sábados"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Yo solo nado los sábados.",
+      "feedback": {
+       "fa": "پائولا فقط شنبه‌ها شنا می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "پائولا از شنبه‌ها حرف می‌زند.",
+       "b": "«Solo» یعنی فقط. پائولا فقط شنبه‌ها شنا می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piscina.q3",
+     "exercise": {
+      "id": "es.a1.piscina.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص روز مشترک شنا"
+      },
+      "stimulus": "Paula: Yo solo nado los sábados.\nLuis: ¡Qué bien! Yo nado los martes y los sábados.",
+      "prompt": {
+       "fr": "¿Qué día nadan los dos?",
+       "fa": "هر دو چه روزی شنا می‌کنند؟"
+      },
+      "options": {
+       "a": "El sábado",
+       "b": "El martes",
+       "c": "El domingo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Paula: Yo solo nado los sábados.\nLuis: ¡Qué bien! Yo nado los martes y los sábados.",
+      "feedback": {
+       "fa": "هر دو شنبه‌ها شنا می‌کنند."
+      },
+      "distractorFeedback": {
+       "b": "فقط لوئیس سه‌شنبه‌ها شنا می‌کند.",
+       "c": "هر دو از شنبه‌ها حرف می‌زنند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piscina.q4",
+     "exercise": {
+      "id": "es.a1.piscina.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن ساعت شنای لوئیس"
+      },
+      "stimulus": "Paula: ¿A qué hora viene los sábados?\nLuis: A las nueve. ¿Le va bien?",
+      "prompt": {
+       "fr": "¿A qué hora viene Luis los sábados?",
+       "fa": "لوئیس شنبه‌ها چه ساعتی می‌آید؟"
+      },
+      "options": {
+       "a": "A las ocho",
+       "b": "A las diez",
+       "c": "A las nueve"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "A las nueve. ¿Le va bien?",
+      "feedback": {
+       "fa": "لوئیس شنبه‌ها ساعت نه می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«Nueve» یعنی نه.",
+       "b": "لوئیس می‌گوید «A las nueve»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.piscina.q5",
+     "exercise": {
+      "id": "es.a1.piscina.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل"
+      },
+      "stimulus": "Yo solo ___ los sábados.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "nada",
+       "b": "nado",
+       "c": "nadas"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Yo solo ___ los sábados.",
+      "feedback": {
+       "fa": "با «yo» می‌گوییم «nado»."
+      },
+      "distractorFeedback": {
+       "a": "«Nada» شکل فعل برای «usted» یا سوم شخص مفرد است.",
+       "c": "«Nadas» با «tú» می‌آید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.piscina.q6",
+     "reorder": {
+      "id": "es.a1.piscina.q6",
+      "sentence": "¿Compartimos una calle?",
+      "tokens": [
+       "calle?",
+       "una",
+       "¿Compartimos"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.piscina.webp",
+   "grammarNoteIds": [
+    "presente-regular",
+    "hora-y-fecha"
+   ],
+   "unitId": "es.a1.u9",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، برای گفتن «من شنا می‌کنم» از «nado» و برای خطاب محترمانه به یک نفر از «nada» استفاده کنید.",
+     "examplesFr": [
+      "Yo nado los sábados.",
+      "¿Nada usted aquí a menudo?"
+     ],
+     "noteId": "presente-regular"
+    },
+    {
+     "tipFa": "برای گفتن اینکه کاری را هر هفته در روز معینی انجام می‌دهید، نام آن روز را به‌صورت جمع و با «los» بیاورید. برای گفتن ساعت نه از «a las nueve» استفاده کنید.",
+     "examplesFr": [
+      "Nado los sábados.",
+      "Vengo a las nueve."
+     ],
+     "noteId": "hora-y-fecha"
+    }
+   ],
+   "resourceTags": [
+    "hobbies",
+    "time"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo decir cuántas veces por semana hago deporte.",
+     "Puedo decir qué días y a qué hora hago deporte."
+    ],
+    "goals": [
+     "state_sport_frequency",
+     "give_sports_schedule"
+    ],
+    "reviewOf": [
+     "es.a1.ensayo",
+     "es.a1.guitarra"
+    ],
+    "production": {
+     "promptFr": "Di qué deporte practicas, cuántas veces por semana y cuándo.",
+     "promptFa": "بگویید چه ورزشی می‌کنید و هفته‌ای چند بار، چه روزهایی و چه ساعتی ورزش می‌کنید.",
+     "sampleAnswer": "Nado dos veces por semana, los lunes y los jueves a las seis.",
+     "checklistFr": [
+      "Di qué deporte practicas.",
+      "Di cuántas veces por semana.",
+      "Indica los días y la hora."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Qué propone Paula?",
+     "options": {
+      "a": "Compartir una calle",
+      "b": "Cambiar de piscina",
+      "c": "Nadar el domingo"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Paula": {
+     "gender": "female",
+     "age": "adult",
+     "look": "High blonde ponytail, athletic build, black leggings and coral jacket"
+    },
+    "Luis": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White side-parted hair, lean build, tweed jacket and navy trousers"
+    }
+   }
+  },
+  {
+   "id": "es.a1.cine",
+   "targetLanguage": "es",
+   "titleFr": "¿Vamos al cine?",
+   "objectiveFr": "Propón una salida al cine y acuerda qué película ver y a qué hora.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Álvaro",
+     "french": "¿Qué película quieres ver, Lucía?",
+     "persian": "لوسیا، می‌خوای چه فیلمی ببینی؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lucía",
+     "french": "La comedia de las seis. ¿Compramos las entradas?",
+     "persian": "کمدیِ ساعت شش. بلیت‌ها رو بخریم؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Lucía",
+     "french": "¡Uy! No quedan entradas para la comedia.",
+     "persian": "ای وای! برای فیلم کمدی دیگه بلیتی نمونده.",
+     "image": "images/es/a1/es.a1.cine-2.webp"
+    },
+    {
+     "id": "t4",
+     "speaker": "Álvaro",
+     "french": "¿Quieres ver otra?",
+     "persian": "می‌خوای یه فیلم دیگه ببینی؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Lucía",
+     "french": "Mira, la próxima sesión es a las siete.",
+     "persian": "ببین، سانس بعدی ساعت هفت شروع می‌شه."
+    },
+    {
+     "id": "t6",
+     "speaker": "Álvaro",
+     "french": "¿Vamos a ver la película de aventuras a esa hora?",
+     "persian": "بریم فیلم ماجراجویی رو همون ساعت ببینیم؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Lucía",
+     "french": "¡Vale! Voy a comprar dos entradas.",
+     "persian": "باشه! می‌رم دو تا بلیت می‌خرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Álvaro",
+     "french": "Y yo voy a comprar palomitas.",
+     "persian": "من هم می‌رم پاپ‌کورن می‌خرم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la comedia",
+     "persian": "فیلم کمدی"
+    },
+    {
+     "french": "las entradas",
+     "persian": "بلیت‌ها"
+    },
+    {
+     "french": "la próxima sesión",
+     "persian": "سانس بعدی"
+    },
+    {
+     "french": "la película de aventuras",
+     "persian": "فیلم ماجراجویی"
+    },
+    {
+     "french": "comprar palomitas",
+     "persian": "پاپ‌کورن خریدن"
+    }
+   ],
+   "usageNoteFa": "در سینماهای اسپانیا برای هر سانس نمایش فیلم از واژهٔ «sesión» استفاده می‌کنند.",
+   "questions": [
+    {
+     "id": "es.a1.cine.q1",
+     "exercise": {
+      "id": "es.a1.cine.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص انتخاب اول لوسیا"
+      },
+      "stimulus": "Álvaro: ¿Qué película quieres ver, Lucía?\nLucía: La comedia de las seis. ¿Compramos las entradas?",
+      "prompt": {
+       "fr": "¿Qué quiere ver Lucía al principio?",
+       "fa": "لوسیا اول می‌خواهد چه فیلمی ببیند؟"
+      },
+      "options": {
+       "a": "Una comedia",
+       "b": "Una película de aventuras",
+       "c": "Una película de miedo"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "La comedia de las seis. ¿Compramos las entradas?",
+      "feedback": {
+       "fa": "لوسیا اول فیلم کمدی را انتخاب می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "لوسیا اول فیلم کمدیِ ساعت شش را انتخاب می‌کند.",
+       "c": "لوسیا می‌گوید «La comedia de las seis»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cine.q2",
+     "exercise": {
+      "id": "es.a1.cine.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن علت تغییر برنامه"
+      },
+      "stimulus": "Lucía: La comedia de las seis. ¿Compramos las entradas?\nLucía: ¡Uy! No quedan entradas para la comedia.",
+      "prompt": {
+       "fr": "¿Por qué no pueden ver la comedia?",
+       "fa": "چرا نمی‌توانند فیلم کمدی را ببینند؟"
+      },
+      "options": {
+       "a": "Empieza muy tarde.",
+       "b": "No quedan entradas.",
+       "c": "Es muy cara."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Uy! No quedan entradas para la comedia.",
+      "feedback": {
+       "fa": "برای فیلم کمدی دیگر بلیتی نمانده است."
+      },
+      "distractorFeedback": {
+       "a": "لوسیا می‌گوید بلیتی نمانده است. حرفی از دیر بودن ساعت نمایش نمی‌زند.",
+       "c": "لوسیا از قیمت بلیت حرفی نمی‌زند. می‌گوید دیگر بلیتی نمانده است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cine.q3",
+     "exercise": {
+      "id": "es.a1.cine.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص ساعت سانس بعدی"
+      },
+      "stimulus": "Álvaro: ¿Quieres ver otra?\nLucía: Mira, la próxima sesión es a las siete.",
+      "prompt": {
+       "fr": "¿A qué hora es la próxima sesión?",
+       "fa": "سانس بعدی چه ساعتی است؟"
+      },
+      "options": {
+       "a": "A las seis",
+       "b": "A las ocho",
+       "c": "A las siete"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mira, la próxima sesión es a las siete.",
+      "feedback": {
+       "fa": "سانس بعدی ساعت هفت است."
+      },
+      "distractorFeedback": {
+       "a": "ساعت شش زمان نمایش فیلم کمدی است.",
+       "b": "لوسیا می‌گوید «a las siete»."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cine.q4",
+     "exercise": {
+      "id": "es.a1.cine.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تعداد بلیت‌ها"
+      },
+      "stimulus": "Álvaro: ¿Vamos a ver la película de aventuras a esa hora?\nLucía: ¡Vale! Voy a comprar dos entradas.",
+      "prompt": {
+       "fr": "¿Cuántas entradas va a comprar Lucía?",
+       "fa": "لوسیا می‌خواهد چند بلیت بخرد؟"
+      },
+      "options": {
+       "a": "Dos",
+       "b": "Una",
+       "c": "Tres"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "¡Vale! Voy a comprar dos entradas.",
+      "feedback": {
+       "fa": "لوسیا می‌خواهد دو بلیت بخرد."
+      },
+      "distractorFeedback": {
+       "b": "لوسیا می‌گوید «dos entradas».",
+       "c": "«Dos» یعنی دو."
+      }
+     }
+    },
+    {
+     "id": "es.a1.cine.q5",
+     "exercise": {
+      "id": "es.a1.cine.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل"
+      },
+      "stimulus": "¿Qué película quieres ___, Lucía?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "ves",
+       "b": "veo",
+       "c": "ver"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "¿Qué película quieres ___, Lucía?",
+      "feedback": {
+       "fa": "بعد از «quieres» مصدر «ver» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«Ves» فعل صرف‌شده برای «tú» است. اینجا به مصدر نیاز داریم.",
+       "b": "«Veo» یعنی «می‌بینم». بعد از «quieres» از مصدر استفاده می‌کنیم."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.cine.q6",
+     "reorder": {
+      "id": "es.a1.cine.q6",
+      "sentence": "¿Quieres ver otra?",
+      "tokens": [
+       "otra?",
+       "ver",
+       "¿Quieres"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.cine.webp",
+   "grammarNoteIds": [
+    "ir-a-infinitivo",
+    "presente-cambio-vocalico"
+   ],
+   "unitId": "es.a1.u9",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه قصد دارید کاری انجام دهید، بعد از شکل مناسب فعل «ir» حرف «a» و سپس مصدر را بیاورید.",
+     "examplesFr": [
+      "Voy a comprar dos entradas.",
+      "Vamos a ver una película."
+     ],
+     "noteId": "ir-a-infinitivo"
+    },
+    {
+     "tipFa": "در زمان حال، در شکل‌های «quiero» و «quieres» اولین «e» در «querer» به «ie» تبدیل می‌شود.",
+     "examplesFr": [
+      "Quiero ver una comedia.",
+      "¿Qué película quieres ver?"
+     ],
+     "noteId": "presente-cambio-vocalico"
+    }
+   ],
+   "resourceTags": [
+    "plans",
+    "culture"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo proponer una salida al cine.",
+     "Puedo acordar una película y una hora con un amigo."
+    ],
+    "goals": [
+     "suggest_a_cinema_outing",
+     "agree_on_a_film_and_time"
+    ],
+    "reviewOf": [
+     "es.a1.merienda",
+     "es.a1.dentista"
+    ],
+    "production": {
+     "promptFr": "Invita a un amigo al cine. Propón una película y una hora. Di qué vas a comprar.",
+     "promptFa": "دوستی را به سینما دعوت کنید. یک فیلم و یک ساعت برای تماشای آن پیشنهاد کنید و بگویید چه می‌خواهید بخرید.",
+     "sampleAnswer": "¿Vamos al cine? ¿Quieres ver la comedia de las ocho? Voy a comprar dos entradas.",
+     "checklistFr": [
+      "Invita a tu amigo al cine.",
+      "Propón una película y una hora.",
+      "Di qué vas a comprar."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "¿Qué va a comprar Lucía?",
+     "options": {
+      "a": "Dos entradas",
+      "b": "Palomitas",
+      "c": "Agua"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Lucía": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark curls, slim build, mustard cardigan and jeans"
+    },
+    "Álvaro": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy hair, broad shoulders, navy polo and chinos"
+    }
+   }
+  }
+ ]
+}

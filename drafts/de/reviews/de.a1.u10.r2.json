@@ -1,0 +1,91 @@
+{
+  "unit": "de.a1.u10",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.flohmarkt.q2",
+      "severity": "minor",
+      "problem": "distractorFeedback a and b describe the book and lamp instead of the wrong option; Tasche (bag) is never bought.",
+      "fix": "Explain that Greta did not buy a bag, for both a and b.",
+      "open": false
+    },
+    {
+      "id": "de.a1.flohmarkt.q4",
+      "severity": "minor",
+      "problem": "distractorFeedback c for kostenlos says the lamp had a high price, which confirms the correct answer.",
+      "fix": "Say the lamp was not free; Helga thinks it was expensive.",
+      "open": false
+    },
+    {
+      "id": "de.a1.flohmarkt.q5",
+      "severity": "minor",
+      "problem": "distractorFeedback a for Zwei Euro only says fünf means five, not why Zwei is wrong.",
+      "fix": "Say Greta paid five euros, not two.",
+      "open": false
+    },
+    {
+      "id": "de.a1.ausflug.q3",
+      "severity": "minor",
+      "problem": "distractorFeedback c for Felix says Anna names Jonas, which is the correct answer; Felix is not in the conversation.",
+      "fix": "Say Felix is not in the conversation.",
+      "open": false
+    },
+    {
+      "id": "de.a1.ausflug.q4",
+      "severity": "minor",
+      "problem": "distractorFeedback a for Bus only repeats the meaning of Fahrrad.",
+      "fix": "Say they went by bike, not by bus.",
+      "open": false
+    },
+    {
+      "id": "de.a1.ausflug.q5",
+      "severity": "minor",
+      "problem": "distractorFeedback a for Nur bis zum Markt repeats the correct destination; b for Köln does not mention Köln.",
+      "fix": "Say Anna names Königswinter, not just the market; say Anna does not mention Köln.",
+      "open": false
+    },
+    {
+      "id": "de.a1.sonntag.q1",
+      "severity": "minor",
+      "problem": "distractorFeedback a for Suppe says Nina talks about pizza, which does not rule out soup.",
+      "fix": "Say Nina does not mention soup; she wanted to make pizza.",
+      "open": false
+    },
+    {
+      "id": "de.a1.sonntag.q2",
+      "severity": "minor",
+      "problem": "distractorFeedback c for weit weg repeats that the shop was closed, without addressing distance.",
+      "fix": "Say Nina does not say the shop was far away; she says it was closed.",
+      "open": false
+    },
+    {
+      "id": "de.a1.sonntag.q4",
+      "severity": "minor",
+      "problem": "distractorFeedback b for Eier und Milch repeats the correct line; Milch is named by Felix in t7, not by Nina here.",
+      "fix": "Say Milch is named by Felix, not in Nina's line.",
+      "open": false
+    },
+    {
+      "id": "de.a1.sonntag.q5",
+      "severity": "minor",
+      "problem": "distractorFeedback b (Pizza) says Nina made pancakes, not that she did not make pizza; c (Brot) says Pfannkuchen, which does not rule out bread.",
+      "fix": "Say Nina did not make pizza; say Nina did not make bread.",
+      "open": false
+    },
+    {
+      "id": "de.a1.u10.review.application",
+      "severity": "minor",
+      "problem": "distractorFeedback c for Tasche says Greta talks about the book price, which does not address the bag.",
+      "fix": "Say the bag is not mentioned in this conversation.",
+      "open": false
+    },
+    {
+      "id": "de.a1.u10.assessment.application",
+      "severity": "minor",
+      "problem": "distractorFeedback a for Pizza bestellt says Nina made pancakes herself, not that she did not order pizza; c for Brot gekauft does not address bread.",
+      "fix": "Say Nina did not order pizza; say Nina did not buy bread.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: two feedback texts of this round were worded again."
+}

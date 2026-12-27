@@ -1,0 +1,1121 @@
+{
+ "unit": {
+  "id": "de.a1.u10",
+  "level": "A1",
+  "titleFr": "Das Wochenende",
+  "titleFa": "آخر هفته",
+  "order": 10,
+  "cover": "shopping",
+  "file": "a1/de.a1.u10.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u10.review.application",
+    "exercise": {
+     "id": "de.a1.u10.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص قیمت کتاب در گفت‌وگو دربارهٔ دو خرید"
+     },
+     "stimulus": "Greta: Für die Lampe habe ich nur fünf Euro bezahlt.\nHelga: Was, nur fünf Euro? Und das Buch?\nGreta: Das Buch hat zwei Euro gekostet.",
+     "prompt": {
+      "fr": "Was hat zwei Euro gekostet?",
+      "fa": "کدام‌یک دو یورو بوده؟"
+     },
+     "options": {
+      "a": "Die Lampe",
+      "b": "Das Buch",
+      "c": "Die Tasche"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Das Buch hat zwei Euro gekostet.",
+     "feedback": {
+      "fa": "گرتا می‌گوید کتاب دو یورو بوده."
+     },
+     "distractorFeedback": {
+      "a": "چراغ پنج یورو بوده.",
+      "c": "گرتا از قیمت کیف حرفی نمی‌زند؛ کتاب دو یورو بوده."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u10.assessment.application",
+    "exercise": {
+     "id": "de.a1.u10.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "ربط دادن مشکل خرید به راه‌حل نینا"
+     },
+     "stimulus": "Felix: Warum gab es dann zum Abendessen Pfannkuchen?\nNina: Der Supermarkt war zu. Gestern war hier in Bonn alles zu!\nFelix: Ach, stimmt! Gestern war ja Sonntag!\nNina: Aber wir hatten noch Eier und Mehl zu Hause.\nFelix: Und Milch hatten wir auch noch, oder?\nNina: Ja, damit habe ich die Pfannkuchen gemacht.",
+     "prompt": {
+      "fr": "Was hat Nina gemacht, als der Supermarkt zu war?",
+      "fa": "وقتی سوپرمارکت بسته بود، نینا چه کار کرد؟"
+     },
+     "options": {
+      "a": "Sie hat Pizza bestellt.",
+      "b": "Sie hat Pfannkuchen gemacht.",
+      "c": "Sie hat Brot gekauft."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Ja, damit habe ich die Pfannkuchen gemacht.",
+     "feedback": {
+      "fa": "نینا با تخم‌مرغ، آرد و شیری که در خانه داشتند پنکیک درست کرد."
+     },
+     "distractorFeedback": {
+      "a": "نینا پیتزا سفارش نداده؛ خودش پنکیک درست کرده.",
+      "c": "نینا نان نخریده؛ با مواد داخل خانه پنکیک درست کرده."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.flohmarkt",
+   "targetLanguage": "de",
+   "titleFr": "Was hast du gekauft?",
+   "objectiveFr": "Sag, was du gekauft hast und wie viel du dafür bezahlt hast.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Greta",
+     "french": "Helga, schau mal in meine Tasche!",
+     "persian": "هلگا، یک نگاهی به داخل کیفم بینداز!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Helga",
+     "french": "Ach, du warst auf dem Bonner Flohmarkt! Was hast du gekauft?",
+     "persian": "آهان، رفته بودی بازار دست‌دوم‌فروشی بن! چه خریدی؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Greta",
+     "french": "Ein Buch und diese kleine Lampe hier.",
+     "persian": "یک کتاب و این چراغ کوچک را."
+    },
+    {
+     "id": "t4",
+     "speaker": "Helga",
+     "french": "Die Lampe war bestimmt teuer!",
+     "persian": "این چراغ حتماً گران بوده!"
+    },
+    {
+     "id": "t5",
+     "speaker": "Greta",
+     "french": "Für die Lampe habe ich nur fünf Euro bezahlt.",
+     "persian": "برای چراغ فقط پنج یورو دادم.",
+     "image": "images/de/a1/de.a1.flohmarkt-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Helga",
+     "french": "Was, nur fünf Euro? Und das Buch?",
+     "persian": "چی، فقط پنج یورو؟ کتاب چطور؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Greta",
+     "french": "Das Buch hat zwei Euro gekostet.",
+     "persian": "کتاب دو یورو شد."
+    },
+    {
+     "id": "t8",
+     "speaker": "Helga",
+     "french": "Toll! Jetzt hast du Licht zum Lesen.",
+     "persian": "چه خوب! حالا برای کتاب خواندن چراغ داری."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Flohmarkt",
+     "persian": "بازار دست‌دوم‌فروشی"
+    },
+    {
+     "french": "das Buch",
+     "persian": "کتاب"
+    },
+    {
+     "french": "die Lampe",
+     "persian": "چراغ"
+    },
+    {
+     "french": "bestimmt teuer",
+     "persian": "حتماً گران"
+    },
+    {
+     "french": "nur fünf Euro bezahlt",
+     "persian": "فقط پنج یورو پرداخت کرده"
+    }
+   ],
+   "usageNoteFa": "وقتی چیزی را به دوستتان نشان می‌دهید، با Schau mal! می‌توانید توجهش را جلب کنید. این عبارت یعنی «ببین!»",
+   "questions": [
+    {
+     "id": "de.a1.flohmarkt.q1",
+     "exercise": {
+      "id": "de.a1.flohmarkt.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص محل خرید"
+      },
+      "stimulus": "Greta: Helga, schau mal in meine Tasche!\nHelga: Ach, du warst auf dem Bonner Flohmarkt! Was hast du gekauft?",
+      "prompt": {
+       "fr": "Wo war Greta?",
+       "fa": "گرتا کجا بوده؟"
+      },
+      "options": {
+       "a": "Auf dem Flohmarkt",
+       "b": "Im Buchladen",
+       "c": "Im Supermarkt"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "auf dem Bonner Flohmarkt",
+      "feedback": {
+       "fa": "هلگا به بازار دست‌دوم‌فروشی بن اشاره می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "هلگا از بازار دست‌دوم‌فروشی حرف می‌زند.",
+       "c": "هلگا می‌گوید گرتا در بازار دست‌دوم‌فروشی بوده."
+      }
+     }
+    },
+    {
+     "id": "de.a1.flohmarkt.q2",
+     "exercise": {
+      "id": "de.a1.flohmarkt.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص دو وسیلهٔ خریداری‌شده"
+      },
+      "stimulus": "Helga: Ach, du warst auf dem Bonner Flohmarkt! Was hast du gekauft?\nGreta: Ein Buch und diese kleine Lampe hier.",
+      "prompt": {
+       "fr": "Was hat Greta gekauft?",
+       "fa": "گرتا چه خریده؟"
+      },
+      "options": {
+       "a": "Ein Buch und eine Tasche",
+       "b": "Eine Tasche und eine Lampe",
+       "c": "Ein Buch und eine Lampe"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ein Buch und diese kleine Lampe hier.",
+      "feedback": {
+       "fa": "گرتا یک کتاب و یک چراغ کوچک خریده."
+      },
+      "distractorFeedback": {
+       "a": "گرتا کیف نخریده؛ کتاب و چراغ خریده است.",
+       "b": "گرتا کیف نخریده؛ یک کتاب و یک چراغ خریده است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.flohmarkt.q3",
+     "exercise": {
+      "id": "de.a1.flohmarkt.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست فعل کمکی با ich"
+      },
+      "stimulus": "Für die Lampe ___ ich nur fünf Euro bezahlt.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "hat",
+       "b": "habe",
+       "c": "hast"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Für die Lampe ___ ich nur fünf Euro bezahlt.",
+      "feedback": {
+       "fa": "با ich شکل فعل کمکی habe است."
+      },
+      "distractorFeedback": {
+       "a": "برای er، sie یا es از hat استفاده می‌کنید.",
+       "c": "با du از hast استفاده می‌کنید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.flohmarkt.q4",
+     "exercise": {
+      "id": "de.a1.flohmarkt.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن حدس هلگا دربارهٔ قیمت"
+      },
+      "stimulus": "Greta: Ein Buch und diese kleine Lampe hier.\nHelga: Die Lampe war bestimmt teuer!",
+      "prompt": {
+       "fr": "Was denkt Helga über die Lampe?",
+       "fa": "هلگا دربارهٔ قیمت چراغ چه فکری می‌کند؟"
+      },
+      "options": {
+       "a": "Sie war teuer.",
+       "b": "Sie war billig.",
+       "c": "Sie war kostenlos."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Die Lampe war bestimmt teuer!",
+      "feedback": {
+       "fa": "هلگا فکر می‌کند چراغ گران بوده."
+      },
+      "distractorFeedback": {
+       "b": "teuer یعنی گران.",
+       "c": "هلگا نمی‌گوید چراغ رایگان بوده؛ فکر می‌کند گران بوده."
+      }
+     }
+    },
+    {
+     "id": "de.a1.flohmarkt.q5",
+     "exercise": {
+      "id": "de.a1.flohmarkt.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مبلغ پرداختی برای چراغ"
+      },
+      "stimulus": "Helga: Die Lampe war bestimmt teuer!\nGreta: Für die Lampe habe ich nur fünf Euro bezahlt.",
+      "prompt": {
+       "fr": "Wie viel hat Greta für die Lampe bezahlt?",
+       "fa": "گرتا برای چراغ چقدر پول داده؟"
+      },
+      "options": {
+       "a": "Zwei Euro",
+       "b": "Sieben Euro",
+       "c": "Fünf Euro"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "nur fünf Euro bezahlt",
+      "feedback": {
+       "fa": "گرتا می‌گوید برای چراغ فقط پنج یورو داده."
+      },
+      "distractorFeedback": {
+       "a": "گرتا پنج یورو داده، نه دو یورو.",
+       "b": "گرتا می‌گوید فقط پنج یورو برای چراغ داده."
+      }
+     }
+    },
+    {
+     "id": "de.a1.flohmarkt.q6",
+     "reorder": {
+      "id": "de.a1.flohmarkt.q6",
+      "sentence": "Was hast du gekauft?",
+      "tokens": [
+       "du",
+       "gekauft?",
+       "Was",
+       "hast"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچین."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.flohmarkt.webp",
+   "grammarNoteIds": [
+    "perfekt-haben",
+    "akkusativ"
+   ],
+   "unitId": "de.a1.u10",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه چه خریده‌اید یا چقدر پول داده‌اید، در زمان Perfekt از فعل کمکی haben و اسم مفعول (Partizip II) استفاده می‌کنید. در این جمله‌ها gekauft و bezahlt در پایان می‌آیند.",
+     "examplesFr": [
+      "Ich habe ein Buch gekauft.",
+      "Ich habe fünf Euro bezahlt."
+     ],
+     "noteId": "perfekt-haben"
+    },
+    {
+     "tipFa": "چیزی که می‌خرید مفعول مستقیم فعل kaufen است و در حالت آکوزاتیو می‌آید. برای اسم مذکر، ein به einen تبدیل می‌شود. برای اسم خنثی مانند Buch همان ein می‌ماند.",
+     "examplesFr": [
+      "Ich habe einen Tisch gekauft.",
+      "Ich habe ein Buch gekauft."
+     ],
+     "noteId": "akkusativ"
+    }
+   ],
+   "resourceTags": [
+    "shopping",
+    "hobbies"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, was ich gekauft habe.",
+     "Ich kann sagen, wie viel ich bezahlt habe."
+    ],
+    "goals": [
+     "say_what_you_bought",
+     "say_how_much_you_paid"
+    ],
+    "reviewOf": [
+     "de.a1.markt",
+     "de.a1.verspaetung"
+    ],
+    "production": {
+     "promptFr": "Erzähl einer Freundin vom Flohmarkt. Was hast du gekauft? Wie viel hast du bezahlt?",
+     "promptFa": "برای یکی از دوستانت از بازار دست‌دوم‌فروشی بگو. چه خریدی و چقدر پول دادی؟",
+     "sampleAnswer": "Ich habe eine Lampe gekauft. Ich habe fünf Euro bezahlt.",
+     "checklistFr": [
+      "Nenne deinen Einkauf.",
+      "Sag den Preis."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7"
+     ],
+     "promptFr": "Wie viel hat das Buch gekostet?",
+     "options": {
+      "a": "Fünf Euro",
+      "b": "Zwei Euro"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Greta": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls, petite, lavender cardigan and patterned scarf"
+    },
+    "Helga": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Short grey waves, sturdy build, pale green market apron over a floral blouse"
+    }
+   }
+  },
+  {
+   "id": "de.a1.ausflug",
+   "targetLanguage": "de",
+   "titleFr": "Wir sind an den Rhein gefahren",
+   "objectiveFr": "Erzähl von einem kurzen Ausflug und sag, wie du unterwegs warst.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Anna",
+     "french": "Hier, Clara, dein Kaffee. Das ist mein Lieblingscafé in Bonn.",
+     "persian": "بفرما کلارا، این هم قهوه‌ات. اینجا کافهٔ موردعلاقه‌ام در بن است."
+    },
+    {
+     "id": "t2",
+     "speaker": "Clara",
+     "french": "Danke! Warum warst du am Sonntag nicht auf dem Markt?",
+     "persian": "ممنون! چرا یکشنبه به بازار نیامدی؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Anna",
+     "french": "Jonas und ich waren den ganzen Tag unterwegs.",
+     "persian": "من و یوناس تمام روز بیرون بودیم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Clara",
+     "french": "Ach ja? Wo wart ihr denn?",
+     "persian": "جدی؟ کجا بودید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Anna",
+     "french": "Wir sind mit dem Fahrrad an den Rhein gefahren.",
+     "persian": "با دوچرخه به کنار رود راین رفتیم.",
+     "image": "images/de/a1/de.a1.ausflug-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Clara",
+     "french": "Oh, schön! Und dann am Rhein entlang?",
+     "persian": "چه خوب! بعدش هم در امتداد رود راین رفتید؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Anna",
+     "french": "Ja, bis nach Königswinter und zurück. Wir sind spät heimgekommen.",
+     "persian": "بله، تا کونیگس‌وینتر رفتیم و برگشتیم. دیر به خانه رسیدیم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Clara",
+     "french": "Klar, da war der Markt schon vorbei!",
+     "persian": "معلوم است، آن موقع دیگر بازار تمام شده بود!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Markt",
+     "persian": "بازار"
+    },
+    {
+     "french": "den ganzen Tag unterwegs",
+     "persian": "تمام روز بیرون از خانه"
+    },
+    {
+     "french": "mit dem Fahrrad",
+     "persian": "با دوچرخه"
+    },
+    {
+     "french": "am Rhein entlang",
+     "persian": "در امتداد رود راین"
+    },
+    {
+     "french": "spät heimgekommen",
+     "persian": "دیر به خانه برگشته"
+    }
+   ],
+   "usageNoteFa": "وقتی از گردش یا سفر کسی می‌شنوید، با Oh, schön! می‌توانید نشان بدهید که از شنیدن خبر خوشحال شده‌اید.",
+   "questions": [
+    {
+     "id": "de.a1.ausflug.q1",
+     "exercise": {
+      "id": "de.a1.ausflug.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص روز بازار"
+      },
+      "stimulus": "Anna: Hier, Clara, dein Kaffee. Das ist mein Lieblingscafé in Bonn.\nClara: Danke! Warum warst du am Sonntag nicht auf dem Markt?",
+      "prompt": {
+       "fr": "Wann war Anna nicht auf dem Markt?",
+       "fa": "آنا چه روزی به بازار نرفت؟"
+      },
+      "options": {
+       "a": "Am Samstag",
+       "b": "Am Sonntag",
+       "c": "Am Montag"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "am Sonntag nicht auf dem Markt",
+      "feedback": {
+       "fa": "کلارا از روز یکشنبه حرف می‌زند."
+      },
+      "distractorFeedback": {
+       "a": "Samstag یعنی شنبه. کلارا می‌گوید Sonntag.",
+       "c": "Montag یعنی دوشنبه. کلارا از یکشنبه می‌پرسد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.ausflug.q2",
+     "exercise": {
+      "id": "de.a1.ausflug.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب فعل کمکی برای سفر با دوچرخه"
+      },
+      "stimulus": "Wir ___ mit dem Fahrrad an den Rhein gefahren.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "ist",
+       "b": "seid",
+       "c": "sind"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Wir ___ mit dem Fahrrad an den Rhein gefahren.",
+      "feedback": {
+       "fa": "با wir در این جمله از sind استفاده می‌کنید."
+      },
+      "distractorFeedback": {
+       "a": "ist با er، sie یا es می‌آید.",
+       "b": "seid شکل فعل برای ihr است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.ausflug.q3",
+     "exercise": {
+      "id": "de.a1.ausflug.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص همراه آنا"
+      },
+      "stimulus": "Anna: Jonas und ich waren den ganzen Tag unterwegs.\nClara: Ach ja? Wo wart ihr denn?\nAnna: Wir sind mit dem Fahrrad an den Rhein gefahren.",
+      "prompt": {
+       "fr": "Wer war mit Anna unterwegs?",
+       "fa": "چه کسی همراه آنا بوده؟"
+      },
+      "options": {
+       "a": "Jonas",
+       "b": "Clara",
+       "c": "Felix"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Jonas und ich",
+      "feedback": {
+       "fa": "آنا می‌گوید تمام روز با یوناس بیرون بوده."
+      },
+      "distractorFeedback": {
+       "b": "کلارا از آنا دربارهٔ گردش می‌پرسد.",
+       "c": "فلیکس در این گفت‌وگو نیست؛ آنا از یوناس حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.ausflug.q4",
+     "exercise": {
+      "id": "de.a1.ausflug.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص وسیلهٔ سفر"
+      },
+      "stimulus": "Anna: Jonas und ich waren den ganzen Tag unterwegs.\nClara: Ach ja? Wo wart ihr denn?\nAnna: Wir sind mit dem Fahrrad an den Rhein gefahren.",
+      "prompt": {
+       "fr": "Wie sind Anna und Jonas an den Rhein gefahren?",
+       "fa": "آنا و یوناس با چه وسیله‌ای به کنار رود راین رفتند؟"
+      },
+      "options": {
+       "a": "Mit dem Bus",
+       "b": "Mit dem Fahrrad",
+       "c": "Mit dem Auto"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "mit dem Fahrrad",
+      "feedback": {
+       "fa": "آنا می‌گوید با دوچرخه رفتند."
+      },
+      "distractorFeedback": {
+       "a": "آنا با اتوبوس نرفته؛ با دوچرخه رفته‌اند.",
+       "c": "آنا از دوچرخه حرف می‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.ausflug.q5",
+     "exercise": {
+      "id": "de.a1.ausflug.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن مسیر رفت و برگشت"
+      },
+      "stimulus": "Clara: Oh, schön! Und dann am Rhein entlang?\nAnna: Ja, bis nach Königswinter und zurück. Wir sind spät heimgekommen.",
+      "prompt": {
+       "fr": "Wohin sind sie am Rhein entlang gefahren?",
+       "fa": "در امتداد رود راین تا کجا رفتند؟"
+      },
+      "options": {
+       "a": "Nur bis zum Markt",
+       "b": "Bis nach Köln und zurück",
+       "c": "Bis nach Königswinter und zurück"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "bis nach Königswinter und zurück",
+      "feedback": {
+       "fa": "آنا می‌گوید تا کونیگس‌وینتر رفتند و برگشتند."
+      },
+      "distractorFeedback": {
+       "a": "آنا می‌گوید تا کونیگس‌وینتر رفتند، نه فقط تا بازار.",
+       "b": "آنا از کلن حرفی نمی‌زند؛ تا کونیگس‌وینتر رفتند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.ausflug.q6",
+     "reorder": {
+      "id": "de.a1.ausflug.q6",
+      "sentence": "Wo wart ihr denn?",
+      "tokens": [
+       "ihr",
+       "Wo",
+       "denn?",
+       "wart"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچین."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.ausflug.webp",
+   "grammarNoteIds": [
+    "perfekt-sein",
+    "praepositionen-dativ"
+   ],
+   "unitId": "de.a1.u10",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه با دوچرخه به جایی رفتید، در زمان Perfekt از sein و gefahren استفاده می‌کنید. با wir شکل فعل کمکی sind است.",
+     "examplesFr": [
+      "Wir sind an den Rhein gefahren.",
+      "Wir sind spät heimgekommen."
+     ],
+     "noteId": "perfekt-sein"
+    },
+    {
+     "tipFa": "بعد از mit اسم در حالت داتیو می‌آید. برای گفتن اینکه با چه وسیله‌ای رفتید، das Fahrrad به dem Fahrrad و die Bahn به der Bahn تبدیل می‌شود.",
+     "examplesFr": [
+      "Wir sind mit dem Fahrrad gefahren.",
+      "Ich bin mit der Bahn gefahren."
+     ],
+     "noteId": "praepositionen-dativ"
+    }
+   ],
+   "resourceTags": [
+    "travel",
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann von einem kurzen Ausflug erzählen.",
+     "Ich kann sagen, wie ich gefahren bin."
+    ],
+    "goals": [
+     "describe_a_day_trip",
+     "name_transport"
+    ],
+    "reviewOf": [
+     "de.a1.schwimmbad",
+     "de.a1.flohmarkt"
+    ],
+    "production": {
+     "promptFr": "Erzähl von einem Ausflug. Sag, wohin du gefahren bist und wie du dorthin gekommen bist.",
+     "promptFa": "از یک گردش بگو. بگو کجا رفتی و با چه وسیله‌ای به آنجا رسیدی.",
+     "sampleAnswer": "Ich bin mit dem Fahrrad an den Rhein gefahren. Ich bin spät heimgekommen.",
+     "checklistFr": [
+      "Nenne dein Ziel.",
+      "Sag, wie du dorthin gefahren bist."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Wann sind Anna und Jonas nach Hause gekommen?",
+     "options": {
+      "a": "Früh",
+      "b": "Spät"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Anna": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Chin-length auburn bob, petite, navy cardigan and cream blouse"
+    },
+    "Clara": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Long dark braid, tall and athletic, red denim jacket"
+    }
+   }
+  },
+  {
+   "id": "de.a1.sonntag",
+   "targetLanguage": "de",
+   "titleFr": "Gestern war alles zu",
+   "objectiveFr": "Erklär, was das Problem war und was du dann gemacht hast.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Felix",
+     "french": "Nina, die Pfannkuchen gestern waren richtig gut!",
+     "persian": "نینا، پنکیک‌های دیروز واقعاً خوشمزه بودند!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Nina",
+     "french": "Danke! Ich wollte eigentlich Pizza machen.",
+     "persian": "ممنون! راستش می‌خواستم پیتزا درست کنم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Felix",
+     "french": "Warum gab es dann zum Abendessen Pfannkuchen?",
+     "persian": "پس چرا برای شام پنکیک داشتیم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Nina",
+     "french": "Der Supermarkt war zu. Gestern war hier in Bonn alles zu!",
+     "persian": "سوپرمارکت بسته بود. دیروز اینجا در بن همه‌جا بسته بود!",
+     "image": "images/de/a1/de.a1.sonntag-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Felix",
+     "french": "Ach, stimmt! Gestern war ja Sonntag!",
+     "persian": "آهان، درست می‌گویی! دیروز یکشنبه بود!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Nina",
+     "french": "Aber wir hatten noch Eier und Mehl zu Hause.",
+     "persian": "ولی در خانه هنوز تخم‌مرغ و آرد داشتیم."
+    },
+    {
+     "id": "t7",
+     "speaker": "Felix",
+     "french": "Und Milch hatten wir auch noch, oder?",
+     "persian": "شیر هم هنوز داشتیم، مگر نه؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Nina",
+     "french": "Ja, damit habe ich die Pfannkuchen gemacht.",
+     "persian": "بله، با همین‌ها پنکیک درست کردم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "der Pfannkuchen",
+     "persian": "پنکیک"
+    },
+    {
+     "french": "das Abendessen",
+     "persian": "شام"
+    },
+    {
+     "french": "der Supermarkt",
+     "persian": "سوپرمارکت"
+    },
+    {
+     "french": "das Ei",
+     "persian": "تخم‌مرغ"
+    },
+    {
+     "french": "das Mehl",
+     "persian": "آرد"
+    }
+   ],
+   "usageNoteFa": "در آلمان بیشتر سوپرمارکت‌ها یکشنبه‌ها بسته‌اند. در گفت‌وگوی روزمره برای گفتن اینکه مغازه بسته بود، می‌توانید بگویید Der Laden war zu.",
+   "questions": [
+    {
+     "id": "de.a1.sonntag.q1",
+     "exercise": {
+      "id": "de.a1.sonntag.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص برنامهٔ اولیهٔ نینا"
+      },
+      "stimulus": "Felix: Nina, die Pfannkuchen gestern waren richtig gut!\nNina: Danke! Ich wollte eigentlich Pizza machen.",
+      "prompt": {
+       "fr": "Was wollte Nina zuerst machen?",
+       "fa": "نینا اول می‌خواست چه غذایی درست کند؟"
+      },
+      "options": {
+       "a": "Suppe",
+       "b": "Pfannkuchen",
+       "c": "Pizza"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich wollte eigentlich Pizza machen.",
+      "feedback": {
+       "fa": "نینا می‌گوید اول می‌خواست پیتزا درست کند."
+      },
+      "distractorFeedback": {
+       "a": "نینا از سوپ حرفی نمی‌زند؛ می‌خواست پیتزا درست کند.",
+       "b": "پنکیک غذای دیشب بود. نینا اول می‌خواست پیتزا درست کند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sonntag.q2",
+     "exercise": {
+      "id": "de.a1.sonntag.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن مشکل خرید"
+      },
+      "stimulus": "Felix: Warum gab es dann zum Abendessen Pfannkuchen?\nNina: Der Supermarkt war zu. Gestern war hier in Bonn alles zu!",
+      "prompt": {
+       "fr": "Was war das Problem?",
+       "fa": "مشکل چه بود؟"
+      },
+      "options": {
+       "a": "Der Supermarkt war zu.",
+       "b": "Der Supermarkt war voll.",
+       "c": "Der Supermarkt war weit weg."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Der Supermarkt war zu.",
+      "feedback": {
+       "fa": "نینا می‌گوید سوپرمارکت بسته بود."
+      },
+      "distractorFeedback": {
+       "b": "در اینجا zu یعنی بسته.",
+       "c": "نینا نمی‌گوید سوپرمارکت دور بود؛ می‌گوید بسته بود."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sonntag.q3",
+     "exercise": {
+      "id": "de.a1.sonntag.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل گذشتهٔ haben با wir"
+      },
+      "stimulus": "Aber wir ___ noch Eier und Mehl zu Hause.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "hatte",
+       "b": "hatten",
+       "c": "hattest"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Aber wir ___ noch Eier und Mehl zu Hause.",
+      "feedback": {
+       "fa": "شکل گذشتهٔ haben با wir می‌شود hatten."
+      },
+      "distractorFeedback": {
+       "a": "hatte برای ich یا سوم شخص مفرد است.",
+       "c": "hattest برای du است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "de.a1.sonntag.q4",
+     "exercise": {
+      "id": "de.a1.sonntag.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مواد غذایی موجود در خانه"
+      },
+      "stimulus": "Nina: Aber wir hatten noch Eier und Mehl zu Hause.",
+      "prompt": {
+       "fr": "Welche Zutaten nennt Nina hier?",
+       "fa": "نینا اینجا کدام مواد غذایی را نام می‌برد؟"
+      },
+      "options": {
+       "a": "Milch und Butter",
+       "b": "Eier und Milch",
+       "c": "Eier und Mehl"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Eier und Mehl zu Hause",
+      "feedback": {
+       "fa": "نینا تخم‌مرغ و آرد را نام می‌برد."
+      },
+      "distractorFeedback": {
+       "a": "نینا می‌گوید در خانه تخم‌مرغ و آرد داشتند.",
+       "b": "شیر را فلیکس می‌گوید؛ نینا در این جمله از شیر حرفی نمی‌زند."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sonntag.q5",
+     "exercise": {
+      "id": "de.a1.sonntag.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "فهمیدن اینکه نینا با مواد موجود چه درست کرد"
+      },
+      "stimulus": "Felix: Und Milch hatten wir auch noch, oder?\nNina: Ja, damit habe ich die Pfannkuchen gemacht.",
+      "prompt": {
+       "fr": "Was hat Nina gemacht?",
+       "fa": "نینا چه درست کرد؟"
+      },
+      "options": {
+       "a": "Pfannkuchen",
+       "b": "Pizza",
+       "c": "Brot"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "damit habe ich die Pfannkuchen gemacht",
+      "feedback": {
+       "fa": "نینا با مواد موجود در خانه پنکیک درست کرد."
+      },
+      "distractorFeedback": {
+       "b": "نینا پیتزا درست نکرد؛ پنکیک درست کرد.",
+       "c": "نینا نان درست نکرده؛ پنکیک درست کرده."
+      }
+     }
+    },
+    {
+     "id": "de.a1.sonntag.q6",
+     "reorder": {
+      "id": "de.a1.sonntag.q6",
+      "sentence": "Der Supermarkt war zu.",
+      "tokens": [
+       "war",
+       "zu.",
+       "Der",
+       "Supermarkt"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچین."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.sonntag.webp",
+   "grammarNoteIds": [
+    "praeteritum-sein-haben",
+    "perfekt-haben"
+   ],
+   "unitId": "de.a1.u10",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه در گذشته چیزی بسته بود یا چیزی در خانه داشتید، می‌توانید از شکل گذشتهٔ ساده (Präteritum) فعل‌های sein و haben استفاده کنید. در این مثال‌ها با der Supermarkt از war و با wir از hatten استفاده می‌کنید.",
+     "examplesFr": [
+      "Der Supermarkt war zu.",
+      "Wir hatten noch Eier."
+     ],
+     "noteId": "praeteritum-sein-haben"
+    },
+    {
+     "tipFa": "برای گفتن اینکه چه غذایی درست کردید، می‌توانید از Perfekt استفاده کنید. با ich فعل کمکی habe می‌آید و gemacht در پایان جمله قرار می‌گیرد.",
+     "examplesFr": [
+      "Ich habe Pizza gemacht.",
+      "Ich habe Pfannkuchen gemacht."
+     ],
+     "noteId": "perfekt-haben"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "shopping"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, was das Problem war.",
+     "Ich kann erzählen, was ich dann gemacht habe."
+    ],
+    "goals": [
+     "explain_a_past_problem",
+     "describe_your_solution"
+    ],
+    "reviewOf": [
+     "de.a1.suppe",
+     "de.a1.flohmarkt"
+    ],
+    "production": {
+     "promptFr": "Erzähl vom Abendessen gestern. Der Supermarkt war zu. Was hattest du zu Hause? Was hast du gemacht?",
+     "promptFa": "از شام دیشب بگو. سوپرمارکت بسته بود. در خانه چه داشتی و چه درست کردی؟",
+     "sampleAnswer": "Der Supermarkt war zu. Ich hatte noch Eier und Mehl. Ich habe Pfannkuchen gemacht.",
+     "checklistFr": [
+      "Sag, was das Problem war.",
+      "Nenne die Zutaten.",
+      "Sag, was du gemacht hast."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t4",
+      "t5"
+     ],
+     "promptFr": "Welcher Tag war gestern?",
+     "options": {
+      "a": "Sonntag",
+      "b": "Freitag"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Felix": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short dark hair and stubble, lean, blue checked shirt and chinos"
+    },
+    "Nina": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Shoulder-length blond waves, medium build, teal sweater and black trousers"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "unit": {
+  "id": "es.a1.u10",
+  "level": "A1",
+  "titleFr": "Por Madrid en transporte público",
+  "titleFa": "رفت‌وآمد با حمل‌ونقل عمومی در مادرید",
+  "order": 10,
+  "cover": "transport",
+  "file": "a1/es.a1.u10.json",
+  "reviewQuestions": [
+   {
+    "id": "es.a1.u10.review.application",
+    "exercise": {
+     "id": "es.a1.u10.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "فهمیدن راهنمایی سرخیو در مترو"
+     },
+     "stimulus": "Elena: ¡Ah, ya veo la flecha!\nSergio: Sigue los carteles de la línea 1.\nElena: Vale, voy por aquí. ¡Gracias!",
+     "prompt": {
+      "fr": "¿Qué le dice Sergio a Elena?",
+      "fa": "سرخیو به النا چه می‌گوید؟"
+     },
+     "options": {
+      "a": "Espera aquí.",
+      "b": "Sigue los carteles de la línea 1.",
+      "c": "Mira la hora."
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Sigue los carteles de la línea 1.",
+     "feedback": {
+      "fa": "سرخیو از النا می‌خواهد تابلوهای خط ۱ را دنبال کند."
+     },
+     "distractorFeedback": {
+      "a": "سرخیو می‌گوید تابلوها را دنبال کند.",
+      "c": "سرخیو دربارهٔ تابلوهای خط ۱ صحبت می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "es.a1.u10.assessment.application",
+    "exercise": {
+     "id": "es.a1.u10.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "es",
+     "objective": {
+      "fa": "تشخیص نوع و تعداد بلیت‌ها با توجه به برنامهٔ سفر"
+     },
+     "stimulus": "Nuria: Buenos días. Dos billetes para Alcalá de Henares, por favor.\nAndrés: ¿Solo de ida o de ida y vuelta?\nNuria: Voy a pasar el día allí con una amiga.\nAndrés: ¿Van a volver hoy a Madrid?\nNuria: Sí, vamos a volver esta tarde.\nAndrés: Entonces, dos billetes de ida y vuelta.",
+     "prompt": {
+      "fr": "¿Qué billetes va a comprar Nuria?",
+      "fa": "نوریا چه بلیت‌هایی می‌خواهد بخرد؟"
+     },
+     "options": {
+      "a": "Dos billetes solo de ida.",
+      "b": "Un billete de ida y vuelta.",
+      "c": "Dos billetes de ida y vuelta."
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Entonces, dos billetes de ida y vuelta.",
+     "feedback": {
+      "fa": "نوریا و دوستش امروز عصر برمی‌گردند. پس نوریا دو بلیت رفت‌وبرگشت می‌خواهد."
+     },
+     "distractorFeedback": {
+      "a": "نوریا و دوستش برای برگشت هم بلیت می‌خواهند.",
+      "b": "نوریا برای خودش و دوستش دو بلیت می‌خواهد."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "es.a1.metro",
+   "targetLanguage": "es",
+   "titleFr": "Cambio en Sol",
+   "objectiveFr": "Pregunta qué línea de metro tienes que coger y di en qué dirección vas.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Elena",
+     "french": "Perdona, ¿qué línea tengo que coger para ir a Atocha?",
+     "persian": "ببخش، برای رفتن به آتوچا باید سوار کدام خط شوم؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Sergio",
+     "french": "La línea 1. Mira el plano del metro.",
+     "persian": "خط ۱. به نقشهٔ مترو نگاه کن."
+    },
+    {
+     "id": "t3",
+     "speaker": "Elena",
+     "french": "Sí, pero ¿en qué dirección?",
+     "persian": "آره، ولی به کدام سمت؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Sergio",
+     "french": "Mira, aquí pone dirección Valdecarros.",
+     "persian": "ببین، اینجا نوشته به سمت والدکاروس.",
+     "image": "images/es/a1/es.a1.metro-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Elena",
+     "french": "¡Ah, ya veo la flecha!",
+     "persian": "آهان، حالا فلش را می‌بینم!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Sergio",
+     "french": "Sigue los carteles de la línea 1.",
+     "persian": "تابلوهای خط ۱ را دنبال کن."
+    },
+    {
+     "id": "t7",
+     "speaker": "Elena",
+     "french": "Vale, voy por aquí. ¡Gracias!",
+     "persian": "باشه، از این طرف می‌روم. ممنون!"
+    },
+    {
+     "id": "t8",
+     "speaker": "Sergio",
+     "french": "¡Buen viaje!",
+     "persian": "سفر خوبی داشته باشی!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "la línea 1",
+     "persian": "خط ۱"
+    },
+    {
+     "french": "el plano del metro",
+     "persian": "نقشهٔ مترو"
+    },
+    {
+     "french": "¿en qué dirección?",
+     "persian": "به کدام سمت؟"
+    },
+    {
+     "french": "la flecha",
+     "persian": "فلش"
+    },
+    {
+     "french": "sigue los carteles",
+     "persian": "تابلوها را دنبال کن"
+    }
+   ],
+   "usageNoteFa": "در متروی مادرید، روی تابلوها جهت حرکت را با نام ایستگاه آخر خط نشان می‌دهند.",
+   "questions": [
+    {
+     "id": "es.a1.metro.q1",
+     "exercise": {
+      "id": "es.a1.metro.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص مقصد النا"
+      },
+      "stimulus": "Elena: Perdona, ¿qué línea tengo que coger para ir a Atocha?",
+      "prompt": {
+       "fr": "¿Adónde quiere ir Elena?",
+       "fa": "النا می‌خواهد کجا برود؟"
+      },
+      "options": {
+       "a": "A Sol",
+       "b": "A Atocha",
+       "c": "A Valdecarros"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Perdona, ¿qué línea tengo que coger para ir a Atocha?",
+      "feedback": {
+       "fa": "النا می‌خواهد به آتوچا برود."
+      },
+      "distractorFeedback": {
+       "a": "النا می‌گوید می‌خواهد به آتوچا برود.",
+       "c": "والدکاروس نام ایستگاه آخر خط است. مقصد النا آتوچاست."
+      }
+     }
+    },
+    {
+     "id": "es.a1.metro.q2",
+     "exercise": {
+      "id": "es.a1.metro.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص خط مترو"
+      },
+      "stimulus": "Elena: Perdona, ¿qué línea tengo que coger para ir a Atocha?\nSergio: La línea 1. Mira el plano del metro.",
+      "prompt": {
+       "fr": "¿Qué línea necesita Elena?",
+       "fa": "النا باید سوار کدام خط شود؟"
+      },
+      "options": {
+       "a": "La línea 1",
+       "b": "La línea 2",
+       "c": "La línea 3"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "La línea 1. Mira el plano del metro.",
+      "feedback": {
+       "fa": "سرخیو به النا می‌گوید که باید سوار خط ۱ شود."
+      },
+      "distractorFeedback": {
+       "b": "سرخیو می‌گوید خط ۱.",
+       "c": "سرخیو شمارهٔ خط را مشخص می‌کند. خط ۱."
+      }
+     }
+    },
+    {
+     "id": "es.a1.metro.q3",
+     "exercise": {
+      "id": "es.a1.metro.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک جهت حرکت"
+      },
+      "stimulus": "Elena: Sí, pero ¿en qué dirección?\nSergio: Mira, aquí pone dirección Valdecarros.",
+      "prompt": {
+       "fr": "¿En qué dirección tiene que ir Elena?",
+       "fa": "النا باید به کدام سمت برود؟"
+      },
+      "options": {
+       "a": "En dirección Sol",
+       "b": "En dirección Atocha",
+       "c": "En dirección Valdecarros"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Mira, aquí pone dirección Valdecarros.",
+      "feedback": {
+       "fa": "النا باید به سمت والدکاروس برود."
+      },
+      "distractorFeedback": {
+       "a": "سرخیو روی نقشه نام والدکاروس را می‌خواند.",
+       "b": "آتوچا مقصد الناست. روی نقشه جهت حرکت به سمت والدکاروس مشخص شده است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.metro.q4",
+     "exercise": {
+      "id": "es.a1.metro.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "کاربرد شکل ادغام‌شدهٔ حرف اضافه و حرف تعریف"
+      },
+      "stimulus": "La línea 1. Mira el plano ___ metro.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "al",
+       "b": "del",
+       "c": "de el"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "plano",
+      "feedback": {
+       "fa": "برای گفتن «نقشهٔ مترو» از «el plano del metro» استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "برای بیان ارتباط نقشه با مترو به «de» نیاز داریم.",
+       "c": "در اینجا «de» و «el» به هم می‌پیوندند و «del» می‌شوند."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.metro.q5",
+     "exercise": {
+      "id": "es.a1.metro.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "کاربرد مصدر پس از بیان ضرورت"
+      },
+      "stimulus": "Perdona, ¿qué línea tengo que ___ para ir a Atocha?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "cojo",
+       "b": "coges",
+       "c": "coger"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "tengo que",
+      "feedback": {
+       "fa": "پس از «tengo que» مصدر «coger» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«cojo» شکل صرف‌شده برای «من» است. اینجا به مصدر نیاز داریم.",
+       "b": "«coges» شکل صرف‌شده برای «تو» است. پس از «tengo que» از «coger» استفاده کنید."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.metro.q6",
+     "reorder": {
+      "id": "es.a1.metro.q6",
+      "sentence": "Mira el plano del metro.",
+      "tokens": [
+       "plano",
+       "metro.",
+       "el",
+       "Mira",
+       "del"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.metro.webp",
+   "grammarNoteIds": [
+    "contracciones-al-del",
+    "presente-yo-irregular"
+   ],
+   "unitId": "es.a1.u10",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "وقتی «de» پیش از حرف تعریف «el» می‌آید، این دو به شکل «del» درمی‌آیند. «a» و «el» هم با هم «al» می‌شوند.",
+     "examplesFr": [
+      "Mira el plano del metro.",
+      "Voy al metro."
+     ],
+     "noteId": "contracciones-al-del"
+    },
+    {
+     "tipFa": "در زمان حال، شکل فعل‌های «tener» و «ir» برای «yo» به‌ترتیب «tengo» و «voy» است.",
+     "examplesFr": [
+      "Tengo que coger la línea 1.",
+      "Voy por aquí."
+     ],
+     "noteId": "presente-yo-irregular"
+    }
+   ],
+   "resourceTags": [
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar qué línea de metro tengo que coger.",
+     "Puedo decir en qué dirección voy."
+    ],
+    "goals": [
+     "ask_which_metro_line_to_take",
+     "name_the_direction"
+    ],
+    "reviewOf": [
+     "es.a1.directions",
+     "es.a1.llaves"
+    ],
+    "production": {
+     "promptFr": "Estás en Sol. Pregunta qué línea tienes que coger para ir a Atocha. Di la dirección.",
+     "promptFa": "در ایستگاه سول هستید. بپرسید برای رفتن به آتوچا باید سوار کدام خط شوید. جهت حرکت را هم بگویید.",
+     "sampleAnswer": "¿Qué línea tengo que coger para ir a Atocha? Voy en dirección Valdecarros.",
+     "checklistFr": [
+      "Pregunta por la línea.",
+      "Di tu destino.",
+      "Indica la dirección."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "¿Qué nombre lee Sergio?",
+     "options": {
+      "a": "Sol",
+      "b": "Atocha",
+      "c": "Valdecarros"
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Elena": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Straight chestnut ponytail, tall and lean, denim jacket and red trousers"
+    },
+    "Sergio": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Wavy brown hair, lanky build, grey hoodie and dark jeans"
+    }
+   }
+  },
+  {
+   "id": "es.a1.autobus",
+   "targetLanguage": "es",
+   "titleFr": "¿Para en Cibeles?",
+   "objectiveFr": "Pregunta si un autobús para en tu destino.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Carmen",
+     "french": "Perdone, ¿este autobús para en Cibeles?",
+     "persian": "ببخشید، این اتوبوس در سیبلس می‌ایستد؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Víctor",
+     "french": "Vamos a mirar el mapa de la parada.",
+     "persian": "بیایید به نقشهٔ ایستگاه نگاه کنیم."
+    },
+    {
+     "id": "t3",
+     "speaker": "Carmen",
+     "french": "Aquí veo Sol, pero no veo Cibeles.",
+     "persian": "اینجا اسم سول را می‌بینم، ولی اسم سیبلس را نمی‌بینم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Víctor",
+     "french": "¡Ah, mire! Esta flecha va hacia Sol.",
+     "persian": "آهان، ببینید! این فلش به سمت سول است."
+    },
+    {
+     "id": "t5",
+     "speaker": "Carmen",
+     "french": "¿Y en la parada de enfrente?",
+     "persian": "ایستگاه روبه‌رو چطور؟",
+     "image": "images/es/a1/es.a1.autobus-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Víctor",
+     "french": "Mire, ese autobús sí para en Cibeles.",
+     "persian": "ببینید، آن یکی اتوبوس در سیبلس می‌ایستد."
+    },
+    {
+     "id": "t7",
+     "speaker": "Carmen",
+     "french": "Pues cruzo la calle. Muchas gracias.",
+     "persian": "خب، از خیابان رد می‌شوم. خیلی ممنون."
+    },
+    {
+     "id": "t8",
+     "speaker": "Víctor",
+     "french": "De nada. ¡Buen viaje!",
+     "persian": "خواهش می‌کنم. سفر خوبی داشته باشید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "este autobús",
+     "persian": "این اتوبوس"
+    },
+    {
+     "french": "para en Cibeles",
+     "persian": "در سیبلس می‌ایستد"
+    },
+    {
+     "french": "el mapa de la parada",
+     "persian": "نقشهٔ ایستگاه"
+    },
+    {
+     "french": "la parada de enfrente",
+     "persian": "ایستگاه روبه‌رو"
+    },
+    {
+     "french": "cruzo la calle",
+     "persian": "از خیابان رد می‌شوم"
+    }
+   ],
+   "usageNoteFa": "برای پرسیدن سؤال از کسی که نمی‌شناسید، می‌توانید مؤدبانه با «Perdone» شروع کنید.",
+   "questions": [
+    {
+     "id": "es.a1.autobus.q1",
+     "exercise": {
+      "id": "es.a1.autobus.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "درک پرسش کارمن"
+      },
+      "stimulus": "Carmen: Perdone, ¿este autobús para en Cibeles?",
+      "prompt": {
+       "fr": "¿Qué pregunta Carmen?",
+       "fa": "کارمن چه می‌پرسد؟"
+      },
+      "options": {
+       "a": "¿Cuánto cuesta el billete?",
+       "b": "¿A qué hora sale el autobús?",
+       "c": "¿Este autobús para en Cibeles?"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Perdone, ¿este autobús para en Cibeles?",
+      "feedback": {
+       "fa": "کارمن می‌پرسد آیا اتوبوس در سیبلس می‌ایستد یا نه."
+      },
+      "distractorFeedback": {
+       "a": "کارمن دربارهٔ محل توقف اتوبوس می‌پرسد.",
+       "b": "پرسش کارمن دربارهٔ توقف در سیبلس است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.autobus.q2",
+     "exercise": {
+      "id": "es.a1.autobus.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص راه بررسی مسیر"
+      },
+      "stimulus": "Carmen: Perdone, ¿este autobús para en Cibeles?\nVíctor: Vamos a mirar el mapa de la parada.",
+      "prompt": {
+       "fr": "¿Qué propone Víctor?",
+       "fa": "ویکتور چه پیشنهادی می‌دهد؟"
+      },
+      "options": {
+       "a": "Mirar el mapa de la parada.",
+       "b": "Preguntar al conductor.",
+       "c": "Esperar otro autobús."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Vamos a mirar el mapa de la parada.",
+      "feedback": {
+       "fa": "ویکتور پیشنهاد می‌دهد به نقشهٔ ایستگاه نگاه کنند."
+      },
+      "distractorFeedback": {
+       "b": "ویکتور پیشنهاد می‌دهد به نقشه نگاه کنند.",
+       "c": "ویکتور می‌خواهد مسیر را روی نقشه بررسی کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.autobus.q3",
+     "exercise": {
+      "id": "es.a1.autobus.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص جهت فلش"
+      },
+      "stimulus": "Carmen: Aquí veo Sol, pero no veo Cibeles.\nVíctor: ¡Ah, mire! Esta flecha va hacia Sol.",
+      "prompt": {
+       "fr": "¿Hacia dónde va la flecha?",
+       "fa": "فلش به کدام سمت است؟"
+      },
+      "options": {
+       "a": "Hacia Cibeles",
+       "b": "Hacia Sol",
+       "c": "Hacia Atocha"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "¡Ah, mire! Esta flecha va hacia Sol.",
+      "feedback": {
+       "fa": "فلش به سمت سول است."
+      },
+      "distractorFeedback": {
+       "a": "کارمن دنبال سیبلس می‌گردد، اما فلش به سمت سول است.",
+       "c": "ویکتور می‌گوید فلش به سمت سول است."
+      }
+     }
+    },
+    {
+     "id": "es.a1.autobus.q4",
+     "exercise": {
+      "id": "es.a1.autobus.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "هماهنگی واژهٔ اشاره با اسم"
+      },
+      "stimulus": "Perdone, ¿___ autobús para en Cibeles?",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "esta",
+       "b": "estos",
+       "c": "este"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "autobús",
+      "feedback": {
+       "fa": "«autobús» مذکر و مفرد است و با «este» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«esta» برای اسم مؤنث مفرد است.",
+       "b": "«estos» برای اسم مذکر جمع است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.autobus.q5",
+     "exercise": {
+      "id": "es.a1.autobus.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن تصمیم کارمن"
+      },
+      "stimulus": "Carmen: ¿Y en la parada de enfrente?\nVíctor: Mire, ese autobús sí para en Cibeles.\nCarmen: Pues cruzo la calle. Muchas gracias.",
+      "prompt": {
+       "fr": "¿Qué va a hacer Carmen?",
+       "fa": "کارمن می‌خواهد چه کار کند؟"
+      },
+      "options": {
+       "a": "Cruzar la calle.",
+       "b": "Esperar en esta parada.",
+       "c": "Ir a Sol."
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Pues cruzo la calle. Muchas gracias.",
+      "feedback": {
+       "fa": "کارمن می‌خواهد از خیابان رد شود."
+      },
+      "distractorFeedback": {
+       "b": "کارمن می‌گوید از خیابان رد می‌شود تا به ایستگاه روبه‌رو برود.",
+       "c": "کارمن برای رفتن به سیبلس به ایستگاه روبه‌رو می‌رود."
+      }
+     }
+    },
+    {
+     "id": "es.a1.autobus.q6",
+     "reorder": {
+      "id": "es.a1.autobus.q6",
+      "sentence": "Esta flecha va hacia Sol.",
+      "tokens": [
+       "hacia",
+       "flecha",
+       "Sol.",
+       "Esta",
+       "va"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.autobus.webp",
+   "grammarNoteIds": [
+    "preguntas",
+    "demostrativos"
+   ],
+   "unitId": "es.a1.u10",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای پرسیدن اینکه اتوبوس در جایی توقف می‌کند یا نه، می‌توانید همان ترتیب واژه‌های جملهٔ خبری را نگه دارید و آهنگ جمله را پرسشی کنید.",
+     "examplesFr": [
+      "Este autobús para en Cibeles.",
+      "¿Este autobús para en Cibeles?"
+     ],
+     "noteId": "preguntas"
+    },
+    {
+     "tipFa": "برای اشاره به اتوبوس نزدیک از «este» و برای اشاره به اتوبوس آن طرف خیابان در این گفت‌وگو از «ese» استفاده می‌شود. برای اسم مؤنث «flecha» شکل «esta» را به کار می‌بریم.",
+     "examplesFr": [
+      "¿Este autobús para en Cibeles?",
+      "Ese autobús sí para en Cibeles.",
+      "Esta flecha va hacia Sol."
+     ],
+     "noteId": "demostrativos"
+    }
+   ],
+   "resourceTags": [
+    "transport"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo preguntar si un autobús para en mi destino."
+    ],
+    "goals": [
+     "ask_if_a_bus_stops_at_a_destination"
+    ],
+    "reviewOf": [
+     "es.a1.directions",
+     "es.a1.metro"
+    ],
+    "production": {
+     "promptFr": "Estás en una parada de autobús. Pregunta a una persona si el autobús para en Sol.",
+     "promptFa": "در ایستگاه اتوبوس هستید. از کسی بپرسید آیا اتوبوس در سول می‌ایستد یا نه.",
+     "sampleAnswer": "Perdone, ¿este autobús para en Sol?",
+     "checklistFr": [
+      "Llama la atención de la persona con cortesía.",
+      "Pregunta si el autobús para en Sol."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "¿Dónde tiene que coger Carmen el autobús para ir a Cibeles?",
+     "options": {
+      "a": "Enfrente",
+      "b": "En Sol",
+      "c": "En Cibeles"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Carmen": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver bob, round build, burgundy coat and black trousers"
+    },
+    "Víctor": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Dark buzz cut, heavy build, maroon polo and grey trousers"
+    }
+   }
+  },
+  {
+   "id": "es.a1.tren",
+   "targetLanguage": "es",
+   "titleFr": "Dos billetes a Alcalá",
+   "objectiveFr": "Compra billetes de ida y vuelta y explica tus planes de viaje.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Nuria",
+     "french": "Buenos días. Dos billetes para Alcalá de Henares, por favor.",
+     "persian": "صبح بخیر. لطفاً دو بلیت به مقصد آلکالا دِ انارس بدهید."
+    },
+    {
+     "id": "t2",
+     "speaker": "Andrés",
+     "french": "¿Solo de ida o de ida y vuelta?",
+     "persian": "فقط رفت یا رفت‌وبرگشت؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Nuria",
+     "french": "Voy a pasar el día allí con una amiga.",
+     "persian": "می‌خواهم امروز را با یکی از دوستانم آنجا بگذرانم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Andrés",
+     "french": "¿Van a volver hoy a Madrid?",
+     "persian": "امروز به مادرید برمی‌گردید؟"
+    },
+    {
+     "id": "t5",
+     "speaker": "Nuria",
+     "french": "Sí, vamos a volver esta tarde.",
+     "persian": "بله، امروز عصر برمی‌گردیم.",
+     "image": "images/es/a1/es.a1.tren-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Andrés",
+     "french": "Entonces, dos billetes de ida y vuelta.",
+     "persian": "پس دو بلیت رفت‌وبرگشت."
+    },
+    {
+     "id": "t7",
+     "speaker": "Nuria",
+     "french": "Perfecto. ¿Puedo pagar con tarjeta?",
+     "persian": "عالی است. می‌توانم با کارت پرداخت کنم؟"
+    },
+    {
+     "id": "t8",
+     "speaker": "Andrés",
+     "french": "Sí, claro. Aquí tiene los billetes.",
+     "persian": "بله، حتماً. بفرمایید، این هم بلیت‌هایتان."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "solo de ida",
+     "persian": "فقط رفت"
+    },
+    {
+     "french": "de ida y vuelta",
+     "persian": "رفت‌وبرگشت"
+    },
+    {
+     "french": "pasar el día",
+     "persian": "یک روز را گذراندن"
+    },
+    {
+     "french": "esta tarde",
+     "persian": "امروز عصر"
+    },
+    {
+     "french": "pagar con tarjeta",
+     "persian": "با کارت پرداخت کردن"
+    }
+   ],
+   "usageNoteFa": "در باجهٔ فروش بلیت، اگر برای مسیر برگشت هم بلیت می‌خواهید، بگویید «de ida y vuelta».",
+   "questions": [
+    {
+     "id": "es.a1.tren.q1",
+     "exercise": {
+      "id": "es.a1.tren.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص مقصد سفر"
+      },
+      "stimulus": "Nuria: Buenos días. Dos billetes para Alcalá de Henares, por favor.",
+      "prompt": {
+       "fr": "¿Adónde quiere ir Nuria?",
+       "fa": "نوریا می‌خواهد کجا برود؟"
+      },
+      "options": {
+       "a": "A Madrid",
+       "b": "A Toledo",
+       "c": "A Alcalá de Henares"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Buenos días. Dos billetes para Alcalá de Henares, por favor.",
+      "feedback": {
+       "fa": "نوریا برای سفر به آلکالا دِ انارس بلیت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "a": "مقصد نوریا آلکالا دِ انارس است.",
+       "b": "نوریا می‌گوید می‌خواهد به آلکالا دِ انارس برود."
+      }
+     }
+    },
+    {
+     "id": "es.a1.tren.q2",
+     "exercise": {
+      "id": "es.a1.tren.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص تعداد بلیت‌ها"
+      },
+      "stimulus": "Nuria: Buenos días. Dos billetes para Alcalá de Henares, por favor.\nAndrés: ¿Solo de ida o de ida y vuelta?",
+      "prompt": {
+       "fr": "¿Cuántos billetes pide Nuria?",
+       "fa": "نوریا چند بلیت می‌خواهد؟"
+      },
+      "options": {
+       "a": "Dos",
+       "b": "Uno",
+       "c": "Tres"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Buenos días. Dos billetes para Alcalá de Henares, por favor.",
+      "feedback": {
+       "fa": "نوریا دو بلیت می‌خواهد."
+      },
+      "distractorFeedback": {
+       "b": "نوریا می‌گوید «dos billetes».",
+       "c": "«dos» یعنی دو."
+      }
+     }
+    },
+    {
+     "id": "es.a1.tren.q3",
+     "exercise": {
+      "id": "es.a1.tren.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "تشخیص هم‌سفر نوریا"
+      },
+      "stimulus": "Nuria: Voy a pasar el día allí con una amiga.",
+      "prompt": {
+       "fr": "¿Con quién va a pasar el día Nuria?",
+       "fa": "نوریا می‌خواهد آن روز را با چه کسی بگذراند؟"
+      },
+      "options": {
+       "a": "Con su madre",
+       "b": "Con una amiga",
+       "c": "Con su hermana"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Voy a pasar el día allí con una amiga.",
+      "feedback": {
+       "fa": "نوریا با یکی از دوستانش می‌رود."
+      },
+      "distractorFeedback": {
+       "a": "نوریا می‌گوید با یکی از دوستانش می‌رود.",
+       "c": "نوریا از دوستش صحبت می‌کند."
+      }
+     }
+    },
+    {
+     "id": "es.a1.tren.q4",
+     "exercise": {
+      "id": "es.a1.tren.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "کاربرد مصدر برای بیان برنامهٔ آینده"
+      },
+      "stimulus": "Sí, vamos a ___ esta tarde.",
+      "prompt": {
+       "fr": "Completa la frase.",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "volvemos",
+       "b": "vuelve",
+       "c": "volver"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "vamos a",
+      "feedback": {
+       "fa": "بعد از «vamos a» برای بیان برنامهٔ آینده مصدر «volver» می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "«volvemos» شکل صرف‌شده است. اینجا به مصدر نیاز داریم.",
+       "b": "«vuelve» مصدر نیست. مصدر این فعل «volver» است."
+      }
+     },
+     "skill": "grammar"
+    },
+    {
+     "id": "es.a1.tren.q5",
+     "exercise": {
+      "id": "es.a1.tren.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "es",
+      "objective": {
+       "fa": "فهمیدن روش پرداخت"
+      },
+      "stimulus": "Nuria: Perfecto. ¿Puedo pagar con tarjeta?\nAndrés: Sí, claro. Aquí tiene los billetes.",
+      "prompt": {
+       "fr": "¿Cómo quiere pagar Nuria?",
+       "fa": "نوریا می‌خواهد چطور پرداخت کند؟"
+      },
+      "options": {
+       "a": "Con tarjeta",
+       "b": "Con monedas",
+       "c": "Con un billete de 20 euros"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Perfecto. ¿Puedo pagar con tarjeta?",
+      "feedback": {
+       "fa": "نوریا می‌پرسد آیا می‌تواند با کارت پرداخت کند یا نه."
+      },
+      "distractorFeedback": {
+       "b": "نوریا دربارهٔ پرداخت با کارت می‌پرسد.",
+       "c": "نوریا می‌پرسد آیا می‌تواند با کارت پرداخت کند یا نه."
+      }
+     }
+    },
+    {
+     "id": "es.a1.tren.q6",
+     "reorder": {
+      "id": "es.a1.tren.q6",
+      "sentence": "Aquí tiene los billetes.",
+      "tokens": [
+       "los",
+       "tiene",
+       "billetes.",
+       "Aquí"
+      ],
+      "prompt": {
+       "fr": "Ordena las palabras.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     }
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/es/a1/es.a1.tren.webp",
+   "grammarNoteIds": [
+    "ir-a-infinitivo",
+    "numeros"
+   ],
+   "unitId": "es.a1.u10",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "برای بیان برنامهٔ آینده، فعل «ir» را صرف کنید و بعد از «a» مصدر فعل اصلی را بیاورید. برای «من» از «voy» و برای «ما» از «vamos» استفاده کنید.",
+     "examplesFr": [
+      "Voy a pasar el día allí con una amiga.",
+      "Vamos a volver esta tarde."
+     ],
+     "noteId": "ir-a-infinitivo"
+    },
+    {
+     "tipFa": "برای گفتن تعداد بلیت‌ها، عدد را پیش از اسم بیاورید. بعد از «dos» اسم به صورت جمع می‌آید.",
+     "examplesFr": [
+      "Un billete de ida.",
+      "Dos billetes de ida y vuelta."
+     ],
+     "noteId": "numeros"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "travel",
+    "plans"
+   ],
+   "study": {
+    "canDoFr": [
+     "Puedo comprar billetes de ida y vuelta.",
+     "Puedo explicar mis planes de viaje."
+    ],
+    "goals": [
+     "buy_return_tickets",
+     "explain_travel_plans"
+    ],
+    "reviewOf": [
+     "es.a1.cine",
+     "es.a1.metro"
+    ],
+    "production": {
+     "promptFr": "En la estación de Atocha, pide dos billetes de ida y vuelta para Alcalá de Henares. Di con quién vas y cuándo vuelves.",
+     "promptFa": "در ایستگاه آتوچا دو بلیت رفت‌وبرگشت به مقصد آلکالا دِ انارس بخواهید. بگویید با چه کسی می‌روید و کی برمی‌گردید.",
+     "sampleAnswer": "Dos billetes de ida y vuelta para Alcalá de Henares, por favor. Voy con una amiga. Vamos a volver esta tarde.",
+     "checklistFr": [
+      "Pide dos billetes de ida y vuelta.",
+      "Di el destino.",
+      "Di con quién vas.",
+      "Indica cuándo vuelves."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4",
+      "t5"
+     ],
+     "promptFr": "¿Cuándo van a volver a Madrid?",
+     "options": {
+      "a": "Esta mañana",
+      "b": "Esta tarde",
+      "c": "Mañana por la tarde"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Nuria": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short auburn pixie cut, petite build, cream blouse and teal skirt"
+    },
+    "Andrés": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Thick swept-back brown hair, tall and solid, grey blazer and jeans"
+    }
+   }
+  }
+ ]
+}

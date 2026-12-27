@@ -1,0 +1,27 @@
+{
+ "unit": "es.a1.u6",
+ "round": 2,
+ "findings": [
+  {
+   "id": "es.a1.merienda.q5",
+   "severity": "minor",
+   "problem": "The feedback for the zumo distractor says Dani dislikes hot chocolate, which does not explain why orange juice is wrong.",
+   "fix": "Say that the sentence does not mention orange juice and that Dani does not like hot chocolate.",
+   "open": false
+  },
+  {
+   "id": "es.a1.u6.review.application",
+   "severity": "minor",
+   "problem": "The feedback for 'Cuatro euros' only repeats that Gabriel confirms one euro, so it does not explain the error.",
+   "fix": "Say that four euros is wrong because half a kilo at two euros a kilo costs one euro.",
+   "open": false
+  },
+  {
+   "id": "es.a1.u6.assessment.application",
+   "severity": "minor",
+   "problem": "The feedback for the option with two hot chocolates gives Lola's order and Dani's juice but does not say that Dani orders no chocolate.",
+   "fix": "Say that Dani does not order hot chocolate; he wants orange juice.",
+   "open": false
+  }
+ ]
+}

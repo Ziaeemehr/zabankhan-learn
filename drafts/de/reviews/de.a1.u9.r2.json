@@ -1,0 +1,28 @@
+{
+  "unit": "de.a1.u9",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.u9.assessment.application",
+      "severity": "minor",
+      "problem": "The feedback for distractor b (Um neun) only explained halb neun and did not say why neun is wrong.",
+      "fix": "Added that the time is not nine o'clock, so the distractor now explains itself.",
+      "open": false
+    },
+    {
+      "id": "de.a1.umsteigen.q4",
+      "severity": "minor",
+      "problem": "The distractor feedback for Der Flughafen and Der Marktplatz talked about the correct answer, Der Hauptbahnhof, instead of the option itself. Marktplatz is not in the dialogue at all.",
+      "fix": "Rewrote the feedback for a to say the airport is the destination, not the next stop, and for c to say the marketplace is not mentioned.",
+      "open": false
+    },
+    {
+      "id": "de.a1.verspaetung.q6",
+      "severity": "minor",
+      "problem": "The reorder sentence \"Hier ist Jonas.\" could also be read as \"Jonas ist hier.\" Both are grammatical, so the single-order rule is doubtful.",
+      "fix": "Not changed. Left for the author to decide whether to pick a different sentence.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: the capital letter and the full stop on the tokens leave one order, so no change is needed."
+}

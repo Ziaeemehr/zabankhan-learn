@@ -1,0 +1,1150 @@
+{
+ "unit": {
+  "id": "de.a1.u6",
+  "level": "A1",
+  "titleFr": "Kochen und essen",
+  "titleFa": "آشپزی و غذا",
+  "order": 6,
+  "cover": "food",
+  "file": "a1/de.a1.u6.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u6.review.application",
+    "exercise": {
+     "id": "de.a1.u6.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "ترکیب اطلاعات دربارهٔ مقدار نان و مخلفات"
+     },
+     "stimulus": "Karl: Gut, ich teile das Roggenbrot in zwei Stücke.\nRuth: Das kleine Stück reicht mir.\nKarl: Du nimmst Käse, aber ich nehme Schinken.",
+     "prompt": {
+      "fr": "Was bekommt Ruth?",
+      "fa": "سهم روت از شام چیست؟"
+     },
+     "options": {
+      "a": "Das kleine Stück mit Käse",
+      "b": "Das große Stück mit Käse",
+      "c": "Das kleine Stück mit Schinken"
+     },
+     "acceptedOptionIds": [
+      "a"
+     ],
+     "evidence": "Das kleine Stück reicht mir.",
+     "feedback": {
+      "fa": "روت تکهٔ کوچک نان را می‌خواهد و کارل می‌گوید که روت پنیر می‌گیرد."
+     },
+     "distractorFeedback": {
+      "b": "روت می‌گوید همان تکهٔ کوچک برایش کافی است.",
+      "c": "کارل برای خودش ژامبون می‌خواهد و برای روت پنیر."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u6.assessment.application",
+    "exercise": {
+     "id": "de.a1.u6.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "تشخیص سفارش نهایی با توجه به ترجیح غذایی"
+     },
+     "stimulus": "Ben: Tarek, was kann ich heute ohne Fleisch essen?\nTarek: Da ist doch der Linseneintopf!\nBen: Oh, da ist Wurst drin.\nTarek: Stimmt. Schau mal, die Käsespätzle sind ohne Fleisch.\nTarek: Du kannst den Salat auch ohne den Speck nehmen.\nBen: Nein, danke. Ich nehme die Käsespätzle.",
+     "prompt": {
+      "fr": "Was bestellt Ben am Ende?",
+      "fa": "بن در نهایت چه غذایی سفارش می‌دهد؟"
+     },
+     "options": {
+      "a": "Den Salat",
+      "b": "Den Linseneintopf",
+      "c": "Die Käsespätzle"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Ich nehme die Käsespätzle.",
+     "feedback": {
+      "fa": "بن غذای بدون گوشت می‌خواهد و در پایان اشپتسله با پنیر را انتخاب می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "طارق سالاد را پیشنهاد می‌دهد، اما بن آن را نمی‌خواهد.",
+      "b": "بن متوجه می‌شود که در خوراک عدس سوسیس هست."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.abendbrot",
+   "targetLanguage": "de",
+   "titleFr": "Was isst du zum Abendbrot?",
+   "objectiveFr": "Frag nach Vorlieben beim Essen und vergleiche zwei Wünsche.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Karl",
+     "french": "Ruth, was isst du zum Abendbrot?",
+     "persian": "روت، برای شام چی می‌خوری؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Ruth",
+     "french": "Haben wir noch Käse?",
+     "persian": "هنوز پنیر داریم؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Karl",
+     "french": "Ja, und der Schinken ist auch noch da.",
+     "persian": "آره، ژامبون هم هنوز داریم."
+    },
+    {
+     "id": "t4",
+     "speaker": "Ruth",
+     "french": "Ich esse lieber Käse als Schinken.",
+     "persian": "من پنیر رو بیشتر از ژامبون دوست دارم."
+    },
+    {
+     "id": "t5",
+     "speaker": "Karl",
+     "french": "Gut, ich teile das Roggenbrot in zwei Stücke.",
+     "persian": "خب، نون چاودار رو دو تکه می‌کنم.",
+     "image": "images/de/a1/de.a1.abendbrot-2.webp"
+    },
+    {
+     "id": "t6",
+     "speaker": "Ruth",
+     "french": "Das kleine Stück reicht mir.",
+     "persian": "همون تکهٔ کوچیک برای من کافیه."
+    },
+    {
+     "id": "t7",
+     "speaker": "Karl",
+     "french": "Du nimmst Käse, aber ich nehme Schinken.",
+     "persian": "تو پنیر می‌گیری، ولی من ژامبون می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Ruth",
+     "french": "Perfekt! Ich hole die Butter.",
+     "persian": "عالیه! من کره رو میارم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "das Abendbrot",
+     "persian": "شام"
+    },
+    {
+     "french": "der Schinken",
+     "persian": "ژامبون"
+    },
+    {
+     "french": "lieber Käse als Schinken",
+     "persian": "پنیر را بیشتر از ژامبون دوست داشتن"
+    },
+    {
+     "french": "das Roggenbrot",
+     "persian": "نان چاودار"
+    },
+    {
+     "french": "die Butter",
+     "persian": "کره"
+    }
+   ],
+   "usageNoteFa": "در آلمان به شام ساده‌ای که معمولاً با نان و پنیر یا ژامبون می‌خورند، Abendbrot هم می‌گویند.",
+   "questions": [
+    {
+     "id": "de.a1.abendbrot.q1",
+     "exercise": {
+      "id": "de.a1.abendbrot.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص خوراکی مورد پرسش"
+      },
+      "stimulus": "Karl: Ruth, was isst du zum Abendbrot?\nRuth: Haben wir noch Käse?",
+      "prompt": {
+       "fr": "Wonach fragt Ruth?",
+       "fa": "روت دربارهٔ کدام خوراکی می‌پرسد؟"
+      },
+      "options": {
+       "a": "Nach Butter",
+       "b": "Nach Schinken",
+       "c": "Nach Käse"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Haben wir noch Käse?",
+      "feedback": {
+       "fa": "روت می‌پرسد آیا هنوز پنیر دارند."
+      },
+      "distractorFeedback": {
+       "a": "روت در این بخش از گفت‌وگو دربارهٔ کره نمی‌پرسد.",
+       "b": "کارل از ژامبون حرف می‌زند. روت می‌پرسد آیا هنوز پنیر دارند."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.abendbrot.q2",
+     "exercise": {
+      "id": "de.a1.abendbrot.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل خوردن با ضمیر دوم‌شخص مفرد"
+      },
+      "stimulus": "Ruth, was ___ du zum Abendbrot?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "isst",
+       "b": "esse",
+       "c": "essen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "du",
+      "feedback": {
+       "fa": "با du شکل فعل essen به isst تغییر می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "با ich می‌گوییم ich esse.",
+       "c": "با du باید از isst استفاده کنید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praesens-vokalwechsel"
+    },
+    {
+     "id": "de.a1.abendbrot.q3",
+     "exercise": {
+      "id": "de.a1.abendbrot.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "درک ترجیح غذایی"
+      },
+      "stimulus": "Karl: Ja, und der Schinken ist auch noch da.\nRuth: Ich esse lieber Käse als Schinken.",
+      "prompt": {
+       "fr": "Was isst Ruth lieber?",
+       "fa": "روت کدام خوراکی را بیشتر دوست دارد؟"
+      },
+      "options": {
+       "a": "Schinken",
+       "b": "Käse",
+       "c": "Beides gleich gern"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "lieber Käse als Schinken",
+      "feedback": {
+       "fa": "روت پنیر را به ژامبون ترجیح می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "روت می‌گوید lieber Käse، یعنی پنیر را ترجیح می‌دهد.",
+       "c": "با lieber als روت می‌گوید که پنیر را بیشتر دوست دارد."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.abendbrot.q4",
+     "exercise": {
+      "id": "de.a1.abendbrot.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "پیوند دو انتخاب متفاوت"
+      },
+      "stimulus": "Du nimmst Käse, ___ ich nehme Schinken.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "wenn",
+       "b": "dass",
+       "c": "aber"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ich nehme Schinken",
+      "feedback": {
+       "fa": "با aber دو انتخاب متفاوت را بیان می‌کنیم. در اینجا بعد از aber فاعل و سپس فعل می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "در جمله‌ای که با wenn شروع می‌شود، فعل صرف‌شده در پایان می‌آید.",
+       "b": "بعد از dass فعل صرف‌شده در پایان جمله می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "konnektoren-aduso"
+    },
+    {
+     "id": "de.a1.abendbrot.q5",
+     "exercise": {
+      "id": "de.a1.abendbrot.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب صورت درست فعل nehmen با ضمیر du"
+      },
+      "stimulus": "Du ___ Käse, aber ich nehme Schinken.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "nehme",
+       "b": "nimmst",
+       "c": "nehmen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Du",
+      "feedback": {
+       "fa": "در زمان حال می‌گوییم du nimmst."
+      },
+      "distractorFeedback": {
+       "a": "شکل nehme با ich می‌آید.",
+       "c": "شکل nehmen با wir و ضمیر جمع sie می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praesens-vokalwechsel"
+    },
+    {
+     "id": "de.a1.abendbrot.q6",
+     "reorder": {
+      "id": "de.a1.abendbrot.q6",
+      "sentence": "Ich hole die Butter.",
+      "tokens": [
+       "die",
+       "Ich",
+       "Butter.",
+       "hole"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "comprehension"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.abendbrot.webp",
+   "grammarNoteIds": [
+    "praesens-vokalwechsel",
+    "konnektoren-aduso"
+   ],
+   "unitId": "de.a1.u6",
+   "order": 1,
+   "grammarTips": [
+    {
+     "tipFa": "در زمان حال، واکهٔ ریشهٔ بعضی فعل‌ها با du و er، sie یا es عوض می‌شود. در هر دو فعل essen و nehmen حرف e به i تغییر می‌کند.",
+     "examplesFr": [
+      "Ich esse Käse. Du isst Käse.",
+      "Ich nehme Schinken. Du nimmst Schinken."
+     ],
+     "noteId": "praesens-vokalwechsel"
+    },
+    {
+     "tipFa": "با aber دو انتخاب متفاوت را کنار هم می‌آوریم. در جملهٔ دوم هم فعل صرف‌شده در جایگاه دوم می‌آید. در این مثال‌ها فاعل قبل از فعل است.",
+     "examplesFr": [
+      "Du nimmst Käse, aber ich nehme Schinken.",
+      "Ich esse Brot, aber Ruth isst Obst."
+     ],
+     "noteId": "konnektoren-aduso"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann fragen, was jemand gern isst.",
+     "Ich kann zwei verschiedene Wünsche nennen."
+    ],
+    "goals": [
+     "ask_about_food_preferences",
+     "contrast_food_choices"
+    ],
+    "reviewOf": [
+     "de.a1.morning",
+     "de.a1.markt"
+    ],
+    "production": {
+     "promptFr": "Frag, was die andere Person zum Abendbrot isst. Sag, was du lieber isst. Vergleiche eure Wünsche mit aber.",
+     "promptFa": "بپرسید طرف مقابل برای شام چه می‌خورد. بگویید کدام خوراکی را ترجیح می‌دهید و با aber انتخاب‌هایتان را مقایسه کنید.",
+     "sampleAnswer": "Was isst du zum Abendbrot? Ich esse lieber Käse als Schinken. Du nimmst Schinken, aber ich nehme Käse.",
+     "checklistFr": [
+      "Frag, was die andere Person zum Abendbrot isst.",
+      "Benutze lieber als.",
+      "Verbinde zwei Wünsche mit aber."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Welches Stück möchte Ruth?",
+     "options": {
+      "a": "Das große Stück",
+      "b": "Das kleine Stück",
+      "c": "Das ganze Brot"
+     },
+     "correctOptionId": "b"
+    }
+   },
+   "speakers": {
+    "Karl": {
+     "gender": "male",
+     "age": "senior",
+     "look": "Bald with a white moustache, heavyset, green waistcoat and checked shirt"
+    },
+    "Ruth": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Straight grey hair in a low bun, tall and thin, indigo coat and red glasses"
+    }
+   }
+  },
+  {
+   "id": "de.a1.suppe",
+   "targetLanguage": "de",
+   "titleFr": "Noch eine Kartoffel?",
+   "objectiveFr": "Folge kurzen Kochanweisungen und benutze Pronomen für Zutaten.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Mia",
+     "french": "Greta, die Kartoffeln sind schon geschält!",
+     "persian": "گرتا، سیب‌زمینی‌ها رو پوست کندم!"
+    },
+    {
+     "id": "t2",
+     "speaker": "Greta",
+     "french": "Oh, nur drei? Das sind zu wenige.",
+     "persian": "اوه، فقط سه تا؟ این تعداد کمه."
+    },
+    {
+     "id": "t3",
+     "speaker": "Mia",
+     "french": "Hier ist noch eine kleine Kartoffel.",
+     "persian": "اینجا یه سیب‌زمینی کوچیک دیگه هم هست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Greta",
+     "french": "Prima! Wasch die Kartoffel!",
+     "persian": "عالیه! سیب‌زمینی رو بشور.",
+     "image": "images/de/a1/de.a1.suppe-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Mia",
+     "french": "Jetzt ist sie sauber und geschält. Und nun?",
+     "persian": "حالا تمیزه و پوستش رو هم کندم. بعدش چی؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Greta",
+     "french": "Schneid sie in kleine Stücke.",
+     "persian": "به تکه‌های کوچیک خردش کن."
+    },
+    {
+     "id": "t7",
+     "speaker": "Mia",
+     "french": "Ich gebe sie jetzt in den Topf.",
+     "persian": "حالا می‌ریزمش توی قابلمه."
+    },
+    {
+     "id": "t8",
+     "speaker": "Greta",
+     "french": "Danke, Mia! Jetzt reicht die Suppe für alle.",
+     "persian": "ممنون، میا! حالا سوپ برای همه کافیه."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Kartoffeln",
+     "persian": "سیب‌زمینی‌ها"
+    },
+    {
+     "french": "zu wenige",
+     "persian": "کمتر از حد لازم"
+    },
+    {
+     "french": "die Kartoffel waschen",
+     "persian": "شستن سیب‌زمینی"
+    },
+    {
+     "french": "in kleine Stücke schneiden",
+     "persian": "به تکه‌های کوچک خرد کردن"
+    },
+    {
+     "french": "in den Topf geben",
+     "persian": "داخل قابلمه ریختن"
+    }
+   ],
+   "usageNoteFa": "گرتا با میا خودمانی حرف می‌زند. در دستورهای کوتاه آشپزی، می‌توان با افزودن bitte لحن درخواست را ملایم‌تر کرد.",
+   "questions": [
+    {
+     "id": "de.a1.suppe.q1",
+     "exercise": {
+      "id": "de.a1.suppe.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص دلیل نیاز به سیب‌زمینی بیشتر"
+      },
+      "stimulus": "Mia: Greta, die Kartoffeln sind schon geschält!\nGreta: Oh, nur drei? Das sind zu wenige.",
+      "prompt": {
+       "fr": "Warum braucht Greta noch eine Kartoffel?",
+       "fa": "چرا گرتا یک سیب‌زمینی دیگر لازم دارد؟"
+      },
+      "options": {
+       "a": "Drei Kartoffeln sind zu viel.",
+       "b": "Drei Kartoffeln sind zu wenig.",
+       "c": "Die Kartoffeln sind noch schmutzig."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Das sind zu wenige.",
+      "feedback": {
+       "fa": "گرتا می‌گوید سه سیب‌زمینی برای سوپ کم است."
+      },
+      "distractorFeedback": {
+       "a": "گرتا می‌گوید سه سیب‌زمینی برای سوپ کم است.",
+       "c": "گرتا از کم بودن تعداد سیب‌زمینی‌ها حرف می‌زند."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.suppe.q2",
+     "exercise": {
+      "id": "de.a1.suppe.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص فعل امری در خطاب دوستانه"
+      },
+      "stimulus": "Prima! ___ die Kartoffel!",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "Wäschst",
+       "b": "Wäscht",
+       "c": "Wasch"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "die Kartoffel",
+      "feedback": {
+       "fa": "برای خطاب به یک نفر با du می‌گوییم Wasch die Kartoffel!"
+      },
+      "distractorFeedback": {
+       "a": "در پرسش با du می‌گوییم Wäschst du ...?",
+       "b": "با er یا sie می‌گوییم wäscht. برای دستور دادن به یک نفر با خطاب du می‌گوییم Wasch!"
+      }
+     },
+     "skill": "grammar",
+     "noteId": "imperativ"
+    },
+    {
+     "id": "de.a1.suppe.q3",
+     "exercise": {
+      "id": "de.a1.suppe.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "درک مرحلهٔ بعد از شستن"
+      },
+      "stimulus": "Greta: Prima! Wasch die Kartoffel!\nMia: Jetzt ist sie sauber und geschält. Und nun?\nGreta: Schneid sie in kleine Stücke.",
+      "prompt": {
+       "fr": "Was soll Mia jetzt tun?",
+       "fa": "میا حالا باید چه کار کند؟"
+      },
+      "options": {
+       "a": "Die Kartoffel klein schneiden",
+       "b": "Die Kartoffel in den Topf geben",
+       "c": "Die Kartoffel noch einmal waschen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Schneid sie in kleine Stücke.",
+      "feedback": {
+       "fa": "گرتا از میا می‌خواهد سیب‌زمینی را به تکه‌های کوچک خرد کند."
+      },
+      "distractorFeedback": {
+       "b": "گرتا می‌گوید اول سیب‌زمینی را خرد کند.",
+       "c": "میا می‌گوید سیب‌زمینی حالا تمیز است."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.suppe.q4",
+     "exercise": {
+      "id": "de.a1.suppe.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب ضمیر مفعولی برای سیب‌زمینی"
+      },
+      "stimulus": "Schneid ___ in kleine Stücke.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "ich",
+       "b": "sie",
+       "c": "wir"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "in kleine Stücke",
+      "feedback": {
+       "fa": "ضمیر مفعولی برای die Kartoffel در این جمله sie است."
+      },
+      "distractorFeedback": {
+       "a": "ضمیر ich فاعلی است. اینجا به ضمیر مفعولی نیاز داریم.",
+       "c": "ضمیر wir فاعلی است و به معنای ماست."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "akkusativ-pronomen"
+    },
+    {
+     "id": "de.a1.suppe.q5",
+     "exercise": {
+      "id": "de.a1.suppe.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "کاربرد ضمیر مفعولی در جملهٔ خبری"
+      },
+      "stimulus": "Ich gebe ___ jetzt in den Topf.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "sie",
+       "b": "du",
+       "c": "er"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ich gebe",
+      "feedback": {
+       "fa": "میا به جای تکرار die Kartoffel از ضمیر مفعولی sie استفاده می‌کند."
+      },
+      "distractorFeedback": {
+       "b": "ضمیر du فاعلی است. فاعل این جمله ich است.",
+       "c": "ضمیر er فاعلی است. اینجا به ضمیر مفعولی برای die Kartoffel نیاز داریم."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "akkusativ-pronomen"
+    },
+    {
+     "id": "de.a1.suppe.q6",
+     "reorder": {
+      "id": "de.a1.suppe.q6",
+      "sentence": "Wasch die Kartoffel!",
+      "tokens": [
+       "Kartoffel!",
+       "Wasch",
+       "die"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "imperativ"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.suppe.webp",
+   "grammarNoteIds": [
+    "imperativ",
+    "akkusativ-pronomen"
+   ],
+   "unitId": "de.a1.u6",
+   "order": 2,
+   "grammarTips": [
+    {
+     "tipFa": "برای دستور دادن به یک نفر با خطاب du، معمولاً ضمیر du را حذف می‌کنیم. در گفتار، شکل‌های کوتاه Wasch و Schneid رایج‌اند.",
+     "examplesFr": [
+      "Wasch die Kartoffel!",
+      "Schneid sie in kleine Stücke."
+     ],
+     "noteId": "imperativ"
+    },
+    {
+     "tipFa": "وقتی از یک سیب‌زمینی حرف زده‌ایم، می‌توانیم به جای تکرار die Kartoffel در نقش مفعول از sie استفاده کنیم.",
+     "examplesFr": [
+      "Ich wasche die Kartoffel. Ich wasche sie.",
+      "Ich schneide den Apfel. Ich schneide ihn."
+     ],
+     "noteId": "akkusativ-pronomen"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "family"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann einfache Anweisungen beim Kochen verstehen.",
+     "Ich kann mit einem Pronomen auf eine Zutat verweisen."
+    ],
+    "goals": [
+     "follow_cooking_instructions",
+     "refer_to_an_ingredient"
+    ],
+    "reviewOf": [
+     "de.a1.directions",
+     "de.a1.schluessel"
+    ],
+    "production": {
+     "promptFr": "Du hörst zwei Anweisungen. Wasch die Karotte. Schneid sie klein. Sag, was du machst. Benutze ein Pronomen.",
+     "promptFa": "این دو دستور را می‌شنوید. هویج رو بشور. ریز خردش کن. با استفاده از ضمیر بگویید چه کار می‌کنید.",
+     "sampleAnswer": "Ich wasche die Karotte. Dann schneide ich sie klein.",
+     "checklistFr": [
+      "Nenne die Karotte.",
+      "Beschreibe beide Schritte.",
+      "Benutze sie."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Was macht Mia zuerst mit der kleinen Kartoffel?",
+     "options": {
+      "a": "Sie schneidet sie.",
+      "b": "Sie kocht sie.",
+      "c": "Sie wäscht sie."
+     },
+     "correctOptionId": "c"
+    }
+   },
+   "speakers": {
+    "Mia": {
+     "gender": "female",
+     "age": "child",
+     "look": "Blond pigtails, small and wiry, yellow sweatshirt and striped leggings"
+    },
+    "Greta": {
+     "gender": "female",
+     "age": "senior",
+     "look": "Silver curls, petite, lavender cardigan and patterned scarf"
+    }
+   }
+  },
+  {
+   "id": "de.a1.mensa",
+   "targetLanguage": "de",
+   "titleFr": "Heute ohne Fleisch",
+   "objectiveFr": "Frag, was du essen kannst, und bestell ein Gericht ohne eine Zutat.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Ben",
+     "french": "Tarek, was kann ich heute ohne Fleisch essen?",
+     "persian": "طارق، امروز چی می‌تونم بخورم که گوشت نداشته باشه؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Tarek",
+     "french": "Da ist doch der Linseneintopf!",
+     "persian": "خب، خوراک عدس که هست!"
+    },
+    {
+     "id": "t3",
+     "speaker": "Ben",
+     "french": "Oh, da ist Wurst drin.",
+     "persian": "اوه، توش سوسیس هست."
+    },
+    {
+     "id": "t4",
+     "speaker": "Tarek",
+     "french": "Stimmt. Schau mal, die Käsespätzle sind ohne Fleisch.",
+     "persian": "راست می‌گی. ببین، اشپتسله با پنیر گوشت نداره.",
+     "image": "images/de/a1/de.a1.mensa-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Ben",
+     "french": "Die sehen gut aus!",
+     "persian": "به نظر خوشمزه میاد!"
+    },
+    {
+     "id": "t6",
+     "speaker": "Tarek",
+     "french": "Du kannst den Salat auch ohne den Speck nehmen.",
+     "persian": "می‌تونی سالاد رو هم بدون بیکن بگیری."
+    },
+    {
+     "id": "t7",
+     "speaker": "Ben",
+     "french": "Nein, danke. Ich nehme die Käsespätzle.",
+     "persian": "نه، ممنون. من اشپتسله با پنیر می‌گیرم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Tarek",
+     "french": "Dann nehme ich den Linseneintopf.",
+     "persian": "پس من خوراک عدس می‌گیرم."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "ohne Fleisch",
+     "persian": "بدون گوشت"
+    },
+    {
+     "french": "der Linseneintopf",
+     "persian": "خوراک عدس"
+    },
+    {
+     "french": "die Wurst",
+     "persian": "سوسیس"
+    },
+    {
+     "french": "die Käsespätzle",
+     "persian": "اشپتسله با پنیر"
+    },
+    {
+     "french": "der Salat",
+     "persian": "سالاد"
+    }
+   ],
+   "usageNoteFa": "اشپتسله نوعی پاستای تخم‌مرغی است. در غذاخوری مدرسه می‌توانید برای انتخاب غذا بگویید Ich nehme die Käsespätzle.",
+   "questions": [
+    {
+     "id": "de.a1.mensa.q1",
+     "exercise": {
+      "id": "de.a1.mensa.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص مادهٔ غذایی داخل خوراک"
+      },
+      "stimulus": "Ben: Tarek, was kann ich heute ohne Fleisch essen?\nTarek: Da ist doch der Linseneintopf!\nBen: Oh, da ist Wurst drin.",
+      "prompt": {
+       "fr": "Was ist im Linseneintopf?",
+       "fa": "داخل خوراک عدس چیست؟"
+      },
+      "options": {
+       "a": "Käse",
+       "b": "Wurst",
+       "c": "Butter"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "da ist Wurst drin",
+      "feedback": {
+       "fa": "بن می‌گوید داخل خوراک عدس سوسیس هست."
+      },
+      "distractorFeedback": {
+       "a": "بن می‌گوید داخل خوراک عدس سوسیس هست.",
+       "c": "بن از سوسیس حرف می‌زند و چیزی دربارهٔ کره نمی‌گوید."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.mensa.q2",
+     "exercise": {
+      "id": "de.a1.mensa.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "صرف فعل توانستن با اول‌شخص مفرد"
+      },
+      "stimulus": "Tarek, was ___ ich heute ohne Fleisch essen?",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "kannst",
+       "b": "können",
+       "c": "kann"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ich heute",
+      "feedback": {
+       "fa": "با ich از شکل kann استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "a": "شکل kannst با du می‌آید.",
+       "b": "شکل können با wir و ضمیر جمع sie می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "modalverben"
+    },
+    {
+     "id": "de.a1.mensa.q3",
+     "exercise": {
+      "id": "de.a1.mensa.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "تشخیص پیشنهاد غذای بدون گوشت"
+      },
+      "stimulus": "Ben: Oh, da ist Wurst drin.\nTarek: Stimmt. Schau mal, die Käsespätzle sind ohne Fleisch.",
+      "prompt": {
+       "fr": "Welches Gericht ist laut Tarek ohne Fleisch?",
+       "fa": "طارق می‌گوید کدام غذا گوشت ندارد؟"
+      },
+      "options": {
+       "a": "Die Käsespätzle",
+       "b": "Der Linseneintopf",
+       "c": "Der Salat mit Speck"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "die Käsespätzle sind ohne Fleisch",
+      "feedback": {
+       "fa": "طارق می‌گوید اشپتسله با پنیر گوشت ندارد."
+      },
+      "distractorFeedback": {
+       "b": "بن می‌گوید در خوراک عدس سوسیس هست.",
+       "c": "سالاد با بیکن گوشت دارد. طارق می‌گوید اشپتسله با پنیر گوشت ندارد."
+      }
+     },
+     "skill": "comprehension"
+    },
+    {
+     "id": "de.a1.mensa.q4",
+     "exercise": {
+      "id": "de.a1.mensa.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب مصدر پس از فعل کمکی وجهی"
+      },
+      "stimulus": "Du kannst den Salat auch ohne den Speck ___.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "nimmst",
+       "b": "nehmen",
+       "c": "nimmt"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Du kannst",
+      "feedback": {
+       "fa": "بعد از kannst فعل اصلی در پایان جمله به صورت مصدر می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "شکل nimmst صرف‌شده است. اینجا به مصدر نیاز داریم.",
+       "c": "شکل nimmt برای سوم‌شخص مفرد است. بعد از kannst باید مصدر بیاوریم."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "modalverben"
+    },
+    {
+     "id": "de.a1.mensa.q5",
+     "exercise": {
+      "id": "de.a1.mensa.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب حرف تعریف پس از حرف اضافهٔ بدون"
+      },
+      "stimulus": "Du kannst den Salat auch ohne ___ nehmen.",
+      "prompt": {
+       "fr": "Was passt in die Lücke?",
+       "fa": "کدام گزینه جای خالی را درست پر می‌کند؟"
+      },
+      "options": {
+       "a": "dem Speck",
+       "b": "der Speck",
+       "c": "den Speck"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "ohne",
+      "feedback": {
+       "fa": "بعد از ohne اسم مذکر der Speck به صورت den Speck می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "شکل dem Speck داتیو است. بعد از ohne آکوزاتیو می‌آید.",
+       "b": "شکل der Speck برای حالت فاعلی است."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praepositionen-akkusativ"
+    },
+    {
+     "id": "de.a1.mensa.q6",
+     "reorder": {
+      "id": "de.a1.mensa.q6",
+      "sentence": "Ich nehme die Käsespätzle.",
+      "tokens": [
+       "die",
+       "Ich",
+       "Käsespätzle.",
+       "nehme"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "comprehension"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.mensa.webp",
+   "grammarNoteIds": [
+    "modalverben",
+    "praepositionen-akkusativ"
+   ],
+   "unitId": "de.a1.u6",
+   "order": 3,
+   "grammarTips": [
+    {
+     "tipFa": "با können فعل اصلی به صورت مصدر در آخر جمله می‌آید. برای ich از kann و برای du از kannst استفاده می‌کنیم.",
+     "examplesFr": [
+      "Was kann ich essen?",
+      "Du kannst den Salat nehmen."
+     ],
+     "noteId": "modalverben"
+    },
+    {
+     "tipFa": "بعد از ohne اسم در حالت آکوزاتیو می‌آید. در اسم مذکر، حرف تعریف der به den تغییر می‌کند. در عبارت ohne Fleisch اسم بدون حرف تعریف می‌آید.",
+     "examplesFr": [
+      "Du kannst den Salat ohne den Speck nehmen.",
+      "Ich nehme den Salat ohne Käse."
+     ],
+     "noteId": "praepositionen-akkusativ"
+    }
+   ],
+   "resourceTags": [
+    "food",
+    "school"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann fragen, was ich essen kann.",
+     "Ich kann ein Gericht ohne eine bestimmte Zutat bestellen."
+    ],
+    "goals": [
+     "ask_about_meal_options",
+     "order_without_an_ingredient"
+    ],
+    "reviewOf": [
+     "de.a1.markt",
+     "de.a1.abendbrot"
+    ],
+    "production": {
+     "promptFr": "Frag in der Mensa, was du ohne Fleisch essen kannst. Bestell dann einen Salat ohne Käse.",
+     "promptFa": "در غذاخوری مدرسه بپرسید چه غذای بدون گوشتی می‌توانید بخورید. بعد یک سالاد بدون پنیر سفارش بدهید.",
+     "sampleAnswer": "Was kann ich ohne Fleisch essen? Ich nehme den Salat ohne Käse, bitte.",
+     "checklistFr": [
+      "Frag mit kann.",
+      "Nenne das Gericht.",
+      "Sag, was du nicht möchtest."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t6",
+      "t7",
+      "t8"
+     ],
+     "promptFr": "Was nimmt Tarek?",
+     "options": {
+      "a": "Den Linseneintopf",
+      "b": "Den Salat",
+      "c": "Die Käsespätzle"
+     },
+     "correctOptionId": "a"
+    }
+   },
+   "speakers": {
+    "Ben": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Floppy blond hair, slim, black skate jacket and grey trousers"
+    },
+    "Tarek": {
+     "gender": "male",
+     "age": "teen",
+     "look": "Short black curls, wiry, maroon sweatshirt and black jeans"
+    }
+   }
+  }
+ ]
+}

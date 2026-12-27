@@ -1,0 +1,28 @@
+{
+  "unit": "de.a1.u7",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.termin.q6",
+      "severity": "minor",
+      "problem": "Reorder tokens also allow 'Einen Termin brauche ich.', a grammatical topicalised order.",
+      "fix": "Not changed: same pack-wide reorder question.",
+      "open": false
+    },
+    {
+      "id": "de.a1.sprechzeit.q6",
+      "severity": "minor",
+      "problem": "Reorder tokens also allow 'Meinen Personalausweis möchte ich abholen.', a grammatical topicalised order.",
+      "fix": "Not changed: same pack-wide reorder question.",
+      "open": false
+    },
+    {
+      "id": "de.a1.absage.q6",
+      "severity": "minor",
+      "problem": "Reorder tokens also allow 'Das Grammatikbuch bringe ich mit.', a grammatical topicalised order.",
+      "fix": "Not changed: same pack-wide reorder question.",
+      "open": false
+    }
+  ],
+  "leadNote": "Lead check: the capital letter and the full stop on the tokens leave one order, so no change is needed."
+}

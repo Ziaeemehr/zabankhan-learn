@@ -1,0 +1,1135 @@
+{
+ "unit": {
+  "id": "de.a1.u9",
+  "level": "A1",
+  "order": 9,
+  "titleFr": "Bus und Bahn",
+  "titleFa": "اتوبوس و قطار",
+  "cover": "transport",
+  "file": "a1/de.a1.u9.json",
+  "reviewQuestions": [
+   {
+    "id": "de.a1.u9.review.application",
+    "exercise": {
+     "id": "de.a1.u9.review.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "توماس برای رفتن به فرودگاه کجا باید خط عوض کند؟"
+     },
+     "stimulus": "Thomas: Ach so! Wo muss ich umsteigen?\nEva: Am Hauptbahnhof. Die Linie 6 fährt zum Flughafen.\nThomas: Und wo sind wir jetzt?\nEva: Wir sind am Wall. Danach kommt der Hauptbahnhof.",
+     "prompt": {
+      "fr": "Wo muss Thomas für die Fahrt zum Flughafen umsteigen?",
+      "fa": "توماس برای رفتن به فرودگاه کجا باید خط عوض کند؟"
+     },
+     "options": {
+      "a": "Am Wall",
+      "b": "Am Hauptbahnhof",
+      "c": "Am Flughafen"
+     },
+     "acceptedOptionIds": [
+      "b"
+     ],
+     "evidence": "Am Hauptbahnhof.",
+     "feedback": {
+      "fa": "توماس باید در ایستگاه مرکزی سوار خط ۶ شود."
+     },
+     "distractorFeedback": {
+      "a": "توماس الان در ایستگاه آم وال است. باید در ایستگاه بعدی خط عوض کند.",
+      "c": "فرودگاه مقصد توماس است. او در ایستگاه مرکزی خط عوض می‌کند."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ],
+  "assessmentQuestions": [
+   {
+    "id": "de.a1.u9.assessment.application",
+    "exercise": {
+     "id": "de.a1.u9.assessment.application",
+     "revision": 1,
+     "level": "A1",
+     "targetLanguage": "de",
+     "objective": {
+      "fa": "حالا قطار به مقصد کلن چه ساعتی حرکت می‌کند؟"
+     },
+     "stimulus": "Jonas: Entschuldigung, ich war schon um acht am Gleis. Wo bleibt der Zug?\nLukas: Der Zug nach Köln hat leider Verspätung.\nJonas: Oh, wann fährt der Zug denn jetzt ab?\nLukas: Er fährt um halb neun von Gleis drei ab.",
+     "prompt": {
+      "fr": "Wann fährt der Zug nach Köln jetzt ab?",
+      "fa": "حالا قطار به مقصد کلن چه ساعتی حرکت می‌کند؟"
+     },
+     "options": {
+      "a": "Um acht",
+      "b": "Um neun",
+      "c": "Um halb neun"
+     },
+     "acceptedOptionIds": [
+      "c"
+     ],
+     "evidence": "Er fährt um halb neun von Gleis drei ab",
+     "feedback": {
+      "fa": "لوکاس می‌گوید قطار ساعت هشت و نیم حرکت می‌کند."
+     },
+     "distractorFeedback": {
+      "a": "ساعت هشت زمانی است که یوناس روی سکو بوده است.",
+      "b": "ساعت نُه نیست. halb neun یعنی هشت و نیم."
+     }
+    },
+    "skill": "comprehension"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "de.a1.fahrkarte",
+   "targetLanguage": "de",
+   "titleFr": "Eine Fahrkarte nach Bonn",
+   "objectiveFr": "Bitte um eine Fahrkarte für die Hinfahrt und frag nach dem Preis.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Leila",
+     "french": "Guten Morgen! Ich brauche eine Fahrkarte nach Bonn.",
+     "persian": "صبح بخیر! یک بلیت برای بن می‌خواهم."
+    },
+    {
+     "id": "t2",
+     "speaker": "Lukas",
+     "french": "Hin und zurück?",
+     "persian": "رفت‌وبرگشت؟"
+    },
+    {
+     "id": "t3",
+     "speaker": "Leila",
+     "french": "Nein, nur hin. Wie viel kostet die Fahrkarte?",
+     "persian": "نه، فقط رفت. بلیت چند است؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Lukas",
+     "french": "Eine einfache Fahrt kostet dreizehn Euro neunzig.",
+     "persian": "بلیت یک‌طرفه سیزده یورو و نود سنت می‌شود.",
+     "image": "images/de/a1/de.a1.fahrkarte-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Leila",
+     "french": "Gut, dann nehme ich die Fahrkarte.",
+     "persian": "خیلی خوب، پس همین بلیت را می‌گیرم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lukas",
+     "french": "Zahlen Sie bar oder mit Karte?",
+     "persian": "نقدی پرداخت می‌کنید یا با کارت؟"
+    },
+    {
+     "id": "t7",
+     "speaker": "Leila",
+     "french": "Bar, bitte. Hier sind dreizehn Euro neunzig.",
+     "persian": "نقدی، لطفاً. بفرمایید، سیزده یورو و نود سنت."
+    },
+    {
+     "id": "t8",
+     "speaker": "Lukas",
+     "french": "Vielen Dank! Hier ist Ihre Fahrkarte.",
+     "persian": "خیلی ممنون! بفرمایید، این هم بلیتتان."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Fahrkarte",
+     "persian": "بلیت"
+    },
+    {
+     "french": "nach Bonn",
+     "persian": "به بن"
+    },
+    {
+     "french": "hin und zurück",
+     "persian": "رفت‌وبرگشت"
+    },
+    {
+     "french": "die einfache Fahrt",
+     "persian": "سفر یک‌طرفه"
+    },
+    {
+     "french": "mit Karte",
+     "persian": "با کارت"
+    }
+   ],
+   "usageNoteFa": "در باجهٔ فروش بلیت، برای درخواست بلیت یک‌طرفه می‌توانید بگویید Nur hin, bitte.",
+   "questions": [
+    {
+     "id": "de.a1.fahrkarte.q1",
+     "exercise": {
+      "id": "de.a1.fahrkarte.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "لیلا می‌خواهد به کجا برود؟"
+      },
+      "stimulus": "Leila: Guten Morgen! Ich brauche eine Fahrkarte nach Bonn.",
+      "prompt": {
+       "fr": "Wohin möchte Leila fahren?",
+       "fa": "لیلا می‌خواهد به کجا برود؟"
+      },
+      "options": {
+       "a": "Nach Köln",
+       "b": "Nach Bonn",
+       "c": "Nach Bremen"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "nach Bonn",
+      "feedback": {
+       "fa": "لیلا می‌گوید که می‌خواهد به بن برود."
+      },
+      "distractorFeedback": {
+       "a": "لیلا می‌گوید nach Bonn، یعنی به بن.",
+       "c": "لیلا از بن نام می‌برد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.fahrkarte.q2",
+     "exercise": {
+      "id": "de.a1.fahrkarte.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Guten Morgen! Ich brauche ___ Fahrkarte nach Bonn.",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "جای خالی را پر کنید."
+      },
+      "options": {
+       "a": "einen",
+       "b": "ein",
+       "c": "eine"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Guten Morgen! Ich brauche ___ Fahrkarte nach Bonn.",
+      "feedback": {
+       "fa": "Fahrkarte مؤنث است و بعد از brauche شکل eine می‌آید."
+      },
+      "distractorFeedback": {
+       "a": "einen برای اسم مذکر است.",
+       "b": "ein در اینجا برای اسم خنثی به کار می‌رود."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "akkusativ"
+    },
+    {
+     "id": "de.a1.fahrkarte.q3",
+     "exercise": {
+      "id": "de.a1.fahrkarte.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "لیلا چه نوع بلیتی می‌خواهد؟"
+      },
+      "stimulus": "Lukas: Hin und zurück?\nLeila: Nein, nur hin. Wie viel kostet die Fahrkarte?",
+      "prompt": {
+       "fr": "Welche Fahrkarte möchte Leila?",
+       "fa": "لیلا چه نوع بلیتی می‌خواهد؟"
+      },
+      "options": {
+       "a": "Nur für die Hinfahrt",
+       "b": "Für die Hin- und Rückfahrt",
+       "c": "Nur für die Rückfahrt"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Nein, nur hin.",
+      "feedback": {
+       "fa": "لیلا با nur hin می‌گوید فقط بلیت رفت را می‌خواهد."
+      },
+      "distractorFeedback": {
+       "b": "لیلا به پیشنهاد رفت‌وبرگشت جواب منفی می‌دهد.",
+       "c": "hin یعنی رفت. برای برگشت از zurück استفاده می‌شود."
+      }
+     }
+    },
+    {
+     "id": "de.a1.fahrkarte.q4",
+     "exercise": {
+      "id": "de.a1.fahrkarte.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Nein, nur hin. ___ viel kostet die Fahrkarte?",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "کدام واژه پرسش را کامل می‌کند؟"
+      },
+      "options": {
+       "a": "Wo",
+       "b": "Wie",
+       "c": "Was"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Nein, nur hin. ___ viel kostet die Fahrkarte?",
+      "feedback": {
+       "fa": "برای پرسیدن قیمت می‌گوییم Wie viel kostet die Fahrkarte?"
+      },
+      "distractorFeedback": {
+       "a": "Wo برای پرسیدن مکان است. برای پرسیدن قیمت از Wie viel استفاده کنید.",
+       "c": "با Was می‌توان پرسید Was kostet die Fahrkarte? در این حالت viel حذف می‌شود."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "w-fragen"
+    },
+    {
+     "id": "de.a1.fahrkarte.q5",
+     "exercise": {
+      "id": "de.a1.fahrkarte.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "لیلا چطور پول بلیت را می‌پردازد؟"
+      },
+      "stimulus": "Lukas: Zahlen Sie bar oder mit Karte?\nLeila: Bar, bitte. Hier sind dreizehn Euro neunzig.",
+      "prompt": {
+       "fr": "Wie bezahlt Leila?",
+       "fa": "لیلا چطور پول بلیت را می‌پردازد؟"
+      },
+      "options": {
+       "a": "Mit Karte",
+       "b": "Mit dem Handy",
+       "c": "Bar"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Bar, bitte.",
+      "feedback": {
+       "fa": "لیلا نقدی پرداخت می‌کند و سیزده یورو و نود سنت می‌دهد."
+      },
+      "distractorFeedback": {
+       "a": "لوکاس پرداخت با کارت را پیشنهاد می‌دهد، اما لیلا نقدی پرداخت می‌کند.",
+       "b": "لیلا می‌گوید bar، یعنی نقدی."
+      }
+     }
+    },
+    {
+     "id": "de.a1.fahrkarte.q6",
+     "reorder": {
+      "id": "de.a1.fahrkarte.q6",
+      "sentence": "Wie viel kostet die Fahrkarte?",
+      "tokens": [
+       "Fahrkarte?",
+       "die",
+       "kostet",
+       "viel",
+       "Wie"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.fahrkarte.webp",
+   "grammarNoteIds": [
+    "akkusativ",
+    "w-fragen"
+   ],
+   "unitId": "de.a1.u9",
+   "order": 1,
+   "speakers": {
+    "Leila": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Thick black curls in a bun, tall and slender, plum coat and silver hoops"
+    },
+    "Lukas": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short blond hair, broad build, navy rail uniform and silver name badge"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "بعد از brauchen چیزی که لازم دارید در حالت آکوزاتیو می‌آید. در این حالت، حرف تعریف نامعین برای اسم مؤنث مفرد eine و برای اسم مذکر مفرد einen است.",
+     "examplesFr": [
+      "Ich brauche eine Fahrkarte.",
+      "Ich brauche einen Fahrschein."
+     ],
+     "noteId": "akkusativ"
+    },
+    {
+     "tipFa": "برای پرسیدن قیمت از Wie viel استفاده کنید. در این پرسش فعل درست بعد از Wie viel می‌آید.",
+     "examplesFr": [
+      "Wie viel kostet die Fahrkarte?",
+      "Wie viel kostet die Fahrt?"
+     ],
+     "noteId": "w-fragen"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "travel"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann eine Fahrkarte für die Hinfahrt kaufen.",
+     "Ich kann nach dem Preis fragen."
+    ],
+    "goals": [
+     "ask_for_a_one_way_ticket",
+     "ask_the_ticket_price"
+    ],
+    "reviewOf": [
+     "de.a1.cafe",
+     "de.a1.hausnummer"
+    ],
+    "production": {
+     "promptFr": "Du möchtest von Köln nach Bonn fahren. Bitte am Schalter um eine Fahrkarte nur für die Hinfahrt. Frag nach dem Preis.",
+     "promptFa": "می‌خواهید از کلن به بن بروید. از متصدی باجه بلیت یک‌طرفه بخواهید و قیمتش را بپرسید.",
+     "sampleAnswer": "Eine Fahrkarte nach Bonn, bitte. Nur hin. Wie viel kostet die Fahrkarte?",
+     "checklistFr": [
+      "Nenne dein Ziel.",
+      "Sag, dass du nur hinfahren möchtest.",
+      "Frag nach dem Preis."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Wie viel kostet die einfache Fahrt?",
+     "options": {
+      "a": "Zehn Euro",
+      "b": "Dreizehn Euro neunzig",
+      "c": "Zwanzig Euro"
+     },
+     "correctOptionId": "b"
+    }
+   }
+  },
+  {
+   "id": "de.a1.umsteigen",
+   "targetLanguage": "de",
+   "titleFr": "Wo muss ich umsteigen?",
+   "objectiveFr": "Frag, wo du umsteigen musst, und erkenne die richtige Haltestelle.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Thomas",
+     "french": "Entschuldigung, fährt die Linie 1 zum Flughafen?",
+     "persian": "ببخشید، خط ۱ به فرودگاه می‌رود؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Eva",
+     "french": "Nein, diese Bahn fährt nur bis Mahndorf.",
+     "persian": "نه، این تراموا فقط تا ماندورف می‌رود."
+    },
+    {
+     "id": "t3",
+     "speaker": "Thomas",
+     "french": "Ach so! Wo muss ich umsteigen?",
+     "persian": "آهان! کجا باید خط عوض کنم؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Eva",
+     "french": "Am Hauptbahnhof. Die Linie 6 fährt zum Flughafen.",
+     "persian": "در ایستگاه مرکزی قطار. خط ۶ به فرودگاه می‌رود.",
+     "image": "images/de/a1/de.a1.umsteigen-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Thomas",
+     "french": "Und wo sind wir jetzt?",
+     "persian": "الان کجا هستیم؟"
+    },
+    {
+     "id": "t6",
+     "speaker": "Eva",
+     "french": "Wir sind am Wall. Danach kommt der Hauptbahnhof.",
+     "persian": "الان در ایستگاه آم وال هستیم. ایستگاه بعدی، ایستگاه مرکزی قطار است."
+    },
+    {
+     "id": "t7",
+     "speaker": "Thomas",
+     "french": "Ah, da ist der Hauptbahnhof. Ich steige hier aus.",
+     "persian": "آهان، رسیدیم به ایستگاه مرکزی قطار. من همین‌جا پیاده می‌شوم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Eva",
+     "french": "Gute Reise! Die Linie 6 hält gleich da vorne.",
+     "persian": "سفر خوبی داشته باشید! خط ۶ همین جلو می‌ایستد."
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "die Linie 6",
+     "persian": "خط ۶"
+    },
+    {
+     "french": "zum Flughafen",
+     "persian": "به فرودگاه"
+    },
+    {
+     "french": "umsteigen",
+     "persian": "خط عوض کردن"
+    },
+    {
+     "french": "am Hauptbahnhof",
+     "persian": "در ایستگاه مرکزی قطار"
+    },
+    {
+     "french": "hier aussteigen",
+     "persian": "اینجا پیاده شدن"
+    }
+   ],
+   "usageNoteFa": "وقتی از مسافری که نمی‌شناسید راه می‌پرسید، می‌توانید با Entschuldigung شروع کنید.",
+   "questions": [
+    {
+     "id": "de.a1.umsteigen.q1",
+     "exercise": {
+      "id": "de.a1.umsteigen.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "آخرین ایستگاه خط ۱ کجاست؟"
+      },
+      "stimulus": "Thomas: Entschuldigung, fährt die Linie 1 zum Flughafen?\nEva: Nein, diese Bahn fährt nur bis Mahndorf.",
+      "prompt": {
+       "fr": "Wo ist die Endstation der Linie 1?",
+       "fa": "آخرین ایستگاه خط ۱ کجاست؟"
+      },
+      "options": {
+       "a": "Am Flughafen",
+       "b": "Am Wall",
+       "c": "In Mahndorf"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "nur bis Mahndorf",
+      "feedback": {
+       "fa": "اِوا می‌گوید این تراموا فقط تا ماندورف می‌رود."
+      },
+      "distractorFeedback": {
+       "a": "اِوا می‌گوید خط ۱ به فرودگاه نمی‌رود.",
+       "b": "آم وال یکی از ایستگاه‌های مسیر است. آخرین ایستگاه ماندورف است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.umsteigen.q2",
+     "exercise": {
+      "id": "de.a1.umsteigen.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Ach so! Wo ___ ich umsteigen?",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "کدام شکل فعل درست است؟"
+      },
+      "options": {
+       "a": "muss",
+       "b": "musst",
+       "c": "müssen"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Ach so! Wo ___ ich umsteigen?",
+      "feedback": {
+       "fa": "با ich از muss استفاده می‌کنیم."
+      },
+      "distractorFeedback": {
+       "b": "musst با du می‌آید.",
+       "c": "müssen با wir، sie جمع یا Sie می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "modalverben"
+    },
+    {
+     "id": "de.a1.umsteigen.q3",
+     "exercise": {
+      "id": "de.a1.umsteigen.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "کدام خط به فرودگاه می‌رود؟"
+      },
+      "stimulus": "Thomas: Ach so! Wo muss ich umsteigen?\nEva: Am Hauptbahnhof. Die Linie 6 fährt zum Flughafen.",
+      "prompt": {
+       "fr": "Welche Linie fährt zum Flughafen?",
+       "fa": "کدام خط به فرودگاه می‌رود؟"
+      },
+      "options": {
+       "a": "Linie 1",
+       "b": "Linie 6",
+       "c": "Linie 9"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Die Linie 6 fährt zum Flughafen.",
+      "feedback": {
+       "fa": "اِوا برای رفتن به فرودگاه خط ۶ را معرفی می‌کند."
+      },
+      "distractorFeedback": {
+       "a": "اِوا می‌گوید برای رفتن به فرودگاه باید سوار خط ۶ شد.",
+       "c": "اِوا شمارهٔ ۶ را می‌گوید."
+      }
+     }
+    },
+    {
+     "id": "de.a1.umsteigen.q4",
+     "exercise": {
+      "id": "de.a1.umsteigen.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "بعد از آم وال کدام ایستگاه است؟"
+      },
+      "stimulus": "Thomas: Und wo sind wir jetzt?\nEva: Wir sind am Wall. Danach kommt der Hauptbahnhof.",
+      "prompt": {
+       "fr": "Welche Haltestelle kommt nach der Haltestelle Am Wall?",
+       "fa": "بعد از آم وال کدام ایستگاه است؟"
+      },
+      "options": {
+       "a": "Der Flughafen",
+       "b": "Der Hauptbahnhof",
+       "c": "Der Marktplatz"
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Danach kommt der Hauptbahnhof.",
+      "feedback": {
+       "fa": "اِوا می‌گوید بعد از آم وال به ایستگاه مرکزی می‌رسند."
+      },
+      "distractorFeedback": {
+       "a": "فرودگاه مقصد توماس است، نه ایستگاه بعدی. ایستگاه بعدی ایستگاه مرکزی است.",
+       "c": "میدان بازار در گفتگو نیامده است. ایستگاه بعدی ایستگاه مرکزی است."
+      }
+     }
+    },
+    {
+     "id": "de.a1.umsteigen.q5",
+     "exercise": {
+      "id": "de.a1.umsteigen.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Ah, da ist der Hauptbahnhof. Ich ___ hier aus.",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "جای خالی را با شکل درست فعل پر کنید."
+      },
+      "options": {
+       "a": "aussteigen",
+       "b": "steigst",
+       "c": "steige"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ah, da ist der Hauptbahnhof. Ich ___ hier aus.",
+      "feedback": {
+       "fa": "در جملهٔ Ich steige hier aus، بخش aus در پایان آمده و فعل با ich به شکل steige است."
+      },
+      "distractorFeedback": {
+       "a": "در این جمله aus جدا شده است و باید از steige استفاده کنید.",
+       "b": "steigst با du می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "trennbare-verben"
+    },
+    {
+     "id": "de.a1.umsteigen.q6",
+     "reorder": {
+      "id": "de.a1.umsteigen.q6",
+      "sentence": "Wo muss ich umsteigen?",
+      "tokens": [
+       "umsteigen?",
+       "ich",
+       "muss",
+       "Wo"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.umsteigen.webp",
+   "grammarNoteIds": [
+    "modalverben",
+    "trennbare-verben"
+   ],
+   "unitId": "de.a1.u9",
+   "order": 2,
+   "speakers": {
+    "Thomas": {
+     "gender": "male",
+     "age": "senior",
+     "look": "White hair combed back, broad shoulders, brown tweed jacket and flat cap"
+    },
+    "Eva": {
+     "gender": "female",
+     "age": "adult",
+     "look": "Short black pixie cut, slim, mustard raincoat and round glasses"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "در پرسش با muss، فعل اصلی به صورت مصدر در پایان جمله می‌آید. برای ich از muss و برای Sie از müssen استفاده می‌کنید.",
+     "examplesFr": [
+      "Wo muss ich umsteigen?",
+      "Wo müssen Sie umsteigen?"
+     ],
+     "noteId": "modalverben"
+    },
+    {
+     "tipFa": "در جملهٔ خبریِ زمان حال، وقتی aussteigen به‌تنهایی فعل جمله است، بخش aus جدا می‌شود و به پایان جمله می‌رود. با muss، مصدر aussteigen در پایان جمله می‌آید و aus از آن جدا نمی‌شود.",
+     "examplesFr": [
+      "Ich steige hier aus.",
+      "Ich muss hier aussteigen."
+     ],
+     "noteId": "trennbare-verben"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "travel"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann fragen, wo ich umsteigen muss.",
+     "Ich kann die richtige Haltestelle erkennen."
+    ],
+    "goals": [
+     "ask_where_to_change",
+     "identify_the_transfer_stop"
+    ],
+    "reviewOf": [
+     "de.a1.directions",
+     "de.a1.schwimmbad"
+    ],
+    "production": {
+     "promptFr": "Du willst zum Flughafen. Sag, wohin du willst. Frag, wo du umsteigen musst. Du hörst die Ansage Hauptbahnhof. Sag, dass du hier aussteigst.",
+     "promptFa": "می‌خواهید به فرودگاه بروید. بگویید کجا می‌خواهید بروید. بپرسید کجا باید خط عوض کنید. نام ایستگاه مرکزی را از بلندگو می‌شنوید. بگویید همین‌جا پیاده می‌شوید.",
+     "sampleAnswer": "Ich möchte zum Flughafen. Wo muss ich umsteigen? Ah, der Hauptbahnhof! Ich steige hier aus.",
+     "checklistFr": [
+      "Nenne dein Ziel.",
+      "Frag nach dem Umstieg.",
+      "Nenne die Haltestelle und sag, dass du aussteigst."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t5",
+      "t6"
+     ],
+     "promptFr": "Wo sind Thomas und Eva jetzt?",
+     "options": {
+      "a": "Am Flughafen",
+      "b": "Am Hauptbahnhof",
+      "c": "Am Wall"
+     },
+     "correctOptionId": "c"
+    }
+   }
+  },
+  {
+   "id": "de.a1.verspaetung",
+   "targetLanguage": "de",
+   "titleFr": "Der Zug ist zu spät",
+   "objectiveFr": "Sag, wann du am Bahnhof warst, und frag nach der neuen Abfahrtszeit.",
+   "turns": [
+    {
+     "id": "t1",
+     "speaker": "Jonas",
+     "french": "Entschuldigung, ich war schon um acht am Gleis. Wo bleibt der Zug?",
+     "persian": "ببخشید، من از همان ساعت هشت روی سکو بودم. قطار چرا نمی‌آید؟"
+    },
+    {
+     "id": "t2",
+     "speaker": "Lukas",
+     "french": "Der Zug nach Köln hat leider Verspätung.",
+     "persian": "متأسفانه قطار به مقصد کلن تأخیر دارد."
+    },
+    {
+     "id": "t3",
+     "speaker": "Jonas",
+     "french": "Oh, wann fährt der Zug denn jetzt ab?",
+     "persian": "اوه، حالا قطار چه ساعتی حرکت می‌کند؟"
+    },
+    {
+     "id": "t4",
+     "speaker": "Lukas",
+     "french": "Er fährt um halb neun von Gleis drei ab.",
+     "persian": "ساعت هشت و نیم از خط شمارهٔ سه حرکت می‌کند.",
+     "image": "images/de/a1/de.a1.verspaetung-2.webp"
+    },
+    {
+     "id": "t5",
+     "speaker": "Jonas",
+     "french": "Danke! Dann rufe ich kurz im Büro an.",
+     "persian": "ممنون! پس یک زنگ به دفتر می‌زنم."
+    },
+    {
+     "id": "t6",
+     "speaker": "Lukas",
+     "french": "Ja, Sie haben noch zehn Minuten.",
+     "persian": "بله، هنوز ده دقیقه وقت دارید."
+    },
+    {
+     "id": "t7",
+     "speaker": "Jonas",
+     "french": "Hallo! Hier ist Jonas. Ich komme heute später.",
+     "persian": "سلام، یوناس هستم. امروز دیرتر می‌رسم."
+    },
+    {
+     "id": "t8",
+     "speaker": "Lukas",
+     "french": "Da kommt Ihr Zug. Gute Fahrt!",
+     "persian": "قطارتان دارد می‌آید. سفر خوبی داشته باشید!"
+    }
+   ],
+   "vocabulary": [
+    {
+     "french": "das Gleis",
+     "persian": "خط قطار"
+    },
+    {
+     "french": "der Zug nach Köln",
+     "persian": "قطار به مقصد کلن"
+    },
+    {
+     "french": "die Verspätung",
+     "persian": "تأخیر"
+    },
+    {
+     "french": "um halb neun",
+     "persian": "ساعت هشت و نیم"
+    },
+    {
+     "french": "im Büro anrufen",
+     "persian": "به دفتر زنگ زدن"
+    }
+   ],
+   "usageNoteFa": "در آلمانی برای گفتن ساعت هشت و نیم می‌گویند halb neun، یعنی نیم ساعت مانده به نُه.",
+   "questions": [
+    {
+     "id": "de.a1.verspaetung.q1",
+     "exercise": {
+      "id": "de.a1.verspaetung.q1",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "یوناس چه ساعتی روی سکو بود؟"
+      },
+      "stimulus": "Jonas: Entschuldigung, ich war schon um acht am Gleis. Wo bleibt der Zug?",
+      "prompt": {
+       "fr": "Wann war Jonas schon am Gleis?",
+       "fa": "یوناس چه ساعتی روی سکو بود؟"
+      },
+      "options": {
+       "a": "Um acht",
+       "b": "Um halb neun",
+       "c": "Um neun"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "um acht",
+      "feedback": {
+       "fa": "یوناس می‌گوید از همان ساعت هشت روی سکو بوده است."
+      },
+      "distractorFeedback": {
+       "b": "یوناس می‌گوید um acht، یعنی ساعت هشت. برای ساعت هشت و نیم می‌گوییم um halb neun.",
+       "c": "برای ساعت نُه می‌گوییم um neun. یوناس می‌گوید um acht."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verspaetung.q2",
+     "exercise": {
+      "id": "de.a1.verspaetung.q2",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Entschuldigung, ich ___ schon um acht am Gleis. Wo bleibt der Zug?",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "کدام شکل گذشتهٔ فعل درست است؟"
+      },
+      "options": {
+       "a": "waren",
+       "b": "warst",
+       "c": "war"
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Entschuldigung, ich ___ schon um acht am Gleis. Wo bleibt der Zug?",
+      "feedback": {
+       "fa": "گذشتهٔ sein برای ich به شکل war است."
+      },
+      "distractorFeedback": {
+       "a": "waren با wir یا sie جمع می‌آید.",
+       "b": "warst با du می‌آید."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "praeteritum-sein-haben"
+    },
+    {
+     "id": "de.a1.verspaetung.q3",
+     "exercise": {
+      "id": "de.a1.verspaetung.q3",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "چرا یوناس زمان حرکت را می‌پرسد؟"
+      },
+      "stimulus": "Lukas: Der Zug nach Köln hat leider Verspätung.\nJonas: Oh, wann fährt der Zug denn jetzt ab?",
+      "prompt": {
+       "fr": "Warum fragt Jonas nach der Abfahrt?",
+       "fa": "چرا یوناس زمان حرکت را می‌پرسد؟"
+      },
+      "options": {
+       "a": "Er sucht das Gleis.",
+       "b": "Der Zug hat Verspätung.",
+       "c": "Er braucht eine Fahrkarte."
+      },
+      "acceptedOptionIds": [
+       "b"
+      ],
+      "evidence": "Der Zug nach Köln hat leider Verspätung.",
+      "feedback": {
+       "fa": "لوکاس می‌گوید قطار تأخیر دارد و یوناس ساعت جدید حرکت را می‌پرسد."
+      },
+      "distractorFeedback": {
+       "a": "یوناس با wann دربارهٔ زمان می‌پرسد.",
+       "c": "لوکاس از تأخیر قطار خبر می‌دهد و یوناس ساعت حرکت را می‌پرسد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verspaetung.q4",
+     "exercise": {
+      "id": "de.a1.verspaetung.q4",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "انتخاب شکل درست در جمله"
+      },
+      "stimulus": "Er fährt ___ halb neun von Gleis drei ab.",
+      "prompt": {
+       "fr": "Was fehlt?",
+       "fa": "برای گفتن ساعت حرکت کدام واژه درست است؟"
+      },
+      "options": {
+       "a": "um",
+       "b": "am",
+       "c": "im"
+      },
+      "acceptedOptionIds": [
+       "a"
+      ],
+      "evidence": "Er fährt ___ halb neun von Gleis drei ab.",
+      "feedback": {
+       "fa": "برای ساعت حرکت می‌گوییم um halb neun."
+      },
+      "distractorFeedback": {
+       "b": "am را مثلاً برای روز هفته به کار می‌بریم، مثل am Montag.",
+       "c": "im را مثلاً برای ماه به کار می‌بریم، مثل im Mai."
+      }
+     },
+     "skill": "grammar",
+     "noteId": "zeitpraepositionen"
+    },
+    {
+     "id": "de.a1.verspaetung.q5",
+     "exercise": {
+      "id": "de.a1.verspaetung.q5",
+      "revision": 1,
+      "level": "A1",
+      "targetLanguage": "de",
+      "objective": {
+       "fa": "یوناس پشت تلفن چه می‌گوید؟"
+      },
+      "stimulus": "Jonas: Danke! Dann rufe ich kurz im Büro an.\nLukas: Ja, Sie haben noch zehn Minuten.\nJonas: Hallo! Hier ist Jonas. Ich komme heute später.",
+      "prompt": {
+       "fr": "Was sagt Jonas am Telefon?",
+       "fa": "یوناس پشت تلفن چه می‌گوید؟"
+      },
+      "options": {
+       "a": "Er kommt heute früher.",
+       "b": "Er kommt heute nicht.",
+       "c": "Er kommt heute später."
+      },
+      "acceptedOptionIds": [
+       "c"
+      ],
+      "evidence": "Ich komme heute später.",
+      "feedback": {
+       "fa": "یوناس خبر می‌دهد که امروز دیرتر می‌رسد."
+      },
+      "distractorFeedback": {
+       "a": "früher یعنی زودتر. یوناس می‌گوید später.",
+       "b": "یوناس می‌گوید امروز دیرتر می‌رسد."
+      }
+     }
+    },
+    {
+     "id": "de.a1.verspaetung.q6",
+     "reorder": {
+      "id": "de.a1.verspaetung.q6",
+      "sentence": "Hier ist Jonas.",
+      "tokens": [
+       "Jonas.",
+       "ist",
+       "Hier"
+      ],
+      "prompt": {
+       "fr": "Bringe die Wörter in die richtige Reihenfolge.",
+       "fa": "واژه‌ها را به ترتیب درست بچینید."
+      }
+     },
+     "skill": "grammar"
+    }
+   ],
+   "generation": "llm",
+   "status": "draft",
+   "level": "A1",
+   "cover": "images/de/a1/de.a1.verspaetung.webp",
+   "grammarNoteIds": [
+    "praeteritum-sein-haben",
+    "zeitpraepositionen"
+   ],
+   "unitId": "de.a1.u9",
+   "order": 3,
+   "speakers": {
+    "Lukas": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short blond hair, broad build, navy rail uniform and silver name badge"
+    },
+    "Jonas": {
+     "gender": "male",
+     "age": "adult",
+     "look": "Short sandy curls, lanky, green hoodie and jeans"
+    }
+   },
+   "grammarTips": [
+    {
+     "tipFa": "برای گفتن اینکه در گذشته کجا بودید، با ich از war استفاده کنید. برای wir شکل waren می‌آید.",
+     "examplesFr": [
+      "Ich war um acht am Gleis.",
+      "Wir waren um acht am Bahnhof."
+     ],
+     "noteId": "praeteritum-sein-haben"
+    },
+    {
+     "tipFa": "برای گفتن ساعت حرکت، پیش از عبارتی مثل halb neun از um استفاده می‌کنید. برای پرسیدن زمان حرکت از wann استفاده می‌کنید.",
+     "examplesFr": [
+      "Wann fährt der Zug ab?",
+      "Er fährt um halb neun von Gleis drei ab."
+     ],
+     "noteId": "zeitpraepositionen"
+    }
+   ],
+   "resourceTags": [
+    "transport",
+    "time",
+    "work"
+   ],
+   "study": {
+    "canDoFr": [
+     "Ich kann sagen, wann ich am Bahnhof war.",
+     "Ich kann bei einer Verspätung nach der Abfahrtszeit fragen."
+    ],
+    "goals": [
+     "say_when_you_were_at_the_station",
+     "ask_about_a_delayed_departure"
+    ],
+    "reviewOf": [
+     "de.a1.termin",
+     "de.a1.fahrkarte"
+    ],
+    "production": {
+     "promptFr": "Du warst um sieben am Bahnhof. Dein Zug hat Verspätung. Sag, wann du da warst, und frag nach der neuen Abfahrtszeit.",
+     "promptFa": "ساعت هفت در ایستگاه قطار بودید. قطارتان تأخیر دارد. بگویید چه ساعتی آنجا بودید و بپرسید حالا قطار چه ساعتی حرکت می‌کند.",
+     "sampleAnswer": "Ich war schon um sieben am Bahnhof. Wann fährt der Zug jetzt ab?",
+     "checklistFr": [
+      "Sag, wann du am Bahnhof warst.",
+      "Frag, wann der Zug jetzt abfährt."
+     ]
+    },
+    "listening": {
+     "turnIds": [
+      "t3",
+      "t4"
+     ],
+     "promptFr": "Von welchem Gleis fährt der Zug ab?",
+     "options": {
+      "a": "Von Gleis drei",
+      "b": "Von Gleis acht",
+      "c": "Von Gleis neun"
+     },
+     "correctOptionId": "a"
+    }
+   }
+  }
+ ]
+}

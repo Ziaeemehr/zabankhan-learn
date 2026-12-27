@@ -1,0 +1,20 @@
+{
+  "unit": "de.a1.u5",
+  "round": 2,
+  "findings": [
+    {
+      "id": "de.a1.zimmer.q6",
+      "severity": "major",
+      "problem": "Option b said 'Für ihren Tisch', but the dialogue says 'für unseren Tisch', so the accepted answer did not match the evidence.",
+      "fix": "Changed option b to 'Für unseren Tisch'.",
+      "open": false
+    },
+    {
+      "id": "de.a1.schluessel.q6",
+      "severity": "minor",
+      "problem": "Distractor feedback for option b said Omid tells Leila which key to take; in the dialogue Leila asks which key it is.",
+      "fix": "Rewrote the Persian distractor feedback: Leila does not search the bag, she asks which key and then opens the door.",
+      "open": false
+    }
+  ]
+}

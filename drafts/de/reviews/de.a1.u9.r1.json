@@ -1,0 +1,83 @@
+{
+ "unit": "de.a1.u9",
+ "round": 1,
+ "findings": [
+  {
+   "id": "de.a1.fahrkarte.t4",
+   "severity": "major",
+   "problem": "The quoted twelve euros differs from the adult single fare for Cologne to Bonn under the 2026 Rheinlandtarif.",
+   "fix": "Use 13.90 euros in the quote, payment, listening option and feedback.",
+   "open": false
+  },
+  {
+   "id": "de.a1.fahrkarte.q1",
+   "severity": "minor",
+   "problem": "The Persian explanation is unidiomatic and the first hint relies on a departure city outside the extract.",
+   "fix": "Explain the destination through nach Bonn.",
+   "open": false
+  },
+  {
+   "id": "de.a1.fahrkarte",
+   "severity": "minor",
+   "problem": "The accusative tip gives indefinite article forms without specifying the article type.",
+   "fix": "Specify the singular indefinite article and its gender forms.",
+   "open": false
+  },
+  {
+   "id": "de.a1.umsteigen.t2",
+   "severity": "major",
+   "problem": "Bremen line 1 continues past the central station to Mahndorf. The exchange and the endpoint exercise give the transfer stop as the terminus.",
+   "fix": "Give Mahndorf as the terminus and update the endpoint question, evidence, options and feedback. Keep the transfer at the central station.",
+   "open": false
+  },
+  {
+   "id": "de.a1.umsteigen.t6",
+   "severity": "major",
+   "problem": "Domsheide is off the regular line 1 route and cannot serve as the preceding stop in this scene.",
+   "fix": "Use Am Wall, the stop before Hauptbahnhof in this direction, throughout the dialogue, questions, listening task and unit review.",
+   "open": false
+  },
+  {
+   "id": "de.a1.umsteigen",
+   "severity": "minor",
+   "problem": "The separable verb tip describes separation in declarative sentences generally, even though its modal example is also declarative.",
+   "fix": "Limit the explanation to the simple present without a modal and contrast it with the intact infinitive.",
+   "open": false
+  },
+  {
+   "id": "de.a1.umsteigen",
+   "severity": "minor",
+   "problem": "The production checklist asks learners to name their destination, but the prompt leaves that step implicit.",
+   "fix": "Ask learners to state the destination in both languages.",
+   "open": false
+  },
+  {
+   "id": "de.a1.verspaetung.t1",
+   "severity": "minor",
+   "problem": "The opening gives a time without asking what happened to the train. The Persian omits the emphasis of schon.",
+   "fix": "Add a short question about the train and convey the early arrival in Persian. Update the quoted turns and gap.",
+   "open": false
+  },
+  {
+   "id": "de.a1.verspaetung.t4",
+   "severity": "minor",
+   "problem": "The platform is tacked onto the departure time after the separable prefix. The Persian departure wording is awkward.",
+   "fix": "Put the track before ab and use idiomatic Persian for the departure. Update the gap, assessment and evidence.",
+   "open": false
+  },
+  {
+   "id": "de.a1.verspaetung.t5",
+   "severity": "minor",
+   "problem": "The Persian uses an unnatural collocation for making a quick call to the office.",
+   "fix": "Use a conversational expression for a quick call.",
+   "open": false
+  },
+  {
+   "id": "de.a1.verspaetung",
+   "severity": "minor",
+   "problem": "The Persian time tip repeats the word for hour and obscures the function of um.",
+   "fix": "Describe um as preceding the clock time.",
+   "open": false
+  }
+ ]
+}
