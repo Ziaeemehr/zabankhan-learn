@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Build a new pack version of a finished level and add it to catalog.json. Usage: publish_level.py LANG LEVEL
+"""Build a new pack version of a finished level and add it to catalog.json. Usage: publish_level.py LANG LEVEL [--pictures-later]
 
-Stops when the lesson check, the audio manifest or a picture is not complete. Published packs never change. Does not use git.
+Stops when the lesson check, the audio manifest or a picture is not complete. With --pictures-later missing pictures are only listed: the app tries
+them again, so they can be added under the same names without a new pack version. Published packs never change. Does not use git.
 """
 import hashlib
 import json
@@ -40,7 +41,10 @@ def main():
     for x in lessons:
         for image in [x["cover"], *(t["image"] for t in x["turns"] if "image" in t)]:
             if not (ROOT / image).exists():
-                bad.append(f"no picture {image}")
+                if "--pictures-later" in sys.argv:
+                    print(f"no picture yet: {image}")
+                else:
+                    bad.append(f"no picture {image}")
     size = sum(p.stat().st_size for p in ROOT.rglob("*") if p.is_file() and not {".git", ".logs"} & set(p.relative_to(ROOT).parts))
     if size > LIMIT:
         bad.append(f"the site would hold {size / 1e6:.0f} MB")
