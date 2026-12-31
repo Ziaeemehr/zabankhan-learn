@@ -31,7 +31,7 @@ from synth_deck_audio import PERSIAN, french_texts  # same front text as the aud
 
 MODEL = "black-forest-labs/FLUX.1-schnell"
 ZIMAGE, ZIMAGE_REV = "Tongyi-MAI/Z-Image-Turbo", "f332072aa78be7aecdf3ee76d5c247082da564a6"
-DECK_MODELS = {"comm-ess-a2-fa-fr": ZIMAGE}  # other decks use MODEL; Z-Image keeps the felt style consistent
+DECK_MODELS = {"comm-ess-a2-fa-fr": ZIMAGE, "comm-diag-a2b1-fa-fr": ZIMAGE}  # other decks use MODEL; in comm-diag only the repaired pictures are Z-Image
 LLM_URL = os.environ.get("LLM_URL", "http://localhost:8091/v1/chat/completions")
 SIZE, OUT_SIZE, QUALITY, MAX_BYTES = 768, 384, 72, 15_000  # 768 costs ~10% more than 512 here; offload dominates
 # One fixed cartoon style per deck, so a deck looks consistent; change a deck's style and its images re-render.
