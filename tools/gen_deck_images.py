@@ -4,7 +4,8 @@
 Two phases, both cached so a rerun skips finished work:
  1. prompts: a local LLM (Gemma 4 on llama-server, see run_deck_images.sh) turns each card into a short English
     scene description -> OUT/prompts.json {French text: prompt}
- 2. images: FLUX.1-schnell (4-bit NF4, fits 12 GB VRAM) renders each prompt
+ 2. images: Z-Image-Turbo (4-bit NF4, fits 12 GB VRAM) renders each prompt; name clothed people in every prompt,
+    because the model puts faces on objects and animals in scenes without a person
     -> OUT/img/<hash>.webp
 Images are content-addressed by the card's French front (same text the audio
 uses), so cards shared by several decks get one image. Writes per deck:
@@ -29,9 +30,8 @@ import urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from synth_deck_audio import PERSIAN, french_texts  # same front text as the audio
 
-MODEL = "black-forest-labs/FLUX.1-schnell"
+FLUX = "black-forest-labs/FLUX.1-schnell"  # Mac backend only
 ZIMAGE, ZIMAGE_REV = "Tongyi-MAI/Z-Image-Turbo", "f332072aa78be7aecdf3ee76d5c247082da564a6"
-DECK_MODELS = {"comm-ess-a2-fa-fr": ZIMAGE, "comm-diag-a2b1-fa-fr": ZIMAGE}  # other decks use MODEL; in comm-diag only the repaired pictures are Z-Image
 LLM_URL = os.environ.get("LLM_URL", "http://localhost:8091/v1/chat/completions")
 SIZE, OUT_SIZE, QUALITY, MAX_BYTES = 768, 384, 72, 15_000  # 768 costs ~10% more than 512 here; offload dominates
 # One fixed cartoon style per deck, so a deck looks consistent; change a deck's style and its images re-render.
@@ -118,24 +118,6 @@ def make_prompts(todo: dict, prompts: dict, path: pathlib.Path) -> int:
     return failed
 
 
-def load_flux():
-    import torch
-    from diffusers import BitsAndBytesConfig as DiffusersBnb, FluxPipeline, FluxTransformer2DModel
-    from transformers import BitsAndBytesConfig as TransformersBnb, T5EncoderModel
-    from huggingface_hub import try_to_load_from_cache
-    # Local snapshot dir: diffusers' shard check ignores HF_HUB_OFFLINE, and snapshot_download wants the unused single-file weights.
-    model = str(pathlib.Path(try_to_load_from_cache(MODEL, "model_index.json")).parent)
-    nf4 = dict(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.bfloat16)
-    transformer = FluxTransformer2DModel.from_pretrained(
-        model, subfolder="transformer", quantization_config=DiffusersBnb(**nf4), torch_dtype=torch.bfloat16)
-    t5 = T5EncoderModel.from_pretrained(
-        model, subfolder="text_encoder_2", quantization_config=TransformersBnb(**nf4), torch_dtype=torch.bfloat16)
-    pipe = FluxPipeline.from_pretrained(model, transformer=transformer, text_encoder_2=t5, torch_dtype=torch.bfloat16)
-    pipe.enable_model_cpu_offload()
-    pipe.set_progress_bar_config(disable=True)
-    return pipe
-
-
 class MlxFlux:
     """Apple-silicon backend (mflux, 4-bit FLUX.1-schnell); env: ~/envs/imggen-mac."""
     def __init__(self):
@@ -148,35 +130,6 @@ class MlxFlux:
 
     def render(self, prompt: str, seed: int):
         return self.model.generate_image(seed=seed, prompt=prompt, num_inference_steps=4, height=SIZE, width=SIZE, guidance=0.0).image
-
-
-class CudaFlux:
-    def __init__(self):
-        self.pipe, self.embeds = load_flux(), {}
-
-    def prepare(self, prompts: list) -> None:
-        """Encode all prompts, then keep only the image model on the GPU: moving models per image left it idle over half the time."""
-        import torch
-        with torch.no_grad():
-            for p in prompts:
-                embeds, pooled, _ = self.pipe.encode_prompt(p, None, max_sequence_length=256)
-                self.embeds[p] = embeds.cpu(), pooled.cpu()
-        self.pipe.remove_all_hooks()
-        self.pipe.text_encoder = self.pipe.text_encoder_2 = None
-        gc.collect()
-        torch.cuda.empty_cache()
-        self.pipe.transformer.to("cuda")
-        self.pipe.vae.to("cuda")
-
-    def render(self, prompt: str, seed: int):
-        import torch
-        if prompt in self.embeds:
-            embeds, pooled = (e.to("cuda") for e in self.embeds[prompt])
-            text = {"prompt_embeds": embeds, "pooled_prompt_embeds": pooled}
-        else:
-            text = {"prompt": prompt, "max_sequence_length": 256}
-        return self.pipe(**text, height=SIZE, width=SIZE, num_inference_steps=4, guidance_scale=0.0,
-                         generator=torch.Generator("cpu").manual_seed(seed)).images[0]
 
 
 class ZImage:
@@ -207,9 +160,9 @@ class ZImage:
         self.pipe.transformer.to("cuda")
         self.pipe.vae.to("cuda")
 
-    def render(self, prompt: str, seed: int):
+    def render(self, prompt: str, seed: int, width: int = SIZE, height: int = SIZE):
         import torch
-        return self.pipe(prompt=None, prompt_embeds=[self.embeds[prompt].to("cuda")], height=SIZE, width=SIZE,
+        return self.pipe(prompt=None, prompt_embeds=[self.embeds[prompt].to("cuda")], height=height, width=width,
                          num_inference_steps=9, guidance_scale=0.0, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
 
 
@@ -236,11 +189,11 @@ def trim_bars(image):
     return image.crop((x, y, x + side, y + side))
 
 
-def make_images(todo: list, prompts: dict, styles: dict, names: dict, img_dir: pathlib.Path, backend: str = "auto", model: str = MODEL) -> int:
+def make_images(todo: list, prompts: dict, styles: dict, names: dict, img_dir: pathlib.Path, backend: str) -> int:
     from PIL import Image
     logo = Image.open(LOGO).convert("RGBA").resize((LOGO_SIZE, LOGO_SIZE), Image.LANCZOS)
     logo.putalpha(logo.getchannel("A").point(lambda a: int(a * LOGO_ALPHA)))
-    engine = ZImage() if model == ZIMAGE else MlxFlux() if pick_backend(backend) == "mlx" else CudaFlux()
+    engine = MlxFlux() if backend == "mlx" else ZImage()
     scene = {name: f"{styles[name]}. {prompts[names[name][1]]} {NO_TEXT}" for name in todo}
     if hasattr(engine, "prepare"):
         engine.prepare(list(scene.values()))
@@ -279,7 +232,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0, help="max cards per deck (test runs)")
     ap.add_argument("--deck", action="append", default=[])
     ap.add_argument("--phase", choices=["prompts", "images", "all"], default="all")
-    ap.add_argument("--backend", choices=["auto", "cuda", "mlx"], default="auto", help="auto: CUDA if available, else MLX (Mac)")
+    ap.add_argument("--backend", choices=["auto", "cuda", "mlx"], default="auto", help="auto: CUDA (Z-Image) if available, else MLX (FLUX, Mac)")
     args = ap.parse_args()
 
     decks = sorted(pathlib.Path(args.decks_dir).glob("*.json"))
@@ -308,6 +261,7 @@ def main() -> None:
         plan.append((d.stem, items))
     print(f"{len(decks)} decks, {sum(len(i) for _, i in plan)} cards, {len(briefs)} unique images", flush=True)
 
+    backend = pick_backend(args.backend)
     failed = 0
     if args.phase in ("prompts", "all"):
         todo = {n: b for n, b in briefs.items() if n not in prompts}
@@ -318,10 +272,8 @@ def main() -> None:
     if args.phase in ("images", "all"):
         todo = sorted(n for n, (_, t, _) in names.items() if t in prompts and not (img_dir / n).is_file())
         print(f"{len(todo)} images to render", flush=True)
-        zimage = {it[2] for deck, items in plan if DECK_MODELS.get(deck) == ZIMAGE for it in items}
-        for model, part in ((MODEL, [n for n in todo if n not in zimage]), (ZIMAGE, [n for n in todo if n in zimage])):
-            if part:
-                failed += make_images(part, prompts, styles, names, img_dir, args.backend, model)
+        if todo:
+            failed += make_images(todo, prompts, styles, names, img_dir, backend)
 
     missing = 0
     for deck, items in plan:
@@ -335,7 +287,9 @@ def main() -> None:
             images.append({"card": card, "text": text, "style": styles[name], "prompt": prompts.get(text, ""), "file": f"img/{name}",
                            "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
         assert all(IMG_NAME.match(i["file"][4:]) for i in images)
-        save_json(out / f"{deck}.json", {"deck": deck, "model": DECK_MODELS.get(deck, MODEL), "style": DECK_STYLES.get(deck, CARTOON), "images": images})
+        index = out / f"{deck}.json"  # an older deck keeps the model that made it
+        model = json.loads(index.read_text(encoding="utf-8"))["model"] if index.is_file() else FLUX if backend == "mlx" else ZIMAGE
+        save_json(index, {"deck": deck, "model": model, "style": DECK_STYLES.get(deck, CARTOON), "images": images})
         print(f"manifest {deck}: {len(images)}/{len(items)}", flush=True)
     print(f"DONE missing={missing} failed={failed}", flush=True)
     sys.exit(1 if missing else 0)

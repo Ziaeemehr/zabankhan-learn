@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cover illustrations for the English A1 lessons, local FLUX.1-schnell, resumable.
+"""Cover illustrations for the English A1 lessons, local Z-Image-Turbo, resumable.
 
 Gender and age of the people drawn must match the voices in audio/en/a1.
   ~/envs/imggen/bin/python tools/gen_lesson_images.py [LESSON_ID ...]
@@ -95,10 +95,9 @@ def path_of(key: str) -> pathlib.Path:
 
 
 def main() -> None:
-    import torch
     from PIL import Image
     sys.path.insert(0, str(ROOT / "tools"))
-    from gen_deck_images import MODEL, load_flux
+    from gen_deck_images import ZIMAGE, ZImage
 
     files = sorted((ROOT / "drafts/en/bundle/a1").glob("*.json"))
     units = {f: json.loads(f.read_text(encoding="utf-8")) for f in files}
@@ -110,19 +109,22 @@ def main() -> None:
 
     keys = [a.removeprefix("en.a1.") for a in sys.argv[1:]]
     todo = keys or [k for k in SCENES if not path_of(k).is_file()]
-    pipe = load_flux() if todo else None
+    if todo:
+        engine = ZImage()
+        engine.prepare([prompt(k) for k in todo])
     OUT.mkdir(parents=True, exist_ok=True)
     for n, key in enumerate(todo, 1):
         seed = int(hashlib.sha1(f"{key}{RETRY.get(key, 0)}".encode()).hexdigest()[:8], 16)
-        image = pipe(prompt(key), height=432, width=768, num_inference_steps=4, guidance_scale=0.0,
-                     max_sequence_length=256, generator=torch.Generator("cpu").manual_seed(seed)).images[0]
+        image = engine.render(prompt(key), seed, width=768, height=432)
+        small = image.convert("RGB").crop((16, 9, 752, 423)).resize((640, 360), Image.LANCZOS)  # crop: fake corner signatures
         buf = io.BytesIO()
-        image.convert("RGB").crop((16, 9, 752, 423)).resize((640, 360), Image.LANCZOS)  # crop: fake corner signatures.save(buf, "WEBP", quality=75, method=6)
+        small.save(buf, "WEBP", quality=75, method=6)
         path_of(key).write_bytes(buf.getvalue())
         print(f"{n}/{len(todo)} {key}", flush=True)
 
-    old = json.loads(MANIFEST.read_text(encoding="utf-8"))["images"] if MANIFEST.is_file() else []
-    used = {m["lessonId"]: m["prompt"] for m in old} | {lesson_id(k): prompt(k) for k in todo}  # prompt that made the file
+    old = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.is_file() else {"generator": ZIMAGE, "images": []}
+    made = {m["lessonId"]: (m["prompt"], m.get("generator", old["generator"])) for m in old["images"]}
+    made |= {lesson_id(k): (prompt(k), ZIMAGE) for k in todo}  # prompt and model that made the file
     images = []
     for key in SCENES:
         if not path_of(key).is_file():
@@ -130,9 +132,10 @@ def main() -> None:
         data = path_of(key).read_bytes()
         rel = path_of(key).relative_to(ROOT).as_posix()
         lessons[lesson_id(key)]["cover"] = rel
-        images.append({"lessonId": lesson_id(key), "path": rel, "prompt": used.get(lesson_id(key), prompt(key)),
+        text, generator = made.get(lesson_id(key), (prompt(key), old["generator"]))
+        images.append({"lessonId": lesson_id(key), "path": rel, "prompt": text, "generator": generator,
                        "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()})
-    MANIFEST.write_text(json.dumps({"generator": MODEL, "export": {"format": "webp", "width": 640, "height": 360, "quality": 75},
+    MANIFEST.write_text(json.dumps({"generator": old["generator"], "export": {"format": "webp", "width": 640, "height": 360, "quality": 75},
                                     "images": images}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for f, unit in units.items():
         if json.loads(f.read_text(encoding="utf-8")) != unit:
