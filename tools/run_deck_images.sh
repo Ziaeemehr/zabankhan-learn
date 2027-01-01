@@ -2,7 +2,7 @@
 # Overnight deck-image run: retries until every image exists; survives a closed terminal.
 #   nohup setsid tools/run_deck_images.sh > ~/deck-images.log 2>&1 &
 # Extra args (e.g. --limit 3) pass through to gen_deck_images.py.
-# Phase 1 runs Gemma 4 on llama-server for the scene prompts, then stops it so FLUX gets the GPU.
+# Phase 1 runs Gemma 4 on llama-server for the scene prompts, then stops it so Z-Image gets the GPU.
 set -u
 cd "$(dirname "$0")/.."
 export PATH="$HOME/envs/imggen/bin:$PATH" PYTHONUNBUFFERED=1
@@ -13,7 +13,7 @@ GGUF="${GGUF:-$(ls "$HOME"/.cache/huggingface/hub/models--ggml-org--gemma-4-26B-
 export LLM_URL="http://localhost:8091/v1/chat/completions"
 INHIBIT=()
 systemd-inhibit --what=idle --who=deck-images --why=test true 2>/dev/null &&
-  INHIBIT=(systemd-inhibit --what=idle --who=deck-images --why="FLUX deck images")
+  INHIBIT=(systemd-inhibit --what=idle --who=deck-images --why="deck images")
 
 # MoE model is 14 GB: --n-cpu-moe keeps some expert layers on the CPU so it fits 12 GB VRAM.
 "$LLAMA" -m "$GGUF" --port 8091 -ngl 99 --n-cpu-moe 12 -c 4096 --jinja > "$OUT.llama.log" 2>&1 &
